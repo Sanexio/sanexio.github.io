@@ -330,3 +330,8 @@ h1 .sx-fn-ref, h2 .sx-fn-ref, h3 .sx-fn-ref { font-size: .38em; vertical-align: 
 #edge .sx-note { color: var(--sx-c-line); letter-spacing: .04em; }
 #edge .sx-card .sx-number { font-size: clamp(2rem, 1.6rem + 1.4vw, 3rem); line-height: 1; }
 #edge .sx-claim { color: var(--sx-c-surface); border-color: var(--sx-c-accent); }
+/* Kontroll-Band: gleiches Design wie das EDGE-Band, Akzent kraeftiges Gelb statt Rot */
+.sx-band-gelb { --sx-gelb: #FFD000; background: var(--sx-c-ink); color: var(--sx-c-surface); }
+.sx-band-gelb h2 { color: var(--sx-c-surface); }
+.sx-band-gelb .sx-lead { color: var(--sx-c-surface); font-size: clamp(1.25rem, 1rem + 1vw, 1.7rem); font-weight: 650; }
+.sx-band-gelb .sx-claim { color: var(--sx-gelb); border-color: var(--sx-gelb); }
