@@ -319,3 +319,5 @@ h1 .sx-fn-ref, h2 .sx-fn-ref, h3 .sx-fn-ref { font-size: .38em; vertical-align: 
 }
 /* iPhone: eine allein stehende letzte Kennzahl-Kachel nimmt die volle Breite (symmetrisch statt schmal in der Mitte) */
 @media (max-width: 699px) { .sx-cg.sx-kpi5 > :last-child:nth-child(odd) { flex-basis: 100%; } }
+/* Kacheltexte linksbuendig: Blocksatz reisst in ~315 px breiten Spalten Wortluecken (Entscheid Dr. Stracke 29.11.) */
+.sx-card:not(.sx-kpi) > p { text-align: left !important; }
