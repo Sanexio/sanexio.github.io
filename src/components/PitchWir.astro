@@ -1,6 +1,9 @@
 ---
+interface Props { nur?: string[] }
+const { nur } = Astro.props;
+const zeig = (id: string) => !nur || nur.includes(id);
 ---
-<section class="sx-section sx-soft" id="these" aria-labelledby="f3"><div class="sx-container">
+{zeig('these') && (<section class="sx-section sx-soft" id="these" aria-labelledby="f3"><div class="sx-container">
  <p class="sx-eyebrow">Die These</p>
  <h2 id="f3">Warum KI das klassische SaaS<sup class="sx-fn-ref"><a href="#ths-fn-saas" id="ths-fn-saas-ref">1</a></sup> unter Druck setzt</h2>
  <p class="sx-lead">Mit KI lassen sich Standardfunktionen schneller nachbauen. Für Anbieter von Software-Abos wird es dadurch schwieriger, sich allein über Funktionen abzuheben. Einen dauerhaften Vorsprung sehen wir bei Anbietern, die Fachwissen, eigene Daten und darauf abgestimmte Modelle zusammenbringen.</p>
@@ -10,27 +13,27 @@
   <article class="sx-card"><h3>Große Plattformen bündeln Aufgaben</h3><p>KI-Agenten übernehmen Termine, Dokumente und Abrechnung gleich mit. Die passende Software entsteht so erst bei Bedarf und richtet sich nach den Abläufen ihrer Anwender.</p></article>
   <article class="sx-card"><h3>Die Kontrolle über Daten wird wichtiger</h3><p>Wer Kunden- und Geschäftsdaten bei einem Plattformanbieter verarbeitet, muss klären, wer sie wofür nutzen darf. Für jedes Unternehmen wird das zur strategischen Frage.</p></article>
  </div>
+ <div class="sx-cg sx-g3">
+  <article class="sx-card"><h3>Code wird billig, der Wert guter Daten steigt</h3><p>Bisher war das Programmieren der Engpass. Künftig schreibt die KI den Code, und knapp bleiben nur gute Daten und das Vertrauen der Nutzer.</p></article>
+  <article class="sx-card"><h3>KI-Agenten verändern die Bedienung</h3><p>Nutzer:innen geben dem Assistenten nur noch einen Auftrag. Welche Programme er dafür im Hintergrund bedient, wird für sie zweitrangig.</p></article>
+  <article class="sx-card"><h3>Lizenzen pro Platz verlieren ihren Sinn</h3><p>Wenn Agenten die Arbeit erledigen, gibt es immer weniger Nutzerplätze zu verkaufen. Bezahlt wird künftig für Ergebnisse statt für Zugänge.</p></article>
+ </div>
  <div class="sx-cg sx-g2">
   <article class="sx-card"><span class="sx-sub">Heute · Software im Abo</span><p>Bei einer Cloud-Anwendung zahlt das Unternehmen regelmäßig für den Zugang. Der Anbieter betreibt die Software und bestimmt, welche Funktionen er weiterentwickelt.</p></article>
   <article class="sx-card"><span class="sx-sub">Künftig · Software und Daten besitzen</span><p>Das Unternehmen betreibt seine Werkzeuge auf eigenen Rechnern und passt sie an die eigenen Abläufe an. Seine Daten bleiben im eigenen Netz und unter eigener Kontrolle.</p></article>
  </div>
  <p class="sx-claim">Für jedes Unternehmen stellt sich bald eine Frage: Wo soll die KI mit den eigenen Daten arbeiten – beim Plattformanbieter oder auf den eigenen Rechnern?</p>
  <p class="sx-slide-note">Sanexio-These</p>
-</div></section>
+</div></section>)}
 
-<section class="sx-section" id="ueberleben" aria-labelledby="f4"><div class="sx-container">
+{zeig('ueberleben') && (<section class="sx-section" id="ueberleben" aria-labelledby="f4"><div class="sx-container">
  <p class="sx-eyebrow">Wer überlebt</p>
  <h2 id="f4">Drei Arten von Softwareanbietern haben aus unserer Sicht einen Vorsprung</h2>
  <div class="sx-cg sx-g3">
-  <article class="sx-card"><span class="sx-number">1</span><h3>Anbieter mit Spezialwissen</h3><p>Wer Software für ein Medizinprodukt entwickelt, braucht Fachwissen und muss die Anforderungen an den jeweiligen Einsatz erfüllen. Das erschwert den Markteintritt.</p></article>
+  <article class="sx-card"><span class="sx-number">1</span><h3>Anbieter mit Spezialwissen</h3><p>Wer Software für streng regulierte Branchen baut, braucht tiefes Fachwissen und muss hohe Auflagen erfüllen. Das erschwert Nachahmern den Einstieg.</p></article>
   <article class="sx-card"><span class="sx-number">2</span><h3>Anbieter mit eigenen Daten</h3><p>Wer Daten besitzt, die sonst niemand hat, kann damit eine KI trainieren, die niemand nachbauen kann. Einen solchen Datenbestand aufzubauen dauert Jahre.</p></article>
-  <article class="sx-card"><span class="sx-number">3</span><h3>Plattformen mit Netzwerkeffekten</h3><p>Plattformen, deren Wert mit jedem weiteren Nutzer wächst, sind kaum zu verdrängen. Das bekannteste Beispiel ist Meta mit seinen Netzwerken.</p></article>
+  <article class="sx-card"><span class="sx-number">3</span><h3>Plattformen mit Netzwerkeffekten</h3><p>Plattformen, deren Wert mit jedem weiteren Nutzer wächst, sind kaum zu verdrängen. Das bekannteste Beispiel sind die sozialen Netzwerke von Meta.</p></article>
  </div>
- <p class="sx-claim">Für Sanexio sind heute die ersten beiden Gruppen relevant. Wir bringen medizinisches Fachwissen und dokumentierte Verläufe aus der eigenen Praxis mit.</p>
- <div class="sx-cg sx-g3">
-  <article class="sx-card"><h3>Code wird billig, der Wert guter Daten steigt</h3><p>Bisher war das Programmieren der Engpass. Künftig schreibt die KI den Code, und knapp bleiben nur gute Daten und das Vertrauen der Nutzer.</p></article>
-  <article class="sx-card"><h3>KI-Agenten verändern die Bedienung</h3><p>Nutzer:innen geben dem Assistenten einen Auftrag. Welche Programme er dafür im Hintergrund bedient, wird für sie zweitrangig.</p></article>
-  <article class="sx-card"><span class="sx-sub">Preis pro Platz fällt weg</span><h3>Lizenzen verlieren Sinn</h3><p>Wenn Agenten die Arbeit erledigen, gibt es weniger Nutzerplätze zu verkaufen. Bezahlt wird dann für Ergebnisse statt für Zugänge.</p></article>
- </div>
- <p class="sx-slide-note">Ein Netzwerkeffekt ist für Sanexio ein späteres Ziel. Er muss mit den Partnerpraxen erst entstehen.</p>
-</div></section>
+ <p class="sx-claim">Sanexio vereint die ersten beiden Gruppen – in einem der anspruchsvollsten Märkte überhaupt: der Medizin. Hier bringen wir Fachwissen und fast drei Jahrzehnte dokumentierter Behandlungsverläufe aus der eigenen Praxis mit.</p>
+ <p class="sx-slide-note">Den Netzwerkeffekt der dritten Gruppe bauen wir als nächsten Schritt gemeinsam mit unseren Partnerpraxen auf.</p>
+</div></section>)}

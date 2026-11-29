@@ -321,3 +321,12 @@ h1 .sx-fn-ref, h2 .sx-fn-ref, h3 .sx-fn-ref { font-size: .38em; vertical-align: 
 @media (max-width: 699px) { .sx-cg.sx-kpi5 > :last-child:nth-child(odd) { flex-basis: 100%; } }
 /* Kacheltexte linksbuendig: Blocksatz reisst in ~315 px breiten Spalten Wortluecken (Entscheid Dr. Stracke 29.11.) */
 .sx-card:not(.sx-kpi) > p { text-align: left !important; }
+/* "Was wir anders machen" (EDGE) als hervorgehobenes Band: Kernversprechen fuer Investoren */
+#edge { background: var(--sx-c-ink); color: var(--sx-c-surface); }
+#edge .sx-eyebrow { color: var(--sx-c-accent); }
+#edge .sx-card { color: var(--sx-c-ink); }
+#edge h2 { color: var(--sx-c-surface); }
+#edge .sx-lead { color: var(--sx-c-surface); font-size: clamp(1.25rem, 1rem + 1vw, 1.7rem); font-weight: 650; }
+#edge .sx-note { color: var(--sx-c-line); letter-spacing: .04em; }
+#edge .sx-card .sx-number { font-size: clamp(2rem, 1.6rem + 1.4vw, 3rem); line-height: 1; }
+#edge .sx-claim { color: var(--sx-c-surface); border-color: var(--sx-c-accent); }
