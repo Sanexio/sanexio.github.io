@@ -304,3 +304,18 @@ h1 .sx-fn-ref, h2 .sx-fn-ref, h3 .sx-fn-ref { font-size: .38em; vertical-align: 
 @media (max-width: 699px) {
   .sx-lead-duo .sx-lead { text-align: left; hyphens: manual; }
 }
+
+/* IP2 Cursor (2026-11-29): schmalere Seitenraender, knapperes Kartenpolster, Eyebrows sichtbarer */
+.sx-eyebrow {
+  font-size: clamp(0.8rem, 0.55rem + 0.9vw, 1.05rem);
+  letter-spacing: .12em;
+  font-weight: 750;
+  margin-bottom: .6rem;
+}
+@media (max-width: 559px) {
+  .sx-container { padding-inline: 14px; }
+  .sx-card { padding: 1.1rem 1rem; }
+  .sx-home .sx-card { padding: 1.1rem 1rem; }
+}
+/* iPhone: eine allein stehende letzte Kennzahl-Kachel nimmt die volle Breite (symmetrisch statt schmal in der Mitte) */
+@media (max-width: 699px) { .sx-cg.sx-kpi5 > :last-child:nth-child(odd) { flex-basis: 100%; } }
