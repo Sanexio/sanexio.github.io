@@ -337,3 +337,10 @@ h1 .sx-fn-ref, h2 .sx-fn-ref, h3 .sx-fn-ref { font-size: .38em; vertical-align: 
 .sx-band-gelb .sx-claim { color: var(--sx-gelb); border-color: var(--sx-gelb); }
 /* Wettbewerbsvorteil: beide Zahlen gleich gross und einzeilig ("9 Fachrichtungen" passt in eine Zeile) */
 #vorteile .sx-card .sx-number { font-size: clamp(1.5rem, 10cqi, 3.4rem); white-space: nowrap; }
+/* Zitatband (gelb auf dunkel) */
+.sx-zitat { margin: 0; max-width: 60rem; }
+.sx-zitat blockquote { margin: 0; padding-left: 1.4rem; border-left: 4px solid var(--sx-gelb); }
+.sx-zitat h2 { font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3.2rem); line-height: 1.15; margin: 0 0 .6rem; }
+.sx-zitat .sx-zitat-pointe { color: var(--sx-gelb); font-family: var(--sx-font-display); font-weight: 700; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3.2rem); line-height: 1.15; letter-spacing: -.02em; margin: 0; }
+.sx-zitat figcaption { margin-top: 1.4rem; padding-left: 1.4rem; font-size: .95rem; letter-spacing: .04em; color: var(--sx-c-surface); opacity: .75; }
+.sx-zitat figcaption::before { content: "— "; }
