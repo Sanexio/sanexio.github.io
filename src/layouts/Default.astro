@@ -54,6 +54,7 @@ const jsonLd = JSON.stringify(ldGraph).replace(/</g, '\\u003c');
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <meta name="robots" content="noai, noimageai" />
     <link rel="canonical" href={canonical} />
 
     <script type="application/ld+json" is:inline set:html={jsonLd}></script>
