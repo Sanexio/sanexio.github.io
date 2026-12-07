@@ -17,7 +17,8 @@ export default defineConfig({
         await mkdir(trash, { recursive: true });
         const destination = await mkdtemp(join(trash, 'dht-build-'));
         for (const name of await readdir(dir)) {
-          if (name === 'dht' || name === 'dht-test' || name.startsWith('dht-abnahme')) {
+          // /dht/ kommt seit 07.12.2026 (DHTWEB2) wieder aus src/pages/dht.astro.
+          if (name === 'dht-test' || name.startsWith('dht-abnahme')) {
             await rename(new URL(`${name}/`, dir), join(destination, name));
           }
         }
