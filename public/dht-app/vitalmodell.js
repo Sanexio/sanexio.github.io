@@ -17,24 +17,25 @@ function integrateGut(elapsed, startPulse, endPulse, targetPulse, tau, activity)
   const range = loadHeartRate - restHeartRate;
   const target = (targetPulse - restHeartRate) / range;
   const difference = (startPulse - targetPulse) / range;
-  const breaks = [0, elapsed];
+  const breaks = [{ time: 0, pulse: startPulse }, { time: elapsed, pulse: endPulse }];
   for (const threshold of [restHeartRate, loadHeartRate]) {
     if (threshold > Math.min(startPulse, endPulse) && threshold < Math.max(startPulse, endPulse)) {
-      breaks.push(-tau * Math.log1p((threshold - startPulse) / (startPulse - targetPulse)));
+      const time = -tau * Math.log1p((threshold - startPulse) / (startPulse - targetPulse));
+      breaks.push({ time, pulse: threshold });
     }
   }
-  breaks.sort((a, b) => a - b);
+  breaks.sort((a, b) => a.time - b.time);
 
   let integratedActivity = 0;
   for (let i = 1; i < breaks.length; i++) {
     const start = breaks[i - 1];
-    const duration = breaks[i] - start;
-    const delta = difference * Math.exp(-start / tau);
-    const midpoint = target + delta * Math.exp(-duration / (2 * tau));
-    if (midpoint >= 1) {
+    const end = breaks[i];
+    const duration = end.time - start.time;
+    if (Math.min(start.pulse, end.pulse) >= loadHeartRate) {
       integratedActivity += duration;
-    } else if (midpoint > 0) {
+    } else if (Math.max(start.pulse, end.pulse) > restHeartRate) {
       // Expand smoothstep(target + delta * exp(-t / tau)) and integrate each exponential.
+      const delta = difference * Math.exp(-start.time / tau);
       const integral = order => -tau / order * Math.expm1(-order * duration / tau);
       integratedActivity += target * target * (3 - 2 * target) * duration;
       integratedActivity += 6 * target * (1 - target) * delta * integral(1);
