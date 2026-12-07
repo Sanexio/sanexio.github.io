@@ -42,7 +42,9 @@
       <button type="button" data-dreh="-1">↶ Drehen</button>
       <button type="button" data-dreh="1">Drehen ↷</button>
       <button type="button" id="ganz">Ganze Figur</button>
+      <button type="button" id="beschwerde-modus" aria-pressed="false" aria-controls="beschwerde-punkte">Beschwerdeort markieren</button>
     </div>
+    <p id="beschwerde-status" role="status"></p>
     <details id="physiologie">
       <summary>Physiologische Abläufe</summary>
       <label>Ablauf
@@ -95,6 +97,13 @@
         <details id="befunde-mac"><summary>Organübersicht · weiteres Beispiel</summary><dl></dl></details>
       </div>
     </details>
+    <details id="beschwerde-punkte" open>
+      <summary>Beschwerdepunkte</summary>
+      <p>Die Punkte bleiben bis zum Neuladen in dieser Seite.</p>
+      <p><a href="#view">Punkt auf der Figur setzen</a></p>
+      <p data-empty>Keine Punkte gesetzt.</p>
+      <ol></ol>
+    </details>
     <p>Synthetische Studiendaten · Beispielwerte und Beispielbeschwerden</p>
     <button type="button" id="studie-laden" aria-controls="studien-dashboard" aria-expanded="false">Demodaten laden</button>
     <p id="studie-status" role="status"></p>
@@ -111,7 +120,7 @@
         <summary>Synthetische Anamnese</summary>
         <label>Beispielbeschwerde <select id="studien-anamnese"></select></label>
         <dl id="studien-beschwerde"></dl>
-        <p><a href="/dht-test/index.html">Beschwerdeort auf der Figur markieren</a></p>
+        <p><a href="#beschwerde-punkte">Beschwerdeort auf der Figur markieren</a></p>
       </details>
     </div>
     <details id="stoffwechsel">

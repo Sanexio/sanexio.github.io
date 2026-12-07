@@ -1,5 +1,6 @@
 // DHT-Browserfassung: laedt dieselben Netze wie die Apple-App (Stand app/mvp3).
 import * as THREE from 'three';
+import { mountComplaints } from './beschwerden.js';
 import { mountFindings } from './befunde.js';
 import { mountStudy } from './studie.js';
 import { mountPhysiology } from './physiologie.js';
@@ -211,13 +212,32 @@ async function focusStudyOrgan(id, label) {
   clearFocus();
   nameBox.hidden = true;
   if (id === 'all') return false;
+  complaints.cancel();
   state.ebene = 'organ';
   const expected = request + 1;
   const layer = await show();
   return layer && expected === request ? highlightOrgans(layer, label) : false;
 }
 const study = mountStudy(focusStudyOrgan);
-const findings = mountFindings(focusStudyOrgan);
+const findings = mountFindings(focusStudyOrgan, () => complaints.entries());
+const complaints = mountComplaints({
+  stage: view,
+  figures,
+  selectedFigure: () => state.figur,
+  async showBody(figure, point) {
+    physiology.stop(false);
+    state.figur = figure;
+    state.ebene = 'haut';
+    const expected = request + 1;
+    await show();
+    if (expected !== request || !point || document.body.dataset.ready !== figure + '-haut') return;
+    controls.target.copy(point.position);
+    camera.position.copy(point.position).addScaledVector(point.normal, .55);
+    controls.update();
+    view.scrollIntoView({ block: 'center' });
+  },
+});
+for (const figure of ['m', 'w']) figures[figure].add(complaints.roots[figure]);
 async function show() {
   const mine = ++request, {figur, ebene} = state;
   clearFocus();
@@ -235,7 +255,7 @@ async function show() {
     const layer = ebene === 'haut' ? null : await (figur === 'm' ? maleLayer : femaleLayer)(ebene);
     if (mine !== request) return;
     figures.m.visible = figur === 'm'; figures.w.visible = figur === 'w';
-    const keep = new Set([...shell.get(figur), layer]);
+    const keep = new Set([...shell.get(figur), layer, complaints.roots[figur]]);
     for (const g of figures[figur].children) g.visible = keep.has(g);
     applyHull();
     status.textContent = figur === 'w' && layer ? 'Weibliche Teilansicht – nicht alle Strukturen sind vorhanden.' : '';
@@ -258,6 +278,7 @@ let anatomyView;
 const physiology = mountPhysiology({
   scene,
   async open(mode, views) {
+    complaints.cancel();
     const figure = state.figur;
     const vascular = mode === 'circulation' || mode === 'pulmonary';
     if (figure === 'w' && (vascular || mode === 'lymph')) return null;
@@ -302,7 +323,7 @@ document.addEventListener('click', e => {
     if (state.figur === 'w' && state.ebene === 'gefaesse') state.ebene = 'haut';
     show();
   }
-  else if (b.dataset.ebene) { physiology.stop(false); state.ebene = b.dataset.ebene; show(); }
+  else if (b.dataset.ebene) { complaints.cancel(); physiology.stop(false); state.ebene = b.dataset.ebene; show(); }
   else if (b.dataset.dreh) {
     const off = camera.position.clone().sub(controls.target).applyAxisAngle(new THREE.Vector3(0, 1, 0), b.dataset.dreh * Math.PI / 4);
     camera.position.copy(controls.target).add(off); controls.update();
@@ -312,21 +333,33 @@ slider.addEventListener('input', applyHull);
 
 // Antippen nennt die Struktur
 let down = null;
-renderer.domElement.addEventListener('pointerdown', e => down = [e.clientX, e.clientY]);
+renderer.domElement.addEventListener('pointerdown', e => {
+  down = e.isPrimary && e.button === 0 ? [e.clientX, e.clientY] : null;
+});
+renderer.domElement.addEventListener('pointercancel', () => { down = null; });
 renderer.domElement.addEventListener('pointerup', e => {
-  if ($('#physio-ablauf').value || !down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return;
+  const start = down;
+  down = null;
+  if (!e.isPrimary || $('#physio-ablauf').value || !start || Math.hypot(e.clientX - start[0], e.clientY - start[1]) > 6) return;
+  if (document.body.dataset.ready !== state.figur + '-' + state.ebene) return;
   const r = renderer.domElement.getBoundingClientRect(), ray = new THREE.Raycaster();
   ray.setFromCamera(new THREE.Vector2((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2), camera);
   const shown = o => { for (; o; o = o.parent) if (!o.visible) return false; return true; };
   const hull = new Set(shell.get(state.figur) || []);
   const targets = [];
-  figures[state.figur].children.filter(g => state.ebene === 'haut' || !hull.has(g)).forEach(g => g.traverse(o => { if (o.isMesh && shown(o)) targets.push(o); }));
+  const markerRoot = complaints.roots[state.figur];
+  const groups = figures[state.figur].children.filter(g => g !== markerRoot && (state.ebene === 'haut' || !hull.has(g)));
+  groups.forEach(g => g.traverse(o => { if (o.isMesh && shown(o)) targets.push(o); }));
   const hit = ray.intersectObjects(targets, false)[0];
+  if (complaints.active()) {
+    complaints.add(hit);
+    return;
+  }
   nameBox.hidden = !hit?.object.userData.label;
   nameBox.textContent = hit?.object.userData.label || '';
   if (state.ebene === 'organ' && !nameBox.hidden) {
     clearFocus();
-    const group = figures[state.figur].children.find(node => node.visible && !hull.has(node));
+    const group = groups.find(node => node.visible);
     if (group) highlightOrgans(group, nameBox.textContent);
     study.selectOrgan(nameBox.textContent);
     findings.selectOrgan(nameBox.textContent);
@@ -335,5 +368,10 @@ renderer.domElement.addEventListener('pointerup', e => {
 
 new ResizeObserver(resize).observe(view);
 resize(); home();
-renderer.setAnimationLoop(now => { physiology.tick(now); controls.update(); renderer.render(scene, camera); });
+renderer.setAnimationLoop(now => {
+  physiology.tick(now);
+  controls.update();
+  complaints.update(camera, state.ebene === 'haut');
+  renderer.render(scene, camera);
+});
 show();
