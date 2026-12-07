@@ -1,5 +1,6 @@
 // DHT-Browserfassung: laedt dieselben Netze wie die Apple-App (Stand app/mvp3).
 import * as THREE from 'three';
+import { mountFindings } from './befunde.js';
 import { mountStudy } from './studie.js';
 import { mountPhysiology } from './physiologie.js';
 import {GLTFLoader} from '../dht-test/avatar/vendor/loaders/GLTFLoader.js';
@@ -205,15 +206,18 @@ function highlightOrgans(group, label) {
   return focus.size > 0;
 }
 
-const study = mountStudy(async (id, label) => {
+async function focusStudyOrgan(id, label) {
   physiology.stop(false);
   clearFocus();
   nameBox.hidden = true;
   if (id === 'all') return false;
   state.ebene = 'organ';
+  const expected = request + 1;
   const layer = await show();
-  return layer ? highlightOrgans(layer, label) : false;
-});
+  return layer && expected === request ? highlightOrgans(layer, label) : false;
+}
+const study = mountStudy(focusStudyOrgan);
+const findings = mountFindings(focusStudyOrgan);
 async function show() {
   const mine = ++request, {figur, ebene} = state;
   clearFocus();
@@ -325,6 +329,7 @@ renderer.domElement.addEventListener('pointerup', e => {
     const group = figures[state.figur].children.find(node => node.visible && !hull.has(node));
     if (group) highlightOrgans(group, nameBox.textContent);
     study.selectOrgan(nameBox.textContent);
+    findings.selectOrgan(nameBox.textContent);
   }
 });
 
