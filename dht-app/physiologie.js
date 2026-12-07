@@ -306,6 +306,7 @@ export function mountPhysiology({scene, open, restore}) {
     pause.textContent = paused ? 'Fortsetzen' : 'Pausieren';
   });
   swallow.addEventListener('click', () => { meal = frame.seconds; });
+  document.addEventListener('visibilitychange', () => { previous = undefined; });
   return {
     stop,
     tick(now) {
