@@ -85,7 +85,7 @@ function historyTable(parent, points) {
   }
 }
 
-export function mountFindings(showOrgan, complaints = () => []) {
+export function mountFindings(showOrgan, complaints, nearby) {
   const get = id => document.getElementById('befunde-' + id);
   const selectDate = get('termin');
   const selectOrgan = get('organ');
@@ -94,6 +94,7 @@ export function mountFindings(showOrgan, complaints = () => []) {
   let exams = [];
   let focusRequest = 0;
   const expanded = new Set();
+  const names = new Map();
 
   function pointsFor(id) {
     return exams.filter(exam => exam.zeitpunkt <= selectDate.value).flatMap(exam => {
@@ -109,12 +110,36 @@ export function mountFindings(showOrgan, complaints = () => []) {
       render();
     }
     structure.textContent = organs.get(id) || '';
+    details(id, []);
     if (!id) {
       await showOrgan('all', '');
       return;
     }
     const shown = await showOrgan(id, organs.get(id));
-    if (token === focusRequest) structure.textContent += shown ? ' · in der Figur markiert' : ' · in dieser Figur ohne eindeutiges Netz';
+    if (token === focusRequest) {
+      structure.textContent += shown ? ' · in der Figur markiert' : ' · in dieser Figur ohne eindeutiges Netz';
+      details(id, shown ? nearby() : []);
+    }
+  }
+
+  function details(id, neighbors) {
+    const summary = get('strukturdetails');
+    summary.replaceChildren();
+    summary.hidden = !id;
+    if (!id) return;
+    const label = organs.get(id);
+    const latin = names.get(id)?.latein;
+    const terms = [label, latin].filter(Boolean).join(' · ');
+    node('p', terms, summary);
+    if (!neighbors.length) return;
+    const list = node('details', undefined, summary);
+    node('summary', 'Benachbarte Organnetze', list);
+    const buttons = node('div', undefined, list);
+    buttons.className = 'gruppe';
+    for (const neighbor of neighbors) {
+      const match = [...organs].find(([, label]) => label === neighbor);
+      if (match) button(neighbor, buttons, () => focus(match[0], true));
+    }
   }
 
   function resultCard(row, parent, current) {
@@ -164,7 +189,10 @@ export function mountFindings(showOrgan, complaints = () => []) {
     results.replaceChildren();
     const query = get('suche').value.trim().toLocaleLowerCase('de');
     if (!query) return;
-    const matches = [...organs].filter(([, label]) => label.toLocaleLowerCase('de').includes(query)).slice(0, 8);
+    const matches = [...organs].filter(([id, label]) => {
+      const entry = names.get(id);
+      return [label, entry?.latein, ...(entry?.namen || [])].some(term => term?.toLocaleLowerCase('de').includes(query));
+    }).slice(0, 8);
     for (const [id, label] of matches) button(label, results, () => focus(id, true));
     if (!results.childElementCount) node('p', 'Keine zugeordnete Struktur gefunden.', results);
   }
@@ -172,6 +200,9 @@ export function mountFindings(showOrgan, complaints = () => []) {
   function render() {
     if (!exams.length) return;
     const current = exams.find(exam => exam.zeitpunkt === selectDate.value);
+    if (!current) return;
+    get('kurzstatus').textContent = 'Synthetische Untersuchung vom ' + date.format(new Date(current.zeitpunkt)) +
+      ' · ' + current.ergebnisse.length + ' Werte · ' + current.ergebnisse.filter(row => deviation(row) !== 0).length + ' außerhalb der Referenz';
     const filter = selectOrgan.value;
     const rows = current.ergebnisse.filter(row => !filter || row.strukturen.some(b => b.id === filter));
     const abnormal = rows.filter(row => deviation(row) !== 0);
@@ -251,12 +282,13 @@ export function mountFindings(showOrgan, complaints = () => []) {
   get('gespraech').addEventListener('toggle', () => { if (exams.length) renderConversation(); });
 
   async function load() {
-    const [examsResponse, atlasResponse] = await Promise.all([
-      fetch(new URL('./befunde-beispiel-v2.json', import.meta.url)),
-      fetch(new URL('./organ-bezeichnungen.json', import.meta.url)),
-    ]);
-    if (!examsResponse.ok || !atlasResponse.ok) throw new Error('Befundquelle fehlt');
-    const [data, atlas] = await Promise.all([examsResponse.json(), atlasResponse.json()]);
+    const files = ['befunde-beispiel-v2.json', 'organ-bezeichnungen.json', 'struktur-namen.json'];
+    const [data, atlas, catalog] = await Promise.all(files.map(async file => {
+      const response = await fetch(new URL(file, import.meta.url));
+      if (!response.ok) throw new Error('Befundquelle fehlt');
+      return response.json();
+    }));
+    for (const entry of catalog) names.set(entry.id, entry);
     const labels = new Set(organs.values());
     for (const { id, bezeichnung } of atlas) {
       if (organs.has(id) || labels.has(bezeichnung)) continue;
@@ -301,6 +333,7 @@ export function mountFindings(showOrgan, complaints = () => []) {
       if (!match) return;
       selectOrgan.value = match[0];
       structure.textContent = label + ' · in der Figur markiert';
+      details(match[0], nearby());
       render();
     },
   };
