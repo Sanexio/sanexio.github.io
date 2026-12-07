@@ -61,16 +61,30 @@
         </select>
       </label>
       <label id="physio-puls" hidden>Puls
-        <input id="puls" type="range" min="30" max="220" step="2" value="60">
+        <input id="puls" type="range" min="30" max="220" step="1" value="60">
         <output for="puls"></output>
       </label>
       <label id="physio-atem" hidden>Atemfrequenz
-        <input id="atem" type="range" min="4" max="60" value="14">
+        <input id="atem" type="range" min="4" max="60" value="12">
         <output for="atem"></output>
       </label>
       <div class="gruppe">
         <button type="button" id="physio-pause" hidden>Pausieren</button>
         <button type="button" id="physio-bissen" hidden>Schlucken</button>
+      </div>
+      <div id="vital-werte" hidden>
+        <p>Synthetisches Modell</p>
+        <div class="gruppe" role="group" aria-label="Modellzustand">
+          <button type="button" id="vital-ruhe">Ruhe</button>
+          <button type="button" id="vital-last">Belastung</button>
+        </div>
+        <dl>
+          <div><dt>Wirksamer Puls</dt><dd id="vital-puls"></dd></div>
+          <div><dt>Wirksame Atemfrequenz</dt><dd id="vital-atem"></dd></div>
+          <div><dt>Atemtiefe im Modell</dt><dd id="vital-tiefe"></dd></div>
+          <div><dt>Herzzeitvolumen</dt><dd id="vital-hzv"></dd></div>
+          <div><dt>Verdauungstakt</dt><dd id="vital-darm"></dd></div>
+        </dl>
       </div>
       <p id="physio-status" role="status"></p>
       <p id="physio-phase"></p>

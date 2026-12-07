@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { cardiacFrame, phase, vitalClock } from './vitalmodell.js';
 
 const roles = {
   heart: ['Herz'],
@@ -16,21 +17,8 @@ const caption = {
   lymph: 'Lymphknoten · wandernde Hervorhebung vorhandener Knoten',
   combined: 'Gekoppelte Darstellung · Herz, Atmung, Harnfluss und Verdauung',
 };
-const phase = (time, rate) => (time * rate / 60) % 1;
 const clamp = x => Math.max(0, Math.min(1, x));
 const smooth = x => clamp(x) ** 2 * (3 - 2 * clamp(x));
-
-function cardiac(row, p) {
-  let lo = 0, hi = row.samples.length - 1;
-  while (hi - lo > 1) {
-    const mid = Math.floor((lo + hi) / 2);
-    if (row.samples[mid][0] <= p) lo = mid;
-    else hi = mid;
-  }
-  const a = row.samples[lo], b = row.samples[hi];
-  const fraction = (p - a[0]) / (b[0] - a[0]);
-  return a[2] + fraction * (b[2] - a[2]);
-}
 
 function route(points, hue, speed, period) {
   const shape = points.map(point => new THREE.Vector3(...point));
@@ -132,12 +120,11 @@ function compose(mode, layer, figure, scene, data) {
   const heartCenter = heartBox.isEmpty() ? null : heartBox.getCenter(new THREE.Vector3());
   return {
     targets: selections.length + routes.length + urinary.length,
-    update(time, bpm, breathingRate, mealTime) {
-      const row = data.heart.rows[(bpm - 30) / 2];
-      const p = phase(time, bpm);
-      const beat = cardiac(row, p);
-      const breath = phase(time, breathingRate);
-      const inspiration = data.breath.timing.inspirationFraction;
+    update(frame, mealTime) {
+      const { seconds: time, heartRate: bpm, heartPhase, breathPhase: breath } = frame;
+      const cardiac = cardiacFrame(data.cardiacRates, bpm, heartPhase);
+      const beat = cardiac.force;
+      const inspiration = data.vital.breathing.inspirationFraction;
       const inflation = breath < inspiration ? smooth(breath / inspiration) : 1 - smooth((breath - inspiration) / (1 - inspiration));
       const meal = mealTime === null ? -1 : time - mealTime;
       const rates = data.digest.transitHours;
@@ -163,18 +150,19 @@ function compose(mode, layer, figure, scene, data) {
           mesh.material.emissiveIntensity = .25 + .45 * beat;
         } else if (roles.breathing.includes(label)) {
           const amplitude = data.breath.displacement;
-          mesh.scale.set(scale.x * (1 + amplitude.lungLateralFraction * inflation), scale.y, scale.z * (1 + amplitude.lungAPFraction * inflation));
+          const depth = inflation * frame.depth;
+          mesh.scale.set(scale.x * (1 + amplitude.lungLateralFraction * depth), scale.y, scale.z * (1 + amplitude.lungAPFraction * depth));
           const origin = mesh.parent.worldToLocal(center.clone());
           mesh.position.set(
-            position.x + (position.x - origin.x) * amplitude.lungLateralFraction * inflation,
-            position.y - amplitude.lungBaseDescentMetres * inflation / 2,
-            position.z + (position.z - origin.z) * amplitude.lungAPFraction * inflation,
+            position.x + (position.x - origin.x) * amplitude.lungLateralFraction * depth,
+            position.y - amplitude.lungBaseDescentMetres * depth / 2,
+            position.z + (position.z - origin.z) * amplitude.lungAPFraction * depth,
           );
           mesh.material.emissiveIntensity = .12 + .45 * inflation;
         } else if (mode === 'lymph') {
           mesh.material.emissiveIntensity = .3 + Math.exp(-((center.y - time % 6 / 6 * 1.65) ** 2) / .025) * 2;
         } else if (item.band || roles.digestion.includes(label)) {
-          const waves = phase(time, data.digest.stomachWavesPerMinute);
+          const waves = phase(frame.gutSeconds, data.vital.digestion.stomachPerMinute);
           if (item.band) {
             item.band.value = item.digestiveRole === digestiveRole ? progress : -1;
             if (item.digestiveRole === 'bile' && mealIndex >= 1) item.band.value = time % data.digest.bileVisualPeriodSeconds / data.digest.bileVisualPeriodSeconds;
@@ -187,15 +175,9 @@ function compose(mode, layer, figure, scene, data) {
           mesh.material.emissiveIntensity = .22 + .2 * inflation;
         }
       }
-      routes.forEach(path => path.update(time * bpm / 72));
+      routes.forEach(path => path.update(frame.flowTime));
       urinary.forEach(path => path.update(time));
-      if (mode === 'heart') {
-        const elapsed = p * 60 / bpm;
-        const [, qrs, open, close, av] = row.events;
-        if (elapsed < qrs || elapsed >= av) return 'Füllung';
-        if (elapsed < open) return 'Anspannung';
-        return elapsed < close ? 'Auswurf' : 'Entspannung';
-      }
+      if (mode === 'heart') return cardiac.label;
       if (mode === 'breathing') return breath < inspiration ? 'Einatmung' : 'Ausatmung';
       if (mode === 'digestion') return digestiveLabel || (meal < 0 ? 'Schlucken startet die Passage' : 'Durchlauf abgeschlossen');
       if (mode === 'kidney') return 'Harnblase · ' + Math.round(500 * fill) + ' / 500 ml · Zeitraffer ×60';
@@ -220,6 +202,19 @@ export function mountPhysiology({scene, open, restore}) {
   const find = id => document.getElementById(id);
   const selector = find('physio-ablauf'), status = find('physio-status'), phaseText = find('physio-phase');
   const pause = find('physio-pause'), swallow = find('physio-bissen'), pulse = find('puls'), breath = find('atem');
+  const panel = find('vital-werte');
+  const outputs = ['puls', 'atem', 'tiefe', 'hzv', 'darm'].map(key => find('vital-' + key));
+  const decimal = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 2 });
+  function values(frame) {
+    const texts = [
+      decimal.format(frame.heartRate) + ' / min',
+      decimal.format(frame.respiratoryRate) + ' / min',
+      Math.round(frame.depth * 100) + ' %',
+      decimal.format(frame.output) + ' l/min',
+      decimal.format(frame.gut * 100) + ' %',
+    ];
+    outputs.forEach((element, i) => { if (element.textContent !== texts[i]) element.textContent = texts[i]; });
+  }
   const labels = () => {
     pulse.parentNode.querySelector('output').value = pulse.value + ' / min';
     breath.parentNode.querySelector('output').value = breath.value + ' / min';
@@ -228,8 +223,22 @@ export function mountPhysiology({scene, open, restore}) {
   breath.addEventListener('input', labels);
   labels();
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  let pending, active, animation, generation = 0;
-  let previous, time = 0, paused = false, meal = null;
+  let pending, active, animation, clock, vital, generation = 0;
+  let frame;
+  function preset(rest) {
+    if (!vital) return;
+    pulse.value = rest ? vital.defaults.heartRate : vital.digestion.coupling.loadHeartRate;
+    breath.value = rest ? vital.defaults.respiratoryRate : vital.breathing.loadRate;
+    labels();
+  }
+  find('vital-ruhe').addEventListener('click', () => preset(true));
+  find('vital-last').addEventListener('click', () => preset(false));
+  async function load(name) {
+    const response = await fetch(new URL(name, import.meta.url));
+    if (!response.ok) throw new Error('Zyklusdaten nicht erreichbar');
+    return response.json();
+  }
+  let previous, paused = false, meal = null;
 
   function stop(restoreLayer) {
     generation++;
@@ -239,7 +248,7 @@ export function mountPhysiology({scene, open, restore}) {
     selector.value = '';
     status.textContent = phaseText.textContent = '';
     delete status.dataset.targets;
-    find('physio-puls').hidden = find('physio-atem').hidden = pause.hidden = swallow.hidden = true;
+    panel.hidden = find('physio-puls').hidden = find('physio-atem').hidden = pause.hidden = swallow.hidden = true;
     restore(restoreLayer);
   }
 
@@ -251,9 +260,11 @@ export function mountPhysiology({scene, open, restore}) {
     const mine = generation;
     status.textContent = 'Ablauf wird geladen …';
     try {
-      pending ||= fetch(new URL('./physiologie-daten.json', import.meta.url)).then(response => {
-        if (!response.ok) throw new Error('Zyklusdaten nicht erreichbar');
-        return response.json();
+      pending ||= Promise.all([
+        load('./physiologie-daten.json'), load('./vitalkopplung.json'), load('./vitalherzphasen.json'),
+      ]).then(([data, vital, cardiac]) => {
+        if (cardiac.rates.length !== 191) throw new Error('Unvollständige Herzphasen');
+        return { ...data, vital, cardiacRates: cardiac.rates };
       }).catch(error => { pending = null; throw error; });
       const data = await pending;
       if (mine !== generation) return;
@@ -266,14 +277,15 @@ export function mountPhysiology({scene, open, restore}) {
       animation = compose(mode, composition.layer, composition.figure, scene, data);
       active = mode;
       previous = undefined;
-      time = 0;
+      vital = data.vital;
+      clock = vitalClock(vital);
+      frame = clock.advance(0, Number(pulse.value), Number(breath.value));
       meal = mode === 'combined' ? 0 : null;
       paused = reducedMotion.matches;
       pause.textContent = paused ? 'Fortsetzen' : 'Pausieren';
       pause.hidden = false;
       swallow.hidden = !['digestion', 'combined'].includes(mode);
-      find('physio-puls').hidden = !['heart', 'circulation', 'pulmonary', 'combined'].includes(mode);
-      find('physio-atem').hidden = !['breathing', 'combined'].includes(mode);
+      panel.hidden = find('physio-puls').hidden = find('physio-atem').hidden = false;
       status.textContent = animation.targets ? caption[mode] : 'In dieser Figur ohne passendes Netz.';
       status.dataset.targets = animation.targets;
     } catch (error) {
@@ -287,14 +299,16 @@ export function mountPhysiology({scene, open, restore}) {
     previous = undefined;
     pause.textContent = paused ? 'Fortsetzen' : 'Pausieren';
   });
-  swallow.addEventListener('click', () => { meal = time; });
+  swallow.addEventListener('click', () => { meal = frame.seconds; });
   return {
     stop,
     tick(now) {
       if (!active) return;
-      if (!paused && !document.hidden && previous !== undefined) time += Math.min(.12, (now - previous) / 1000);
+      const dt = !paused && !document.hidden && previous !== undefined ? (now - previous) / 1000 : 0;
       previous = now;
-      const message = animation.update(time, Number(pulse.value), Number(breath.value), meal);
+      frame = clock.advance(dt, Number(pulse.value), Number(breath.value));
+      values(frame);
+      const message = animation.update(frame, meal);
       if (phaseText.textContent !== message) phaseText.textContent = message;
     },
   };

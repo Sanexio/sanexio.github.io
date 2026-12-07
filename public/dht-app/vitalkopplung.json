@@ -1,0 +1,58 @@
+{
+  "defaults": {
+    "heartRate": 60,
+    "respiratoryRate": 12
+  },
+  "limits": {
+    "heartRate": [
+      30,
+      220
+    ],
+    "respiratoryRate": [
+      4,
+      60
+    ]
+  },
+  "smoothingSeconds": 2,
+  "breathing": {
+    "inspirationFraction": 0.3333333333333333,
+    "expirationFraction": 0.6666666666666666,
+    "depthAtRest": 0.65,
+    "depthAtLoad": 0.8,
+    "restRate": 12,
+    "loadRate": 30
+  },
+  "flowDisplay": {
+    "cyclesPerBeat": 0.6,
+    "arterialMetresPerBeat": 0.18,
+    "venousMetresPerBeat": 0.1,
+    "spacingMetres": 0.1,
+    "pulseWave": {
+      "arterialMetresPerBeat": 0.32,
+      "venousMetresPerBeat": 0.16,
+      "arterialHighlight": 0.82,
+      "venousHighlight": 0.28,
+      "arterialExponent": 10,
+      "venousExponent": 6
+    }
+  },
+  "cardiac": {
+    "strokeVolumeMl": 72,
+    "referenceHeartRate": 72
+  },
+  "digestion": {
+    "stomachPerMinute": 3,
+    "duodenumPerMinute": 12,
+    "jejunumPerMinute": 10,
+    "ileumPerMinute": 8,
+    "colonPerMinute": 2,
+    "coupling": {
+      "min": 0.65,
+      "max": 1,
+      "atRest": 1,
+      "atLoad": 0.65,
+      "restHeartRate": 60,
+      "loadHeartRate": 150
+    }
+  }
+}
