@@ -81,6 +81,7 @@ function historyTable(parent, points) {
   if (row.referenz) {
     const source = node('small', 'Referenzquelle: ' + row.referenz.herkunft, parent);
     source.className = 'befunde-quelle';
+    if (row.referenz.population) node('p', 'Bezugsgruppe: ' + row.referenz.population, parent);
   }
 }
 
@@ -92,7 +93,6 @@ export function mountFindings(showOrgan, complaints = () => []) {
   const groups = get('gruppen');
   let exams = [];
   let focusRequest = 0;
-  let activeOrgan = '';
   const expanded = new Set();
 
   function pointsFor(id) {
@@ -104,7 +104,6 @@ export function mountFindings(showOrgan, complaints = () => []) {
 
   async function focus(id, filter = false) {
     const token = ++focusRequest;
-    activeOrgan = id;
     if (filter) {
       selectOrgan.value = id;
       render();
@@ -129,7 +128,8 @@ export function mountFindings(showOrgan, complaints = () => []) {
     status.classList.toggle('abweichend', deviation(row) !== 0);
 
     if (row.referenz) {
-      const text = 'Referenz ' + range(row.referenz) + ' ' + row.einheit;
+      const text = 'Referenz ' + range(row.referenz) + ' ' + row.einheit +
+        (row.referenz.population ? ' · ' + row.referenz.population : '');
       const max = Math.max(row.referenz.oben * 1.2, row.wert * 1.1, 1);
       const meter = node('meter', undefined, article);
       meter.min = Math.min(0, row.wert, row.referenz.unten);
@@ -164,9 +164,8 @@ export function mountFindings(showOrgan, complaints = () => []) {
     results.replaceChildren();
     const query = get('suche').value.trim().toLocaleLowerCase('de');
     if (!query) return;
-    for (const [id, label] of organs) {
-      if (label.toLocaleLowerCase('de').includes(query)) button(label, results, () => focus(id, true));
-    }
+    const matches = [...organs].filter(([, label]) => label.toLocaleLowerCase('de').includes(query)).slice(0, 8);
+    for (const [id, label] of matches) button(label, results, () => focus(id, true));
     if (!results.childElementCount) node('p', 'Keine zugeordnete Struktur gefunden.', results);
   }
 
@@ -210,7 +209,7 @@ export function mountFindings(showOrgan, complaints = () => []) {
     }
 
     groups.replaceChildren();
-    if (!rows.length) node('p', 'Dieser Struktur sind Beispieltexte zugeordnet.', groups);
+    if (!rows.length) node('p', 'Für diese Struktur liegen keine Messwerte vor.', groups);
     const categories = [...new Set(rows.map(row => row.gruppe))].sort((a, b) => a.localeCompare(b, 'de'));
     for (const category of categories) {
       const categoryRows = rows.filter(row => row.gruppe === category);
@@ -252,9 +251,18 @@ export function mountFindings(showOrgan, complaints = () => []) {
   get('gespraech').addEventListener('toggle', () => { if (exams.length) renderConversation(); });
 
   async function load() {
-    const response = await fetch(new URL('./befunde-beispiel-v2.json', import.meta.url));
-    if (!response.ok) throw new Error('Befundquelle fehlt');
-    const data = await response.json();
+    const [examsResponse, atlasResponse] = await Promise.all([
+      fetch(new URL('./befunde-beispiel-v2.json', import.meta.url)),
+      fetch(new URL('./organ-bezeichnungen.json', import.meta.url)),
+    ]);
+    if (!examsResponse.ok || !atlasResponse.ok) throw new Error('Befundquelle fehlt');
+    const [data, atlas] = await Promise.all([examsResponse.json(), atlasResponse.json()]);
+    const labels = new Set(organs.values());
+    for (const { id, bezeichnung } of atlas) {
+      if (organs.has(id) || labels.has(bezeichnung)) continue;
+      organs.set(id, bezeichnung);
+      labels.add(bezeichnung);
+    }
     if (data.version !== 2 || !data.kennzeichnung.includes('vollständig synthetisch') ||
         !data.untersuchungen.every(exam => exam.herkunft === 'Synthetische Beispieluntersuchung')) {
       throw new Error('Ungültige Befundquelle');
@@ -291,8 +299,7 @@ export function mountFindings(showOrgan, complaints = () => []) {
       if (!exams.length) return;
       const match = [...organs].find(([, name]) => name === label);
       if (!match) return;
-      activeOrgan = match[0];
-      selectOrgan.value = activeOrgan;
+      selectOrgan.value = match[0];
       structure.textContent = label + ' · in der Figur markiert';
       render();
     },
