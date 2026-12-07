@@ -1,0 +1,80 @@
+const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+const valid = (value, range, fallback) => Number.isFinite(value) ? clamp(value, ...range) : fallback;
+const blend = (x) => {
+  const t = clamp(x, 0, 1);
+  return t * t * (3 - 2 * t);
+};
+
+export function phase(seconds, perMinute, offset = 0) {
+  if (!Number.isFinite(seconds) || !Number.isFinite(perMinute) || perMinute <= 0 || !Number.isFinite(offset)) return 0;
+  const cycles = seconds * perMinute / 60 + offset;
+  return Number.isFinite(cycles) ? cycles - Math.floor(cycles) : 0;
+}
+
+export function vitalClock(settings) {
+  const { defaults, limits, breathing, cardiac, digestion, smoothingSeconds } = settings;
+  let heartRate, respiratoryRate, depth, gut, seconds, heartCycles, breaths, gutSeconds;
+  function reset() {
+    ({ heartRate, respiratoryRate } = defaults);
+    depth = breathing.depthAtRest;
+    gut = digestion.coupling.atRest;
+    seconds = heartCycles = breaths = gutSeconds = 0;
+  }
+  reset();
+
+  function advance(dt, targetPulse, targetBreath) {
+    const elapsed = Number.isFinite(dt) ? clamp(dt, 0, .1) : 0;
+    const alpha = -Math.expm1(-elapsed / smoothingSeconds);
+    const pulse = valid(targetPulse, limits.heartRate, heartRate);
+    const breath = valid(targetBreath, limits.respiratoryRate, respiratoryRate);
+    heartRate += alpha * (pulse - heartRate);
+    respiratoryRate += alpha * (breath - respiratoryRate);
+    const activity = digestion.coupling;
+    depth = breathing.depthAtRest + blend((respiratoryRate - breathing.restRate) / (breathing.loadRate - breathing.restRate)) *
+      (breathing.depthAtLoad - breathing.depthAtRest);
+    gut = clamp(activity.atRest + blend((heartRate - activity.restHeartRate) / (activity.loadHeartRate - activity.restHeartRate)) *
+      (activity.atLoad - activity.atRest), activity.min, activity.max);
+    seconds += elapsed;
+    heartCycles += elapsed * heartRate / 60;
+    breaths += elapsed * respiratoryRate / 60;
+    gutSeconds += elapsed * gut;
+    return {
+      seconds, heartRate, respiratoryRate, depth, gut, gutSeconds,
+      heartPhase: phase(0, 60, heartCycles),
+      breathPhase: phase(0, 60, breaths),
+      flowTime: heartCycles * 60 / cardiac.referenceHeartRate,
+      output: heartRate * cardiac.strokeVolumeMl / 1000,
+    };
+  }
+  return { advance, reset };
+}
+
+export function cardiacFrame(rows, bpm, p) {
+  const index = clamp((bpm - rows[0].bpm) / (rows[1].bpm - rows[0].bpm), 0, rows.length - 1);
+  const a = rows[Math.floor(index)];
+  const b = rows[Math.ceil(index)];
+  const t = index - Math.floor(index);
+  function at(row) {
+    let lo = 0, hi = row.samples.length - 1;
+    while (hi - lo > 1) {
+      const i = (hi + lo) >> 1;
+      if (row.samples[i][0] <= p) lo = i;
+      else hi = i;
+    }
+    const a = row.samples[lo], b = row.samples[hi];
+    const weight = (p - a[0]) / (b[0] - a[0]);
+    return a.slice(1).map((value, i) => value + (b[i + 1] - value) * weight);
+  }
+  const lo = at(a), hi = at(b);
+  const values = lo.map((value, i) => value + (hi[i] - value) * t);
+  const events = a.events.map((value, i) => value + (b.events[i] - value) * t);
+  const elapsed = p * 60 / bpm;
+  const [, qrs, open, close, av] = events;
+  return {
+    force: values[1],
+    volumes: values.slice(2),
+    atrialOpen: elapsed < qrs || elapsed >= av,
+    semilunarOpen: elapsed >= open && elapsed < close,
+    label: elapsed < qrs || elapsed >= av ? 'Füllung' : elapsed < open ? 'Anspannung' : elapsed < close ? 'Auswurf' : 'Entspannung',
+  };
+}
