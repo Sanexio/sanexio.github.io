@@ -12,6 +12,39 @@ export function phase(seconds, perMinute, offset = 0) {
   return Number.isFinite(cycles) ? cycles - Math.floor(cycles) : 0;
 }
 
+function integrateGut(elapsed, startPulse, endPulse, targetPulse, tau, activity) {
+  const { restHeartRate, loadHeartRate, atRest, atLoad } = activity;
+  const range = loadHeartRate - restHeartRate;
+  const target = (targetPulse - restHeartRate) / range;
+  const difference = (startPulse - targetPulse) / range;
+  const breaks = [0, elapsed];
+  for (const threshold of [restHeartRate, loadHeartRate]) {
+    if (threshold > Math.min(startPulse, endPulse) && threshold < Math.max(startPulse, endPulse)) {
+      breaks.push(-tau * Math.log1p((threshold - startPulse) / (startPulse - targetPulse)));
+    }
+  }
+  breaks.sort((a, b) => a - b);
+
+  let integratedActivity = 0;
+  for (let i = 1; i < breaks.length; i++) {
+    const start = breaks[i - 1];
+    const duration = breaks[i] - start;
+    const delta = difference * Math.exp(-start / tau);
+    const midpoint = target + delta * Math.exp(-duration / (2 * tau));
+    if (midpoint >= 1) {
+      integratedActivity += duration;
+    } else if (midpoint > 0) {
+      // Expand smoothstep(target + delta * exp(-t / tau)) and integrate each exponential.
+      const integral = order => -tau / order * Math.expm1(-order * duration / tau);
+      integratedActivity += target * target * (3 - 2 * target) * duration;
+      integratedActivity += 6 * target * (1 - target) * delta * integral(1);
+      integratedActivity += 3 * (1 - 2 * target) * delta ** 2 * integral(2);
+      integratedActivity -= 2 * delta ** 3 * integral(3);
+    }
+  }
+  return atRest * elapsed + (atLoad - atRest) * integratedActivity;
+}
+
 export function vitalClock(settings) {
   const { defaults, limits, breathing, cardiac, digestion, smoothingSeconds } = settings;
   let heartRate, respiratoryRate, depth, gut, seconds, heartCycles, breaths, gutSeconds;
@@ -32,6 +65,7 @@ export function vitalClock(settings) {
     const integratedSmoothing = smoothingSeconds * alpha;
     heartCycles += (pulse * elapsed + (heartRate - pulse) * integratedSmoothing) / 60;
     breaths += (breath * elapsed + (respiratoryRate - breath) * integratedSmoothing) / 60;
+    const previousHeartRate = heartRate;
     heartRate += alpha * (pulse - heartRate);
     respiratoryRate += alpha * (breath - respiratoryRate);
     const activity = digestion.coupling;
@@ -40,7 +74,7 @@ export function vitalClock(settings) {
     gut = clamp(activity.atRest + blend((heartRate - activity.restHeartRate) / (activity.loadHeartRate - activity.restHeartRate)) *
       (activity.atLoad - activity.atRest), activity.min, activity.max);
     seconds += elapsed;
-    gutSeconds += elapsed * gut;
+    gutSeconds += integrateGut(elapsed, previousHeartRate, heartRate, pulse, smoothingSeconds, activity);
     return {
       seconds, heartRate, respiratoryRate, depth, gut, gutSeconds,
       heartPhase: phase(0, 60, heartCycles),
