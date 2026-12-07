@@ -72,3 +72,8 @@ a{color:#0b6b6b}
 .befunde-quelle { overflow-wrap: anywhere; }
 #befunde table { table-layout: fixed; }
 #befunde td { overflow-wrap: anywhere; }
+
+#view.markieren canvas { cursor: crosshair; }
+#beschwerde-status { margin: 0; color: #4d6266; }
+#beschwerde-status:empty { display: none; }
+#beschwerde-punkte li { margin-block: .4rem; display: flex; flex-wrap: wrap; gap: .4rem; }

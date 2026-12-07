@@ -237,6 +237,10 @@ export function mountFindings(showOrgan, complaints = () => []) {
     }
     const markers = complaints();
     node('p', 'Beschwerdepunkte in dieser Ansicht: ' + markers.length, target);
+    if (markers.length) {
+      const points = node('ul', undefined, target);
+      for (const marker of markers) node('li', marker, points);
+    }
     const list = node('ul', undefined, target);
     for (const [day, title] of examples) node('li', date.format(new Date(day)) + ' · ' + title + ' · synthetisches Beispiel', list);
     for (const exam of exams.slice(-3).reverse()) node('li', date.format(new Date(exam.zeitpunkt)) + ' · ' + exam.herkunft, list);
