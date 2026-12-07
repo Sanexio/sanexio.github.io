@@ -1,6 +1,7 @@
 // DHT-Browserfassung: laedt dieselben Netze wie die Apple-App (Stand app/mvp3).
 import * as THREE from 'three';
 import { mountStudy } from './studie.js';
+import { mountPhysiology } from './physiologie.js';
 import {GLTFLoader} from '../dht-test/avatar/vendor/loaders/GLTFLoader.js';
 import {OrbitControls} from '../dht-test/avatar/vendor/controls/OrbitControls.js';
 import {MeshoptDecoder} from '../dht-test/avatar/vendor/meshopt/meshopt_decoder.js';
@@ -205,6 +206,7 @@ function highlightOrgans(group, label) {
 }
 
 const study = mountStudy(async (id, label) => {
+  physiology.stop(false);
   clearFocus();
   nameBox.hidden = true;
   if (id === 'all') return false;
@@ -248,6 +250,39 @@ function home() {
   camera.position.set(0, .88, Math.max(.98 / half, .48 / (half * camera.aspect)));
   controls.update();
 }
+let anatomyView;
+const physiology = mountPhysiology({
+  scene,
+  async open(mode, views) {
+    const figure = state.figur;
+    const vascular = mode === 'circulation' || mode === 'pulmonary';
+    if (figure === 'w' && (vascular || mode === 'lymph')) return null;
+    anatomyView ||= { layer: state.ebene, position: camera.position.clone(), target: controls.target.clone() };
+    state.ebene = vascular ? 'gefaesse' : mode === 'lymph' ? 'lymph' : 'organ';
+    const layer = await show();
+    if (!layer) return null;
+    const spec = views[mode === 'pulmonary' ? 'breathing' : mode];
+    if (spec) {
+      controls.target.fromArray(spec.target);
+      const distance = spec.distance / Math.min(1, camera.aspect);
+      camera.position.copy(controls.target).add(new THREE.Vector3(Math.sin(spec.angle) * distance, 0, Math.cos(spec.angle) * distance));
+      controls.update();
+    } else {
+      home();
+    }
+    return {layer, figure};
+  },
+  restore(restoreLayer) {
+    if (!anatomyView) return;
+    state.ebene = anatomyView.layer;
+    camera.position.copy(anatomyView.position);
+    controls.target.copy(anatomyView.target);
+    controls.update();
+    anatomyView = null;
+    if (restoreLayer) show();
+  },
+});
+
 function resize() {
   const w = view.clientWidth, h = view.clientHeight;
   renderer.setSize(w, h, false);
@@ -257,8 +292,13 @@ function resize() {
 document.addEventListener('click', e => {
   const b = e.target.closest('button');
   if (!b) return;
-  if (b.dataset.figur) { state.figur = b.dataset.figur; if (state.figur === 'w' && state.ebene === 'gefaesse') state.ebene = 'haut'; show(); }
-  else if (b.dataset.ebene) { state.ebene = b.dataset.ebene; show(); }
+  if (b.dataset.figur) {
+    physiology.stop(false);
+    state.figur = b.dataset.figur;
+    if (state.figur === 'w' && state.ebene === 'gefaesse') state.ebene = 'haut';
+    show();
+  }
+  else if (b.dataset.ebene) { physiology.stop(false); state.ebene = b.dataset.ebene; show(); }
   else if (b.dataset.dreh) {
     const off = camera.position.clone().sub(controls.target).applyAxisAngle(new THREE.Vector3(0, 1, 0), b.dataset.dreh * Math.PI / 4);
     camera.position.copy(controls.target).add(off); controls.update();
@@ -270,7 +310,7 @@ slider.addEventListener('input', applyHull);
 let down = null;
 renderer.domElement.addEventListener('pointerdown', e => down = [e.clientX, e.clientY]);
 renderer.domElement.addEventListener('pointerup', e => {
-  if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return;
+  if ($('#physio-ablauf').value || !down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return;
   const r = renderer.domElement.getBoundingClientRect(), ray = new THREE.Raycaster();
   ray.setFromCamera(new THREE.Vector2((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2), camera);
   const shown = o => { for (; o; o = o.parent) if (!o.visible) return false; return true; };
@@ -290,5 +330,5 @@ renderer.domElement.addEventListener('pointerup', e => {
 
 new ResizeObserver(resize).observe(view);
 resize(); home();
-renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+renderer.setAnimationLoop(now => { physiology.tick(now); controls.update(); renderer.render(scene, camera); });
 show();

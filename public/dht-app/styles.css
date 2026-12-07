@@ -43,3 +43,15 @@ a{color:#0b6b6b}
 .studienbereich th, .studienbereich td { text-align: left; padding: .3rem .6rem; border-bottom: 1px solid #c9ded8; }
 .studienbereich dt { font-weight: 650; }
 .studienbereich dd { margin: 0 0 .65rem; }
+
+#physiologie {
+  margin: 0;
+  padding: .6rem;
+  border: 1px solid #c9ded8;
+  border-radius: 10px;
+}
+#physiologie select { max-width: 100%; font: inherit; margin: .45rem 0; }
+#physiologie label:not([hidden]) { display: grid; }
+#physiologie input { width: 100%; max-width: 13rem; }
+#physiologie p { margin: .35rem 0; }
+#physiologie p:empty { display: none; }
