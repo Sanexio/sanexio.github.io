@@ -8,6 +8,7 @@ const blend = (x) => {
 export function phase(seconds, perMinute, offset = 0) {
   if (!Number.isFinite(seconds) || !Number.isFinite(perMinute) || perMinute <= 0 || !Number.isFinite(offset)) return 0;
   const cycles = seconds * perMinute / 60 + offset;
+  if (Math.abs(cycles - Math.round(cycles)) < 1e-12) return 0;
   return Number.isFinite(cycles) ? cycles - Math.floor(cycles) : 0;
 }
 
@@ -23,10 +24,14 @@ export function vitalClock(settings) {
   reset();
 
   function advance(dt, targetPulse, targetBreath) {
-    const elapsed = Number.isFinite(dt) ? clamp(dt, 0, .1) : 0;
+    const elapsed = Number.isFinite(dt) ? Math.max(dt, 0) : 0;
     const alpha = -Math.expm1(-elapsed / smoothingSeconds);
     const pulse = valid(targetPulse, limits.heartRate, heartRate);
     const breath = valid(targetBreath, limits.respiratoryRate, respiratoryRate);
+    // Integrate the smoothed rates over the frame, using the same exponential as the rate update.
+    const integratedSmoothing = smoothingSeconds * alpha;
+    heartCycles += (pulse * elapsed + (heartRate - pulse) * integratedSmoothing) / 60;
+    breaths += (breath * elapsed + (respiratoryRate - breath) * integratedSmoothing) / 60;
     heartRate += alpha * (pulse - heartRate);
     respiratoryRate += alpha * (breath - respiratoryRate);
     const activity = digestion.coupling;
@@ -35,8 +40,6 @@ export function vitalClock(settings) {
     gut = clamp(activity.atRest + blend((heartRate - activity.restHeartRate) / (activity.loadHeartRate - activity.restHeartRate)) *
       (activity.atLoad - activity.atRest), activity.min, activity.max);
     seconds += elapsed;
-    heartCycles += elapsed * heartRate / 60;
-    breaths += elapsed * respiratoryRate / 60;
     gutSeconds += elapsed * gut;
     return {
       seconds, heartRate, respiratoryRate, depth, gut, gutSeconds,

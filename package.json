@@ -10,8 +10,9 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "test": "node tests/anatomy-loading.mjs && node tests/anatomy-camera.mjs && node tests/anatomy-assets.mjs",
+    "test": "node tests/anatomy-loading.mjs && node tests/anatomy-camera.mjs && node tests/anatomy-assets.mjs && node tests/dht-vital-clock.mjs",
     "test:browser": "node tests/anatomy-browser.mjs",
+    "test:dht-browser": "node tests/dht-metabolism-browser.mjs",
     "check": "astro check"
   },
   "dependencies": {

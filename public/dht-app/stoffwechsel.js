@@ -59,7 +59,7 @@ function showScenario() {
   showSample();
 }
 
-section.addEventListener('toggle', async () => {
+async function loadScenarios() {
   if (!section.open || datasets || loading) return;
   loading = true;
   try {
@@ -82,6 +82,8 @@ section.addEventListener('toggle', async () => {
   } finally {
     loading = false;
   }
-});
+}
+section.addEventListener('toggle', loadScenarios);
+loadScenarios();
 scenario.addEventListener('change', showScenario);
 slider.addEventListener('input', showSample);
