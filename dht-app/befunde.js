@@ -1,0 +1,296 @@
+const number = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 2 });
+const date = new Intl.DateTimeFormat('de-DE', { timeZone: 'UTC', dateStyle: 'medium' });
+const value = (row) => [number.format(row.wert), row.einheit].filter(Boolean).join(' ');
+const range = (reference) => reference ? [reference.unten, reference.oben].map(v => number.format(v)).join('–') : 'Ohne Referenz';
+const deviation = ({ wert, referenz }) => referenz ? (wert < referenz.unten ? -1 : Number(wert > referenz.oben)) : 0;
+const statusOf = (row) => !row.referenz ? 'Ohne Referenz' : ['Unter der Referenz', 'Im Referenzbereich', 'Über der Referenz'][deviation(row) + 1];
+
+const organs = new Map([
+  ['org1:organ:kidney-right', 'Niere rechts'],
+  ['TA2:3023:M', 'Leber'],
+  ['TA2:3114:M', 'Bauchspeicheldrüse'],
+  ['TA2:3863:M', 'Schilddrüse'],
+  ['org1:organ:lung-left', 'Lunge links'],
+  ['org1:organ:heart', 'Herz'],
+]);
+
+const examples = [
+  ['2026-11-25', 'Ultraschall', 'Bildgebung', 'TA2:3023:M'],
+  ['2026-11-24', 'Lungenfunktion', 'Funktionsuntersuchung', 'org1:organ:lung-left'],
+  ['2026-11-23', 'EKG', 'Elektrokardiografie', 'org1:organ:heart'],
+];
+
+function node(tag, content, parent) {
+  const element = document.createElement(tag);
+  if (content !== undefined) element.textContent = content;
+  parent?.append(element);
+  return element;
+}
+
+function button(text, parent, activate) {
+  const element = node('button', text, parent);
+  element.type = 'button';
+  element.addEventListener('click', activate);
+  return element;
+}
+
+function svg(tag, attributes, parent) {
+  const element = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [key, val] of Object.entries(attributes)) element.setAttribute(key, val);
+  parent.append(element);
+  return element;
+}
+
+function graph(parent, sets, label) {
+  const dates = sets[0].map(point => Date.parse(point.day));
+  const span = dates.at(-1) - dates[0] || 1;
+  const maximum = Math.max(1, ...sets.flatMap(points => points.map(({ row }) => Math.max(row.wert, row.referenz?.oben ?? 0)))) * 1.15;
+  const x = (time) => 12 + (time - dates[0]) / span * 276;
+  const y = (v) => 102 - v / maximum * 94;
+  const chart = svg('svg', { viewBox: '0 0 300 114', role: 'img', 'aria-label': label }, parent);
+  if (sets.length === 1) {
+    sets[0].forEach(({ row }, i) => {
+      if (!row.referenz) return;
+      const start = i === 0 ? x(dates[i]) : (x(dates[i - 1]) + x(dates[i])) / 2;
+      const end = i === dates.length - 1 ? x(dates[i]) : (x(dates[i]) + x(dates[i + 1])) / 2;
+      svg('rect', { x: start, y: y(row.referenz.oben), width: Math.max(3, end - start), height: y(row.referenz.unten) - y(row.referenz.oben), fill: '#deede1' }, chart);
+    });
+  }
+  sets.forEach((points, index) => {
+    const color = index === 0 ? '#0b6b6b' : '#6046a6';
+    const positions = points.map(({ day, row }) => [x(Date.parse(day)), y(row.wert)]);
+    svg('polyline', { points: positions.map(point => point.join(',')).join(' '), stroke: color, 'stroke-width': 3, fill: 'none' }, chart);
+    for (const [cx, cy] of positions) svg('circle', { cx, cy, r: 3, fill: color }, chart);
+  });
+}
+
+function historyTable(parent, points) {
+  const table = node('table', undefined, parent);
+  const header = table.createTHead().insertRow();
+  for (const label of ['Datum', 'Messwert', 'Referenz']) {
+    const cell = node('th', label, header);
+    cell.scope = 'col';
+  }
+  const body = table.createTBody();
+  for (const { day, row } of points) {
+    const tr = body.insertRow();
+    for (const text of [date.format(new Date(day)), value(row), range(row.referenz)]) node('td', text, tr);
+  }
+  const row = points.at(-1).row;
+  if (row.hinweis) node('p', row.hinweis, parent);
+  if (row.referenz) {
+    const source = node('small', 'Referenzquelle: ' + row.referenz.herkunft, parent);
+    source.className = 'befunde-quelle';
+  }
+}
+
+export function mountFindings(showOrgan, complaints = () => []) {
+  const get = id => document.getElementById('befunde-' + id);
+  const selectDate = get('termin');
+  const selectOrgan = get('organ');
+  const structure = get('struktur');
+  const groups = get('gruppen');
+  let exams = [];
+  let focusRequest = 0;
+  let activeOrgan = '';
+  const expanded = new Set();
+
+  function pointsFor(id) {
+    return exams.filter(exam => exam.zeitpunkt <= selectDate.value).flatMap(exam => {
+      const row = exam.ergebnisse.find(result => result.id === id);
+      return row ? [{ day: exam.zeitpunkt, row }] : [];
+    });
+  }
+
+  async function focus(id, filter = false) {
+    const token = ++focusRequest;
+    activeOrgan = id;
+    if (filter) {
+      selectOrgan.value = id;
+      render();
+    }
+    structure.textContent = organs.get(id) || '';
+    if (!id) {
+      await showOrgan('all', '');
+      return;
+    }
+    const shown = await showOrgan(id, organs.get(id));
+    if (token === focusRequest) structure.textContent += shown ? ' · in der Figur markiert' : ' · in dieser Figur ohne eindeutiges Netz';
+  }
+
+  function resultCard(row, parent, current) {
+    const article = node('article', undefined, parent);
+    article.id = 'befund-' + row.id;
+    const label = row.strukturen[0]?.id;
+    const heading = node('h4', row.bezeichnung, article);
+    heading.tabIndex = -1;
+    node('strong', value(row), article);
+    const status = node('p', statusOf(row), article);
+    status.classList.toggle('abweichend', deviation(row) !== 0);
+
+    if (row.referenz) {
+      const text = 'Referenz ' + range(row.referenz) + ' ' + row.einheit;
+      const max = Math.max(row.referenz.oben * 1.2, row.wert * 1.1, 1);
+      const meter = node('meter', undefined, article);
+      meter.min = Math.min(0, row.wert, row.referenz.unten);
+      meter.max = max;
+      meter.low = row.referenz.unten;
+      meter.high = row.referenz.oben;
+      meter.optimum = (meter.low + meter.high) / 2;
+      meter.value = row.wert;
+      meter.setAttribute('aria-label', text);
+      node('small', text, article);
+    }
+
+    const points = pointsFor(row.id);
+    const previous = points.at(-2);
+    const comparison = previous && row.vergleichbar && previous.row.vergleichbar && previous.row.einheit === row.einheit
+      ? 'Seit ' + date.format(new Date(previous.day)) + '  ' + (row.wert > previous.row.wert ? '+' : '') + number.format(row.wert - previous.row.wert) + ' ' + row.einheit
+      : 'Kein vergleichbarer Vorwert';
+    node('p', comparison, article);
+    if (label && organs.has(label)) button('Auf der Figur zeigen', article, () => focus(label));
+    const details = node('details', undefined, article);
+    node('summary', 'Verlauf und Details', details);
+    details.addEventListener('toggle', () => {
+      if (!details.open || details.children.length > 1) return;
+      graph(details, [points], row.bezeichnung + ' · synthetischer Verlauf');
+      historyTable(details, points);
+      node('small', current.herkunft, details);
+    });
+  }
+
+  function search() {
+    const results = get('suchergebnisse');
+    results.replaceChildren();
+    const query = get('suche').value.trim().toLocaleLowerCase('de');
+    if (!query) return;
+    for (const [id, label] of organs) {
+      if (label.toLocaleLowerCase('de').includes(query)) button(label, results, () => focus(id, true));
+    }
+    if (!results.childElementCount) node('p', 'Keine zugeordnete Struktur gefunden.', results);
+  }
+
+  function render() {
+    if (!exams.length) return;
+    const current = exams.find(exam => exam.zeitpunkt === selectDate.value);
+    const filter = selectOrgan.value;
+    const rows = current.ergebnisse.filter(row => !filter || row.strukturen.some(b => b.id === filter));
+    const abnormal = rows.filter(row => deviation(row) !== 0);
+    const alerts = get('abweichungen');
+    alerts.replaceChildren();
+    node('h3', 'Abweichungen', alerts);
+    node('p', abnormal.length ? abnormal.length + ' Werte außerhalb der zugehörigen Referenz.' : 'Keine Abweichung in dieser Auswahl.', alerts);
+    const explanation = node('details', undefined, alerts);
+    node('summary', 'Referenzbalken verstehen', explanation);
+    node('p', 'Der Balken zeigt die Position des Werts im angegebenen Laborreferenzbereich. Die Referenz kann sich je Untersuchung unterscheiden.', explanation);
+    const shortcuts = node('div', undefined, alerts);
+    shortcuts.className = 'gruppe';
+    for (const row of abnormal.slice(0, 3)) {
+      button(row.bezeichnung + ' · ' + value(row), shortcuts, () => {
+        const card = document.getElementById('befund-' + row.id);
+        card.closest('details').open = true;
+        card.querySelector('h4').focus();
+        if (row.strukturen[0]) focus(row.strukturen[0].id);
+      });
+    }
+    if (abnormal.length > 3) button('Alle Abweichungen zeigen', shortcuts, () => {
+      for (const row of abnormal) document.getElementById('befund-' + row.id).closest('details').open = true;
+    });
+
+    const pressure = get('druck');
+    pressure.replaceChildren();
+    if (!filter) {
+      const sys = pointsFor('sys'), dia = pointsFor('dia');
+      node('h3', 'Blutdruck', pressure);
+      node('p', number.format(sys.at(-1).row.wert) + ' / ' + value(dia.at(-1).row), pressure);
+      const details = node('details', undefined, pressure);
+      node('summary', 'Systolischer und diastolischer Verlauf', details);
+      graph(details, [sys, dia], 'Synthetischer Blutdruck · systolisch und diastolisch');
+      node('p', 'Obere Kurve: systolisch. Untere Kurve: diastolisch.', details);
+    }
+
+    groups.replaceChildren();
+    if (!rows.length) node('p', 'Dieser Struktur sind Beispieltexte zugeordnet.', groups);
+    const categories = [...new Set(rows.map(row => row.gruppe))].sort((a, b) => a.localeCompare(b, 'de'));
+    for (const category of categories) {
+      const categoryRows = rows.filter(row => row.gruppe === category);
+      const section = node('details', undefined, groups);
+      section.open = expanded.has(category) || Boolean(filter);
+      const count = categoryRows.filter(row => deviation(row) !== 0).length;
+      node('summary', category + ' · ' + categoryRows.length + ' Werte' + (count ? ' · ' + count + ' abweichend' : ''), section);
+      section.addEventListener('toggle', () => section.open ? expanded.add(category) : expanded.delete(category));
+      const cards = node('div', undefined, section);
+      cards.className = 'befunde-karten';
+      for (const row of categoryRows) resultCard(row, cards, current);
+    }
+    renderConversation();
+  }
+
+  function renderConversation() {
+    const target = get('gespraech').querySelector('div');
+    target.replaceChildren();
+    const latest = exams.at(-1);
+    node('p', 'Synthetische Gesprächsvorbereitung · letzte Untersuchung ' + date.format(new Date(latest.zeitpunkt)), target);
+    const values = node('ul', undefined, target);
+    for (const row of latest.ergebnisse.filter(row => deviation(row) !== 0)) {
+      node('li', row.bezeichnung + ' · ' + value(row) + ' · ' + statusOf(row), values);
+    }
+    const markers = complaints();
+    node('p', 'Beschwerdepunkte in dieser Ansicht: ' + markers.length, target);
+    const list = node('ul', undefined, target);
+    for (const [day, title] of examples) node('li', date.format(new Date(day)) + ' · ' + title + ' · synthetisches Beispiel', list);
+    for (const exam of exams.slice(-3).reverse()) node('li', date.format(new Date(exam.zeitpunkt)) + ' · ' + exam.herkunft, list);
+  }
+
+  selectDate.addEventListener('change', render);
+  selectOrgan.addEventListener('change', () => focus(selectOrgan.value, true));
+  get('suche').addEventListener('input', search);
+  get('gespraech').addEventListener('toggle', () => { if (exams.length) renderConversation(); });
+
+  async function load() {
+    const response = await fetch(new URL('./befunde-beispiel-v2.json', import.meta.url));
+    if (!response.ok) throw new Error('Befundquelle fehlt');
+    const data = await response.json();
+    if (data.version !== 2 || !data.kennzeichnung.includes('vollständig synthetisch') ||
+        !data.untersuchungen.every(exam => exam.herkunft === 'Synthetische Beispieluntersuchung')) {
+      throw new Error('Ungültige Befundquelle');
+    }
+    exams = data.untersuchungen.sort((a, b) => a.zeitpunkt.localeCompare(b.zeitpunkt));
+    selectDate.replaceChildren(...exams.map(exam => new Option(date.format(new Date(exam.zeitpunkt)), exam.zeitpunkt)));
+    selectDate.value = exams.at(-1).zeitpunkt;
+    selectOrgan.replaceChildren(new Option('Alle Befunde', ''), ...[...organs].map(([id, name]) => new Option(name, id)));
+    const texts = get('texte').querySelector('ul');
+    for (const [day, title, category, id] of examples) {
+      const item = node('li', undefined, texts);
+      const detail = node('details', undefined, item);
+      node('summary', title + ' · ' + date.format(new Date(day)), detail);
+      node('p', category + ' · synthetischer Texteintrag · ' + organs.get(id), detail);
+      button('Auf der Figur zeigen', detail, () => focus(id, true));
+    }
+    const mac = get('mac').querySelector('dl');
+    for (const [label, measurement] of [['GPT', '82 U/l'], ['LDL', '150 mg/dl'], ['HDL', '55 mg/dl'], ['HbA1c', '5,4 %'], ['eGFR', '95 ml/min/1,73 m²'], ['CRP', '2 mg/l']]) {
+      node('dt', label, mac);
+      node('dd', measurement, mac);
+    }
+    get('status').textContent = data.kennzeichnung + ' · ' + exams.length + ' Termine';
+    render();
+    get('inhalt').hidden = false;
+  }
+
+  load().catch(error => {
+    console.error(error);
+    get('status').textContent = 'Synthetische Befunde konnten nicht geladen werden.';
+  });
+
+  return {
+    selectOrgan(label) {
+      if (!exams.length) return;
+      const match = [...organs].find(([, name]) => name === label);
+      if (!match) return;
+      activeOrgan = match[0];
+      selectOrgan.value = activeOrgan;
+      structure.textContent = label + ' · in der Figur markiert';
+      render();
+    },
+  };
+}

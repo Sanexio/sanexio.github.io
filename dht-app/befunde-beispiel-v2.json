@@ -1,0 +1,2778 @@
+{
+  "version": 2,
+  "kennzeichnung": "Beispielwerte · vollständig synthetisch",
+  "untersuchungen": [
+    {
+      "zeitpunkt": "2024-11-14",
+      "herkunft": "Synthetische Beispieluntersuchung",
+      "ergebnisse": [
+        {
+          "id": "hb",
+          "bezeichnung": "Hämoglobin",
+          "einheit": "g/dl",
+          "wert": 14.7,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 13.5,
+            "oben": 17.5,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "rbc",
+          "bezeichnung": "Erythrozyten",
+          "einheit": "10⁶/µl",
+          "wert": 4.92,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 4.5,
+            "oben": 5.9,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "wbc",
+          "bezeichnung": "Leukozyten",
+          "einheit": "10³/µl",
+          "wert": 5.8,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 4,
+            "oben": 10,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "hct",
+          "bezeichnung": "Hämatokrit",
+          "einheit": "%",
+          "wert": 45.6,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 42,
+            "oben": 54,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mcv",
+          "bezeichnung": "MCV",
+          "einheit": "fl",
+          "wert": 88.3,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 82,
+            "oben": 103,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mch",
+          "bezeichnung": "MCH",
+          "einheit": "pg",
+          "wert": 28.4,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 26,
+            "oben": 34,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mchc",
+          "bezeichnung": "MCHC",
+          "einheit": "g/dl",
+          "wert": 32.1,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 30,
+            "oben": 37,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "plt",
+          "bezeichnung": "Thrombozyten",
+          "einheit": "10³/µl",
+          "wert": 224.7,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 150,
+            "oben": 399,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "crea",
+          "bezeichnung": "Kreatinin",
+          "einheit": "mg/dl",
+          "wert": 1.11,
+          "gruppe": "Niere",
+          "referenz": {
+            "unten": 0.75,
+            "oben": 1.2,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "org1:organ:kidney-right"
+            }
+          ]
+        },
+        {
+          "id": "bun",
+          "bezeichnung": "Harnstoff-Stickstoff",
+          "einheit": "mg/dl",
+          "wert": 13.31,
+          "gruppe": "Niere",
+          "referenz": {
+            "unten": 8,
+            "oben": 21,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "org1:organ:kidney-right"
+            }
+          ]
+        },
+        {
+          "id": "alt",
+          "bezeichnung": "ALT (GPT)",
+          "einheit": "U/l",
+          "wert": 32.0,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 0,
+            "oben": 40,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "ast",
+          "bezeichnung": "AST (GOT)",
+          "einheit": "U/l",
+          "wert": 21.67,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 3,
+            "oben": 44,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "ggt",
+          "bezeichnung": "Gamma-GT",
+          "einheit": "U/l",
+          "wert": 31.24,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 12,
+            "oben": 64,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "bili",
+          "bezeichnung": "Bilirubin gesamt",
+          "einheit": "mg/dl",
+          "wert": 0.56,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 0.2,
+            "oben": 1.3,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "tg",
+          "bezeichnung": "Triglyceride",
+          "einheit": "mg/dl",
+          "wert": 125.2,
+          "gruppe": "Lipide",
+          "referenz": {
+            "unten": 30,
+            "oben": 149,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "glu",
+          "bezeichnung": "Glukose nüchtern",
+          "einheit": "mg/dl",
+          "wert": 91.2,
+          "gruppe": "Glukosestoffwechsel",
+          "referenz": {
+            "unten": 60,
+            "oben": 99,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3114:M"
+            }
+          ]
+        },
+        {
+          "id": "a1c",
+          "bezeichnung": "HbA1c",
+          "einheit": "%",
+          "wert": 5.74,
+          "gruppe": "Glukosestoffwechsel",
+          "referenz": {
+            "unten": 3.9,
+            "oben": 6.2,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3114:M"
+            }
+          ]
+        },
+        {
+          "id": "tsh",
+          "bezeichnung": "TSH",
+          "einheit": "µIU/ml",
+          "wert": 4.02,
+          "gruppe": "Schilddrüse",
+          "referenz": {
+            "unten": 0.35,
+            "oben": 4.94,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3863:M"
+            }
+          ]
+        },
+        {
+          "id": "ft4",
+          "bezeichnung": "Freies T4",
+          "einheit": "ng/dl",
+          "wert": 1.0,
+          "gruppe": "Schilddrüse",
+          "referenz": {
+            "unten": 0.7,
+            "oben": 1.5,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3863:M"
+            }
+          ]
+        },
+        {
+          "id": "crp",
+          "bezeichnung": "C-reaktives Protein",
+          "einheit": "mg/l",
+          "wert": 6.4,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 0,
+            "oben": 8,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "na",
+          "bezeichnung": "Natrium",
+          "einheit": "mmol/l",
+          "wert": 140.0,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 137,
+            "oben": 147,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "k",
+          "bezeichnung": "Kalium",
+          "einheit": "mmol/l",
+          "wert": 4.05,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 3.4,
+            "oben": 5.3,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "sys",
+          "bezeichnung": "Blutdruck systolisch",
+          "einheit": "mmHg",
+          "wert": 112.1,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 90,
+            "oben": 120,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "dia",
+          "bezeichnung": "Blutdruck diastolisch",
+          "einheit": "mmHg",
+          "wert": 71.4,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 60,
+            "oben": 80,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "pulse",
+          "bezeichnung": "Ruhepuls",
+          "einheit": "/min",
+          "wert": 72.0,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 60,
+            "oben": 100,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "weight",
+          "bezeichnung": "Gewicht bei 1,80 m",
+          "einheit": "kg",
+          "wert": 74.3,
+          "gruppe": "Körpermaße",
+          "referenz": {
+            "unten": 59.94,
+            "oben": 80.676,
+            "herkunft": "https://www.cdc.gov/diabetes/living-with/healthy-weight.html",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Bereich aus BMI 18,5–24,9 × (1,80 m)² abgeleitet; kein universeller Gewichtsreferenzbereich.",
+          "strukturen": []
+        }
+      ]
+    },
+    {
+      "zeitpunkt": "2025-03-14",
+      "herkunft": "Synthetische Beispieluntersuchung",
+      "ergebnisse": [
+        {
+          "id": "hb",
+          "bezeichnung": "Hämoglobin",
+          "einheit": "g/dl",
+          "wert": 14.67,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 13.5,
+            "oben": 17.5,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "rbc",
+          "bezeichnung": "Erythrozyten",
+          "einheit": "10⁶/µl",
+          "wert": 4.94,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 4.5,
+            "oben": 5.9,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "wbc",
+          "bezeichnung": "Leukozyten",
+          "einheit": "10³/µl",
+          "wert": 5.85,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 4,
+            "oben": 10,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "hct",
+          "bezeichnung": "Hämatokrit",
+          "einheit": "%",
+          "wert": 45.54,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 42,
+            "oben": 54,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mcv",
+          "bezeichnung": "MCV",
+          "einheit": "fl",
+          "wert": 88.39,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 82,
+            "oben": 103,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mch",
+          "bezeichnung": "MCH",
+          "einheit": "pg",
+          "wert": 28.42,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 26,
+            "oben": 34,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mchc",
+          "bezeichnung": "MCHC",
+          "einheit": "g/dl",
+          "wert": 32.2,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 30,
+            "oben": 37,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "plt",
+          "bezeichnung": "Thrombozyten",
+          "einheit": "10³/µl",
+          "wert": 226.77,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 150,
+            "oben": 399,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "crea",
+          "bezeichnung": "Kreatinin",
+          "einheit": "mg/dl",
+          "wert": 1.13,
+          "gruppe": "Niere",
+          "referenz": {
+            "unten": 0.75,
+            "oben": 1.2,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "org1:organ:kidney-right"
+            }
+          ]
+        },
+        {
+          "id": "bun",
+          "bezeichnung": "Harnstoff-Stickstoff",
+          "einheit": "mg/dl",
+          "wert": 13.49,
+          "gruppe": "Niere",
+          "referenz": {
+            "unten": 8,
+            "oben": 21,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "org1:organ:kidney-right"
+            }
+          ]
+        },
+        {
+          "id": "alt",
+          "bezeichnung": "ALT (GPT)",
+          "einheit": "U/l",
+          "wert": 33.92,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 0,
+            "oben": 40,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "ast",
+          "bezeichnung": "AST (GOT)",
+          "einheit": "U/l",
+          "wert": 22.24,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 3,
+            "oben": 44,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "ggt",
+          "bezeichnung": "Gamma-GT",
+          "einheit": "U/l",
+          "wert": 31.97,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 12,
+            "oben": 64,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "bili",
+          "bezeichnung": "Bilirubin gesamt",
+          "einheit": "mg/dl",
+          "wert": 0.57,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 0.2,
+            "oben": 1.3,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "tg",
+          "bezeichnung": "Triglyceride",
+          "einheit": "mg/dl",
+          "wert": 130.33,
+          "gruppe": "Lipide",
+          "referenz": {
+            "unten": 30,
+            "oben": 149,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "glu",
+          "bezeichnung": "Glukose nüchtern",
+          "einheit": "mg/dl",
+          "wert": 93.29,
+          "gruppe": "Glukosestoffwechsel",
+          "referenz": {
+            "unten": 60,
+            "oben": 99,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3114:M"
+            }
+          ]
+        },
+        {
+          "id": "a1c",
+          "bezeichnung": "HbA1c",
+          "einheit": "%",
+          "wert": 5.78,
+          "gruppe": "Glukosestoffwechsel",
+          "referenz": {
+            "unten": 3.9,
+            "oben": 6.2,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3114:M"
+            }
+          ]
+        },
+        {
+          "id": "tsh",
+          "bezeichnung": "TSH",
+          "einheit": "µIU/ml",
+          "wert": 4.12,
+          "gruppe": "Schilddrüse",
+          "referenz": {
+            "unten": 0.35,
+            "oben": 4.94,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3863:M"
+            }
+          ]
+        },
+        {
+          "id": "ft4",
+          "bezeichnung": "Freies T4",
+          "einheit": "ng/dl",
+          "wert": 1.01,
+          "gruppe": "Schilddrüse",
+          "referenz": {
+            "unten": 0.7,
+            "oben": 1.5,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3863:M"
+            }
+          ]
+        },
+        {
+          "id": "crp",
+          "bezeichnung": "C-reaktives Protein",
+          "einheit": "mg/l",
+          "wert": 6.74,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 0,
+            "oben": 8,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "na",
+          "bezeichnung": "Natrium",
+          "einheit": "mmol/l",
+          "wert": 140.08,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 137,
+            "oben": 147,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "k",
+          "bezeichnung": "Kalium",
+          "einheit": "mmol/l",
+          "wert": 4.08,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 3.4,
+            "oben": 5.3,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "sys",
+          "bezeichnung": "Blutdruck systolisch",
+          "einheit": "mmHg",
+          "wert": 112.52,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 90,
+            "oben": 120,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "dia",
+          "bezeichnung": "Blutdruck diastolisch",
+          "einheit": "mmHg",
+          "wert": 71.68,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 60,
+            "oben": 80,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "pulse",
+          "bezeichnung": "Ruhepuls",
+          "einheit": "/min",
+          "wert": 70.72,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 60,
+            "oben": 100,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "weight",
+          "bezeichnung": "Gewicht bei 1,80 m",
+          "einheit": "kg",
+          "wert": 74.59,
+          "gruppe": "Körpermaße",
+          "referenz": {
+            "unten": 59.94,
+            "oben": 80.676,
+            "herkunft": "https://www.cdc.gov/diabetes/living-with/healthy-weight.html",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Bereich aus BMI 18,5–24,9 × (1,80 m)² abgeleitet; kein universeller Gewichtsreferenzbereich.",
+          "strukturen": []
+        }
+      ]
+    },
+    {
+      "zeitpunkt": "2025-08-14",
+      "herkunft": "Synthetische Beispieluntersuchung",
+      "ergebnisse": [
+        {
+          "id": "hb",
+          "bezeichnung": "Hämoglobin",
+          "einheit": "g/dl",
+          "wert": 14.77,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 13.5,
+            "oben": 17.5,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "rbc",
+          "bezeichnung": "Erythrozyten",
+          "einheit": "10⁶/µl",
+          "wert": 5.0,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 4.5,
+            "oben": 5.9,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "wbc",
+          "bezeichnung": "Leukozyten",
+          "einheit": "10³/µl",
+          "wert": 6.09,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 4,
+            "oben": 10,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "hct",
+          "bezeichnung": "Hämatokrit",
+          "einheit": "%",
+          "wert": 45.86,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 42,
+            "oben": 54,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mcv",
+          "bezeichnung": "MCV",
+          "einheit": "fl",
+          "wert": 89.15,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 82,
+            "oben": 103,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mch",
+          "bezeichnung": "MCH",
+          "einheit": "pg",
+          "wert": 28.7,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 26,
+            "oben": 34,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mchc",
+          "bezeichnung": "MCHC",
+          "einheit": "g/dl",
+          "wert": 32.52,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 30,
+            "oben": 37,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "plt",
+          "bezeichnung": "Thrombozyten",
+          "einheit": "10³/µl",
+          "wert": 236.81,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 150,
+            "oben": 399,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "crea",
+          "bezeichnung": "Kreatinin",
+          "einheit": "mg/dl",
+          "wert": 1.17,
+          "gruppe": "Niere",
+          "referenz": {
+            "unten": 0.75,
+            "oben": 1.2,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "org1:organ:kidney-right"
+            }
+          ]
+        },
+        {
+          "id": "bun",
+          "bezeichnung": "Harnstoff-Stickstoff",
+          "einheit": "mg/dl",
+          "wert": 14.09,
+          "gruppe": "Niere",
+          "referenz": {
+            "unten": 8,
+            "oben": 21,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "org1:organ:kidney-right"
+            }
+          ]
+        },
+        {
+          "id": "alt",
+          "bezeichnung": "ALT (GPT)",
+          "einheit": "U/l",
+          "wert": 37.12,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 0,
+            "oben": 40,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "ast",
+          "bezeichnung": "AST (GOT)",
+          "einheit": "U/l",
+          "wert": 24.13,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 3,
+            "oben": 44,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "ggt",
+          "bezeichnung": "Gamma-GT",
+          "einheit": "U/l",
+          "wert": 34.36,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 12,
+            "oben": 64,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "bili",
+          "bezeichnung": "Bilirubin gesamt",
+          "einheit": "mg/dl",
+          "wert": 0.62,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 0.2,
+            "oben": 1.3,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "tg",
+          "bezeichnung": "Triglyceride",
+          "einheit": "mg/dl",
+          "wert": 139.27,
+          "gruppe": "Lipide",
+          "referenz": {
+            "unten": 30,
+            "oben": 149,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "glu",
+          "bezeichnung": "Glukose nüchtern",
+          "einheit": "mg/dl",
+          "wert": 96.63,
+          "gruppe": "Glukosestoffwechsel",
+          "referenz": {
+            "unten": 60,
+            "oben": 99,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3114:M"
+            }
+          ]
+        },
+        {
+          "id": "a1c",
+          "bezeichnung": "HbA1c",
+          "einheit": "%",
+          "wert": 5.9,
+          "gruppe": "Glukosestoffwechsel",
+          "referenz": {
+            "unten": 3.9,
+            "oben": 6.2,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3114:M"
+            }
+          ]
+        },
+        {
+          "id": "tsh",
+          "bezeichnung": "TSH",
+          "einheit": "µIU/ml",
+          "wert": 4.37,
+          "gruppe": "Schilddrüse",
+          "referenz": {
+            "unten": 0.35,
+            "oben": 4.94,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3863:M"
+            }
+          ]
+        },
+        {
+          "id": "ft4",
+          "bezeichnung": "Freies T4",
+          "einheit": "ng/dl",
+          "wert": 1.04,
+          "gruppe": "Schilddrüse",
+          "referenz": {
+            "unten": 0.7,
+            "oben": 1.5,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3863:M"
+            }
+          ]
+        },
+        {
+          "id": "crp",
+          "bezeichnung": "C-reaktives Protein",
+          "einheit": "mg/l",
+          "wert": 7.34,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 0,
+            "oben": 8,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "na",
+          "bezeichnung": "Natrium",
+          "einheit": "mmol/l",
+          "wert": 140.48,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 137,
+            "oben": 147,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "k",
+          "bezeichnung": "Kalium",
+          "einheit": "mmol/l",
+          "wert": 4.17,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 3.4,
+            "oben": 5.3,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "sys",
+          "bezeichnung": "Blutdruck systolisch",
+          "einheit": "mmHg",
+          "wert": 113.9,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 90,
+            "oben": 120,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "dia",
+          "bezeichnung": "Blutdruck diastolisch",
+          "einheit": "mmHg",
+          "wert": 72.6,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 60,
+            "oben": 80,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "pulse",
+          "bezeichnung": "Ruhepuls",
+          "einheit": "/min",
+          "wert": 70.72,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 60,
+            "oben": 100,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "weight",
+          "bezeichnung": "Gewicht bei 1,80 m",
+          "einheit": "kg",
+          "wert": 75.55,
+          "gruppe": "Körpermaße",
+          "referenz": {
+            "unten": 59.94,
+            "oben": 80.676,
+            "herkunft": "https://www.cdc.gov/diabetes/living-with/healthy-weight.html",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Bereich aus BMI 18,5–24,9 × (1,80 m)² abgeleitet; kein universeller Gewichtsreferenzbereich.",
+          "strukturen": []
+        }
+      ]
+    },
+    {
+      "zeitpunkt": "2026-01-14",
+      "herkunft": "Synthetische Beispieluntersuchung",
+      "ergebnisse": [
+        {
+          "id": "hb",
+          "bezeichnung": "Hämoglobin",
+          "einheit": "g/dl",
+          "wert": 14.74,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 13.5,
+            "oben": 17.5,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "rbc",
+          "bezeichnung": "Erythrozyten",
+          "einheit": "10⁶/µl",
+          "wert": 5.02,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 4.5,
+            "oben": 5.9,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "wbc",
+          "bezeichnung": "Leukozyten",
+          "einheit": "10³/µl",
+          "wert": 6.12,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 4,
+            "oben": 10,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "hct",
+          "bezeichnung": "Hämatokrit",
+          "einheit": "%",
+          "wert": 45.77,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 42,
+            "oben": 54,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mcv",
+          "bezeichnung": "MCV",
+          "einheit": "fl",
+          "wert": 89.19,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 82,
+            "oben": 103,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mch",
+          "bezeichnung": "MCH",
+          "einheit": "pg",
+          "wert": 28.71,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 26,
+            "oben": 34,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mchc",
+          "bezeichnung": "MCHC",
+          "einheit": "g/dl",
+          "wert": 32.6,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 30,
+            "oben": 37,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "plt",
+          "bezeichnung": "Thrombozyten",
+          "einheit": "10³/µl",
+          "wert": 238.39,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 150,
+            "oben": 399,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "crea",
+          "bezeichnung": "Kreatinin",
+          "einheit": "mg/dl",
+          "wert": 1.19,
+          "gruppe": "Niere",
+          "referenz": {
+            "unten": 0.75,
+            "oben": 1.2,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "org1:organ:kidney-right"
+            }
+          ]
+        },
+        {
+          "id": "bun",
+          "bezeichnung": "Harnstoff-Stickstoff",
+          "einheit": "mg/dl",
+          "wert": 14.25,
+          "gruppe": "Niere",
+          "referenz": {
+            "unten": 8,
+            "oben": 21,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "org1:organ:kidney-right"
+            }
+          ]
+        },
+        {
+          "id": "alt",
+          "bezeichnung": "ALT (GPT)",
+          "einheit": "U/l",
+          "wert": 38.96,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 0,
+            "oben": 40,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "ast",
+          "bezeichnung": "AST (GOT)",
+          "einheit": "U/l",
+          "wert": 24.62,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 3,
+            "oben": 44,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "ggt",
+          "bezeichnung": "Gamma-GT",
+          "einheit": "U/l",
+          "wert": 34.98,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 12,
+            "oben": 64,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "bili",
+          "bezeichnung": "Bilirubin gesamt",
+          "einheit": "mg/dl",
+          "wert": 0.64,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 0.2,
+            "oben": 1.3,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "tg",
+          "bezeichnung": "Triglyceride",
+          "einheit": "mg/dl",
+          "wert": 144.17,
+          "gruppe": "Lipide",
+          "referenz": {
+            "unten": 30,
+            "oben": 149,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "glu",
+          "bezeichnung": "Glukose nüchtern",
+          "einheit": "mg/dl",
+          "wert": 98.65,
+          "gruppe": "Glukosestoffwechsel",
+          "referenz": {
+            "unten": 60,
+            "oben": 99,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3114:M"
+            }
+          ]
+        },
+        {
+          "id": "a1c",
+          "bezeichnung": "HbA1c",
+          "einheit": "%",
+          "wert": 5.94,
+          "gruppe": "Glukosestoffwechsel",
+          "referenz": {
+            "unten": 3.9,
+            "oben": 6.2,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3114:M"
+            }
+          ]
+        },
+        {
+          "id": "tsh",
+          "bezeichnung": "TSH",
+          "einheit": "µIU/ml",
+          "wert": 4.46,
+          "gruppe": "Schilddrüse",
+          "referenz": {
+            "unten": 0.35,
+            "oben": 4.94,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3863:M"
+            }
+          ]
+        },
+        {
+          "id": "ft4",
+          "bezeichnung": "Freies T4",
+          "einheit": "ng/dl",
+          "wert": 1.05,
+          "gruppe": "Schilddrüse",
+          "referenz": {
+            "unten": 0.7,
+            "oben": 1.5,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3863:M"
+            }
+          ]
+        },
+        {
+          "id": "crp",
+          "bezeichnung": "C-reaktives Protein",
+          "einheit": "mg/l",
+          "wert": 7.67,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 0,
+            "oben": 8,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "na",
+          "bezeichnung": "Natrium",
+          "einheit": "mmol/l",
+          "wert": 140.54,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 137,
+            "oben": 147,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "k",
+          "bezeichnung": "Kalium",
+          "einheit": "mmol/l",
+          "wert": 4.19,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 3.4,
+            "oben": 5.3,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "sys",
+          "bezeichnung": "Blutdruck systolisch",
+          "einheit": "mmHg",
+          "wert": 114.26,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 90,
+            "oben": 120,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "dia",
+          "bezeichnung": "Blutdruck diastolisch",
+          "einheit": "mmHg",
+          "wert": 72.84,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 60,
+            "oben": 80,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "pulse",
+          "bezeichnung": "Ruhepuls",
+          "einheit": "/min",
+          "wert": 69.36,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 60,
+            "oben": 100,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "weight",
+          "bezeichnung": "Gewicht bei 1,80 m",
+          "einheit": "kg",
+          "wert": 75.8,
+          "gruppe": "Körpermaße",
+          "referenz": {
+            "unten": 59.94,
+            "oben": 80.676,
+            "herkunft": "https://www.cdc.gov/diabetes/living-with/healthy-weight.html",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Bereich aus BMI 18,5–24,9 × (1,80 m)² abgeleitet; kein universeller Gewichtsreferenzbereich.",
+          "strukturen": []
+        }
+      ]
+    },
+    {
+      "zeitpunkt": "2026-07-14",
+      "herkunft": "Synthetische Beispieluntersuchung",
+      "ergebnisse": [
+        {
+          "id": "hb",
+          "bezeichnung": "Hämoglobin",
+          "einheit": "g/dl",
+          "wert": 14.8,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 13.5,
+            "oben": 17.5,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "rbc",
+          "bezeichnung": "Erythrozyten",
+          "einheit": "10⁶/µl",
+          "wert": 5.07,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 4.5,
+            "oben": 5.9,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "wbc",
+          "bezeichnung": "Leukozyten",
+          "einheit": "10³/µl",
+          "wert": 6.3,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 4,
+            "oben": 10,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "hct",
+          "bezeichnung": "Hämatokrit",
+          "einheit": "%",
+          "wert": 45.97,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 42,
+            "oben": 54,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mcv",
+          "bezeichnung": "MCV",
+          "einheit": "fl",
+          "wert": 89.74,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 82,
+            "oben": 103,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mch",
+          "bezeichnung": "MCH",
+          "einheit": "pg",
+          "wert": 28.91,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 26,
+            "oben": 34,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mchc",
+          "bezeichnung": "MCHC",
+          "einheit": "g/dl",
+          "wert": 32.85,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 30,
+            "oben": 37,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "plt",
+          "bezeichnung": "Thrombozyten",
+          "einheit": "10³/µl",
+          "wert": 245.94,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 150,
+            "oben": 399,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "crea",
+          "bezeichnung": "Kreatinin",
+          "einheit": "mg/dl",
+          "wert": 1.22,
+          "gruppe": "Niere",
+          "referenz": {
+            "unten": 0.75,
+            "oben": 1.2,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "org1:organ:kidney-right"
+            }
+          ]
+        },
+        {
+          "id": "bun",
+          "bezeichnung": "Harnstoff-Stickstoff",
+          "einheit": "mg/dl",
+          "wert": 14.71,
+          "gruppe": "Niere",
+          "referenz": {
+            "unten": 8,
+            "oben": 21,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "org1:organ:kidney-right"
+            }
+          ]
+        },
+        {
+          "id": "alt",
+          "bezeichnung": "ALT (GPT)",
+          "einheit": "U/l",
+          "wert": 41.76,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 0,
+            "oben": 40,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "ast",
+          "bezeichnung": "AST (GOT)",
+          "einheit": "U/l",
+          "wert": 26.1,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 3,
+            "oben": 44,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "ggt",
+          "bezeichnung": "Gamma-GT",
+          "einheit": "U/l",
+          "wert": 36.86,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 12,
+            "oben": 64,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "bili",
+          "bezeichnung": "Bilirubin gesamt",
+          "einheit": "mg/dl",
+          "wert": 0.68,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 0.2,
+            "oben": 1.3,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "tg",
+          "bezeichnung": "Triglyceride",
+          "einheit": "mg/dl",
+          "wert": 151.92,
+          "gruppe": "Lipide",
+          "referenz": {
+            "unten": 30,
+            "oben": 149,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "glu",
+          "bezeichnung": "Glukose nüchtern",
+          "einheit": "mg/dl",
+          "wert": 101.6,
+          "gruppe": "Glukosestoffwechsel",
+          "referenz": {
+            "unten": 60,
+            "oben": 99,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3114:M"
+            }
+          ]
+        },
+        {
+          "id": "a1c",
+          "bezeichnung": "HbA1c",
+          "einheit": "%",
+          "wert": 6.04,
+          "gruppe": "Glukosestoffwechsel",
+          "referenz": {
+            "unten": 3.9,
+            "oben": 6.2,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3114:M"
+            }
+          ]
+        },
+        {
+          "id": "tsh",
+          "bezeichnung": "TSH",
+          "einheit": "µIU/ml",
+          "wert": 4.66,
+          "gruppe": "Schilddrüse",
+          "referenz": {
+            "unten": 0.35,
+            "oben": 4.94,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3863:M"
+            }
+          ]
+        },
+        {
+          "id": "ft4",
+          "bezeichnung": "Freies T4",
+          "einheit": "ng/dl",
+          "wert": 1.08,
+          "gruppe": "Schilddrüse",
+          "referenz": {
+            "unten": 0.7,
+            "oben": 1.5,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3863:M"
+            }
+          ]
+        },
+        {
+          "id": "crp",
+          "bezeichnung": "C-reaktives Protein",
+          "einheit": "mg/l",
+          "wert": 8.19,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 0,
+            "oben": 8,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "na",
+          "bezeichnung": "Natrium",
+          "einheit": "mmol/l",
+          "wert": 140.84,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 137,
+            "oben": 147,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "k",
+          "bezeichnung": "Kalium",
+          "einheit": "mmol/l",
+          "wert": 4.26,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 3.4,
+            "oben": 5.3,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "sys",
+          "bezeichnung": "Blutdruck systolisch",
+          "einheit": "mmHg",
+          "wert": 115.34,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 90,
+            "oben": 120,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "dia",
+          "bezeichnung": "Blutdruck diastolisch",
+          "einheit": "mmHg",
+          "wert": 73.56,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 60,
+            "oben": 80,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "pulse",
+          "bezeichnung": "Ruhepuls",
+          "einheit": "/min",
+          "wert": 68.96,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 60,
+            "oben": 100,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "weight",
+          "bezeichnung": "Gewicht bei 1,80 m",
+          "einheit": "kg",
+          "wert": 76.54,
+          "gruppe": "Körpermaße",
+          "referenz": {
+            "unten": 59.94,
+            "oben": 80.676,
+            "herkunft": "https://www.cdc.gov/diabetes/living-with/healthy-weight.html",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Bereich aus BMI 18,5–24,9 × (1,80 m)² abgeleitet; kein universeller Gewichtsreferenzbereich.",
+          "strukturen": []
+        }
+      ]
+    },
+    {
+      "zeitpunkt": "2026-11-14",
+      "herkunft": "Synthetische Beispieluntersuchung",
+      "ergebnisse": [
+        {
+          "id": "hb",
+          "bezeichnung": "Hämoglobin",
+          "einheit": "g/dl",
+          "wert": 14.8,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 13.5,
+            "oben": 17.5,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "rbc",
+          "bezeichnung": "Erythrozyten",
+          "einheit": "10⁶/µl",
+          "wert": 5.1,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 4.5,
+            "oben": 5.9,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "wbc",
+          "bezeichnung": "Leukozyten",
+          "einheit": "10³/µl",
+          "wert": 6.4,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 4,
+            "oben": 10,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "hct",
+          "bezeichnung": "Hämatokrit",
+          "einheit": "%",
+          "wert": 46,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 42,
+            "oben": 54,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mcv",
+          "bezeichnung": "MCV",
+          "einheit": "fl",
+          "wert": 90,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 82,
+            "oben": 103,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mch",
+          "bezeichnung": "MCH",
+          "einheit": "pg",
+          "wert": 29,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 26,
+            "oben": 34,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "mchc",
+          "bezeichnung": "MCHC",
+          "einheit": "g/dl",
+          "wert": 33,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 30,
+            "oben": 37,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "plt",
+          "bezeichnung": "Thrombozyten",
+          "einheit": "10³/µl",
+          "wert": 250,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 150,
+            "oben": 399,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "crea",
+          "bezeichnung": "Kreatinin",
+          "einheit": "mg/dl",
+          "wert": 1.24,
+          "gruppe": "Niere",
+          "referenz": {
+            "unten": 0.75,
+            "oben": 1.2,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "org1:organ:kidney-right"
+            }
+          ]
+        },
+        {
+          "id": "bun",
+          "bezeichnung": "Harnstoff-Stickstoff",
+          "einheit": "mg/dl",
+          "wert": 15,
+          "gruppe": "Niere",
+          "referenz": {
+            "unten": 8,
+            "oben": 21,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "org1:organ:kidney-right"
+            }
+          ]
+        },
+        {
+          "id": "alt",
+          "bezeichnung": "ALT (GPT)",
+          "einheit": "U/l",
+          "wert": 44,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 0,
+            "oben": 40,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "ast",
+          "bezeichnung": "AST (GOT)",
+          "einheit": "U/l",
+          "wert": 27,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 3,
+            "oben": 44,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "ggt",
+          "bezeichnung": "Gamma-GT",
+          "einheit": "U/l",
+          "wert": 38,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 12,
+            "oben": 64,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "bili",
+          "bezeichnung": "Bilirubin gesamt",
+          "einheit": "mg/dl",
+          "wert": 0.7,
+          "gruppe": "Leber",
+          "referenz": {
+            "unten": 0.2,
+            "oben": 1.3,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3023:M"
+            }
+          ]
+        },
+        {
+          "id": "tg",
+          "bezeichnung": "Triglyceride",
+          "einheit": "mg/dl",
+          "wert": 158,
+          "gruppe": "Lipide",
+          "referenz": {
+            "unten": 30,
+            "oben": 149,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "glu",
+          "bezeichnung": "Glukose nüchtern",
+          "einheit": "mg/dl",
+          "wert": 104,
+          "gruppe": "Glukosestoffwechsel",
+          "referenz": {
+            "unten": 60,
+            "oben": 99,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3114:M"
+            }
+          ]
+        },
+        {
+          "id": "a1c",
+          "bezeichnung": "HbA1c",
+          "einheit": "%",
+          "wert": 6.1,
+          "gruppe": "Glukosestoffwechsel",
+          "referenz": {
+            "unten": 3.9,
+            "oben": 6.2,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3114:M"
+            }
+          ]
+        },
+        {
+          "id": "tsh",
+          "bezeichnung": "TSH",
+          "einheit": "µIU/ml",
+          "wert": 4.8,
+          "gruppe": "Schilddrüse",
+          "referenz": {
+            "unten": 0.35,
+            "oben": 4.94,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3863:M"
+            }
+          ]
+        },
+        {
+          "id": "ft4",
+          "bezeichnung": "Freies T4",
+          "einheit": "ng/dl",
+          "wert": 1.1,
+          "gruppe": "Schilddrüse",
+          "referenz": {
+            "unten": 0.7,
+            "oben": 1.5,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Funktioneller Organbezug; der Blutwert wird nicht in diesem Organ gemessen.",
+          "strukturen": [
+            {
+              "id": "TA2:3863:M"
+            }
+          ]
+        },
+        {
+          "id": "crp",
+          "bezeichnung": "C-reaktives Protein",
+          "einheit": "mg/l",
+          "wert": 8.6,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 0,
+            "oben": 8,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "na",
+          "bezeichnung": "Natrium",
+          "einheit": "mmol/l",
+          "wert": 141,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 137,
+            "oben": 147,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "k",
+          "bezeichnung": "Kalium",
+          "einheit": "mmol/l",
+          "wert": 4.3,
+          "gruppe": "Blutwerte ohne Organbezug",
+          "referenz": {
+            "unten": 3.4,
+            "oben": 5.3,
+            "herkunft": "https://www.rush.edu/rush-medical-laboratories-testing-services/normal-ranges-common-laboratory-tests",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "sys",
+          "bezeichnung": "Blutdruck systolisch",
+          "einheit": "mmHg",
+          "wert": 116,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 90,
+            "oben": 120,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "dia",
+          "bezeichnung": "Blutdruck diastolisch",
+          "einheit": "mmHg",
+          "wert": 74,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 60,
+            "oben": 80,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "pulse",
+          "bezeichnung": "Ruhepuls",
+          "einheit": "/min",
+          "wert": 68,
+          "gruppe": "Kreislauf",
+          "referenz": {
+            "unten": 60,
+            "oben": 100,
+            "herkunft": "https://medlineplus.gov/ency/article/002341.htm",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Systemischer Messwert – keine einzelne Organstruktur zugeordnet.",
+          "strukturen": []
+        },
+        {
+          "id": "weight",
+          "bezeichnung": "Gewicht bei 1,80 m",
+          "einheit": "kg",
+          "wert": 77,
+          "gruppe": "Körpermaße",
+          "referenz": {
+            "unten": 59.94,
+            "oben": 80.676,
+            "herkunft": "https://www.cdc.gov/diabetes/living-with/healthy-weight.html",
+            "population": "Erwachsener Mann"
+          },
+          "vergleichbar": true,
+          "hinweis": "Bereich aus BMI 18,5–24,9 × (1,80 m)² abgeleitet; kein universeller Gewichtsreferenzbereich.",
+          "strukturen": []
+        }
+      ]
+    }
+  ]
+}

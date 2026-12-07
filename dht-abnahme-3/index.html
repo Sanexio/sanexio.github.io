@@ -27,6 +27,7 @@
   <header>
     <h1>Digital Health Twin</h1>
     <p>Schematische Darstellung · keine Diagnose · es werden keine Daten erfasst oder übertragen</p>
+    <a class="dashboard-link" href="#befunde">Befunde ansehen</a>
   </header>
   <section class="buehne">
     <div id="view" aria-label="3D-Figur; ziehen zum Drehen, Rad oder zwei Finger zum Zoomen"></div>
@@ -86,6 +87,25 @@
   </nav>
   <section class="studienbereich" aria-labelledby="studien-titel">
     <h2 id="studien-titel">Dashboard &amp; Anamnese</h2>
+    <details id="befunde" open>
+      <summary>Befunde und Organstatus</summary>
+      <p role="status" id="befunde-status">Synthetische Befunde werden geladen …</p>
+      <div id="befunde-inhalt" hidden>
+        <div class="befunde-auswahl">
+          <label>Untersuchung <select id="befunde-termin"></select></label>
+          <label>Organ <select id="befunde-organ"></select></label>
+          <label>Struktur suchen <input id="befunde-suche" type="search" autocomplete="off"></label>
+        </div>
+        <p id="befunde-struktur" role="status"></p>
+        <div id="befunde-suchergebnisse" class="gruppe"></div>
+        <div id="befunde-abweichungen"></div>
+        <div id="befunde-druck"></div>
+        <div id="befunde-gruppen"></div>
+        <details id="befunde-texte"><summary>Beispieluntersuchungen</summary><ul></ul></details>
+        <details id="befunde-gespraech"><summary>Gesprächsvorbereitung</summary><div></div></details>
+        <details id="befunde-mac"><summary>Organübersicht · weiteres Beispiel</summary><dl></dl></details>
+      </div>
+    </details>
     <p>Synthetische Studiendaten · Beispielwerte und Beispielbeschwerden</p>
     <button type="button" id="studie-laden" aria-controls="studien-dashboard" aria-expanded="false">Demodaten laden</button>
     <p id="studie-status" role="status"></p>
