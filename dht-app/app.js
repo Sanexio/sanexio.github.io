@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { mountComplaints } from './beschwerden.js';
 import { mountFindings } from './befunde.js';
 import { mountStudy } from './studie.js';
+import { femaleCircuit, femaleLymph } from './weibliche-physiologie.js';
 import { heartDisplay, tracerDisplay } from './funktionsansichten.js';
 import { mountPhysiology } from './physiologie.js';
 import {GLTFLoader} from '../dht-test/avatar/vendor/loaders/GLTFLoader.js';
@@ -153,6 +154,16 @@ const detailLayer = once(async key => {
 
 const femaleLayer = once(async id => {
   if (id === 'haut') return femaleShell();
+  if (id === 'gefaesse' || id === 'lymph') {
+    const group = await glb(new URL('weiblich-' + id + '.glb', DATA));
+    for (const mesh of meshesOf(group)) {
+      const oxygenated = mesh.userData.oxygenated;
+      const color = id === 'lymph' ? 0x677c50 : oxygenated === undefined ? 0x765868 : oxygenated ? 0xb14a43 : 0x494678;
+      mesh.material = mat({ color });
+    }
+    figures.w.add(group);
+    return group;
+  }
   const names = await femaleNames, group = new THREE.Group();
   const specs = id === 'nerven' || id === 'gefaesse' ? null : (await femaleWeb).layers[id];
   const urls = specs ? specs.map(s => new URL(s.file, FEMALE_BASE)) : id === 'nerven' ? [new URL('female-nerven-lod1.glb', DATA)] : [];
@@ -261,7 +272,7 @@ async function show() {
   for (const b of document.querySelectorAll('[data-figur]')) b.setAttribute('aria-pressed', b.dataset.figur === figur);
   for (const b of document.querySelectorAll('[data-ebene]')) {
     b.setAttribute('aria-pressed', b.dataset.ebene === ebene);
-    b.disabled = figur === 'w' && b.dataset.ebene === 'gefaesse';
+
   }
   slider.disabled = ebene === 'haut' || ebene === 'heart-detail';
   document.body.dataset.ready = '';
@@ -299,7 +310,7 @@ const physiology = mountPhysiology({
     const figure = state.figur;
     const views = data.views;
     const vascular = mode === 'circulation' || mode === 'pulmonary';
-    if ((figure === 'w' && (vascular || mode === 'lymph' || mode === 'nerve')) ||
+    if ((figure === 'w' && mode === 'nerve') ||
         (figure === 'm' && mode === 'hormone')) {
       await show();
       return null;
@@ -329,6 +340,18 @@ const physiology = mountPhysiology({
     if (mode === 'nerve' || mode === 'hormone') {
       const animation = tracerDisplay(layer, scene, mode);
       fitDetail(animation.bounds);
+      return { animation };
+    }
+    if (figure === 'w' && vascular) {
+      const animation = femaleCircuit(layer, mode, data);
+      const box = new THREE.Box3();
+      for (const mesh of meshesOf(layer)) if (mesh.visible) box.union(new THREE.Box3().setFromObject(mesh));
+      if (!box.isEmpty()) fitDetail(box);
+      return { animation };
+    }
+    if (figure === 'w' && mode === 'lymph') {
+      const animation = femaleLymph(layer);
+      fitDetail(new THREE.Box3().setFromObject(layer));
       return { animation };
     }
     const spec = views[mode === 'pulmonary' ? 'breathing' : mode];
@@ -365,7 +388,7 @@ document.addEventListener('click', e => {
   if (b.dataset.figur) {
     physiology.stop(false);
     state.figur = b.dataset.figur;
-    if (state.figur === 'w' && state.ebene === 'gefaesse') state.ebene = 'haut';
+
     show();
   }
   else if (b.dataset.ebene) { complaints.cancel(); physiology.stop(false); state.ebene = b.dataset.ebene; show(); }

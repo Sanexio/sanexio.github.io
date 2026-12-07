@@ -292,7 +292,7 @@ export function mountPhysiology({scene, open, restore}) {
       pause.hidden = false;
       swallow.hidden = !['digestion', 'combined'].includes(mode);
       panel.hidden = find('physio-puls').hidden = find('physio-atem').hidden = false;
-      status.textContent = animation.targets ? caption[mode] : 'In dieser Figur ohne passendes Netz.';
+      status.textContent = animation.targets ? (animation.caption ?? caption[mode]) : 'In dieser Figur ohne passendes Netz.';
       status.dataset.targets = animation.targets;
     } catch (error) {
       console.error(error);
