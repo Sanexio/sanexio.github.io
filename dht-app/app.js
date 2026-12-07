@@ -245,7 +245,22 @@ async function focusStudyOrgan(id, label) {
   return layer && expected === request ? highlightOrgans(layer, label) : false;
 }
 const study = mountStudy(focusStudyOrgan);
-const findings = mountFindings(focusStudyOrgan, () => complaints.entries());
+function neighboringOrgans() {
+  const mesh = focus.keys().next().value;
+  if (!mesh?.parent) return [];
+  const center = item => new THREE.Box3().setFromObject(item).getCenter(new THREE.Vector3());
+  const origin = center(mesh);
+  const known = new Map();
+  const layer = figures[state.figur].children.find(node => node.visible && !shell.get(state.figur)?.includes(node) && node !== complaints.roots[state.figur]);
+  layer?.traverse(item => {
+    const label = item.userData.label;
+    if (!item.isMesh || !label || label === mesh.userData.label) return;
+    const distance = center(item).distanceToSquared(origin);
+    if (!known.has(label) || known.get(label) > distance) known.set(label, distance);
+  });
+  return [...known].sort((a, b) => a[1] - b[1]).slice(0, 4).map(([label]) => label);
+}
+const findings = mountFindings(focusStudyOrgan, () => complaints.entries(), neighboringOrgans);
 const complaints = mountComplaints({
   stage: view,
   figures,

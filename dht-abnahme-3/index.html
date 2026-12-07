@@ -27,7 +27,10 @@
   <header>
     <h1>Digital Health Twin</h1>
     <p>Schematische Darstellung · keine Diagnose · es werden keine Daten erfasst oder übertragen</p>
-    <a class="dashboard-link" href="#befunde">Befunde ansehen</a>
+    <div class="befunde-kurz">
+      <a class="dashboard-link" href="#befunde">Befunde ansehen</a>
+      <p id="befunde-kurzstatus"></p>
+    </div>
   </header>
   <section class="buehne">
     <div id="view" aria-label="3D-Figur; ziehen zum Drehen, Rad oder zwei Finger zum Zoomen"></div>
@@ -123,6 +126,7 @@
           <label>Struktur suchen <input id="befunde-suche" type="search" autocomplete="off"></label>
         </div>
         <p id="befunde-struktur" role="status"></p>
+        <div id="befunde-strukturdetails" hidden></div>
         <div id="befunde-suchergebnisse" class="gruppe"></div>
         <div id="befunde-abweichungen"></div>
         <div id="befunde-druck"></div>

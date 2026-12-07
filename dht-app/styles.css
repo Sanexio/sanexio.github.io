@@ -80,3 +80,9 @@ a{color:#0b6b6b}
 
 #vital-werte dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .65rem; }
 #vital-werte dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+.befunde-kurz { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem 1rem; }
+.befunde-kurz .dashboard-link { margin: 0; }
+#befunde-kurzstatus { margin: 0 0 .45rem; }
+#befunde-kurzstatus:empty { display: none; }
+#befunde-strukturdetails { padding: .5rem .75rem; background: #edf5f2; border-radius: .5rem; }
