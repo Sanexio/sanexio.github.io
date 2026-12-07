@@ -42,6 +42,36 @@
       <button type="button" data-dreh="1">Drehen ↷</button>
       <button type="button" id="ganz">Ganze Figur</button>
     </div>
+    <details id="physiologie">
+      <summary>Physiologische Abläufe</summary>
+      <label>Ablauf
+        <select id="physio-ablauf">
+          <option value="">Anatomie</option>
+          <option value="heart">Herzschlag</option>
+          <option value="circulation">Körperkreislauf</option>
+          <option value="pulmonary">Lungenkreislauf</option>
+          <option value="breathing">Atmung</option>
+          <option value="kidney">Niere und Harnfluss</option>
+          <option value="digestion">Verdauung</option>
+          <option value="lymph">Lymphknoten</option>
+          <option value="combined">Gekoppelte Organe</option>
+        </select>
+      </label>
+      <label id="physio-puls" hidden>Puls
+        <input id="puls" type="range" min="30" max="220" step="2" value="60">
+        <output for="puls"></output>
+      </label>
+      <label id="physio-atem" hidden>Atemfrequenz
+        <input id="atem" type="range" min="4" max="60" value="14">
+        <output for="atem"></output>
+      </label>
+      <div class="gruppe">
+        <button type="button" id="physio-pause" hidden>Pausieren</button>
+        <button type="button" id="physio-bissen" hidden>Schlucken</button>
+      </div>
+      <p id="physio-status" role="status"></p>
+      <p id="physio-phase"></p>
+    </details>
   </nav>
   <section class="studienbereich" aria-labelledby="studien-titel">
     <h2 id="studien-titel">Dashboard &amp; Anamnese</h2>
@@ -64,11 +94,11 @@
         <p><a href="/dht-test/index.html">Beschwerdeort auf der Figur markieren</a></p>
       </details>
     </div>
-    <p><a href="/dht-abnahme-3/viewer/">Anatomische Vertiefung</a> · <a href="/dht-abnahme-3/viewer/voll/health-graph.html">Gesundheitsgraph</a></p>
+    <p><a href="/dht-abnahme-3/viewer/">Anatomische Vertiefung</a> · <a href="/dht-test/voll/">Synthetische Modellansicht</a> · <a href="/dht-abnahme-3/viewer/voll/health-graph.html">Gesundheitsgraph</a></p>
   </section>
   <details>
     <summary>Darstellung und Abdeckung</summary>
-    <p>Figuren, Unterwäsche und anatomische Ebenen stammen aus denselben Netzdateien wie der aktuelle Stand der Apple-App. Im Browser ist die Auflösung teils geringer. Die bewegten Funktionsdarstellungen (etwa Herzschlag, Atmung, Verdauung), die weibliche Frisur und weitere Funktionen gibt es derzeit nur in der App. Mac-/iOS-Version folgt.</p>
+    <p>Figuren, Unterwäsche und anatomische Ebenen stammen aus denselben Netzdateien wie der aktuelle Stand der Apple-App. Im Browser ist die Auflösung teils geringer. Die Physiologie folgt synthetischen Darstellungszyklen. Gefäßpfade und Lymphknoten stammen aus dem männlichen Referenzatlas.</p>
     <p>Die weibliche Darstellung ist eine Teilansicht: Nicht alle Strukturen sind vorhanden.</p>
 
   </details>
