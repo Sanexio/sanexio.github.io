@@ -18,3 +18,28 @@ button:disabled{opacity:.5}
 .regler input{flex:1;min-width:160px}
 details{margin:8px 0;font-size:.9rem}
 a{color:#0b6b6b}
+
+.studienbereich {
+  margin-block: 1rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  background: white;
+  border: 1px solid #c9ded8;
+  border-radius: 12px;
+}
+.studienbereich h2 { margin-top: 0; }
+.studienbereich label { display: grid; gap: .35rem; margin-block: .85rem; }
+.studienbereich select {
+  max-width: 100%;
+  width: fit-content;
+  font: inherit;
+  color: inherit;
+  border: 1px solid #78938b;
+  border-radius: .4rem;
+  background: #f5faf8;
+  padding: .5rem;
+}
+.studienbereich svg { display: block; width: min(100%, 30rem); }
+.studienbereich table { width: min(100%, 30rem); border-collapse: collapse; }
+.studienbereich th, .studienbereich td { text-align: left; padding: .3rem .6rem; border-bottom: 1px solid #c9ded8; }
+.studienbereich dt { font-weight: 650; }
+.studienbereich dd { margin: 0 0 .65rem; }
