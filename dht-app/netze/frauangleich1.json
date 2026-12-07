@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "sourceSHA256": "917bbf2d541c71d1868bbc6d9d206da880f1e5f443b909a87d05d97f5d787bf2",
+  "garment": {
+    "fabric": "#4f5a64",
+    "band": "#434d56",
+    "roughness": 1,
+    "metalness": 0,
+    "offsetM": 0.0018,
+    "slipTop": 0.955,
+    "slipBottom": 0.785,
+    "slipLegRise": 0.105,
+    "braBottom": 1.168,
+    "braBandTop": 1.205,
+    "braCupTop": 1.315,
+    "strapInner": 0.092,
+    "strapOuter": 0.117,
+    "strapTop": 1.408
+  },
+  "hair": {
+    "style": "side",
+    "scale": [
+      0.88,
+      0.84,
+      0.98
+    ],
+    "translation": [
+      0,
+      0.25,
+      0.04
+    ]
+  },
+  "wrists": {
+    "method": "fixed-boundary harmonic source-patch smoothing",
+    "patch": "frauangleich1-wrists.json",
+    "normals": "frauangleich1-normals.bin"
+  },
+  "label": "Schematische Bestandsdarstellung; keine medizinische Bewertung.",
+  "units": "metres; display parameters only",
+  "face": {
+    "lip": [
+      1525,
+      5.5,
+      20,
+      110,
+      125
+    ]
+  },
+  "surfaces": {
+    "file": "frauangleich1-surfaces.bin",
+    "bytes": 3084192,
+    "sha256": "5d22790e87d7fed603f82ce2f27c79129b1b1951ecd280f2e3fc945f7553d398",
+    "views": {
+      "bodyPosition": {
+        "offset": 0,
+        "count": 54078,
+        "itemSize": 3,
+        "type": "Float32Array",
+        "bytes": 648936
+      },
+      "bodyFullIndex": {
+        "offset": 648936,
+        "count": 324432,
+        "itemSize": 1,
+        "type": "Uint16Array",
+        "bytes": 648864
+      },
+      "bodyIndex": {
+        "offset": 1297800,
+        "count": 321072,
+        "itemSize": 1,
+        "type": "Uint16Array",
+        "bytes": 642144
+      },
+      "bodyNormal": {
+        "offset": 1939944,
+        "count": 54078,
+        "itemSize": 3,
+        "type": "Float32Array",
+        "bytes": 648936
+      },
+      "clothPosition": {
+        "offset": 2588880,
+        "count": 9516,
+        "itemSize": 3,
+        "type": "Float32Array",
+        "bytes": 114192
+      },
+      "clothNormal": {
+        "offset": 2703072,
+        "count": 9516,
+        "itemSize": 3,
+        "type": "Float32Array",
+        "bytes": 114192
+      },
+      "clothSource": {
+        "offset": 2817264,
+        "count": 9516,
+        "itemSize": 3,
+        "type": "Float32Array",
+        "bytes": 114192
+      },
+      "clothIndex": {
+        "offset": 2931456,
+        "count": 56130,
+        "itemSize": 1,
+        "type": "Uint16Array",
+        "bytes": 112260
+      },
+      "browPosition": {
+        "offset": 3043716,
+        "count": 600,
+        "itemSize": 3,
+        "type": "Float32Array",
+        "bytes": 7200
+      },
+      "browNormal": {
+        "offset": 3050916,
+        "count": 600,
+        "itemSize": 3,
+        "type": "Float32Array",
+        "bytes": 7200
+      },
+      "browIndex": {
+        "offset": 3058116,
+        "count": 2910,
+        "itemSize": 1,
+        "type": "Uint16Array",
+        "bytes": 5820
+      },
+      "eye0Position": {
+        "offset": 3063936,
+        "count": 282,
+        "itemSize": 3,
+        "type": "Float32Array",
+        "bytes": 3384
+      },
+      "eye0Normal": {
+        "offset": 3067320,
+        "count": 282,
+        "itemSize": 3,
+        "type": "Float32Array",
+        "bytes": 3384
+      },
+      "eye0Index": {
+        "offset": 3070704,
+        "count": 1680,
+        "itemSize": 1,
+        "type": "Uint16Array",
+        "bytes": 3360
+      },
+      "eye1Position": {
+        "offset": 3074064,
+        "count": 282,
+        "itemSize": 3,
+        "type": "Float32Array",
+        "bytes": 3384
+      },
+      "eye1Normal": {
+        "offset": 3077448,
+        "count": 282,
+        "itemSize": 3,
+        "type": "Float32Array",
+        "bytes": 3384
+      },
+      "eye1Index": {
+        "offset": 3080832,
+        "count": 1680,
+        "itemSize": 1,
+        "type": "Uint16Array",
+        "bytes": 3360
+      }
+    }
+  }
+}
