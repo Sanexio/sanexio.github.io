@@ -105,6 +105,19 @@
         <p><a href="/dht-test/index.html">Beschwerdeort auf der Figur markieren</a></p>
       </details>
     </div>
+    <details id="stoffwechsel">
+      <summary>Stoffwechsel, Hormone &amp; Gasaustausch</summary>
+      <p>Synthetische Referenzverläufe. Wählen Sie ein Szenario und einen Zeitpunkt in der Modellzeit.</p>
+      <label>Szenario <select disabled><option>Wird geladen</option></select></label>
+      <label>Zeitpunkt <input type="range" min="0" max="0" value="0" disabled></label>
+      <p><output></output></p>
+      <p role="status"></p>
+      <table>
+        <caption>Modellwerte am gewählten Zeitpunkt</caption>
+        <thead><tr><th scope="col">Größe</th><th scope="col">Wert</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </details>
     <p><a href="/dht-abnahme-3/viewer/">Anatomische Vertiefung</a> · <a href="/dht-test/voll/">Synthetische Modellansicht</a> · <a href="/dht-abnahme-3/viewer/voll/health-graph.html">Gesundheitsgraph</a></p>
   </section>
   <details>
@@ -127,5 +140,6 @@
   </details>
 </main>
 <script type="module" src="/dht-app/app.js"></script>
+<script type="module" src="/dht-app/stoffwechsel.js"></script>
 </body>
 </html>
