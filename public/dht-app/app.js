@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { mountComplaints } from './beschwerden.js';
 import { mountFindings } from './befunde.js';
 import { mountStudy } from './studie.js';
+import { heartDisplay, tracerDisplay } from './funktionsansichten.js';
 import { mountPhysiology } from './physiologie.js';
 import {GLTFLoader} from '../dht-test/avatar/vendor/loaders/GLTFLoader.js';
 import {OrbitControls} from '../dht-test/avatar/vendor/controls/OrbitControls.js';
@@ -136,6 +137,20 @@ async function femaleShell() {
   return group;
 }
 
+const detailLayer = once(async key => {
+  const [figure, id] = key.split(':');
+  const body = figure === 'm' ? 'male' : 'female';
+  const url = id === 'heart-detail' ? new URL('organatlas/herz-' + body + '.glb', FEMALE_BASE)
+    : new URL('weiblich-hormon.glb', DATA);
+  const group = await glb(url);
+  for (const mesh of meshesOf(group)) {
+    const color = id === 'hormone' ? 0x4d527b : mesh.material.color;
+    mesh.material = mat({ color });
+  }
+  figures[figure].add(group);
+  return group;
+});
+
 const femaleLayer = once(async id => {
   if (id === 'haut') return femaleShell();
   const names = await femaleNames, group = new THREE.Group();
@@ -171,7 +186,7 @@ async function hull(figur) {
 function applyHull() {
   const groups = shell.get(state.figur);
   if (!groups) return;
-  const full = state.ebene === 'haut', a = full ? 1 : slider.value / 100;
+  const full = state.ebene === 'haut', a = full ? 1 : state.ebene === 'heart-detail' ? 0 : slider.value / 100;
   for (const g of groups) {
     g.visible = a > 0;
     g.traverse(o => {
@@ -248,11 +263,13 @@ async function show() {
     b.setAttribute('aria-pressed', b.dataset.ebene === ebene);
     b.disabled = figur === 'w' && b.dataset.ebene === 'gefaesse';
   }
-  slider.disabled = ebene === 'haut';
+  slider.disabled = ebene === 'haut' || ebene === 'heart-detail';
   document.body.dataset.ready = '';
   try {
     await hull(figur);
-    const layer = ebene === 'haut' ? null : await (figur === 'm' ? maleLayer : femaleLayer)(ebene);
+    const detail = ['heart-detail', 'hormone'].includes(ebene);
+    const layer = ebene === 'haut' ? null : detail ? await detailLayer(figur + ':' + ebene)
+      : await (figur === 'm' ? maleLayer : femaleLayer)(ebene);
     if (mine !== request) return;
     figures.m.visible = figur === 'm'; figures.w.visible = figur === 'w';
     const keep = new Set([...shell.get(figur), layer, complaints.roots[figur]]);
@@ -277,15 +294,43 @@ function home() {
 let anatomyView;
 const physiology = mountPhysiology({
   scene,
-  async open(mode, views) {
+  async open(mode, data) {
     complaints.cancel();
     const figure = state.figur;
+    const views = data.views;
     const vascular = mode === 'circulation' || mode === 'pulmonary';
-    if (figure === 'w' && (vascular || mode === 'lymph')) return null;
+    if ((figure === 'w' && (vascular || mode === 'lymph' || mode === 'nerve')) ||
+        (figure === 'm' && mode === 'hormone')) {
+      await show();
+      return null;
+    }
     anatomyView ||= { layer: state.ebene, position: camera.position.clone(), target: controls.target.clone() };
-    state.ebene = vascular ? 'gefaesse' : mode === 'lymph' ? 'lymph' : 'organ';
+    state.ebene = mode === 'heart-detail' || mode === 'hormone' ? mode : mode === 'nerve' ? 'nerven'
+      : vascular ? 'gefaesse' : mode === 'lymph' ? 'lymph' : 'organ';
     const layer = await show();
     if (!layer) return null;
+    const fitDetail = (box) => {
+      box.getCenter(controls.target);
+      const half = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+      const size = box.getSize(new THREE.Vector3());
+      const distance = Math.max(size.y, size.x / camera.aspect) / (2 * half) + size.z / 2;
+      camera.position.copy(controls.target).add(new THREE.Vector3(0, 0, distance * 1.15));
+      controls.update();
+    };
+    if (mode === 'heart-detail') {
+      const selector = $('#herz-struktur');
+      selector.value = 'all';
+      const animation = heartDisplay(layer, data.cardiacRates, selector);
+      const box = new THREE.Box3();
+      for (const mesh of meshesOf(layer)) if (mesh.visible) box.union(new THREE.Box3().setFromObject(mesh));
+      if (!box.isEmpty()) fitDetail(box);
+      return { animation };
+    }
+    if (mode === 'nerve' || mode === 'hormone') {
+      const animation = tracerDisplay(layer, scene, mode);
+      fitDetail(animation.bounds);
+      return { animation };
+    }
     const spec = views[mode === 'pulmonary' ? 'breathing' : mode];
     if (spec) {
       controls.target.fromArray(spec.target);

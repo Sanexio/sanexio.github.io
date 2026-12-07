@@ -9,6 +9,9 @@ const roles = {
 };
 const caption = {
   heart: 'Herzoberfläche · synthetischer Phasenverlauf',
+  'heart-detail': 'Originalnetze von Vorhöfen, Kammern und Klappen · modellhafte Bewegung und farbiger Klappenzustand',
+  nerve: 'Nervenimpuls auf einem belegten Nervenabschnitt',
+  hormone: 'Schematischer Hormontransport auf Originalgeometrie',
   breathing: 'Atemzyklus · schematische Bewegung vorhandener Lungennetze',
   circulation: 'Körpergefäße · ausgewählte Arterien (rot) und Venen (blau)',
   pulmonary: 'Lungengefäße · ausgewählte Arterien (rot) und Venen (blau)',
@@ -248,6 +251,7 @@ export function mountPhysiology({scene, open, restore}) {
     selector.value = '';
     status.textContent = phaseText.textContent = '';
     delete status.dataset.targets;
+    find('herz-auswahl').hidden = true;
     panel.hidden = find('physio-puls').hidden = find('physio-atem').hidden = pause.hidden = swallow.hidden = true;
     restore(restoreLayer);
   }
@@ -268,13 +272,15 @@ export function mountPhysiology({scene, open, restore}) {
       }).catch(error => { pending = null; throw error; });
       const data = await pending;
       if (mine !== generation) return;
-      const composition = await open(mode, data.views);
+      const composition = await open(mode, data);
       if (mine !== generation) return;
       if (!composition) {
-        status.textContent = 'Dieser Ablauf ist für die männliche Referenzfigur verfügbar.';
+        const figure = mode === 'hormone' ? 'weibliche' : 'männliche';
+        status.textContent = 'Dieser Ablauf ist für die ' + figure + ' Referenzfigur verfügbar.';
         return;
       }
-      animation = compose(mode, composition.layer, composition.figure, scene, data);
+      animation = composition.animation ?? compose(mode, composition.layer, composition.figure, scene, data);
+      find('herz-auswahl').hidden = mode !== 'heart-detail';
       active = mode;
       previous = undefined;
       vital = data.vital;
