@@ -1,0 +1,15 @@
+# FRAUANGLEICH1 – schematische weibliche Oberfläche
+
+Weibliche Bestands-Hülle „Figur A“, hm08-edited, MakeHuman CC0 1.0; unveränderte Quell-GLB assets/female-web.glb, SHA-256 917bbf2d541c71d1868bbc6d9d206da880f1e5f443b909a87d05d97f5d787bf2. Quell-/Lizenzbeleg wie in FRAUHAUT1: body/source.json und body/LICENSE.txt. https://github.com/makehumancommunity/makehuman .
+
+Slip/BH sind eine um 1,8 mm versetzte, im Material begrenzte Ableitung dieser CC0-Oberfläche. Stoff #4f5a64, Bund #434d56, roughness 1, metalness 0. Die Brauen verwenden dieselbe Oberfläche und den vorhandenen männlichen Brauenshader. Keine fremde Kleidung und kein KI-Generator.
+
+Die beiden Augen sind unabhängige Komponenten des unveränderten CC0-Quellnetzes. Iris/Pupille/Haut/Lippen/Brauen verwenden die vorhandenen Funktionen aus hautshader.js und die unveränderte gemeinsame haut-parameter.json. Weibliche Lippen-Einpassung ist ein Darstellungsparameter.
+
+Haar: vorhandene Unisex-Bestandsfrisur appearance/side.json; CC0-Ableitung Quaternius Universal Base Characters, Hair_SimpleParted. Exakt die in integr9 vorhandenen Geometrien und Texturen; nur weibliche Transformationen in frauangleich1.json. Vollständiger Bestandsnachweis und Ableitungsgeschichte in appearance/LICENSE.md. https://quaternius.com/packs/universalbasecharacters.html .
+
+Handgelenke: eigene diskrete harmonische Glättung zweier begrenzter CC0-Quellpatches. 182 Randpunkte fest, 2414 innere Punkte korrigiert, alle Originaldreiecke behalten. frauangleich1-normals.bin wird daraus mit computeVertexNormals und der unveränderten vorhandenen smoothHullNormals-Funktion reproduzierbar gebaut; keine zusätzliche Anatomie. Baurezept und Zahlen im Laufordner FRAUANGLEICH1/werkzeuge und belege/HANDGELENKE.json.
+
+Physiologie und Organatlas einschließlich vorhandener CC-BY-/CC-BY-SA-Lizenzvermerke bleiben unverändert. Diese Anpassungen dienen der schematischen Veranschaulichung, keiner medizinischen Bewertung.
+
+Die prüfsummengebundene Datei frauangleich1-surfaces.bin ist die vordekodierte, deterministische Ableitung derselben Hülle: vollständige Originaltopologie, lokale Handgelenkkorrekturen und unveränderte Quellpunkte außerhalb dieser Patches. Quelle ist durch SHA-256 an female-web.glb gebunden; der Browser prüft zusätzlich die SHA-256 des Renderpakets. Separate kompakte Oberflächen für Stoff, Brauen und Augen vermeiden Aufbauarbeit beim Figurenwechsel. Die Haut unter der identischen Stoffregion wird im Hautshader verdeckt; Organ-Outline und Quelltopologie bleiben erhalten.

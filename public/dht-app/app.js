@@ -1,0 +1,255 @@
+// DHT-Browserfassung: laedt dieselben Netze wie die Apple-App (Stand app/mvp3).
+import * as THREE from 'three';
+import {GLTFLoader} from '../dht-test/avatar/vendor/loaders/GLTFLoader.js';
+import {OrbitControls} from '../dht-test/avatar/vendor/controls/OrbitControls.js';
+import {MeshoptDecoder} from '../dht-test/avatar/vendor/meshopt/meshopt_decoder.js';
+
+const $ = s => document.querySelector(s);
+const view = $('#view'), status = $('#status'), nameBox = $('#name'), slider = $('#huelle');
+const FEMALE_BASE = new URL('../dht-test/avatar/', import.meta.url);
+const DATA = new URL('./netze/', import.meta.url);
+
+const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+view.append(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color().setRGB(.88, .94, .92, THREE.SRGBColorSpace);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x77706a, 1.7));
+const key = new THREE.DirectionalLight(0xffffff, 1.5); key.position.set(1.5, 2, 2.5);
+const fill = new THREE.DirectionalLight(0xffffff, .7); fill.position.set(-2, 1, -2);
+scene.add(key, fill);
+const camera = new THREE.PerspectiveCamera(30, 1, .01, 100);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+
+const state = {figur: 'm', ebene: 'haut'};
+const figures = {m: new THREE.Group(), w: new THREE.Group()};
+scene.add(figures.m, figures.w);
+
+const get = async (url, type = 'arrayBuffer') => {
+  const r = await fetch(url);
+  if (!r.ok) throw Error('Datei fehlt: ' + url.pathname);
+  return r[type]();
+};
+const once = fn => { const cache = new Map(); return k => {
+  if (!cache.has(k)) cache.set(k, fn(k).catch(e => { cache.delete(k); throw e; }));
+  return cache.get(k);
+}; };
+
+const mat = o => new THREE.MeshStandardMaterial({roughness: .93, metalness: 0, side: THREE.DoubleSide, ...o});
+const srgb = (r, g, b) => new THREE.Color().setRGB(r, g, b, THREE.SRGBColorSpace);
+
+// ---------- Laden (glTF-Binaer) ----------
+const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+const parse = (buffer, base) => new Promise((ok, no) => loader.parse(buffer, base.href, ok, no));
+const glb = async url => (await parse(await get(url), url)).scene;
+const meshesOf = scene => { const list = []; scene.traverse(o => { if (o.isMesh) list.push(o); }); return list; };
+
+
+// Passform der Unterhose wie NativeClothingFit.swift
+const smooth = (a, b, v) => { const t = Math.min(1, Math.max(0, (v - a) / (b - a))); return t * t * (3 - 2 * t); };
+const fit = (x, y, z) => [x, y - .065 * (1 - smooth(.80, .90, y)), z + .045 * smooth(0, .075, z) * (1 - smooth(.88, .96, y))];
+function fitClothing(g) {
+  const p = g.attributes.position, n = g.attributes.normal, h = 5e-5;
+  const J = new THREE.Matrix3(), v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i), y = p.getY(i), z = p.getZ(i), o = fit(x, y, z);
+    const c = [fit(x + h, y, z), fit(x, y + h, z), fit(x, y, z + h)].map(q => q.map((w, k) => (w - o[k]) / h));
+    J.set(c[0][0], c[1][0], c[2][0], c[0][1], c[1][1], c[2][1], c[0][2], c[1][2], c[2][2]).invert().transpose();
+    v.fromBufferAttribute(n, i).applyMatrix3(J);
+    if (v.lengthSq() > 1e-12) { v.normalize(); n.setXYZ(i, v.x, v.y, v.z); }
+    p.setXYZ(i, ...o);
+  }
+}
+
+// Hautteile, die vollstaendig unter dem Stoff liegen (wie NativeAtlasScene.swift)
+const UNDER_CLOTH = /590d32383494c0fc|5e1fd7bfcd9ec224/;
+
+const maleLayer = once(async id => {
+  const group = await glb(new URL(id + '.glb', DATA));
+  const material = id === 'haut' ? mat({color: srgb(.72, .51, .40)})
+    : id === 'unterhose' ? mat({vertexColors: true, roughness: 1})
+    : mat({vertexColors: true, roughness: id === 'augen' ? .55 : .85});
+  // Haut, die vollstaendig im Stoffbereich liegt, nicht zeichnen (sonst stoesst sie an den Hueften durch)
+  if (id === 'haut') material.onBeforeCompile = s => {
+    s.vertexShader = 'varying vec3 hautP;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nhautP=position;');
+    s.fragmentShader = 'varying vec3 hautP;\n' + s.fragmentShader.replace('#include <clipping_planes_fragment>',
+      '#include <clipping_planes_fragment>\nif(hautP.y>.668&&hautP.y<.928&&abs(hautP.x)<.2)discard;');
+  };
+  for (const mesh of meshesOf(group)) {
+    if (id === 'haut' && UNDER_CLOTH.test(mesh.userData.id)) { mesh.removeFromParent(); continue; }
+    mesh.material = material;
+    if (id === 'unterhose') { fitClothing(mesh.geometry); mesh.userData.label = ''; mesh.renderOrder = 2; }
+  }
+  figures.m.add(group);
+  return group;
+});
+
+
+// ---------- weiblich ----------
+const femaleWeb = get(new URL('female-web.json', FEMALE_BASE), 'json');
+const femaleNames = get(new URL('female-register.json', FEMALE_BASE), 'json').then(r =>
+  new Map(r.entries.map(e => [e.mesh, e.names?.de || e.names?.la || ''])));
+
+function garmentShader(g) { return `
+varying vec3 garmentP;
+float femaleGarment(vec3 p){
+ float ax=abs(p.x);
+ float low=${g.slipBottom}+${g.slipLegRise}*smoothstep(.035,.145,ax);
+ bool slip=ax<.215&&p.y>=low&&p.y<=${g.slipTop};
+ float cupTop=${g.braCupTop}-.055*exp(-pow(ax/.036,2.))-.025*smoothstep(.115,.17,ax);
+ bool front=p.z>.045;
+ bool bra=ax<(.139+.02*smoothstep(1.19,1.30,p.y))&&p.y>=${g.braBottom}&&p.y<=(front?cupTop:${g.braBandTop});
+ bool strap=ax>=${g.strapInner}&&ax<=${g.strapOuter}&&p.y>=${g.braBandTop}&&p.y<=${g.strapTop};
+ if(!(slip||bra||strap))return 0.;
+ return (slip&&p.y>${g.slipTop}-.018)||(bra&&p.y<${g.braBottom}+.014)?2.:1.;
+}`; }
+
+async function femaleShell() {
+  const [spec, shellScene] = await Promise.all([get(new URL('frauangleich1.json', DATA), 'json'), glb(new URL('weiblich-huelle.glb', DATA))]);
+  const parts = new Map(meshesOf(shellScene).map(o => [o.name, o.geometry]));
+  const group = new THREE.Group(), gm = spec.garment;
+  const body = parts.get('body');
+  const skin = mat({color: srgb(.66, .46, .34), roughness: .94});
+  skin.onBeforeCompile = s => {
+    s.vertexShader = 'varying vec3 garmentP;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\ngarmentP=position;');
+    s.fragmentShader = garmentShader(gm) + '\n' + s.fragmentShader.replace('#include <clipping_planes_fragment>', '#include <clipping_planes_fragment>\nif(femaleGarment(garmentP)>.5)discard;');
+  };
+  group.add(new THREE.Mesh(body, skin));
+  const cloth = parts.get('cloth');
+  cloth.setAttribute('garmentSource', cloth.attributes._garmentsource);
+  const cm = mat({color: gm.fabric, roughness: gm.roughness, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1});
+  cm.onBeforeCompile = s => {
+    s.uniforms.femaleBand = {value: new THREE.Color(gm.band)};
+    s.vertexShader = 'attribute vec3 garmentSource;varying vec3 garmentP;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\ngarmentP=garmentSource;');
+    s.fragmentShader = garmentShader(gm) + '\nuniform vec3 femaleBand;\n' + s.fragmentShader
+      .replace('#include <clipping_planes_fragment>', '#include <clipping_planes_fragment>\nfloat garmentKind=femaleGarment(garmentP);if(garmentKind<.5)discard;')
+      .replace('#include <color_fragment>', '#include <color_fragment>\nif(garmentKind>1.5)diffuseColor.rgb=femaleBand;');
+  };
+  const clothMesh = new THREE.Mesh(cloth, cm); clothMesh.renderOrder = 2; group.add(clothMesh);
+  for (const k of ['eye0', 'eye1']) group.add(new THREE.Mesh(parts.get(k), mat({color: 0x4a3b32, roughness: .5})));
+  figures.w.add(group);
+  return group;
+}
+
+const femaleLayer = once(async id => {
+  if (id === 'haut') return femaleShell();
+  const names = await femaleNames, group = new THREE.Group();
+  const specs = id === 'nerven' || id === 'gefaesse' ? null : (await femaleWeb).layers[id];
+  const urls = specs ? specs.map(s => new URL(s.file, FEMALE_BASE)) : id === 'nerven' ? [new URL('female-nerven-lod1.glb', DATA)] : [];
+  if (!urls.length) throw Error('NICHT_VORHANDEN');
+  let done = 0;
+  for (const url of urls) {
+    status.textContent = `Ebene wird geladen … ${done++}/${urls.length}`;
+    const gltf = await parse(await get(url), url);
+    gltf.scene.traverse(o => {
+      if (!o.isMesh) return;
+      if (!o.geometry.attributes.normal) o.geometry.computeVertexNormals();
+      const old = o.material;
+      o.material = mat({color: old.color, vertexColors: !!o.geometry.attributes.color, map: old.map});
+      o.userData.label = names.get(o.name) || names.get(o.parent?.name) || '';
+    });
+    group.add(gltf.scene);
+  }
+  figures.w.add(group);
+  return group;
+});
+
+// ---------- Anzeige ----------
+const shell = new Map();   // figur -> Huellgruppen
+async function hull(figur) {
+  if (!shell.has(figur)) shell.set(figur, figur === 'm'
+    ? await Promise.all(['haut', 'unterhose', 'augen'].map(maleLayer))
+    : [await femaleLayer('haut')]);
+  return shell.get(figur);
+}
+
+function applyHull() {
+  const groups = shell.get(state.figur);
+  if (!groups) return;
+  const full = state.ebene === 'haut', a = full ? 1 : slider.value / 100;
+  for (const g of groups) {
+    g.visible = a > 0;
+    g.traverse(o => {
+      if (!o.isMesh) return;
+      const m = o.material;
+      if (m.transparent !== a < 1) { m.transparent = a < 1; m.needsUpdate = true; }
+      m.opacity = a * (full ? 1 : .6); m.depthWrite = a === 1;
+      o.renderOrder = full ? o.renderOrder : 3;
+    });
+  }
+}
+
+let request = 0;
+async function show() {
+  const mine = ++request, {figur, ebene} = state;
+  nameBox.hidden = true;
+  status.textContent = 'Wird geladen …';
+  for (const b of document.querySelectorAll('[data-figur]')) b.setAttribute('aria-pressed', b.dataset.figur === figur);
+  for (const b of document.querySelectorAll('[data-ebene]')) {
+    b.setAttribute('aria-pressed', b.dataset.ebene === ebene);
+    b.disabled = figur === 'w' && b.dataset.ebene === 'gefaesse';
+  }
+  slider.disabled = ebene === 'haut';
+  document.body.dataset.ready = '';
+  try {
+    await hull(figur);
+    const layer = ebene === 'haut' ? null : await (figur === 'm' ? maleLayer : femaleLayer)(ebene);
+    if (mine !== request) return;
+    figures.m.visible = figur === 'm'; figures.w.visible = figur === 'w';
+    const keep = new Set([...shell.get(figur), layer]);
+    for (const g of figures[figur].children) g.visible = keep.has(g);
+    applyHull();
+    status.textContent = figur === 'w' && layer ? 'Weibliche Teilansicht – nicht alle Strukturen sind vorhanden.' : '';
+    document.body.dataset.ready = `${figur}-${ebene}`;
+  } catch (e) {
+    if (mine !== request) return;
+    console.error(e);
+    status.textContent = 'Diese Ansicht konnte nicht geladen werden. Bitte Seite neu laden.';
+  }
+}
+
+function home() {
+  controls.target.set(0, .88, 0);
+  const half = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  camera.position.set(0, .88, Math.max(.98 / half, .48 / (half * camera.aspect)));
+  controls.update();
+}
+function resize() {
+  const w = view.clientWidth, h = view.clientHeight;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.figur) { state.figur = b.dataset.figur; if (state.figur === 'w' && state.ebene === 'gefaesse') state.ebene = 'haut'; show(); }
+  else if (b.dataset.ebene) { state.ebene = b.dataset.ebene; show(); }
+  else if (b.dataset.dreh) {
+    const off = camera.position.clone().sub(controls.target).applyAxisAngle(new THREE.Vector3(0, 1, 0), b.dataset.dreh * Math.PI / 4);
+    camera.position.copy(controls.target).add(off); controls.update();
+  } else if (b.id === 'ganz') home();
+});
+slider.addEventListener('input', applyHull);
+
+// Antippen nennt die Struktur
+let down = null;
+renderer.domElement.addEventListener('pointerdown', e => down = [e.clientX, e.clientY]);
+renderer.domElement.addEventListener('pointerup', e => {
+  if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return;
+  const r = renderer.domElement.getBoundingClientRect(), ray = new THREE.Raycaster();
+  ray.setFromCamera(new THREE.Vector2((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2), camera);
+  const shown = o => { for (; o; o = o.parent) if (!o.visible) return false; return true; };
+  const hull = new Set(shell.get(state.figur) || []);
+  const targets = [];
+  figures[state.figur].children.filter(g => state.ebene === 'haut' || !hull.has(g)).forEach(g => g.traverse(o => { if (o.isMesh && shown(o)) targets.push(o); }));
+  const hit = ray.intersectObjects(targets, false)[0];
+  nameBox.hidden = !hit?.object.userData.label;
+  nameBox.textContent = hit?.object.userData.label || '';
+});
+
+new ResizeObserver(resize).observe(view);
+resize(); home();
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+show();

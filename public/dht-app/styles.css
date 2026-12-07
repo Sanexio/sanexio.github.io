@@ -1,0 +1,20 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7f7;color:#16282b;font:16px/1.45 system-ui,-apple-system,sans-serif}
+.app{max-width:900px;margin:0 auto;padding:12px}
+header h1{margin:0;font-size:1.35rem}
+header p{margin:2px 0 10px;color:#4d6266;font-size:.9rem}
+.buehne{position:relative;border-radius:14px;overflow:hidden;background:#e0f0eb;height:min(70vh,760px);min-height:420px}
+#view,#view canvas{width:100%;height:100%;display:block;touch-action:none}
+#status,#name{position:absolute;left:10px;margin:0;padding:4px 10px;border-radius:8px;background:#ffffffe8;font-size:.9rem}
+#status{bottom:10px}
+#name{top:10px;font-weight:600}
+#status:empty{display:none}
+.bedienung{display:grid;gap:8px;margin:10px 0}
+.gruppe{display:flex;flex-wrap:wrap;gap:6px}
+button{min-height:44px;padding:0 14px;border:1px solid #9fbfba;border-radius:10px;background:#fff;color:inherit;font:inherit;cursor:pointer}
+button[aria-pressed="true"]{background:#0b6b6b;border-color:#0b6b6b;color:#fff}
+button:disabled{opacity:.5}
+.regler{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.regler input{flex:1;min-width:160px}
+details{margin:8px 0;font-size:.9rem}
+a{color:#0b6b6b}
