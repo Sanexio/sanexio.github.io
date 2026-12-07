@@ -1,5 +1,6 @@
 // DHT-Browserfassung: laedt dieselben Netze wie die Apple-App (Stand app/mvp3).
 import * as THREE from 'three';
+import { mountStudy } from './studie.js';
 import {GLTFLoader} from '../dht-test/avatar/vendor/loaders/GLTFLoader.js';
 import {OrbitControls} from '../dht-test/avatar/vendor/controls/OrbitControls.js';
 import {MeshoptDecoder} from '../dht-test/avatar/vendor/meshopt/meshopt_decoder.js';
@@ -181,8 +182,39 @@ function applyHull() {
 }
 
 let request = 0;
+const focus = new Map();
+function clearFocus() {
+  for (const [mesh, material] of focus) {
+    mesh.material.dispose();
+    mesh.material = material;
+  }
+  focus.clear();
+}
+
+function highlightOrgans(group, label) {
+  group.traverse(mesh => {
+    if (!mesh.isMesh || mesh.userData.label !== label) return;
+    focus.set(mesh, mesh.material);
+    mesh.material = mesh.material.clone();
+    mesh.material.emissive.set(0x117d77);
+    mesh.material.emissiveIntensity = .75;
+  });
+  nameBox.textContent = label;
+  nameBox.hidden = !focus.size;
+  return focus.size > 0;
+}
+
+const study = mountStudy(async (id, label) => {
+  clearFocus();
+  nameBox.hidden = true;
+  if (id === 'all') return false;
+  state.ebene = 'organ';
+  const layer = await show();
+  return layer ? highlightOrgans(layer, label) : false;
+});
 async function show() {
   const mine = ++request, {figur, ebene} = state;
+  clearFocus();
   nameBox.hidden = true;
   status.textContent = 'Wird geladen …';
   for (const b of document.querySelectorAll('[data-figur]')) b.setAttribute('aria-pressed', b.dataset.figur === figur);
@@ -202,6 +234,7 @@ async function show() {
     applyHull();
     status.textContent = figur === 'w' && layer ? 'Weibliche Teilansicht – nicht alle Strukturen sind vorhanden.' : '';
     document.body.dataset.ready = `${figur}-${ebene}`;
+    return layer;
   } catch (e) {
     if (mine !== request) return;
     console.error(e);
@@ -247,6 +280,12 @@ renderer.domElement.addEventListener('pointerup', e => {
   const hit = ray.intersectObjects(targets, false)[0];
   nameBox.hidden = !hit?.object.userData.label;
   nameBox.textContent = hit?.object.userData.label || '';
+  if (state.ebene === 'organ' && !nameBox.hidden) {
+    clearFocus();
+    const group = figures[state.figur].children.find(node => node.visible && !hull.has(node));
+    if (group) highlightOrgans(group, nameBox.textContent);
+    study.selectOrgan(nameBox.textContent);
+  }
 });
 
 new ResizeObserver(resize).observe(view);

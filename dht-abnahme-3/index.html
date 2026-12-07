@@ -17,7 +17,7 @@
     grid-template-columns: minmax(0, 1fr) 230px;
     column-gap: 12px;
   }
-  .app > header, .app > details { grid-column: 1 / -1; }
+  .app > header, .app > details, .app > .studienbereich { grid-column: 1 / -1; }
   .bedienung { align-content: start; margin: 0; }
 }
 </style>
@@ -54,11 +54,34 @@
       <button type="button" id="ganz">Ganze Figur</button>
     </div>
   </nav>
+  <section class="studienbereich" aria-labelledby="studien-titel">
+    <h2 id="studien-titel">Dashboard &amp; Anamnese</h2>
+    <p>Synthetische Studiendaten · Beispielwerte und Beispielbeschwerden</p>
+    <button type="button" id="studie-laden" aria-controls="studien-dashboard" aria-expanded="false">Demodaten laden</button>
+    <p id="studie-status" role="status"></p>
+    <div id="studien-dashboard" hidden>
+      <label>Organstatus
+        <select id="studien-organ"></select>
+      </label>
+      <p id="studien-organstatus" role="status"></p>
+      <label>Messreihe
+        <select id="studien-reihe"></select>
+      </label>
+      <div id="studien-verlauf"></div>
+      <details>
+        <summary>Synthetische Anamnese</summary>
+        <label>Beispielbeschwerde <select id="studien-anamnese"></select></label>
+        <dl id="studien-beschwerde"></dl>
+        <p><a href="/dht-test/index.html">Beschwerdeort auf der Figur markieren</a></p>
+      </details>
+    </div>
+    <p><a href="/dht-abnahme-3/viewer/">Anatomische Vertiefung</a> · <a href="/dht-abnahme-3/viewer/voll/health-graph.html">Gesundheitsgraph</a></p>
+  </section>
   <details>
-    <summary>Was diese Browserfassung zeigt – und was nicht</summary>
+    <summary>Darstellung und Abdeckung</summary>
     <p>Figuren, Unterwäsche und anatomische Ebenen stammen aus denselben Netzdateien wie der aktuelle Stand der Apple-App. Im Browser ist die Auflösung teils geringer. Die bewegten Funktionsdarstellungen (etwa Herzschlag, Atmung, Verdauung), die weibliche Frisur und weitere Funktionen gibt es derzeit nur in der App. Mac-/iOS-Version folgt.</p>
     <p>Die weibliche Darstellung ist eine Teilansicht: Nicht alle Strukturen sind vorhanden.</p>
-    <p><a href="../dht-test/index.html">Beschwerdeort markieren (ältere Testansicht)</a></p>
+
   </details>
   <details>
     <summary>Quellen und Lizenzen</summary>
