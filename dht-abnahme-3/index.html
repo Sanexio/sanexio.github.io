@@ -1,12 +1,78 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Digital Health Twin – Körper erkunden</title>
+<meta name="robots" content="noindex, nofollow, noai, noimageai">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<title>Digital Health Twin – Vorschau 3</title>
-<style>html,body{height:100%;margin:0}iframe{display:block;width:100%;height:100dvh;border:0}</style>
+<link rel="stylesheet" href="/dht-app/styles.css">
+<script type="importmap">{"imports":{"three":"../dht-test/avatar/vendor/three.module.js"}}</script>
+<style>
+@media (min-width: 760px) {
+  .app {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 230px;
+    column-gap: 12px;
+  }
+  .app > header, .app > details { grid-column: 1 / -1; }
+  .bedienung { align-content: start; margin: 0; }
+}
+</style>
 </head>
-<body><iframe src="./viewer/index.html" title="Digital Health Twin Dashboard"></iframe></body>
+<body>
+<main class="app">
+  <header>
+    <h1>Digital Health Twin</h1>
+    <p>Schematische Darstellung · keine Diagnose · es werden keine Daten erfasst oder übertragen</p>
+  </header>
+  <section class="buehne">
+    <div id="view" aria-label="3D-Figur; ziehen zum Drehen, Rad oder zwei Finger zum Zoomen"></div>
+    <p id="status" role="status">Figur wird geladen …</p>
+    <p id="name" aria-live="polite" hidden></p>
+  </section>
+  <nav class="bedienung">
+    <div class="gruppe" role="group" aria-label="Figur">
+      <button type="button" data-figur="m" aria-pressed="true">Männlich</button>
+      <button type="button" data-figur="w" aria-pressed="false">Weiblich</button>
+    </div>
+    <div class="gruppe" id="ebenen" role="group" aria-label="Ebene">
+      <button type="button" data-ebene="haut" aria-pressed="true">Körper</button>
+      <button type="button" data-ebene="muskel" aria-pressed="false">Muskeln</button>
+      <button type="button" data-ebene="skelett" aria-pressed="false">Skelett</button>
+      <button type="button" data-ebene="organ" aria-pressed="false">Organe</button>
+      <button type="button" data-ebene="binde" aria-pressed="false">Bänder &amp; Sehnen</button>
+      <button type="button" data-ebene="nerven" aria-pressed="false">Nerven</button>
+      <button type="button" data-ebene="gefaesse" aria-pressed="false">Gefäße</button>
+    </div>
+    <label class="regler">Hülle über der Ebene <input id="huelle" type="range" min="0" max="100" value="0" disabled></label>
+    <div class="gruppe">
+      <button type="button" data-dreh="-1">↶ Drehen</button>
+      <button type="button" data-dreh="1">Drehen ↷</button>
+      <button type="button" id="ganz">Ganze Figur</button>
+    </div>
+  </nav>
+  <details>
+    <summary>Was diese Browserfassung zeigt – und was nicht</summary>
+    <p>Figuren, Unterwäsche und anatomische Ebenen stammen aus denselben Netzdateien wie der aktuelle Stand der Apple-App. Im Browser ist die Auflösung teils geringer. Die bewegten Funktionsdarstellungen (etwa Herzschlag, Atmung, Verdauung), die weibliche Frisur und weitere Funktionen gibt es derzeit nur in der App. Mac-/iOS-Version folgt.</p>
+    <p>Die weibliche Darstellung ist eine Teilansicht: Nicht alle Strukturen sind vorhanden.</p>
+    <p><a href="../dht-test/index.html">Beschwerdeort markieren (ältere Testansicht)</a></p>
+  </details>
+  <details>
+    <summary>Quellen und Lizenzen</summary>
+    <p>Atlas und weibliches Register: CC BY 4.0 – Kristen Browne, Heidi Schlehlein, HuBMAP, Courtesy of the U.S. National Library of Medicine. Anatomische Netze und Namenszuordnungen: Z-Anatomy, CC BY-SA 4.0; BodyParts3D, CC BY-SA 2.1 Japan. Weibliche Hülle: MakeHuman, CC0. Darstellung: three.js (MIT).</p>
+    <p>Vollständige Angaben:
+      <a href="/dht-app/lizenzen/atlas-attribution.txt">Atlas-Nachweise</a> ·
+      <a href="/dht-app/lizenzen/atlas-lizenzen.txt">Atlas-Lizenzen</a> ·
+      <a href="/dht-app/lizenzen/z-anatomy-license.txt">Z-Anatomy</a> ·
+      <a href="/dht-app/lizenzen/unterhose-herkunft.txt">Bekleidung männlich</a> ·
+      <a href="/dht-app/lizenzen/weiblich-attribution.txt">Weiblich: Nachweise</a> ·
+      <a href="/dht-app/lizenzen/weiblich-lizenzen.txt">Weiblich: Lizenzen</a> ·
+      <a href="/dht-app/lizenzen/weibliche-oberflaeche-quellen.txt">Weibliche Oberfläche</a>    </p>
+  </details>
+</main>
+<script type="module" src="/dht-app/app.js"></script>
+</body>
 </html>
