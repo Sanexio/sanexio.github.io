@@ -62,6 +62,9 @@
         <select id="physio-ablauf">
           <option value="">Anatomie</option>
           <option value="heart">Herzschlag</option>
+          <option value="heart-detail">Herzinnenraum und Klappen</option>
+          <option value="nerve">Nervenimpuls · männliche Referenz</option>
+          <option value="hormone">Hormontransport · weibliche Referenz</option>
           <option value="circulation">Körperkreislauf</option>
           <option value="pulmonary">Lungenkreislauf</option>
           <option value="breathing">Atmung</option>
@@ -83,6 +86,13 @@
         <button type="button" id="physio-pause" hidden>Pausieren</button>
         <button type="button" id="physio-bissen" hidden>Schlucken</button>
       </div>
+      <label id="herz-auswahl" hidden>Herzstrukturen
+        <select id="herz-struktur">
+          <option value="all">Kammern und Klappen</option>
+          <option value="valves">Klappen</option>
+          <option value="chambers">Vorhöfe und Kammern</option>
+        </select>
+      </label>
       <div id="vital-werte" hidden>
         <p>Synthetisches Modell</p>
         <div class="gruppe" role="group" aria-label="Modellzustand">
