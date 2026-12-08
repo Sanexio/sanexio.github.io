@@ -10,10 +10,36 @@ const anchors = new Map([
   ['org1:organ:heart', ['org1/heart.glb', [675,676,677,678,679,681,682,683,684,685,687,688,689,690]]],
 ]);
 
-const offsets = [
-  [0, 0], [-48, 0], [48, 0], [0, 48], [0, -48], [-48, 48], [48, 48], [-96, 0], [96, 0],
-  [-48, -48], [48, -48], [0, 96], [0, -96], [-48, 96], [48, 96], [-48, -96], [48, -96],
-];
+const markerRadius = 22;
+const markerSpacing = 56; // 44 px Klickfläche plus 12 px Abstand.
+
+function placeMarker(x, y, width, height, placed) {
+  const clamp = (value, size) => Math.max(markerRadius, Math.min(size - markerRadius, value));
+  const referenceX = clamp(x, width);
+  const referenceY = clamp(y, height);
+  const isFree = (cx, cy) => placed.every(([px, py]) =>
+    Math.abs(cx - px) >= markerSpacing - 1e-8 || Math.abs(cy - py) >= markerSpacing - 1e-8);
+  if (isFree(referenceX, referenceY)) return [referenceX, referenceY];
+
+  // Der nächste freie Punkt liegt auf einem Rand der gesperrten Flächen.
+  const columns = [referenceX];
+  const rows = [referenceY];
+  for (const [px, py] of placed) {
+    columns.push(clamp(px - markerSpacing, width), clamp(px + markerSpacing, width));
+    rows.push(clamp(py - markerSpacing, height), clamp(py + markerSpacing, height));
+  }
+  let best = [referenceX, referenceY];
+  let nearest = Infinity;
+  for (const cx of columns) {
+    for (const cy of rows) {
+      const distance = (cx - x) ** 2 + (cy - y) ** 2;
+      if (distance >= nearest || !isFree(cx, cy)) continue;
+      best = [cx, cy];
+      nearest = distance;
+    }
+  }
+  return best;
+}
 
 export function mountFindingMarkers(stage, open) {
   const overlay = document.createElement('div');
@@ -169,11 +195,7 @@ export function mountFindingMarkers(stage, open) {
     const placed = [];
     drawable.sort((a, b) => a.y - b.y || a.id.localeCompare(b.id));
     for (const { marker, x, y } of drawable) {
-      const [cx, cy] = offsets.map(([dx, dy]) => [
-        Math.max(22, Math.min(width - 22, x + dx)),
-        Math.max(22, Math.min(height - 22, y + dy)),
-      ]).find(([px, py]) => placed.every(([qx, qy]) => Math.abs(px - qx) >= 46 || Math.abs(py - qy) >= 46))
-        ?? [Math.max(22, Math.min(width - 22, x)), Math.max(22, Math.min(height - 22, y))];
+      const [cx, cy] = placeMarker(x, y, width, height, placed);
       placed.push([cx, cy]);
       const { control, line } = marker;
       control.style.left = cx + 'px';
