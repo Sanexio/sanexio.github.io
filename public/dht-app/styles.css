@@ -9,7 +9,7 @@ header p{margin:2px 0 10px;color:#4d6266;font-size:.9rem}
 #status{bottom:10px}
 #name{top:10px;font-weight:600}
 #status:empty{display:none}
-.bedienung{display:grid;gap:8px;margin:10px 0}
+.bedienung{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:10px 0}
 .gruppe{display:flex;flex-wrap:wrap;gap:6px}
 button{min-height:44px;padding:0 14px;border:1px solid #9fbfba;border-radius:10px;background:#fff;color:inherit;font:inherit;cursor:pointer}
 button[aria-pressed="true"]{background:#0b6b6b;border-color:#0b6b6b;color:#fff}
@@ -50,8 +50,8 @@ a{color:#0b6b6b}
   border: 1px solid #c9ded8;
   border-radius: 10px;
 }
-#physiologie select { max-width: 100%; font: inherit; margin: .45rem 0; }
-#physiologie label:not([hidden]) { display: grid; }
+#physiologie select { min-width: 0; max-width: 100%; font: inherit; margin: .45rem 0; }
+#physiologie label:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr); }
 #physiologie input { width: 100%; max-width: 13rem; }
 #physiologie p { margin: .35rem 0; }
 #physiologie p:empty { display: none; }
