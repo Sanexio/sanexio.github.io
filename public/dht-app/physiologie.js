@@ -1,5 +1,7 @@
 import * as THREE from 'three';
 import { cardiacFrame, phase, vitalClock } from './vitalmodell.js';
+import { breathAmount, renalAppearance, renalRibbons, thoraxMaterial, thoraxPosition, urinaryCycle } from './organbewegung.js';
+import { femaleDigestiveRules, installPeristalsis } from './darmbewegung.js';
 
 const roles = {
   heart: ['Herz'],
@@ -23,7 +25,7 @@ const caption = {
 const clamp = x => Math.max(0, Math.min(1, x));
 const smooth = x => clamp(x) ** 2 * (3 - 2 * clamp(x));
 
-function route(points, hue, speed, period) {
+function route(points, hue, speed, breathe) {
   const shape = points.map(point => new THREE.Vector3(...point));
   const line = new THREE.Line(
     new THREE.BufferGeometry().setFromPoints(shape),
@@ -42,8 +44,16 @@ function route(points, hue, speed, period) {
   const length = distances.at(-1);
   return {
     addTo(group) { group.add(line, pulse); },
-    update(time) {
-      const current = period ? time % period / period * length : time * speed % length;
+    update(time, amount) {
+      const current = time * speed % length;
+      if (breathe) {
+        const positions = line.geometry.getAttribute('position');
+        shape.forEach((base, i) => {
+          const moved = breathe(base, amount);
+          positions.setXYZ(i, moved.x, moved.y, moved.z);
+        });
+        positions.needsUpdate = true;
+      }
       let lo = 0, hi = shape.length - 1;
       while (hi - lo > 1) {
         const mid = Math.floor((lo + hi) / 2);
@@ -51,61 +61,52 @@ function route(points, hue, speed, period) {
         else hi = mid;
       }
       pulse.position.lerpVectors(shape[lo], shape[hi], (current - distances[lo]) / (distances[hi] - distances[lo] || 1));
+      if (breathe) pulse.position.copy(breathe(pulse.position, amount));
     },
   };
 }
 
-function digestionBand(mesh, rule) {
-  const start = new THREE.Vector3(...rule.start);
-  const direction = new THREE.Vector3(...rule.end).sub(start);
-  direction.divideScalar(direction.lengthSq());
-  const progress = {value: -1};
-  mesh.material.onBeforeCompile = shader => {
-    shader.uniforms.passageStart = {value: start};
-    shader.uniforms.passageDirection = {value: direction};
-    shader.uniforms.passageProgress = progress;
-    shader.vertexShader = 'varying vec3 passagePosition;\n' + shader.vertexShader.replace(
-      '#include <begin_vertex>',
-      '#include <begin_vertex>\npassagePosition = (modelMatrix * vec4(position, 1.0)).xyz;',
-    );
-    shader.fragmentShader = 'varying vec3 passagePosition;\nuniform vec3 passageStart, passageDirection;\nuniform float passageProgress;\n' +
-      shader.fragmentShader.replace('#include <emissivemap_fragment>', `
-        #include <emissivemap_fragment>
-        float d = dot(passagePosition - passageStart, passageDirection);
-        float band = 1.0 - smoothstep(0.0, 0.17, abs(clamp(d, 0.0, 1.0) - passageProgress));
-        totalEmissiveRadiance += vec3(0.015, 0.52, 0.31) * band;
-      `);
-  };
-  return progress;
-}
-
-function compose(mode, layer, figure, scene, data) {
+function compose(mode, layer, figure, scene, data, renalControls) {
   const overlay = new THREE.Group();
   scene.add(overlay);
-  const routes = [], urinary = [];
-  if (mode === 'circulation' || mode === 'pulmonary') {
-    for (const path of data.flows.filter(item => item.pulmonary === (mode === 'pulmonary'))) {
-      routes.push(route(path.points, path.type === 'Arterie' ? 0xf13c28 : 0x254de1, data.flowSpeed[path.type]));
+  const routes = [];
+  const pulmonary = mode === 'pulmonary';
+  const respiratory = { value: 0 };
+  const peristalsis = { value: 0 };
+  const bladderLevel = { value: 0 };
+  const clock = { wall: { value: 0 }, meal: { value: -1 } };
+  const renal = figure === 'm' && (mode === 'kidney' || mode === 'combined');
+  const cycle = renal ? urinaryCycle() : null;
+  let previousTime = 0;
+  if (mode === 'circulation' || pulmonary) {
+    for (const path of data.flows.filter(item => item.pulmonary === pulmonary)) {
+      const deform = pulmonary ? (point, amount) => thoraxPosition(point, amount, data.breath.displacement) : null;
+      routes.push(route(path.points, path.type === 'Arterie' ? 0xf13c28 : 0x254de1, data.flowSpeed[path.type], deform));
     }
   }
-  if (figure === 'm' && (mode === 'kidney' || mode === 'combined')) {
-    for (const path of data.renal.paths) urinary.push(route(path, 0xe6b708, 0, 20));
-  }
-  [...routes, ...urinary].forEach(path => path.addTo(overlay));
+  for (const path of routes) path.addTo(overlay);
+  if (renal) overlay.add(renalRibbons(data.urinary, respiratory, peristalsis));
 
   const selections = [];
   const original = [];
   const heartBox = new THREE.Box3();
-  const digestiveRules = new Map(data.digest.structures.map(rule => [rule.file, rule]));
   if (layer) layer.updateWorldMatrix(true, true);
+  const usesDigestion = mode === 'digestion' || mode === 'combined';
+  const digestiveRules = usesDigestion && figure === 'w' && layer
+    ? femaleDigestiveRules(layer, data.motion.digestion)
+    : new Map(data.digest.structures.map(rule => [rule.file, rule]));
+  const renalRules = new Map(data.urinary.structures.map(rule => [rule.file, rule.role]));
   layer?.traverse(mesh => {
     if (!mesh.isMesh) return;
     const label = mesh.userData.label;
     const targets = mode === 'combined' ? Object.values(roles).flat() : roles[mode];
-    const rule = ['digestion', 'combined'].includes(mode) && digestiveRules.get(mesh.userData.id);
-    const record = {mesh, visible: mesh.visible, position: mesh.position.clone(), scale: mesh.scale.clone(), material: mesh.material};
+    const rule = usesDigestion && digestiveRules.get(mesh.userData.id);
+    const renalRole = renal && renalRules.get(mesh.userData.id);
+    const record = {mesh, visible: mesh.visible, position: mesh.position.clone(), scale: mesh.scale.clone(), material: mesh.material, geometry: mesh.geometry};
     original.push(record);
-    if (mode === 'lymph' || rule || targets?.includes(label)) {
+    if (pulmonary) {
+      mesh.material = thoraxMaterial(mesh, respiratory, data.breath.displacement);
+    } else if (mode === 'lymph' || rule || renalRole || targets?.includes(label)) {
       mesh.material = mesh.material.clone();
       mesh.material.emissive.set(mode === 'lymph' ? 0x338a52 : 0x28635e);
       const bounds = new THREE.Box3().setFromObject(mesh);
@@ -113,8 +114,11 @@ function compose(mode, layer, figure, scene, data) {
       if (label === 'Herz') heartBox.union(bounds);
       if (rule) {
         record.digestiveRole = rule.role;
-        record.band = digestionBand(mesh, rule);
+        record.band = { value: -1 };
+        mesh.geometry = mesh.geometry.clone();
+        installPeristalsis(mesh, rule, data.motion.digestion, clock, record.band);
       }
+      if (renalRole) renalAppearance(mesh, bladderLevel, renalRole === 'bladder');
       selections.push(record);
     } else if (targets) {
       mesh.visible = false;
@@ -122,14 +126,27 @@ function compose(mode, layer, figure, scene, data) {
   });
   const heartCenter = heartBox.isEmpty() ? null : heartBox.getCenter(new THREE.Vector3());
   return {
-    targets: selections.length + routes.length + urinary.length,
+    targets: selections.length + routes.length + (renal ? data.urinary.paths.length : 0),
+    renal: cycle,
+    spatialTargets: selections.filter(item => item.band).length,
     update(frame, mealTime) {
       const { seconds: time, heartRate: bpm, heartPhase, breathPhase: breath } = frame;
       const cardiac = cardiacFrame(data.cardiacRates, bpm, heartPhase);
       const beat = cardiac.force;
       const inspiration = data.vital.breathing.inspirationFraction;
       const inflation = breath < inspiration ? smooth(breath / inspiration) : 1 - smooth((breath - inspiration) / (1 - inspiration));
+      respiratory.value = breathAmount(frame, inspiration);
       const meal = mealTime === null ? -1 : time - mealTime;
+      clock.wall.value = frame.gutSeconds;
+      clock.meal.value = meal;
+      const urinary = cycle?.advance(time - previousTime, Number(renalControls.rate.value));
+      previousTime = time;
+      if (urinary) {
+        const { yMin, yMax } = data.urinary.bladder;
+        peristalsis.value = urinary.wave;
+        bladderLevel.value = urinary.volume <= 0 ? yMin - .001 : yMin + (yMax - yMin) * urinary.volume / urinary.capacity;
+        renalControls.empty.disabled = urinary.emptying || urinary.volume <= 0;
+      }
       const rates = data.digest.transitHours;
       const timeScale = 3600 / data.digest.transitTimeScale;
       const swallow = data.digest.swallowSeconds;
@@ -139,9 +156,6 @@ function compose(mode, layer, figure, scene, data) {
       const digestiveLabel = ['Speiseröhre', 'Magen', 'Dünndarm', 'Dickdarm'][mealIndex];
       const digestiveRole = ['esophagus', 'stomach', 'small', 'colon'][mealIndex];
       const progress = mealIndex < 0 ? -1 : (meal - (mealStages[mealIndex - 1] || 0)) / durations[mealIndex];
-      const fillSeconds = 500 / (62.5 / 3600 * 60);
-      const renalTime = time % (fillSeconds + 6);
-      const fill = renalTime <= fillSeconds ? renalTime / fillSeconds : 1 - (renalTime - fillSeconds) / 6;
       for (const item of selections) {
         const {mesh, position, scale, center} = item;
         const label = mesh.userData.label;
@@ -171,26 +185,28 @@ function compose(mode, layer, figure, scene, data) {
             if (item.digestiveRole === 'bile' && mealIndex >= 1) item.band.value = time % data.digest.bileVisualPeriodSeconds / data.digest.bileVisualPeriodSeconds;
           }
           mesh.material.emissiveIntensity = label === digestiveLabel ? .45 + .5 * Math.sin(Math.PI * waves) : .18;
-        } else if (label === 'Harnblase') {
-          mesh.material.emissive.set(0xd4a01a);
-          mesh.material.emissiveIntensity = .1 + fill;
+        } else if (renal && label === 'Harnblase') {
+          mesh.material.emissiveIntensity = 0;
         } else {
           mesh.material.emissiveIntensity = .22 + .2 * inflation;
         }
       }
-      routes.forEach(path => path.update(frame.flowTime));
-      urinary.forEach(path => path.update(time));
+      routes.forEach(path => path.update(frame.flowTime, respiratory.value));
       if (mode === 'heart') return cardiac.label;
-      if (mode === 'breathing') return breath < inspiration ? 'Einatmung' : 'Ausatmung';
+      if (mode === 'breathing' || pulmonary) return breath < inspiration ? 'Einatmung' : 'Ausatmung';
       if (mode === 'digestion') return digestiveLabel || (meal < 0 ? 'Schlucken startet die Passage' : 'Durchlauf abgeschlossen');
-      if (mode === 'kidney') return 'Harnblase · ' + Math.round(500 * fill) + ' / 500 ml · Zeitraffer ×60';
+      if (urinary) return 'Harnblase · ' + Math.round(urinary.volume) + ' / ' + urinary.capacity
+        + ' ml · ' + (urinary.emptying ? 'Entleerung' : 'Füllung') + ' · Zeitraffer ×' + urinary.timeLapse;
+      if (mode === 'kidney') return 'Harnwege · schematische Harnflussdarstellung für die männliche Referenz verfügbar.';
       return '';
     },
     close() {
       scene.remove(overlay);
       overlay.traverse(node => { node.geometry?.dispose(); node.material?.dispose(); });
       for (const item of original) {
-        const {mesh, visible, position, scale, material} = item;
+        const {mesh, visible, position, scale, material, geometry} = item;
+        if (mesh.geometry !== geometry) mesh.geometry.dispose();
+        mesh.geometry = geometry;
         if (mesh.material !== material) mesh.material.dispose();
         mesh.material = material;
         mesh.position.copy(position);
@@ -206,6 +222,9 @@ export function mountPhysiology({scene, open, restore}) {
   const selector = find('physio-ablauf'), status = find('physio-status'), phaseText = find('physio-phase');
   const pause = find('physio-pause'), swallow = find('physio-bissen'), pulse = find('puls'), breath = find('atem');
   const panel = find('vital-werte');
+  const renalControls = { rate: find('harn-rate'), empty: find('harn-entleeren'), panel: find('harn-bedienung') };
+  renalControls.empty.addEventListener('click', () => animation?.renal?.empty());
+  renalControls.rate.addEventListener('input', () => { find('harn-rate-wert').value = renalControls.rate.value + ' ml/h'; });
   const outputs = ['puls', 'atem', 'tiefe', 'hzv', 'darm'].map(key => find('vital-' + key));
   const decimal = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 2 });
   function values(frame) {
@@ -253,6 +272,8 @@ export function mountPhysiology({scene, open, restore}) {
     selector.value = '';
     status.textContent = phaseText.textContent = '';
     delete status.dataset.targets;
+    delete status.dataset.spatialTargets;
+    renalControls.panel.hidden = true;
     find('herz-auswahl').hidden = true;
     panel.hidden = find('physio-puls').hidden = find('physio-atem').hidden = pause.hidden = swallow.hidden = true;
     restore(restoreLayer);
@@ -268,9 +289,10 @@ export function mountPhysiology({scene, open, restore}) {
     try {
       pending ||= Promise.all([
         load('./physiologie-daten.json'), load('./vitalkopplung.json'), load('./vitalherzphasen.json'),
-      ]).then(([data, vital, cardiac]) => {
+        load('./organbewegung.json'), load('./harnwege.json'),
+      ]).then(([data, vital, cardiac, motion, urinary]) => {
         if (cardiac.rates.length !== 191) throw new Error('Unvollständige Herzphasen');
-        return { ...data, vital, cardiacRates: cardiac.rates };
+        return { ...data, vital, cardiacRates: cardiac.rates, motion, urinary };
       }).catch(error => { pending = null; throw error; });
       const data = await pending;
       if (mine !== generation) return;
@@ -284,7 +306,8 @@ export function mountPhysiology({scene, open, restore}) {
         status.textContent = 'Dieser Ablauf ist für die ' + figure + ' Referenzfigur verfügbar.';
         return;
       }
-      animation = composition.animation ?? compose(mode, composition.layer, composition.figure, scene, data);
+      animation = composition.animation ?? compose(mode, composition.layer, composition.figure, scene, data, renalControls);
+      renalControls.panel.hidden = !animation.renal;
       find('herz-auswahl').hidden = mode !== 'heart-detail';
       activePanel = composition.panel;
       if (activePanel) activePanel.hidden = false;
@@ -301,6 +324,7 @@ export function mountPhysiology({scene, open, restore}) {
       panel.hidden = find('physio-puls').hidden = find('physio-atem').hidden = false;
       status.textContent = animation.targets ? (animation.caption ?? caption[mode]) : 'In dieser Figur ohne passendes Netz.';
       status.dataset.targets = animation.targets;
+      if (animation.spatialTargets) status.dataset.spatialTargets = animation.spatialTargets;
     } catch (error) {
       if (mine !== generation) return;
       console.error(error);
