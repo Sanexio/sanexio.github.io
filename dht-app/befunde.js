@@ -85,7 +85,15 @@ function historyTable(parent, points) {
   }
 }
 
-export function mountFindings(showOrgan, complaints, nearby, showComplaint) {
+const layerNames = {
+  haut: 'Körperhülle', haare: 'Haare', muskel: 'Muskeln', skelett: 'Skelett',
+  organ: 'Organe', binde: 'Bänder und Sehnen', nerven: 'Nerven', gefaesse: 'Gefäße',
+  lymph: 'Lymphsystem', faszien: 'Faszien', urinary: 'Harnsystem', reproductive: 'Fortpflanzungsorgane',
+};
+const folded = value => value?.toLocaleLowerCase('de-DE') ?? '';
+const contains = (entry, query) => [entry.title, entry.id, entry.latin, ...entry.names, ...entry.aliases].some(term => folded(term).includes(query));
+
+export function mountFindings(showOrgan, complaints, nearby, showComplaint, anatomy) {
   const get = id => document.getElementById('befunde-' + id);
   const selectDate = get('termin');
   const selectOrgan = get('organ');
@@ -95,6 +103,22 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint) {
   let focusRequest = 0;
   const expanded = new Set();
   const names = new Map();
+  let catalogPromise, searchRequest = 0;
+  function loadCatalog() {
+    catalogPromise ??= fetch(new URL('./strukturkatalog.json', import.meta.url)).then(async response => {
+      if (!response.ok) throw new Error('Strukturkatalog fehlt.');
+      const catalog = await response.json();
+      catalog.lookup = Object.fromEntries(['male','female'].map(figure => [figure, {
+        ids: new Map(catalog[figure].map(entry => [entry.id, entry])),
+        meshes: new Map(catalog[figure].flatMap(entry => entry.web.map(id => [id, entry]))),
+      }]));
+      return catalog;
+    }).catch(error => {
+      catalogPromise = undefined;
+      throw error;
+    });
+    return catalogPromise;
+  }
 
   function pointsFor(id) {
     return exams.filter(exam => exam.zeitpunkt <= selectDate.value).flatMap(exam => {
@@ -184,17 +208,105 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint) {
     });
   }
 
-  function search() {
+  async function detailAtlas(entry, catalog, figure) {
+    const token = ++focusRequest;
+    const location = get('strukturdetails');
+    location.replaceChildren();
+    location.hidden = false;
+    structure.textContent = entry.title;
+    node('h3', entry.title, location);
+    node('p', [entry.latin, layerNames[entry.layer], entry.id].filter(Boolean).join(' · '), location);
+    const aliases = [...new Set(entry.names)].filter(name => name !== entry.title && name !== entry.latin);
+    if (aliases.length) node('p', aliases.join(' · '), location);
+    const binding = catalog.lexicon[entry.id];
+    if (binding) {
+      node('h4', binding[0], location);
+      node('p', binding[1], location);
+      node('small', binding[2], location);
+    }
+    if (entry.credit) node('p', [entry.credit, entry.license].filter(Boolean).join(' · '), location);
+    button('Befunde anzeigen', location, async () => {
+      if (organs.has(entry.id)) {
+        await focus(entry.id, true);
+      } else {
+        const label = entry.title;
+        if (!Array.from(selectOrgan.options).some(option => option.value === entry.id)) {
+          selectOrgan.append(new Option(label, entry.id));
+        }
+        selectOrgan.value = entry.id;
+        render();
+        groups.scrollIntoView({ block: 'nearest' });
+      }
+    });
+    const adjacent = entry.web.length ? await anatomy.show(entry, figure) : [];
+    if (token !== focusRequest) return;
+    if (adjacent === null || !entry.web.length) {
+      node('p', 'Für diese Struktur ist in dieser Browseransicht kein eigenes Netz zugeordnet.', location);
+      return;
+    }
+    const lookup = catalog.lookup[figure];
+    const neighbors = [...new Set(adjacent.map(id => lookup.ids.get(id) ?? lookup.meshes.get(id)).filter(Boolean))]
+      .filter(other => other !== entry).slice(0, 4);
+    if (neighbors.length) {
+      const details = node('details', undefined, location);
+      node('summary', 'Benachbarte Strukturen', details);
+      const buttons = node('div', undefined, details);
+      buttons.className = 'gruppe';
+      for (const neighbor of neighbors) button(neighbor.title, buttons, () => detailAtlas(neighbor, catalog, figure));
+    }
+  }
+
+  async function search() {
     const results = get('suchergebnisse');
+    const serial = ++searchRequest;
     results.replaceChildren();
-    const query = get('suche').value.trim().toLocaleLowerCase('de');
+    const query = folded(get('suche').value.trim());
     if (!query) return;
-    const matches = [...organs].filter(([id, label]) => {
+    const legacy = [...organs].filter(([id, label]) => {
       const entry = names.get(id);
-      return [label, entry?.latein, ...(entry?.namen || [])].some(term => term?.toLocaleLowerCase('de').includes(query));
+      return [label, entry?.latein, ...(entry?.namen || [])].some(term => folded(term).includes(query));
     }).slice(0, 8);
-    for (const [id, label] of matches) button(label, results, () => focus(id, true));
-    if (!results.childElementCount) node('p', 'Keine zugeordnete Struktur gefunden.', results);
+    const figure = anatomy.figure();
+    let catalog;
+    try {
+      catalog = await loadCatalog();
+    } catch (error) {
+      if (serial !== searchRequest) return;
+      for (const [id, label] of legacy) button(label, results, () => focus(id, true));
+      node('p', error.message, results);
+      return;
+    }
+    if (serial !== searchRequest || figure !== anatomy.figure()) return;
+    for (const [id, label] of legacy) button(label, results, async () => {
+      const token = focusRequest + 1;
+      await focus(id, true);
+      const binding = catalog.lexicon[id];
+      if (binding && token === focusRequest && selectOrgan.value === id) {
+        node('h4', binding[0], get('strukturdetails'));
+        node('p', binding[1], get('strukturdetails'));
+        node('small', binding[2], get('strukturdetails'));
+      }
+    });
+    const known = new Set(legacy.map(([id]) => id));
+    const matches = catalog[figure].filter(entry => !known.has(entry.id) && contains(entry, query));
+    matches.sort((a, b) => Number(folded(b.title) === query || folded(b.id) === query)
+      - Number(folded(a.title) === query || folded(a.id) === query) || a.title.localeCompare(b.title, 'de'));
+    const heading = node('p', matches.length + legacy.length + ' Treffer', results);
+    heading.className = 'struktur-trefferzahl';
+    let shown = 0;
+    function page() {
+      results.querySelector('[data-weitere]')?.remove();
+      for (const entry of matches.slice(shown, shown + 24)) {
+        const side = entry.id.endsWith(':L') ? 'links' : entry.id.endsWith(':R') ? 'rechts' : '';
+        const title = side && !folded(entry.title).includes(side) ? entry.title + ' ' + side : entry.title;
+        const result = button(title + ' · ' + (layerNames[entry.layer] ?? entry.layer), results,
+          () => detailAtlas(entry, catalog, figure));
+        result.dataset.struktur = entry.id;
+      }
+      shown += 24;
+      if (shown < matches.length) button('Weitere Treffer', results, page).dataset.weitere = '';
+    }
+    page();
   }
 
   function render() {
@@ -382,6 +494,7 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint) {
   });
 
   return {
+    figureChanged() { if (get('suche').value.trim()) search(); },
     complaintsChanged() {
       if (!exams.length) return;
       renderTimeline();

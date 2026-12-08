@@ -261,7 +261,44 @@ function neighboringOrgans() {
   });
   return [...known].sort((a, b) => a[1] - b[1]).slice(0, 4).map(([label]) => label);
 }
-const findings = mountFindings(focusStudyOrgan, () => complaints.entries(), neighboringOrgans, id => complaints.show(id));
+async function showAtlasStructure(entry, figure) {
+  if (figure !== (state.figur === 'm' ? 'male' : 'female')) return null;
+  const layerID = ['urinary','reproductive'].includes(entry.layer) ? 'organ' : entry.layer;
+  const supported = new Set(['haut','muskel','skelett','organ','binde','nerven','gefaesse','lymph']);
+  if (!supported.has(layerID)) return null;
+  physiology.stop(false);
+  complaints.cancel();
+  state.ebene = layerID;
+  const expected = request + 1;
+  const layer = await show();
+  if (expected !== request) return null;
+  const group = layer ?? shell.get(state.figur)?.[0];
+  const meshIDs = new Set(entry.web);
+  const related = [];
+  let center;
+  group?.traverse(mesh => {
+    if (!mesh.isMesh || !mesh.userData.id) return;
+    const bounds = new THREE.Box3().setFromObject(mesh);
+    const position = bounds.getCenter(new THREE.Vector3());
+    if (meshIDs.has(mesh.userData.id)) {
+      focus.set(mesh, mesh.material);
+      mesh.material = mesh.material.clone();
+      mesh.material.emissive.set(0x117d77);
+      mesh.material.emissiveIntensity = .75;
+      center ??= position;
+    } else {
+      related.push({ id: mesh.userData.id, position });
+    }
+  });
+  if (!center) return null;
+  nameBox.textContent = entry.title;
+  nameBox.hidden = false;
+  return related.sort((a, b) => a.position.distanceToSquared(center) - b.position.distanceToSquared(center))
+    .map(item => item.id);
+}
+
+const findings = mountFindings(focusStudyOrgan, () => complaints.entries(), neighboringOrgans,
+  id => complaints.show(id), { figure: () => state.figur === 'm' ? 'male' : 'female', show: showAtlasStructure });
 const complaints = mountComplaints({
   stage: view,
   figures,
@@ -269,7 +306,9 @@ const complaints = mountComplaints({
   onChange: () => findings.complaintsChanged(),
   async showBody(figure, point) {
     physiology.stop(false);
+    const switched = state.figur !== figure;
     state.figur = figure;
+    if (switched) findings.figureChanged();
     state.ebene = 'haut';
     const expected = request + 1;
     await show();
@@ -426,6 +465,7 @@ document.addEventListener('click', e => {
   if (b.dataset.figur) {
     physiology.stop(false);
     state.figur = b.dataset.figur;
+    findings.figureChanged();
 
     show();
   }
