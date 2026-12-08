@@ -158,3 +158,22 @@ a{color:#0b6b6b}
 }
 .befundmarker-faecher button { min-height: 44px; }
 .befundmarker [hidden], .befundmarker[hidden] { display: none; }
+
+#stoff-versuch-eingaben {
+  min-inline-size: 0;
+  margin: 0;
+  padding: .5rem .85rem .85rem;
+  border: 1px solid #c9ded8;
+  border-radius: 10px;
+}
+#stoff-versuch-eingaben input[type="number"] {
+  width: 8rem;
+  max-width: 100%;
+  min-height: 44px;
+  padding: .5rem;
+  border: 1px solid #78938b;
+  border-radius: .4rem;
+  background: #f5faf8;
+  color: inherit;
+  font: inherit;
+}
