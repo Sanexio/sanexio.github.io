@@ -120,3 +120,41 @@ a{color:#0b6b6b}
 #ellenbogen-view { height: min(50vh, 23rem); min-height: 180px; background: #e4eeed; }
 #ellenbogen-view canvas { width: 100%; height: 100%; display: block; touch-action: none; }
 #ellenbogen-dialog label { min-height: 40px; align-content: center; }
+
+#view { position: relative; }
+.befundmarker { position: absolute; inset: 0; pointer-events: none; }
+.befundmarker > button, .befundmarker-faecher {
+  position: absolute;
+  pointer-events: auto;
+}
+.befundmarker button { touch-action: manipulation; }
+.befundmarker > button {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  border: 2px solid #13746c;
+  border-radius: 50%;
+  background: #d6f5e6;
+  color: #152b26;
+  font-weight: 750;
+}
+.befundmarker > button.abweichend { background: #fff0cc; }
+.befundmarker button:focus-visible { outline: 3px solid #173b58; outline-offset: 2px; }
+.befundmarker-linie {
+  position: absolute;
+  height: 2px;
+  transform-origin: left center;
+  background: #13746c;
+}
+.befundmarker-faecher {
+  display: grid;
+  gap: 4px;
+  max-width: calc(100% - 12px);
+  padding: 4px;
+  border: 1px solid #13746c;
+  border-radius: 10px;
+  background: #f5faf8;
+}
+.befundmarker-faecher button { min-height: 44px; }
+.befundmarker [hidden], .befundmarker[hidden] { display: none; }

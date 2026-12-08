@@ -4,6 +4,7 @@ import { hormoneExamples, reflexDisplay } from './reflex-und-hormone.js';
 import { mountElbow } from './ellenbogen.js';
 import { mountComplaints } from './beschwerden.js';
 import { mountFindings } from './befunde.js';
+import { mountFindingMarkers } from './befundmarker.js';
 import { mountStudy } from './studie.js';
 import { femaleCircuit, femaleLymph } from './weibliche-physiologie.js';
 import { heartDisplay, tracerDisplay } from './funktionsansichten.js';
@@ -32,6 +33,10 @@ const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true;
 
 const state = {figur: 'm', ebene: 'haut'};
+const findingsOnFigure = $('#befunde-auf-figur');
+const findingsHull = '23'; // Bestehender Hüllenregler: 23 % × 0,6 ≈ native Deckkraft 0,14.
+let markerMode = false;
+let automaticHull = false;
 const depth = $('#tiefenstufe');
 const depthButtons = ['haut', 'muskel', 'gefaesse', 'nerven', 'organ', 'binde', 'skelett']
   .map(layer => $('#ebenen [data-ebene="' + layer + '"]'));
@@ -224,6 +229,19 @@ function applyHull() {
   }
 }
 
+function setMarkerMode(enabled) {
+  markerMode = enabled;
+  findingsOnFigure.setAttribute('aria-pressed', String(enabled));
+  if (enabled && Number(slider.value) === 0) {
+    slider.value = findingsHull;
+    automaticHull = true;
+  }
+  if (!enabled) {
+    if (automaticHull) slider.value = 0;
+    automaticHull = false;
+  }
+}
+
 let request = 0;
 const focus = new Map();
 function clearFocus() {
@@ -310,8 +328,9 @@ async function showAtlasStructure(entry, figure) {
     .map(item => item.id);
 }
 
+const findingMarkers = mountFindingMarkers(view, (...args) => findings.openMarker(...args));
 const findings = mountFindings(focusStudyOrgan, () => complaints.entries(), neighboringOrgans,
-  id => complaints.show(id), { figure: () => state.figur === 'm' ? 'male' : 'female', show: showAtlasStructure });
+  id => complaints.show(id), { figure: () => state.figur === 'm' ? 'male' : 'female', show: showAtlasStructure }, findingMarkers.set);
 const complaints = mountComplaints({
   stage: view,
   figures,
@@ -335,6 +354,7 @@ const complaints = mountComplaints({
 for (const figure of ['m', 'w']) figures[figure].add(complaints.roots[figure]);
 async function show() {
   const mine = ++request, {figur, ebene} = state;
+  if (ebene !== 'organ' && markerMode) setMarkerMode(false);
   clearFocus();
   nameBox.hidden = true;
   status.textContent = 'Wird geladen …';
@@ -359,6 +379,7 @@ async function show() {
     figures.m.visible = figur === 'm'; figures.w.visible = figur === 'w';
     const keep = new Set([...shell.get(figur), layer, complaints.roots[figur]]);
     for (const g of figures[figur].children) g.visible = keep.has(g);
+    if (ebene === 'organ') findingMarkers.attach(figur, layer);
     applyHull();
     status.textContent = figur === 'w' && layer ? 'Weibliche Teilansicht – nicht alle Strukturen sind vorhanden.' : '';
     document.body.dataset.ready = `${figur}-${ebene}`;
@@ -508,7 +529,26 @@ document.addEventListener('click', e => {
     camera.position.copy(controls.target).add(off); controls.update();
   } else if (b.id === 'ganz') home();
 });
-slider.addEventListener('input', applyHull);
+slider.addEventListener('input', () => {
+  automaticHull = false;
+  applyHull();
+});
+findingsOnFigure.addEventListener('click', async () => {
+  if (markerMode) {
+    setMarkerMode(false);
+    applyHull();
+    return;
+  }
+  physiology.stop(false);
+  complaints.cancel();
+  state.ebene = 'organ';
+  setMarkerMode(true);
+  const expected = request + 1;
+  if (await show() && request === expected) {
+    view.focus({ preventScroll: true });
+    view.scrollIntoView({ block: 'center' });
+  }
+});
 
 // Antippen nennt die Struktur
 let down = null;
@@ -551,6 +591,8 @@ renderer.setAnimationLoop(now => {
   physiology.tick(now);
   controls.update();
   complaints.update(camera, state.ebene === 'haut');
+  findingMarkers.update(camera, markerMode && document.body.dataset.ready === state.figur + '-organ' &&
+    !$('#physio-ablauf').value && !complaints.active());
   renderer.render(scene, camera);
 });
 show();
