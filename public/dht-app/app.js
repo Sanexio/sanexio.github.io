@@ -1,5 +1,6 @@
 // DHT-Browserfassung: laedt dieselben Netze wie die Apple-App (Stand app/mvp3).
 import * as THREE from 'three';
+import { mountElbow } from './ellenbogen.js';
 import { mountComplaints } from './beschwerden.js';
 import { mountFindings } from './befunde.js';
 import { mountStudy } from './studie.js';
@@ -30,6 +31,17 @@ const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true;
 
 const state = {figur: 'm', ebene: 'haut'};
+const depth = $('#tiefenstufe');
+const depthButtons = ['haut', 'muskel', 'gefaesse', 'nerven', 'organ', 'binde', 'skelett']
+  .map(layer => $('#ebenen [data-ebene="' + layer + '"]'));
+const handed = $('#linkshaender');
+handed.addEventListener('click', () => {
+  const left = handed.getAttribute('aria-pressed') !== 'true';
+  handed.setAttribute('aria-pressed', String(left));
+  view.closest('.buehne').classList.toggle('linkshaendig', left);
+});
+depth.addEventListener('input', () => depthButtons[Number(depth.value)].click());
+mountElbow($('#ellenbogen-oeffnen'), $('#ellenbogen-dialog'));
 const figures = {m: new THREE.Group(), w: new THREE.Group()};
 scene.add(figures.m, figures.w);
 
@@ -329,6 +341,11 @@ async function show() {
   for (const b of document.querySelectorAll('[data-ebene]')) {
     b.setAttribute('aria-pressed', b.dataset.ebene === ebene);
 
+  }
+  const depthIndex = depthButtons.findIndex(button => button.dataset.ebene === ebene);
+  if (depthIndex >= 0) {
+    depth.value = depthIndex;
+    depth.setAttribute('aria-valuetext', depthButtons[depthIndex].textContent);
   }
   slider.disabled = ebene === 'haut' || ebene === 'heart-detail';
   document.body.dataset.ready = '';
