@@ -1,5 +1,6 @@
 // DHT-Browserfassung: laedt dieselben Netze wie die Apple-App (Stand app/mvp3).
 import * as THREE from 'three';
+import { hormoneExamples, reflexDisplay } from './reflex-und-hormone.js';
 import { mountElbow } from './ellenbogen.js';
 import { mountComplaints } from './beschwerden.js';
 import { mountFindings } from './befunde.js';
@@ -384,13 +385,18 @@ const physiology = mountPhysiology({
     const figure = state.figur;
     const views = data.views;
     const vascular = mode === 'circulation' || mode === 'pulmonary';
-    if ((figure === 'w' && mode === 'nerve') ||
+    if (mode === 'hormone-examples') {
+      await show();
+      const panel = $('#hormon-beispiele');
+      return { animation: hormoneExamples(panel), panel };
+    }
+    if ((figure === 'w' && ['nerve','reflex'].includes(mode)) ||
         (figure === 'm' && mode === 'hormone')) {
       await show();
       return null;
     }
     anatomyView ||= { layer: state.ebene, position: camera.position.clone(), target: controls.target.clone() };
-    state.ebene = mode === 'heart-detail' || mode === 'hormone' ? mode : mode === 'nerve' ? 'nerven'
+    state.ebene = mode === 'heart-detail' || mode === 'hormone' ? mode : ['nerve','reflex'].includes(mode) ? 'nerven'
       : vascular ? 'gefaesse' : mode === 'lymph' ? 'lymph' : 'organ';
     const layer = await show();
     if (!layer) return null;
@@ -416,6 +422,16 @@ const physiology = mountPhysiology({
       for (const mesh of meshesOf(layer)) if (mesh.visible) box.union(new THREE.Box3().setFromObject(mesh));
       if (!box.isEmpty()) fitDetail(box);
       return { animation, panel: cardiacPanel.element };
+    }
+    if (mode === 'reflex') {
+      const requested = request;
+      const extra = await Promise.all(['muskel','skelett'].map(maleLayer));
+      if (requested !== request) return null;
+      const animation = reflexDisplay([layer,...extra],scene);
+      if (!animation) throw new Error('Die belegten Reflexstrukturen sind nicht vollständig.');
+      for (const group of [layer,...extra]) group.visible = false;
+      fitDetail(animation.bounds);
+      return { animation };
     }
     if (mode === 'nerve' || mode === 'hormone') {
       const animation = tracerDisplay(layer, scene, mode);

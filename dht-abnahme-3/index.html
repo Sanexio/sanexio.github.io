@@ -73,7 +73,9 @@
           <option value="heart">Herzschlag</option>
           <option value="heart-detail">Herzinnenraum und Klappen</option>
           <option value="nerve">Nervenimpuls · männliche Referenz</option>
+          <option value="reflex">Patellarsehnenreflex · männliche Referenz</option>
           <option value="hormone">Hormontransport · weibliche Referenz</option>
+          <option value="hormone-examples">Hormonbeispiele</option>
           <option value="circulation">Körperkreislauf</option>
           <option value="pulmonary">Lungenkreislauf</option>
           <option value="breathing">Atmung</option>
@@ -125,6 +127,14 @@
       </div>
       <p id="physio-status" role="status"></p>
       <p id="physio-phase"></p>
+      <section id="hormon-beispiele" aria-label="Schematische Hormonbeispiele" hidden>
+        <label>Hormon
+          <select><option value="adrenalin">Adrenalin</option><option value="insulin">Insulin</option><option value="adh">ADH</option></select>
+        </label>
+        <div class="gruppe"><button type="button">Beispiel starten</button><button type="button" data-zurueck>Ausgangswerte</button></div>
+        <p data-hormonweg></p>
+        <p><output></output></p>
+      </section>
       <section id="herz-lehrmodell" aria-label="Schematischer Herzzyklus" hidden>
         <p>EKG (schematisch)</p>
         <svg viewBox="0 0 310 32" aria-hidden="true">
