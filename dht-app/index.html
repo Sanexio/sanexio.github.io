@@ -78,6 +78,13 @@
         <button type="button" id="physio-pause" hidden>Pausieren</button>
         <button type="button" id="physio-bissen" hidden>Schlucken</button>
       </div>
+      <div id="harn-bedienung" hidden>
+        <label>Schematische Harnproduktion
+          <input id="harn-rate" type="range" min="0" max="150" step="0.5" value="62.5">
+          <output id="harn-rate-wert" for="harn-rate">62,5 ml/h</output>
+        </label>
+        <button id="harn-entleeren" type="button" disabled>Harnblase entleeren</button>
+      </div>
       <label id="herz-auswahl" hidden>Herzstrukturen
         <select id="herz-struktur">
           <option value="all">Kammern und Klappen</option>

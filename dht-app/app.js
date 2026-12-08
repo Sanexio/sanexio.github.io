@@ -377,6 +377,20 @@ const physiology = mountPhysiology({
       fitDetail(new THREE.Box3().setFromObject(layer));
       return { animation };
     }
+    if (mode === 'digestion' || mode === 'kidney' && figure === 'm') {
+      const files = mode === 'kidney' ? data.urinary.structures.map(row => row.file)
+        : figure === 'w' ? data.motion.digestion.femaleOrder.map(i => 'female:node:' + i)
+          : data.digest.structures.map(row => row.file);
+      const included = new Set(files);
+      const box = new THREE.Box3();
+      for (const mesh of meshesOf(layer)) {
+        if (included.has(mesh.userData.id)) box.union(new THREE.Box3().setFromObject(mesh));
+      }
+      if (!box.isEmpty()) {
+        fitDetail(box);
+        return { layer, figure };
+      }
+    }
     const spec = views[mode === 'pulmonary' ? 'breathing' : mode];
     if (spec) {
       controls.target.fromArray(spec.target);

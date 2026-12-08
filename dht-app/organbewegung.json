@@ -1,0 +1,69 @@
+{
+  "lungFemale": {
+    "height": 0.22726422718019035,
+    "expansionY": 0.07,
+    "descent": 0.35,
+    "ventral": 0.3
+  },
+  "digestion": {
+    "motion": {
+      "radialFraction": 0.48,
+      "stomachRadialFraction": 0.38,
+      "wavelengthFraction": 0.28,
+      "bandWidthFraction": 0.19,
+      "segmentFraction": 0.22,
+      "segmentWavelengthFraction": 0.11,
+      "centerlineBins": 160,
+      "centerlineSmoothPasses": 3,
+      "endCollarFraction": 0.06,
+      "femaleSeamCollarMetres": 0.004,
+      "maxRadialMetres": 0.009,
+      "maxStomachRadialMetres": 0.014,
+      "safetyPhaseSamples": 96,
+      "safetyMinimumProjected": 0.35,
+      "safetyPasses": 16,
+      "bandDisplay": {
+        "shadowFraction": 0.78,
+        "releaseLightFraction": 0.04,
+        "releaseExponent": 2
+      }
+    },
+    "smallInwardMetres": 0.0025,
+    "colonInwardMetres": 0.0035,
+    "coarseInwardMetres": 0.0006,
+    "rates": {
+      "stomachPerMinute": 3,
+      "duodenumPerMinute": 12,
+      "ileumPerMinute": 8,
+      "colonPerMinute": 2,
+      "jejunumPerMinute": 10
+    },
+    "femaleOrder": [
+      500,
+      499,
+      501,
+      504,
+      503,
+      505,
+      506,
+      507,
+      493,
+      489,
+      487,
+      488,
+      496,
+      491,
+      495
+    ],
+    "femaleSmallNodes": [
+      500,
+      499,
+      501,
+      504,
+      503,
+      505,
+      506,
+      507
+    ]
+  }
+}

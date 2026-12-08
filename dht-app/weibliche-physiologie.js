@@ -1,3 +1,5 @@
+import { breathAmount } from './organbewegung.js';
+
 const cycleFraction = x => x - Math.floor(x);
 
 export function vesselMaterial(mesh, data, uniforms) {
@@ -29,6 +31,8 @@ export function femaleCircuit(layer, mode, data) {
   const circuit = mode === 'pulmonary' ? 'pulmonary' : 'systemic';
   const phase = { value: 0 };
   const tracks = [];
+  const position = layer.position.clone();
+  const lung = data.motion.lungFemale;
   let targets = 0;
   layer.traverse(mesh => {
     if (!mesh.isMesh) return;
@@ -45,9 +49,18 @@ export function femaleCircuit(layer, mode, data) {
       ' · Pulswelle auf belegten Gefäßabschnitten',
     update(frame) {
       phase.value = cycleFraction(frame.heartPhase);
-      return 'Synthetische Pulswelle · ' + targets + ' Atlasabschnitte · modellhaft';
+      const inspiration = data.vital.breathing.inspirationFraction;
+      if (circuit === 'pulmonary') {
+        const descent = lung.height * lung.expansionY * lung.descent * breathAmount(frame, inspiration);
+        layer.position.copy(position);
+        layer.position.y -= descent;
+        layer.position.z += descent * lung.ventral;
+      }
+      return 'Synthetische Pulswelle · ' + targets + ' Atlasabschnitte'
+        + (circuit === 'pulmonary' ? ' · ' + (frame.breathPhase < inspiration ? 'Einatmung' : 'Ausatmung') : ' · modellhaft');
     },
     close() {
+      layer.position.copy(position);
       layer.traverse(mesh => { if (mesh.isMesh) mesh.visible = true; });
       for (const [mesh, material] of tracks) {
         mesh.material.dispose();
