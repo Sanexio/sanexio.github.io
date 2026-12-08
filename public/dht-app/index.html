@@ -252,6 +252,51 @@
         <tbody></tbody>
       </table>
     </details>
+    <details id="stoffwechsel-versuch">
+      <summary>Stoffwechsel frei simulieren</summary>
+      <p>Synthetisches Modell · Die Berechnung läuft lokal im Browser. Puls und Atemfrequenz wirken ab dem nächsten Zeitschritt.</p>
+      <form id="stoff-versuch-form" autocomplete="off">
+        <fieldset id="stoff-versuch-eingaben" disabled>
+          <legend>Modelleingaben</legend>
+          <label>Puls (Schläge/min)
+            <input id="stoff-puls" type="number" min="40" max="180" step="1" value="72" required>
+          </label>
+          <label>Atemfrequenz (Atemzüge/min)
+            <input id="stoff-atmung" type="number" min="8" max="40" step="1" value="14" required>
+          </label>
+          <label>Ereignis
+            <select id="stoff-ereignis">
+              <option value="meal">Mahlzeit</option>
+              <option value="mixed">Gemischte Mahlzeit</option>
+              <option value="hold">Atem anhalten</option>
+              <option value="exercise:leicht">Leichte Belastung</option>
+              <option value="exercise:mittel">Mittlere Belastung</option>
+              <option value="exercise:stark">Starke Belastung</option>
+              <option value="fast">Nüchtern</option>
+              <option value="nutrientFast">Nährstofffasten</option>
+              <option value="drink">Trinken (0,5 l)</option>
+              <option value="drink1500">Trinken (1,5 l)</option>
+              <option value="waterFast">Wasserfasten</option>
+            </select>
+          </label>
+          <button type="button" id="stoff-ereignis-start">Ereignis auslösen</button>
+          <label>Zeitschritt (1–43.200 Modellsekunden)
+            <input id="stoff-schritt" type="number" min="1" max="43200" step="1" value="60" required>
+          </label>
+          <div class="gruppe">
+            <button type="submit" id="stoff-weiter">Zeit fortsetzen</button>
+            <button type="button" id="stoff-reset">Versuch zurücksetzen</button>
+          </div>
+        </fieldset>
+      </form>
+      <p>Modellzeit <output id="stoff-zeit" for="stoff-schritt">–</output></p>
+      <p id="stoff-versuch-status" role="status">Rechenkern wird geladen …</p>
+      <table>
+        <caption>Synthetische Modellwerte</caption>
+        <thead><tr><th scope="col">Größe</th><th scope="col">Wert</th></tr></thead>
+        <tbody id="stoff-versuch-werte"></tbody>
+      </table>
+    </details>
     <p><a href="/dht-abnahme-3/viewer/">Anatomische Vertiefung</a> · <a href="/dht-test/voll/">Synthetische Modellansicht</a> · <a href="/dht-abnahme-3/viewer/voll/health-graph.html">Gesundheitsgraph</a></p>
   </section>
   <details>
@@ -276,5 +321,6 @@
 </main>
 <script type="module" src="./app.js"></script>
 <script type="module" src="./stoffwechsel.js"></script>
+<script type="module" src="./stoff-versuch.js"></script>
 </body>
 </html>
