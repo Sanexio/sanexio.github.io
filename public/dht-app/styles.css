@@ -86,3 +86,8 @@ a{color:#0b6b6b}
 #befunde-kurzstatus { margin: 0 0 .45rem; }
 #befunde-kurzstatus:empty { display: none; }
 #befunde-strukturdetails { padding: .5rem .75rem; background: #edf5f2; border-radius: .5rem; }
+
+#herz-lehrmodell { width: min(100%, 22rem); margin-block: .5rem; }
+#herz-lehrmodell svg { display: block; width: 100%; height: auto; }
+#herz-lehrmodell p { margin: .25rem 0; }
+#herz-lehrmodell a { font-size: .85em; }

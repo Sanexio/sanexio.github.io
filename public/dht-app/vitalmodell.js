@@ -106,9 +106,19 @@ export function cardiacFrame(rows, bpm, p) {
   const lo = at(a), hi = at(b);
   const values = lo.map((value, i) => value + (hi[i] - value) * t);
   const events = a.events.map((value, i) => value + (b.events[i] - value) * t);
-  const elapsed = p * 60 / bpm;
-  const [, qrs, open, close, av] = events;
+  const period = 60 / bpm;
+  const elapsed = p * period;
+  const [atrialStart, qrs, open, close, av] = events;
+  const atrialOpen = elapsed < qrs || elapsed >= av;
+  const semilunarOpen = elapsed >= open && elapsed < close;
+  const volumeSamples = values.slice(2);
   return {
+    bpm, phase: p, period,
+    events: { atrialStart, qrs, avClose: qrs, slOpen: open, slClose: close, avOpen: av },
+    av: Number(atrialOpen),
+    sl: Number(semilunarOpen),
+    ventricular: values[1],
+    teachingVolumes: Object.fromEntries(['LA', 'RA', 'LV', 'RV'].map((id, i) => [id, volumeSamples[i]])),
     force: values[1],
     volumes: values.slice(2),
     atrialOpen: elapsed < qrs || elapsed >= av,
