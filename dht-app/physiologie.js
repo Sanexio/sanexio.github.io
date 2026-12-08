@@ -226,7 +226,7 @@ export function mountPhysiology({scene, open, restore}) {
   breath.addEventListener('input', labels);
   labels();
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  let pending, active, animation, clock, vital, generation = 0;
+  let pending, active, animation, activePanel, clock, vital, generation = 0;
   let frame;
   function preset(rest) {
     if (!vital) return;
@@ -246,6 +246,8 @@ export function mountPhysiology({scene, open, restore}) {
   function stop(restoreLayer) {
     generation++;
     animation?.close();
+    if (activePanel) activePanel.hidden = true;
+    activePanel = null;
     animation = null;
     active = null;
     selector.value = '';
@@ -273,7 +275,10 @@ export function mountPhysiology({scene, open, restore}) {
       const data = await pending;
       if (mine !== generation) return;
       const composition = await open(mode, data);
-      if (mine !== generation) return;
+      if (mine !== generation) {
+        composition?.animation?.close();
+        return;
+      }
       if (!composition) {
         const figure = mode === 'hormone' ? 'weibliche' : 'männliche';
         status.textContent = 'Dieser Ablauf ist für die ' + figure + ' Referenzfigur verfügbar.';
@@ -281,6 +286,8 @@ export function mountPhysiology({scene, open, restore}) {
       }
       animation = composition.animation ?? compose(mode, composition.layer, composition.figure, scene, data);
       find('herz-auswahl').hidden = mode !== 'heart-detail';
+      activePanel = composition.panel;
+      if (activePanel) activePanel.hidden = false;
       active = mode;
       previous = undefined;
       vital = data.vital;
@@ -295,6 +302,7 @@ export function mountPhysiology({scene, open, restore}) {
       status.textContent = animation.targets ? (animation.caption ?? caption[mode]) : 'In dieser Figur ohne passendes Netz.';
       status.dataset.targets = animation.targets;
     } catch (error) {
+      if (mine !== generation) return;
       console.error(error);
       stop(true);
       status.textContent = 'Der Ablauf konnte nicht geladen werden.';

@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { cardiacFrame } from './vitalmodell.js';
+import { heartCaption } from './herzinnenraum.js';
 
-const clamp = (x, min, max) => Math.min(max, Math.max(min, x));
 const valveNames = {
   aortic: 'Aortenklappe',
   pulmonary: 'Pulmonalklappe',
@@ -9,8 +9,11 @@ const valveNames = {
   tricuspid: 'Trikuspidalklappe',
 };
 
-export function heartDisplay(layer, rates, selection) {
+export function heartDisplay(layer, rates, selection, panel, config) {
+  const position = layer.position.clone();
+  const scale = layer.scale.clone();
   const chambers = [], valves = [];
+  const bounds = new THREE.Box3();
   layer.updateWorldMatrix(true, true);
   layer.traverse(mesh => {
     if (!mesh.isMesh) return;
@@ -20,12 +23,12 @@ export function heartDisplay(layer, rates, selection) {
       .findIndex(key => name.endsWith(key));
     mesh.visible = chamber >= 0 || Boolean(valve);
     if (!mesh.visible) return;
+    bounds.union(new THREE.Box3().setFromObject(mesh));
     const original = mesh.material;
     mesh.material = original.clone();
     if (chamber >= 0) {
       mesh.material.color.set(chamber % 2 === 0 ? 0xb95755 : 0x746eaa);
-      chambers.push({ mesh, original, chamber, rest: mesh.position.clone(), scale: mesh.scale.clone(),
-        center: mesh.parent.worldToLocal(new THREE.Box3().setFromObject(mesh).getCenter(new THREE.Vector3())) });
+      chambers.push({ mesh, original });
     }
     if (valve) {
       const isAtrial = ['mitral', 'tricuspid'].includes(valve);
@@ -33,17 +36,16 @@ export function heartDisplay(layer, rates, selection) {
       mesh.userData.label = valveNames[valve];
     }
   });
-  const reference = cardiacFrame(rates, 60, 0).volumes;
+  const anchor = layer.parent.worldToLocal(bounds.getCenter(new THREE.Vector3())).sub(position);
   return {
+    bounds,
     targets: chambers.length + valves.length,
     update(frame) {
       const cycle = cardiacFrame(rates, frame.heartRate, frame.heartPhase);
-      for (const { mesh, chamber, rest, scale, center } of chambers) {
-        mesh.visible = selection.value !== 'valves';
-        const factor = clamp(Math.cbrt(cycle.volumes[chamber] / reference[chamber]), .94, 1.06);
-        mesh.scale.copy(scale).multiplyScalar(factor);
-        mesh.position.copy(rest).sub(center).multiplyScalar(factor).add(center);
-      }
+      const factor = 1 - config.femaleSurfaceFraction * cycle.ventricular;
+      layer.scale.copy(scale).multiplyScalar(factor);
+      layer.position.copy(position).addScaledVector(anchor, 1 - factor);
+      for (const { mesh } of chambers) mesh.visible = selection.value !== 'valves';
       for (const { mesh, isAtrial } of valves) {
         mesh.visible = selection.value !== 'chambers';
         const open = isAtrial ? cycle.atrialOpen : cycle.semilunarOpen;
@@ -51,18 +53,16 @@ export function heartDisplay(layer, rates, selection) {
         mesh.material.emissive.set(open ? 0xb86a1a : 0x4e3430);
         mesh.material.emissiveIntensity = open ? .65 : .16;
       }
-      return cycle.label + ' · Segelklappen ' + (cycle.atrialOpen ? 'offen' : 'geschlossen') +
-        ' · Taschenklappen ' + (cycle.semilunarOpen ? 'offen' : 'geschlossen');
+      panel.update({ ...cycle, volumes: cycle.teachingVolumes });
+      return heartCaption(cycle);
     },
     close() {
       for (const item of [...chambers, ...valves]) {
         item.mesh.material.dispose();
         item.mesh.material = item.original;
-        if (item.rest) {
-          item.mesh.position.copy(item.rest);
-          item.mesh.scale.copy(item.scale);
-        }
       }
+      layer.position.copy(position);
+      layer.scale.copy(scale);
       layer.traverse(mesh => { if (mesh.isMesh) mesh.visible = true; });
     },
   };

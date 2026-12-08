@@ -5,6 +5,7 @@ import { mountFindings } from './befunde.js';
 import { mountStudy } from './studie.js';
 import { femaleCircuit, femaleLymph } from './weibliche-physiologie.js';
 import { heartDisplay, tracerDisplay } from './funktionsansichten.js';
+import { heartPanel, loadHeartConfig, nativeHeartDisplay } from './herzinnenraum.js';
 import { mountPhysiology } from './physiologie.js';
 import {GLTFLoader} from '../dht-test/avatar/vendor/loaders/GLTFLoader.js';
 import {OrbitControls} from '../dht-test/avatar/vendor/controls/OrbitControls.js';
@@ -143,7 +144,7 @@ const detailLayer = once(async key => {
   const body = figure === 'm' ? 'male' : 'female';
   const url = id === 'heart-detail' ? new URL('organatlas/herz-' + body + '.glb', FEMALE_BASE)
     : new URL('weiblich-hormon.glb', DATA);
-  const group = await glb(url);
+  const group = figure === 'm' && id === 'heart-detail' ? new THREE.Group() : await glb(url);
   for (const mesh of meshesOf(group)) {
     const color = id === 'hormone' ? 0x4d527b : mesh.material.color;
     mesh.material = mat({ color });
@@ -318,6 +319,7 @@ function home() {
   controls.update();
 }
 let anatomyView;
+const cardiacPanel = heartPanel($('#herz-lehrmodell'));
 const physiology = mountPhysiology({
   scene,
   async open(mode, data) {
@@ -346,11 +348,17 @@ const physiology = mountPhysiology({
     if (mode === 'heart-detail') {
       const selector = $('#herz-struktur');
       selector.value = 'all';
-      const animation = heartDisplay(layer, data.cardiacRates, selector);
-      const box = new THREE.Box3();
+      const animation = figure === 'm'
+        ? await nativeHeartDisplay(layer, data.cardiacRates, selector, cardiacPanel)
+        : heartDisplay(layer, data.cardiacRates, selector, cardiacPanel, await loadHeartConfig());
+      if (state.figur !== figure || state.ebene !== 'heart-detail') {
+        animation.close();
+        return null;
+      }
+      const box = animation.bounds ?? new THREE.Box3();
       for (const mesh of meshesOf(layer)) if (mesh.visible) box.union(new THREE.Box3().setFromObject(mesh));
       if (!box.isEmpty()) fitDetail(box);
-      return { animation };
+      return { animation, panel: cardiacPanel.element };
     }
     if (mode === 'nerve' || mode === 'hormone') {
       const animation = tracerDisplay(layer, scene, mode);
