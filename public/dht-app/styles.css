@@ -99,3 +99,7 @@ a{color:#0b6b6b}
 #befunde-zeitleiste li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .75rem; margin-block: .45rem; }
 #befunde-zeitleiste button { text-align: left; overflow-wrap: anywhere; }
 #befunde-zeitleiste button[aria-pressed="true"] { border-color: #13746c; background: #e1f1ec; }
+
+.struktur-trefferzahl { flex-basis: 100%; margin-block: .35rem; }
+#befunde-suchergebnisse button { text-align: left; overflow-wrap: anywhere; }
+#befunde-strukturdetails { overflow-wrap: anywhere; }
