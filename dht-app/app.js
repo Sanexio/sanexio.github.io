@@ -261,11 +261,12 @@ function neighboringOrgans() {
   });
   return [...known].sort((a, b) => a[1] - b[1]).slice(0, 4).map(([label]) => label);
 }
-const findings = mountFindings(focusStudyOrgan, () => complaints.entries(), neighboringOrgans);
+const findings = mountFindings(focusStudyOrgan, () => complaints.entries(), neighboringOrgans, id => complaints.show(id));
 const complaints = mountComplaints({
   stage: view,
   figures,
   selectedFigure: () => state.figur,
+  onChange: () => findings.complaintsChanged(),
   async showBody(figure, point) {
     physiology.stop(false);
     state.figur = figure;

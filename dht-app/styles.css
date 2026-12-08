@@ -91,3 +91,11 @@ a{color:#0b6b6b}
 #herz-lehrmodell svg { display: block; width: 100%; height: auto; }
 #herz-lehrmodell p { margin: .25rem 0; }
 #herz-lehrmodell a { font-size: .85em; }
+
+.beschwerde-angaben { display: flex; flex-wrap: wrap; gap: .55rem; margin-block: .4rem; }
+.beschwerde-angaben label { display: grid; max-width: 100%; }
+.beschwerde-angaben input { max-width: 100%; }
+#befunde-zeitleiste ol { list-style: none; padding: 0; }
+#befunde-zeitleiste li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .75rem; margin-block: .45rem; }
+#befunde-zeitleiste button { text-align: left; overflow-wrap: anywhere; }
+#befunde-zeitleiste button[aria-pressed="true"] { border-color: #13746c; background: #e1f1ec; }
