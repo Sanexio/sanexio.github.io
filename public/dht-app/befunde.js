@@ -85,7 +85,7 @@ function historyTable(parent, points) {
   }
 }
 
-export function mountFindings(showOrgan, complaints, nearby) {
+export function mountFindings(showOrgan, complaints, nearby, showComplaint) {
   const get = id => document.getElementById('befunde-' + id);
   const selectDate = get('termin');
   const selectOrgan = get('organ');
@@ -254,6 +254,59 @@ export function mountFindings(showOrgan, complaints, nearby) {
       for (const row of categoryRows) resultCard(row, cards, current);
     }
     renderConversation();
+    syncTimelineSelection();
+  }
+
+  function onsetDay(value) {
+    const clean = value.trim();
+    const german = /^(\d{1,2})\.(\d{1,2})\.(\d{4})$/.exec(clean);
+    const iso = german ? german[3] + '-' + german[2].padStart(2, '0') + '-' + german[1].padStart(2, '0') : clean;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return '';
+    const time = Date.parse(iso);
+    return Number.isFinite(time) && new Date(time).toISOString().slice(0, 10) === iso ? iso : '';
+  }
+
+  function syncTimelineSelection() {
+    for (const control of get('zeitleiste').querySelectorAll('[data-untersuchung]')) {
+      control.setAttribute('aria-pressed', String(control.dataset.untersuchung === selectDate.value));
+    }
+  }
+
+  function renderTimeline() {
+    const list = get('zeitleiste').querySelector('ol');
+    list.replaceChildren();
+    const records = [
+      ...exams.map(exam => ({
+        day: exam.zeitpunkt, exam: exam.zeitpunkt,
+        title: 'Untersuchung · ' + exam.ergebnisse.length + ' Messwerte',
+        activate() { selectDate.value = exam.zeitpunkt; render(); },
+      })),
+      ...examples.map(([day, title, category, id]) => ({
+        day, title: category + ' · ' + title,
+        activate() {
+          get('texte').open = true;
+          get('texte').querySelector('[data-beispiel="' + id + '"]').open = true;
+          focus(id, true);
+        },
+      })),
+      ...complaints().map(entry => ({
+        day: onsetDay(entry.onset), title: 'Beschwerde · ' + entry.text,
+        activate() { showComplaint(entry.id); },
+      })),
+    ];
+    records.sort((a, b) => b.day.localeCompare(a.day));
+    for (const record of records) {
+      const row = node('li', undefined, list);
+      if (record.day) {
+        const timestamp = node('time', date.format(new Date(record.day)), row);
+        timestamp.dateTime = record.day;
+      } else {
+        node('span', 'Ohne Kalenderdatum', row);
+      }
+      const control = button(record.title, row, record.activate);
+      if (record.exam) control.dataset.untersuchung = record.exam;
+    }
+    syncTimelineSelection();
   }
 
   function renderConversation() {
@@ -269,7 +322,7 @@ export function mountFindings(showOrgan, complaints, nearby) {
     node('p', 'Beschwerdepunkte in dieser Ansicht: ' + markers.length, target);
     if (markers.length) {
       const points = node('ul', undefined, target);
-      for (const marker of markers) node('li', marker, points);
+      for (const marker of markers) node('li', marker.text, points);
     }
     const list = node('ul', undefined, target);
     for (const [day, title] of examples) node('li', date.format(new Date(day)) + ' · ' + title + ' · synthetisches Beispiel', list);
@@ -307,6 +360,7 @@ export function mountFindings(showOrgan, complaints, nearby) {
     for (const [day, title, category, id] of examples) {
       const item = node('li', undefined, texts);
       const detail = node('details', undefined, item);
+      detail.dataset.beispiel = id;
       node('summary', title + ' · ' + date.format(new Date(day)), detail);
       node('p', category + ' · synthetischer Texteintrag · ' + organs.get(id), detail);
       button('Auf der Figur zeigen', detail, () => focus(id, true));
@@ -318,6 +372,7 @@ export function mountFindings(showOrgan, complaints, nearby) {
     }
     get('status').textContent = data.kennzeichnung + ' · ' + exams.length + ' Termine';
     render();
+    renderTimeline();
     get('inhalt').hidden = false;
   }
 
@@ -327,6 +382,11 @@ export function mountFindings(showOrgan, complaints, nearby) {
   });
 
   return {
+    complaintsChanged() {
+      if (!exams.length) return;
+      renderTimeline();
+      renderConversation();
+    },
     selectOrgan(label) {
       if (!exams.length) return;
       const match = [...organs].find(([, name]) => name === label);

@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 
-export function mountComplaints({ stage, figures, selectedFigure, showBody }) {
+export function mountComplaints({ stage, figures, selectedFigure, showBody, onChange }) {
   const panel = document.getElementById('beschwerde-punkte');
   const list = panel.querySelector('ol');
   const toggle = document.getElementById('beschwerde-modus');
@@ -28,22 +28,63 @@ export function mountComplaints({ stage, figures, selectedFigure, showBody }) {
     return element;
   }
 
+  const pointName = point => 'Punkt ' + point.id + ' · ' + names[point.figure];
+  const summary = point => [
+    pointName(point), point.side, point.intensity === '' ? '' : point.intensity + '/10',
+    point.onset.trim() ? 'Seit ' + point.onset.trim() : '',
+  ].filter(Boolean).join(' · ');
+  function field(row, label, element, point, key) {
+    const control = document.createElement('label');
+    control.textContent = label;
+    element.value = point[key];
+    element.autocomplete = 'off';
+    element.dataset.feld = key;
+    element.addEventListener('input', () => {
+      point[key] = element.value;
+      onChange();
+    });
+    control.append(element);
+    row.append(control);
+  }
+
   function render() {
     list.replaceChildren();
     const empty = panel.querySelector('[data-empty]');
     empty.hidden = points.length > 0;
     for (const point of points) {
       const row = document.createElement('li');
-      const label = 'Punkt ' + point.id + ' · ' + names[point.figure];
+      row.dataset.punkt = point.id;
+      const label = pointName(point);
       const show = button(label + ' zeigen', () => showBody(point.figure, point));
       const remove = button('Entfernen', () => {
         point.mesh.removeFromParent();
         points.splice(points.indexOf(point), 1);
         render();
+        onChange();
         (list.querySelector('button') || toggle).focus();
       });
       remove.setAttribute('aria-label', label + ' entfernen');
       row.append(show, remove);
+      const fields = document.createElement('details');
+      const heading = document.createElement('summary');
+      heading.textContent = 'Beschwerdeangaben';
+      fields.append(heading);
+      const inputs = document.createElement('div');
+      inputs.className = 'beschwerde-angaben';
+      fields.append(inputs);
+      const side = document.createElement('select');
+      for (const value of ['', 'Links', 'Rechts', 'Beidseits', 'Mittig']) side.append(new Option(value || 'Nicht angegeben', value));
+      field(inputs, 'Seite', side, point, 'side');
+      const intensity = document.createElement('select');
+      intensity.append(new Option('Nicht angegeben', ''));
+      for (let n = 0; n <= 10; n++) intensity.append(new Option(String(n), String(n)));
+      field(inputs, 'Stärke (0–10)', intensity, point, 'intensity');
+      const onset = document.createElement('input');
+      onset.type = 'text';
+      onset.maxLength = 2000;
+      onset.spellcheck = false;
+      field(inputs, 'Seit wann?', onset, point, 'onset');
+      row.append(fields);
       list.append(row);
     }
   }
@@ -65,7 +106,11 @@ export function mountComplaints({ stage, figures, selectedFigure, showBody }) {
   return {
     active: () => active,
     cancel: () => setActive(false),
-    entries: () => points.map(({ id, figure }) => 'Punkt ' + id + ' · ' + names[figure]),
+    entries: () => points.map(point => ({ id: point.id, onset: point.onset, text: summary(point) })),
+    show(id) {
+      const point = points.find(entry => entry.id === id);
+      if (point) showBody(point.figure, point);
+    },
     roots: markers,
     add(hit) {
       if (!active || !hit?.face) return;
@@ -76,8 +121,9 @@ export function mountComplaints({ stage, figures, selectedFigure, showBody }) {
       mesh.position.copy(figures[figure].worldToLocal(position.clone()));
       mesh.renderOrder = 20;
       markers[figure].add(mesh);
-      points.push({ id: next++, figure, mesh, position, normal });
+      points.push({ id: next++, figure, mesh, position, normal, side: '', intensity: '', onset: '' });
       render();
+      onChange();
       status.textContent = 'Punkt ' + points.at(-1).id + ' gesetzt.';
     },
     update(camera, show) {
