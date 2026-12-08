@@ -104,7 +104,12 @@ const maleLayer = once(async id => {
   for (const mesh of meshesOf(group)) {
     if (id === 'haut' && UNDER_CLOTH.test(mesh.userData.id)) { mesh.removeFromParent(); continue; }
     mesh.material = material;
-    if (id === 'unterhose') { fitClothing(mesh.geometry); mesh.userData.label = ''; mesh.renderOrder = 2; }
+    if (id === 'unterhose') {
+      fitClothing(mesh.geometry);
+      mesh.userData.label = '';
+      mesh.userData.garment = true;
+      mesh.renderOrder = 2;
+    }
   }
   figures.m.add(group);
   return group;
@@ -151,7 +156,10 @@ async function femaleShell() {
       .replace('#include <clipping_planes_fragment>', '#include <clipping_planes_fragment>\nfloat garmentKind=femaleGarment(garmentP);if(garmentKind<.5)discard;')
       .replace('#include <color_fragment>', '#include <color_fragment>\nif(garmentKind>1.5)diffuseColor.rgb=femaleBand;');
   };
-  const clothMesh = new THREE.Mesh(cloth, cm); clothMesh.renderOrder = 2; group.add(clothMesh);
+  const clothMesh = new THREE.Mesh(cloth, cm);
+  clothMesh.userData.garment = true;
+  clothMesh.renderOrder = 2;
+  group.add(clothMesh);
   for (const k of ['eye0', 'eye1']) group.add(new THREE.Mesh(parts.get(k), mat({color: 0x4a3b32, roughness: .5})));
   figures.w.add(group);
   return group;
@@ -218,13 +226,18 @@ function applyHull() {
   if (!groups) return;
   const full = state.ebene === 'haut', a = full ? 1 : state.ebene === 'heart-detail' ? 0 : slider.value / 100;
   for (const g of groups) {
-    g.visible = a > 0;
+    g.visible = a > 0 || markerMode;
     g.traverse(o => {
-      if (!o.isMesh) return;
+      if (!o.isMesh || o.userData.garment) return;
       const m = o.material;
-      if (m.transparent !== a < 1) { m.transparent = a < 1; m.needsUpdate = true; }
-      m.opacity = a * (full ? 1 : .6); m.depthWrite = a === 1;
-      o.renderOrder = full ? o.renderOrder : 3;
+      const transparent = a < 1;
+      if (m.transparent !== transparent) {
+        m.transparent = transparent;
+        m.needsUpdate = true;
+      }
+      m.opacity = a * (full ? 1 : .6);
+      m.depthWrite = !transparent;
+      o.renderOrder = full ? 0 : 3;
     });
   }
 }
