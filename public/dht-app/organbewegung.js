@@ -90,16 +90,24 @@ export function urinaryCycle() {
 export function renalRibbons(config, breath, clock) {
   const values = [];
   const corners = [[0,-1],[1,-1],[1,1],[0,-1],[1,1],[0,1]];
+  const exits = config.paths.filter(path => path.id.startsWith('TA2:3394'))
+    .map(path => new THREE.Vector3().fromArray(path.points[0]));
   for (const path of config.paths) {
     const points = path.points.map(row => new THREE.Vector3().fromArray(row));
+    const ureter = path.id.startsWith('TA2:3394');
+    if (!ureter) {
+      const first = points[0];
+      const exit = exits.reduce((a, b) => first.distanceToSquared(a) < first.distanceToSquared(b) ? a : b);
+      if (first.distanceToSquared(exit) < points.at(-1).distanceToSquared(exit)) points.reverse();
+    }
     const tangent = points.map((_, i) => points[Math.min(i + 1, points.length - 1)].clone().sub(points[Math.max(0, i - 1)]).normalize());
-    const length = (path.routeLength ?? path.length) * (path.id.startsWith('TA2:3394') ? 1 : -1);
-    let arc = path.distanceOffset ?? 0;
+    const length = (path.routeLength ?? path.length) * (ureter ? 1 : -1);
+    let arc = ureter ? (path.distanceOffset ?? 0) : 0;
     for (let i = 0; i + 1 < points.length; i++) {
       const step = points[i].distanceTo(points[i + 1]);
       for (const [j, side] of corners) {
         const k = i + j;
-        values.push(...points[k], ...tangent[k], side, path.halfWidths[k], arc + j * step, length);
+        values.push(...points[k], ...tangent[k], side, ureter ? path.halfWidths[k] : .0011, arc + j * step, length);
       }
       arc += step;
     }
@@ -131,9 +139,15 @@ export function renalRibbons(config, breath, clock) {
       void main() {
         float L = sampleData.z;
         float phase = fract(sampleData.y / max(L, .001) - clock);
-        float head = L < 0. ? .15 : exp(-pow(abs(phase - .5) / .095, 2.));
-        float alpha = (1. - smoothstep(.65, 1., abs(sampleData.x))) * (.38 + .62 * head);
-        gl_FragColor = vec4(pow(mix(vec3(.80,.58,.10), vec3(1.,.94,.49), head), vec3(2.2)), alpha);
+        float head = exp(-pow(abs(phase - .5) / .095, 2.));
+        float edge = 1. - smoothstep(.65, 1., abs(sampleData.x));
+        if (L < 0.) {
+          float stripe = fract(sampleData.y / .010 - 4. * clock);
+          float alpha = .22 + .73 * exp(-pow(abs(stripe - .5) / .17, 2.));
+          gl_FragColor = vec4(pow(vec3(1.,.86,.32), vec3(2.2)), edge * alpha);
+        } else {
+          gl_FragColor = vec4(pow(mix(vec3(.80,.58,.10), vec3(1.,.94,.49), head), vec3(2.2)), edge * (.38 + .62 * head));
+        }
         #include <colorspace_fragment>
       }`,
   });
