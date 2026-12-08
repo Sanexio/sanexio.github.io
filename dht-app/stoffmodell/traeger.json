@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "herkunft": "vollständig synthetisch",
+  "ranges": {"weight": [45, 120], "height": [145, 200], "age": [18, 85], "pulse": [40, 180]},
+  "units": {"weight": "kg", "height": "cm", "age": "Jahre", "pulse": "/min"},
+  "reference": {"id": "bezug", "label": "Bezug", "weight": 70, "height": 175, "age": 40, "sex": "male", "pulse": 72},
+  "examples": [
+    {"id": "bezug", "label": "Bezug", "weight": 70, "height": 175, "age": 40, "sex": "male", "pulse": 72},
+    {"id": "leicht", "label": "leicht", "weight": 50, "height": 160, "age": 30, "sex": "female", "pulse": 72},
+    {"id": "schwer", "label": "schwer", "weight": 100, "height": 185, "age": 30, "sex": "male", "pulse": 72},
+    {"id": "jung", "label": "jung", "weight": 70, "height": 175, "age": 20, "sex": "male", "pulse": 72},
+    {"id": "alt", "label": "alt", "weight": 70, "height": 175, "age": 75, "sex": "male", "pulse": 72}
+  ]
+}

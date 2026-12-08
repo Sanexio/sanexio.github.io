@@ -1,0 +1,1177 @@
+{
+  "format": "STOFF1-1",
+  "label": "Modell (schematisch)",
+  "purpose": "Zusammenhänge; kein Medizinprodukt, keine Bewertung",
+  "status": "VORGABE für iPhone/Mac; Browserimplementierung",
+  "sources": {
+    "O22.4": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+      "locator": "External Respiration / Internal Respiration; Figure 22.22",
+      "license": "Aktuelle OpenStax-Seite (2026): CC BY-NC-SA 4.0; nur Fakten/Prinzipien referenziert, keine Texte/Bilder übernommen. Ältere CC-BY-4.0-Fassung nicht als aktuelle Lizenz behauptet.",
+      "supports": "Fick gradient exchange; alveolar PO2 104, tissue/venous PO2 40; arterial PCO2 40, venous 45 mmHg"
+    },
+    "O22.5": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "locator": "Oxygen Transport in the Blood; Oxygen–Hemoglobin Dissociation Curve",
+      "license": "Aktuelle OpenStax-Seite (2026): CC BY-NC-SA 4.0; nur Fakten/Prinzipien referenziert, keine Texte/Bilder übernommen. Ältere CC-BY-4.0-Fassung nicht als aktuelle Lizenz behauptet.",
+      "supports": "Hb binding and saturation, tissue unloading; schematic constant carrying capacity"
+    },
+    "HILL": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2862600/",
+      "locator": "Introduction, paragraph beginning Hill originally postulated; P50 26.8, n 2.7, fit 20–98%",
+      "license": "Publicly readable author manuscript; equations restated, no code/data copied",
+      "supports": "Hill saturation S=p^n/(P50^n+p^n); applicability 20–98%"
+    },
+    "O19.4": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+      "locator": "Cardiac Output; CO=HR × SV; 70 mL stroke volume",
+      "license": "Aktuelle OpenStax-Seite (2026): CC BY-NC-SA 4.0; nur Fakten/Prinzipien referenziert, keine Texte/Bilder übernommen. Ältere CC-BY-4.0-Fassung nicht als aktuelle Lizenz behauptet.",
+      "supports": "Transport Q=HR*SV"
+    },
+    "BERGMAN": {
+      "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2020.583016/full",
+      "locator": "Minimal Model; remote insulin compartment; glucose effectiveness and insulin action",
+      "license": "CC BY",
+      "supports": "First-order glucose disposal and delayed remote insulin action; our endogenous secretion and oral compartments are explicit adaptations, not the original IVGTT model"
+    },
+    "O24.5": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-5-metabolic-states-of-the-body",
+      "locator": "The Absorptive State; The Postabsorptive State",
+      "license": "Aktuelle OpenStax-Seite (2026): CC BY-NC-SA 4.0; nur Fakten/Prinzipien referenziert, keine Texte/Bilder übernommen. Ältere CC-BY-4.0-Fassung nicht als aktuelle Lizenz behauptet.",
+      "supports": "Intestinal uptake, liver storage/release, insulin stimulation, absorptive state up to 4 h"
+    },
+    "O17.9": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+      "locator": "Insulin; Glucagon; Figure 17.19",
+      "license": "Aktuelle OpenStax-Seite (2026): CC BY-NC-SA 4.0; nur Fakten/Prinzipien referenziert, keine Texte/Bilder übernommen. Ältere CC-BY-4.0-Fassung nicht als aktuelle Lizenz behauptet.",
+      "supports": "Glucose-triggered insulin secretion; no fitted secretion constants supplied"
+    },
+    "O26.1": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-1-body-fluids-and-fluid-compartments",
+      "locator": "Body Water Content",
+      "license": "Aktuelle OpenStax-Seite (2026): CC BY-NC-SA 4.0; nur Fakten/Prinzipien referenziert, keine Texte/Bilder übernommen. Ältere CC-BY-4.0-Fassung nicht als aktuelle Lizenz behauptet.",
+      "supports": "Adults 50–60% body mass water; 42 L is chosen 70 kg × 60%"
+    },
+    "O26.2": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-2-water-balance",
+      "locator": "Regulation of Water Intake; Regulation of Water Output; Figure 26.10",
+      "license": "Aktuelle OpenStax-Seite (2026): CC BY-NC-SA 4.0; nur Fakten/Prinzipien referenziert, keine Texte/Bilder übernommen. Ältere CC-BY-4.0-Fassung nicht als aktuelle Lizenz behauptet.",
+      "supports": "Intake/output balance and delayed renal response; daily water intake approximately 2500 mL"
+    },
+    "O25.1": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-1-physical-characteristics-of-urine",
+      "locator": "Table 25.1 and paragraph before it",
+      "license": "Aktuelle OpenStax-Seite (2026): CC BY-NC-SA 4.0; nur Fakten/Prinzipien referenziert, keine Texte/Bilder übernommen. Ältere CC-BY-4.0-Fassung nicht als aktuelle Lizenz behauptet.",
+      "supports": "750–2000 mL urine/day; renal response may take minutes/hours"
+    },
+    "BESTAND": {
+      "url": "local:ORGANISMUS1/embed/avatar/{herzzyklus,atemzyklus,nierenzyklus}.json",
+      "locator": "frequency.default / createKidney initial hourly",
+      "license": "Existing project; unchanged",
+      "supports": "72/min heart, 14/min respiration, 62.5 mL/h urine"
+    },
+    "NUM": {
+      "url": "https://openstax.org/books/calculus-volume-2/pages/4-2-direction-fields-and-numerical-methods",
+      "locator": "Euler's Method; numerical differential equations",
+      "license": "Aktuelle OpenStax-Seite (2026): CC BY-NC-SA 4.0; nur Fakten/Prinzipien referenziert, keine Texte/Bilder übernommen. Ältere CC-BY-4.0-Fassung nicht als aktuelle Lizenz behauptet.",
+      "supports": "Fixed-step Euler integration; our 0.05 s step is a numerical choice, checked by step-halving"
+    },
+    "OGTT": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5176173/",
+      "locator": "Galgani et al. 2016, Results: Glucose/lactate concentration Fig1A and Insulin concentrations Fig2A",
+      "license": "CC BY",
+      "supports": "53 non-diabetic adults, two 75-g oral challenges. Glucose peak137±24 mg/dL; return100±22 mg/dL. First insulin peak18±14 fold of basal. Only order-of-magnitude plausibility, no 25-g calibration."
+    },
+    "INS": {
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/800257/insulin-serum",
+      "locator": "Reference Values; Patient Preparation",
+      "license": "Public lab catalogue; numeric facts only",
+      "supports": "Fasting reference 2.6–24.9 µIU/mL; only used for chosen basal10, not applied as postprandial limit."
+    },
+    "NAP": {
+      "url": "https://www.nationalacademies.org/read/10925/chapter/6",
+      "locator": "Institute of Medicine, Dietary Reference Intakes for Water... (2005), Water, Water Output / Urine Losses",
+      "license": "Public reading; numeric facts only",
+      "supports": "Urine generally1–2 L/day, can reach20L/day during large fluid intake; equivalent capacity833.333mL/h, not a recommended intake."
+    },
+    "BLADDER": {
+      "url": "https://openstax.org/books/college-physics-2e/pages/11-9-pressures-in-the-body",
+      "locator": "Pressure in the Urinary System; bladder capacity500 cm³",
+      "license": "Current OpenStax CC BY-NC-SA4.0; numeric facts only",
+      "supports": "Approximately500mL bladder capacity."
+    },
+    "MASS-I": {
+      "url": "https://www.fda.gov/drugs/regulatory-science-action/establishment-and-validation-in-vitro-cell-based-assay-assess-biological-activity-insulin-products",
+      "locator": "Footnote3: one IU corresponds to activity in0.0347mg human insulin",
+      "license": "Public agency; numeric conversion fact only",
+      "supports": "Pure human insulin activity-to-mass reference1IU=0.0347mg; not a dosing rule or a conversion for arbitrary preparations."
+    },
+    "CHEM": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law",
+      "locator": "Molar volume22.4L/mol at273K and1atm; Figure9.12; see also Chemistry2e3.1 Formula Mass",
+      "license": "Current OpenStax CC BY-NC-SA4.0; numeric facts only",
+      "supports": "All gas amounts are DEFINED as dry standard-volume equivalents for bookkeeping. Rounded molar massesO2=32,CO2=44g/mol; no BTPS correction or body-temperature gas-volume claim."
+    },
+    "O22.3": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "locator": "Respiratory Rate and Control of Ventilation",
+      "license": "Current OpenStax CC BY-NC-SA4.0; facts/principles only",
+      "supports": "Respiratory rate and ventilation. Actual14/min is the supplied synthetic controller setting, not a quoted individual measurement."
+    },
+    "WAHL": {
+      "url": "QUELLEN_STOFF4.md",
+      "locator": "Vorgabe Ruheventilation",
+      "supports": "ausgewiesene Wahl, unverändert 6 L/min"
+    },
+    "STOFF7": {
+      "title": "STOFF7 Quellen und ausgewiesene Wahl",
+      "url": "QUELLEN_STOFF7.md",
+      "supports": "Drei Wasserräume, ADH, Wasser/Na/K-Bilanzen; alle neuen Koeffizienten als Wahl"
+    }
+  },
+  "parameters": {
+    "dt": {
+      "value": 0.05,
+      "unit": "s",
+      "sources": [
+        "NUM"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Fester Euler-Schritt, Konvergenzprüfung gegen dt/2; kein Quellenparameter."
+    },
+    "speed": {
+      "value": 60,
+      "unit": "Modell-s / Echtzeit-s",
+      "sources": [
+        "NUM"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Darstellungsregel ×60, nicht physiologisch."
+    },
+    "history": {
+      "value": 600,
+      "unit": "s",
+      "sources": [
+        "NUM"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Letzte 10 Modellminuten, Darstellung mit 1 Modell-s Abstand."
+    },
+    "heart": {
+      "value": 72,
+      "unit": "min^-1",
+      "sources": [
+        "BESTAND",
+        "O19.4"
+      ],
+      "classification": "Bestand",
+      "derivation": "Bestandsvorgabe; wird nur gelesen."
+    },
+    "resp": {
+      "value": 14,
+      "unit": "min^-1",
+      "sources": [
+        "BESTAND",
+        "O22.3"
+      ],
+      "classification": "Bestand",
+      "derivation": "Bestandsvorgabe; wird nur gelesen."
+    },
+    "urine": {
+      "value": 62.5,
+      "unit": "mL/h",
+      "sources": [
+        "BESTAND",
+        "O25.1"
+      ],
+      "classification": "Bestand",
+      "derivation": "1500 mL/Tag; Bestandsvorgabe, kein Zielregler."
+    },
+    "stroke": {
+      "value": 70,
+      "unit": "mL",
+      "sources": [
+        "O19.4"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Konstantes Schlagvolumen; kein Kreislaufdruckmodell."
+    },
+    "p50": {
+      "value": 26.8,
+      "unit": "mmHg",
+      "sources": [
+        "HILL"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Hill-Näherung bei festen Standardbedingungen."
+    },
+    "hill": {
+      "value": 2.7,
+      "unit": "1",
+      "sources": [
+        "HILL"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "20–98% Sättigung; ohne Bohr-Effekt."
+    },
+    "atm": {
+      "value": 760,
+      "unit": "mmHg",
+      "sources": [
+        "O22.4"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Standarddruck für Gasvolumenäquivalente."
+    },
+    "lung": {
+      "value": 3000,
+      "unit": "mL",
+      "sources": [
+        "O22.4"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewähltes gut durchmischtes Gasreservoir; kein gemessenes Lungenvolumen."
+    },
+    "artery": {
+      "value": 1500,
+      "unit": "mL",
+      "sources": [
+        "O22.5"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählter effektiver arterieller Pool, nicht anatomischer Volumenanspruch."
+    },
+    "vein": {
+      "value": 3500,
+      "unit": "mL",
+      "sources": [
+        "O22.5"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählter effektiver venöser Pool; Blut gesamt 5 L."
+    },
+    "tissue": {
+      "value": 500,
+      "unit": "mL",
+      "sources": [
+        "O22.4"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Effektiver O2-Puffer; keine gesamte Gewebemenge."
+    },
+    "capacity": {
+      "value": 0.2,
+      "unit": "mL O2/mL",
+      "sources": [
+        "O22.5"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Konstante effektive Hb-Kapazität 20 mL/dL; gelöster O2 weggelassen."
+    },
+    "poL": {
+      "value": 104,
+      "unit": "mmHg",
+      "sources": [
+        "O22.4"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Alveoläre Referenz."
+    },
+    "poA": {
+      "value": 100,
+      "unit": "mmHg",
+      "sources": [
+        "O22.4"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Arterielle Referenz."
+    },
+    "poT": {
+      "value": 40,
+      "unit": "mmHg",
+      "sources": [
+        "O22.4"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Gewebereferenz."
+    },
+    "oxygenUse": {
+      "value": 4.166666666666667,
+      "unit": "mL O2/s",
+      "sources": [
+        "O22.4",
+        "O24.5"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählter Ruheumsatz; keine Übernahme aus Pulse/BioGears."
+    },
+    "rq": {
+      "value": 0.8,
+      "unit": "mL CO2/mL O2",
+      "sources": [
+        "O24.5"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählter gemischter Substratumsatz; nicht an Glukoseumsatz gekoppelt."
+    },
+    "ventO": {
+      "value": 2,
+      "unit": "mL O2/(s mmHg)",
+      "sources": [
+        "O22.4"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählte Ventilations-Rückstellung um PL104; Ruheumsatz als Referenzfluss."
+    },
+    "ventC": {
+      "value": 2,
+      "unit": "mL CO2/(s mmHg)",
+      "sources": [
+        "O22.4"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählte Ventilations-Rückstellung; keine Alveolargasgleichung."
+    },
+    "pcL": {
+      "value": 39,
+      "unit": "mmHg",
+      "sources": [
+        "O22.4"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählter 1-mmHg-Antrieb zu arteriellem PCO2 40."
+    },
+    "pcA": {
+      "value": 40,
+      "unit": "mmHg",
+      "sources": [
+        "O22.4"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Arterielle Referenz."
+    },
+    "pcV": {
+      "value": 45,
+      "unit": "mmHg",
+      "sources": [
+        "O22.4"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Venöse Referenz."
+    },
+    "pcT": {
+      "value": 46,
+      "unit": "mmHg",
+      "sources": [
+        "O22.4"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählter 1-mmHg-Antrieb zum venösen Pool."
+    },
+    "coA": {
+      "value": 4,
+      "unit": "mL CO2/mmHg",
+      "sources": [
+        "O22.5"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Linearer effektiver CO2-Puffer; Bicarbonat/pH nicht aufgelöst."
+    },
+    "coV": {
+      "value": 8,
+      "unit": "mL CO2/mmHg",
+      "sources": [
+        "O22.5"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Linearer effektiver venöser Puffer."
+    },
+    "coT": {
+      "value": 10,
+      "unit": "mL CO2/mmHg",
+      "sources": [
+        "O22.5"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Linearer effektiver Gewebepuffer."
+    },
+    "glucose0": {
+      "value": 83.1,
+      "unit": "mg/dL",
+      "sources": [
+        "O17.9",
+        "O24.5",
+        "OGTT"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählter Referenzzustand, kein individueller Laborwert."
+    },
+    "glucoseVolume": {
+      "value": 120,
+      "unit": "dL",
+      "sources": [
+        "BERGMAN"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewähltes effektives Glukoseverteilungsvolumen; kein Blutvolumen."
+    },
+    "insulin0": {
+      "value": 5.8,
+      "unit": "µU/mL",
+      "sources": [
+        "O17.9",
+        "BERGMAN",
+        "INS"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählter basaler Insulinwert; Quelle liefert keine universelle Referenzspanne."
+    },
+    "insulinVolume": {
+      "value": 12000,
+      "unit": "mL",
+      "sources": [
+        "BERGMAN"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewähltes effektives Verteilungsvolumen für Insulinbilanz."
+    },
+    "p1": {
+      "value": 0.06,
+      "unit": "min^-1",
+      "sources": [
+        "BERGMAN"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählte Glukoseeffektivität; nicht aus Patientendaten geschätzt."
+    },
+    "si": {
+      "value": 0.003,
+      "unit": "min^-1 / (µU/mL)",
+      "sources": [
+        "BERGMAN"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählte Remote-Wirkstärke; nur Glukoseüberschuss, verhindert künstliches Unterschwingen."
+    },
+    "tauX": {
+      "value": 8.4,
+      "unit": "min",
+      "sources": [
+        "BERGMAN"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählte Verzögerung der Remote-Insulinwirkung."
+    },
+    "tauI": {
+      "value": 30,
+      "unit": "min",
+      "sources": [
+        "BERGMAN",
+        "O17.9"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählte Verzögerung der endogenen Sekretion plus Clearance."
+    },
+    "secretionGain": {
+      "value": 2,
+      "unit": "(µU/mL)/(mg/dL)",
+      "sources": [
+        "O17.9"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählte proportionale Sekretionsantwort, kein vollständiges Pankreasmodell."
+    },
+    "tauGut": {
+      "value": 32,
+      "unit": "min",
+      "sources": [
+        "O24.5"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählte orale Resorptionszeit innerhalb mehrstündiger absorptiver Phase."
+    },
+    "tauPortal": {
+      "value": 1,
+      "unit": "min",
+      "sources": [
+        "O24.5"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählter expliziter Pfortader-Transitpool; keine 3D-Bahn."
+    },
+    "liverFraction": {
+      "value": 0.57,
+      "unit": "1",
+      "sources": [
+        "O24.5"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählter First-pass-Anteil; restlicher Fluss direkt in Verteilungsraum."
+    },
+    "tauLiver": {
+      "value": 59,
+      "unit": "min",
+      "sources": [
+        "O24.5"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählter labiler Leberpool; Gesamtglykogen und Glukagon nicht aufgelöst."
+    },
+    "meal": {
+      "value": 25000,
+      "unit": "mg Glukoseäquivalent",
+      "sources": [
+        "O24.5"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Versuchsgröße 25 g; ein Schlucken entspricht einer Modellmahlzeit."
+    },
+    "hold": {
+      "value": 20,
+      "unit": "s",
+      "sources": [
+        "O22.4"
+      ],
+      "classification": "Auftrag",
+      "derivation": "Vorgegebener Versuch; Ventilation im Modell null, Regler bleibt unverändert."
+    },
+    "drink": {
+      "value": 500,
+      "unit": "mL",
+      "sources": [
+        "O26.2"
+      ],
+      "classification": "Auftrag",
+      "derivation": "Vorgegebener Trinkversuch."
+    },
+    "water0": {
+      "value": 42000,
+      "unit": "mL",
+      "sources": [
+        "O26.1"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Synthetische Beispielmasse75kg ×56% Wasser =42L, innerhalb O26.1 (50–60%); Trinkantwort bleibt unter45L."
+    },
+    "tauDrink": {
+      "value": 10,
+      "unit": "min",
+      "sources": [
+        "O26.2"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählte Darm-Wasserresorption.",
+      "stoff7Status": "historische Vorgabe, durch stoff7 ersetzt; keine aktive Verwendung in STOFF7"
+    },
+    "tauRenal": {
+      "value": 20,
+      "unit": "min",
+      "sources": [
+        "O26.2",
+        "O25.1"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählte verzögerte Harnantwort.",
+      "stoff7Status": "historische Vorgabe, durch stoff7 ersetzt; keine aktive Verwendung in STOFF7"
+    },
+    "renalGain": {
+      "value": 0.006,
+      "unit": "min^-1",
+      "sources": [
+        "O26.2"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählte lineare Wasserregulation um W0.",
+      "stoff7Status": "historische Vorgabe, durch stoff7 ersetzt; keine aktive Verwendung in STOFF7"
+    },
+    "tauBladder": {
+      "value": 120,
+      "unit": "min",
+      "sources": [
+        "O25.1"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Kontinuierlicher Blasenausfluss B/tau als explizite Vereinfachung; kein Miktionsreflex."
+    },
+    "otherLoss": {
+      "value": 0.6944444444444444,
+      "unit": "mL/min",
+      "sources": [
+        "O26.2"
+      ],
+      "classification": "schematische Wahl",
+      "derivation": "Gewählter Rest von 2500−1500 mL/Tag; gleich großer basaler Zufluss.",
+      "stoff7Status": "historische Vorgabe, durch stoff7 ersetzt; keine aktive Verwendung in STOFF7"
+    },
+    "oxygenMassFactor": {
+      "value": 1.4285714285714286,
+      "unit": "mg/mL STPD",
+      "sources": [
+        "CHEM"
+      ],
+      "classification": "abgeleitete Bilanzkonvention",
+      "derivation": "Gerundete32g/mol /22.4L/mol; Referenzvolumenäquivalent, nicht lokales Gasvolumen bei37°C."
+    },
+    "co2MassFactor": {
+      "value": 1.9642857142857144,
+      "unit": "mg/mL STPD",
+      "sources": [
+        "CHEM"
+      ],
+      "classification": "abgeleitete Bilanzkonvention",
+      "derivation": "Gerundete44g/mol /22.4L/mol."
+    },
+    "insulinMassFactor": {
+      "value": 3.47e-08,
+      "unit": "mg/µU",
+      "sources": [
+        "MASS-I"
+      ],
+      "classification": "abgeleitete Bilanzkonvention",
+      "derivation": "Referenz für reines Humaninsulin:0.0347mg/IU ÷10^6; keine Dosierungsfunktion."
+    },
+    "waterMassFactor": {
+      "value": 1000,
+      "unit": "mg/mL",
+      "sources": [
+        "O26.2"
+      ],
+      "classification": "abgeleitete Bilanzkonvention",
+      "derivation": "Konstante schematische Wasserdichte1g/mL; Abweichung zur Körpertemperatur nicht modelliert."
+    },
+    "restVentilation": {
+      "value": 6,
+      "unit": "L/min",
+      "sources": [
+        "WAHL"
+      ],
+      "evidence": "Unveränderte ärztliche Vorgabe; herausgeführt STOFF4"
+    }
+  },
+  "equations": [
+    {
+      "id": "HILL",
+      "equation": "S(p)=p^n/(p50^n+p^n); p(S)=p50*(S/(1-S))^(1/n)",
+      "sources": [
+        "HILL",
+        "O22.5"
+      ],
+      "simplification": "Feste Temperatur/pH/Hb-Kapazität; gelöster O2, Bohr-Effekt entfallen."
+    },
+    {
+      "id": "FLOW",
+      "equation": "Q=HR*stroke/60; Q0=heart*stroke/60; M=oxygenUse; N=M*rq",
+      "sources": [
+        "O19.4",
+        "O24.5"
+      ],
+      "simplification": "Fester Umsatz und Schlagvolumen; O2/CO2-Umsatz unabhängig vom Glukosepool, offene metabolische Grenzen."
+    },
+    {
+      "id": "O2-FLUX",
+      "equation": "JL=M/(poL-poA)*(pL-pA); JT=M/(Ca0-Ct0)*(Ca-Ct); F=Q*(Ca-Cv); V=RR/resp*(M+ventO*(poL-pL)), during hold V=0",
+      "sources": [
+        "O22.4",
+        "O22.5"
+      ],
+      "simplification": "Eigene lumped Fick-/Mischungsnäherung; Leitwerte aus Referenzgleichgewicht abgeleitet, keine Originalgleichungen von OpenStax."
+    },
+    {
+      "id": "O2-ODE",
+      "equation": "dLO=V-JL; dAO=JL-F; dVO=F-JT; dTO=JT-M; pL=LO*atm/lung; Cj=Oj/Vj; Sj=Cj/capacity",
+      "sources": [
+        "O22.4",
+        "O22.5"
+      ],
+      "simplification": "Einheit ml O2; identische Flüsse an beiden Poolgrenzen; Gewebe mit effektivem Hb-äquivalentem Puffer."
+    },
+    {
+      "id": "CO2-FLUX",
+      "equation": "F=(N/(pcV-pcA))*(Q/Q0)*(pV-pA); JL=N/(pcA-pcL)*(pA-pL); JT=N/(pcT-pcV)*(pT-pV); E=RR/resp*(N+ventC*(pL-pcL)), during hold E=0",
+      "sources": [
+        "O22.4",
+        "O22.5"
+      ],
+      "simplification": "Lineare CO2-Volumenäquivalente, kein pH/Bicarbonatgleichgewicht; Leitwerte aus Referenzgleichgewicht."
+    },
+    {
+      "id": "CO2-ODE",
+      "equation": "dLC=JL-E; dAC=F-JL; dVC=JT-F; dTC=N-JT; pL=LC*atm/lung; pA=AC/coA; pV=VC/coV; pT=TC/coT",
+      "sources": [
+        "O22.4",
+        "O22.5"
+      ],
+      "simplification": "Einheit ml CO2; Stoffzufluss N explizite metabolische Grenze."
+    },
+    {
+      "id": "ORAL",
+      "equation": "a=D/tauGut; b=P/tauPortal; h=H/tauLiver; dD=-a; dP=a-b; dH=liverFraction*b-h",
+      "sources": [
+        "O24.5"
+      ],
+      "simplification": "Zeit hier und in folgenden Gleichungen Minuten; lineare Darm/Pfortader/Leber-Pools, Einheit mg."
+    },
+    {
+      "id": "GLUCOSE",
+      "equation": "G=GB/glucoseVolume; prod=glucoseVolume*p1*glucose0; use=glucoseVolume*(p1*G+X*max(0,G-glucose0)); dGB=(1-liverFraction)*b+h+prod-use",
+      "sources": [
+        "BERGMAN",
+        "O24.5"
+      ],
+      "simplification": "An Minimalmodell angelehnt, Überschusskopplung statt originalem X*G. Basalproduktion ist expliziter externer Leberzufluss, kein versteckter unbegrenzter Glykogenspeicher."
+    },
+    {
+      "id": "INSULIN",
+      "equation": "sec=insulinVolume*(insulin0+secretionGain*max(0,G-glucose0))/tauI; clear=IB/tauI; dIB=sec-clear; I=IB/insulinVolume; dX=(si*(I-insulin0)-X)/tauX",
+      "sources": [
+        "BERGMAN",
+        "O17.9"
+      ],
+      "simplification": "Eigene vereinfachte endogene Sekretion; synthesisiertes/degradiertes Insulin wird bilanziert, X ist Wirkung, kein Stoff."
+    },
+    {
+      "id": "WATER",
+      "equation": "STOFF7 ersetzt die alte Wasser-ODE: stoff-wasser.js und QUELLEN_STOFF7.md; dKörperwasser=Resorption+Zufuhr-Haut-Atem-Schweiß-Harn; dDarmwasser=Trinkbolus-Resorption; dBlase=Harn-Auslass; Na/K: Zufuhr-renale Abgabe-Schweiß; conservative Raumtransfers.",
+      "sources": [
+        "STOFF7"
+      ],
+      "simplification": "Zeit min. Basaler Wasserzufluss bleibt fest, unabhängig vom Harnregler. Höhere gelesene Harnvorgabe erhöht q verzögert und senkt W; steigendes W erhöht umgekehrt den Nierenfluss. Andere Verluste/Zufuhr sind offen bilanziert; q hat EinheitmL/min und ist kein Stoffpool. Blase kontinuierlich entleert.",
+      "classification": "ausgewiesene Wahl"
+    },
+    {
+      "id": "BALANCE",
+      "equation": "residual=inventory(t)-inventory(0)-cumulativeInput+cumulativeOutput; per O2, CO2, glucose, insulin, water",
+      "sources": [
+        "O22.4",
+        "O24.5",
+        "O26.2"
+      ],
+      "simplification": "Offene Kontrollvolumenbilanz mit Stoffumsatz; keine geschlossene atomare Ganzkörperbilanz."
+    },
+    {
+      "id": "EULER",
+      "equation": "y[k+1]=y[k]+dt*f(y[k],input[k]); event boluses at exact step boundary",
+      "sources": [
+        "NUM"
+      ],
+      "simplification": "Deterministisch; Worker-Timer bestimmt nur Anzahl fester Schritte, kein requestAnimationFrame-Solver."
+    },
+    {
+      "id": "MASS-MG",
+      "equation": "mO2=(LO+AO+VO+TO)*oxygenMassFactor; mCO2=(LC+AC+VC+TC)*co2MassFactor; mGlucose=D+P+H+GB; mInsulin=IB*insulinMassFactor; mWater=(DW+W+B)*waterMassFactor; apply identical factor to cumulative inputs, outputs and residual",
+      "sources": [
+        "CHEM",
+        "MASS-I",
+        "O26.2"
+      ],
+      "simplification": "Kontrollvolumen-Bilanz zusätzlich inmg für jeden Stoff. Gase als STPD-äquivalente Menge, Humaninsulin-Aktivität über feste Referenzmasse, Wasser mit konstanter Dichte. Nicht atomar zwischen Stoffarten gekoppelt."
+    }
+  ],
+  "compartments": {
+    "Lunge": "LO, LC",
+    "arterielles Blut": "AO, AC, gemeinsamer Glukose/Insulin-Verteilungsraum GB, IB",
+    "venöses Blut": "VO, VC",
+    "Gewebe": "TO, TC, Glukoseverbrauch use, Wirkung X",
+    "Darm": "D, DW",
+    "Pfortader": "P (numerischer Transit, keine 3D-Bahn)",
+    "Leber": "H und offene Basalproduktion prod",
+    "Niere": "q (verzögerter Harnfluss)",
+    "Blase": "B"
+  },
+  "initial": "Analytisches Fließgleichgewicht aus ODEs; D=P=H=DW=X=0; GB=glucose0*glucoseVolume; IB=insulin0*insulinVolume; W=water0; q=urine/60; B=q*tauBladder; VO=vein*(capacity*S(poA)-M/Q0); TO=tissue*capacity*S(poT); other gases at reference pressures",
+  "bounds": {
+    "sa": [
+      20,
+      98
+    ],
+    "sv": [
+      20,
+      98
+    ],
+    "co2": [
+      39,
+      45
+    ],
+    "glucose": [
+      78,
+      161
+    ],
+    "insulin": [
+      2.6,
+      320
+    ],
+    "water": [
+      37.5,
+      45
+    ],
+    "urine": [
+      0,
+      833.3333333333334
+    ],
+    "bladder": [
+      0,
+      500
+    ]
+  },
+  "boundsNote": "Quellenbezogene Plausibilitätshüllen für EINEN Versuch bei Standardeingängen, ohne klinische Bewertung; Ableitungen in boundsEvidence. Empirische OGTT75g ist keine quantitative Validierung der gewählten25g-Modellmahlzeit. CO2-Hülle ist explizite Modellwahl mit Quellenankern.",
+  "coupling": "Only read existing state/DOM events; no setParameters, seek, enabled on original systems from STOFF. Master state is observed; meal buttons affect STOFF only.",
+  "rendering": "No new 3D geometry or vessel path; purple sparkline only, #8b4ab8.",
+  "license": "Own equations/code; no source text, figures or Pulse/BioGears code/parameter files copied. Facts and principles attributed; current OpenStax page licenses distinguished from older CC BY4.0 editions.",
+  "boundsEvidence": {
+    "sa": {
+      "sources": [
+        "HILL"
+      ],
+      "derivation": "Expliziter Gültigkeitsbereich20–98% der verwendeten Hill-Näherung."
+    },
+    "sv": {
+      "sources": [
+        "HILL"
+      ],
+      "derivation": "Wie sa."
+    },
+    "co2": {
+      "sources": [
+        "O22.4"
+      ],
+      "derivation": "Schematische Druckhülle39 (gewählter alveolärer Pool) bis45mmHg (venöse Quellenreferenz); kein diagnostisches arterielles Intervall."
+    },
+    "glucose": {
+      "sources": [
+        "OGTT"
+      ],
+      "derivation": "Vereinigung der berichteten Größenordnungen100±22 (Rückkehr) und137±24 (Spitze) =>78–161mg/dL. Keine Populationsgrenze oder Validierung der25g-Reaktion."
+    },
+    "insulin": {
+      "sources": [
+        "INS",
+        "OGTT"
+      ],
+      "derivation": "Basal10 liegt im Laborkatalog2.6–24.9. Obere transiente Größenordnung: gewählte Basal10 ×(18+14) berichteter Peakfaktor=320µU/mL. Kein diagnostisches Intervall."
+    },
+    "water": {
+      "sources": [
+        "O26.1"
+      ],
+      "derivation": "75kg × Quellenanteil50–60%=37.5–45L. Synthetische75kg, nicht aus echten Daten."
+    },
+    "urine": {
+      "sources": [
+        "NAP",
+        "O25.1"
+      ],
+      "derivation": "Momentane Rate0 bis20L/24h=833.33mL/h als obere Kapazitätshülle;24h-Harnbildung750–2000mL zusätzlich geprüft."
+    },
+    "bladder": {
+      "sources": [
+        "BLADDER"
+      ],
+      "derivation": "Nichtnegativ bis ungefährer Kapazität500mL."
+    }
+  },
+  "amountConvention": "All O2/CO2 mL are defined dry standard-volume equivalents (STPD), not measured37°C body gas volumes. Lung and CO2 capacities are effective buffers, explicitly not anatomical or temperature-corrected gas spaces. Extra massBalanceMg preserves same flux balances through fixed conversion factors.",
+  "stoff4": {
+    "status": "schematisch; ausgewiesene Wahl außer einzeln belegten Konstanten",
+    "durationSeconds": 300,
+    "levels": {
+      "leicht": 1,
+      "mittel": 2,
+      "stark": 4
+    },
+    "tauOnSeconds": 33,
+    "tauOffSeconds": 60,
+    "lactate0MmolL": 1,
+    "bicarbonate0MmolL": 24,
+    "pK": 6.1,
+    "alphaMmolLmmHg": 0.031,
+    "ecfLKg": 0.2,
+    "lactateProductionMmolLMin": 0.06,
+    "lactateTauSeconds": 600,
+    "bufferPerLactate": 0.75,
+    "carbohydrateFraction": 0.2,
+    "glucoseMgMmol": 180.156,
+    "gasMlMmol": 22.414,
+    "oxygenPerGlucose": 6,
+    "heartGain": 20,
+    "respGain": 5,
+    "heartMin": 40,
+    "heartMax": 180,
+    "respMin": 8,
+    "respMax": 40,
+    "source": "QUELLEN_STOFF4.md"
+  },
+  "stoff5": {
+    "status": "schematisch; alle Parameter ausgewiesene Wahl / Auftrags- und Zeitkonventionen",
+    "source": "QUELLEN_STOFF5.md",
+    "parameters": {
+      "glucagonBasal": {
+        "value": 1,
+        "unit": "rel.",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Basalindex"
+      },
+      "adrenalineBasal": {
+        "value": 1,
+        "unit": "rel.",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Basalindex"
+      },
+      "glucagonGain": {
+        "value": 12,
+        "unit": "1",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Antwort auf relative Glukoseabsenkung"
+      },
+      "glucagonTauSeconds": {
+        "value": 120,
+        "unit": "s",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Gewählte Regelverzögerung"
+      },
+      "adrenalineGain": {
+        "value": 0.5,
+        "unit": "1",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Antwort auf STOFF4-Belastungsantwort"
+      },
+      "adrenalineTauSeconds": {
+        "value": 30,
+        "unit": "s",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Gewählte Regelverzögerung"
+      },
+      "glucagonHepaticGain": {
+        "value": 1,
+        "unit": "1",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Zusätzlicher offener Leberzufluss"
+      },
+      "adrenalineHepaticGain": {
+        "value": 0.08,
+        "unit": "1",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Zusätzlicher offener Leberzufluss"
+      },
+      "adrenalineUptakeGain": {
+        "value": 0.2,
+        "unit": "1",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Dämpfung nur der insulinabhängigen Überschussaufnahme"
+      },
+      "fastDurationSeconds": {
+        "value": 43200,
+        "unit": "s",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Auftragsdauer 12 h"
+      },
+      "fastReduction": {
+        "value": 0.08,
+        "unit": "1",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Gewählter Rückgang des unregulierten basalen Leberzuflusses, keine Glykogenmessung"
+      },
+      "fastTauSeconds": {
+        "value": 7200,
+        "unit": "s",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Langsame gewählte Nüchtern-Störung und Rückstellung"
+      },
+      "cortisolMean": {
+        "value": 1,
+        "unit": "rel.",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Gewählter relativer Mittelwert"
+      },
+      "cortisolAmplitude": {
+        "value": 0.4,
+        "unit": "rel.",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Gewählte relative Amplitude"
+      },
+      "daySeconds": {
+        "value": 86400,
+        "unit": "s",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "24-h-Zyklus"
+      },
+      "clockStartHour": {
+        "value": 20,
+        "unit": "h",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Modellstart 20:00; kein Bezug auf Geräteuhr"
+      },
+      "cortisolPeakHour": {
+        "value": 8,
+        "unit": "h",
+        "classification": "ausgewiesene Wahl",
+        "derivation": "Gewählter morgendlicher Gipfel"
+      }
+    }
+  },
+  "stoff6": {
+    "source": "QUELLEN_STOFF6.md",
+    "classification": "schematisch; ausgewiesene Wahl; keine Messwerte",
+    "ranges": {
+      "carbohydrate": [
+        0,
+        150
+      ],
+      "fat": [
+        0,
+        100
+      ],
+      "protein": [
+        0,
+        100
+      ]
+    },
+    "meal": {
+      "carbohydrate": 60,
+      "fat": 20,
+      "protein": 25
+    },
+    "parameters": {
+      "tauBase": {
+        "value": 15,
+        "unit": "min",
+        "classification": "ausgewiesene Wahl"
+      },
+      "tauCarb": {
+        "value": 0.35,
+        "unit": "min/g",
+        "classification": "ausgewiesene Wahl"
+      },
+      "tauFat": {
+        "value": 0.9,
+        "unit": "min/g",
+        "classification": "ausgewiesene Wahl"
+      },
+      "tauProtein": {
+        "value": 0.45,
+        "unit": "min/g",
+        "classification": "ausgewiesene Wahl"
+      },
+      "tgTau": {
+        "value": 45,
+        "unit": "min",
+        "classification": "ausgewiesene Wahl"
+      },
+      "ffaTau": {
+        "value": 25,
+        "unit": "min",
+        "classification": "ausgewiesene Wahl"
+      },
+      "aaTau": {
+        "value": 35,
+        "unit": "min",
+        "classification": "ausgewiesene Wahl"
+      },
+      "glycogenInitial": {
+        "value": 100,
+        "unit": "g glucose-equivalent",
+        "classification": "ausgewiesene Wahl"
+      },
+      "glycogenCapacity": {
+        "value": 150,
+        "unit": "g glucose-equivalent",
+        "classification": "ausgewiesene Wahl"
+      },
+      "glycogenFraction": {
+        "value": 0.5,
+        "unit": "1",
+        "classification": "ausgewiesene Wahl"
+      },
+      "fastGlycogen": {
+        "value": 4,
+        "unit": "g/h",
+        "classification": "ausgewiesene Wahl"
+      },
+      "fatInitial": {
+        "value": 10000,
+        "unit": "g lipid-equivalent",
+        "classification": "ausgewiesene Wahl"
+      },
+      "fastFat": {
+        "value": 2,
+        "unit": "g/h",
+        "classification": "ausgewiesene Wahl"
+      },
+      "fatStoreFraction": {
+        "value": 0.8,
+        "unit": "1",
+        "classification": "ausgewiesene Wahl"
+      },
+      "proteinStoreFraction": {
+        "value": 0.3,
+        "unit": "1",
+        "classification": "ausgewiesene Wahl"
+      },
+      "tgBasal": {
+        "value": 100,
+        "unit": "mg/dl",
+        "classification": "ausgewiesene Wahl"
+      },
+      "ffaBasal": {
+        "value": 0.4,
+        "unit": "mmol/l",
+        "classification": "ausgewiesene Wahl"
+      },
+      "aaBasal": {
+        "value": 3,
+        "unit": "mmol/l",
+        "classification": "ausgewiesene Wahl"
+      },
+      "ffaMolarMass": {
+        "value": 282,
+        "unit": "g/mol equivalent",
+        "classification": "ausgewiesene Wahl"
+      },
+      "aaMolarMass": {
+        "value": 110,
+        "unit": "g/mol equivalent",
+        "classification": "ausgewiesene Wahl"
+      },
+      "plasmaReference": {
+        "value": 3,
+        "unit": "l",
+        "classification": "ausgewiesene Wahl"
+      },
+      "bileGain": {
+        "value": 4,
+        "unit": "1",
+        "classification": "ausgewiesene Wahl"
+      },
+      "bileRefill": {
+        "value": 90,
+        "unit": "min",
+        "classification": "ausgewiesene Wahl"
+      }
+    }
+  },
+  "stoff7": {
+    "classification": "ausgewiesene Wahl; siehe QUELLEN_STOFF7.md",
+    "version": 1,
+    "osm0": 288,
+    "sodium0": 140,
+    "potassium0": 4,
+    "icfFraction": 0.6666666666666666,
+    "plasmaEcfFraction": 0.2,
+    "mixSeconds": 60,
+    "gutSeconds": 600,
+    "adhSeconds": 600,
+    "renalSeconds": 600,
+    "osmGain": 2,
+    "urineMinMlH": 10,
+    "urineMaxMlH": 1200,
+    "skinLDay": 0.5,
+    "respLDay": 0.5,
+    "sweatLHourPerEffort": 0.4,
+    "sweatNaMmolL": 40,
+    "sweatKMmolL": 5,
+    "sodiumMmolDay": 100,
+    "potassiumMmolDay": 60,
+    "saltSeconds": 21600,
+    "recoverySeconds": 3600,
+    "fastSeconds": 43200
+  }
+}
