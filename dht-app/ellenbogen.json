@@ -1,0 +1,365 @@
+{
+  "schema_version": "1.0.0",
+  "coordinate_system": {
+    "unit": "m",
+    "axes": "+X patient left; +Y posterior; +Z superior",
+    "handedness": "right",
+    "reference_pose": "left arm atlas pose; local elbow origin",
+    "source_to_ahf": [
+      [
+        1,
+        0,
+        0,
+        -0.21588638064625498
+      ],
+      [
+        0,
+        0,
+        -1,
+        -0.034577791166283706
+      ],
+      [
+        0,
+        1,
+        0,
+        -1.0960756217167054
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "landmarks": {
+    "Humerus": {
+      "proximal": [
+        -0.03977841356654155,
+        -0.010403353781809326,
+        0.3005573610223815
+      ],
+      "distal": [
+        0.0,
+        -0.0,
+        0.0
+      ]
+    },
+    "Ulna": {
+      "proximal": [
+        -0.002411033214661823,
+        0.015059468575918056,
+        0.008145993963723175
+      ],
+      "distal": [
+        0.03026942275600994,
+        -0.04796945440198058,
+        -0.23368107750540446
+      ]
+    },
+    "Radius": {
+      "proximal": [
+        0.02236975625809262,
+        -0.0051216646977815805,
+        -0.009844578962729944
+      ],
+      "distal": [
+        0.05755295824341988,
+        -0.05011319815056456,
+        -0.23250797226239506
+      ]
+    }
+  },
+  "objects": [
+    {
+      "anatomical_id": "kms2:bone:humerus-l:L",
+      "anatomical_name": "Humerus",
+      "anatomical_system": "skeleton",
+      "body_region": "left_upper_limb",
+      "laterality": "L",
+      "mesh_reference": {
+        "asset": "Humerus",
+        "sha256": "816962b4ef9853a20ec52532d82ae6dad1beb4befcd1cfb05054f98014a345e3"
+      },
+      "reference_transform": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "attachment_definitions": [
+        {
+          "type": "RIGID_ATTACHMENT",
+          "target_id": "ahf:root",
+          "landmark": "rig_rest",
+          "local_point_m": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "deformation_method": "rigid_armature",
+      "parent_relationships": [
+        "ahf:root"
+      ],
+      "source_reference": [
+        {
+          "source": "Z-Anatomy / BodyParts3D",
+          "locator": "modelle/skelett/TA2-1180-L/lod2.glb",
+          "sha256": "1e27198ed3dd85ef6efad591726ba4a76c4c430e856965d01cb36d58232dafa4",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "validation_status": {
+        "state": "engineering_prototype",
+        "medical_validation": false,
+        "limitations": [
+          "Geometric cap centroids are not clinically validated landmarks."
+        ]
+      }
+    },
+    {
+      "anatomical_id": "kms2:bone:ulna-l:L",
+      "anatomical_name": "Ulna",
+      "anatomical_system": "skeleton",
+      "body_region": "left_upper_limb",
+      "laterality": "L",
+      "mesh_reference": {
+        "asset": "Ulna",
+        "sha256": "d4272ba9b8b3610a332b898dd6dcc16132dc2cb9ab1af24b043b9a5d70aa7d1d"
+      },
+      "reference_transform": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "attachment_definitions": [
+        {
+          "type": "RIGID_ATTACHMENT",
+          "target_id": "ahf:elbow",
+          "landmark": "rig_rest",
+          "local_point_m": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "deformation_method": "rigid_armature",
+      "parent_relationships": [
+        "ahf:elbow"
+      ],
+      "source_reference": [
+        {
+          "source": "Z-Anatomy / BodyParts3D",
+          "locator": "modelle/skelett/TA2-1230-L/lod2.glb",
+          "sha256": "0dcb64b153fa6a21e496bbb007ad8564fae923a5b0da4960e7e6b52be1eef08d",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "validation_status": {
+        "state": "engineering_prototype",
+        "medical_validation": false,
+        "limitations": [
+          "Geometric cap centroids are not clinically validated landmarks."
+        ]
+      }
+    },
+    {
+      "anatomical_id": "kms2:bone:radius-l:L",
+      "anatomical_name": "Radius",
+      "anatomical_system": "skeleton",
+      "body_region": "left_upper_limb",
+      "laterality": "L",
+      "mesh_reference": {
+        "asset": "Radius",
+        "sha256": "d4be8076688b6edd77587e2a751be0bc7caf7f78fd5a9d32bc7f29ebfc7737a5"
+      },
+      "reference_transform": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "attachment_definitions": [
+        {
+          "type": "RIGID_ATTACHMENT",
+          "target_id": "ahf:radioulnar",
+          "landmark": "rig_rest",
+          "local_point_m": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "deformation_method": "rigid_armature",
+      "parent_relationships": [
+        "ahf:radioulnar"
+      ],
+      "source_reference": [
+        {
+          "source": "Z-Anatomy / BodyParts3D",
+          "locator": "modelle/skelett/TA2-1210-L/lod2.glb",
+          "sha256": "9b5edc6196874bbfc82cb777dd7ab345eff372b681d5c880608c67e5f8b339dc",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "validation_status": {
+        "state": "engineering_prototype",
+        "medical_validation": false,
+        "limitations": [
+          "Geometric cap centroids are not clinically validated landmarks."
+        ]
+      }
+    },
+    {
+      "anatomical_id": "ahf:skin:left-arm:v1",
+      "anatomical_name": "Simplified arm skin \u2014 procedural study envelope",
+      "anatomical_system": "skin",
+      "body_region": "left_upper_limb",
+      "laterality": "L",
+      "mesh_reference": {
+        "asset": "procedural:skin-v1",
+        "sha256": "bec3552962235c99bffa206e57cf417236e90be6653008ee2886e38ccba855ad"
+      },
+      "reference_transform": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "attachment_definitions": [
+        {
+          "type": "DEFORMATION_DEPENDENCY",
+          "target_id": "ahf:elbow",
+          "landmark": "armature",
+          "local_point_m": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "deformation_method": "dual_quaternion_skinning",
+      "parent_relationships": [
+        "ahf:elbow"
+      ],
+      "source_reference": [
+        {
+          "source": "AHF1 procedural engineering model",
+          "locator": "deformation/__init__.py",
+          "sha256": "bec3552962235c99bffa206e57cf417236e90be6653008ee2886e38ccba855ad",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "validation_status": {
+        "state": "engineering_prototype",
+        "medical_validation": false,
+        "limitations": [
+          "Synthetic conservative envelope, no skin thickness, no contact simulation."
+        ]
+      }
+    }
+  ],
+  "joint_limits_deg": {
+    "flexion": [
+      0,
+      105
+    ],
+    "pronation": [
+      -80,
+      80
+    ]
+  },
+  "limit_basis": "Verified engineering demonstration envelope ONLY, not normative physiological limits. 120-degree flexion produced bone-skin intersections and is outside the supported envelope. Configurable; changing it requires revalidation.",
+  "validation": {
+    "length_epsilon_m": 1e-05,
+    "landmark_epsilon_m": 1e-05,
+    "repeatability_epsilon_m": 1e-06,
+    "weight_epsilon": 1e-06,
+    "medical_thresholds": null
+  }
+}

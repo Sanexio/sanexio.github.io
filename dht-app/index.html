@@ -23,6 +23,10 @@
   </header>
   <section class="buehne">
     <div id="view" aria-label="3D-Figur; ziehen zum Drehen, Rad oder zwei Finger zum Zoomen"></div>
+    <label class="tiefenleiste">
+      <span class="nur-leser">Anatomische Ebene</span>
+      <input id="tiefenstufe" type="range" min="0" max="6" step="1" value="0" aria-valuetext="Körper">
+    </label>
     <p id="status" role="status">Figur wird geladen …</p>
     <p id="name" aria-live="polite" hidden></p>
   </section>
@@ -45,6 +49,8 @@
       <button type="button" data-dreh="-1">↶ Drehen</button>
       <button type="button" data-dreh="1">Drehen ↷</button>
       <button type="button" id="ganz">Ganze Figur</button>
+      <button type="button" id="linkshaender" aria-pressed="false">Linkshänder-Modus</button>
+      <button type="button" id="ellenbogen-oeffnen" aria-haspopup="dialog">Ellenbogen: 3D-Modell</button>
       <button type="button" id="beschwerde-modus" aria-pressed="false" aria-controls="beschwerde-punkte">Beschwerdeort markieren</button>
     </div>
     <p id="beschwerde-status" role="status"></p>
@@ -152,6 +158,22 @@
       </section>
     </details>
   </nav>
+  <dialog id="ellenbogen-dialog" aria-labelledby="ellenbogen-titel">
+    <h2 id="ellenbogen-titel">Linker Ellenbogen · Bewegungsprototyp</h2>
+    <p role="status"></p>
+    <div id="ellenbogen-view" aria-label="3D-Modell der linken Ellenbogenknochen"></div>
+    <div class="gruppe" role="group" aria-label="Sichtbare Knochen">
+      <label><input type="checkbox" data-knochen="Humerus" checked> Oberarmknochen</label>
+      <label><input type="checkbox" data-knochen="Ulna" checked> Elle</label>
+      <label><input type="checkbox" data-knochen="Radius" checked> Speiche</label>
+    </div>
+    <label class="regler">Strecken / Beugen <input id="ellenbogen-beugung" type="range" min="0" max="105" step="1" value="0"></label>
+    <label class="regler">Auswärts- / Einwärtsdrehen <input id="ellenbogen-drehung" type="range" min="-80" max="80" step="1" value="0"></label>
+    <p><output></output></p>
+    <p>Starre Knochen, geschätzte Achsen. Drehwinkel relativ zur Atlaspose.</p>
+    <p><a href="./lizenzen/ellenbogen.txt">Quelle und Lizenz</a></p>
+    <form method="dialog"><button type="submit">Zurück zum Körper</button></form>
+  </dialog>
   <section class="studienbereich" aria-labelledby="studien-titel">
     <h2 id="studien-titel">Dashboard &amp; Anamnese</h2>
     <details id="befunde" open>

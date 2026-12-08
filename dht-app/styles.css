@@ -103,3 +103,20 @@ a{color:#0b6b6b}
 .struktur-trefferzahl { flex-basis: 100%; margin-block: .35rem; }
 #befunde-suchergebnisse button { text-align: left; overflow-wrap: anywhere; }
 #befunde-strukturdetails { overflow-wrap: anywhere; }
+
+.buehne { display: grid; grid-template-columns: minmax(0, 1fr) 46px; }
+.buehne #view { grid-area: 1 / 1; min-width: 0; min-height: 0; }
+.buehne.linkshaendig { grid-template-columns: 46px minmax(0, 1fr); }
+.buehne.linkshaendig #view { grid-column: 2; }
+.buehne.linkshaendig #status, .buehne.linkshaendig #name { left: 56px; }
+.tiefenleiste { grid-area: 1 / 2; display: grid; place-items: center; background: #d7e7e2; }
+.linkshaendig .tiefenleiste { grid-column: 1; }
+.tiefenleiste input { writing-mode: vertical-lr; width: 36px; height: min(60%, 280px); accent-color: #0b6b6b; }
+.nur-leser { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); }
+#ellenbogen-dialog { width: min(40rem, calc(100% - 1rem)); max-height: calc(100% - 1rem); border: 1px solid #718c84; border-radius: 12px; color: inherit; }
+#ellenbogen-dialog::backdrop { background: #102927a0; }
+#ellenbogen-dialog h2 { margin: 0; font-size: 1.15rem; }
+#ellenbogen-dialog p { margin: .4rem 0; }
+#ellenbogen-view { height: min(50vh, 23rem); min-height: 180px; background: #e4eeed; }
+#ellenbogen-view canvas { width: 100%; height: 100%; display: block; touch-action: none; }
+#ellenbogen-dialog label { min-height: 40px; align-content: center; }
