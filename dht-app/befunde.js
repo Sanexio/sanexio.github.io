@@ -15,9 +15,9 @@ const organs = new Map([
 ]);
 
 const examples = [
-  ['2026-11-25', 'Ultraschall', 'Bildgebung', 'TA2:3023:M'],
-  ['2026-11-24', 'Lungenfunktion', 'Funktionsuntersuchung', 'org1:organ:lung-left'],
-  ['2026-11-23', 'EKG', 'Elektrokardiografie', 'org1:organ:heart'],
+  ['2026-11-25', 'Ultraschall', 'Bildgebung', 'TA2:3023:M', '▧'],
+  ['2026-11-24', 'Lungenfunktion', 'Funktionsuntersuchung', 'org1:organ:lung-left', '≋'],
+  ['2026-11-23', 'EKG', 'Elektrokardiografie', 'org1:organ:heart', '⌁'],
 ];
 
 function node(tag, content, parent) {
@@ -93,13 +93,16 @@ const layerNames = {
 const folded = value => value?.toLocaleLowerCase('de-DE') ?? '';
 const contains = (entry, query) => [entry.title, entry.id, entry.latin, ...entry.names, ...entry.aliases].some(term => folded(term).includes(query));
 
-export function mountFindings(showOrgan, complaints, nearby, showComplaint, anatomy) {
+export function mountFindings(showOrgan, complaints, nearby, showComplaint, anatomy, setMarkers) {
   const get = id => document.getElementById('befunde-' + id);
   const selectDate = get('termin');
   const selectOrgan = get('organ');
   const structure = get('struktur');
   const groups = get('gruppen');
   let exams = [];
+  const panel = document.getElementById('befunde');
+  const returnToFigure = get('zur-figur');
+  let markerOrigin;
   let focusRequest = 0;
   const expanded = new Set();
   const names = new Map();
@@ -309,6 +312,68 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
     page();
   }
 
+  function updateMarkers() {
+    const current = exams.find(exam => exam.zeitpunkt === selectDate.value);
+    const counts = new Map();
+    for (const row of current.ergebnisse) {
+      for (const { id } of row.strukturen) counts.set(id, (counts.get(id) ?? 0) + Number(deviation(row) !== 0));
+    }
+    const byOrgan = new Map([...counts].map(([id, count]) => [
+      id, [{ title: 'Messwerte', symbol: count ? '!' + count : '✓' }],
+    ]));
+    for (const [, title, , id, symbol] of examples) {
+      if (!byOrgan.has(id)) byOrgan.set(id, []);
+      byOrgan.get(id).push({ title, symbol, text: true });
+    }
+    setMarkers([...byOrgan].map(([id, entries]) => ({ id, label: organs.get(id), entries })));
+  }
+
+  function openMarker(id, entry, control) {
+    ++focusRequest;
+    panel.open = true;
+    selectOrgan.value = id;
+    structure.textContent = organs.get(id);
+    details(id, []);
+    markerOrigin = control;
+    returnToFigure.hidden = false;
+    render();
+    let target = returnToFigure;
+    if (entry.text) {
+      get('texte').open = true;
+      const text = [...get('texte').querySelectorAll('[data-beispiel]')].find(item => item.dataset.beispiel === id);
+      text.open = true;
+      target = text.querySelector('summary');
+    }
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: 'center' });
+  }
+
+  function closeMarker() {
+    const origin = markerOrigin;
+    markerOrigin = undefined;
+    returnToFigure.hidden = true;
+    selectOrgan.value = '';
+    structure.textContent = '';
+    details('', []);
+    render();
+    const target = origin.getClientRects().length ? origin : document.getElementById('befunde-auf-figur');
+    target.focus({ preventScroll: true });
+    document.getElementById('view').scrollIntoView({ block: 'center' });
+  }
+
+  returnToFigure.addEventListener('click', closeMarker);
+  panel.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && markerOrigin) {
+      event.preventDefault();
+      closeMarker();
+    }
+  });
+
+  function selectExamination() {
+    render();
+    updateMarkers();
+  }
+
   function render() {
     if (!exams.length) return;
     const current = exams.find(exam => exam.zeitpunkt === selectDate.value);
@@ -391,7 +456,7 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
       ...exams.map(exam => ({
         day: exam.zeitpunkt, exam: exam.zeitpunkt,
         title: 'Untersuchung · ' + exam.ergebnisse.length + ' Messwerte',
-        activate() { selectDate.value = exam.zeitpunkt; render(); },
+        activate() { selectDate.value = exam.zeitpunkt; selectExamination(); },
       })),
       ...examples.map(([day, title, category, id]) => ({
         day, title: category + ' · ' + title,
@@ -441,7 +506,7 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
     for (const exam of exams.slice(-3).reverse()) node('li', date.format(new Date(exam.zeitpunkt)) + ' · ' + exam.herkunft, list);
   }
 
-  selectDate.addEventListener('change', render);
+  selectDate.addEventListener('change', selectExamination);
   selectOrgan.addEventListener('change', () => focus(selectOrgan.value, true));
   get('suche').addEventListener('input', search);
   get('gespraech').addEventListener('toggle', () => { if (exams.length) renderConversation(); });
@@ -483,9 +548,10 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
       node('dd', measurement, mac);
     }
     get('status').textContent = data.kennzeichnung + ' · ' + exams.length + ' Termine';
-    render();
+    selectExamination();
     renderTimeline();
     get('inhalt').hidden = false;
+    document.getElementById('befunde-auf-figur').hidden = false;
   }
 
   load().catch(error => {
@@ -494,6 +560,7 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
   });
 
   return {
+    openMarker,
     figureChanged() { if (get('suche').value.trim()) search(); },
     complaintsChanged() {
       if (!exams.length) return;
