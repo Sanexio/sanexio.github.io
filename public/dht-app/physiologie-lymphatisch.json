@@ -167,7 +167,7 @@
   },
   "molekularkette": {
     "label": "CCL21-Gradient am initialen Lymphgefäß",
-    "einordnung": "Am initialen Lymphgefäß der Maus ist das LYVE-1-positive Kapillarendothel der Ausgangspunkt des CCL21-Profils. Die Endothelzellen enthalten CCL21-Depots, während das Chemokin in der angrenzenden dermalen Matrix gebunden vorliegt. In immungefärbten Mausohr-Explantaten ist das normierte Signal nahe der Gefäßwand am stärksten und fällt nach außen ab. Schwarz ermittelte für den exponentiellen Fit eine Abfalllänge von 54,3 ± 2,8 µm. Der Regler wählt eine Position in diesem Profil. CCR7-positive dendritische Zellen reagieren auf den Gradienten und wandern gerichtet zum Gefäß. Das Studienprofil quantifiziert das interstitielle Signal nach Abstand. Aus den Messungen lässt sich weder ein eigener Anteil der Endothelzellen und der Matrix am Signal noch ein Beitrag der nachgeschalteten Lymphknotenkapsel beziffern. Für den Menschen ergeben sich daraus keine Referenzwerte.",
+    "einordnung": "Am initialen Lymphgefäß der Maus enthält das LYVE-1-positive Kapillarendothel CCL21-Depots. Heparansulfat bindet ausgeschiedenes CCL21 im angrenzenden dermalen Interstitium. Wird dieser Gradient experimentell aufgehoben, verlieren dendritische Zellen ihre gerichtete Wanderung zum Gefäß. Im immungefärbten Mausohr-Explantat ist das normierte CCL21-Signal an der Gefäßwand am stärksten und fällt nach außen ab. Schwarz ermittelte für den exponentiellen Fit eine Abfalllänge von 54,3 ± 2,8 µm. Der Regler wählt eine Position in diesem räumlichen Profil. In der Mausfußsohle fanden Tal et al. punktförmige CCL21-Ablagerungen nahe den VE-Cadherin-Knopfkontakten. In Mausohr-Explantaten nutzten dendritische Zellen Lücken in der Basalmembran als Eintrittsstellen. In vivo trägt endotheliales LYVE-1 zur Anheftung über Hyaluronan auf dendritischen Zellen bei. Im Maus-Hautmodell verzögerte der Verlust von LYVE-1 den Transport in die drainierenden Lymphknoten. Nach Injektion LPS-aktivierter, aus Knochenmark gewonnener dendritischer Zellen in die Mausfußsohle gelangten in den beobachteten Feldern innerhalb von 24 Stunden 95 % der Wildtypzellen und weniger als 5 % der CCR7-defizienten Zellen ins Lymphgefäßlumen. Dieser Vergleich quantifiziert den Gefäßeintritt unter den Versuchsbedingungen. Einen Anteil von CCR7 oder LYVE-1 am Fluoreszenzsignal, die Aufteilung zwischen Kapillarendothel und Matrix sowie einen Beitrag der nachgeschalteten Lymphknotenkapsel ermittelt das Abstandsprofil nicht. In humanen Hautbiopsien war CCL21 in kleinen subepidermalen Lymphgefäßen gesunder Haut schwach und nach irritativer oder allergischer Provokation stärker nachweisbar. Die Immunhistochemie liefert keinen humanen Referenzbereich für das murine Abstandsprofil.",
     "einordnung_quellen": [
       {
         "werk": "Schwarz, Quantitative Analysis of Haptotactic Cell Migration (2016)",
@@ -177,7 +177,7 @@
       },
       {
         "werk": "Weber et al., Interstitial dendritic cell guidance by haptotactic chemokine gradients (Science, 2013)",
-        "fundstelle": "Abstract, CCL21-Depots im Lymphendothel, immobilisierter perilymphatischer Gradient und gerichtete Migration im Mausmodell",
+        "fundstelle": "Abstract, CCL21-Depots im murinen Lymphendothel, Heparansulfatbindung und Verlust gerichteter Migration nach experimenteller Störung des Gradienten",
         "url": "https://pubmed.ncbi.nlm.nih.gov/23329049/",
         "abrufdatum": "2026-12-25"
       },
@@ -185,6 +185,30 @@
         "werk": "Schwarz, Quantitative Analysis of Haptotactic Cell Migration (2016)",
         "fundstelle": "Abstract, S. viii–ix, Ausrichtung dendritischer Zellen am immobilisierten CCL21-Gradienten und CCL21-Bindung an CCR7",
         "url": "https://research-explorer.ista.ac.at/download/1129/9181/2016_Thesis_JSchwarz.pdf#page=8",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Tal et al., DC mobilization from the skin requires docking to immobilized CCL21 on lymphatic endothelium and intralymphatic crawling (2011)",
+        "fundstelle": "Results, Abb. 3d–e und Abb. 4a–e, intravitale Bildgebung in der Mausfußsohle nach Transfer LPS-aktivierter muriner Knochenmark-DCs und Immunfärbung der initialen Lymphgefäße",
+        "url": "https://rupress.org/jem/article/208/10/2141/40960/DC-mobilization-from-the-skin-requires-docking-to",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Pflicke und Sixt, Preformed portals facilitate dendritic cell entry into afferent lymphatic vessels (2009)",
+        "fundstelle": "Abstract und Results, Live-Mikroskopie im Mausohr-Explantat, Eintritt durch vorgeformte Lücken der Basalmembran",
+        "url": "https://rupress.org/jem/article/206/13/2925/40788/Preformed-portals-facilitate-dendritic-cell-entry",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Johnson et al., Dendritic cells enter lymph vessels by hyaluronan-mediated docking to the endothelial receptor LYVE-1 (2017)",
+        "fundstelle": "Abstract und Abb. 4, LYVE-1-Bindung an die Hyaluronanhülle dendritischer Zellen und verzögerter Transport im murinen Hautmodell",
+        "url": "https://www.nature.com/articles/ni.3750",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Up-regulation of the chemokine CCL21 in the skin of subjects exposed to irritants (2004)",
+        "fundstelle": "Results, Abb. 1 und Tab. 2, CCL21-Immunhistochemie in unbehandelter menschlicher Haut und nach irritativer bzw. allergischer Provokation",
+        "url": "https://link.springer.com/article/10.1186/1471-2172-5-7",
         "abrufdatum": "2026-12-25"
       }
     ],

@@ -4126,6 +4126,10 @@
       "textur": "netzhaut-schichten",
       "strukturen": 12
     },
+    "retina-oberflaeche": {
+      "textur": "retina-oberflaeche",
+      "strukturen": 2
+    },
     "rueckenmark": {
       "textur": "rueckenmark",
       "strukturen": 30
@@ -5820,6 +5824,16 @@
       "textur": "nerv",
       "gewebe": "nervenabschnitt-unspezifisch",
       "beleg": "Geschmacksknospen (nerven). Der Katalog belegt nervenabschnitt unspezifisch, aber kein eindeutiges Gewebe für die dargestellte Fläche."
+    },
+    "bodyparts3d:FMA58607:male": {
+      "textur": "retina-oberflaeche",
+      "gewebe": "retina-oberflaeche",
+      "beleg": "Neurale Netzhaut rechts (nerven). Pars optica retinae, seitengebunden durch die FMA-ID des Fokuspräparats belegt."
+    },
+    "bodyparts3d:FMA58608:male": {
+      "textur": "retina-oberflaeche",
+      "gewebe": "retina-oberflaeche",
+      "beleg": "Neurale Netzhaut links (nerven). Pars optica retinae, seitengebunden durch die FMA-ID des Fokuspräparats belegt."
     },
     "female:node:10": {
       "textur": "brustdruese",

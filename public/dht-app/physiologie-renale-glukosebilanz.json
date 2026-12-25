@@ -14,7 +14,37 @@
   "beziehungsart": "Schwellenantwort",
   "begruendung": "Unterhalb des Transportmaximums kann die gesamte filtrierte Last rückresorbiert werden. Oberhalb davon steigt die modellierte Ausscheidung mit der zusätzlichen filtrierten Last.",
   "formel": "F = GFR × G / 100 | R = min(F, TₘG) | E = F − R | G(Schwelle) = 100 × TₘG / GFR",
-  "einordnung": "Ein idealisiertes Schwellenmodell verbindet die im Menschen gemessene Filtration mit der begrenzten Rückresorption. Die Rechnung kombiniert veröffentlichte Gruppenwerte. In der Studie begann die Glukosurie im Mittel schon bei 171 mg/dL. Dieser reale, abgerundete Übergang (Splay) ist in der idealen Bilanz nicht parametrisiert.",
+  "einordnung": "Bei Menschen mit normaler Glukosetoleranz ergibt die Hochrechnung aus glomerulärer Filtrationsrate und mittlerer Plasmaglukose rund 180 g filtrierte Glukose pro Tag. In einer zweiten Humanstudie ergab der stufenweise hyperglykämische Clamp mit Plasma- und Sammelurinmessungen bei Erwachsenen ohne Diabetes vor Behandlung eine Glukosurieschwelle von 190 ± 2 mg/dL und ein geschätztes tubuläres Transportmaximum beider Nieren von 337 ± 25 mg/min (Mittelwerte ± Standardfehler). Bei gesunden Erwachsenen nach nächtlichem Fasten entfielen in einer Studie 27,8 ± 2,1 % der systemischen Glukosefreisetzung auf die Nieren (Mittelwert ± Standardfehler, Glukosetracer und arteriovenöse Nierenbilanz). Eine separate Tracerstudie an gesunden postabsorptiven Erwachsenen ordnete die renale Freisetzung überwiegend der Glukoneogenese zu.",
+  "einordnung_quellen": [
+    {
+      "werk": "Abdul-Ghani, Norton und DeFronzo (2015), Renal sodium-glucose cotransporter inhibition in the management of type 2 diabetes mellitus",
+      "fundstelle": "Abschnitt Renal Glucose Handling, Hochrechnung der täglichen Filtrationslast aus GFR und mittlerer Plasmaglukose bei normaler Glukosetoleranz.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4669360/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Al Jobori et al. (2017), Empagliflozin and Kinetics of Renal Glucose Transport in Healthy Individuals and Individuals With Type 2 Diabetes",
+      "fundstelle": "Research Design and Methods, Calculations und Statistical Analyses. Results, Abb. 4, Baseline der Erwachsenen ohne Diabetes.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7301160/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Stumvoll et al. (1995), Uptake and release of glucose by the human kidney. Postabsorptive rates and responses to epinephrine",
+      "fundstelle": "Methods, [6-³H]Glukose und arteriovenöse Nierenbilanz. Results, Tabelle III, renale Freisetzung als Anteil des systemischen Glukoseangebots.",
+      "url": "https://www.jci.org/articles/view/118314/files/pdf",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Meyer et al. (2002), Renal substrate exchange and gluconeogenesis in normal postabsorptive humans",
+      "fundstelle": "Abstract, Isotopentracer für glukoneogene Vorstufen und Nierenbilanz. Schlussfolgerung zur Herkunft der renalen Glukosefreisetzung.",
+      "url": "https://doi.org/10.1152/ajpendo.00116.2001",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "rueckwirkung": [
     "SGLT2 und SGLT1 begrenzen die Rückresorption. Bei gesättigtem Transport erhöht zusätzliche filtrierte Glukose im Modell die Ausscheidung."
   ],

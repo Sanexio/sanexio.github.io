@@ -14,12 +14,12 @@
   "beziehungsart": "Verhältnis zweier Gegenspieler",
   "begruendung": "Die Kalziumspitze ergibt sich aus diastolischer Konzentration und systolischem Anstieg. Aus den inversen Abklingzeiten der elektrischen Antwort und des Koffeinversuchs lassen sich die Anteile der Rückführung abschätzen.",
   "formel": "[Ca²⁺](Spitze) = [Ca²⁺](diastolisch) + Δ[Ca²⁺] | Anteil(NCX) ≈ 100 × τ(elektrisch) / τ(Koffein) | Anteil(SERCA) ≈ 100 − Anteil(NCX)",
-  "einordnung": "Die Vergleichsgruppe umfasst isolierte Kammermyozyten aus nicht insuffizienten menschlichen Herzen. Die Messwerte stammen aus einem Zellversuch und liefern keine klinischen Referenzintervalle.",
+  "einordnung": "Bei Herzinsuffizienz fiel in isolierten menschlichen Kammermyozyten der systolische Anstieg des freien zytosolischen Ca²⁺ gegenüber der nicht insuffizienten Vergleichsgruppe auf 398 ± 58 nmol/L, rund die Hälfte des Vergleichswerts. Die diastolische Konzentration von 147 ± 14 nmol/L und die Zeit bis zum Gipfel von 192 ± 19 ms unterschieden sich statistisch nicht von der Vergleichsgruppe. Die Abklingzeitkonstante verlängerte sich dagegen um 47 % auf 306 ± 27 ms. Gemessen wurde im Aktionspotenzial-Clamp mit Fluo-3 bei 1 Hz und 37 °C. Die Angaben sind Mittelwerte ± Standardfehler. Der geschätzte Anteil von SERCA2a an der Abklingrate sank auf 64 %, der des Na⁺/Ca²⁺-Austauschers (NCX) stieg auf 36 %. Die Verschiebung ging vor allem auf eine schwächere Rückaufnahme ins sarkoplasmatische Retikulum zurück. Für die Rate der Ca²⁺-Entfernung über NCX war der Gruppenunterschied statistisch nicht signifikant.",
   "einordnung_quellen": [
     {
       "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
-      "fundstelle": "Methoden, Tab. 1–2 und Abb. 2 und 4: isolierte humane Kammermyozyten, Aktionspotenzial-Clamp, Zeitverlauf, SR-Beladung und Anteile an der Abklingrate.",
-      "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+      "fundstelle": "S. 652, Cell Isolation, Electrophysiology, and [Ca²⁺]i Measurements · Zellpräparation und Messprotokoll. Tab. 2, Abb. 2 und 4A–B · Gruppenvergleich von Ca²⁺-Transient, Abklingzeitkonstante und geschätzten Anteilen von SR-Ca²⁺-ATPase und NCX an der Abklingrate.",
+      "url": "https://doi.org/10.1161/01.RES.0000062469.83985.9B",
       "abrufdatum": "2026-12-25",
       "spezies": "Mensch"
     }

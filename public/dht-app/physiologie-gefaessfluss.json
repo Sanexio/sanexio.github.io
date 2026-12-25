@@ -120,6 +120,30 @@
     ]
   },
   "katalogluecken": [],
+  "einordnung": "Bei sieben gesunden jungen Männern betrug das mittlere Herzzeitvolumen in Ruhe 4,21 L/min. Es wurde in vivo mit der indirekten Fick-Methode durch CO₂-Rückatmung bestimmt. Die ICRP nennt für gesunde Erwachsene in liegender Ruhe als Referenzwerte 6,5 L/min bei Männern und 5,9 L/min bei Frauen. Das ICRP-Referenzmodell für Erwachsene setzt für Männer und Frauen jeweils 12 % des Herzzeitvolumens für das Gehirn und 5 % für die Haut an. Die Nieren erhalten 19 % bei Männern und 17 % bei Frauen, die Skelettmuskulatur 17 % und 12 %. Für das Splanchnikusgebiet liefert der gesamte Leberzufluss im Modell eine Näherung von 25,5 % bei Männern und 27,0 % bei Frauen. Darin ist der portalvenöse Zufluss bereits enthalten. Kleine nicht über die Pfortader abfließende Anteile des Verdauungstrakts sind darin nicht erfasst. Als typische mittlere lineare Geschwindigkeit nennen Boron und Boulpaep für die Aorta etwa 20–50 cm/s und für eine Kapillare bei einem Viertel offener Kapillaren etwa 0,03 cm/s an. Dies sind Lehrbuchwerte für den menschlichen Kreislauf. Im ICRP-Referenzmodell für den liegenden erwachsenen Mann befinden sich 65 % des Gesamtblutvolumens in den Venen, davon 59,5 Prozentpunkte in den systemischen und 5,5 in den pulmonalen Venen.",
+  "einordnung_quellen": [
+    {
+      "werk": "Cardiac output of Indian men by a non-invasive method the Indirect Fick Principle (1977)",
+      "fundstelle": "Abstract · sieben gesunde junge Männer in Ruhe, indirektes Fick-Verfahren mittels CO₂-Rückatmung bis 10 s, mittleres Herzzeitvolumen 4,21 L/min.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/614284/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "ICRP Publication 89, Basic Anatomical and Physiological Data for Use in Radiological Protection: Reference Values (2002)",
+      "fundstelle": "Tab. 2.39 und Abs. 311 · Herzzeitvolumen aus getrimmten Mittelwerten publizierter Messungen in liegender Ruhe. Tab. 2.40 und § 7.7.1–7.7.2, Abb. 7.2 · geschlechtsspezifische Referenzanteile, Leberzufluss einschließlich Pfortader. § 7.6, Abs. 313 und Tabelle zur Blutverteilung · Blutvolumenverteilung beim liegenden erwachsenen Mann: kleine systemische Venen 41,5 %, große systemische Venen 18 %, Lungenvenen 5,5 %.",
+      "url": "https://www.icrp.org/publication.asp?id=icrp+publication+89",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Boron und Boulpaep, Medical Physiology, 3. Auflage",
+      "fundstelle": "Kap. 19, Arterial Distribution and Venous Collection Systems, Abb. 19-1, Panel 3, und Begleittext · mittlere lineare Geschwindigkeiten in Aorta und Kapillare sowie Annahme zum Anteil offener Kapillaren.",
+      "url": "https://www.us.elsevierhealth.com/medical-physiology-9781455743773.html",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    }
+  ],
   "molekularkette": {
     "label": "Gefäßradius und systemischer Blutfluss",
     "einordnung": "Der Arbeitspunkt verwendet Lehrwerte für den menschlichen Ruhekreislauf. Mittlerer arterieller und rechtsatrialer Druck liegen innerhalb der Edwards-Referenzintervalle, der Bezugswiderstand in der Mitte seines Intervalls. Der berechnete Gesamtfluss von 5,95 L/min liegt im Referenzbereich des menschlichen Herzzeitvolumens von 4 bis 8 L/min. Nach Hagen–Poiseuille wächst der Fluss bei gleichem Druckgefälle, gleicher Rohrlänge und Viskosität mit der vierten Potenz des Radius. Das gilt für stationäre laminare Strömung im starren zylindrischen Rohr. Bei kleiner Reynoldszahl dominiert die Viskosität, bei wachsender Reynoldszahl nimmt der Einfluss der Trägheit zu und turbulente Strömung wird wahrscheinlicher. Das Kreislaufmodell benutzt einen effektiven Radius für den gesamten Gefäßbaum. McDonald gibt als schematische Druckbilanz bis zu 60 % für die Arteriolen an, rund 2 % für große Leitungsarterien wie Aortenbogen und Truncus brachiocephalicus, rund 8 % für kleine Arterien sowie je etwa 15 % für Kapillaren und die venöse Seite. Für Venolen ist darin kein separater Anteil ausgewiesen. Diese Prozente sind Lehrbuchwerte ohne einheitliches Messpräparat. In direkten Mikrodruckmessungen am Mesenterium der Katze lag der größte Druckabfall an präkapillären Arteriolenverzweigungen. Glatte Gefäßmuskelzellen verändern das arterioläre Lumen direkt durch Kontraktion. Endothelzellen regulieren den Tonus über Stickstoffmonoxid. Bei Gesunden sank der basale Unterarmfluss in vivo unter lokaler Hemmung der NO-Synthase von 27 ± 4 auf 14 ± 2 mL/min. Für den systemischen Fluss liefert dieser lokale Versuch keinen Zellanteil. Eine quantitative Aufteilung des Modellergebnisses auf Gefäßabschnitte oder auf beide Zelltypen ist mit diesen Quellen nicht belegt.",
@@ -127,13 +151,13 @@
       {
         "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
         "fundstelle": "S. 178, Arteriola (3900), Vas capillare (3901), Venula (3903), Venae (3904)",
-        "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391ece2763f3c1aeb4ab7/1747161581610/FIPAT-TA2-Part-4.pdf#page=4",
+        "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=4",
         "abrufdatum": "2026-12-25"
       },
       {
         "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
         "fundstelle": "S. 188, Arteriae systemicae (4174), Arcus aortae (4177)",
-        "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391ece2763f3c1aeb4ab7/1747161581610/FIPAT-TA2-Part-4.pdf#page=14",
+        "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=14",
         "abrufdatum": "2026-12-25"
       },
       {
@@ -188,7 +212,7 @@
         "quelle": {
           "werk": "Edwards Clinical Education, Normal Hemodynamic Parameters and Laboratory Values",
           "fundstelle": "S. 1, Normal hemodynamic parameters, Mean Arterial Pressure (MAP)",
-          "url": "https://codeteampearls.com/wp-content/uploads/2023/09/edwards-parameters.pdf#page=1",
+          "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/a963766a-b73b-4369-a3d0-c49db98d4653/normal%20hemodynamic%20parameters%20and%20lab%20values.pdf#page=1",
           "abrufdatum": "2026-12-25"
         }
       },
@@ -206,7 +230,7 @@
         "quelle": {
           "werk": "Edwards Clinical Education, Normal Hemodynamic Parameters and Laboratory Values",
           "fundstelle": "S. 1, Normal hemodynamic parameters, Right Atrial Pressure (RAP)",
-          "url": "https://codeteampearls.com/wp-content/uploads/2023/09/edwards-parameters.pdf#page=1",
+          "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/a963766a-b73b-4369-a3d0-c49db98d4653/normal%20hemodynamic%20parameters%20and%20lab%20values.pdf#page=1",
           "abrufdatum": "2026-12-25"
         }
       },
@@ -224,7 +248,7 @@
         "quelle": {
           "werk": "Edwards Clinical Education, Normal Hemodynamic Parameters and Laboratory Values",
           "fundstelle": "S. 1, Normal hemodynamic parameters, Systemic Vascular Resistance (SVR)",
-          "url": "https://codeteampearls.com/wp-content/uploads/2023/09/edwards-parameters.pdf#page=1",
+          "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/a963766a-b73b-4369-a3d0-c49db98d4653/normal%20hemodynamic%20parameters%20and%20lab%20values.pdf#page=1",
           "abrufdatum": "2026-12-25"
         }
       },
@@ -262,7 +286,7 @@
         "quelle": {
           "werk": "Edwards Clinical Education, Normal Hemodynamic Parameters and Laboratory Values",
           "fundstelle": "S. 1, Normal hemodynamic parameters, Cardiac Output (CO)",
-          "url": "https://codeteampearls.com/wp-content/uploads/2023/09/edwards-parameters.pdf#page=1",
+          "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/a963766a-b73b-4369-a3d0-c49db98d4653/normal%20hemodynamic%20parameters%20and%20lab%20values.pdf#page=1",
           "abrufdatum": "2026-12-25"
         }
       }
@@ -282,7 +306,7 @@
         "quelle": {
           "werk": "Edwards Clinical Education, Normal Hemodynamic Parameters and Laboratory Values",
           "fundstelle": "S. 1, Normal hemodynamic parameters, Systemic Vascular Resistance (SVR)",
-          "url": "https://codeteampearls.com/wp-content/uploads/2023/09/edwards-parameters.pdf#page=1",
+          "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/a963766a-b73b-4369-a3d0-c49db98d4653/normal%20hemodynamic%20parameters%20and%20lab%20values.pdf#page=1",
           "abrufdatum": "2026-12-25"
         }
       }
@@ -327,7 +351,7 @@
         "quelle": {
           "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
           "fundstelle": "S. 178, Arteriola (3900)",
-          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391ece2763f3c1aeb4ab7/1747161581610/FIPAT-TA2-Part-4.pdf#page=4",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=4",
           "abrufdatum": "2026-12-25"
         }
       },
@@ -338,7 +362,7 @@
         "quelle": {
           "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
           "fundstelle": "S. 189, Truncus brachiocephalicus (4179)",
-          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391ece2763f3c1aeb4ab7/1747161581610/FIPAT-TA2-Part-4.pdf#page=15",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=15",
           "abrufdatum": "2026-12-25"
         }
       }

@@ -9,7 +9,30 @@
   "beziehungsart": "Proportionalität",
   "begruendung": "Bei festem Filtrationskoeffizienten steigt der Volumenstrom linear mit dem effektiven Filtrationsdruck.",
   "formel": "ΔP = P(Kapillare) − P(Bowman) − π(Plasma) | GFR = Kf × ΔP",
-  "einordnung": "Modell für beide Nieren mit vernachlässigtem onkotischem Druck im Bowman-Raum. Kf ist aus dem Lehrbuch-Referenzpaar abgeleitet. Die Kennlinie zeigt die Filtration bei vorgegebenem glomerulärem Kapillardruck. Das tubuloglomeruläre Feedback ist als physiologischer Kontext beschrieben.",
+  "einordnung": "Bei gesunden Männern von 19 bis 32 Jahren betrug die glomeruläre Filtrationsrate in Ruhe im Mittel 127 mL/min je 1,73 m² Körperoberfläche (Inulin-Clearance). Der effektive renale Plasmafluss lag bei 618 mL/min je 1,73 m² (PAH-Clearance), die darauf bezogene Filtrationsfraktion bei 20,9 %. In europäischen Kohorten gesunder Menschen zwischen 50 und 97 Jahren war die mittlere GFR aus Plasma-Iohexol-Clearance pro höherem Lebensjahrzehnt bei Männern um 7,2 und bei Frauen um 9,2 mL/min je 1,73 m² niedriger. Das sind Querschnittsunterschiede. In perfusionsfixierten rechten menschlichen Autopsienieren ergab die stereologische Glomeruluszählung im Mittel rund 785.000 Nephrone je Niere (210.332 bis 1.825.380, vom Neugeborenen bis zum Alter von 84 Jahren).",
+  "einordnung_quellen": [
+    {
+      "werk": "Fuiano et al. (2001), Renal hemodynamic response to maximal vasodilating stimulus in healthy older subjects",
+      "fundstelle": "Methods und Tab. 1, junge gesunde Männer in vivo: Inulin- und PAH-Clearance, basale GFR, effektiver renaler Plasmafluss und Filtrationsfraktion.",
+      "url": "https://doi.org/10.1046/j.1523-1755.2001.0590031052.x",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Eriksen et al. (2020), GFR in Healthy Aging",
+      "fundstelle": "Abstract, Methods und Results, sowie Tab. 3: Plasma-Iohexol-Clearance in vivo. Die publizierten Jahreskoeffizienten für Gesunde wurden für die Angabe je Jahrzehnt mit zehn multipliziert.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32499396/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Hoy et al. (2003), A stereological study of glomerular number and volume",
+      "fundstelle": "Abstract, Methods und Results: physischer Disektor und Fraktionator an perfusionsfixierten rechten Autopsienieren.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12864872/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Steigt die NaCl-Anlieferung an der Macula densa, erhöht das tubuloglomeruläre Feedback den afferenten Widerstand und dämpft den Anstieg von Kapillardruck und Filtrationsrate."
   ],
@@ -147,7 +170,7 @@
   "molekularkette": {
     "regler": "capillary",
     "label": "Glomeruläre Filtration aus effektiven Drücken",
-    "einordnung": "Die proteinrückhaltende Barriere mit Nephrin und Podocin ermöglicht den kolloidosmotischen Gegendruck. Der Koeffizient Kf bündelt hydraulische Leitfähigkeit und Filterfläche beider Nieren. Der hydrostatische Kapillardruck treibt die Filtration. Die Reglergrenzen sind aus der gemessenen Clearance bei festen Gegendrücken und festem Kf abgeleitet. Der Arbeitspunkt und die Gegendrücke stammen aus dem Lehrbuch. Kf ist am Lehrbuch-Ausgangswert kalibriert, daher ist die Übereinstimmung keine unabhängige Validierung. Die gemessene GFR hängt unter anderem von Alter und Körperoberfläche ab. OpenStax (§ 25.5, Net Filtration Pressure, Abb. 25.16) berechnet den effektiven Filtrationsdruck aus 55 − (15 + 30) = 10 mmHg. Für die Druckdifferenz nennt der Abschnitt weder ein Referenzintervall noch eine Streuung. Die Inulin-Clearance der gesunden Fleischgruppe stieg in der Studie von Damianaki et al. (2022) von 111,2 auf 149,8 mL/min (Mittelwerte vor beziehungsweise 120 Minuten nach Belastung). Mit konstantem Kf ergeben sich daraus äquivalente Modelldrücke. Die Studie hat den glomerulären Filtrationsdruck nicht direkt gemessen.\n\nIm Nierenkörperchen (FMA:15625) liegen die Schichten der glomerulären Kapillarwand (Kapillare FMA:274259) hintereinander. Das fenestrierte Endothel (FMA:323008) mit seiner Glykokalyx bildet die blutseitige Barriere. Singh et al. zeigten in einer humanen glomerulären Endothelzelllinie nach enzymatischem Abbau von Heparansulfat einen erhöhten Albumindurchtritt. Die glomeruläre Basalmembran (FMA:74274) ist die gemeinsame extrazelluläre Filterschicht von Endothel und Podozyten. Edwards et al. schätzten aus Ficoll-Messungen an isolierten Rattenglomeruli den Anteil der Basalmembran am Diffusionswiderstand auf 13–26 %, abhängig von der Molekülgröße. Der übrige Diffusionswiderstand entfiel im Versuch auf die Zellschichten zusammen. Auf der Harnseite überspannt das Schlitzdiaphragma die Spalten zwischen den Fußfortsätzen (FMA:0326900) der Podozyten im viszeralen Blatt der Bowman-Kapsel (FMA:74273). Die unmittelbar beteiligten Zelltypen sind glomeruläre Kapillarendothelzellen (CL:1001005, luminale Barriere) und Podozyten (CL:0000653, Schlitzdiaphragma). Durch alle Schichten fließt dasselbe Ultrafiltrat. Der Gesamt-Kf fasst ihre hydraulischen Widerstände und die Filterfläche zusammen. Eine quantitative Aufteilung des hydraulischen Widerstands oder des Albuminrückhalts auf die einzelnen Schichten ist für diesen menschlichen Arbeitspunkt unbelegt. Die Filterfläche liegt in den Glomeruli (FMA:15624) der Nierenrinde (TA2:3368). Die Bowman-Kapsel (FMA:15626) nimmt das Ultrafiltrat auf. Ihr gekapselter Harnraum liefert den hydrostatischen Gegendruck im Modell. Das Mesangium stützt das Kapillarknäuel und kann die verfügbare Filterfläche beeinflussen. Die Nierenarterie ist der Zufluss zum Filterbett. Der in der Endothelzelllinie beobachtete Anstieg der Albuminpassage zeigt die Barrierewirkung der Glykokalyx. Der Versuch liefert ebenso wie der Ficoll-Diffusionsversuch keine Teilströme der menschlichen GFR.",
+    "einordnung": "Die glomeruläre Barriere hält Plasmaproteine weitgehend zurück und erhält damit den kolloidosmotischen Gegendruck. Der Koeffizient Kf bündelt hydraulische Leitfähigkeit und Filterfläche beider Nieren. Der hydrostatische Kapillardruck treibt die Filtration. Die Reglergrenzen sind aus der gemessenen Clearance bei festen Gegendrücken und festem Kf abgeleitet. Der Arbeitspunkt und die Gegendrücke stammen aus dem Lehrbuch. Kf ist am Lehrbuch-Ausgangswert kalibriert, daher ist die Übereinstimmung keine unabhängige Validierung. OpenStax (§ 25.5, Net Filtration Pressure, Abb. 25.16) berechnet den effektiven Filtrationsdruck aus 55 − (15 + 30) = 10 mmHg. Für die Druckdifferenz nennt der Abschnitt weder ein Referenzintervall noch eine Streuung. Bei gesunden Erwachsenen in der Fleischgruppe von Damianaki et al. (2022) stieg die gemessene Inulin-Clearance im Mittel von 111,2 auf 149,8 mL/min, vor beziehungsweise 120 Minuten nach der Mahlzeit. Mit konstantem Kf ergeben sich daraus äquivalente Modelldrücke. Die Studie hat den glomerulären Filtrationsdruck nicht direkt gemessen.\n\nIm Nierenkörperchen (FMA:15625) liegen die Schichten der glomerulären Kapillarwand (Kapillare FMA:274259) hintereinander. Das fenestrierte Endothel (FMA:323008) mit seiner Glykokalyx bildet die blutseitige Barriere. Singh et al. zeigten in einer humanen glomerulären Endothelzelllinie nach enzymatischem Abbau von Heparansulfat einen Anstieg der Albuminpassage um 40 % mit Heparinase III und um 39 % mit humaner Heparanase. Die Änderungen beziehen sich auf die Zellmonoschicht im Permeabilitätsversuch. Die glomeruläre Basalmembran (FMA:74274) ist die gemeinsame extrazelluläre Filterschicht von Endothel und Podozyten. Beide Zelltypen liefern Laminin-521, während in den Maus-Graftversuchen von Abrahamson et al. das Kollagen-IV-Netzwerk α3α4α5 aus den Podozyten stammte. Bei Laminin-β2-defizienten Mäusen trat Albuminurie vor den sichtbaren Veränderungen der Podozyten auf. Das zeigt einen eigenständigen Beitrag der Basalmembran zur Albuminbarriere (Jarad et al.). Edwards et al. schätzten aus konfokalen Ficoll-Diffusionsmessungen an isolierten Rattenglomeruli den Anteil der Basalmembran am Diffusionswiderstand auf 13–26 %, abhängig von der Molekülgröße. Der übrige Diffusionswiderstand entfiel im Versuch auf die Zellschichten zusammen. Auf der Harnseite überspannt das Schlitzdiaphragma die Spalten zwischen den Fußfortsätzen (FMA:0326900) der Podozyten im viszeralen Blatt der Bowman-Kapsel (FMA:74273). Nephrin bildet Stränge im porösen Gerüst, wie Elektronentomogramme von menschlichem und Nager-Nierengewebe und der Vergleich mit Nephrinmangel zeigen (Wartiovaara et al.). Podocin sitzt am Ansatz des Schlitzdiaphragmas und bindet an den Nephrin-Komplex, wie Immunlokalisation und Koimmunpräzipitation an Rattenglomeruli zeigen (Schwarz et al.). TRPC6 ist ein Kationenkanal an dieser Kontaktstelle. Reiser et al. lokalisierten ihn in Podozyten und zeigten seine Assoziation mit Nephrin und Podocin in transfizierten HEK293-Zellen. Der Beitrag von TRPC6 ist regulatorisch. Ein eigener Anteil an GFR oder Albuminrückhalt ist daraus nicht ableitbar. Die unmittelbar beteiligten Zelltypen sind glomeruläre Kapillarendothelzellen (CL:1001005, luminale Barriere) und Podozyten (CL:0000653, Schlitzdiaphragma). Durch alle Schichten fließt dasselbe Ultrafiltrat. Der Gesamt-Kf fasst ihre hydraulischen Widerstände und die Filterfläche zusammen. Eine quantitative Aufteilung des hydraulischen Widerstands oder des Albuminrückhalts auf die einzelnen Schichten ist für diesen menschlichen Arbeitspunkt unbelegt. Die Filterfläche liegt in den Glomeruli (FMA:15624) der Nierenrinde (TA2:3368). Die Bowman-Kapsel (FMA:15626) nimmt das Ultrafiltrat auf. Ihr gekapselter Harnraum liefert den hydrostatischen Gegendruck im Modell. Mesangiumzellen können die verfügbare Filterfläche durch Kontraktion beeinflussen. Angiotensin II verkleinerte die mikroskopisch gemessene planare Fläche isolierter menschlicher und Ratten-Glomeruli um etwa 20 % (Scharschmidt et al.). Diese Flächenänderung ist keine Messung des mesangialen Beitrags zur GFR in vivo. Die Nierenarterie ist der Zufluss zum Filterbett. Tojo und Endou bestimmten per fraktionierter Mikropunktion der Rattenniere und Extrapolation aus der Tubulusflüssigkeit einen Albumin-Siebkoeffizienten von 0,00062. Das Verhältnis von Albuminkonzentration im Filtrat zu der im Plasma beschreibt die gesamte Barriere in dieser Präparation. Die Aufteilung auf Endothel, Basalmembran und Schlitzdiaphragma sowie der entsprechende Humanwert sind mit diesen Versuchen nicht bestimmt.",
     "einordnung_quellen": [
       {
         "werk": "Foundational Model of Anatomy, EMBL-EBI OLS",
@@ -176,7 +199,7 @@
       {
         "werk": "FIPAT, Terminologia Anatomica, zweite Auflage, Teil 3",
         "fundstelle": "Systema urinarium, TA2:3368 Cortex renis",
-        "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=22",
+        "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf#page=22",
         "abrufdatum": "2026-12-25"
       },
       {
@@ -189,6 +212,54 @@
         "werk": "DBCLS, BodyParts3D 4.0, IS-A und PART-OF",
         "fundstelle": "Vollständige FMA-zu-FJ-Tabellen isa_element_parts.txt und partof_element_parts.txt, Abgleich der Filterschichten (FMA:323008, FMA:74274, FMA:74273, FMA:0326900) sowie FMA:15625 und FMA:274259",
         "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Damianaki et al. (2022), Contrast-Enhanced Ultrasound and Protein Shakes Are No Alternatives for Inulin Clearance and Meat to Assess Renal Functional Reserve in Humans",
+        "fundstelle": "Results, Tab. 2 und Abb. 1, gemessene Inulin-Clearance gesunder Erwachsener vor und nach Fleischbelastung",
+        "url": "https://doi.org/10.1159/000527313",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Schwarz et al. (2001), Podocin, a raft-associated component of the glomerular slit diaphragm, interacts with CD2AP and nephrin",
+        "fundstelle": "Abstract und Results, Lokalisation und Koimmunpräzipitation aus Rattenglomeruli",
+        "url": "https://jci.org/articles/view/12849",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Wartiovaara et al. (2004), Nephrin strands contribute to a porous slit diaphragm scaffold as revealed by electron tomography",
+        "fundstelle": "Abstract und Results, Elektronentomographie des Schlitzdiaphragmas bei Mensch, Ratte und Maus, Vergleich bei Nephrinmangel",
+        "url": "https://jci.org/articles/view/22562",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Abrahamson et al. (2009), Cellular Origins of Type IV Collagen Networks in Developing Glomeruli",
+        "fundstelle": "Abstract, Einleitung und Results, Maus-Grafts für Kollagen IV α3α4α5 und Immun-Elektronenmikroskopie der Lamininketten α5 und β2",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2709682/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Jarad et al. (2006), Proteinuria precedes podocyte abnormalities in Lamb2–/– mice, implicating the glomerular basement membrane as an albumin barrier",
+        "fundstelle": "Abstract und Results, zeitlicher Verlauf von Albuminurie und Podozytenveränderungen bei Laminin-β2-defizienten Mäusen",
+        "url": "https://www.jci.org/articles/view/28414",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Reiser et al. (2005), TRPC6 is a glomerular slit diaphragm-associated channel required for normal renal function",
+        "fundstelle": "Abstract und Abb. 1–2, TRPC6 in Podozyten und Assoziation mit Nephrin und Podocin in HEK293-Zellen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1360984/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Tojo und Endou (1992), Intrarenal handling of proteins in rats using fractional micropuncture technique",
+        "fundstelle": "Abstract, fraktionierte Tubulusmikropunktion und Extrapolation über die Inulinkonzentration, Albumin-Siebkoeffizient",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1415732/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Scharschmidt et al. (1986), Angiotensin II and eicosanoids in the control of glomerular size in the rat and human",
+        "fundstelle": "Abstract, mikroskopische Flächenmessung isolierter menschlicher und Ratten-Glomeruli unter Angiotensin II",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2936254/",
         "abrufdatum": "2026-12-25"
       }
     ],

@@ -9,7 +9,44 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Gonadotropine unterstützen Keimzellreifung und Testosteronbildung. Testosteron und Inhibin B melden die Aktivität an die zentrale Achse zurück.",
   "formel": "GnRH-Pulse → LH/FSH → Leydig-/Sertoli-Zellantwort. Testosteron und Inhibin B → negative Rückmeldung",
-  "einordnung": "Serumtestosteron ist ein Lehrbuchbezug bei Erwachsenen. Die Keimzellbildung hängt von intratestikulärem Testosteron und Sertoli-Zell-Unterstützung ab. Spermienreifung im Nebenhoden schließt sich an.",
+  "einordnung": "Nach intratestikulärer Markierung mit tritiiertem Thymidin und Autoradiografie zeitversetzter menschlicher Hodenbiopsien schätzten Heller und Clermont die Dauer eines Zyklus des Keimepithels auf 16 Tage. Johnson et al. schätzten aus der Zahl später Spermatiden in menschlichen Hodenhomogenaten rund 45 Millionen Spermien pro Tag und Hoden. Bezogen auf ein Gramm Hodenparenchym ergab dieselbe Methode beim Menschen 3,1 Millionen, bei der Ratte 21,1 Millionen pro Tag. Bei Männern mit normaler Spermienzahl ergab eine indirekte Messung im Skrotum im Mittel 33,4 °C. In einer separaten Studie an unauffälligen Männern in Rückenlage bei Raumtemperatur lag die skrotale Temperatur im Mittel 2,38 °C unter der Rektaltemperatur. In perkutan gewonnenen Hodenflüssigkeitsproben von Männern betrug Testosteron vor einer experimentellen Hormonbehandlung im Mittel 822 nmol/L, gegenüber 22,8 nmol/L im Serum.",
+  "einordnung_quellen": [
+    {
+      "werk": "Heller und Clermont (1963), Spermatogenesis in man: an estimate of its duration",
+      "fundstelle": "Abstract: Thymidinmarkierung, Biopsien und Autoradiografie zur Dauer eines Zyklus des Keimepithels.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/13953583/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Johnson, Petty und Neaves (1980), A Comparative Study of Daily Sperm Production and Testicular Composition in Humans and Rats",
+      "fundstelle": "Abstract: Tagesproduktion je Gramm Parenchym bei Mensch und Ratte. Diskussion: menschliche Tagesproduktion je Hoden nach der Homogenatmethode.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7417656/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch und Ratte"
+    },
+    {
+      "werk": "Zorgniotti und Sealfon (1988), Measurement of intrascrotal temperature in normal and subfertile men",
+      "fundstelle": "Abstract und Tab. 1: indirekte beidseitige Temperaturmessung bei normospermischen Kontrollen.",
+      "url": "https://academic.oup.com/reproduction/article-abstract/82/2/563/8278934",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Effect of induced intrascrotal hyperthermia on testicular function in man (1965)",
+      "fundstelle": "Abstract: mittlere Differenz zwischen skrotaler und rektaler Temperatur bei unauffälligen Männern in Rückenlage bei Raumtemperatur.",
+      "url": "https://www.sciencedirect.com/science/article/pii/0002937865900803",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Coviello et al. (2004), Intratesticular testosterone concentrations comparable with serum levels are not sufficient to maintain normal sperm production in men receiving a hormonal contraceptive regimen",
+      "fundstelle": "Abstract: Testosteron in perkutan aspirierter Hodenflüssigkeit und im Serum vor Behandlungsbeginn.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15477366/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Testosteron und seine Metaboliten dämpfen GnRH/LH. Inhibin B dämpft bevorzugt FSH."
   ],
