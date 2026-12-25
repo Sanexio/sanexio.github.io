@@ -1,4 +1,10 @@
 import * as THREE from 'three';
+import {
+  dht_twin_reflex_timing, dht_twin_reflex_phase, dht_twin_reflex_progress,
+  dht_twin_hormone_arrival, dht_twin_hormone_blood_age, dht_twin_hormone_phase,
+  dht_twin_hormone_effect, dht_twin_hormone_vital_factor,
+  dht_twin_ovarian_signal, dht_twin_ovarian_phase, dht_twin_testosterone_feedback,
+} from './twin-math.js';
 
 const nerve = 'nerven/femoralis-r';
 const cord = 'nerven/rueckenmark';
@@ -47,23 +53,125 @@ export function reflexRoute(points) {
   };
 }
 
-function track(root, points, color) {
-  const path = new THREE.CurvePath();
-  for (let i=1;i<points.length;i++) {
-    if (points[i-1].distanceToSquared(points[i]) < 1e-18) continue;
-    path.add(new THREE.LineCurve3(points[i-1],points[i]));
+const reflexTiming = Array.from({ length: 5 }, (_, component) => dht_twin_reflex_timing(component));
+const reflexCaptions = ['Schlag auf die Kniescheibensehne',
+  'Afferent: Muskelspindel → N. femoralis → Rückenmark',
+  'Umschaltung im Rückenmark (L2–L4)', 'Efferent: Rückenmark → N. femoralis → Muskel',
+  'M. quadriceps femoris zuckt', 'Ruhe'];
+
+export function reflexSequence(panel, close) {
+  const lifecycle = new AbortController();
+  const options = {signal: lifecycle.signal};
+  const back = panel.querySelector('[data-reflex-back]');
+  const next = panel.querySelector('[data-reflex-next]');
+  const phase = panel.querySelector('[data-reflex-phase]');
+  const progress = panel.querySelector('progress');
+  let index = 0;
+  function display() {
+    const focused = document.activeElement;
+    phase.textContent = reflexCaptions[index];
+    progress.value = index + 1;
+    back.disabled = index === 0;
+    next.disabled = index === reflexCaptions.length - 1;
+    if (focused === back && back.disabled) next.focus();
+    if (focused === next && next.disabled) back.focus();
   }
-  const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints(points),
-    new THREE.LineBasicMaterial({ color, transparent: true, depthTest: false, opacity: .5 }));
-  const pulse = marker(root, .0075, color);
+  back.addEventListener('click', () => { index--; display(); }, options);
+  next.addEventListener('click', () => { index++; display(); }, options);
+  panel.querySelector('[data-reflex-close]').addEventListener('click', close, options);
+  display();
+  return {
+    targets: 0,
+    manual: true,
+    usesVitalControls: false,
+    caption: 'Patellarsehnenreflex · schematisch',
+    update: () => '',
+    close: () => lifecycle.abort(),
+  };
+}
+
+export function reflexCycle(afferentLength, efferentLength) {
+  const [tap, synapse, contraction, rest, speed] = reflexTiming;
+  const phases = [tap, afferentLength / speed, synapse, efferentLength / speed, contraction, rest];
+  const duration = phases.reduce((total, seconds) => total + seconds, 0);
+  return {
+    duration,
+    sample(time) {
+      let seconds = Number.isFinite(time) ? time % duration : 0;
+      if (seconds < 0) seconds += duration;
+      const phase = dht_twin_reflex_phase(seconds, ...phases.slice(0, -1));
+      const progress = dht_twin_reflex_progress(seconds, phase, ...phases);
+      return { phase, progress, bump: Math.sin(Math.PI * progress) };
+    },
+  };
+}
+
+function tube(path, radius, offset) {
+  const ring = 8;
+  const length = path.getLength();
+  const samples = Math.max(2, Math.floor(length / .003));
+  const positions = [], indices = [];
+  let previousSide = new THREE.Vector3(1, 0, 0);
+  const forward = new THREE.Vector3(0, 0, 1);
+  for (let i = 0; i <= samples; i++) {
+    const t = i / samples;
+    const a = path.getPoint(Math.max(0, t - .004 / length));
+    const b = path.getPoint(Math.min(1, t + .004 / length));
+    const tangent = b.sub(a).normalize();
+    if (tangent.lengthSq() === 0) tangent.set(0, 1, 0);
+    const side = tangent.clone().cross(forward);
+    if (side.lengthSq() < 1e-8) side.copy(previousSide);
+    side.normalize();
+    previousSide = side;
+    const up = side.clone().cross(tangent).normalize();
+    const center = path.getPoint(t).addScaledVector(side, offset);
+    for (let k = 0; k < ring; k++) {
+      const angle = k / ring * 2 * Math.PI;
+      positions.push(...center.clone().addScaledVector(side, radius * Math.cos(angle))
+        .addScaledVector(up, radius * Math.sin(angle)).toArray());
+      if (i > 0) {
+        const a = (i - 1) * ring, b = i * ring, next = (k + 1) % ring;
+        indices.push(a + k, b + k, b + next, a + k, b + next, a + next);
+      }
+    }
+  }
+  const geometry = new THREE.BufferGeometry();
+  geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+  geometry.setIndex(indices);
+  return geometry;
+}
+
+function track(root, points, color, pulseColor, offset = 0) {
+  const path = new THREE.CurvePath();
+  for (let i = 1; i < points.length; i++) {
+    if (points[i - 1].distanceToSquared(points[i]) < 1e-18) continue;
+    path.add(new THREE.LineCurve3(points[i - 1], points[i]));
+  }
+  const line = new THREE.Mesh(tube(path, .0016, offset),
+    new THREE.MeshBasicMaterial({ color, transparent: true, depthTest: false, depthWrite: false,
+      side: THREE.DoubleSide, opacity: .475 }));
+  const pulse = Array.from({ length: 6 }, (_, index) => {
+    const particle = marker(root, .0068 - .0008 * index, pulseColor);
+    particle.material.opacity = .95 * (1 - .15 * index);
+    particle.visible = false;
+    return particle;
+  });
   line.renderOrder = 8;
   root.add(line);
-  return { path, line, pulse };
+  return { length: path.getLength(), line,
+    update(progress) {
+      for (const [index, particle] of pulse.entries()) {
+        const distance = progress === null ? -1 : progress * this.length - .012 * index;
+        particle.visible = distance >= 0;
+        if (particle.visible) particle.position.copy(path.getPoint(distance / this.length));
+      }
+    },
+  };
 }
 
 function marker(root, radius, color) {
   const mesh = new THREE.Mesh(new THREE.SphereGeometry(radius, 12, 8),
-    new THREE.MeshBasicMaterial({ color, depthTest: false, transparent: true }));
+    new THREE.MeshBasicMaterial({ color, depthTest: false, depthWrite: false, transparent: true }));
   mesh.renderOrder = 9;
   root.add(mesh);
   return mesh;
@@ -77,12 +185,12 @@ export function reflexDisplay(layers, scene) {
     layer.traverse(mesh => {
       const id = mesh.userData.id;
       if (!mesh.isMesh || !include.has(id)) return;
-      const accumulated = points.get(id) ?? [];
       const position = mesh.geometry.getAttribute('position');
+      const reference = [];
       for (let i=0;i<position.count;i++) {
-        accumulated.push(new THREE.Vector3().fromBufferAttribute(position,i).applyMatrix4(mesh.matrixWorld));
+        reference.push(new THREE.Vector3().fromBufferAttribute(position, i).applyMatrix4(mesh.matrixWorld));
       }
-      points.set(id,accumulated);
+      if (reference.length >= (points.get(id)?.length ?? 0)) points.set(id, reference);
       templates.push({id,mesh});
     });
   }
@@ -103,35 +211,33 @@ export function reflexDisplay(layers, scene) {
     item.pivot.y = new THREE.Box3().setFromPoints(cloud).max.y;
     item.shape.material.emissive.set(0xff7330);
   }
-  const a = track(root,route.afferent,0x18927a);
-  const e = track(root,route.efferent.map(p => p.clone().add(new THREE.Vector3(.0038,0,0))),0xe47134);
-  const tap = marker(root,.008,0xfff2b3);
-  const synapse = marker(root,.0075,0xcc80ff);
+  const a = track(root, route.afferent, 0x338cff, 0xb3e5ff);
+  const e = track(root, route.efferent, 0xff6b1f, 0xffd959, .0038);
+  const tap = marker(root, .008, 0xfff2b3);
+  const synapse = marker(root, .0075, 0xcc80ff);
   tap.position.copy(route.tap);
   synapse.position.copy(route.synapse);
-  const durations = [.45,a.path.getLength()/.40,.40,e.path.getLength()/.40,.80,1.10];
-  const total = durations.reduce((sum,value) => sum + value,0);
-  const captions = ['Schlag auf die Kniescheibensehne',
-    'Afferent: Muskelspindel → N. femoralis → Rückenmark',
-    'Umschaltung im Rückenmark (L2–L4)', 'Efferent: Rückenmark → N. femoralis → Muskel',
-    'M. quadriceps femoris zuckt', 'Ruhe'];
+  const cycle = reflexCycle(a.length, e.length);
+  let previous, elapsed = 0;
   const factor = new THREE.Vector3();
   return {
-    targets: include.size,
+    targets: points.size,
     bounds: new THREE.Box3().setFromPoints(route.afferent).expandByScalar(.035),
     caption: 'Patellarsehnenreflex · männliche Referenz · schematische Zeitlupe',
     update(frame) {
-      let t = frame.seconds % total, index = 0;
-      while (index < durations.length - 1 && t >= durations[index]) t -= durations[index++];
-      const progress = t/durations[index], bump = Math.sin(Math.PI*progress);
-      a.pulse.visible = index === 1;
-      e.pulse.visible = index === 3;
-      if (a.pulse.visible) a.pulse.position.copy(a.path.getPoint(progress));
-      if (e.pulse.visible) e.pulse.position.copy(e.path.getPoint(progress));
-      a.line.material.opacity = index <= 1 ? 1 : .5;
-      e.line.material.opacity = index === 3 || index === 4 ? 1 : .5;
-      tap.scale.setScalar(1 + (index === 0 ? 1.4*bump : 0));
-      synapse.scale.setScalar(1 + (index === 2 ? 1.6*bump : 0));
+      if (previous !== undefined) elapsed += Math.max(0, Math.min(frame.seconds - previous, .25));
+      previous = frame.seconds;
+      const { phase: index, progress, bump } = cycle.sample(elapsed);
+      a.update(index === 1 ? progress : null);
+      e.update(index === 3 ? progress : null);
+      a.line.material.opacity = .95 * (index <= 1 ? 1 : .5);
+      e.line.material.opacity = .95 * (index === 3 || index === 4 ? 1 : .5);
+      const tapBump = index === 0 ? bump : 0;
+      const synapseBump = index === 2 ? bump : 0;
+      tap.material.opacity = .95 * (.4 + .6 * tapBump);
+      synapse.material.opacity = .95 * (.4 + .6 * synapseBump);
+      tap.scale.setScalar(1 + 1.4 * tapBump);
+      synapse.scale.setScalar(1 + 1.6 * synapseBump);
       const twitch = index === 4 ? bump : 0;
       factor.set(1+.06*twitch,1-.03*twitch,1+.06*twitch);
       for (const item of muscles) {
@@ -139,7 +245,7 @@ export function reflexDisplay(layers, scene) {
         item.shape.scale.copy(item.scale).multiply(factor);
         item.shape.material.emissiveIntensity = .55*twitch;
       }
-      return captions[index];
+      return reflexCaptions[index];
     },
     close() {
       root.removeFromParent();
@@ -152,77 +258,174 @@ export function reflexDisplay(layers, scene) {
 }
 
 const scenarios = {
-  adrenalin: { arrival:5.858851108286116, route:'Nebenniere → vorhandene Flussabschnitte → Herz / Lunge' },
-  insulin: { arrival:5.004873871803284, route:'Bauchspeicheldrüse → vorhandene Flussabschnitte → Leber' },
-  adh: { arrival:5.244110160403782, route:'Hypophyse → vorhandene Flussabschnitte → Niere' },
+  adrenalin: { model:0, route:'Nebenniere → vorhandene Flussabschnitte → Herz / Lunge' },
+  insulin: { model:1, route:'Bauchspeicheldrüse → vorhandene Flussabschnitte → Leber' },
+  adh: { model:2, route:'Hypophyse → vorhandene Flussabschnitte → Niere' },
 };
 
-export function hormoneExamples(panel) {
+const hormoneCaptions = ['Freisetzung im Modell', 'Transport im Modell',
+  'Ankunft am Ziel', 'Wirkung', 'Rückkehr zum Ausgangswert', 'Ausgangswerte wiederhergestellt'];
+
+export function createHormoneTrace() {
+  let choice, baseline, readings, bloodAge = 0, elapsed = 0, arrivedAt = null;
+  let completed = false;
+
+  function stop(nextBaseline = baseline) {
+    baseline = nextBaseline;
+    readings = baseline && { ...baseline };
+    choice = undefined;
+    completed = true;
+  }
+  return {
+    get state() {
+      const effect = choice ? dht_twin_hormone_effect(elapsed, arrivedAt ?? -1) : 0;
+      return { choice, readings, bloodAge, elapsed, arrivedAt, completed, effect };
+    },
+    start(next, before) {
+      if (!Object.hasOwn(scenarios, next)) throw new Error('Unbekanntes schematisches Hormonbeispiel.');
+      choice = next;
+      baseline = { ...before };
+      readings = { ...baseline };
+      bloodAge = elapsed = 0;
+      arrivedAt = null;
+      completed = false;
+    },
+    stop,
+    advance(seconds, heartActive) {
+      if (!choice || !Number.isFinite(seconds) || seconds <= 0) return;
+      elapsed += seconds;
+      const { model } = scenarios[choice];
+      bloodAge = dht_twin_hormone_blood_age(bloodAge, seconds, readings.hr, heartActive ? 1 : 0);
+      if (arrivedAt === null && bloodAge >= dht_twin_hormone_arrival(model)) arrivedAt = elapsed;
+      if (dht_twin_hormone_phase(elapsed, arrivedAt ?? -1) === 5) {
+        stop();
+        return;
+      }
+      const { effect } = this.state;
+      readings = {
+        hr: baseline.hr * dht_twin_hormone_vital_factor(model, 0, effect),
+        rr: baseline.rr * dht_twin_hormone_vital_factor(model, 1, effect),
+        urine: baseline.urine * dht_twin_hormone_vital_factor(model, 2, effect),
+      };
+    },
+  };
+}
+
+function mountReproductiveHormones(details, female, openCycle) {
+  const disclosure = details.querySelector('button');
+  const content = details.querySelector('#reproduktive-hormonregler');
+  const slider = details.querySelector('input');
+  const status = details.querySelector('[data-hormone-phase]');
+  const signals = details.querySelector('[data-hormone-signale]');
+  const source = details.querySelector('[data-hormone-quelle]');
+  if (female && openCycle) {
+    disclosure.textContent = 'Ovarialzyklus';
+    disclosure.addEventListener('click', openCycle);
+    return () => disclosure.removeEventListener('click', openCycle);
+  }
+  const phases = ['Menstruation', 'Follikelphase', 'Um den Eisprung', 'Lutealphase'];
+  const names = female ? ['Estradiol', 'LH', 'Progesteron'] : ['LH-Antwort'];
+  const measurements = names.map(name => {
+    const row = document.createElement('label');
+    const value = document.createElement('span');
+    const meter = document.createElement('meter');
+    meter.max = 1;
+    row.append(value, ' ', meter);
+    return { row, value, meter, name };
+  });
+  disclosure.textContent = female ? 'Ovarialzyklus' : 'LH-Testosteron-Rückkopplung';
+  details.querySelector('[data-hormone-regler]').textContent = female ? 'Zyklustag' : 'Testosteronsignal';
+  slider.min = female ? 1 : 0;
+  slider.max = female ? 28 : 100;
+  slider.value = female ? 1 : 50;
+  source.href = female ? 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3674299/' : 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6320245/';
+  source.textContent = female ? 'Quelle · BioCycle Study' : 'Quelle · Rückkopplungsstudie';
+  signals.replaceChildren(...measurements.map(({row}) => row));
+
+  function render() {
+    const input = Number(slider.value);
+    status.textContent = female ? `Tag ${input} · ${phases[dht_twin_ovarian_phase(input)]}` : `Testosteronsignal ${input} %`;
+    measurements.forEach(({value, meter, name}, index) => {
+      meter.value = female ? dht_twin_ovarian_signal(index, input) : dht_twin_testosterone_feedback(input / 100);
+      value.textContent = `${name} ${Math.round(meter.value * 100)} %`;
+    });
+  }
+  function toggle() {
+    content.hidden = !content.hidden;
+    disclosure.setAttribute('aria-expanded', String(!content.hidden));
+  }
+  disclosure.addEventListener('click', toggle);
+  slider.addEventListener('input', render);
+  render();
+  return () => {
+    content.hidden = true;
+    disclosure.setAttribute('aria-expanded', 'false');
+    disclosure.removeEventListener('click', toggle);
+    slider.removeEventListener('input', render);
+  };
+}
+
+export function hormoneExamples(panel, controls, female, openCycle) {
   const select = panel.querySelector('select');
   const start = panel.querySelector('button');
   const reset = panel.querySelector('[data-zurueck]');
+  const heart = panel.querySelector('[data-hormon-herz]');
   const route = panel.querySelector('[data-hormonweg]');
   const result = panel.querySelector('output');
-  const decimal = new Intl.NumberFormat('de-DE',{maximumFractionDigits:1});
-  let choice, baseline, readings, bloodAge = 0, elapsed = 0, arrival, previous;
-  let frame, completed = false;
+  const decimal = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 1 });
+  const trace = createHormoneTrace();
+  const closeReproductiveHormones = mountReproductiveHormones(panel.querySelector('#reproduktive-hormone'), female, openCycle);
+  const readControls = () => Object.fromEntries(
+    Object.entries(controls).map(([key, control]) => [key, Number(control.value)]));
+  let previous;
   function show() {
-    if (!readings) return;
-    result.value = `Puls ${decimal.format(readings.hr)}/min · Atmung ${decimal.format(readings.rr)}/min · Harnrate ${decimal.format(readings.urine)} ml/h`;
+    const { readings } = trace.state;
+    const text = readings ? `Puls ${decimal.format(readings.hr)}/min · Atmung ${decimal.format(readings.rr)}/min · Harnrate ${decimal.format(readings.urine)} ml/h` : '';
+    if (result.value !== text) result.value = text;
+    reset.disabled = !trace.state.choice;
   }
   function stop() {
-    if (baseline) readings = { ...baseline };
-    choice = undefined;
-    completed = true;
+    trace.stop(readControls());
     show();
   }
+  function controlsChanged() {
+    if (trace.state.choice || trace.state.completed) stop();
+  }
   function begin() {
-    if (!frame) return;
-    choice = select.value;
-    baseline = { hr:frame.heartRate, rr:frame.respiratoryRate, urine:60 };
-    readings = { ...baseline };
-    bloodAge = elapsed = 0;
-    previous = frame.seconds;
-    arrival = undefined;
-    completed = false;
-    route.textContent = scenarios[choice].route;
+    if (previous === undefined) return;
+    trace.start(select.value, readControls());
+    route.textContent = scenarios[select.value].route;
     show();
   }
   start.disabled = true;
-  start.addEventListener('click',begin);
-  reset.addEventListener('click',stop);
+  reset.disabled = true;
+  start.addEventListener('click', begin);
+  reset.addEventListener('click', stop);
+  for (const control of Object.values(controls)) control.addEventListener('input', controlsChanged);
+
   return {
-    targets: 3,
+    targets: Object.keys(scenarios).length,
     caption: 'Schematische Hormonbeispiele',
-    update(current) {
-      frame = current;
-      start.disabled = false;
-      if (!choice) return completed ? 'Ausgangswerte wiederhergestellt' : 'Beispiel wählen';
-      const dt = current.seconds - previous;
+    controlsChanged,
+    get effectiveReadings() { return trace.state.choice ? trace.state.readings : null; },
+    update(current, _meal, paused) {
+      const dt = previous === undefined ? 0 : current.seconds - previous;
       previous = current.seconds;
-      elapsed += dt;
-      bloodAge += dt*readings.hr/72;
-      if (arrival === undefined && bloodAge >= scenarios[choice].arrival) arrival = elapsed;
-      if (arrival !== undefined && elapsed >= arrival+18) {
-        stop();
-        return 'Ausgangswerte wiederhergestellt';
-      }
-      const effect = arrival === undefined ? 0 : elapsed < arrival+12 ? 1 : Math.max(0,1-(elapsed-arrival-12)/6);
-      readings = { ...baseline };
-      if (choice === 'adrenalin') {
-        readings.hr *= 1+.3*effect;
-        readings.rr *= 1+.25*effect;
-      }
-      if (choice === 'adh') readings.urine *= 1-.5*effect;
+      start.disabled = false;
+      if (!paused) trace.advance(Math.min(dt, .1), heart.checked);
+      const { choice, elapsed, arrivedAt, completed } = trace.state;
       show();
-      if (elapsed < 3) return 'Freisetzung im Modell';
-      if (arrival === undefined) return 'Transport im Modell';
-      if (elapsed < arrival+3) return 'Ankunft am Ziel';
-      return elapsed < arrival+12 ? 'Wirkung' : 'Rückkehr zum Ausgangswert';
+      if (!choice) return completed ? 'Ausgangswerte wiederhergestellt' : 'Beispiel wählen';
+      if (paused) return 'Pause';
+      return hormoneCaptions[dht_twin_hormone_phase(elapsed, arrivedAt ?? -1)];
     },
     close() {
-      start.removeEventListener('click',begin);
-      reset.removeEventListener('click',stop);
+      closeReproductiveHormones();
+      start.removeEventListener('click', begin);
+      reset.removeEventListener('click', stop);
+      for (const control of Object.values(controls)) control.removeEventListener('input', controlsChanged);
+      trace.stop();
+      heart.checked = true;
       route.textContent = '';
       result.value = '';
     },

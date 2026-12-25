@@ -1,0 +1,243 @@
+{
+  "id": "glatte-gefaessmuskelzelle",
+  "titel": "Arterie · Glatte Gefäßmuskelzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "glatte-gefaessmuskelzelle",
+      "name": "Glatte Gefäßmuskelzelle",
+      "praeparat_id": "arterienwand-elastin",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "MYH11",
+        "ACTA2",
+        "TAGLN"
+      ],
+      "funktion": "Reguliert Gefäßtonus und Lumenweite durch Kontraktion und Relaxation.",
+      "molekuel_ids": [
+        "MYH11",
+        "acta2",
+        "mylk",
+        "cacna1c",
+        "kcnma1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Kontraktile Myosinfilamente",
+      "funktion": "Erzeugt als glatte Myosin-Schwerkette ATP-abhängig Kraft durch Interaktion mit Aktin.",
+      "zelltyp_ids": [
+        "glatte-gefaessmuskelzelle"
+      ],
+      "molekuel_ids": [
+        "MYH11"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "MYH11",
+      "name": "Myosin-11",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Erzeugt als glatte Myosin-Schwerkette ATP-abhängig Kraft durch Interaktion mit Aktin.",
+      "lokalisation": "Kontraktile Myosinfilamente",
+      "hgnc_symbol": "MYH11",
+      "hgnc_id": "HGNC:7569",
+      "uniprot_id": "P35749",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MYH11_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P35749.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P35749"
+    },
+    {
+      "id": "acta2",
+      "name": "α-Glattmuskelaktin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Kontraktiler Apparat",
+      "funktion": "In der arteriellen Muskelzelle bilden ACTA2-Filamente die Gleitschiene für die Myosinköpfe bei der Gefäßverengung.",
+      "hgnc_symbol": "ACTA2",
+      "hgnc_id": "HGNC:130",
+      "uniprot_id": "P62736",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ACTA_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P62736.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P62736"
+    },
+    {
+      "id": "mylk",
+      "name": "Myosin-Leichtketten-Kinase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "lokalisation": "Zytoplasma",
+      "funktion": "In der arteriellen Muskelzelle phosphoryliert Ca²⁺-Calmodulin-aktiviertes MYLK die regulatorische Myosinleichtkette und ermöglicht die Kontraktion.",
+      "hgnc_symbol": "MYLK",
+      "hgnc_id": "HGNC:7590",
+      "uniprot_id": "Q15746",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MYLK_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q15746.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q15746"
+    },
+    {
+      "id": "cacna1c",
+      "name": "CaV1.2",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "Bei Depolarisation der arteriellen Muskelzelle lässt CaV1.2 Calcium einströmen und erhöht dadurch den Gefäßtonus.",
+      "hgnc_symbol": "CACNA1C",
+      "hgnc_id": "HGNC:1390",
+      "uniprot_id": "Q13936",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CAC1C_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13936.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q13936"
+    },
+    {
+      "id": "kcnma1",
+      "name": "BK-Kanal α-Untereinheit",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "Der BK-Kanal setzt lokale Calciumanstiege in Kaliumausstrom um, der die Gefäßmuskelzelle hyperpolarisiert und ihre Kontraktion begrenzt.",
+      "hgnc_symbol": "KCNMA1",
+      "hgnc_id": "HGNC:6284",
+      "uniprot_id": "Q12791",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "KCMA1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q12791.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q12791"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Arterieller Tonus",
+      "rolle": "Die Kontraktion medialer Muskelzellen übt zirkumferente Kraft auf die Arterienwand aus."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Aktin-Myosin-Kraftentwicklung",
+      "quellen": [
+        {
+          "werk": "HuBMAP Azimuth Human Heart Reference",
+          "fundstelle": "Marker der glatten Gefäßmuskelzellen und atrialen Kardiomyozyten aus dem humanen Referenzatlas",
+          "url": "https://azimuth.hubmapconsortium.org/references/human_heart/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P35749 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P35749.json"
+        },
+        {
+          "werk": "Litviňuková et al. (2020)",
+          "fundstelle": "Gesunde humane Herzzellen, vaskuläre Zelltypen und Kardiomyozyten der Vorhöfe",
+          "url": "https://doi.org/10.1038/s41586-020-2797-4"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "MYH11",
+          "nach": "zellantwort",
+          "wirkung": "Die Kontraktion medialer Muskelzellen übt zirkumferente Kraft auf die Arterienwand aus.",
+          "zellkontext": "Glatte Gefäßmuskelzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Myocytus levis tunicae mediae arteriae",
+    "herkunftsgewebe": "Spindelförmige glatte Muskelzelle in der Tunica media einer Arterie. In Arteriolen reguliert diese Zellklasse den Gefäßwiderstand.",
+    "stoffwechselwege": [
+      {
+        "name": "Querbrückenzyklus",
+        "beschreibung": "Myosin bindet an Aktin. ATP-Bindung löst die Bindung und die ATP-Hydrolyse bereitet den nächsten Kraftzyklus vor.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P35749 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P35749.json"
+        }
+      },
+      {
+        "name": "Kontraktiles Zellprofil",
+        "beschreibung": "In humanen vaskulären glatten Muskelzellen gehören MYH11 und ACTA2 zum kontraktilen Programm.",
+        "quelle": {
+          "werk": "HuBMAP Azimuth Human Heart Reference",
+          "fundstelle": "Marker der glatten Gefäßmuskelzellen und atrialen Kardiomyozyten aus dem humanen Referenzatlas",
+          "url": "https://azimuth.hubmapconsortium.org/references/human_heart/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "In welcher Schicht einer Arterie liegen glatte Gefäßmuskelzellen?",
+        "antwort": "In der Tunica media.",
+        "beleg": "https://doi.org/10.1038/s41586-020-2797-4"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Was kodiert MYH11?",
+        "antwort": "Eine Myosin-Schwerkette der glatten Muskulatur.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P35749.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Welche Wechselwirkung erzeugt die unmittelbare kontraktile Kraft?",
+        "antwort": "Das zyklische Binden und Ziehen von Myosin an Aktinfilamenten.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P35749.json"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wie verändert sich das Lumen bei zirkumferenter Kontraktion unter sonst gleichen Bedingungen?",
+        "antwort": "Es wird enger.",
+        "beleg": "https://doi.org/10.1038/s41586-020-2797-4"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Welche Information stärkt bei ACTA2-Nachweis die Zuordnung zu glatter Gefäßmuskulatur?",
+        "antwort": "Lage in der Gefäßmedia und ein kontraktiles Profil mit MYH11 und TAGLN.",
+        "beleg": "https://azimuth.hubmapconsortium.org/references/human_heart/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Warum sind MYH11 und ACTA2 zusammen informativer als ACTA2 allein?",
+        "antwort": "Die Kombination beschreibt ein kontraktiles Muskelprogramm. ACTA2 kann auch in anderen muralen oder aktivierten mesenchymalen Zellen auftreten.",
+        "beleg": "https://azimuth.hubmapconsortium.org/references/human_heart/"
+      }
+    ]
+  }
+}

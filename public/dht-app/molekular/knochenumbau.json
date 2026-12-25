@@ -1,0 +1,456 @@
+{
+  "id": "knochenumbau",
+  "titel": "Knochenumbau durch Osteoblasten und Osteoklasten",
+  "andockpunkte": [
+    {
+      "praeparat_id": "osteon",
+      "lehrversuch_id": "mineral-metabolism",
+      "bezug": "Mineralstoffwechsel liefert den Physiologiebezug. Die Umbauzellen werden im Kontext des Kompaktaschliffs eingeführt."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "ob",
+      "name": "Osteoblast",
+      "praeparat_id": "osteon",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "ALPL"
+      ],
+      "funktion": "Bildet und mineralisiert Osteoid.",
+      "molekuel_ids": [
+        "ALPL",
+        "TNFSF11",
+        "TNFRSF11B",
+        "PTH1R"
+      ]
+    },
+    {
+      "id": "ok",
+      "name": "Osteoklast und Vorläufer",
+      "praeparat_id": "osteon",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "RANK",
+        "Cathepsin K"
+      ],
+      "funktion": "Differenziert als Antwort auf RANK-Signal und resorbiert Knochen.",
+      "molekuel_ids": [
+        "TNFRSF11A",
+        "CTSK"
+      ]
+    },
+    {
+      "id": "oz",
+      "name": "Osteozyt",
+      "praeparat_id": "osteon",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "SOST"
+      ],
+      "funktion": "Reguliert Knochenformation und Resorption.",
+      "molekuel_ids": [
+        "SOST",
+        "TNFSF11",
+        "PTH1R",
+        "TNFRSF11B"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "obmem",
+      "typ": "Plasmamembran der osteoblastären Linie",
+      "funktion": "Hormonsignale, lokales RANKL und Mineralisation.",
+      "zelltyp_ids": [
+        "ob",
+        "oz"
+      ],
+      "molekuel_ids": [
+        "TNFSF11",
+        "ALPL",
+        "PTH1R"
+      ]
+    },
+    {
+      "id": "okmem",
+      "typ": "Plasmamembran der Osteoklastenlinie",
+      "funktion": "RANKL-Empfang.",
+      "zelltyp_ids": [
+        "ok"
+      ],
+      "molekuel_ids": [
+        "TNFRSF11A"
+      ]
+    },
+    {
+      "id": "lys",
+      "typ": "Sekretorisches Lysosom",
+      "funktion": "Liefert Cathepsin K an die Resorptionsgrenze.",
+      "zelltyp_ids": [
+        "ok"
+      ],
+      "molekuel_ids": [
+        "CTSK"
+      ]
+    },
+    {
+      "id": "extr",
+      "typ": "Perizellulärer Raum",
+      "funktion": "Parakrine Regulation durch Sklerostin und OPG.",
+      "zelltyp_ids": [
+        "ob",
+        "oz"
+      ],
+      "molekuel_ids": [
+        "SOST",
+        "TNFRSF11B"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "TNFSF11",
+      "name": "RANKL",
+      "klasse": "Hormon",
+      "entitaet": "protein",
+      "funktion": "Lokaler Zytokinligand für RANK, membrangebunden oder löslich.",
+      "uniprot_id": "O14788",
+      "hgnc_symbol": "TNFSF11",
+      "hgnc_id": "HGNC:11926",
+      "id_hinweis": "Die feste Schema-Klasse Hormon dient hier als Sammelklasse für lokal wirkende Signalliganden.",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "TNF11_HUMAN · humane Proteinreferenz (Tumor necrosis factor ligand superfamily member 11)",
+          "url": "https://rest.uniprot.org/uniprotkb/O14788.json"
+        },
+        {
+          "werk": "RANK is the intrinsic hematopoietic cell surface receptor that controls osteoclastogenesis",
+          "fundstelle": "RANK-Verlust blockiert die Osteoklastendifferenzierung, Wiederherstellung durch Knochenmarktransplantation im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC26475/"
+        },
+        {
+          "werk": "Nelson et al. (2012)",
+          "fundstelle": "Abb. 5B: strukturbiologischer und biophysikalischer Vergleich von Bindungskomplexen RANKL–OPG und RANKL–RANK",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3607351/"
+        }
+      ]
+    },
+    {
+      "id": "TNFRSF11A",
+      "name": "RANK",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Vermittelt RANKL-Signale in Osteoklastenvorläufern und Osteoklasten.",
+      "uniprot_id": "Q9Y6Q6",
+      "hgnc_symbol": "TNFRSF11A",
+      "hgnc_id": "HGNC:11908",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "TNR11_HUMAN · humane Proteinreferenz (Tumor necrosis factor receptor superfamily member 11A)",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y6Q6.json"
+        },
+        {
+          "werk": "RANK is the intrinsic hematopoietic cell surface receptor that controls osteoclastogenesis",
+          "fundstelle": "RANK-Verlust blockiert die Osteoklastendifferenzierung, Wiederherstellung durch Knochenmarktransplantation im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC26475/"
+        }
+      ]
+    },
+    {
+      "id": "TNFRSF11B",
+      "name": "Osteoprotegerin",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Löslicher Decoy-Rezeptor, konkurriert mit RANK um RANKL.",
+      "uniprot_id": "O00300",
+      "hgnc_symbol": "TNFRSF11B",
+      "hgnc_id": "HGNC:11909",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "TR11B_HUMAN · humane Proteinreferenz (Tumor necrosis factor receptor superfamily member 11B)",
+          "url": "https://rest.uniprot.org/uniprotkb/O00300.json"
+        },
+        {
+          "werk": "Nelson et al. (2012)",
+          "fundstelle": "Abb. 5B: strukturbiologischer und biophysikalischer Vergleich von Bindungskomplexen RANKL–OPG und RANKL–RANK",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3607351/"
+        }
+      ]
+    },
+    {
+      "id": "CTSK",
+      "name": "Cathepsin K",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Lysosomale Protease, die in der sauren Resorptionslakune Kollagen abbaut.",
+      "uniprot_id": "P43235",
+      "hgnc_symbol": "CTSK",
+      "hgnc_id": "HGNC:2536",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CATK_HUMAN · humane Proteinreferenz (Cathepsin K)",
+          "url": "https://rest.uniprot.org/uniprotkb/P43235.json"
+        },
+        {
+          "werk": "Saftig et al. (1998)",
+          "fundstelle": "Cathepsin-K-defiziente Mausosteoklasten: unverdaute Kollagenfibrillen in der Resorptionszone",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9811821/"
+        }
+      ]
+    },
+    {
+      "id": "ALPL",
+      "name": "Gewebeunspezifische alkalische Phosphatase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Hydrolysiert Pyrophosphat und begünstigt die Mineralisation.",
+      "uniprot_id": "P05186",
+      "hgnc_symbol": "ALPL",
+      "hgnc_id": "HGNC:438",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PPBT_HUMAN · humane Proteinreferenz (Alkaline phosphatase, tissue-nonspecific isozyme)",
+          "url": "https://rest.uniprot.org/uniprotkb/P05186.json"
+        },
+        {
+          "werk": "Hessle et al. (2002)",
+          "fundstelle": "TNAP und Pyrophosphat als Regulatoren der Mineralisierung in osteoblastären Matrixvesikeln",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12082181/"
+        }
+      ]
+    },
+    {
+      "id": "PTH1R",
+      "name": "Parathormonrezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Vermittelt PTH-Signale in Osteoblasten und Osteozyten.",
+      "uniprot_id": "Q03431",
+      "hgnc_symbol": "PTH1R",
+      "hgnc_id": "HGNC:9608",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PTH1R_HUMAN · humane Proteinreferenz (Parathyroid hormone/parathyroid hormone-related peptide receptor)",
+          "url": "https://rest.uniprot.org/uniprotkb/Q03431.json"
+        },
+        {
+          "werk": "O’Brien et al. (2008)",
+          "fundstelle": "Osteozytenspezifisch aktivierter PTH-Rezeptor und Folgen für Knochenmasse und Umbau im Mausmodell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18698360/"
+        }
+      ]
+    },
+    {
+      "id": "SOST",
+      "name": "Sklerostin",
+      "klasse": "Hormon",
+      "entitaet": "protein",
+      "funktion": "Lokal sezerniertes regulatorisches Protein der Osteozyten, hemmt kanonische Wnt-Signale.",
+      "uniprot_id": "Q9BQB4",
+      "hgnc_symbol": "SOST",
+      "hgnc_id": "HGNC:13771",
+      "id_hinweis": "Die feste Schema-Klasse Hormon dient hier als Sammelklasse für lokal wirkende Signalliganden.",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SOST_HUMAN · humane Proteinreferenz (Sclerostin)",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9BQB4.json"
+        },
+        {
+          "werk": "van Bezooijen et al. (2004)",
+          "fundstelle": "Sklerostin aus Osteozyten unterdrückt die Knochenbildung",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15024046/"
+        },
+        {
+          "werk": "Li et al. (2005)",
+          "fundstelle": "Direkte LRP5/6-Bindung und Hemmung der kanonischen Wnt-Antwort in Zellassays",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15778503/"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "pth",
+      "name": "Parathormon",
+      "rolle": "Aktiviert PTH1R."
+    },
+    {
+      "id": "wnt",
+      "name": "Kanonischer Wnt-Signalweg",
+      "rolle": "Unterstützt osteoblastäre Differenzierung."
+    },
+    {
+      "id": "matrix",
+      "name": "Knochenmatrix",
+      "rolle": "Substrat der osteoklastären Resorption."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "knochenumbau-signal",
+      "name": "Knochenumbau durch Osteoblasten und Osteoklasten",
+      "schritte": [
+        {
+          "von": "pth",
+          "nach": "PTH1R",
+          "wirkung": "Aktiviert Rezeptorsignale in der osteoblastären Linie.",
+          "zellkontext": "Osteoblast und Osteozyt"
+        },
+        {
+          "von": "PTH1R",
+          "nach": "SOST",
+          "wirkung": "Kann die Sklerostinexpression senken.",
+          "zellkontext": "Osteozyt"
+        },
+        {
+          "von": "SOST",
+          "nach": "wnt",
+          "wirkung": "Hemmt kanonische Wnt-Signale über LRP-Korezeptoren.",
+          "zellkontext": "Osteoblastäre Linie"
+        },
+        {
+          "von": "TNFSF11",
+          "nach": "TNFRSF11A",
+          "wirkung": "Aktiviert osteoklastäre Differenzierung und Funktion.",
+          "zellkontext": "Knochenoberfläche"
+        },
+        {
+          "von": "TNFRSF11B",
+          "nach": "TNFSF11",
+          "wirkung": "Bindet RANKL und reduziert seine Verfügbarkeit für RANK.",
+          "zellkontext": "Extrazellulärer Raum"
+        },
+        {
+          "von": "CTSK",
+          "nach": "matrix",
+          "wirkung": "Spaltet Kollagen in der sauren Lakune.",
+          "zellkontext": "Osteoklast"
+        },
+        {
+          "von": "ALPL",
+          "nach": "matrix",
+          "wirkung": "Fördert Mineralablagerung durch Pyrophosphatabbau.",
+          "zellkontext": "Osteoblast"
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "Bellido, Osteocyte-Driven Bone Remodeling",
+          "fundstelle": "Abschnitte zu RANKL/OPG und Sklerostin",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3947228/"
+        },
+        {
+          "werk": "Nelson et al., Structure 20, 1971–1982 (2012)",
+          "fundstelle": "Abb. 5B, Abschnitt OPG/RANKL is more stable than RANK/RANKL, SPR-Gleichgewicht",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3607351/"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "rankl-opg",
+      "molekuel_id": "TNFRSF11B",
+      "modelltyp": "Ligandenbindung",
+      "formel": "theta = L / (Kd + L)",
+      "kontext": "Bindung des OPG-Fragments an RANKL. L ist die freie Konzentration des angegebenen löslichen, monomeren Rezeptorfragments in nM. θ ist die idealisierte Gleichgewichtsbelegung einer Bindungsstelle auf immobilisiertem rekombinantem Maus-RANKL. Physiologische Avidität, Konkurrenz und Zellaktivierung sind eigene Effekte.",
+      "parameter": [
+        {
+          "name": "Kd",
+          "normalwert": 4.24,
+          "einheit": "nM",
+          "bereich": {
+            "min": 4.24,
+            "max": 4.24,
+            "bedeutung": "Punktwert des repräsentativen SPR-Gleichgewichtsversuchs"
+          },
+          "quelle": {
+            "werk": "Nelson et al., Structure 20, 1971–1982 (2012)",
+            "fundstelle": "Abb. 5B, Abschnitt OPG/RANKL is more stable than RANK/RANKL, SPR-Gleichgewicht",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3607351/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "rankl-opg-1",
+          "eingaben": {
+            "Kd": "Kd",
+            "L": "Kd"
+          },
+          "erwartet": 0.5,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Aus dem publizierten Parameter abgeleitete Rechenprobe."
+        },
+        {
+          "id": "rankl-opg-2",
+          "eingaben": {
+            "Kd": "Kd",
+            "L": "2 * Kd"
+          },
+          "erwartet": 0.666666667,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Aus dem publizierten Parameter abgeleitete Rechenprobe."
+        }
+      ]
+    },
+    {
+      "id": "rankl-rank",
+      "molekuel_id": "TNFRSF11A",
+      "modelltyp": "Ligandenbindung",
+      "formel": "theta = L / (Kd + L)",
+      "kontext": "Bindung des RANK-Fragments an RANKL. Der Quellwert 2,09 µmol/L ist in nM umgerechnet. L ist die freie Konzentration des angegebenen löslichen, monomeren Rezeptorfragments in nM. θ ist die idealisierte Gleichgewichtsbelegung einer Bindungsstelle auf immobilisiertem rekombinantem Maus-RANKL. Physiologische Avidität, Konkurrenz und Zellaktivierung sind eigene Effekte.",
+      "parameter": [
+        {
+          "name": "Kd",
+          "normalwert": 2090,
+          "einheit": "nM",
+          "bereich": {
+            "min": 2090,
+            "max": 2090,
+            "bedeutung": "Punktwert des repräsentativen SPR-Gleichgewichtsversuchs"
+          },
+          "quelle": {
+            "werk": "Nelson et al., Structure 20, 1971–1982 (2012)",
+            "fundstelle": "Abb. 5B, Abschnitt OPG/RANKL is more stable than RANK/RANKL, SPR-Gleichgewicht",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3607351/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "rankl-rank-1",
+          "eingaben": {
+            "Kd": "Kd",
+            "L": "Kd"
+          },
+          "erwartet": 0.5,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Aus dem publizierten Parameter abgeleitete Rechenprobe."
+        },
+        {
+          "id": "rankl-rank-2",
+          "eingaben": {
+            "Kd": "Kd",
+            "L": "2 * Kd"
+          },
+          "erwartet": 0.666666667,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Aus dem publizierten Parameter abgeleitete Rechenprobe."
+        }
+      ]
+    }
+  ]
+}

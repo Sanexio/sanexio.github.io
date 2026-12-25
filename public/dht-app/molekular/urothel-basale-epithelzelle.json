@@ -1,0 +1,324 @@
+{
+  "id": "urothel-basale-epithelzelle",
+  "titel": "Harnblase · Urotheliale Basalzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "urothel-basale-epithelzelle",
+      "name": "Urotheliale Basalzelle",
+      "praeparat_id": "harnblase-urothel",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "KRT5 (basale Zellpopulation)",
+        "ITGB4 (basaler Zellkontakt)"
+      ],
+      "funktion": "Verankert den basalen Zellverband an der Basallamina und trägt zur Erneuerungsfähigkeit des mehrschichtigen Urothels bei.",
+      "molekuel_ids": [
+        "KRT5",
+        "ITGA6",
+        "ITGB4",
+        "ATP1A1",
+        "tp63"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "basalkontakte",
+      "typ": "Basale Membran und Hemidesmosomen",
+      "funktion": "Koppeln die epitheliale Zelle an die Basallamina.",
+      "zelltyp_ids": [
+        "urothel-basale-epithelzelle"
+      ],
+      "molekuel_ids": [
+        "ITGA6",
+        "ITGB4"
+      ]
+    },
+    {
+      "id": "keratinnetz",
+      "typ": "Intermediärfilamentnetz",
+      "funktion": "Verteilt mechanische Zugkräfte im Zellinneren.",
+      "zelltyp_ids": [
+        "urothel-basale-epithelzelle"
+      ],
+      "molekuel_ids": [
+        "KRT5"
+      ]
+    },
+    {
+      "id": "mitochondrien",
+      "typ": "Mitochondrien",
+      "funktion": "Tragen zur ATP-Versorgung für Ionentransport und Zellumsatz bei.",
+      "zelltyp_ids": [
+        "urothel-basale-epithelzelle"
+      ],
+      "molekuel_ids": []
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "KRT5",
+      "name": "Keratin 5",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Bildet mit Typ-I-Keratinen ein mechanisch belastbares Filamentgerüst.",
+      "lokalisation": "Zytosolisches Intermediärfilamentnetz",
+      "hgnc_symbol": "KRT5",
+      "hgnc_id": "HGNC:6442",
+      "uniprot_id": "P13647",
+      "quellen": [
+        {
+          "werk": "An illustrated anatomical ontology of the developing mouse lower urogenital tract",
+          "fundstelle": "Immundefinition der Keratin-5-positiven basalen Urothelzellpopulation im embryonalen Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4440924/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P13647 · Keratin, type II cytoskeletal 5 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P13647.json"
+        }
+      ]
+    },
+    {
+      "id": "ITGA6",
+      "name": "Integrin α6",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Bildet mit Integrin β4 einen Laminin-bindenden Rezeptor.",
+      "lokalisation": "Basale Plasmamembran",
+      "hgnc_symbol": "ITGA6",
+      "hgnc_id": "HGNC:6142",
+      "uniprot_id": "P23229",
+      "quellen": [
+        {
+          "werk": "Expression and in vitro regulation of integrins by normal human urothelial cells",
+          "fundstelle": "Immunhistologie und Kultur humaner Urothelzellen, basale Verteilung des Integrins α6β4 bei der Substrathaftung",
+          "url": "https://pure.york.ac.uk/portal/en/publications/expression-and-in-vitro-regulation-of-integrins-by-normal-human-u/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P23229 · Integrin alpha-6 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P23229.json"
+        }
+      ]
+    },
+    {
+      "id": "ITGB4",
+      "name": "Integrin β4",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Verknüpft als Bestandteil des α6β4-Integrins die Matrixbindung mit dem intrazellulären Haftapparat.",
+      "lokalisation": "Basale Plasmamembran und Hemidesmosomen",
+      "hgnc_symbol": "ITGB4",
+      "hgnc_id": "HGNC:6158",
+      "uniprot_id": "P16144",
+      "quellen": [
+        {
+          "werk": "Expression and in vitro regulation of integrins by normal human urothelial cells",
+          "fundstelle": "Immunhistologie und Kultur humaner Urothelzellen, basale Verteilung des Integrins α6β4 bei der Substrathaftung",
+          "url": "https://pure.york.ac.uk/portal/en/publications/expression-and-in-vitro-regulation-of-integrins-by-normal-human-u/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P16144 · Integrin beta-4 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P16144.json"
+        }
+      ]
+    },
+    {
+      "id": "ATP1A1",
+      "name": "Na⁺/K⁺-ATPase, α1-Untereinheit",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Befördert unter ATP-Verbrauch drei Na⁺ aus der Zelle und zwei K⁺ hinein.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "ATP1A1",
+      "hgnc_id": "HGNC:799",
+      "uniprot_id": "P05023",
+      "quellen": [
+        {
+          "werk": "A biomimetic tissue from cultured normal human urothelial cells",
+          "fundstelle": "Ergebnisse zur Polarität und zur basalen Lokalisation der Na⁺/K⁺-ATPase im stratifizierten humanen Urothelmodell",
+          "url": "https://doi.org/10.1152/ajprenal.00040.2005"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P05023 · Sodium/potassium-transporting ATPase subunit alpha-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P05023.json"
+        }
+      ]
+    },
+    {
+      "id": "tp63",
+      "name": "Transkriptionsfaktor p63",
+      "klasse": "Transkriptionsfaktor",
+      "entitaet": "protein",
+      "funktion": "p63 unterstützt das basale Differenzierungsprogramm urothelialer Vorläufer und ist für die Ausbildung einer Keratin-5-positiven Basalschicht im Entwicklungsmodell erforderlich. [Distinct Expression Profiles of p63 Variants during Urothelial Development and Bladder Cancer Progression. UniProtKB Q9H3D4, Function.]",
+      "hgnc_symbol": "TP63",
+      "hgnc_id": "HGNC:15979",
+      "uniprot_id": "Q9H3D4",
+      "id_hinweis": "AlphaFold DB: AF-Q9H3D4-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Distinct Expression Profiles of p63 Variants during Urothelial Development and Bladder Cancer Progression",
+          "fundstelle": "Abb. 3 zum Ausfall der Keratin-5-positiven Schichten im p63-defizienten Mausurothel und zur Verteilung der p63-Isoformen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3069841/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9H3D4 · Tumor protein 63 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9H3D4.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "laminin",
+      "name": "Laminin der Basallamina",
+      "rolle": "Extrazellulärer Ligand für α6β4."
+    },
+    {
+      "id": "haftapparat",
+      "name": "Plectin-haltiger Haftapparat",
+      "rolle": "Koppelt den Integrinkomplex an Intermediärfilamente."
+    },
+    {
+      "id": "ionengradient",
+      "name": "Na⁺- und K⁺-Gradienten",
+      "rolle": "Grundlage der Ionenkonzentrationen in der Zelle."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "haftung",
+      "name": "Verankerung an der Basallamina",
+      "quellen": [
+        {
+          "werk": "Expression and in vitro regulation of integrins by normal human urothelial cells",
+          "fundstelle": "Immunhistologie und Kultur: α6β4 bei der Substrathaftung",
+          "url": "https://pure.york.ac.uk/portal/en/publications/expression-and-in-vitro-regulation-of-integrins-by-normal-human-u/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P16144 · Function und Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P16144/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "laminin",
+          "nach": "ITGA6",
+          "wirkung": "Bindet den α6β4-Komplex als Matrixligand.",
+          "zellkontext": "Urotheliale Basalzelle"
+        },
+        {
+          "von": "ITGB4",
+          "nach": "haftapparat",
+          "wirkung": "Die zytoplasmatische β4-Domäne rekrutiert Plectin.",
+          "zellkontext": "Urotheliale Basalzelle"
+        },
+        {
+          "von": "haftapparat",
+          "nach": "KRT5",
+          "wirkung": "Leitet Zug auf das Keratinfilamentnetz weiter.",
+          "zellkontext": "Urotheliale Basalzelle"
+        }
+      ]
+    },
+    {
+      "id": "ionenhomoeostase",
+      "name": "Primär aktiver Ionentransport",
+      "quellen": [
+        {
+          "werk": "A biomimetic tissue from cultured normal human urothelial cells",
+          "fundstelle": "Stratifiziertes In-vitro-Modell, basale Na⁺/K⁺-ATPase",
+          "url": "https://doi.org/10.1152/ajprenal.00040.2005"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P05023 · Function und Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P05023/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "ATP1A1",
+          "nach": "ionengradient",
+          "wirkung": "Hält durch ATP-gekoppelten Na⁺-Export und K⁺-Import die Gradienten aufrecht.",
+          "zellkontext": "Urotheliale Basalzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Cellula basalis urothelii",
+    "herkunftsgewebe": "Tiefste Schicht des menschlichen Blasen-Urothels unmittelbar an der Basallamina. Intermediärzellen und luminale Deckzellen liegen darüber.",
+    "stoffwechselwege": [
+      {
+        "name": "ATP-Verbrauch für Ionengradienten",
+        "beschreibung": "Die Na⁺/K⁺-ATPase verbraucht ATP beim Ionentransport. Im stratifizierten Modell mit humanen Zellen ist die Pumpe basal nachweisbar.",
+        "quelle": {
+          "werk": "A biomimetic tissue from cultured normal human urothelial cells",
+          "fundstelle": "Stratifiziertes In-vitro-Modell, basale Na⁺/K⁺-ATPase",
+          "url": "https://doi.org/10.1152/ajprenal.00040.2005"
+        }
+      },
+      {
+        "name": "Keratin-Umsatz",
+        "beschreibung": "Epitheliale Keratinfilamente können Untereinheiten abgeben und wieder einbauen. So kann sich ein Intermediärfilamentnetz beim Umbau der Zelle reorganisieren. Der Mechanismus stammt aus epithelialen Lebendzellmodellen.",
+        "quelle": {
+          "werk": "The keratin-filament cycle of assembly and disassembly",
+          "fundstelle": "Lebendzellmikroskopie: Wiederverwendung löslicher Keratinsubeinheiten",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20554896/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "An welcher Grenzfläche liegen urotheliale Basalzellen?",
+        "antwort": "An der Basallamina auf der Gewebeseite des mehrschichtigen Urothels.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/2630525/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Keratin ist in einer humanen Basalzellgruppe des Urothels besonders hoch exprimiert?",
+        "antwort": "KRT5. Die Einzelzellmessung unterscheidet mehrere basale Zellgruppen.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6830796/"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Wie verbindet α6β4 die Matrix mit dem zellulären Keratinnetz?",
+        "antwort": "Der Rezeptor bindet Laminin. Intrazellulär verbindet der Haftapparat mit Plectin die β4-Untereinheit mit Intermediärfilamenten.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P16144/entry"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wie unterscheiden sich die Grenzflächenaufgaben von Basal- und Deckzellen?",
+        "antwort": "Basalzellen haften an der Basallamina. Deckzellen bilden die dem Urin zugewandte Barriere mit apikaler Membranspezialisierung und Tight Junctions.",
+        "beleg": "https://doi.org/10.1152/ajprenal.00040.2005"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Was beeinträchtigt eine gelöste β4-Plectin-Bindung bei noch vorhandener Lamininbindung zuerst?",
+        "antwort": "Der mechanische Kraftschluss vom Matrixrezeptor zum Keratinnetz wird schwächer.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P16144/entry"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was folgt für den Pumpenstrom, wenn der Zelle ATP fehlt?",
+        "antwort": "Die ATP-abhängige Pumpe arbeitet langsamer. Bei fortbestehenden Leckströmen nehmen die von ihr unterhaltenen Ionengradienten mit der Zeit ab.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P05023/entry"
+      }
+    ]
+  }
+}

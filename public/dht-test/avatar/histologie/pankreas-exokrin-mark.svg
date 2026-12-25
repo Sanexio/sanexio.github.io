@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="380" viewBox="0 0 730 380" role="img" aria-label="Pankreas: Azinus und interlobuläres Septum">
+  <defs>
+    <filter id="tonwerte" color-interpolation-filters="sRGB">
+      <feColorMatrix type="saturate" values="0.45"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="0.85" intercept="0.14"/>
+        <feFuncG type="linear" slope="0.85" intercept="0.14"/>
+        <feFuncB type="linear" slope="0.85" intercept="0.14"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <image filter="url(#tonwerte)" href="pankreas-exokrin-he.jpg" width="730" height="380"/>
+  <g stroke="#ffe000" stroke-width="7" style="filter: drop-shadow(0 0 2px #392b27)">
+    <circle cx="392" cy="320" r="26" fill="none"/>
+    <circle cx="106" cy="148" r="43" fill="none"/>
+  </g>
+  <g font-family="system-ui,sans-serif" font-size="24" font-weight="700" fill="#392b27" stroke="white" stroke-width="5" paint-order="stroke">
+    <text x="433" y="328" fill="#392b27">Azinus</text>
+    <text x="160" y="150" fill="#392b27">Interlobuläres Septum</text>
+  </g>
+</svg>

@@ -1,0 +1,324 @@
+{
+  "id": "kardiale-purkinje-faserzelle",
+  "titel": "Herz · Purkinje-Faserzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "kardiale-purkinje-faserzelle",
+      "name": "Kardiale Purkinje-Faserzelle",
+      "praeparat_id": "purkinje-subendokard",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "MYL4",
+        "GJA5 (Connexin 40)"
+      ],
+      "funktion": "Leitet die Erregung im distalen His-Purkinje-System rasch an das ventrikuläre Arbeitsmyokard weiter.",
+      "molekuel_ids": [
+        "SCN5A",
+        "GJA5",
+        "MYL4",
+        "ATP1A1",
+        "hcn4"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "zellkontakt",
+      "typ": "Sarkolemm und Gap Junctions",
+      "funktion": "Nehmen den depolarisierenden Strom auf und koppeln die Leitung funktionell an Nachbarzellen.",
+      "zelltyp_ids": [
+        "kardiale-purkinje-faserzelle"
+      ],
+      "molekuel_ids": [
+        "SCN5A",
+        "GJA5",
+        "ATP1A1",
+        "hcn4"
+      ]
+    },
+    {
+      "id": "glykogen",
+      "typ": "Zytosolische Glykogengranula",
+      "funktion": "Speichern Glucoseeinheiten. PAS-positive Granula waren in humanen Purkinje-Fasern histologisch nachweisbar.",
+      "zelltyp_ids": [
+        "kardiale-purkinje-faserzelle"
+      ],
+      "molekuel_ids": []
+    },
+    {
+      "id": "sarkomer",
+      "typ": "Myofibrillen",
+      "funktion": "Die kontraktile Ausstattung enthält Myosin-Leichtketten. Im Ventrikel hilft zusätzlich MYL4 bei der Gewebezuordnung.",
+      "zelltyp_ids": [
+        "kardiale-purkinje-faserzelle"
+      ],
+      "molekuel_ids": [
+        "MYL4"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "SCN5A",
+      "name": "Naᵥ1.5",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Der spannungsabhängige Na⁺-Einstrom trägt zur steilen Depolarisation bei.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "SCN5A",
+      "hgnc_id": "HGNC:10593",
+      "uniprot_id": "Q14524",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SCN5A_HUMAN · humane Proteinreferenz (Sodium channel protein type 5 subunit alpha)",
+          "url": "https://rest.uniprot.org/uniprotkb/Q14524.json"
+        },
+        {
+          "werk": "Ion channel subunit expression changes in cardiac Purkinje fibers",
+          "fundstelle": "NaV1.5-Expression und maximale Phase-0-Anstiegsgeschwindigkeit in Purkinjefasern im Hundemodell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19359601/"
+        }
+      ]
+    },
+    {
+      "id": "GJA5",
+      "name": "Connexin 40",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Ermöglicht direkten Ionenstrom zwischen gekoppelten Zellen.",
+      "lokalisation": "Gap Junctions an Zellkontakten",
+      "hgnc_symbol": "GJA5",
+      "hgnc_id": "HGNC:4279",
+      "uniprot_id": "P36382",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CXA5_HUMAN · humane Proteinreferenz (Gap junction alpha-5 protein)",
+          "url": "https://rest.uniprot.org/uniprotkb/P36382.json"
+        },
+        {
+          "werk": "MYL4 Identifies Intramural Anatomy of Purkinje Fibers in Human Hearts",
+          "fundstelle": "Abb. 1–2: MYL4 und GJA5 an humanen Ventrikel-Purkinjefasern",
+          "url": "https://doi.org/10.1016/j.jacep.2025.03.039"
+        },
+        {
+          "werk": "Ion channel subunit expression changes in cardiac Purkinje fibers",
+          "fundstelle": "Cx40-Expression und kardiale Leitungsparameter in Purkinjefasern im Hundemodell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19359601/"
+        }
+      ]
+    },
+    {
+      "id": "MYL4",
+      "name": "Essentielle Myosin-Leichtkette 4",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Gehört zum Myosinkomplex. Der Nachweis unterstützt die Identifikation humaner Purkinje-Fasern im Ventrikel.",
+      "lokalisation": "Sarkomer, dickes Filament",
+      "hgnc_symbol": "MYL4",
+      "hgnc_id": "HGNC:7585",
+      "uniprot_id": "P12829",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MYL4_HUMAN · humane Proteinreferenz (Myosin light chain 4)",
+          "url": "https://rest.uniprot.org/uniprotkb/P12829.json"
+        },
+        {
+          "werk": "MYL4 Identifies Intramural Anatomy of Purkinje Fibers in Human Hearts",
+          "fundstelle": "Abb. 1–2: MYL4 und GJA5 an humanen Ventrikel-Purkinjefasern",
+          "url": "https://doi.org/10.1016/j.jacep.2025.03.039"
+        }
+      ]
+    },
+    {
+      "id": "ATP1A1",
+      "name": "Na⁺/K⁺-ATPase, α1-Untereinheit",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Befördert unter ATP-Verbrauch drei Na⁺ aus der Zelle und zwei K⁺ hinein.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "ATP1A1",
+      "hgnc_id": "HGNC:799",
+      "uniprot_id": "P05023",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AT1A1_HUMAN · humane Proteinreferenz (Sodium/potassium-transporting ATPase subunit alpha-1)",
+          "url": "https://rest.uniprot.org/uniprotkb/P05023.json"
+        },
+        {
+          "werk": "Properties of an electrogenic sodium-potassium pump in isolated canine Purkinje myocytes",
+          "fundstelle": "Elektrogener Na⁺/K⁺-Pumpenstrom in isolierten Purkinjemyozyten des Hundes",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1183068/"
+        },
+        {
+          "werk": "Isoform-specific regulation of the sodium pump by α- and β-adrenergic agonists in the guinea-pig ventricle",
+          "fundstelle": "3 Na⁺ pro 2 K⁺ und ATP; α1-Nachweis und Pumpenstrom in Ventrikelmyozyten des Meerschweinchens als Vergleich",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2269277/"
+        }
+      ]
+    },
+    {
+      "id": "hcn4",
+      "name": "Hyperpolarisationsaktivierter Kanal HCN4",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Sarkolemm",
+      "funktion": "In Purkinje-Faserzellen kann HCN4 nach Hyperpolarisation zum einwärts gerichteten Schrittmacherstrom beitragen, wobei die Zuordnung zur Kanalisoform durch Expressionsbefunde am Hund gestützt ist.",
+      "hgnc_symbol": "HCN4",
+      "hgnc_id": "HGNC:16882",
+      "uniprot_id": "Q9Y3Q4",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "HCN4_HUMAN · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y3Q4.json"
+        },
+        {
+          "werk": "Han et al. (2002), Comparison of ion-channel subunit expression in canine cardiac Purkinje fibers and ventricular muscle",
+          "fundstelle": "HCN4-mRNA und HCN4-Protein in Purkinje-Fasern des Hundes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12411393/"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q9Y3Q4"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "erregung",
+      "name": "Depolarisation aus einer Nachbarzelle",
+      "rolle": "Treibt über Zellkontakte den initialen Ladungsstrom."
+    },
+    {
+      "id": "aktionspotential",
+      "name": "Schneller Aufstrich des Aktionspotenzials",
+      "rolle": "Liefert den depolarisierenden Strom für nachgeschaltete Zellen."
+    },
+    {
+      "id": "arbeitsmyokard",
+      "name": "Nachgeschaltete Purkinje- oder Arbeitsmyokardzelle",
+      "rolle": "Nimmt bei funktioneller Kopplung den depolarisierenden Strom auf."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "leitung",
+      "name": "Erregungsleitung und Ionenstrom",
+      "quellen": [
+        {
+          "werk": "MYL4 Identifies Intramural Anatomy of Purkinje Fibers in Human Hearts",
+          "fundstelle": "Humane Proben, Abb. 1–2: MYL4/GJA5, PAS und Vergleich mit Arbeitsmyokard",
+          "url": "https://doi.org/10.1016/j.jacep.2025.03.039"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q14524 · Function und Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q14524/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P36382 · Function und Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P36382/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "erregung",
+          "nach": "SCN5A",
+          "wirkung": "Depolarisiert das Sarkolemm und aktiviert Naᵥ1.5.",
+          "zellkontext": "Kardiale Purkinje-Faserzelle"
+        },
+        {
+          "von": "SCN5A",
+          "nach": "aktionspotential",
+          "wirkung": "Der schnelle Na⁺-Einstrom verstärkt die Depolarisation.",
+          "zellkontext": "Kardiale Purkinje-Faserzelle"
+        },
+        {
+          "von": "aktionspotential",
+          "nach": "GJA5",
+          "wirkung": "Die Spannungsdifferenz treibt Strom durch gekoppelte Zellkontakte.",
+          "zellkontext": "Kardiale Purkinje-Faserzelle"
+        },
+        {
+          "von": "GJA5",
+          "nach": "arbeitsmyokard",
+          "wirkung": "Gap Junctions ermöglichen die Weitergabe des depolarisierenden Stroms.",
+          "zellkontext": "Kardiale Purkinje-Faserzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Myocytus conducens ventricularis",
+    "herkunftsgewebe": "Erregungsleitendes Herzmuskelgewebe des Ventrikels. Menschliche Purkinje-Fasern verlaufen subendokardial und teils intramural.",
+    "stoffwechselwege": [
+      {
+        "name": "Glykogenspeicher",
+        "beschreibung": "PAS-Färbung zeigt in humanen Purkinje-Fasern Glykogen. Die Färbung gibt Auskunft über den Speicherbestand zum Fixierungszeitpunkt.",
+        "quelle": {
+          "werk": "MYL4 Identifies Intramural Anatomy of Purkinje Fibers in Human Hearts",
+          "fundstelle": "Humane Proben, Abb. 1–2: MYL4/GJA5, PAS und Vergleich mit Arbeitsmyokard",
+          "url": "https://doi.org/10.1016/j.jacep.2025.03.039"
+        }
+      },
+      {
+        "name": "ATP-Umsatz für Ionengradienten",
+        "beschreibung": "Die Na⁺/K⁺-ATPase nutzt ATP, um die Na⁺- und K⁺-Gradienten für wiederholte Erregung aufrechtzuerhalten.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P05023 · Function und Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P05023/entry"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Welcher histologische Marker hilft, Purkinje-Fasern im menschlichen Ventrikel zu lokalisieren?",
+        "antwort": "MYL4 unterstützt die Zuordnung gemeinsam mit Lage und Morphologie.",
+        "beleg": "https://doi.org/10.1016/j.jacep.2025.03.039"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welcher Ionenstrom treibt den schnellen Aufstrich in der Purkinje-Faserzelle?",
+        "antwort": "Der schnelle, einwärts gerichtete Na⁺-Strom durch Naᵥ1.5.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q14524/entry"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Wie gelangt der depolarisierende Strom zur nächsten Zelle?",
+        "antwort": "Connexine bilden Gap Junctions, die Ionen zwischen benachbarten Zellen passieren lassen.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P36382/entry"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wozu benötigt die Faserzelle eine Na⁺/K⁺-ATPase?",
+        "antwort": "Sie hält die Konzentrationsgradienten aufrecht. Diese Gradienten ermöglichen wiederholte Aktionspotenziale.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P05023/entry"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Bei intaktem Naᵥ1.5 sinkt die Leitfähigkeit der Gap Junctions. Was ändert sich an der Weiterleitung?",
+        "antwort": "Die einzelne Zelle kann weiter erregbar sein. Weniger depolarisierender Strom erreicht die Folgezelle, wodurch die Ausbreitung langsamer werden oder ausfallen kann.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P36382/entry"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Lässt eine starke PAS-Färbung auf die Leitungsgeschwindigkeit schließen?",
+        "antwort": "PAS zeigt im Schnitt einen Speicherbefund. Die Leitungsgeschwindigkeit erfordert eine elektrophysiologische Messung.",
+        "beleg": "https://doi.org/10.1016/j.jacep.2025.03.039"
+      }
+    ]
+  }
+}

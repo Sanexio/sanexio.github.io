@@ -1,0 +1,347 @@
+{
+  "organsysteme": [
+    "harn"
+  ],
+  "id": "glomerulaere-filtration",
+  "gewebe": "epithel",
+  "label": "Glomeruläre Filtration",
+  "form": "Kennlinie",
+  "beziehungsart": "Proportionalität",
+  "begruendung": "Bei festem Filtrationskoeffizienten steigt der Volumenstrom linear mit dem effektiven Filtrationsdruck.",
+  "formel": "ΔP = P(Kapillare) − P(Bowman) − π(Plasma) | GFR = Kf × ΔP",
+  "einordnung": "Modell für beide Nieren mit vernachlässigtem onkotischem Druck im Bowman-Raum. Kf ist aus dem Lehrbuch-Referenzpaar abgeleitet. Die Kennlinie zeigt die Filtration bei vorgegebenem glomerulärem Kapillardruck. Das tubuloglomeruläre Feedback ist als physiologischer Kontext beschrieben.",
+  "rueckwirkung": [
+    "− Steigt die NaCl-Anlieferung an der Macula densa, erhöht das tubuloglomeruläre Feedback den afferenten Widerstand und dämpft den Anstieg von Kapillardruck und Filtrationsrate."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Schnermann und Briggs (2008), Tubuloglomerular Feedback",
+    "fundstelle": "Einleitung, negativer Regelkreis der distalen NaCl-Anlieferung",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2562927/",
+    "abrufdatum": "2026-12-24"
+  },
+  "messwerte": [
+    {
+      "id": "capillary",
+      "label": "Hydrostatischer Kapillardruck",
+      "einheit": "mmHg",
+      "normalwert": 55,
+      "bereich": {
+        "min": 45,
+        "max": 55,
+        "bezug": "Berechnete Nullflussgrenze bis Lehrbuchbezug"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 25.5, Net Filtration Pressure und Regulation of GFR",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "bowman",
+      "label": "Hydrostatischer Druck im Bowman-Raum",
+      "einheit": "mmHg",
+      "normalwert": 15,
+      "bereich": {
+        "min": 15,
+        "max": 15,
+        "bezug": "Fixierter Modellbezug"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 25.5, Net Filtration Pressure und Regulation of GFR",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "oncotic",
+      "label": "Onkotischer Druck im Kapillarplasma",
+      "einheit": "mmHg",
+      "normalwert": 30,
+      "bereich": {
+        "min": 30,
+        "max": 30,
+        "bezug": "Fixierter Modellbezug"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 25.5, Net Filtration Pressure und Regulation of GFR",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "kf",
+      "label": "Filtrationskoeffizient beider Nieren",
+      "einheit": "mL/(min·mmHg)",
+      "normalwert": 12.5,
+      "bereich": {
+        "min": 12.5,
+        "max": 12.5,
+        "bezug": "Abgeleitet aus GFR und effektivem Filtrationsdruck"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 25.5, Net Filtration Pressure und Regulation of GFR",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "pressure",
+      "label": "Effektiver Filtrationsdruck",
+      "einheit": "mmHg",
+      "normalwert": 10,
+      "bereich": {
+        "min": 0,
+        "max": 10,
+        "bezug": "Bereich des Druckexperiments"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 25.5, Net Filtration Pressure und Regulation of GFR",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "flow",
+      "label": "Glomeruläre Filtrationsrate",
+      "einheit": "mL/min",
+      "normalwert": 125,
+      "bereich": {
+        "min": 0,
+        "max": 125,
+        "bezug": "Berechneter Modellbereich bis zum männlichen Lehrbuchmittel"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 25.5, Net Filtration Pressure und Regulation of GFR",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "strukturverweise": {
+    "Niere": [
+      "org1:organ:kidney-left",
+      "org1:organ:kidney-right"
+    ],
+    "Nierenarterien": [
+      "female:node:723",
+      "female:node:724"
+    ],
+    "Nierenrinde": [
+      "female:node:594",
+      "female:node:599"
+    ]
+  },
+  "katalogluecken": [
+    "Bowman-Kapsel",
+    "Glomerulus",
+    "Juxtaglomerulärer Apparat"
+  ],
+  "molekularkette": {
+    "regler": "capillary",
+    "label": "Glomeruläre Filtration aus effektiven Drücken",
+    "einordnung": "Die proteinrückhaltende Barriere mit Nephrin und Podocin ermöglicht den kolloidosmotischen Gegendruck. Der Koeffizient Kf bündelt hydraulische Leitfähigkeit und Filterfläche beider Nieren. Der hydrostatische Kapillardruck treibt die Filtration. Die Reglergrenzen sind aus der gemessenen Clearance bei festen Gegendrücken und festem Kf abgeleitet. Der Arbeitspunkt und die Gegendrücke stammen aus dem Lehrbuch. Kf ist am Lehrbuch-Ausgangswert kalibriert, daher ist die Übereinstimmung keine unabhängige Validierung. Die gemessene GFR hängt unter anderem von Alter und Körperoberfläche ab. OpenStax (§ 25.5, Net Filtration Pressure, Abb. 25.16) berechnet den effektiven Filtrationsdruck aus 55 − (15 + 30) = 10 mmHg. Für die Druckdifferenz nennt der Abschnitt weder ein Referenzintervall noch eine Streuung. Die Inulin-Clearance der gesunden Fleischgruppe stieg in der Studie von Damianaki et al. (2022) von 111,2 auf 149,8 mL/min (Mittelwerte vor beziehungsweise 120 Minuten nach Belastung). Mit konstantem Kf ergeben sich daraus äquivalente Modelldrücke. Die Studie hat den glomerulären Filtrationsdruck nicht direkt gemessen.\n\nIm Nierenkörperchen (FMA:15625) liegen die Schichten der glomerulären Kapillarwand (Kapillare FMA:274259) hintereinander. Das fenestrierte Endothel (FMA:323008) mit seiner Glykokalyx bildet die blutseitige Barriere. Singh et al. zeigten in einer humanen glomerulären Endothelzelllinie nach enzymatischem Abbau von Heparansulfat einen erhöhten Albumindurchtritt. Die glomeruläre Basalmembran (FMA:74274) ist die gemeinsame extrazelluläre Filterschicht von Endothel und Podozyten. Edwards et al. schätzten aus Ficoll-Messungen an isolierten Rattenglomeruli den Anteil der Basalmembran am Diffusionswiderstand auf 13–26 %, abhängig von der Molekülgröße. Der übrige Diffusionswiderstand entfiel im Versuch auf die Zellschichten zusammen. Auf der Harnseite überspannt das Schlitzdiaphragma die Spalten zwischen den Fußfortsätzen (FMA:0326900) der Podozyten im viszeralen Blatt der Bowman-Kapsel (FMA:74273). Die unmittelbar beteiligten Zelltypen sind glomeruläre Kapillarendothelzellen (CL:1001005, luminale Barriere) und Podozyten (CL:0000653, Schlitzdiaphragma). Durch alle Schichten fließt dasselbe Ultrafiltrat. Der Gesamt-Kf fasst ihre hydraulischen Widerstände und die Filterfläche zusammen. Eine quantitative Aufteilung des hydraulischen Widerstands oder des Albuminrückhalts auf die einzelnen Schichten ist für diesen menschlichen Arbeitspunkt unbelegt. Die Filterfläche liegt in den Glomeruli (FMA:15624) der Nierenrinde (TA2:3368). Die Bowman-Kapsel (FMA:15626) nimmt das Ultrafiltrat auf. Ihr gekapselter Harnraum liefert den hydrostatischen Gegendruck im Modell. Das Mesangium stützt das Kapillarknäuel und kann die verfügbare Filterfläche beeinflussen. Die Nierenarterie ist der Zufluss zum Filterbett. Der in der Endothelzelllinie beobachtete Anstieg der Albuminpassage zeigt die Barrierewirkung der Glykokalyx. Der Versuch liefert ebenso wie der Ficoll-Diffusionsversuch keine Teilströme der menschlichen GFR.",
+    "einordnung_quellen": [
+      {
+        "werk": "Foundational Model of Anatomy, EMBL-EBI OLS",
+        "fundstelle": "FMA:15625 Nierenkörperchen, FMA:274259 glomeruläre Kapillare, FMA:323008 Kapillarendothel, FMA:74274 Basalmembran, FMA:74273 viszerales Blatt und FMA:0326900 Podozytenfußfortsatz, FMA:15624 Glomerulus und FMA:15626 Bowman-Kapsel",
+        "url": "https://www.ebi.ac.uk/ols4/ontologies/fma",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "HuBMAP Human Reference Atlas, ASCT+B Kidney v1.9",
+        "fundstelle": "Zeilen Podocyte (CL:0000653) und Glomerular Capillary Endothelial Cell (CL:1001005)",
+        "url": "https://purl.humanatlas.io/asct-b/kidney/v1.9",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Singh et al. (2007), Glomerular endothelial glycocalyx constitutes a barrier to protein permeability",
+        "fundstelle": "Abstract, Albuminpermeabilität nach Heparansulfatabbau in konditional immortalisierten humanen glomerulären Endothelzellen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17942961/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Edwards et al. (1997), Hindered transport of macromolecules in isolated glomeruli. I. Diffusion across intact and cell-free capillaries",
+        "fundstelle": "Abstract, Ficoll-Diffusion in intakten und zellfreien isolierten Rattenglomeruli, geschätzter Anteil der Basalmembran am Diffusionswiderstand und Modell des Schlitzdiaphragmas",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8994605/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "FIPAT, Terminologia Anatomica, zweite Auflage, Teil 3",
+        "fundstelle": "Systema urinarium, TA2:3368 Cortex renis",
+        "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=22",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 25.5, Net Filtration Pressure und Regulation of GFR",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+        "abrufdatum": "2026-12-24"
+      },
+      {
+        "werk": "DBCLS, BodyParts3D 4.0, IS-A und PART-OF",
+        "fundstelle": "Vollständige FMA-zu-FJ-Tabellen isa_element_parts.txt und partof_element_parts.txt, Abgleich der Filterschichten (FMA:323008, FMA:74274, FMA:74273, FMA:0326900) sowie FMA:15625 und FMA:274259",
+        "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "ΔP = P(GC) − P(Bowman) − π(GC), bei vernachlässigtem π(Bowman)",
+        "quelle": {
+          "werk": "Damianaki et al. (2022), Contrast-Enhanced Ultrasound and Protein Shakes Are No Alternatives for Inulin Clearance and Meat to Assess Renal Functional Reserve in Humans",
+          "fundstelle": "Results, Tabelle 2 und Abb. 1, Inulin-Clearance vor und 120 Minuten nach Fleischmahlzeit. Umrechnung zu Kapillardruck mit dem OpenStax-Lehrbuchmodell (§ 25.5, Net Filtration Pressure).",
+          "url": "https://doi.org/10.1159/000527313",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "GFR = Kf × ΔP",
+        "quelle": {
+          "werk": "OpenStax, Anatomy and Physiology 2e",
+          "fundstelle": "§25.5 Physiology of Urine Formation, Filtrationsdrücke und GFR-Beispiel",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "capillary",
+        "label": "Glomerulärer Kapillardruck",
+        "einheit": "mmHg",
+        "beispiel": 55,
+        "bereich": {
+          "min": 53.896,
+          "max": 56.984,
+          "art": "abgeleitet",
+          "bezug": "Gesunde Erwachsene vor und 120 Minuten nach Fleischmahlzeit. Kapillardruck im Modell aus der Inulin-Clearance geteilt durch Kf plus den fixierten Gegendrücken. Die Grenzen entsprechen den Gruppenmitteln der Ruhe- und Belastungsmessung."
+        },
+        "quelle": {
+          "werk": "OpenStax, Anatomy and Physiology 2e",
+          "fundstelle": "§25.5 Physiology of Urine Formation, Filtrationsdrücke und GFR-Beispiel",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "bowman",
+        "label": "Hydrostatischer Druck der Bowman-Kapsel",
+        "einheit": "mmHg",
+        "beispiel": 15,
+        "bereich": {
+          "min": 15,
+          "max": 15,
+          "art": "modell",
+          "bezug": "Lehrbuchpunkt der Kapsel."
+        },
+        "quelle": {
+          "werk": "OpenStax, Anatomy and Physiology 2e",
+          "fundstelle": "§25.5 Physiology of Urine Formation, Filtrationsdrücke und GFR-Beispiel",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "oncotic",
+        "label": "Kolloidosmotischer Druck im Kapillarplasma",
+        "einheit": "mmHg",
+        "beispiel": 30,
+        "bereich": {
+          "min": 30,
+          "max": 30,
+          "art": "modell",
+          "bezug": "Lehrbuchpunkt für den Beitrag zurückgehaltener Plasmaproteine."
+        },
+        "quelle": {
+          "werk": "OpenStax, Anatomy and Physiology 2e",
+          "fundstelle": "§25.5 Physiology of Urine Formation, Filtrationsdrücke und GFR-Beispiel",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "kf",
+        "label": "Filtrationskoeffizient beider Nieren",
+        "einheit": "mL/(min·mmHg)",
+        "beispiel": 12.5,
+        "bereich": {
+          "min": 12.5,
+          "max": 12.5,
+          "art": "abgeleitet",
+          "bezug": "Kalibriert als 125 mL/min dividiert durch 10 mmHg."
+        },
+        "quelle": {
+          "werk": "OpenStax, Anatomy and Physiology 2e",
+          "fundstelle": "§25.5 Physiology of Urine Formation, Filtrationsdrücke und GFR-Beispiel",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "pressure",
+        "label": "Effektiver Filtrationsdruck",
+        "einheit": "mmHg",
+        "beispiel": 10,
+        "bereich": {
+          "min": 8.896,
+          "max": 11.984000000000002,
+          "art": "abgeleitet",
+          "bezug": "Äquivalenter Druck im Modell bei festem Kf, aus den GFR-Gruppenmitteln vor und nach Fleischbelastung durch Division durch Kf berechnet."
+        },
+        "quelle": {
+          "werk": "Damianaki et al. (2022), Contrast-Enhanced Ultrasound and Protein Shakes Are No Alternatives for Inulin Clearance and Meat to Assess Renal Functional Reserve in Humans",
+          "fundstelle": "Results, Tabelle 2 und Abb. 1, Inulin-Clearance vor und 120 Minuten nach Fleischmahlzeit",
+          "url": "https://doi.org/10.1159/000527313",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "flow",
+        "label": "Gesamt-GFR bei Referenzkörperoberfläche",
+        "einheit": "mL/min",
+        "beispiel": 125,
+        "bereich": {
+          "min": 111.2,
+          "max": 149.8,
+          "art": "studie",
+          "bezug": "Absolute Inulin-Clearance gesunder Erwachsener, Gruppenmittel vor und am gemessenen Maximum nach Fleischbelastung. Studienvergleich von Ruhe und Reiz."
+        },
+        "quelle": {
+          "werk": "Damianaki et al. (2022), Contrast-Enhanced Ultrasound and Protein Shakes Are No Alternatives for Inulin Clearance and Meat to Assess Renal Functional Reserve in Humans",
+          "fundstelle": "Results, Tabelle 2 und Abb. 1, Inulin-Clearance vor und 120 Minuten nach Fleischmahlzeit",
+          "url": "https://doi.org/10.1159/000527313",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "niere",
+        "zelltyp": "podozyt",
+        "label": "Podozyt",
+        "molekuele": [
+          "NPHS1",
+          "NPHS2"
+        ],
+        "rolle": "Nephrin und Podocin bilden Bestandteile des Schlitzdiaphragmas. Albuminrückhalt trägt zum kolloidosmotischen Gradienten bei."
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Nierenarterie",
+        "ta2": "TA2:4269",
+        "ziel": "female:node:723"
+      }
+    ]
+  }
+}

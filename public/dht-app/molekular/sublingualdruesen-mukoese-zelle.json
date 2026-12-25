@@ -1,0 +1,303 @@
+{
+  "id": "sublingualdruesen-mukoese-zelle",
+  "titel": "Unterzungenspeicheldrüse · Muköse Endstückzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "sublingualdruesen-mukoese-zelle",
+      "name": "Muköse Endstückzelle",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "MUC5B"
+      ],
+      "funktion": "Gibt gelbildendes MUC5B ins Lumen ab und trägt zur Schmierung der Mundschleimhaut bei.",
+      "molekuel_ids": [
+        "CHRM3",
+        "ITPR3",
+        "MUC5B",
+        "aqp5",
+        "aqp3"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "golgi",
+      "typ": "Golgi-Apparat",
+      "funktion": "Modifiziert Mucin durch umfangreiche O-Glykosylierung.",
+      "zelltyp_ids": [
+        "sublingualdruesen-mukoese-zelle"
+      ],
+      "molekuel_ids": [
+        "MUC5B"
+      ]
+    },
+    {
+      "id": "granula",
+      "typ": "Muköse Sekretgranula",
+      "funktion": "Lagern Mucin kompakt bis zur apikalen Ausschüttung.",
+      "zelltyp_ids": [
+        "sublingualdruesen-mukoese-zelle"
+      ],
+      "molekuel_ids": [
+        "MUC5B"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "CHRM3",
+      "name": "Muskarinischer Acetylcholinrezeptor M3",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Initiiert ein Gq-abhängiges Sekretionssignal.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "CHRM3",
+      "hgnc_id": "HGNC:1952",
+      "uniprot_id": "P20309",
+      "quellen": [
+        {
+          "werk": "Cl-/HCO3- exchange is acetazolamide sensitive and activated by a muscarinic receptor-induced [Ca2+]i increase in salivary acinar cells",
+          "fundstelle": "Carbachol-induzierte Calciumabhängigkeit des Sekretionssignals in isolierten murinen Sublingualazini und Einordnung des M₃-Rezeptors",
+          "url": "https://doi.org/10.1152/ajpgi.00158.2003"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P20309 · Muscarinic acetylcholine receptor M3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P20309.json"
+        }
+      ]
+    },
+    {
+      "id": "ITPR3",
+      "name": "IP₃-Rezeptor 3",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Gibt nach IP₃-Bindung Ca²⁺ aus dem endoplasmatischen Retikulum frei.",
+      "lokalisation": "ER-Membran",
+      "hgnc_symbol": "ITPR3",
+      "hgnc_id": "HGNC:6182",
+      "uniprot_id": "Q14573",
+      "quellen": [
+        {
+          "werk": "IP3 receptor types 2 and 3 mediate exocrine secretion underlying energy metabolism",
+          "fundstelle": "Calciummessungen in Speicheldrüsenazini aus Mäusen mit Verlust der IP₃-Rezeptoren Typ 2 und 3",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16195467/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q14573 · Inositol 1,4,5-trisphosphate-gated calcium channel ITPR3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q14573.json"
+        }
+      ]
+    },
+    {
+      "id": "MUC5B",
+      "name": "Mucin-5B",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Bildet polymere Netzwerke im hydratisierten Speichelschleim.",
+      "lokalisation": "Sekretgranula und Lumen",
+      "hgnc_symbol": "MUC5B",
+      "hgnc_id": "HGNC:7516",
+      "uniprot_id": "Q9HC84",
+      "quellen": [
+        {
+          "werk": "Saitou et al. (2020)",
+          "fundstelle": "Abb. 3, MUC5B-Nachweis in mukösen Azini menschlicher Sublingualdrüsen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703872/"
+        },
+        {
+          "werk": "Secondary Structure and Glycosylation of Mucus Glycoproteins by Raman Spectroscopies",
+          "fundstelle": "Ergebnisse zur Struktur des polymeren MUC5B aus humanem Speichel",
+          "url": "https://pubs.acs.org/ancham/article/88/23/11609/816590/Secondary-Structure-and-Glycosylation-of-Mucus"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9HC84 · Mucin-5B · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HC84.json"
+        }
+      ]
+    },
+    {
+      "id": "aqp5",
+      "name": "Aquaporin-5",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "AQP5 erleichtert in mukösen Sublingualazini den Wasserübertritt über die apikale Seite in das sich bildende Speichelsekret. [Identification and localization of aquaporin water channels in human salivary glands · humane Sublingualdrüse. UniProtKB P55064, Function.]",
+      "hgnc_symbol": "AQP5",
+      "hgnc_id": "HGNC:638",
+      "uniprot_id": "P55064",
+      "id_hinweis": "AlphaFold DB: AF-P55064-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Identification and localization of aquaporin water channels in human salivary glands",
+          "fundstelle": "Apikaler AQP5-Nachweis in mukösen Azinuszellen der humanen Sublingualdrüse und Modell des transzellulären Wassertransports",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11408278/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P55064 · Aquaporin-5 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P55064.json"
+        }
+      ]
+    },
+    {
+      "id": "aqp3",
+      "name": "Aquaporin-3",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "AQP3 stellt an der basolateralen Membran der mukösen Sublingualazinuszelle einen passiven Weg für Wasser und Glycerol bereit. [Identification and localization of aquaporin water channels in human salivary glands · humane Sublingualdrüse. UniProtKB Q92482, Function.]",
+      "hgnc_symbol": "AQP3",
+      "hgnc_id": "HGNC:636",
+      "uniprot_id": "Q92482",
+      "id_hinweis": "AlphaFold DB: AF-Q92482-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Identification and localization of aquaporin water channels in human salivary glands",
+          "fundstelle": "Basolateraler AQP3-Nachweis in mukösen Azinuszellen der humanen Sublingualdrüse, Diskussion zu Wasserweg und Glycerolpermeabilität",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11408278/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q92482 · Aquaporin-3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92482.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "acetylcholin",
+      "name": "Acetylcholin",
+      "rolle": "Cholinerger Transmitter."
+    },
+    {
+      "id": "calcium",
+      "name": "Zytosolisches Ca²⁺",
+      "rolle": "Sekretionssignal."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Cholinerges Sekretionssignal im Speichelendstück",
+      "quellen": [
+        {
+          "werk": "Saitou et al. · Functional Specialization of Human Salivary Glands",
+          "fundstelle": "Abb. 3 und Lokalisation von MUC5B in mukösen Azini",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703872/"
+        },
+        {
+          "werk": "Lee et al. · Molecular mechanism of pancreatic and salivary gland fluid and HCO₃⁻ secretion",
+          "fundstelle": "Regulation sekretorischer Speicheldrüsenzellen",
+          "url": "https://doi.org/10.1152/physrev.00011.2011"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CHRM3 (P20309) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P20309/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ITPR3 (Q14573) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q14573/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MUC5B (Q9HC84) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q9HC84/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "acetylcholin",
+          "nach": "CHRM3",
+          "wirkung": "Aktiviert den Gq-gekoppelten Rezeptor.",
+          "zellkontext": "Muköse Endstückzelle"
+        },
+        {
+          "von": "CHRM3",
+          "nach": "ITPR3",
+          "wirkung": "Fördert über Phospholipase C die Bildung des Kanal-Liganden IP₃.",
+          "zellkontext": "Muköse Endstückzelle"
+        },
+        {
+          "von": "ITPR3",
+          "nach": "calcium",
+          "wirkung": "Setzt Ca²⁺ aus dem ER frei.",
+          "zellkontext": "Muköse Endstückzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Cellula secretoria mucosa glandulae sublingualis",
+    "herkunftsgewebe": "Muköse Endstücke der Glandula sublingualis, einer überwiegend mukösen großen Speicheldrüse.",
+    "stoffwechselwege": [
+      {
+        "name": "Mucinbiosynthese",
+        "beschreibung": "Das MUC5B-Protein wird im ER synthetisiert und assembliert. Der Golgi-Apparat ergänzt O-verknüpfte Zuckerketten, bevor das Mucin in Sekretgranula gelangt.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MUC5B (Q9HC84) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q9HC84/entry"
+        }
+      },
+      {
+        "name": "Hydratation des Sekrets",
+        "beschreibung": "Das freigesetzte polymerisierte Mucin bindet Wasser. Seine gelbildenden Eigenschaften tragen zur Gleitfähigkeit des Schleimfilms bei.",
+        "quelle": {
+          "werk": "Saitou et al. · Functional Specialization of Human Salivary Glands",
+          "fundstelle": "Abb. 3 und Lokalisation von MUC5B in mukösen Azini",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703872/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "In welchem Drüsenabschnitt liegt die Zelle?",
+        "antwort": "Im mukösen sekretorischen Endstück der Unterzungenspeicheldrüse.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703872/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches gelbildende Mucin kennzeichnet die Zelle?",
+        "antwort": "Mucin-5B, das Proteinprodukt von MUC5B.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703872/"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Welche Rolle hat der Golgi-Apparat für MUC5B?",
+        "antwort": "Er versieht die Mucin-Kette mit zahlreichen O-verknüpften Zuckerketten.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q9HC84/entry"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wie übermittelt der IP₃-Rezeptor ein Signal an das Zytosol?",
+        "antwort": "Er öffnet sich nach IP₃-Bindung und lässt Ca²⁺ aus dem ER ins Zytosol strömen.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q14573/entry"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Was passiert mit kompaktem Mucin nach Sekretion in ein wässriges Lumen?",
+        "antwort": "Es hydratisiert und expandiert zu einem gelartigen Schleimnetz.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q9HC84/entry"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Warum kann dieses Sekret das Gleiten des Nahrungsbolus fördern?",
+        "antwort": "Hydratisiertes Mucin bildet einen Gleitfilm auf der Mundschleimhaut.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703872/"
+      }
+    ]
+  }
+}

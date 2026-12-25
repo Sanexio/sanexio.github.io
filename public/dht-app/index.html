@@ -9,7 +9,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./avatar-editor.css">
+<link rel="stylesheet" href="./appearance/avatar-morph.css">
 <script type="importmap">{"imports":{"three":"../dht-test/avatar/vendor/three.module.js"}}</script>
+<link rel="stylesheet" href="./physiology-lab.css">
 </head>
 <body>
 <main class="app">
@@ -22,20 +25,39 @@
       <p id="befunde-kurzstatus"></p>
     </div>
   </header>
-  <section class="buehne">
-    <div id="view" tabindex="-1" aria-label="3D-Figur; ziehen zum Drehen, Rad oder zwei Finger zum Zoomen"></div>
-    <label class="tiefenleiste">
-      <span class="nur-leser">Anatomische Ebene</span>
-      <input id="tiefenstufe" type="range" min="0" max="6" step="1" value="0" aria-valuetext="Körper">
-    </label>
-    <p id="status" role="status">Figur wird geladen …</p>
-    <p id="name" aria-live="polite" hidden></p>
-  </section>
+  <div class="physio-stage">
+    <section class="buehne">
+      <div id="view" tabindex="0" role="region" aria-label="3D-Figur" aria-describedby="figurenbedienung"><div id="physio-lab-badge" aria-live="polite" hidden></div></div>
+      <p id="figurenbedienung" hidden>Mit den Pfeiltasten drehen. Mit Plus und Minus zoomen. Mit Zeiger ziehen und mit Mausrad oder zwei Fingern zoomen.</p>
+      <label class="tiefenleiste">
+        <span class="nur-leser">Schnellwahl für sieben anatomische Ebenen</span>
+        <input id="tiefenstufe" type="range" min="0" max="6" step="1" value="0" aria-valuetext="Körper">
+      </label>
+      <p id="status" role="status">Figur wird geladen …</p>
+      <p id="name" aria-live="polite" hidden></p>
+      <select id="organ-lab" aria-label="Lehrversuch zum Organ" hidden></select>
+    </section>
+    <section id="physio-card-pulswelle" class="physio-card" aria-label="Pulswelle" hidden></section>
+  </div>
   <nav class="bedienung">
     <div class="gruppe" role="group" aria-label="Figur">
       <button type="button" data-figur="m" aria-pressed="true">Männlich</button>
       <button type="button" data-figur="w" aria-pressed="false">Weiblich</button>
+      <button type="button" id="open-avatar-editor" aria-haspopup="dialog">Avatar bearbeiten</button>
+      <button type="button" id="atlas-details-fehlen" aria-haspopup="dialog" hidden>Atlasdetails nicht verfügbar</button>
+      <label id="aussehen-wahl" hidden>Gesicht und Frisur <select id="maennliches-aussehen"></select></label>
     </div>
+    <div class="gruppe" role="group" aria-label="BodyParts3D">
+      <button type="button" data-ebene="bodyparts3d-urinary" aria-pressed="false">BodyParts3D · Harnsystem</button>
+      <button type="button" data-ebene="bodyparts3d-digestive" aria-pressed="false">BodyParts3D · Verdauung</button>
+      <button type="button" data-ebene="bodyparts3d-larynx" aria-pressed="false">BodyParts3D · Kehlkopf</button>
+      <button type="button" data-ebene="bodyparts3d-heart" aria-pressed="false">BodyParts3D · Herz</button>
+    </div>
+    <div id="bodyparts3d-controls" hidden>
+      <label>Struktur <select id="bodyparts3d-structures" aria-controls="view"></select></label>
+      <a href="./lizenzen/bodyparts3d.html">Lizenz und Namensnennung</a>
+    </div>
+    <p id="bodyparts3d-note" hidden>Diese BodyParts3D-Präparate zeigen Strukturen der männlichen Referenzfigur.</p>
     <div class="gruppe" id="ebenen" role="group" aria-label="Ebene">
       <button type="button" data-ebene="haut" aria-pressed="true">Körper</button>
       <button type="button" data-ebene="muskel" aria-pressed="false">Muskeln</button>
@@ -44,6 +66,21 @@
       <button type="button" data-ebene="binde" aria-pressed="false">Bänder &amp; Sehnen</button>
       <button type="button" data-ebene="nerven" aria-pressed="false">Nerven</button>
       <button type="button" data-ebene="gefaesse" aria-pressed="false">Gefäße</button>
+      <button type="button" data-ebene="urinary" aria-pressed="false">Harnsystem</button>
+      <button type="button" data-ebene="reproductive" aria-pressed="false">Fortpflanzungsorgane</button>
+      <button type="button" data-ebene="lymph" aria-pressed="false">Lymphsystem</button>
+      <button type="button" data-ebene="faszien" aria-pressed="false">Faszien<span class="ebenengrund" hidden></span></button>
+      <button type="button" data-ebene="haare" aria-pressed="false">Haare<span class="ebenengrund" hidden></span></button>
+    </div>
+    <div id="organsysteme" hidden>
+      <label>Organsystem
+        <select id="organsystem" aria-controls="view"></select>
+      </label>
+      <details>
+        <summary>Organsysteme kombinieren</summary>
+        <button type="button" id="organsysteme-alle" aria-controls="view">Alle einblenden</button>
+        <div class="gruppe" id="organsysteme-auswahl" role="group" aria-label="Sichtbare Organsysteme"></div>
+      </details>
     </div>
     <label class="regler">Hülle über der Ebene <input id="huelle" type="range" min="0" max="100" value="0" disabled></label>
     <div class="gruppe">
@@ -51,30 +88,100 @@
       <button type="button" data-dreh="1">Drehen ↷</button>
       <button type="button" id="ganz">Ganze Figur</button>
       <button type="button" id="linkshaender" aria-pressed="false">Linkshänder-Modus</button>
+      <button type="button" id="lymph-node-open" aria-haspopup="dialog">Lymphknoten: 3D-Präparat</button>
+      <button type="button" id="mittelohr-open" aria-haspopup="dialog" hidden>Mittelohr-Mikro-CT</button>
       <button type="button" id="ellenbogen-oeffnen" aria-haspopup="dialog">Ellenbogen: 3D-Modell</button>
       <button type="button" id="beschwerde-modus" aria-pressed="false" aria-controls="beschwerde-punkte">Beschwerdeort markieren</button>
     </div>
     <p id="beschwerde-status" role="status"></p>
+    <section id="anatomie-lerninhalt" aria-label="Anatomischer Lernbereich" hidden></section>
+    <details id="histologie">
+      <summary>Histologie · Gewebe</summary>
+      <div class="gruppe" role="group" aria-label="Gewebearten"></div>
+    </details>
     <details id="physiologie">
       <summary>Physiologische Abläufe</summary>
+      <button type="button" id="sinusknoten-molekular" aria-haspopup="dialog">Herz · Sinusknoten</button>
+      <div class="gruppe" role="group" aria-label="Physiologische Lehransichten">
+        <button type="button" id="physio-pulswelle-open" aria-controls="physio-card-pulswelle">Pulswelle</button>
+        <button type="button" id="physio-gefaessfluss-open" aria-controls="physio-card-gefaessfluss">Gefäßfluss</button>
+        <button type="button" id="physio-zyklus-open" aria-controls="physio-card-zyklus">Ovarialzyklus</button>
+        <button type="button" id="physio-herzzeitvolumen-open" aria-controls="physio-card-herzzeitvolumen">Herzzeitvolumen</button>
+        <button type="button" id="physio-blutzuckerregelung-open" aria-controls="physio-card-blutzuckerregelung">Blutzuckerregelung</button>
+        <button type="button" id="physio-atemmechanik-open" aria-controls="physio-card-atemmechanik">Atemmechanik</button>
+        <button type="button" id="physio-wasserhaushalt-open" aria-controls="physio-card-wasserhaushalt">Wasserhaushalt</button>
+        <button type="button" id="physio-temperaturregelung-open" aria-controls="physio-card-temperaturregelung">Temperaturregelung</button>
+        <button type="button" id="physio-kalzium-phosphat-open" aria-controls="physio-card-kalzium-phosphat">Kalzium-Phosphat-Haushalt</button>
+        <button type="button" id="physio-sauerstoffbindung-open" aria-controls="physio-card-sauerstoffbindung">Sauerstoffbindung und Bohr-Effekt</button>
+        <button type="button" id="physio-glomerulaere-filtration-open" aria-controls="physio-card-glomerulaere-filtration">Glomeruläre Filtration</button>
+        <button type="button" id="physio-saeure-basen-open" aria-controls="physio-card-saeure-basen">Säure-Basen-Haushalt</button>
+      </div>
       <label>Ablauf
         <select id="physio-ablauf">
           <option value="">Anatomie</option>
           <option value="heart">Herzschlag</option>
           <option value="heart-detail">Herzinnenraum und Klappen</option>
           <option value="nerve">Nervenimpuls · männliche Referenz</option>
-          <option value="reflex">Patellarsehnenreflex · männliche Referenz</option>
+          <option value="nerve-examples">Nervenbeispiele zu Hand und Fuß</option>
+          <option value="reflex">Patellarsehnenreflex</option>
           <option value="hormone">Hormontransport · weibliche Referenz</option>
           <option value="hormone-examples">Hormonbeispiele</option>
           <option value="circulation">Körperkreislauf</option>
           <option value="pulmonary">Lungenkreislauf</option>
+          <option value="pulswelle">Pulswelle</option>
+          <option value="gefaessfluss">Gefäßfluss</option>
+          <option value="zyklus">Ovarialzyklus</option>
+          <option value="herzzeitvolumen">Herzzeitvolumen</option>
+          <option value="blutzuckerregelung">Blutzuckerregelung</option>
+          <option value="atemmechanik">Atemmechanik</option>
+          <option value="wasserhaushalt">Wasserhaushalt</option>
+          <option value="temperaturregelung">Temperaturregelung</option>
+          <option value="kalzium-phosphat">Kalzium-Phosphat-Haushalt</option>
+          <option value="darmmikrobiom-fettsaeuren">Darmmikrobiom und kurzkettige Fettsäuren</option>
+          <option value="blutgerinnung-fibrinolyse">Blutgerinnung und Fibrinolyse</option>
+          <option value="erythropoese">Erythropoese und Erythrozytenumsatz</option>
+          <option value="haut-uv-vitamin-d">UV-Schutz der Haut und Vitamin-D-Synthese</option>
+          <option value="immunantwort">Immunantwort</option>
+          <option value="gallensekretion">Gallensekretion und enterohepatischer Kreislauf</option>
+          <option value="sauerstoffbindung">Sauerstoffbindung und Bohr-Effekt</option>
+          <option value="glomerulaere-filtration">Glomeruläre Filtration</option>
+          <option value="saeure-basen">Säure-Basen-Haushalt</option>
+          <option value="proximaler-glukosetransport">SGLT2-Sättigung im proximalen Tubulus</option>
+          <option value="renale-glukosebilanz">Transportmaximum und Glukosurie</option>
+          <option value="sammelrohr-vasopressin">V₂-Rezeptor und Wasserrückgewinnung</option>
+          <option value="ventrikulaere-erregung">Erregungsablauf und Repolarisation der Herzkammer</option>
+          <option value="ventrikulaerer-kalziumtransport">Kalziumfreisetzung und Rückführung im Ventrikel</option>
           <option value="breathing">Atmung</option>
           <option value="kidney">Niere und Harnfluss</option>
           <option value="digestion">Verdauung</option>
-          <option value="lymph">Lymphknoten</option>
+          <option value="liver">Leber &amp; Galle</option>
+          <option value="lymph">Lymphfunktion</option>
           <option value="combined">Gekoppelte Organe</option>
         </select>
       </label>
+      <label>Molekulare Zellwahl
+        <select id="molecular-cell-choice">
+          <option value="">Zelle auswählen</option>
+        </select>
+      </label>
+      <button id="molecular-cell-open" type="button" aria-haspopup="dialog" disabled>Zelle öffnen</button>
+      <details id="molecular-function-atlas">
+        <summary>Molekularer Funktionsatlas</summary>
+      </details>
+      <div id="lab-directory">
+        <label>Versuch, Organ oder Thema <input type="search" autocomplete="off" aria-controls="physio-lab-search-results"></label>
+        <label data-lab-level-filter>Schwierigkeit im Lernpfad
+          <select aria-controls="physio-lab-paths">
+            <option value="">Alle Lernpfade</option>
+            <option value="Grundlagen">Grundlagen</option>
+            <option value="Anwendung">Anwendung</option>
+            <option value="Vertiefung">Vertiefung</option>
+          </select>
+        </label>
+        <div id="physio-lab-paths" data-lab-paths role="group" aria-label="Lernpfade"></div>
+        <p data-lab-search-status role="status" aria-atomic="true"></p>
+        <div id="physio-lab-search-results" data-lab-results role="group" aria-label="Lehrversuche zur Suche" hidden></div>
+      </div>
       <label id="physio-puls" hidden>Puls
         <input id="puls" type="range" min="30" max="220" step="1" value="60">
         <output for="puls"></output>
@@ -86,6 +193,38 @@
       <div class="gruppe">
         <button type="button" id="physio-pause" hidden>Pausieren</button>
         <button type="button" id="physio-bissen" hidden>Schlucken</button>
+      </div>
+      <section id="physio-card-gefaessfluss" class="physio-card" aria-label="Gefäßfluss" hidden></section>
+      <section id="physio-card-zyklus" class="physio-card" aria-label="Ovarialzyklus" hidden></section>
+      <section id="physio-card-herzzeitvolumen" class="physio-card" aria-label="Herzzeitvolumen" hidden></section>
+      <section id="physio-card-blutzuckerregelung" class="physio-card" aria-label="Blutzuckerregelung" hidden></section>
+      <section id="physio-card-atemmechanik" class="physio-card" aria-label="Atemmechanik" hidden></section>
+      <section id="physio-card-wasserhaushalt" class="physio-card" aria-label="Wasserhaushalt" hidden></section>
+      <section id="physio-card-temperaturregelung" class="physio-card" aria-label="Temperaturregelung" hidden></section>
+      <section id="physio-card-kalzium-phosphat" class="physio-card" aria-label="Kalzium-Phosphat-Haushalt" hidden></section>
+      <section id="physio-card-darmmikrobiom-fettsaeuren" class="physio-card" aria-label="Darmmikrobiom und kurzkettige Fettsäuren" hidden></section>
+      <section id="physio-card-blutgerinnung-fibrinolyse" class="physio-card" aria-label="Blutgerinnung und Fibrinolyse" hidden></section>
+      <section id="physio-card-erythropoese" class="physio-card" aria-label="Erythropoese und Erythrozytenumsatz" hidden></section>
+      <section id="physio-card-haut-uv-vitamin-d" class="physio-card" aria-label="UV-Schutz der Haut und Vitamin-D-Synthese" hidden></section>
+      <section id="physio-card-immunantwort" class="physio-card" aria-label="Immunantwort" hidden></section>
+      <section id="physio-card-gallensekretion" class="physio-card" aria-label="Gallensekretion und enterohepatischer Kreislauf" hidden></section>
+      <section id="physio-card-sauerstoffbindung" class="physio-card" aria-label="Sauerstoffbindung und Bohr-Effekt" hidden></section>
+      <section id="physio-card-glomerulaere-filtration" class="physio-card" aria-label="Glomeruläre Filtration" hidden></section>
+      <section id="physio-card-saeure-basen" class="physio-card" aria-label="Säure-Basen-Haushalt" hidden></section>
+      <section id="physio-card-proximaler-glukosetransport" class="physio-card" aria-label="SGLT2-Sättigung im proximalen Tubulus" hidden></section>
+      <section id="physio-card-renale-glukosebilanz" class="physio-card" aria-label="Transportmaximum und Glukosurie" hidden></section>
+      <section id="physio-card-sammelrohr-vasopressin" class="physio-card" aria-label="V₂-Rezeptor und Wasserrückgewinnung" hidden></section>
+      <section id="physio-card-ventrikulaere-erregung" class="physio-card" aria-label="Erregungsablauf und Repolarisation der Herzkammer" hidden></section>
+      <section id="physio-card-ventrikulaerer-kalziumtransport" class="physio-card" aria-label="Kalziumfreisetzung und Rückführung im Ventrikel" hidden></section>
+      <section id="physio-fachmodell" class="physio-card" aria-label="Physiologisches Fachmodell" hidden></section>
+      <div id="leber-bedienung" hidden>
+        <button type="button" id="leber-mahlzeit">Mahlzeit</button>
+        <label>Gallenblase · schematische Füllung (%)
+          <progress id="leber-fuellung" value="0" max="1"></progress>
+        </label>
+      </div>
+      <div id="lymph-bedienung" hidden>
+        <label><input id="lymph-muskelpumpe" type="checkbox"> Muskelpumpe</label>
       </div>
       <div id="harn-bedienung" hidden>
         <label>Schematische Harnproduktion
@@ -117,16 +256,49 @@
       </div>
       <p id="physio-status" role="status"></p>
       <p id="physio-phase"></p>
+      <section id="physio-lab-panel" aria-label="Physiologie im Detail" hidden></section>
+      <section id="reflex-schema" aria-label="Patellarsehnenreflex · schematisch" hidden>
+        <progress aria-label="Reflexphase" value="1" max="6"></progress>
+        <p data-reflex-phase aria-live="polite"></p>
+        <p>Kniescheibensehne → N. femoralis → Rückenmark (L2–L4) → N. femoralis → M. quadriceps femoris</p>
+        <div class="gruppe">
+          <button type="button" data-reflex-back>Zurück</button>
+          <button type="button" data-reflex-next>Weiter</button>
+          <button type="button" data-reflex-close>Schließen</button>
+        </div>
+      </section>
+      <section id="nerven-beispiele" aria-label="Schematische Nervenbeispiele" hidden>
+        <div class="gruppe" role="group" aria-label="Nervenbeispiel">
+          <button type="button" data-nerven-beispiel="hand" aria-pressed="false">Hand bewegen</button>
+          <button type="button" data-nerven-beispiel="foot" aria-pressed="false">Berührung am Fuß</button>
+          <button type="button" data-nerven-beispiel="rest" aria-pressed="true">Ruhezustand</button>
+        </div>
+        <p data-nerven-weg></p>
+        <canvas width="640" height="144" role="img" hidden></canvas>
+        <progress aria-label="Zurückgelegter Signalweg" hidden></progress>
+        <p><output></output></p>
+      </section>
       <section id="hormon-beispiele" aria-label="Schematische Hormonbeispiele" hidden>
         <label>Hormon
           <select><option value="adrenalin">Adrenalin</option><option value="insulin">Insulin</option><option value="adh">ADH</option></select>
         </label>
         <div class="gruppe"><button type="button">Beispiel starten</button><button type="button" data-zurueck>Ausgangswerte</button></div>
+        <label class="hormon-herz"><input type="checkbox" data-hormon-herz checked> Herzschlag für den Hormontransport</label>
         <p data-hormonweg></p>
         <p><output></output></p>
+        <div id="reproduktive-hormone">
+          <button type="button" aria-controls="reproduktive-hormonregler" aria-expanded="false"></button>
+          <div id="reproduktive-hormonregler" hidden>
+            <label><span data-hormone-regler></span> <input type="range"></label>
+            <p data-hormone-phase aria-live="polite"></p>
+            <div data-hormone-signale></div>
+            <p>Relative Modellwerte · keine Laborwerte</p>
+            <p><a data-hormone-quelle target="_blank" rel="noopener"></a></p>
+          </div>
+        </div>
       </section>
       <section id="herz-lehrmodell" aria-label="Schematischer Herzzyklus" hidden>
-        <p>EKG (schematisch)</p>
+        <p>EKG (schematisch) · relative Amplitude über einen Herzzyklus</p>
         <svg viewBox="0 0 310 32" aria-hidden="true">
           <polyline id="herz-ekg-kurve" fill="none" stroke="#13746c" stroke-width="1.5"/>
           <line id="herz-ekg-phase" x1="0" x2="0" y1="0" y2="32" stroke="currentColor"/>
@@ -297,29 +469,92 @@
         <tbody id="stoff-versuch-werte"></tbody>
       </table>
     </details>
-    <p><a href="/dht-abnahme-3/viewer/">Anatomische Vertiefung</a> · <a href="/dht-test/voll/">Synthetische Modellansicht</a> · <a href="/dht-abnahme-3/viewer/voll/health-graph.html">Gesundheitsgraph</a></p>
   </section>
   <details>
     <summary>Darstellung und Abdeckung</summary>
-    <p>Figuren, Unterwäsche und anatomische Ebenen stammen aus denselben Netzdateien wie der aktuelle Stand der Apple-App. Im Browser ist die Auflösung teils geringer. Die Physiologie folgt synthetischen Darstellungszyklen. Beide Referenzfiguren verwenden ihre eigenen Gefäßnetze. Pulswellen werden abschnittsweise dargestellt.</p>
-    <p>Die weibliche Lymphansicht zeigt Milz und Thymus. Für durchgängige weibliche Lymphbahnen fehlt ein belegtes Netz.</p>
+    <p>Die Figuren, Unterwäsche und anatomischen Ebenen verwenden die mit dieser Browserfassung ausgelieferten 3D-Netze. Die Physiologie folgt synthetischen Darstellungszyklen. Beide Referenzfiguren verwenden ihre eigenen Gefäßnetze. Für die weibliche Referenz sind arterielle Abschnitte mit Streckenkoordinaten hinterlegt.</p>
+    <p>Harnsystem und Fortpflanzungsorgane sind bei beiden Referenzfiguren als Teilansichten verfügbar. Faszien und Haare sind als eigene Ebenen für die männliche Referenzfigur verfügbar.</p>
+    <p>In den ursprünglichen männlichen Referenzebenen fehlen Ileum, Blinddarm, Rektum und Analkanal. Bei der weiblichen Referenz fehlen Harnröhre, äußere Genitalien und das 3D-Netz des Herzinnenraums. Teile der weiblichen Harnblase, das Rektum und die Vagina sind vorhanden.</p>
+    <p>Die männlichen BodyParts3D-Quellenansichten ergänzen Nieren, Harnblase und Harnröhre sowie Ileum, Appendix, Ileozäkalübergang und Rektum. Der Kehlkopf ist als Gruppe seiner Teilstrukturen verfügbar. Für das Caecum (Blinddarm), die abgegrenzte Nierenrinde und den Analkanal gibt es keine eigenen Netze.</p>
 
   </details>
   <details>
     <summary>Quellen und Lizenzen</summary>
-    <p>Atlas und weibliches Register: CC BY 4.0 – Kristen Browne, Heidi Schlehlein, HuBMAP, Courtesy of the U.S. National Library of Medicine. Anatomische Netze und Namenszuordnungen: Z-Anatomy, CC BY-SA 4.0; BodyParts3D, CC BY-SA 2.1 Japan. Weibliche Hülle: MakeHuman, CC0. Darstellung: three.js (MIT).</p>
-    <p>Vollständige Angaben:
+    <p>Atlas und weibliches Register: CC BY 4.0 – Kristen Browne, Heidi Schlehlein, HuBMAP, Courtesy of the U.S. National Library of Medicine. Anatomische Netze und Namenszuordnungen: Z-Anatomy, CC BY-SA 4.0; BodyParts3D, CC BY 4.0. Weibliche Hülle: MakeHuman, CC0. Darstellung: three.js (MIT).</p>
+    <p lang="en">BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.</p>
+    <p>Verfügbare Nachweise
+      <a href="./lizenzen/bodyparts3d.html">BodyParts3D-Präparate (CC BY 4.0)</a> ·
       <a href="./lizenzen/atlas-attribution.txt">Atlas-Nachweise</a> ·
       <a href="./lizenzen/atlas-lizenzen.txt">Atlas-Lizenzen</a> ·
       <a href="./lizenzen/z-anatomy-license.txt">Z-Anatomy</a> ·
+      <a href="./lizenzen/faszien-und-galea.txt">Faszien und Galea</a> ·
       <a href="./lizenzen/unterhose-herkunft.txt">Bekleidung männlich</a> ·
-      <a href="./lizenzen/weibliche-gefaessauszuege.txt">Weibliche Gefäße, Lymphorgane und Leberpfortader</a> ·
+      <a href="./lizenzen/weibliche-gefaessauszuege.txt">Weibliche Gefäß-, Lymph- und Hormonnetze</a> ·
+      <a href="./lizenzen/hra-weibliche-netze.txt">Weibliche Atlasnetze dieser Fassung</a> ·
       <a href="./lizenzen/weiblich-attribution.txt">Weiblich: Nachweise</a> ·
       <a href="./lizenzen/weiblich-lizenzen.txt">Weiblich: Lizenzen</a> ·
       <a href="./lizenzen/weibliche-oberflaeche-quellen.txt">Weibliche Oberfläche</a>    </p>
   </details>
 </main>
+<dialog id="detail-nicht-verfuegbar" aria-labelledby="detail-nicht-verfuegbar-text">
+  <p id="detail-nicht-verfuegbar-text">Dieser Detailbereich ist in dieser Fassung nicht verfügbar</p>
+  <form method="dialog"><button type="submit">Schließen</button></form>
+</dialog>
+<dialog id="avatar-editor" aria-labelledby="avatar-title">
+  <form method="dialog">
+    <h2 id="avatar-title">Charakter erstellen</h2>
+    <p>Wählen Sie ein Porträt und passen Sie das zugehörige schematische 3D-Modell an.</p>
+    <div class="avatar-editor-body">
+      <section class="avatar-catalog" aria-label="Ausgangsfigur wählen">
+        <div id="avatar-filters">
+          <label>Suche <input type="search" name="avatarSearch" placeholder="Name oder Merkmal"></label>
+          <label>Alter <select data-filter="age"><option value="">Alle</option><option value="child">Kind / Jugend</option><option value="young">18–39</option><option value="adult">40–59</option><option value="older">Ab 60</option></select></label>
+          <label>Figur <select data-filter="expression"><option value="">Alle</option><option value="feminine">Weiblich</option><option value="masculine">Männlich</option></select></label>
+          <label>Körperbau <select data-filter="build"><option value="">Alle</option><option value="slim">Schlank</option><option value="middle">Mittel</option><option value="athletic">Athletisch</option><option value="broad">Kräftig</option><option value="full">Sehr kräftig</option></select></label>
+        </div>
+        <p id="avatar-results" aria-live="polite"></p>
+        <fieldset id="avatar-gallery"><legend>Ausgangsfigur</legend></fieldset>
+      </section>
+      <div class="avatar-workspace">
+        <div><canvas width="336" height="360" aria-label="Vorschau am Twin"></canvas>
+          <canvas id="avatar-head-preview" width="300" height="180" aria-label="Gesicht und Haare im Detail"></canvas>
+          <p role="status"></p></div>
+        <fieldset id="avatar-controls"><legend>Aussehen anpassen</legend></fieldset>
+      </div>
+    </div>
+    <footer><button type="button" data-avatar-reset>Ausgangsfigur zurücksetzen</button><button type="button" data-avatar-cancel>Abbrechen</button><button type="submit">Übernehmen</button></footer>
+  </form>
+</dialog>
+<dialog id="lymph-node-reference" aria-labelledby="lymph-node-title" style="width:min(42rem, 92vw)">
+  <h2 id="lymph-node-title">Mesenterialer Lymphknoten</h2>
+  <p>Originalpräparat in eigenen Koordinaten. Die Lage in der Körperfigur ist offen.</p>
+  <label>Struktur <select disabled></select></label>
+  <p role="status" aria-live="polite"></p>
+  <div data-model aria-label="Drehbares Lymphknotenpräparat" style="height:min(52vh, 27rem)"></div>
+  <p>Li Yao, Kristen Browne und Heidi Schlehlein · HuBMAP Human Reference Atlas v1.4 · <a href="https://doi.org/10.48539/HBM532.TNXR.875">Originalquelle</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <form method="dialog"><button type="submit">Schließen</button></form>
+</dialog>
+<dialog id="mittelohr-reference" aria-labelledby="mittelohr-title" style="width:min(36rem, 92vw)">
+  <h2 id="mittelohr-title">Rechtes Mittelohr im Mikro-CT</h2>
+  <label>Schnittebene <select disabled></select></label>
+  <p role="status" aria-live="polite"></p>
+  <div style="text-align:center"><img hidden width="502" height="624" style="max-width:100%; height:auto" alt=""></div>
+  <p data-caption></p>
+  <p><a data-source-article></a> · <a data-source-license></a></p>
+  <p data-changes></p>
+  <form method="dialog"><button type="submit">Zur 3D-Ansicht</button></form>
+</dialog>
+<dialog id="histologie-dialog" aria-labelledby="histologie-titel">
+  <form method="dialog"><button type="submit" autofocus>Schließen</button></form>
+  <h2 id="histologie-titel"></h2>
+  <section id="histologie-inhalt"></section>
+  <p id="histologie-status" role="status"></p>
+</dialog>
+<script type="module" src="./lymph-node-reference.js"></script>
 <script type="module" src="./app.js"></script>
+<script type="module" src="./histologie/ansicht.js"></script>
+<script type="module" src="./molekular/physiologie.js"></script>
+<script type="module" src="./molekular/paketwahl.js"></script>
 <script type="module" src="./stoffwechsel.js"></script>
 <script type="module" src="./stoff-versuch.js"></script>
 </body>

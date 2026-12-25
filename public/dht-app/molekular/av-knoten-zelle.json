@@ -1,0 +1,237 @@
+{
+  "id": "av-knoten-zelle",
+  "titel": "Herz · AV-Knotenzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "av-knoten-zelle",
+      "name": "AV-Knotenzelle",
+      "praeparat_id": "herzmuskel",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "CACNA1D",
+        "HCN4",
+        "TBX3 (nodales Profil)"
+      ],
+      "funktion": "Leitet die Erregung zwischen Vorhofmyokard und His-Bündel verzögert weiter und kann bei Ausfall höherer Schrittmacher einen Ersatzrhythmus unterstützen.",
+      "molekuel_ids": [
+        "CACNA1D",
+        "hcn4",
+        "cacna1c",
+        "ryr2",
+        "slc8a1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Sarkolemm",
+      "funktion": "Vermittelt depolarisierenden Calcium-Einstrom und kann bei relativ negativen Spannungen öffnen.",
+      "zelltyp_ids": [
+        "av-knoten-zelle"
+      ],
+      "molekuel_ids": [
+        "CACNA1D"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "CACNA1D",
+      "name": "L-Typ-Calciumkanal Caᵥ1.3",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Vermittelt depolarisierenden Calcium-Einstrom und kann bei relativ negativen Spannungen öffnen.",
+      "lokalisation": "Sarkolemm",
+      "hgnc_symbol": "CACNA1D",
+      "hgnc_id": "HGNC:1391",
+      "uniprot_id": "Q01668",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CAC1D_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q01668.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q01668"
+    },
+    {
+      "id": "hcn4",
+      "name": "HCN4",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "HCN4 trägt in automatisch aktiven AV-Knotenzellen über den hyperpolarisationsaktivierten Einwärtsstrom zur diastolischen Depolarisation bei.",
+      "hgnc_symbol": "HCN4",
+      "hgnc_id": "HGNC:16882",
+      "uniprot_id": "Q9Y3Q4",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "HCN4_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y3Q4.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q9Y3Q4"
+    },
+    {
+      "id": "cacna1c",
+      "name": "CaV1.2",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "CaV1.2 liefert in AV-Knotenzellen bei Depolarisation einen L-Typ-Calciumeinstrom, der den Aufstrich nodaler Aktionspotenziale mitträgt.",
+      "hgnc_symbol": "CACNA1C",
+      "hgnc_id": "HGNC:1390",
+      "uniprot_id": "Q13936",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CAC1C_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13936.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q13936"
+    },
+    {
+      "id": "ryr2",
+      "name": "Ryanodinrezeptor 2",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Sarkoplasmatisches Retikulum",
+      "funktion": "RYR2 setzt in AV-Knotenzellen Calcium aus dem sarkoplasmatischen Retikulum frei und speist damit die intrazelluläre Calciumdynamik.",
+      "hgnc_symbol": "RYR2",
+      "hgnc_id": "HGNC:10484",
+      "uniprot_id": "Q92736",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "RYR2_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92736.json"
+        }
+      ]
+    },
+    {
+      "id": "slc8a1",
+      "name": "NCX1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "NCX1 entfernt Calcium aus AV-Knotenzellen und erzeugt dabei einen depolarisierenden Einwärtsstrom.",
+      "hgnc_symbol": "SLC8A1",
+      "hgnc_id": "HGNC:11068",
+      "uniprot_id": "P32418",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "NAC1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P32418.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P32418"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Langsamer Aktionspotentialaufstrich",
+      "rolle": "L-Typ-Calciumstrom trägt in kompakten nodalen Zellen zur Aufstrichphase bei."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Calciumabhängige nodale Erregung",
+      "quellen": [
+        {
+          "werk": "Kanemaru et al. (2023)",
+          "fundstelle": "Abb. 1 und erweiterte Abb. 4–5: AV-Knoten und humane Erregungsleitung",
+          "url": "https://doi.org/10.1038/s41586-023-06311-1"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q01668 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q01668.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "CACNA1D",
+          "nach": "zellantwort",
+          "wirkung": "L-Typ-Calciumstrom trägt in kompakten nodalen Zellen zur Aufstrichphase bei.",
+          "zellkontext": "AV-Knotenzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Cardiomyocytus nodi atrioventricularis",
+    "herkunftsgewebe": "Spezialisierte Herzmuskelzelle im kompakten Atrioventrikularknoten am unteren Vorhofseptum.",
+    "stoffwechselwege": [
+      {
+        "name": "Calciumtransport",
+        "beschreibung": "Caᵥ1.3 trägt zur spannungsabhängigen Calciumleitfähigkeit im Knotengewebe bei.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q01668 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q01668.json"
+        }
+      },
+      {
+        "name": "Nodale Signalleitung",
+        "beschreibung": "Die Erregung wird im AV-Knoten verzögert. Die lange Durchlaufzeit unterstützt die zeitliche Staffelung von Vorhof- und Kammeraktivierung.",
+        "quelle": {
+          "werk": "Kanemaru et al. (2023)",
+          "fundstelle": "Abb. 1 und erweiterte Abb. 4–5: AV-Knoten und humane Erregungsleitung",
+          "url": "https://doi.org/10.1038/s41586-023-06311-1"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Zwischen welchen Leitungsabschnitten liegt der AV-Knoten?",
+        "antwort": "Zwischen den vorhofseitigen Eingängen und dem His-Bündel.",
+        "beleg": "https://doi.org/10.1038/s41586-023-06311-1"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welchen Kanal kodiert CACNA1D?",
+        "antwort": "Den L-Typ-Calciumkanal Caᵥ1.3.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q01668.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Welcher Einstrom trägt zum Aufstrich kompakter nodaler Zellen bei?",
+        "antwort": "Ein L-Typ-Calcium-Einstrom.",
+        "beleg": "https://doi.org/10.1038/s41586-023-06311-1"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Was ermöglicht die physiologische Verzögerung?",
+        "antwort": "Die Vorhöfe werden vor den Kammern aktiviert und können zur Ventrikelfüllung beitragen.",
+        "beleg": "https://doi.org/10.1038/s41586-023-06311-1"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Was folgt aus einem CACNA1D-positiven Signal über den Ort der Zelle?",
+        "antwort": "Der Marker ist mit nodaler Identität vereinbar. Für AV-Knoten statt Sinusknoten ist die Lage oder ein breiteres Profil erforderlich.",
+        "beleg": "https://doi.org/10.1038/s41586-023-06311-1"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Welcher elektrische Beitrag fällt bei verminderter Caᵥ1.3-Leitfähigkeit unmittelbar kleiner aus?",
+        "antwort": "Der depolarisierende Ca²⁺-Einstrom über diesen Kanal.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q01668.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "organsysteme": [
+    "bewegungsapparat"
+  ],
+  "id": "muskel-energie",
+  "gewebe": "muskel",
+  "label": "Energiebereitstellung im Muskel",
+  "form": "Verstärkungskette",
+  "beziehungsart": "Zeitkurve",
+  "begruendung": "Kreatinphosphat puffert ATP sofort. Glykolyse und oxidative Phosphorylierung tragen parallel zur ATP-Bildung bei. Ihre relativen Beiträge ändern sich mit Intensität, Dauer und Erholung.",
+  "formel": "Kreatinphosphat + ADP + H⁺ ⇌ Kreatin + ATP",
+  "einordnung": "Bei rasch steigendem Bedarf stellt die Kreatinkinase unmittelbar ATP bereit. Die Glykolyse liefert ATP aus Glukose oder Glykogen und kann bei hoher Rate mit Laktatbildung einhergehen. Die oxidative Bereitstellung nutzt unter anderem Kohlenhydrate und Fettsäuren. In der Pause unterstützt sie den Wiederaufbau des Kreatinphosphats.",
+  "messwerte": [
+    {
+      "id": "sprintdauer",
+      "label": "Dauer eines Radsprints im Vergleich",
+      "einheit": "s",
+      "normalwert": 30,
+      "bereich": {
+        "min": 30,
+        "max": 30,
+        "bezug": "Versuchsprotokoll der wiederholten maximalen Radsprints.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Bogdanis et al. (1996), Contribution of phosphocreatine and aerobic metabolism to energy supply during repeated sprint exercise",
+        "fundstelle": "Abstract, Muskelbiopsien und Sauerstoffaufnahme beim wiederholten Radsprint",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8964751/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Für den Vergleich war die Dauer gleich."
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "anaerob-erstsprint",
+      "label": "Anaerober ATP-Umsatz im ersten Sprint",
+      "einheit": "mmol/kg Trockenmasse",
+      "normalwert": 235,
+      "bereich": {
+        "min": 226,
+        "max": 244,
+        "bezug": "Aus ATP-, Kreatinphosphat- und Laktatänderungen geschätzt. Mittelwert und Band von einem Standardfehler.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Bogdanis et al. (1996), Contribution of phosphocreatine and aerobic metabolism to energy supply during repeated sprint exercise",
+        "fundstelle": "Abstract, Muskelbiopsien und Sauerstoffaufnahme beim wiederholten Radsprint",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8964751/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Der Bedarf steigt bei maximaler Leistung rasch."
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel"
+        }
+      ]
+    },
+    {
+      "id": "anaerob-wiederholung",
+      "label": "Anaerober ATP-Umsatz im Wiederholungssprint",
+      "einheit": "mmol/kg Trockenmasse",
+      "normalwert": 139,
+      "bereich": {
+        "min": 132,
+        "max": 146,
+        "bezug": "Gleiche Sprintdauer. Mittelwert und Band von einem Standardfehler.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Bogdanis et al. (1996), Contribution of phosphocreatine and aerobic metabolism to energy supply during repeated sprint exercise",
+        "fundstelle": "Abstract, Muskelbiopsien und Sauerstoffaufnahme beim wiederholten Radsprint",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8964751/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "sinkt",
+        "bezug": "Im Wiederholungssprint war vor allem der glykolytische Beitrag geringer."
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel"
+        }
+      ]
+    },
+    {
+      "id": "oxidativer-anteil",
+      "label": "Geschätzter aerober Energieanteil im Wiederholungssprint",
+      "einheit": "%",
+      "normalwert": 49,
+      "bereich": {
+        "min": 49,
+        "max": 49,
+        "bezug": "Gerundeter Protokollwert aus der Untersuchung. Der aerobe Beitrag wurde aus der Sauerstoffaufnahme abgeleitet.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Bogdanis et al. (1996), Contribution of phosphocreatine and aerobic metabolism to energy supply during repeated sprint exercise",
+        "fundstelle": "Abstract, Muskelbiopsien und Sauerstoffaufnahme beim wiederholten Radsprint",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8964751/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Im Wiederholungssprint stieg der geschätzte aerobe Beitrag."
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "wechselnde-anteile",
+      "label": "ATP-Nachschub bei Belastung und Pause",
+      "reiz": "Maximale Muskelarbeit und anschließende Erholung.",
+      "rezeptor": null,
+      "signalweg": "Kreatinkinase, Glykolyse und oxidative Phosphorylierung tragen zum ATP-Nachschub bei.",
+      "antwort": "Kreatinphosphat nimmt im Sprint ab und wird in der Pause teilweise wieder aufgebaut.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Bogdanis et al. (1996), Contribution of phosphocreatine and aerobic metabolism to energy supply during repeated sprint exercise",
+        "fundstelle": "Abstract, Muskelbiopsien und Sauerstoffaufnahme beim wiederholten Radsprint",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8964751/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Gerader Oberschenkelmuskel": [
+      "kms2:muscle:2614:L",
+      "kms2:muscle:2614:R",
+      "female:node:415",
+      "female:node:418"
+    ]
+  },
+  "katalogluecken": [],
+  "molekularkette": {
+    "label": "Kreatinphosphat-Resynthese nach Muskelarbeit",
+    "einordnung": "Das Modell beschreibt die anfängliche Wiederauffüllung des Kreatinphosphats (PCr) in der Unterarm-Fingerbeugemuskulatur erwachsener Männer. Tonson et al. bestimmten die PCr-Erholung in vivo per ³¹P-MR-Spektroskopie nach drei Minuten Fingerflexion. Der Ruhewert betrug 32,5 ± 4,5 mmol/L, das PCr-Defizit am Belastungsende 62,2 ± 13,2 % des Ruhewerts. Die modellierte Anfangsrate ist ein Produkt von Gruppenmitteln. Die Studie berichtet für die individuell bestimmten Anfangsraten 11,7 ± 4,1 mmol/(L·min) (Mittelwert ± SD). Daraus stammt der Studienbereich um den Mittelwert. Das Produkt der Gruppenmittel liegt darin. Die Streuung beschreibt die untersuchte Gruppe nach diesem Belastungsprotokoll. Das Spektroskopiesignal erlaubt keine Aufteilung der Resyntheserate auf einzelne Fingerbeuger, einzelne Skelettmuskelfasern oder Fasertypen. Der verlinkte Rectus femoris veranschaulicht Skelettmuskel. Für ihn wurde diese Rate nicht erhoben. Für die gemeinsam erfasste Fingerbeugemuskulatur des Unterarms fehlt ein passendes gemeinsames Katalogziel. In den kontrahierenden Skelettmuskelfasern puffert die Kreatinkinase den ATP-Verbrauch der Kontraktion. Pro abgebautem PCr entsteht ein ATP durch Phosphatübertragung auf ADP. Dieser Puffer verbraucht in der Reaktion keine Glukose. In der Erholung läuft der Nettofluss umgekehrt: ATP liefert das Phosphat zur PCr-Resynthese. Tonson et al. nutzten die Anfangsrate zur Abschätzung der oxidativen Kapazität. Die Anteile von mitochondrial und glykolytisch erzeugtem ATP an der gemessenen PCr-Resynthese wurden nicht separat bestimmt. Die ATP-Anteile während der Belastung ändern sich mit dem Protokoll. Beim maximalen 30-s-Protokoll im medialen Gastrocnemius des Menschen in vivo entfielen anfangs rund 80 % der ATP-Syntheserate auf den PCr-Abbau. Die laktatbildende Glykolyse erreichte innerhalb von 15 s ihr Maximum. Die oxidative ATP-Synthese erreichte innerhalb von 9 s bereits 85 ± 2 % ihrer maximalen Kapazität und stellte während des Versuchs 10–30 % des ATP-Flusses. Bei Männern im maximalen Fahrradsprint sank das PCr in Biopsien des Vastus lateralis schon innerhalb der ersten 6 s um 57 %. PCr-Abbau und anaerobe Glykolyse trugen in diesem Intervall etwa gleich viel bei (Gaitanos et al.). Die Wege überlappen zeitlich. Eine allgemeine Umschaltsekunde oder eine nach Wegen getrennte Leistung in W/kg für den modellierten Unterarm ist aus diesen Messungen nicht ableitbar. Bei den dreiminütigen Fingerflexionen der erwachsenen Männer wurden zu Beginn 53 ± 12 % des ATP-Umsatzes dem PCr-Abbau und 25 ± 8 % der oxidativen Phosphorylierung zugerechnet. Am Ende deckten beide anaeroben Quellen zusammen im Mittel rund die Hälfte des ATP-Umsatzes. Die laktatbildende Glykolyse stieg in der ersten Belastungshälfte an und nahm danach leicht ab. Im Zytosol liefert die Glykolyse freier Glukose bis Laktat netto zwei ATP pro Glukose. Bei vollständiger Oxidation liefert der oxidative Anteil in der stöchiometrischen Modellrechnung bis zu 31,45 ATP pro Glukose zusätzlich zu den zwei glykolytischen ATP. Diese Maximalbilanz ist kein Messwert der arbeitenden Unterarmmuskulatur.",
+    "einordnung_quellen": [
+      {
+        "werk": "Tonson et al. (2010), Journal of Applied Physiology",
+        "fundstelle": "Methods, Tabellen 2–4 sowie Abb. 3 und Ergebnisse zur Energieversorgung und PCr-Erholung im menschlichen Unterarm",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3006410/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "UniProtKB, P06732 (CKM_HUMAN)",
+        "fundstelle": "Function und Catalytic activity, reversible Phosphatübertragung zwischen Kreatin und Adeninnukleotiden",
+        "url": "https://rest.uniprot.org/uniprotkb/P06732.txt",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Walter et al. (1999), Journal of Physiology",
+        "fundstelle": "Abstract, Abb. 4 und Total ATP synthesis rates, lokalisierte ³¹P-MRS im menschlichen medialen Gastrocnemius",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2269548/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Mookerjee et al. (2017), Journal of Biological Chemistry",
+        "fundstelle": "Abb. 1 und Quantifying glycolytic and oxidative ATP production, stöchiometrische ATP-Ausbeute aus Glukose",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409486/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Gaitanos et al. (1993), Human muscle metabolism during intermittent maximal exercise",
+        "fundstelle": "Abstract · Biopsien des Vastus lateralis vor und nach dem ersten maximalen 6-s-Radsprint bei Männern",
+        "url": "https://doi.org/10.1152/jappl.1993.75.2.712",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "k",
+        "label": "Geschwindigkeitskonstante der PCr-Erholung",
+        "einheit": "min⁻¹",
+        "beispiel": 0.7,
+        "bereich": {
+          "min": 0.3,
+          "max": 1.1,
+          "art": "studie",
+          "bezug": "Erwachsene Männer, Mittelwert ± Standardabweichung aus Tabelle 4."
+        },
+        "quelle": {
+          "werk": "Tonson et al. (2010), Journal of Applied Physiology",
+          "fundstelle": "PCr recovery kinetics, Tabellen 2–4",
+          "url": "https://doi.org/10.1152/japplphysiol.01423.2009",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "rest",
+        "label": "PCr-Konzentration in Ruhe",
+        "einheit": "mmol/L",
+        "beispiel": 32.5,
+        "bereich": {
+          "min": 32.5,
+          "max": 32.5,
+          "art": "studie",
+          "bezug": "Mittelwert der erwachsenen Männer in Tabelle 2."
+        },
+        "quelle": {
+          "werk": "Tonson et al. (2010), Journal of Applied Physiology",
+          "fundstelle": "PCr recovery kinetics, Tabellen 2–4",
+          "url": "https://doi.org/10.1152/japplphysiol.01423.2009",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "depleted",
+        "label": "Verbrauchter Anteil an Ruhe-PCr",
+        "einheit": "%",
+        "beispiel": 62.2,
+        "bereich": {
+          "min": 62.2,
+          "max": 62.2,
+          "art": "studie",
+          "bezug": "Mittelwert der erwachsenen Männer am Belastungsende."
+        },
+        "quelle": {
+          "werk": "Tonson et al. (2010), Journal of Applied Physiology",
+          "fundstelle": "PCr recovery kinetics, Tabellen 2–4",
+          "url": "https://doi.org/10.1152/japplphysiol.01423.2009",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "initial",
+        "label": "Initiale PCr-Resyntheserate",
+        "einheit": "mmol/(L·min)",
+        "beispiel": 14.1505,
+        "bereich": {
+          "min": 7.6,
+          "max": 15.8,
+          "art": "studie",
+          "bezug": "Mittelwert ± Standardabweichung der individuellen Raten erwachsener Männer in Tabelle 4."
+        },
+        "quelle": {
+          "werk": "Tonson et al. (2010), Journal of Applied Physiology",
+          "fundstelle": "PCr recovery kinetics, Tabellen 2–4",
+          "url": "https://doi.org/10.1152/japplphysiol.01423.2009",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Fingerflexionen beanspruchen die ATP-abhängige Kontraktion der Fasern mit Skelettmuskel-α-Aktin (ACTA1, P68133).",
+        "quelle": {
+          "werk": "UniProtKB P68133",
+          "fundstelle": "Function, ACTA1 im kontraktilen Apparat",
+          "url": "https://www.uniprot.org/uniprot/P68133",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "In der Erholung überträgt die Muskel-Kreatinkinase (CKM, P06732) Phosphat von ATP auf Kreatin. Der PCr-Speicher füllt sich wieder.",
+        "quelle": {
+          "werk": "UniProtKB P06732",
+          "fundstelle": "Function und Catalytic activity, CKM",
+          "url": "https://www.uniprot.org/uniprotkb/P06732/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Für den monoexponentiellen Verlauf PCr(t) = PCrRuhe − ΔPCr × exp(−k × t) ist die Anfangssteigung v₀ = k × PCrRuhe × Verbrauchsanteil / 100.",
+        "quelle": {
+          "werk": "Tonson et al. (2010), Journal of Applied Physiology",
+          "fundstelle": "PCr recovery kinetics, Tabellen 2–4",
+          "url": "https://doi.org/10.1152/japplphysiol.01423.2009",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "motorische-endplatte",
+        "zelltyp": "muskelfaser",
+        "label": "Adulte Skelettmuskelfaser",
+        "rolle": "ACTA1 markiert den kontraktilen Apparat, dessen ATP-Bedarf PCr mitpuffert.",
+        "molekuele": [
+          "ACTA1"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Gerader Oberschenkelmuskel",
+        "ta2": "TA2:2614",
+        "ziel": "kms2:muscle:2614:L"
+      }
+    ],
+    "regler": "k"
+  }
+}

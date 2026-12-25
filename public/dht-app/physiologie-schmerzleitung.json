@@ -1,0 +1,651 @@
+{
+  "organsysteme": [
+    "nerven"
+  ],
+  "id": "schmerzleitung",
+  "gewebe": "nerven",
+  "label": "Schmerzleitung",
+  "form": "Verstärkungskette",
+  "beziehungsart": "Schwellenantwort",
+  "begruendung": "Nozizeptoren übersetzen potenziell gewebeschädigende Reize. Unterschiedliche Leitungsgeschwindigkeiten und zentrale Hemmung formen die Antwort.",
+  "formel": "Laufzeit pro Faserstrecke = Strecke / Leitungsgeschwindigkeit",
+  "einordnung": "Die Leitungsklassen erklären die zeitliche Trennung zwischen frühem stechendem und späterem dumpfem Schmerz. Wahrnehmungslatenz umfasst zusätzlich Transduktion und zentrale Verarbeitung.",
+  "rueckwirkung": [
+    "− Die absteigende Hemmung kann die auslösende nozizeptive Weiterleitung abschwächen."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Clinical Methods (1990), 3. Auflage",
+    "fundstelle": "Pain and Sensory Perversions, Basic Science",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK375/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "a-delta",
+      "label": "Leitungsgeschwindigkeit nozizeptiver Aδ-Fasern",
+      "einheit": "m/s",
+      "normalwert": 20,
+      "bereich": {
+        "min": 5,
+        "max": 30,
+        "bezug": "Richtbereich dünn myelinisierter Fasern. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Physiologische Spanne"
+      },
+      "quelle": {
+        "werk": "Mechanosensitivity in Cells and Tissues: Mechanosensitivity of Primary Afferent Nociceptors in the Pain Pathway",
+        "fundstelle": "Aδ- und C-Faserklassen, Leitungsgeschwindigkeiten",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK7514/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Der stärkere Reiz erhöht die Entladungsrate. Die Leitungsgeschwindigkeit hängt vor allem von der Faserklasse ab."
+      },
+      "strukturen": [
+        {
+          "name": "Haut"
+        },
+        {
+          "name": "Freie nozizeptive Nervenendigungen"
+        },
+        {
+          "name": "Mittelarmnerv",
+          "fma_id": "FMA14385",
+          "ta2_id": "TA2:6459"
+        },
+        {
+          "name": "Spinalganglion"
+        },
+        {
+          "name": "Rückenmarkshinterhorn"
+        }
+      ]
+    },
+    {
+      "id": "c-faser",
+      "label": "Leitungsgeschwindigkeit nozizeptiver C-Fasern",
+      "einheit": "m/s",
+      "normalwert": 1,
+      "bereich": {
+        "min": 0.5,
+        "max": 2,
+        "bezug": "Richtbereich unmyelinisierter Fasern. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Physiologische Spanne"
+      },
+      "quelle": {
+        "werk": "Mechanosensitivity in Cells and Tissues: Mechanosensitivity of Primary Afferent Nociceptors in the Pain Pathway",
+        "fundstelle": "Aδ- und C-Faserklassen, Leitungsgeschwindigkeiten",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK7514/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Ein stärkerer Reiz erhöht vor allem die Aktivität. Die Faser bleibt unmyelinisiert und leitet langsam."
+      },
+      "strukturen": [
+        {
+          "name": "Haut"
+        },
+        {
+          "name": "Freie nozizeptive Nervenendigungen"
+        },
+        {
+          "name": "Mittelarmnerv",
+          "fma_id": "FMA14385",
+          "ta2_id": "TA2:6459"
+        },
+        {
+          "name": "Spinalganglion"
+        },
+        {
+          "name": "Rückenmarkshinterhorn"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "a-delta-laufzeit",
+      "label": "Reine Laufzeit einer Aδ-Faser pro Meter",
+      "einheit": "ms/m",
+      "normalwert": 50,
+      "bereich": {
+        "min": 33.333333333333336,
+        "max": 200,
+        "bezug": "Aus 5–30 m/s berechnet. Anzeigewert aus 20 m/s. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Modellwert"
+      },
+      "quelle": {
+        "werk": "Mechanosensitivity in Cells and Tissues: Mechanosensitivity of Primary Afferent Nociceptors in the Pain Pathway",
+        "fundstelle": "Aδ- und C-Faserklassen, Leitungsgeschwindigkeiten",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK7514/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "sinkt",
+        "bezug": "Bei höherer Leitungsgeschwindigkeit sinkt die Laufzeit je Meter."
+      },
+      "strukturen": [
+        {
+          "name": "Haut"
+        },
+        {
+          "name": "Freie nozizeptive Nervenendigungen"
+        },
+        {
+          "name": "Mittelarmnerv",
+          "fma_id": "FMA14385",
+          "ta2_id": "TA2:6459"
+        },
+        {
+          "name": "Spinalganglion"
+        },
+        {
+          "name": "Rückenmarkshinterhorn"
+        }
+      ]
+    },
+    {
+      "id": "c-laufzeit",
+      "label": "Reine Laufzeit einer C-Faser pro Meter",
+      "einheit": "ms/m",
+      "normalwert": 1000,
+      "bereich": {
+        "min": 500,
+        "max": 2000,
+        "bezug": "Aus 0,5–2 m/s berechnet. Anzeigewert aus 1 m/s. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Modellwert"
+      },
+      "quelle": {
+        "werk": "Mechanosensitivity in Cells and Tissues: Mechanosensitivity of Primary Afferent Nociceptors in the Pain Pathway",
+        "fundstelle": "Aδ- und C-Faserklassen, Leitungsgeschwindigkeiten",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK7514/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "sinkt",
+        "bezug": "Bei höherer Leitungsgeschwindigkeit sinkt die Laufzeit je Meter."
+      },
+      "strukturen": [
+        {
+          "name": "Haut"
+        },
+        {
+          "name": "Freie nozizeptive Nervenendigungen"
+        },
+        {
+          "name": "Mittelarmnerv",
+          "fma_id": "FMA14385",
+          "ta2_id": "TA2:6459"
+        },
+        {
+          "name": "Spinalganglion"
+        },
+        {
+          "name": "Rückenmarkshinterhorn"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "nozizeption",
+      "label": "Nozizeptive Projektionsbahn",
+      "reiz": "Ein stark mechanischer, thermischer oder chemischer Reiz wirkt auf Gewebe.",
+      "rezeptor": "Freie nozizeptive Nervenendigungen.",
+      "signalweg": "Aδ- und C-Afferenzen → Spinalganglion → Hinterhorn. Projektionsneurone kreuzen und steigen im anterolateralen System zum Thalamus auf.",
+      "antwort": "Kortikale und limbische Netzwerke verarbeiten Lokalisation, Intensität und affektive Bedeutung.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Purves et al. (2001), Neuroscience, 2. Auflage",
+        "fundstelle": "Nociceptors und erster/zweiter Schmerz",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK10965/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Haut"
+        },
+        {
+          "name": "Freie nozizeptive Nervenendigungen"
+        },
+        {
+          "name": "Mittelarmnerv",
+          "fma_id": "FMA14385",
+          "ta2_id": "TA2:6459"
+        },
+        {
+          "name": "Spinalganglion"
+        },
+        {
+          "name": "Rückenmarkshinterhorn"
+        },
+        {
+          "name": "Tractus spinothalamicus"
+        },
+        {
+          "name": "Thalamus"
+        },
+        {
+          "name": "Großhirnrinde"
+        }
+      ]
+    },
+    {
+      "id": "schmerzmodulation",
+      "label": "Hemmung nozizeptiver Übertragung",
+      "reiz": "Ein nozizeptives Signal aktiviert spinale und supraspinale Netzwerke.",
+      "rezeptor": "Hinterhornneurone und schmerzmodulierende Hirnstammnetzwerke.",
+      "signalweg": "Periaquäduktales Grau → Hirnstamm → absteigende Bahnen → inhibitorische Schaltkreise im Hinterhorn.",
+      "antwort": "Prä- und postsynaptische Hemmung dämpft die Übertragung.",
+      "rueckkopplung": "− Die absteigende Hemmung kann die auslösende nozizeptive Weiterleitung abschwächen.",
+      "quelle": {
+        "werk": "Clinical Methods (1990), 3. Auflage",
+        "fundstelle": "Pain and Sensory Perversions, Basic Science",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK375/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Periaquäduktales Grau"
+        },
+        {
+          "name": "Hirnstamm"
+        },
+        {
+          "name": "Rückenmarkshinterhorn"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Großhirnrinde": [
+      "TA2:5528:detail:male",
+      "TA2:5528:detail:female"
+    ],
+    "Haut": [
+      "female:node:2",
+      "female:skin",
+      "AHF2_male_study_envelope"
+    ],
+    "Hirnstamm": [
+      "nerven:hirnstamm"
+    ],
+    "Mittelarmnerv": [
+      "nerven:medianus-l",
+      "nerven:medianus-r",
+      "za-6ac62e71c269551e",
+      "za-c8bdfee1019bd5b3"
+    ],
+    "Periaquäduktales Grau": [
+      "TA2:5909:detail:male",
+      "TA2:5909:detail:female"
+    ],
+    "Rückenmarkshinterhorn": [
+      "TA2:6064:detail:male",
+      "TA2:6064:detail:female"
+    ],
+    "Spinalganglion": [
+      "TA2:6167:detail:male",
+      "TA2:6167:detail:female"
+    ],
+    "Thalamus": [
+      "female:node:110",
+      "female:node:246",
+      "bodyparts3d:FMA258716:male",
+      "bodyparts3d:FMA258714:male"
+    ],
+    "Tractus spinothalamicus": [
+      "georest:7c9a08f612c967df",
+      "georest:a30c0c9f537829e7"
+    ],
+    "Tractus spinothalamicus anterior": [
+      "georest:7c9a08f612c967df"
+    ],
+    "Tractus spinothalamicus lateralis": [
+      "georest:a30c0c9f537829e7"
+    ]
+  },
+  "katalogluecken": [
+    "Freie nozizeptive Nervenendigungen",
+    "Freie nozizeptive Nervenendigungen der Epidermis",
+    "Freie nozizeptive Nervenendigungen der Dermis",
+    "Lamina I des Hinterhorns",
+    "Lamina II des Hinterhorns",
+    "Lamina V des Hinterhorns",
+    "Nucleus ventralis posterolateralis thalami"
+  ],
+  "molekularkette": {
+    "label": "TRPV1-Aktivierung durch Capsaicin",
+    "einordnung": "Die Dosis-Wirkungs-Kurve aus Scientific Reports (2021, Abb. 1C) beschreibt den capsaicininduzierten Strom in HEK-293-LTV-Zellen mit exprimiertem menschlichem TRPV1. Das Rechenbeispiel verwendet den in Abb. 1A dokumentierten Reizpuls mit 0,5 µmol/L Capsaicin. Die Spülphase ohne Capsaicin liefert den Nullpunkt für den induzierten Stromanteil. Die obere Grenze ist das im Dosis-Wirkungs-Fit definierte Sättigungsmaximum. Die Spanne beschreibt den experimentellen Bezugsrahmen im Zellmodell. Bei der kutanen Reizung entsteht der entsprechende Transduktionsstrom an freien nozizeptiven Endigungen in Epidermis und Dermis. Humane Mikroneurographie belegt die Antwort capsaicinsensitiver C-Afferenzen. Die Zellkörper der primären Afferenzen liegen im Spinalganglion. In Rattenpräparaten vermitteln ihre zentralen Endigungen in Lamina I und II die synaptische Erregung im Hinterhorn. Substanz P wirkt dort an NK1-Rezeptoren eines Teils der Projektionsneurone, unter anderem in Lamina I. Lokale Interneurone in Lamina II vermitteln weitere Verarbeitung und leiten Erregung in tiefere Laminae weiter. Getrennte spinothalamische Projektionsneurone des oberflächlichen und tiefen Hinterhorns leiten Signale über die aufsteigende Bahn zum Thalamus. Nach Hautreizung mit Capsaicin wurden solche Neurone beim Makaken über den ventralen posterolateralen Thalamuskern identifiziert. Der Modellwert erfasst ausschließlich den capsaicininduzierten Strom in der HEK-Zelllinie. Die Anteile von epidermalen und dermalen Endigungen am entsprechenden Strom in vivo sowie die quantitativen Beiträge der Hinterhornzelltypen und der thalamischen Relais zur Schmerzantwort sind aus diesen Studien unbelegt. Der experimentelle Sättigungsrahmen liefert keinen menschlichen Referenzbereich.",
+    "messwerte": [
+      {
+        "id": "capsaicin",
+        "label": "Capsaicin",
+        "einheit": "µmol/L",
+        "beispiel": 0.5,
+        "bereich": {
+          "min": 0,
+          "max": 0.5,
+          "art": "modell",
+          "bezug": "Spülphase ohne Capsaicin bis zum Reizpuls mit 0,5 µmol/L in unbehandelten HEK-293-LTV-Zellen mit exprimiertem menschlichem TRPV1."
+        },
+        "quelle": {
+          "werk": "A capsaicinoid-based soft drug, Scientific Reports (2021)",
+          "fundstelle": "Abb. 1A, Spülphase und Capsaicin-Reizpulse der unbehandelten Kontrolle",
+          "url": "https://www.nature.com/articles/s41598-020-80725-z",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "half",
+        "label": "Halbmaximale Konzentration",
+        "einheit": "µmol/L",
+        "beispiel": 0.28,
+        "bereich": {
+          "min": 0.28,
+          "max": 0.28,
+          "art": "studie",
+          "bezug": "Kontroll-Fit in HEK-293-LTV-Zellen mit menschlichem TRPV1."
+        },
+        "quelle": {
+          "werk": "A capsaicinoid-based soft drug, Scientific Reports (2021)",
+          "fundstelle": "Abb. 1C, unbehandelte Kontrolle, und Methods: Patch-clamp recordings in cells",
+          "url": "https://www.nature.com/articles/s41598-020-80725-z",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "hill",
+        "label": "Hill-Koeffizient",
+        "einheit": "1",
+        "beispiel": 1.3,
+        "bereich": {
+          "min": 1.3,
+          "max": 1.3,
+          "art": "studie",
+          "bezug": "Kontroll-Fit in HEK-293-LTV-Zellen mit menschlichem TRPV1."
+        },
+        "quelle": {
+          "werk": "A capsaicinoid-based soft drug, Scientific Reports (2021)",
+          "fundstelle": "Abb. 1C, unbehandelte Kontrolle, und Methods: Patch-clamp recordings in cells",
+          "url": "https://www.nature.com/articles/s41598-020-80725-z",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "fraction",
+        "label": "Capsaicininduzierter Strom relativ zum Maximum",
+        "einheit": "1",
+        "beispiel": 0.6799983117376941,
+        "bereich": {
+          "min": 0,
+          "max": 1,
+          "art": "studie",
+          "bezug": "Experimenteller Dosis-Wirkungs-Bezug für HEK-293-LTV-Zellen mit exprimiertem menschlichem TRPV1. Null entspricht dem modellierten capsaicininduzierten Anteil in der agonistfreien Spülphase (Abb. 1A). Eins entspricht I/Imax am Sättigungsmaximum des Kontroll-Fits (Abb. 1C und Methoden)."
+        },
+        "quelle": {
+          "werk": "A capsaicinoid-based soft drug, Scientific Reports (2021)",
+          "fundstelle": "Abb. 1A und 1C, unbehandelte Kontrolle, sowie Methods: Patch-clamp recordings in cells, normierter Capsaicin-Dosis-Wirkungs-Fit",
+          "url": "https://www.nature.com/articles/s41598-020-80725-z",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "I/Imax = [Capsaicin]ⁿ / (EC₅₀ⁿ + [Capsaicin]ⁿ).",
+        "quelle": {
+          "werk": "A capsaicinoid-based soft drug, Scientific Reports (2021)",
+          "fundstelle": "Abb. 1C, unbehandelte Kontrolle, und Methods: Patch-clamp recordings in cells",
+          "url": "https://www.nature.com/articles/s41598-020-80725-z",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Capsaicin aktiviert TRPV1 (Q8NER1), einen für Calcium permeablen Kationenkanal. Der Einstrom depolarisiert die nozizeptive Endigung als ersten Schritt der Erregung.",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "TRPV1 Q8NER1, Function",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8NER1.json",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "spinalganglion-nozizeptor",
+        "zelltyp": "spinalganglion-nozizeptor",
+        "label": "Nozizeptor des Spinalganglions",
+        "rolle": "TRPV1 koppelt einen chemischen Reiz an einen depolarisierenden Strom.",
+        "molekuele": [
+          "trpv1"
+        ],
+        "cl": "CL:1001451",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:1001451, sensory neuron of dorsal root ganglion",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=sensory+neuron+of+dorsal+root+ganglion&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Spinalganglion",
+        "ta2": "TA2:6167",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Eintrag 6167",
+          "url": "https://neuron.mefst.hr/docs/katedre/anatomija/medicina/Terminologia%20anatomica/Terminologia-Anatomica-2nd-Ed-2019.pdf",
+          "abrufdatum": "2026-12-25"
+        },
+        "ziel": "TA2:6167:detail:male"
+      },
+      {
+        "label": "Epidermis",
+        "ta2": "TA2:7046",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Eintrag 7046",
+          "url": "https://neuron.mefst.hr/docs/katedre/anatomija/medicina/Terminologia%20anatomica/Terminologia-Anatomica-2nd-Ed-2019.pdf",
+          "abrufdatum": "2026-12-25"
+        },
+        "ziel": "TA2:7046:detail:male"
+      },
+      {
+        "label": "Dermis",
+        "ta2": "TA2:7047",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Eintrag 7047",
+          "url": "https://neuron.mefst.hr/docs/katedre/anatomija/medicina/Terminologia%20anatomica/Terminologia-Anatomica-2nd-Ed-2019.pdf",
+          "abrufdatum": "2026-12-25"
+        },
+        "ziel": "TA2:7047:detail:male"
+      },
+      {
+        "label": "Rückenmarkshinterhorn",
+        "ta2": "TA2:6064",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Eintrag 6064",
+          "url": "https://neuron.mefst.hr/docs/katedre/anatomija/medicina/Terminologia%20anatomica/Terminologia-Anatomica-2nd-Ed-2019.pdf",
+          "abrufdatum": "2026-12-25"
+        },
+        "ziel": "TA2:6064:detail:male"
+      },
+      {
+        "label": "Tractus spinothalamicus lateralis",
+        "ta2": "TA2:6104",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Eintrag 6104",
+          "url": "https://neuron.mefst.hr/docs/katedre/anatomija/medicina/Terminologia%20anatomica/Terminologia-Anatomica-2nd-Ed-2019.pdf",
+          "abrufdatum": "2026-12-25"
+        },
+        "ziel": "georest:a30c0c9f537829e7"
+      },
+      {
+        "label": "Tractus spinothalamicus anterior",
+        "ta2": "TA2:6103",
+        "ziel": "georest:7c9a08f612c967df",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Eintrag 6103",
+          "url": "https://neuron.mefst.hr/docs/katedre/anatomija/medicina/Terminologia%20anatomica/Terminologia-Anatomica-2nd-Ed-2019.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "regler": "capsaicin",
+    "zellbezug_ohne_paket": [
+      {
+        "label": "Lokales Hinterhorninterneuron",
+        "cl": "CL:0011000",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:0011000, dorsal horn interneuron",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=dorsal+horn+interneuron&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        },
+        "rolle": "Lokale Verarbeitung und Verschaltung zwischen Hinterhornlaminae."
+      },
+      {
+        "label": "Spinothalamisches Projektionsneuron",
+        "cl": "CL:0020139",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:0020139, projection neuron",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=projection+neuron&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        },
+        "rolle": "Aufsteigende Weiterleitung aus dem Hinterhorn. Die Kennung bezeichnet die übergeordnete Zellklasse."
+      },
+      {
+        "label": "Erregendes Relaisneuron des Thalamus",
+        "cl": "CL:4023068",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:4023068, thalamic excitatory neuron",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=thalamic+excitatory+neuron&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        },
+        "rolle": "Thalamische Empfangsstation. Die Kennung bezeichnet die übergeordnete Zellklasse."
+      },
+      {
+        "label": "HEK-293-LTV-Zellen mit exprimiertem menschlichem TRPV1",
+        "clo": "CLO:0001230",
+        "quelle": {
+          "werk": "Cell Line Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CLO:0001230, HEK293",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=HEK293&ontology=clo",
+          "abrufdatum": "2026-12-25"
+        },
+        "rolle": "Experimenteller Ursprung des Stroms. Die Kennung bezeichnet die HEK293-Elternlinie."
+      }
+    ],
+    "einordnung_quellen": [
+      {
+        "werk": "Functional Attributes Discriminating Mechano-Insensitive and Mechano-Responsive C Nociceptors in Human Skin",
+        "fundstelle": "Abstract und Results, humane Mikroneurographie und Capsaicinantwort",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6782981/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "The capsaicin receptor TRPV1 is the first line defense protecting from acute non damaging heat",
+        "fundstelle": "Abstract, dermale und epidermale Nozizeptoren, Humanpsychophysik und Zellversuche",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31952468/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Selective Targeting of TRPV1 Expressing Sensory Nerve Terminals in the Spinal Cord for Long Lasting Analgesia",
+        "fundstelle": "Results, erste Hinterhornsynapse und Capsaicin-induzierte transmittervermittelte Ströme in Ratten-Rückenmarksschnitten",
+        "url": "https://doi.org/10.1371/journal.pone.0007021",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Interactions between superficial and deep dorsal horn spinal cord neurons in the processing of nociceptive information",
+        "fundstelle": "Abstract, Capsaicinantwort und Verschaltung in Ratten-Rückenmarksschnitten",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22967006/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Neurokinin-1 receptors on lumbar spinothalamic neurons in the rat",
+        "fundstelle": "Abstract, retrograde Markierung und NK1-Immunreaktivität",
+        "url": "https://www.sciencedirect.com/science/article/pii/0306452295005587",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Comparison of responses of primate spinothalamic tract neurons to pruritic and algogenic stimuli",
+        "fundstelle": "Abstract, Hautreizung und antidrome Identifikation aus dem VPL beim Makaken",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14715718/",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "strukturverweise_ohne_katalogziel": [
+      {
+        "label": "Freie nozizeptive Nervenendigungen der Epidermis",
+        "fma": "FMA:84011",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy (EMBL-EBI OLS)",
+          "fundstelle": "FMA:84011, Free nerve ending innervating epidermis",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Free+nerve+ending+innervating+epidermis&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Freie nozizeptive Nervenendigungen der Dermis",
+        "fma": "FMA:84012",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy (EMBL-EBI OLS)",
+          "fundstelle": "FMA:84012, Free nerve ending innervating dermis",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Free+nerve+ending+innervating+dermis&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Lamina I des Hinterhorns",
+        "ta2": "TA2:6065",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Eintrag 6065",
+          "url": "https://neuron.mefst.hr/docs/katedre/anatomija/medicina/Terminologia%20anatomica/Terminologia-Anatomica-2nd-Ed-2019.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Lamina II des Hinterhorns",
+        "ta2": "TA2:6067",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Eintrag 6067",
+          "url": "https://neuron.mefst.hr/docs/katedre/anatomija/medicina/Terminologia%20anatomica/Terminologia-Anatomica-2nd-Ed-2019.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Lamina V des Hinterhorns",
+        "ta2": "TA2:6069",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Eintrag 6069",
+          "url": "https://neuron.mefst.hr/docs/katedre/anatomija/medicina/Terminologia%20anatomica/Terminologia-Anatomica-2nd-Ed-2019.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Nucleus ventralis posterolateralis thalami",
+        "ta2": "TA2:5692",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Eintrag 5692",
+          "url": "https://neuron.mefst.hr/docs/katedre/anatomija/medicina/Terminologia%20anatomica/Terminologia-Anatomica-2nd-Ed-2019.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ]
+  }
+}

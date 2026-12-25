@@ -1,0 +1,312 @@
+{
+  "id": "peripherer-nerv-schwann-zelle",
+  "titel": "Peripherer Nerv · Myelinisierende Schwann-Zelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "peripherer-nerv-schwann-zelle",
+      "name": "Myelinisierende Schwann-Zelle",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "MPZ",
+        "PMP22",
+        "SOX10"
+      ],
+      "funktion": "Bildet eine elektrisch isolierende Myelinscheide und unterstützt damit die saltatorische Erregungsleitung.",
+      "molekuel_ids": [
+        "MPZ",
+        "PMP22",
+        "ERBB3",
+        "UGT8",
+        "SLC16A1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "er",
+      "typ": "Endoplasmatisches Retikulum",
+      "funktion": "Erzeugt Membranlipide und Myelinproteine für den Aufbau der Lamellen.",
+      "zelltyp_ids": [
+        "peripherer-nerv-schwann-zelle"
+      ],
+      "molekuel_ids": [
+        "UGT8",
+        "MPZ",
+        "PMP22"
+      ]
+    },
+    {
+      "id": "golgi",
+      "typ": "Golgi-Apparat",
+      "funktion": "Reift und sortiert Membranmaterial für die wachsende Myelinscheide.",
+      "zelltyp_ids": [
+        "peripherer-nerv-schwann-zelle"
+      ],
+      "molekuel_ids": [
+        "MPZ",
+        "PMP22"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "MPZ",
+      "name": "Myelinprotein Null",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Hält benachbarte Membranlamellen durch homophile Adhäsion zusammen.",
+      "lokalisation": "Kompakte Myelinmembran",
+      "hgnc_symbol": "MPZ",
+      "hgnc_id": "HGNC:7225",
+      "uniprot_id": "P25189",
+      "quellen": [
+        {
+          "werk": "How Does Protein Zero Assemble Compact Myelin?",
+          "fundstelle": "Elektronenmikroskopie und Strukturanalyse der homophilen P0-Kontakte zwischen benachbarten peripheren Myelinmembranen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7465998/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P25189 · Myelin protein P0 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P25189.json"
+        }
+      ]
+    },
+    {
+      "id": "PMP22",
+      "name": "Peripheres Myelinprotein 22",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Beteiligt sich an Integrität und Organisation peripherer Myelinscheiden.",
+      "lokalisation": "Myelinmembran",
+      "hgnc_symbol": "PMP22",
+      "hgnc_id": "HGNC:9118",
+      "uniprot_id": "Q01453",
+      "quellen": [
+        {
+          "werk": "Localization and functional roles of PMP22 in peripheral nerves of P0-deficient mice",
+          "fundstelle": "Immun-Elektronenmikroskopie und Vergleich der Myelinorganisation in peripheren Nerven von P0- und PMP22-defizienten Mäusen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10559784/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q01453 · Peripheral myelin protein 22 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q01453.json"
+        }
+      ]
+    },
+    {
+      "id": "ERBB3",
+      "name": "ErbB3-Rezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Erkennt Neuregulin und leitet das Signal über einen ErbB2/ErbB3-Komplex weiter.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "ERBB3",
+      "hgnc_id": "HGNC:3431",
+      "uniprot_id": "P21860",
+      "quellen": [
+        {
+          "werk": "Neuregulin 1–erbB Signaling Is Necessary for Normal Myelination and Sensory Function",
+          "fundstelle": "Ergebnisse zur Neuregulin-abhängigen ErbB-Phosphorylierung in Schwannzellen und zur Myelinisierung im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6674097/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P21860 · Receptor tyrosine-protein kinase erbB-3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P21860.json"
+        }
+      ]
+    },
+    {
+      "id": "UGT8",
+      "name": "Ceramid-Galactosyltransferase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Synthetisiert Galactosylceramid, ein wichtiges myelinassoziiertes Sphingolipid.",
+      "lokalisation": "ER-Membran",
+      "hgnc_symbol": "UGT8",
+      "hgnc_id": "HGNC:12555",
+      "uniprot_id": "Q16880",
+      "quellen": [
+        {
+          "werk": "Cloning, characterization, and expression of human ceramide galactosyltransferase cDNA",
+          "fundstelle": "Enzymaktivität nach Expression humaner UGT8-cDNA und Einordnung des Produkts Galactosylceramid als Bestandteil peripheren Myelins",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9125199/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q16880 · 2-hydroxyacylsphingosine 1-beta-galactosyltransferase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q16880.json"
+        }
+      ]
+    },
+    {
+      "id": "SLC16A1",
+      "name": "Monocarboxylattransporter MCT1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Ermöglicht protonengekoppelten Transport von Lactat und anderen Monocarboxylaten. Die Zuordnung zum Myelinkompartiment stammt aus Nagermodellen.",
+      "lokalisation": "Plasmamembran; nichtkompaktes Myelin im Mausmodell",
+      "hgnc_symbol": "SLC16A1",
+      "hgnc_id": "HGNC:10922",
+      "uniprot_id": "P53985",
+      "quellen": [
+        {
+          "werk": "Distribution of Monocarboxylate Transporters in the Peripheral Nervous System",
+          "fundstelle": "Ergebnisse zur Lokalisation von MCT1 im peripheren Nerv und in der Schwannzell-Myelindomäne des Nagermodells",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6605293/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P53985 · Monocarboxylate transporter 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P53985.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "nrg1",
+      "name": "Axonales Neuregulin-1",
+      "rolle": "Kontaktabhängiges Entwicklungssignal."
+    },
+    {
+      "id": "myelin",
+      "name": "Myelinisierungsprogramm",
+      "rolle": "Antwort der differenzierenden Schwann-Zelle."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Axonales Signal für die Myelinisierung",
+      "quellen": [
+        {
+          "werk": "Multi-omic identification of perineurial hyperplasia and lipid-associated nerve macrophages in human polyneuropathies",
+          "fundstelle": "Menschlicher Suralnerv, Atlas der myelinisierenden Schwann-Zellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12375038/"
+        },
+        {
+          "werk": "Disentangling glial diversity in peripheral nerves at single-nuclei resolution",
+          "fundstelle": "Ergänzende Immunfärbungen an menschlichem Ischiasnerv",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9060899/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MPZ (P25189) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P25189/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PMP22 (Q01453) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q01453/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ERBB3 (P21860) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P21860/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "UGT8 (Q16880) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q16880/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SLC16A1 (P53985) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P53985/entry"
+        },
+        {
+          "werk": "Distribution of Monocarboxylate Transporters in the Peripheral Nervous System",
+          "fundstelle": "MCT1 in nichtkompaktem Myelin von Schwann-Zellen der Maus",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6605293/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "nrg1",
+          "nach": "ERBB3",
+          "wirkung": "Aktiviert ErbB3 im Rezeptorkomplex mit ErbB2.",
+          "zellkontext": "Myelinisierende Schwann-Zelle"
+        },
+        {
+          "von": "ERBB3",
+          "nach": "myelin",
+          "wirkung": "Fördert differenzierungsabhängige Signalwege.",
+          "zellkontext": "Myelinisierende Schwann-Zelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Neurolemmocytus myelinisans",
+    "herkunftsgewebe": "Glia des peripheren Nervs. Eine myelinisierende Schwann-Zelle umhüllt ein Internodium eines Axons.",
+    "stoffwechselwege": [
+      {
+        "name": "Myelinlipidbiosynthese",
+        "beschreibung": "UGT8 überträgt Galactose aus UDP-Galactose auf Ceramid und bildet so Galactosylceramid. Dieses Lipid trägt zur besonderen Zusammensetzung des Myelins bei.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "UGT8 (Q16880) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q16880/entry"
+        }
+      },
+      {
+        "name": "Myelinproteinbiosynthese",
+        "beschreibung": "MPZ und PMP22 werden im sekretorischen Weg gebildet und in die sich mehrfach um das Axon legende Zellmembran eingebaut.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MPZ (P25189) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P25189/entry"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Welchen Teil eines Axons myelinisiert eine Schwann-Zelle?",
+        "antwort": "Ein einzelnes Internodium im peripheren Nerv.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9060899/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Protein vermittelt homophile Haftung kompakter Myelinlamellen?",
+        "antwort": "Myelinprotein Null, kodiert von MPZ.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P25189/entry"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Warum wird für Myelin besonders viel Lipid benötigt?",
+        "antwort": "Die Scheide besteht aus vielen übereinanderliegenden Membranwicklungen.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9060899/"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Welches Lipid erzeugt die Ceramid-Galactosyltransferase?",
+        "antwort": "Galactosylceramid.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q16880/entry"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Welche Folge hat ein Verlust kompakter Myelinlamellen für die Leitung?",
+        "antwort": "Die elektrische Isolation sinkt, wodurch saltatorische Erregungsleitung langsamer werden oder ausfallen kann.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P25189/entry"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was bewirkt ein fehlender ErbB2-Partner für das Signal eines gebundenen ErbB3-Liganden?",
+        "antwort": "Die Weiterleitung wird beeinträchtigt, weil ErbB3 für starke Tyrosinkinase-Aktivität auf einen Partner angewiesen ist.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P21860/entry"
+      }
+    ]
+  }
+}

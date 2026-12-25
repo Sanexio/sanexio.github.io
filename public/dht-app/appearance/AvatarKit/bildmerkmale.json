@@ -1,0 +1,564 @@
+{
+  "ada-portrait.png": {
+    "title": "Frau, 28 Jahre, athletisch",
+    "gender": "w",
+    "tone": 1,
+    "age": [
+      28,
+      28
+    ],
+    "ageGroup": "young",
+    "build": "athletic"
+  },
+  "atlas-portrait.png": {
+    "title": "Mann, 30 Jahre, athletisch",
+    "gender": "m",
+    "tone": 1,
+    "age": [
+      30,
+      30
+    ],
+    "ageGroup": "young",
+    "build": "athletic"
+  },
+  "figur10-portrait.png": {
+    "title": "Frau, 60 Jahre, kräftig",
+    "gender": "w",
+    "tone": 1,
+    "age": [
+      60,
+      60
+    ],
+    "ageGroup": "older",
+    "build": "broad"
+  },
+  "figur11-portrait.png": {
+    "title": "Frau, 22 Jahre, zierlich",
+    "gender": "w",
+    "tone": 4,
+    "age": [
+      22,
+      22
+    ],
+    "ageGroup": "young",
+    "build": "slim"
+  },
+  "figur12-portrait.png": {
+    "title": "Frau, 75 Jahre",
+    "gender": "w",
+    "tone": 1,
+    "age": [
+      75,
+      75
+    ],
+    "ageGroup": "older",
+    "build": "middle"
+  },
+  "leon-portrait.png": {
+    "title": "Mann, 25 Jahre, schlank",
+    "gender": "m",
+    "tone": 3,
+    "age": [
+      25,
+      25
+    ],
+    "ageGroup": "young",
+    "build": "slim"
+  },
+  "mara-portrait.png": {
+    "title": "Frau, 40 Jahre",
+    "gender": "w",
+    "tone": 3,
+    "age": [
+      40,
+      40
+    ],
+    "ageGroup": "adult",
+    "build": "middle"
+  },
+  "milan-portrait.png": {
+    "title": "Mann, 40 Jahre",
+    "gender": "m",
+    "tone": 1,
+    "age": [
+      40,
+      40
+    ],
+    "ageGroup": "adult",
+    "build": "middle"
+  },
+  "noah-portrait.png": {
+    "title": "Mann, 35 Jahre",
+    "gender": "m",
+    "tone": 4,
+    "age": [
+      35,
+      35
+    ],
+    "ageGroup": "young",
+    "build": "middle"
+  },
+  "oskar-portrait.png": {
+    "title": "Mann, 55 Jahre, kräftig",
+    "gender": "m",
+    "tone": 1,
+    "age": [
+      55,
+      55
+    ],
+    "ageGroup": "adult",
+    "build": "broad"
+  },
+  "tessa-portrait.png": {
+    "title": "Frau, 33 Jahre",
+    "gender": "w",
+    "tone": 2,
+    "age": [
+      33,
+      33
+    ],
+    "ageGroup": "young",
+    "build": "middle"
+  },
+  "viktor-portrait.png": {
+    "title": "Mann, 70 Jahre",
+    "gender": "m",
+    "tone": 2,
+    "age": [
+      70,
+      70
+    ],
+    "ageGroup": "older",
+    "build": "middle"
+  },
+  "jugend-ostasien-m.webp": {
+    "title": "Junge, 15 J., Ostasien",
+    "gender": "m",
+    "tone": 1,
+    "age": [
+      15,
+      15
+    ],
+    "ageGroup": "child",
+    "build": "slim"
+  },
+  "kind-afrika-w.webp": {
+    "title": "Mädchen, 9 J., Afrika",
+    "gender": "w",
+    "tone": 4,
+    "age": [
+      9,
+      9
+    ],
+    "ageGroup": "child",
+    "build": "middle"
+  },
+  "erwachsen-untergewicht-w.webp": {
+    "title": "Frau, 50er, sehr schlank",
+    "gender": "w",
+    "tone": 1,
+    "age": [
+      50,
+      59
+    ],
+    "ageGroup": "adult",
+    "build": "slim"
+  },
+  "erwachsen-athlet-m.webp": {
+    "title": "Mann, 30er, muskulös",
+    "gender": "m",
+    "tone": 4,
+    "age": [
+      30,
+      39
+    ],
+    "ageGroup": "young",
+    "build": "athletic"
+  },
+  "erwachsen-hochwuchs-m.webp": {
+    "title": "Mann, 20er, sehr groß",
+    "gender": "m",
+    "tone": 1,
+    "age": [
+      20,
+      29
+    ],
+    "ageGroup": "young",
+    "build": "slim"
+  },
+  "erwachsen-schwanger-w.webp": {
+    "title": "Frau, 30er, schwanger",
+    "gender": "w",
+    "tone": 3,
+    "age": [
+      30,
+      39
+    ],
+    "ageGroup": "young"
+  },
+  "erwachsen-albinismus-m.webp": {
+    "title": "Mann, jung, Albinismus",
+    "gender": "m",
+    "tone": 0,
+    "build": "slim"
+  },
+  "erwachsen-horn-afrika-w.webp": {
+    "title": "Frau, 30er, Horn von Afrika",
+    "gender": "w",
+    "tone": 4,
+    "age": [
+      30,
+      39
+    ],
+    "ageGroup": "young"
+  },
+  "erwachsen-vitiligo-w.webp": {
+    "title": "Frau, 30er, Vitiligo",
+    "gender": "w",
+    "tone": 4,
+    "age": [
+      30,
+      39
+    ],
+    "ageGroup": "young",
+    "build": "slim"
+  },
+  "erwachsen-rollstuhl-m.webp": {
+    "title": "Mann, 30er, Rollstuhl",
+    "gender": "m",
+    "tone": 3,
+    "age": [
+      30,
+      39
+    ],
+    "ageGroup": "young"
+  },
+  "erwachsen-osteuropa-w.webp": {
+    "title": "Frau, 40er, Osteuropa",
+    "gender": "w",
+    "tone": 1,
+    "age": [
+      40,
+      49
+    ],
+    "ageGroup": "adult",
+    "build": "slim"
+  },
+  "erwachsen-nordafrika-w.webp": {
+    "title": "Frau, 20er, Nordafrika, Hijab",
+    "gender": "w",
+    "tone": 2,
+    "age": [
+      20,
+      29
+    ],
+    "ageGroup": "young"
+  },
+  "erwachsen-suedeuropa-m.webp": {
+    "title": "Mann, 20er, Südeuropa",
+    "gender": "m",
+    "tone": 2,
+    "age": [
+      20,
+      29
+    ],
+    "ageGroup": "young",
+    "build": "middle"
+  },
+  "senior-ostasien-w.webp": {
+    "title": "Frau, 80er, Ostasien",
+    "gender": "w",
+    "tone": 1,
+    "age": [
+      80,
+      89
+    ],
+    "ageGroup": "older",
+    "build": "slim"
+  },
+  "senior-nordeuropa-m.webp": {
+    "title": "Mann, 70er, Nordeuropa",
+    "gender": "m",
+    "tone": 1,
+    "age": [
+      70,
+      79
+    ],
+    "ageGroup": "older",
+    "build": "slim"
+  },
+  "erwachsen-ostasien-m.webp": {
+    "title": "Mann, 20er, Ostasien",
+    "gender": "m",
+    "tone": 1,
+    "age": [
+      20,
+      29
+    ],
+    "ageGroup": "young",
+    "build": "middle"
+  },
+  "erwachsen-ostafrika-w.webp": {
+    "title": "Frau, 20er, Ostafrika",
+    "gender": "w",
+    "tone": 5,
+    "age": [
+      20,
+      29
+    ],
+    "ageGroup": "young",
+    "build": "slim"
+  },
+  "senior-suedasien-m.webp": {
+    "title": "Mann, 60er, Südasien, Turban",
+    "gender": "m",
+    "tone": 2,
+    "age": [
+      60,
+      69
+    ],
+    "ageGroup": "older",
+    "build": "middle"
+  },
+  "erwachsen-westafrika-m.webp": {
+    "title": "Mann, 40er, Westafrika",
+    "gender": "m",
+    "tone": 4,
+    "age": [
+      40,
+      49
+    ],
+    "ageGroup": "adult",
+    "build": "middle"
+  },
+  "erwachsen-suedostasien-w.webp": {
+    "title": "Frau, 30er, Südostasien",
+    "gender": "w",
+    "tone": 2,
+    "age": [
+      30,
+      39
+    ],
+    "ageGroup": "young",
+    "build": "slim"
+  },
+  "erwachsen-westafrika-muskel-m.webp": {
+    "title": "Mann, 20er, Westafrika, muskulös",
+    "gender": "m",
+    "tone": 5,
+    "age": [
+      20,
+      29
+    ],
+    "ageGroup": "young",
+    "build": "athletic"
+  },
+  "hochbetagt-kyphose-w.webp": {
+    "title": "Frau, 90er",
+    "gender": "w",
+    "tone": 1,
+    "age": [
+      90,
+      99
+    ],
+    "ageGroup": "older",
+    "build": "slim"
+  },
+  "kind6-ostafrika-m.webp": {
+    "title": "Junge, 6 Jahre, Ostafrika",
+    "gender": "m",
+    "tone": 4,
+    "age": [
+      6,
+      6
+    ],
+    "ageGroup": "child",
+    "build": "middle"
+  },
+  "kind12-suedostasien-w.webp": {
+    "title": "Mädchen, 12 Jahre, Südostasien",
+    "gender": "w",
+    "tone": 1,
+    "age": [
+      12,
+      12
+    ],
+    "ageGroup": "child",
+    "build": "slim"
+  },
+  "senior-hoergeraet-m.webp": {
+    "title": "Mann, 60er",
+    "gender": "m",
+    "tone": 1,
+    "age": [
+      60,
+      69
+    ],
+    "ageGroup": "older",
+    "build": "middle"
+  },
+  "erwachsen-unterarmamputation-m.webp": {
+    "title": "Mann, 40er, Unterarmamputation",
+    "gender": "m",
+    "tone": 3,
+    "age": [
+      40,
+      49
+    ],
+    "ageGroup": "adult",
+    "build": "middle"
+  },
+  "erwachsen-blind-w.webp": {
+    "title": "Frau, 30er, Langstock",
+    "gender": "w",
+    "tone": 1,
+    "age": [
+      30,
+      39
+    ],
+    "ageGroup": "young",
+    "build": "slim"
+  },
+  "erwachsen-ozeanien-w.webp": {
+    "title": "Frau, 40er, Ozeanien, kräftig",
+    "gender": "w",
+    "tone": 3,
+    "age": [
+      40,
+      49
+    ],
+    "ageGroup": "adult",
+    "build": "broad"
+  },
+  "erwachsen-beinprothese-w.webp": {
+    "title": "Frau, 20er, Unterschenkelprothese",
+    "gender": "w",
+    "tone": 2,
+    "age": [
+      20,
+      29
+    ],
+    "ageGroup": "young",
+    "build": "athletic"
+  },
+  "erwachsen-achondroplasie-m.webp": {
+    "title": "Mann, 30er, Kleinwuchs",
+    "gender": "m",
+    "tone": 1,
+    "age": [
+      30,
+      39
+    ],
+    "ageGroup": "young"
+  },
+  "erwachsen-adipositas-w.webp": {
+    "title": "Frau, 30er, kräftig",
+    "gender": "w",
+    "tone": 3,
+    "age": [
+      30,
+      39
+    ],
+    "ageGroup": "young",
+    "build": "broad"
+  },
+  "erwachsen-adipositas-m.webp": {
+    "title": "Mann, 50er, sehr kräftig",
+    "gender": "m",
+    "tone": 1,
+    "age": [
+      50,
+      59
+    ],
+    "ageGroup": "adult",
+    "build": "full"
+  },
+  "senior-suedasien-w.webp": {
+    "title": "Frau, 60er, Südasien",
+    "gender": "w",
+    "tone": 3,
+    "age": [
+      60,
+      69
+    ],
+    "ageGroup": "older",
+    "build": "middle"
+  },
+  "erwachsen-arktis-w.webp": {
+    "title": "Frau, 50er, Arktis",
+    "gender": "w",
+    "tone": 1,
+    "age": [
+      50,
+      59
+    ],
+    "ageGroup": "adult",
+    "build": "middle"
+  },
+  "erwachsen-zentralasien-w.webp": {
+    "title": "Frau, 20er, Zentralasien",
+    "gender": "w",
+    "tone": 1,
+    "age": [
+      20,
+      29
+    ],
+    "ageGroup": "young",
+    "build": "slim"
+  },
+  "erwachsen-vorderasien-m.webp": {
+    "title": "Mann, 40er, Vorderasien",
+    "gender": "m",
+    "tone": 2,
+    "age": [
+      40,
+      49
+    ],
+    "ageGroup": "adult",
+    "build": "middle"
+  },
+  "erwachsen-anden-m.webp": {
+    "title": "Mann, 50er, Anden, indigen",
+    "gender": "m",
+    "tone": 3,
+    "age": [
+      50,
+      59
+    ],
+    "ageGroup": "adult",
+    "build": "broad"
+  },
+  "erwachsen-australien-m.webp": {
+    "title": "Mann, 30er, Australien, indigen",
+    "gender": "m",
+    "tone": 4,
+    "age": [
+      30,
+      39
+    ],
+    "ageGroup": "young",
+    "build": "middle"
+  },
+  "erwachsen-karibik-m.webp": {
+    "title": "Mann, 20er, Karibik",
+    "gender": "m",
+    "tone": 4,
+    "age": [
+      20,
+      29
+    ],
+    "ageGroup": "young",
+    "build": "slim"
+  },
+  "erwachsen-lateinamerika-w.webp": {
+    "title": "Frau, 30er, Lateinamerika",
+    "gender": "w",
+    "tone": 2,
+    "age": [
+      30,
+      39
+    ],
+    "ageGroup": "young",
+    "build": "middle"
+  }
+}

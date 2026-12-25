@@ -1,0 +1,169 @@
+#view { position: relative; }
+#view:focus-visible { outline: 3px solid #08594f; outline-offset: -3px; }
+#physio-lab-panel {
+  line-height: 1.45;
+  border-top: 1px solid #86a59e;
+  padding-top: .65rem;
+}
+#physio-lab-panel h3 { margin: 0 0 .25rem; }
+#physio-lab-panel .lab-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .5rem 1rem;
+}
+#physio-lab-panel .lab-readout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: .4rem 1rem;
+  align-items: start;
+}
+#physio-lab-panel .lab-readout > :empty:not(.lab-reading-announcement) { display: none; }
+#physio-lab-panel .lab-invalid-input {
+  grid-column: 1 / -1;
+  margin: .55rem 0;
+  padding-inline-start: .65rem;
+  border-inline-start: .2rem solid currentColor;
+}
+#organ-lab { max-width: 100%; }
+#physio-lab-panel label { display: block; }
+#physio-lab-panel input, #physio-lab-panel select { width: 100%; }
+#physio-lab-panel .lab-input-value { float: right; font-variant-numeric: tabular-nums; }
+#physio-lab-panel dl { margin: .55rem 0; }
+#physio-lab-panel dl > div { display: flex; justify-content: space-between; gap: .5em; }
+#physio-lab-panel dt { min-inline-size: 0; overflow-wrap: anywhere; }
+#physio-lab-panel dd { white-space: nowrap; margin-left: 0; font-variant-numeric: tabular-nums; }
+#physio-lab-panel canvas { width: 100%; height: auto; }
+#physio-lab-panel details { margin: .45rem 0; }
+#physio-lab-panel .lab-curve-values summary { min-height: 24px; }
+#physio-lab-panel .lab-curve-values table {
+  width: 100%;
+  margin: .4rem 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-variant-numeric: tabular-nums;
+}
+#physio-lab-panel .lab-curve-values caption { text-align: left; font-weight: 600; }
+#physio-lab-panel .lab-curve-values th,
+#physio-lab-panel .lab-curve-values td {
+  border-bottom: 1px solid #86a59e;
+  padding: .2rem .4rem;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+#physio-lab-badge {
+  position: absolute;
+  top: .7rem;
+  left: .7rem;
+  max-width: calc(100% - 1.4rem);
+  z-index: 1;
+  pointer-events: none;
+  background: #f0faf7;
+  color: #174e43;
+  border: 1px solid #92b3ab;
+  border-radius: .45rem;
+  padding: .3rem .55rem;
+  font: 600 .8rem system-ui;
+}
+
+#lab-directory { margin: .5rem 0; }
+#lab-directory input[type="search"] {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 22rem;
+}
+#lab-directory [data-lab-level-filter]:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem;
+  margin: .35rem 0;
+}
+#lab-directory [data-lab-level-filter] select { min-height: 44px; }
+#lab-directory button { margin: .25rem .25rem 0 0; max-inline-size: 100%; overflow-wrap: anywhere; }
+#physio-lab-panel img { display: block; max-width: 100%; max-height: 24rem; margin-top: .5rem; }
+#lab-directory button,
+#physio-lab-panel .lab-path button { min-height: 44px; }
+#physio-lab-panel .lab-path p { margin: .65rem 0 .25rem; font-weight: 600; }
+#physio-lab-panel .lab-path button { margin: 0 .25rem .25rem 0; }
+#physio-lab-panel [data-lab-self-test] p { margin: .65rem 0 .2rem; }
+#physio-lab-panel [data-lab-self-test] details { margin: 0 0 .5rem .75rem; }
+#physio-lab-panel summary:focus-visible,
+#physio-lab-panel button:focus-visible,
+#physio-lab-panel input:focus-visible,
+#physio-lab-panel select:focus-visible,
+#lab-directory input:focus-visible,
+#lab-directory select:focus-visible,
+#lab-directory button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+[data-lab-search-status]:empty { margin: 0; }
+
+#physio-lab-panel .lab-vignette {
+  border-inline-start: .2rem solid currentColor;
+  padding-inline-start: .65rem;
+}
+
+/* Available to assistive technology without changing the visible layout. */
+#physio-lab-panel .lab-reading-announcement {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.physio-card {
+  margin-block: .75rem;
+  padding: .8rem 1rem;
+  background: #f0faf7;
+  border: 1px solid #86a59e;
+  border-radius: .55rem;
+  line-height: 1.4;
+}
+.physio-card h3 { margin: 0 0 .4rem; }
+.physio-card p { margin: .55rem 0; }
+.physio-card output { display: block; font-variant-numeric: tabular-nums; }
+.physio-card input[type="range"] { display: block; width: min(100%, 20rem); }
+.physio-key-value { font-size: 1.1rem; font-weight: 650; color: #134d45; }
+.physio-curve { display: grid; justify-items: start; gap: .25rem; }
+.physio-curve label { width: 100%; }
+.physio-feedback { border-inline-start: .2rem solid #41847a; padding: .5rem .75rem; background: #e6f4f0; }
+.physio-feedback ol { margin: .4rem 0; padding-inline-start: 1.35rem; }
+.physio-feedback small { display: block; margin-top: .25rem; }
+.physio-measures { display: grid; gap: .35rem; }
+.physio-measures dt { font-weight: 600; }
+.physio-measures dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+.physio-cycle-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.physio-cycle-table caption { text-align: left; font-weight: 650; }
+.physio-cycle-table :is(td, th) { padding: .3rem .2rem; border-bottom: 1px solid #aac5bf; text-align: right; }
+.physio-cycle-table th:first-child { text-align: left; }
+
+@media (min-width: 760px) {
+  .physio-stage:has(#physio-card-pulswelle:not([hidden])) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: .75rem;
+    align-items: start;
+  }
+  #physio-card-pulswelle { margin-top: 0; }
+}
+
+.physio-animation {
+  margin-block: 1rem;
+  padding: .8rem;
+  border: 1px solid #96aeb5;
+  border-radius: .65rem;
+}
+.physio-animation h4 { margin: 0 0 .65rem; }
+.physio-animation-bilder {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: .75rem;
+}
+.physio-animation-bilder figure { margin: 0; min-width: 0; }
+.physio-animation-bilder figcaption { font-size: .85rem; }
+.physio-animation-bilder canvas { display: block; border-radius: .35rem; }
+.physio-animation details { margin-top: .65rem; }

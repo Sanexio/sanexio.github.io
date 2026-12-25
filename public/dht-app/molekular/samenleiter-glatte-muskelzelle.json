@@ -1,0 +1,303 @@
+{
+  "id": "samenleiter-glatte-muskelzelle",
+  "titel": "Samenleiter · Glatte Samenleitermuskelzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "samenleiter-glatte-muskelzelle",
+      "name": "Glatte Samenleitermuskelzelle",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "ACTA2",
+        "MYH11"
+      ],
+      "funktion": "Erzeugt bei sympathischer Aktivierung die Kontraktionen für den Spermientransport während der Emission.",
+      "molekuel_ids": [
+        "ADRA1A",
+        "ITPR1",
+        "MYH11",
+        "ATP2A2",
+        "p2rx1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "sr",
+      "typ": "Sarkoplasmatisches Retikulum",
+      "funktion": "Speichert Ca²⁺ für die Kopplung von Rezeptorsignal und Kontraktion.",
+      "zelltyp_ids": [
+        "samenleiter-glatte-muskelzelle"
+      ],
+      "molekuel_ids": [
+        "ITPR1",
+        "ATP2A2"
+      ]
+    },
+    {
+      "id": "mitochondrien",
+      "typ": "Mitochondrien",
+      "funktion": "Liefern ATP für Muskelkontraktion und Erholung.",
+      "zelltyp_ids": [
+        "samenleiter-glatte-muskelzelle"
+      ],
+      "molekuel_ids": []
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "ADRA1A",
+      "name": "α₁A-Adrenozeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Vermittelt die noradrenalinabhängige Kontraktion.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "ADRA1A",
+      "hgnc_id": "HGNC:277",
+      "uniprot_id": "P35348",
+      "quellen": [
+        {
+          "werk": "Amobi et al. (1999)",
+          "fundstelle": "Ergebnisse zur α₁A-vermittelten Kontraktion isolierter menschlicher Längs- und Ringmuskulatur des Samenleiters",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10079004/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P35348 · Alpha-1A adrenergic receptor · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P35348.json"
+        }
+      ]
+    },
+    {
+      "id": "ITPR1",
+      "name": "IP₃-Rezeptor 1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Leitet bei IP₃-Bindung Ca²⁺ aus dem Speicher ins Zytosol. Referenz der allgemeinen Gq-Kopplung glatter Muskulatur.",
+      "lokalisation": "Membran des sarkoplasmatischen Retikulums",
+      "hgnc_symbol": "ITPR1",
+      "hgnc_id": "HGNC:6180",
+      "uniprot_id": "Q14643",
+      "quellen": [
+        {
+          "werk": "FKBP12 depletion leads to loss of sarcoplasmic reticulum Ca(2+) stores in rat vas deferens",
+          "fundstelle": "Identifikation von IP₃R1 und IP₃R3 und Analyse der calciumfreisetzenden Kanäle im sarkoplasmatischen Retikulum des Rattensamenleiters",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19234362/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q14643 · Inositol 1,4,5-trisphosphate-gated calcium channel ITPR1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q14643.json"
+        }
+      ]
+    },
+    {
+      "id": "MYH11",
+      "name": "Glattmuskel-Myosin, schwere Kette",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Wandelt ATP-Umsatz in kontraktile Kraft um.",
+      "lokalisation": "Kontraktiler Apparat",
+      "hgnc_symbol": "MYH11",
+      "hgnc_id": "HGNC:7569",
+      "uniprot_id": "P35749",
+      "quellen": [
+        {
+          "werk": "A high-resolution anatomical ontology of the developing murine genitourinary tract",
+          "fundstelle": "In-situ-Nachweis der kontraktilen Myosin-Schwerkette Myh11 in der glatten Muskelschicht des adulten Maussamenleiters",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2117077/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P35749 · Myosin-11 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P35749.json"
+        }
+      ]
+    },
+    {
+      "id": "ATP2A2",
+      "name": "SERCA2",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Transportiert Ca²⁺ bei ATP-Umsatz zurück ins Retikulum und unterstützt die Rückkehr zum ruhenden Muskeltonus.",
+      "lokalisation": "Membran des sarkoplasmatischen Retikulums",
+      "hgnc_symbol": "ATP2A2",
+      "hgnc_id": "HGNC:812",
+      "uniprot_id": "P16615",
+      "quellen": [
+        {
+          "werk": "Adaptive expression pattern of different proteins involved in cellular calcium homeostasis in denervated rat vas deferens",
+          "fundstelle": "Messungen der ATPase-Aktivität und thapsigarginempfindlichen Calciumaufnahme ins sarkoplasmatische Retikulum des Rattensamenleiters",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16289527/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P16615 · Sarcoplasmic/endoplasmic reticulum calcium ATPase 2 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P16615.json"
+        }
+      ]
+    },
+    {
+      "id": "p2rx1",
+      "name": "P2X1-Rezeptor",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "P2X1 wandelt das von sympathischen Nerven mitfreigesetzte ATP in einen depolarisierenden Kationenstrom um, der zur Kontraktion der menschlichen Samenleitermuskulatur beiträgt. [The purinergic component of human vas deferens contraction. UniProtKB P51575, Function.]",
+      "hgnc_symbol": "P2RX1",
+      "hgnc_id": "HGNC:8533",
+      "uniprot_id": "P51575",
+      "id_hinweis": "AlphaFold DB: AF-P51575-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "The purinergic component of human vas deferens contraction",
+          "fundstelle": "Organbadmessungen nach ATP- und Nervenstimulation sowie P2X1-Immunnachweis in humaner Samenleitermuskulatur",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16580377/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P51575 · P2X purinoceptor 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P51575.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "noradrenalin",
+      "name": "Noradrenalin",
+      "rolle": "Sympathischer Transmitter."
+    },
+    {
+      "id": "calcium",
+      "name": "Zytosolisches Ca²⁺",
+      "rolle": "Kontraktionssignal."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Sympathische Erregung der Samenleiterwand",
+      "quellen": [
+        {
+          "werk": "Quantification and distribution of alpha 1-adrenoceptor subtype mRNAs in human vas deferens",
+          "fundstelle": "ADRA1A in der menschlichen Muskelwand und funktionelle Kontraktion",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9401762/"
+        },
+        {
+          "werk": "Functional characterization of alpha1-adrenoceptor subtypes in longitudinal and circular muscle of human vas deferens",
+          "fundstelle": "Isolierte menschliche Längs- und Ringmuskulatur",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10079004/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ADRA1A (P35348) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P35348/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ITPR1 (Q14643) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q14643/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MYH11 (P35749) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P35749/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ATP2A2 (P16615) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P16615/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "noradrenalin",
+          "nach": "ADRA1A",
+          "wirkung": "Aktiviert den adrenergen Gq-gekoppelten Rezeptor.",
+          "zellkontext": "Glatte Samenleitermuskelzelle"
+        },
+        {
+          "von": "ADRA1A",
+          "nach": "ITPR1",
+          "wirkung": "Begünstigt über PLC die Bildung von IP₃ für die Speicherfreisetzung.",
+          "zellkontext": "Glatte Samenleitermuskelzelle"
+        },
+        {
+          "von": "ITPR1",
+          "nach": "calcium",
+          "wirkung": "Kann bei IP₃-Bindung den zytosolischen Ca²⁺-Spiegel erhöhen.",
+          "zellkontext": "Glatte Samenleitermuskelzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Myocytus levis ductus deferentis",
+    "herkunftsgewebe": "Glatte Längs- und Ringmuskulatur des Ductus deferens.",
+    "stoffwechselwege": [
+      {
+        "name": "Phosphoinositidumsatz",
+        "beschreibung": "Der α₁A-Rezeptor aktiviert Gq und Phospholipase C. Aus PIP₂ entstehen IP₃ und Diacylglycerol.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ADRA1A (P35348) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P35348/entry"
+        }
+      },
+      {
+        "name": "ATP-Umsatz der Kontraktion",
+        "beschreibung": "Ca²⁺-abhängige Phosphorylierung von Myosin-Leichtketten aktiviert Querbrücken. Das Myosin hydrolysiert ATP während des Kraftzyklus.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MYH11 (P35749) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P35749/entry"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Welche Wandschicht erzeugt die Transportkraft?",
+        "antwort": "Die glatte Muskelwand des Ductus deferens.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/10079004/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welcher adrenerge Subtyp dominiert in humanem Samenleitergewebe?",
+        "antwort": "Der α₁A-Adrenozeptor.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/9401762/"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Wie verbindet Gq den Rezeptor mit der Ca²⁺-Freisetzung?",
+        "antwort": "Die aktivierte Phospholipase C setzt IP₃ frei, das Ca²⁺-Kanäle im Retikulum öffnen kann.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P35348/entry"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wodurch wird Kraft in der Muskelzelle erzeugt?",
+        "antwort": "ATP-abhängige Interaktion des aktivierten Myosins mit Aktin.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P35749/entry"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Was geschieht mit der noradrenalinabhängigen Kontraktion, wenn α₁A blockiert ist?",
+        "antwort": "Die α₁A-vermittelte Antwort nimmt ab.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/10079004/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Warum kann Kontraktion auftreten, obwohl eine Zelle keine willkürliche motorische Endplatte hat?",
+        "antwort": "Ihre Erregung erfolgt über autonome Transmitter und Rezeptoren der glatten Muskulatur.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/9401762/"
+      }
+    ]
+  }
+}

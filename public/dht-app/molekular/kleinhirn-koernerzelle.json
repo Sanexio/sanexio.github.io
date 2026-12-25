@@ -1,0 +1,236 @@
+{
+  "id": "kleinhirn-koernerzelle",
+  "titel": "Kleinhirnrinde · Körnerzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "kleinhirn-koernerzelle",
+      "name": "Körnerzelle des Kleinhirns",
+      "praeparat_id": "kleinhirnrinde",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "GABRA6"
+      ],
+      "funktion": "Überträgt Moosfaserinformation über aufsteigende Axone und Parallelfasern in die Molekularschicht.",
+      "molekuel_ids": [
+        "GABRA6",
+        "slc17a7",
+        "gabrd",
+        "grin2c",
+        "kcnj6"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Postsynaptische Membran",
+      "funktion": "Bildet mit weiteren Untereinheiten einen GABA-gesteuerten Chloridkanal.",
+      "zelltyp_ids": [
+        "kleinhirn-koernerzelle"
+      ],
+      "molekuel_ids": [
+        "GABRA6"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "GABRA6",
+      "name": "GABA-A-Rezeptoruntereinheit α6",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Bildet mit weiteren Untereinheiten einen GABA-gesteuerten Chloridkanal.",
+      "lokalisation": "Postsynaptische Membran",
+      "hgnc_symbol": "GABRA6",
+      "hgnc_id": "HGNC:4080",
+      "uniprot_id": "Q16445",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "GBRA6_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q16445.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q16445"
+    },
+    {
+      "id": "slc17a7",
+      "name": "VGLUT1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "lokalisation": "Synaptische Vesikel der Parallelfasern",
+      "funktion": "VGLUT1 lädt Vesikel der Körnerzell-Parallelfasern mit Glutamat für die erregende Übertragung auf Purkinje- und Interneurone.",
+      "hgnc_symbol": "SLC17A7",
+      "hgnc_id": "HGNC:16704",
+      "uniprot_id": "Q9P2U7",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "VGLU1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9P2U7.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q9P2U7"
+    },
+    {
+      "id": "gabrd",
+      "name": "GABA-A-Rezeptor δ-Untereinheit",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Extrasynaptische Membran",
+      "funktion": "Die δ-Untereinheit bildet mit α6-haltigen GABA-A-Rezeptoren einen Weg für tonische Hemmung der Kleinhirn-Körnerzelle.",
+      "hgnc_symbol": "GABRD",
+      "hgnc_id": "HGNC:4084",
+      "uniprot_id": "O14764",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "GBRD_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O14764.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/O14764"
+    },
+    {
+      "id": "grin2c",
+      "name": "GluN2C",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Postsynaptische Membran",
+      "funktion": "GluN2C verleiht NMDA-Rezeptoren reifer Kleinhirn-Körnerzellen an Moosfasersynapsen eine vergleichsweise geringe Magnesiumblockade.",
+      "hgnc_symbol": "GRIN2C",
+      "hgnc_id": "HGNC:4587",
+      "uniprot_id": "Q14957",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "NMDE3_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q14957.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q14957"
+    },
+    {
+      "id": "kcnj6",
+      "name": "GIRK2",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "GIRK2 vermittelt in Kleinhirn-Körnerzellen G-Protein-abhängigen Kaliumausstrom und begrenzt dadurch ihre Erregbarkeit.",
+      "hgnc_symbol": "KCNJ6",
+      "hgnc_id": "HGNC:6267",
+      "uniprot_id": "P48051",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "KCNJ6_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P48051.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P48051"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Chloridleitfähigkeit",
+      "rolle": "GABA öffnet den pentameren Kanal und verändert die Chloridleitfähigkeit der Körnerzelle."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "GABAerge Kontrolle der Körnerzelle",
+      "quellen": [
+        {
+          "werk": "Human Protein Atlas",
+          "fundstelle": "Humanes Kleinhirn: Körnerschicht und Synapsenglomeruli",
+          "url": "https://v24.proteinatlas.org/humanproteome/brain/cerebellum"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q16445 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q16445.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "GABRA6",
+          "nach": "zellantwort",
+          "wirkung": "GABA öffnet den pentameren Kanal und verändert die Chloridleitfähigkeit der Körnerzelle.",
+          "zellkontext": "Körnerzelle des Kleinhirns"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Neuron granulare cerebelli",
+    "herkunftsgewebe": "Kleines erregendes Neuron der inneren Körnerschicht der Kleinhirnrinde.",
+    "stoffwechselwege": [
+      {
+        "name": "Glomerulärer Eingang",
+        "beschreibung": "Moosfaserendigungen und Körnerzelldendriten treffen mit Golgi-Endigungen in Glomeruli zusammen.",
+        "quelle": {
+          "werk": "Human Protein Atlas",
+          "fundstelle": "Humanes Kleinhirn: Körnerschicht und Synapsenglomeruli",
+          "url": "https://v24.proteinatlas.org/humanproteome/brain/cerebellum"
+        }
+      },
+      {
+        "name": "GABA-Rezeptorassemblierung",
+        "beschreibung": "Die α6-Untereinheit trägt in heteropentameren Rezeptoren zur GABA-vermittelten Hemmung bei.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q16445 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q16445.json"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "In welcher Schicht sitzen die Somata?",
+        "antwort": "In der Körnerschicht der Kleinhirnrinde.",
+        "beleg": "https://v24.proteinatlas.org/humanproteome/brain/cerebellum"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welche GABA-A-Untereinheit ist hier charakteristisch?",
+        "antwort": "α6, kodiert von GABRA6.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q16445.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Welche Fasern leiten den erregenden Eingang zu den Körnerzelldendriten?",
+        "antwort": "Moosfasern.",
+        "beleg": "https://v24.proteinatlas.org/humanproteome/brain/cerebellum"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Warum genügt eine α6-Untereinheit allein für den Kanalaufbau nicht?",
+        "antwort": "Der funktionelle Rezeptor besteht aus fünf Untereinheiten.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q16445.json"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Eine Aufnahme zeigt viele kleine, dicht gepackte Kerne unterhalb der Purkinje-Zellreihe. Welche Schicht ist das?",
+        "antwort": "Die Körnerschicht.",
+        "beleg": "https://v24.proteinatlas.org/humanproteome/brain/cerebellum"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Welcher Strom ändert sich unmittelbar durch Öffnung des α6-haltigen GABA-A-Rezeptors?",
+        "antwort": "Ein Anionenstrom, in erster Linie durch Chlorid.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q16445.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "id": "myometrium-myozyt",
+  "titel": "Glatte Muskelzelle des Myometriums",
+  "andockpunkte": [
+    {
+      "praeparat_id": "myometrium",
+      "lehrversuch_id": "birth-transition",
+      "bezug": "Sie ergänzt den Lehrversuch zum Geburtsübergang um die Oxytocinantwort und die Kopplung der Uterusmuskulatur."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "myometrium-myozyt",
+      "name": "Glatte Muskelzelle des Myometriums",
+      "praeparat_id": "myometrium",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "OXTR"
+      ],
+      "funktion": "Der Oxytocinrezeptor aktiviert über Gq und Phospholipase C die intrazelluläre Ca²⁺-Mobilisierung. Connexin 43 bildet interzelluläre Kanäle, die zur elektrischen Kopplung der Myozyten beitragen.",
+      "molekuel_ids": [
+        "oxtr",
+        "gja1",
+        "ano1",
+        "trpv4",
+        "cacna1c"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "myometrium-myozyt-1",
+      "typ": "Plasmamembran",
+      "funktion": "Der Oxytocinrezeptor aktiviert über Gq und Phospholipase C die intrazelluläre Ca²⁺-Mobilisierung.",
+      "zelltyp_ids": [
+        "myometrium-myozyt"
+      ],
+      "molekuel_ids": [
+        "oxtr"
+      ]
+    },
+    {
+      "id": "myometrium-myozyt-2",
+      "typ": "Gap Junction",
+      "funktion": "Connexin 43 bildet interzelluläre Kanäle, die zur elektrischen Kopplung der Myozyten beitragen.",
+      "zelltyp_ids": [
+        "myometrium-myozyt"
+      ],
+      "molekuel_ids": [
+        "gja1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "oxtr",
+      "name": "OXTR",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Der Oxytocinrezeptor aktiviert über Gq und Phospholipase C die intrazelluläre Ca²⁺-Mobilisierung.",
+      "hgnc_symbol": "OXTR",
+      "hgnc_id": "HGNC:8529",
+      "uniprot_id": "P30559",
+      "quellen": [
+        {
+          "werk": "Oxytocin-stimulated capacitative calcium entry in human myometrial cells",
+          "fundstelle": "Calciummessungen in humanen Myometriumzellen nach Oxytocin und nach Hemmung der Phospholipase C",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10454695/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P30559 · Oxytocin receptor · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P30559.json"
+        }
+      ]
+    },
+    {
+      "id": "gja1",
+      "name": "GJA1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Connexin 43 bildet interzelluläre Kanäle, die zur elektrischen Kopplung der Myozyten beitragen.",
+      "hgnc_symbol": "GJA1",
+      "hgnc_id": "HGNC:4274",
+      "uniprot_id": "P17302",
+      "quellen": [
+        {
+          "werk": "Multiple connexins localized to individual gap-junctional plaques in human myometrial smooth muscle",
+          "fundstelle": "Immunogold-Elektronenmikroskopie mit Connexin 43 in elektrisch koppelnden Gap-Junction-Plaques des menschlichen Myometriums",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11455618/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P17302 · Gap junction alpha-1 protein · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P17302.json"
+        }
+      ]
+    },
+    {
+      "id": "ano1",
+      "name": "TMEM16A",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "ANO1 öffnet bei steigendem intrazellulärem Kalzium einen Chloridkanal, dessen Strom die Erregung der Myometriumzelle während der Kontraktion verstärken kann. [Anoctamin Channels in Human Myometrium · humanes Schwangerschaftsmyometrium. UniProtKB Q5XXA6, Function.]",
+      "hgnc_symbol": "ANO1",
+      "hgnc_id": "HGNC:21625",
+      "uniprot_id": "Q5XXA6",
+      "id_hinweis": "AlphaFold DB: AF-Q5XXA6-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Wu et al. · Anoctamin Channels in Human Myometrium",
+          "fundstelle": "Ergebnisse zur ANO1-Expression und zum Beitrag kalziumaktivierter Chloridkanäle zur Kontraktilität des humanen Myometriums",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/31908010/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q5XXA6 · Anoctamin-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q5XXA6.json"
+        }
+      ]
+    },
+    {
+      "id": "trpv4",
+      "name": "TRPV4",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "TRPV4 kann Kalzium in die Myometriumzelle einströmen lassen und dadurch zur kalziumabhängigen Kontraktionsantwort beitragen. [Anoctamin Channels in Human Myometrium · humanes Schwangerschaftsmyometrium. UniProtKB Q9HBA0, Function.]",
+      "hgnc_symbol": "TRPV4",
+      "hgnc_id": "HGNC:18083",
+      "uniprot_id": "Q9HBA0",
+      "id_hinweis": "AlphaFold DB: AF-Q9HBA0-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Activation of TRPV4 channels leads to a consistent tocolytic effect on human myometrial tissues",
+          "fundstelle": "Calciumeinstrom und Effekte auf die Kontraktilität in menschlichem Myometrium, im Versuchsaufbau überwog die indirekte Kontraktionshemmung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7941160/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9HBA0 · Transient receptor potential cation channel subfamily V member 4 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HBA0.json"
+        }
+      ]
+    },
+    {
+      "id": "cacna1c",
+      "name": "CaV1.2",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "CaV1.2 liefert als spannungsabhängiger L-Typ-Kalziumkanal den Kalziumeinstrom, der die elektromechanische Kopplung im Myometrium unterstützt. [Anoctamin Channels in Human Myometrium · humanes Schwangerschaftsmyometrium. UniProtKB Q13936, Function.]",
+      "hgnc_symbol": "CACNA1C",
+      "hgnc_id": "HGNC:1390",
+      "uniprot_id": "Q13936",
+      "id_hinweis": "AlphaFold DB: AF-Q13936-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Activation of TRPV4 channels leads to a consistent tocolytic effect on human myometrial tissues",
+          "fundstelle": "Elektrophysiologie und Kraftmessungen zur Rolle der L-Typ-Calciumkanäle bei der Kontraktion des menschlichen Myometriums",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7941160/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q13936 · Voltage-dependent L-type calcium channel subunit alpha-1C · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13936.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "ziel-1",
+      "name": "Oxytocin-Signal",
+      "rolle": "Der Oxytocinrezeptor aktiviert über Gq und Phospholipase C die intrazelluläre Ca²⁺-Mobilisierung."
+    },
+    {
+      "id": "ziel-2",
+      "name": "Benachbarter Myozyt",
+      "rolle": "Connexin 43 bildet interzelluläre Kanäle, die zur elektrischen Kopplung der Myozyten beitragen."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "myometrium-myozyt-weg",
+      "name": "Glatte Muskelzelle des Myometriums und Organfunktion",
+      "quellen": [
+        {
+          "werk": "Wu et al.",
+          "fundstelle": "Abb. 2B und Tabelle S2 · Transkriptome am Termin und außerhalb der Schwangerschaft",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/31908010/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "OXTR · Funktion und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P30559.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "GJA1 · Funktion und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P17302.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "oxtr",
+          "nach": "ziel-1",
+          "wirkung": "Der Oxytocinrezeptor aktiviert über Gq und Phospholipase C die intrazelluläre Ca²⁺-Mobilisierung.",
+          "zellkontext": "Glatte Muskelzelle des Myometriums"
+        },
+        {
+          "von": "gja1",
+          "nach": "ziel-2",
+          "wirkung": "Connexin 43 bildet interzelluläre Kanäle, die zur elektrischen Kopplung der Myozyten beitragen.",
+          "zellkontext": "Glatte Muskelzelle des Myometriums"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "myometrium-myozyt-rechnung",
+      "molekuel_id": "oxtr",
+      "modelltyp": "Kompartiment",
+      "formel": "(faktor - basis) * skala",
+      "kontext": "Die publizierten mRNA-Gruppenquotienten für GJA1 (2,9) und OXTR (156) vergleichen terminnahe mit nichtschwangeren Myometriumproben. Faktor 1 steht für die Referenz. Die Umrechnung quantifiziert RNA-Gruppenunterschiede. Kontraktionskraft und einzelne Zellen erfordern eigene Messungen.",
+      "parameter": [
+        {
+          "name": "faktor",
+          "einheit": "Quotient",
+          "normalwert": 1,
+          "bereich": {
+            "min": 1,
+            "max": 156,
+            "bedeutung": "Rechenfenster der drei belegten beziehungsweise deklarierten Fälle."
+          },
+          "quelle": {
+            "werk": "Wu et al.",
+            "fundstelle": "Abb. 2B und Tabelle S2 · mittlerer Fold Change",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/31908010/"
+          }
+        },
+        {
+          "name": "basis",
+          "einheit": "Quotient",
+          "normalwert": 1,
+          "bereich": {
+            "min": 1,
+            "max": 1,
+            "bedeutung": "Referenzposition oder fester Umrechnungswert."
+          },
+          "quelle": {
+            "werk": "Wu et al.",
+            "fundstelle": "Abb. 2B und Tabelle S2 · mittlerer Fold Change",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/31908010/"
+          }
+        },
+        {
+          "name": "skala",
+          "einheit": "Prozent pro Quotient",
+          "normalwert": 100,
+          "bereich": {
+            "min": 100,
+            "max": 100,
+            "bedeutung": "Referenzposition oder fester Umrechnungswert."
+          },
+          "quelle": {
+            "werk": "Wu et al.",
+            "fundstelle": "Abb. 2B und Tabelle S2 · mittlerer Fold Change",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/31908010/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "faktor": "1"
+          },
+          "erwartet": 0,
+          "einheit": "% Änderung",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die publizierten mRNA-Gruppenquotienten für GJA1 (2,9) und OXTR (156) vergleichen terminnahe mit nichtschwangeren Myometriumproben. Faktor 1 steht für die Referenz. Die Umrechnung quantifiziert RNA-Gruppenunterschiede. Kontraktionskraft und einzelne Zellen erfordern eigene Messungen."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "faktor": "2.9"
+          },
+          "erwartet": 190,
+          "einheit": "% Änderung",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die publizierten mRNA-Gruppenquotienten für GJA1 (2,9) und OXTR (156) vergleichen terminnahe mit nichtschwangeren Myometriumproben. Faktor 1 steht für die Referenz. Die Umrechnung quantifiziert RNA-Gruppenunterschiede. Kontraktionskraft und einzelne Zellen erfordern eigene Messungen."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "faktor": "156"
+          },
+          "erwartet": 15500,
+          "einheit": "% Änderung",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die publizierten mRNA-Gruppenquotienten für GJA1 (2,9) und OXTR (156) vergleichen terminnahe mit nichtschwangeren Myometriumproben. Faktor 1 steht für die Referenz. Die Umrechnung quantifiziert RNA-Gruppenunterschiede. Kontraktionskraft und einzelne Zellen erfordern eigene Messungen."
+        }
+      ]
+    }
+  ]
+}

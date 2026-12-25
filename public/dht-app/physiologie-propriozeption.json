@@ -1,0 +1,301 @@
+{
+  "organsysteme": [
+    "bewegungsapparat"
+  ],
+  "id": "propriozeption",
+  "gewebe": "nerven",
+  "label": "Propriozeption und Dehnungsreflex",
+  "form": "Regelkreis",
+  "beziehungsart": "Regelkennlinie",
+  "begruendung": "Muskelspindeln melden Muskellänge und Längenänderung. Golgi-Sehnenorgane erfassen Zugkraft im Muskel-Sehnen-Übergang. Das Rückenmark nutzt beide Signale zur Anpassung der Muskelaktivität.",
+  "formel": "Dehnung → Ia-Afferenz → Rückenmark → Aktivierung des gedehnten Muskels",
+  "einordnung": "Beim Patellarsehnenreflex dehnt ein kurzer Schlag auf das Kniescheibenband die Streckmuskulatur. Der direkte erregende Weg aktiviert den gedehnten Muskel. Die Wirkung der Kraft-Rückmeldung über Ib-Afferenzen hängt von Aufgabe und spinaler Verschaltung ab.",
+  "rueckwirkung": [
+    "− Die Kontraktion wirkt der auslösenden Dehnung entgegen."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Walker (1990), Clinical Methods, Deep Tendon Reflexes",
+    "fundstelle": "Basic Science und Technique, Reflexbogen und Auslösung",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK396/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "patellarreflex-latenz",
+      "label": "Latenz des Patellarsehnenreflexes im Oberflächen-EMG",
+      "einheit": "ms",
+      "bereich": {
+        "min": 17,
+        "max": 21,
+        "bezug": "Spanne zwischen den gerundeten Gruppenmitteln von Frauen und Männern im untersuchten Klopfprotokoll.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Dafkin et al. (2013), Surface electromyography reveals males have a slower patellar reflex than females",
+        "fundstelle": "Abstract, mittlere EMG-Latenzen beim Patellarsehnenreflex",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22770724/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Gemessen vom mechanischen Reiz bis zum Beginn der elektrischen Muskelantwort."
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel"
+        },
+        {
+          "name": "Kniescheibenband"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [],
+  "regelkreise": [
+    {
+      "id": "dehnungsreflex",
+      "label": "Muskelspindel und Dehnungsreflex",
+      "reiz": "Schlag auf das Kniescheibenband dehnt den Kniestrecker kurz.",
+      "rezeptor": "Muskelspindel.",
+      "signalweg": "Ia-Afferenz erregt im Rückenmark direkt das Alpha-Motoneuron des gedehnten Muskels.",
+      "antwort": "Der Kniestrecker kontrahiert.",
+      "rueckkopplung": "− Die Kontraktion wirkt der auslösenden Dehnung entgegen.",
+      "quelle": {
+        "werk": "Walker (1990), Clinical Methods, Deep Tendon Reflexes",
+        "fundstelle": "Basic Science und Technique, Reflexbogen und Auslösung",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK396/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel"
+        },
+        {
+          "name": "Kniescheibenband"
+        },
+        {
+          "name": "Rückenmark"
+        },
+        {
+          "name": "Muskelspindel"
+        },
+        {
+          "name": "Alpha-Motoneuron"
+        }
+      ]
+    },
+    {
+      "id": "kraftsinn",
+      "label": "Kraft-Rückmeldung des Golgi-Sehnenorgans",
+      "reiz": "Der Zug am Muskel-Sehnen-Übergang steigt.",
+      "rezeptor": "Golgi-Sehnenorgan.",
+      "signalweg": "Die Ib-Afferenz gibt die Zugkraft an spinale Netzwerke weiter.",
+      "antwort": "Die Rückmeldung moduliert die Muskelaktivierung je nach Aufgabe.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Jami (1992), Golgi tendon organs in mammalian skeletal muscle",
+        "fundstelle": "Eigenschaften und Rückmeldung der Ib-Afferenzen",
+        "url": "https://doi.org/10.1152/physrev.1992.72.3.623",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Quadrizepssehne"
+        },
+        {
+          "name": "Rückenmark"
+        },
+        {
+          "name": "Golgi-Sehnenorgan"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Gerader Oberschenkelmuskel": [
+      "kms2:muscle:2614:L",
+      "kms2:muscle:2614:R",
+      "female:node:415",
+      "female:node:418"
+    ],
+    "Kniescheibenband": [
+      "kms2:ligament:2622:L",
+      "kms2:ligament:2622:R",
+      "female:node:994",
+      "female:node:1021"
+    ],
+    "Quadrizepssehne": [
+      "kms2:tendon:quadriceps-tendon:L",
+      "kms2:tendon:quadriceps-tendon:R",
+      "female:node:416",
+      "female:node:419"
+    ],
+    "Rückenmark": [
+      "nerven:rueckenmark"
+    ]
+  },
+  "katalogluecken": [
+    "Alpha-Motoneuron",
+    "Golgi-Sehnenorgan",
+    "Muskelspindel"
+  ],
+  "molekularkette": {
+    "label": "Schnelle Inaktivierung des propriozeptiven Piezo2-Stroms",
+    "einordnung": "Das Modell berechnet den nach 5,6 ms verbleibenden Anteil des schnell adaptierenden mechanisch aktivierten Stroms am eigenen Spitzenwert. Im Glasstiftversuch an dissoziierten parvalbuminpositiven Spinalganglienneuronen der Maus zeigten 23 von 25 Zellen (92 %) diesen Stromtyp. Die 92 % sind ein Zellanteil. Die Messung am Zellkörper liefert keine Aufteilung des Stroms nach Rezeptorendigung und keinen menschlichen Referenzbereich. Piezo2 wurde in der Maus an sensorischen Endigungen von Muskelspindeln und Golgi-Sehnenorganen nachgewiesen. Die extrafusalen Muskelfasern erzeugen die mechanische Belastung, die Spindel misst die Dehnung ihrer intrafusalen Fasern. Primäre Ia-Afferenzen melden Länge und besonders Längenänderung, sekundäre II-Afferenzen vor allem gehaltene Länge. In Hinterbein-Muskel-Nerv-Präparaten adulter Katzen ordnete Hunt Spindelfasern oberhalb von 72 m/s der Gruppe Ia zu, ein II-Axon aus dem Soleus leitete mit 51 m/s. Statische γ-Motoneurone spannen intrafusale Fasern nach und können die Entladungen beider Endigungstypen zeitlich koppeln. Das reguliert die Spindelantwort bei Verkürzung. Ein prozentualer Beitrag zum Modellstrom ist dafür nicht bestimmt. Golgi-Sehnenorgane melden über Ib-Afferenzen Muskelzug. Im Tibialis-anterior-Präparat anästhesierter Katzen leiteten diese Afferenzen mit 80–100 m/s. Im hinteren Gelenknerv des Katzenknies leiteten die untersuchten Fasern mit 10–110 m/s. Die meisten langsam adaptierenden Einheiten dieser Stichprobe meldeten starke Beugung oder Streckung. Die Anteile von Ia, II, Ib und Gelenkafferenzen am berechneten Strom oder an der menschlichen Stellungswahrnehmung sind mit diesen Versuchen nicht bestimmt. Das Katalogziel Rectus femoris veranschaulicht den muskulären Kontext. Es trägt keinen separat gemessenen Anteil zum Ergebnis bei.",
+    "einordnung_quellen": [
+      {
+        "werk": "Woo et al. (2015), Nature Neuroscience",
+        "fundstelle": "Abb. 1b und Text zum Glasstiftversuch, Abb. 2 zur Lokalisation von Piezo2",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4661126/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Hunt (1954), Journal of General Physiology",
+        "fundstelle": "Methods, Abb. 5–6 und Ergebnisse zur Spindelantwort bei Verkürzung",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2147477/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Kakuda und Nagaoka (1998), Journal of Physiology",
+        "fundstelle": "Einleitung und Diskussion zur dynamischen und statischen Spindelantwort beim Menschen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2231301/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Gladden und Matsuzaki (2002), Journal of Physiology",
+        "fundstelle": "Versuchsaufbau und Ergebnisse zur Wirkung statischer γ-Motoneurone auf Ia- und II-Endigungen der Katze",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2290485/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Schäfer, Berkelmann und Schuppan (1999), Brain Research",
+        "fundstelle": "Operation technique und Results, Zugantwort und Leitungsgeschwindigkeit der Golgi-Sehnenorgane",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0006899399020661",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Burgess und Clark (1969), Journal of Physiology",
+        "fundstelle": "Abstract, Punkte 1–3, hinterer Gelenknerv des Katzenknies",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/5796466/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "FIPAT, Terminologia Anatomica 2 (2.07)",
+        "fundstelle": "Teil 5, gedruckte S. 270, Ganglion spinale, Eintrag 6167",
+        "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=27",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "time",
+        "label": "Zeit seit dem Stromgipfel",
+        "einheit": "ms",
+        "beispiel": 5.6,
+        "bereich": {
+          "min": 5.6,
+          "max": 5.6,
+          "art": "modell",
+          "bezug": "Auswertung nach einer mittleren Inaktivierungszeitkonstante der schnell adaptierenden Maus-Neurone."
+        },
+        "quelle": {
+          "werk": "Woo et al., Nature Neuroscience (2015)",
+          "fundstelle": "Abb. 1b und Text zu schnell adaptierenden Strömen parvalbuminpositiver Neurone",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4661126/pdf/#page=3",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "tau",
+        "label": "Inaktivierungszeitkonstante",
+        "einheit": "ms",
+        "beispiel": 5.6,
+        "bereich": {
+          "min": 5.27,
+          "max": 5.93,
+          "art": "studie",
+          "bezug": "Mittelwert ± SEM der schnell adaptierenden Teilgruppe parvalbuminpositiver Spinalganglienneurone der Maus."
+        },
+        "quelle": {
+          "werk": "Woo et al., Nature Neuroscience (2015)",
+          "fundstelle": "Abb. 1b und Text zu schnell adaptierenden Strömen parvalbuminpositiver Neurone",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4661126/pdf/#page=3",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "fraction",
+        "label": "Verbleibender Anteil des transienten Stroms",
+        "einheit": "1",
+        "beispiel": 0.36787944117144233,
+        "bereich": {
+          "min": 0.34554976938667836,
+          "max": 0.38893199960675273,
+          "art": "studie",
+          "bezug": "Aus dem publizierten τ-Bereich der schnell adaptierenden Maus-Neurone mit festem Auswertungszeitpunkt berechnet."
+        },
+        "quelle": {
+          "werk": "Woo et al., Nature Neuroscience (2015)",
+          "fundstelle": "Abb. 1b und Text zu schnell adaptierenden Strömen parvalbuminpositiver Neurone",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4661126/pdf/#page=3",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Itransient(t)/Itransient(0) = exp(−t/τ).",
+        "quelle": {
+          "werk": "Woo et al., Nature Neuroscience (2015)",
+          "fundstelle": "Abb. 1b und Text zu schnell adaptierenden Strömen parvalbuminpositiver Neurone",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4661126/pdf/#page=3",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Längenänderungen des Muskels belasten die sensorischen Endigungen an der Muskelspindel. Piezo2 (Maus: Q8CD54) vermittelt den mechanisch aktivierten Kationenstrom, der die Endigung depolarisiert. Der schnell adaptierende Anteil nimmt durch Inaktivierung ab.",
+        "quelle": {
+          "werk": "Woo et al., Nature Neuroscience (2015)",
+          "fundstelle": "Abstract, Abb. 1b und 1d",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4661126/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Der extrafusale Muskel bildet den mechanischen Kontext der Spindel. ACTA1 (P68133) ist das α-Aktin des Skelettmuskels.",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "ACTA1 P68133, Protein- und Genzuordnung",
+          "url": "https://rest.uniprot.org/uniprotkb/P68133.json",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "motorische-endplatte",
+        "zelltyp": "muskelfaser",
+        "label": "Skelettmuskelfaser (mechanischer Kontext)",
+        "rolle": "Die Skelettmuskelfasern bilden den Muskel, dessen Längenänderung die Spindel erfasst. Der berechnete Strom entsteht in der sensorischen Endigung.",
+        "molekuele": [
+          "ACTA1"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Gerader Oberschenkelmuskel links",
+        "ta2": "TA2:2614",
+        "ziel": "kms2:muscle:2614:L"
+      },
+      {
+        "label": "Spinalganglion",
+        "ta2": "TA2:6167",
+        "ziel": "TA2:6167:detail:male"
+      }
+    ],
+    "regler": "tau"
+  }
+}

@@ -1,0 +1,1286 @@
+{
+  "bezug": "zell_id entspricht der ID des Laufzeitpakets. Mehrere Zelltypen eines Pakets erhalten nur bei gemeinsamer Zuordnung eine Gewebekennung.",
+  "klassifikation": "https://openstax.org/books/anatomy-and-physiology/pages/4-1-types-of-tissues",
+  "zuordnungen": [
+    {
+      "zell_id": "adipozyt-weiss",
+      "gewebe_id": "stuetzgewebe",
+      "beleg": {
+        "zellpaket": "adipozyt-weiss.json#/zelltypen",
+        "profil": "../histologie/stuetzgewebe.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Weißer Adipozyt) entsprechen der Grundgewebekategorie Binde- und Stützgewebe."
+      }
+    },
+    {
+      "zell_id": "appendix-m-zelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "appendix-m-zelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Follikelassoziiertes Epithel über lymphatischen Follikeln der Appendix vermiformis."
+      }
+    },
+    {
+      "zell_id": "astrozyt",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "astrozyt.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Kortikaler Astrozyt) entsprechen der Grundgewebekategorie Nervengewebe."
+      }
+    },
+    {
+      "zell_id": "blutgefaess-endothelzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "blutgefaess-endothelzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Einschichtige luminale Auskleidung von Arterien und Venen. Reaktionen auf laminare Schubspannung werden hier anhand des Gefäßendothels beschrieben."
+      }
+    },
+    {
+      "zell_id": "bronchiolaere-club-zelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "bronchiolaere-club-zelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Bronchioläre Club-Zelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "brunner-druesenzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "brunner-druesenzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Profilverweis",
+        "begruendung": "Das Profil nennt Sekretorische Brunner-Drüsenzelle direkt."
+      }
+    },
+    {
+      "zell_id": "brustdruese-laktozyt",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "brustdruese-laktozyt.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Luminales Alveolarepithel der laktierenden Brustdrüse."
+      }
+    },
+    {
+      "zell_id": "cholangiocyt",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "cholangiocyt.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Cholangiozyt) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "chromaffine-markzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "chromaffine-markzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Neuroendokrine Parenchymzelle des Nebennierenmarks. Zuordnung zum Drüsenepithel nach sekretorischer Organisation."
+      }
+    },
+    {
+      "zell_id": "cortisol-achse",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "cortisol-achse.json#/zelltypen",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die kortikotrophe Hypophysenzelle und die steroidogene Nebennierenrindenzelle werden als organübergreifende Achse modelliert. Ein gemeinsames konkretes Histologieprofil ist im Paket nicht belegt."
+      }
+    },
+    {
+      "zell_id": "duenndarm-enterozyt",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "duenndarm-enterozyt.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Profilverweis",
+        "begruendung": "Das Profil nennt Resorptiver Enterozyt, Sekretorische Kryptenepithelzelle direkt."
+      }
+    },
+    {
+      "zell_id": "ekkrine-schweissdruesen-gangzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "ekkrine-schweissdruesen-gangzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Ekkrine Schweißdrüsen-Gangzelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "elastischer-knorpel-chondrozyt",
+      "gewebe_id": "elastischer-knorpel",
+      "beleg": {
+        "zellpaket": "elastischer-knorpel-chondrozyt.json#/zelltypen",
+        "profil": "../histologie/elastischer-knorpel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Knorpellakunen im elastischen Stützgewebe der Ohrmuschel und des Kehldeckels. Die Fachreferenz untersucht vor allem Ohrknorpel."
+      }
+    },
+    {
+      "zell_id": "endometrium-druesenzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "endometrium-druesenzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Einschichtiges Epithel der endometrialen Drüsen, insbesondere in der sekretorischen Zyklusphase."
+      }
+    },
+    {
+      "zell_id": "endozervix-sekretzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "endozervix-sekretzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Sekretorische Epithelzelle der Endozervix) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "ependym-flimmerzelle",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "ependym-flimmerzelle.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "https://pubmed.ncbi.nlm.nih.gov/15634762/",
+        "begruendung": "Zilientragende Zelle des Ventrikelependyms, eine spezialisierte Neuroglia."
+      }
+    },
+    {
+      "zell_id": "epidermis-granulosum-keratinozyt",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "epidermis-granulosum-keratinozyt.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Körnerzellschicht der Epidermis im Übergang zur Hornschicht."
+      }
+    },
+    {
+      "zell_id": "erythrozyt",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "erythrozyt.json#/zelltypen",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Zirkulierende Blutzelle. Das Profil Binde- und Stützgewebe dieser App deckt Blut nicht ab."
+      }
+    },
+    {
+      "zell_id": "foveolaere-magenschleimzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "foveolaere-magenschleimzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Foveoläre Magenschleimzelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "gallenblase-resorptionszelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "gallenblase-resorptionszelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Einschichtig hochprismatisches Oberflächenepithel der Gallenblasenschleimhaut."
+      }
+    },
+    {
+      "zell_id": "geschmacksrezeptorzelle-typ-ii",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "geschmacksrezeptorzelle-typ-ii.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Typ-II-Geschmacksrezeptorzelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "geschmacksrezeptorzelle-typ-iii",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "geschmacksrezeptorzelle-typ-iii.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "https://doi.org/10.1371/journal.pone.0146475.g002",
+        "begruendung": "Die Typ-III-Sinneszellen liegen in den Geschmacksknospen des Oberflächenepithels."
+      }
+    },
+    {
+      "zell_id": "granulosa-luteinzelle",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "granulosa-luteinzelle.json#/zelltypen",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Steroidogene, aus der Granulosa hervorgegangene Zelle des Gelbkörpers. Das Paket belegt keine eindeutige Entsprechung zu einem der vier Profile."
+      }
+    },
+    {
+      "zell_id": "haarfollikel-matrixzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "haarfollikel-matrixzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Proliferative epitheliale Haarmatrix des anagenen Follikels, angrenzend an die dermale Papille."
+      }
+    },
+    {
+      "zell_id": "harnblase",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "harnblase.json#/zelltypen",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Urothel und glatte Detrusormuskulatur bilden zwei verschiedene Grundgewebe im selben Paket."
+      }
+    },
+    {
+      "zell_id": "herzmuskelzelle",
+      "gewebe_id": "muskel",
+      "beleg": {
+        "zellpaket": "herzmuskelzelle.json#/zelltypen",
+        "profil": "../histologie/muskel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Ventrikulärer Arbeitskardiomyozyt) entsprechen der Grundgewebekategorie Muskelgewebe."
+      }
+    },
+    {
+      "zell_id": "hornhautepithelzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "hornhautepithelzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Hornhautepithelzelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "iris-sphinkter-myozyt",
+      "gewebe_id": "muskel",
+      "beleg": {
+        "zellpaket": "iris-sphinkter-myozyt.json#/zelltypen",
+        "profil": "../histologie/muskel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Glatte Ringmuskulatur am Pupillarrand im hinteren Irisstroma."
+      }
+    },
+    {
+      "zell_id": "kardiale-purkinje-faserzelle",
+      "gewebe_id": "herzmuskel",
+      "beleg": {
+        "zellpaket": "kardiale-purkinje-faserzelle.json#/zelltypen",
+        "profil": "../histologie/herzmuskel.json",
+        "grundlage": "https://doi.org/10.1016/j.jacep.2025.03.039",
+        "begruendung": "Spezialisierte Herzmuskelzelle der ventrikulären Erregungsleitung."
+      }
+    },
+    {
+      "zell_id": "knochen-umbau",
+      "gewebe_id": "stuetzgewebe",
+      "beleg": {
+        "zellpaket": "knochen-umbau.json#/zelltypen",
+        "profil": "../histologie/stuetzgewebe.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Osteoklast, Osteoblast) entsprechen der Grundgewebekategorie Binde- und Stützgewebe."
+      }
+    },
+    {
+      "zell_id": "knochenumbau",
+      "gewebe_id": "stuetzgewebe",
+      "beleg": {
+        "zellpaket": "knochenumbau.json#/zelltypen",
+        "profil": "../histologie/stuetzgewebe.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Osteoblast, Osteoklast und Vorläufer, Osteozyt) entsprechen der Grundgewebekategorie Binde- und Stützgewebe."
+      }
+    },
+    {
+      "zell_id": "kolonozyt",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "kolonozyt.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Resorptiver Kolonozyt) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "leber-hepatozyt",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "leber-hepatozyt.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Hepatozyt) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "linsenfaserzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "linsenfaserzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Das Linsenepithel differenziert zu Linsenfasern."
+      }
+    },
+    {
+      "zell_id": "lunge-typ-ii-pneumozyt",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "lunge-typ-ii-pneumozyt.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Typ-II-Pneumozyt, Typ-I-Pneumozyt, Alveoläres Kapillarendothel) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "lymphgefaess-kapillar-endothelzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "lymphgefaess-kapillar-endothelzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Einschichtige Auskleidung blind beginnender Lymphkapillaren, hier beispielhaft der Haut."
+      }
+    },
+    {
+      "zell_id": "lymphknoten-keimzentrums-b-zelle",
+      "gewebe_id": "stuetzgewebe",
+      "beleg": {
+        "zellpaket": "lymphknoten-keimzentrums-b-zelle.json#/zelltypen",
+        "profil": "../histologie/stuetzgewebe.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Sekundärfollikel des Lymphknotenkortex, mit Proliferation in der Dunkelzone und Selektion in der Hellzone."
+      }
+    },
+    {
+      "zell_id": "magen-belegzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "magen-belegzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Belegzelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "magen-hauptzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "magen-hauptzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Magenhauptzelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "mastzelle",
+      "gewebe_id": "stuetzgewebe",
+      "beleg": {
+        "zellpaket": "mastzelle.json#/zelltypen",
+        "profil": "../histologie/stuetzgewebe.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die gezeigte ortsständige Mastzelle ist Teil des Bindegewebes."
+      }
+    },
+    {
+      "zell_id": "melanozyt",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "melanozyt.json#/zelltypen",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Pigmentzelle neuralleistigen Ursprungs zwischen epidermalen Keratinozyten. Die epidermale Lage allein begründet keine Epithelzuordnung."
+      }
+    },
+    {
+      "zell_id": "milz-rotpulpa-makrophage",
+      "gewebe_id": "stuetzgewebe",
+      "beleg": {
+        "zellpaket": "milz-rotpulpa-makrophage.json#/zelltypen",
+        "profil": "../histologie/stuetzgewebe.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Makrophagen der roten Milzpulpa, vor allem in den Milzsträngen."
+      }
+    },
+    {
+      "zell_id": "motorische-endplatte",
+      "gewebe_id": "muskel",
+      "beleg": {
+        "zellpaket": "motorische-endplatte.json#/zelltypen",
+        "profil": "../histologie/muskel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Adulte Skelettmuskelfaser) entsprechen der Grundgewebekategorie Muskelgewebe."
+      }
+    },
+    {
+      "zell_id": "myokard-arbeitszelle",
+      "gewebe_id": "muskel",
+      "beleg": {
+        "zellpaket": "myokard-arbeitszelle.json#/zelltypen",
+        "profil": "../histologie/muskel.json",
+        "grundlage": "Profilverweis",
+        "begruendung": "Das Profil nennt Ventrikuläre Arbeitszelle direkt."
+      }
+    },
+    {
+      "zell_id": "myometrium-myozyt",
+      "gewebe_id": "muskel",
+      "beleg": {
+        "zellpaket": "myometrium-myozyt.json#/zelltypen",
+        "profil": "../histologie/muskel.json",
+        "grundlage": "Profilverweis",
+        "begruendung": "Das Profil nennt Glatte Muskelzelle des Myometriums direkt."
+      }
+    },
+    {
+      "zell_id": "nebenhoden-hauptzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "nebenhoden-hauptzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Hauptzelle des Nebenhodengangs) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "nebennierenrinde",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "nebennierenrinde.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Steroidogene Zelle der Zona glomerulosa, Steroidogene Zelle der Zona fasciculata) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "nebenschilddruese-hauptzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "nebenschilddruese-hauptzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Parathyreoidale Hauptzelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "netzhaut-staebchen",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "netzhaut-staebchen.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Stäbchen) entsprechen der Grundgewebekategorie Nervengewebe."
+      }
+    },
+    {
+      "zell_id": "neurohypophyse-vasopressin-neuron",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "neurohypophyse-vasopressin-neuron.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Zellkörper in den hypothalamischen Nuclei supraopticus und paraventricularis; neurosekretorische Axonterminale in der Pars nervosa der Neurohypophyse."
+      }
+    },
+    {
+      "zell_id": "neutrophiler-granulozyt",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "neutrophiler-granulozyt.json#/zelltypen",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Der Katalog zeigt eine zirkulierende Immunzelle im Blutausstrich. Das Profil Binde- und Stützgewebe dieser App deckt Blut nicht ab."
+      }
+    },
+    {
+      "zell_id": "niere",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "niere.json#/zelltypen",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Macula densa und Podozyten sind epithelial. Juxtaglomeruläre Granulazellen sind spezialisierte glatte Gefäßmuskelzellen."
+      }
+    },
+    {
+      "zell_id": "oesophagus-basalzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "oesophagus-basalzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Basaler Keratinozyt des Ösophagus) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "oesophagus-ringmuskelzelle",
+      "gewebe_id": "muskel",
+      "beleg": {
+        "zellpaket": "oesophagus-ringmuskelzelle.json#/zelltypen",
+        "profil": "../histologie/muskel.json",
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2670594/",
+        "begruendung": "Glatte Muskelzelle der inneren Ringmuskelschicht des distalen Ösophagus."
+      }
+    },
+    {
+      "zell_id": "ovarialfollikel",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "ovarialfollikel.json#/zelltypen",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Follikuläre Granulosazellen und stromale Theca-interna-Zellen bilden getrennte Kompartimente."
+      }
+    },
+    {
+      "zell_id": "pankreas-alphazelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "pankreas-alphazelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Pankreatische Alphazelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "pankreas-betazelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "pankreas-betazelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Pankreas-Betazelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "pankreas-exokrine-azinuszelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "pankreas-exokrine-azinuszelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Seröse Endstücke des exokrinen Pankreas, mit apikaler Abgabe an das Gangsystem."
+      }
+    },
+    {
+      "zell_id": "pankreas-gangepithelzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "pankreas-gangepithelzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Polarisiertes kubisches Epithel der kleinen Pankreasausführungsgänge nach dem Azinus."
+      }
+    },
+    {
+      "zell_id": "penisschwellkoerper-glatte-muskelzelle",
+      "gewebe_id": "muskel",
+      "beleg": {
+        "zellpaket": "penisschwellkoerper-glatte-muskelzelle.json#/zelltypen",
+        "profil": "../histologie/muskel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Glatte Muskelzellen in den Trabekeln zwischen den blutgefüllten Lakunen der Corpora cavernosa."
+      }
+    },
+    {
+      "zell_id": "peripherer-nerv-schwann-zelle",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "peripherer-nerv-schwann-zelle.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Glia des peripheren Nervs. Eine myelinisierende Schwann-Zelle umhüllt ein Internodium eines Axons."
+      }
+    },
+    {
+      "zell_id": "pinealozyt",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "pinealozyt.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Neuroendokrine Parenchymzelle des Epiphysengewebes."
+      }
+    },
+    {
+      "zell_id": "plexusepithelzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "plexusepithelzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Epithelzelle des Plexus choroideus) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "prostata-druesenepithelzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "prostata-druesenepithelzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Prostata-Drüsenepithelzelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "proximaler-tubulus-epithelzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "proximaler-tubulus-epithelzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Epithelzelle des frühen proximalen Tubulus) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "purkinje-zelle",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "purkinje-zelle.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Purkinje-Zelle) entsprechen der Grundgewebekategorie Nervengewebe."
+      }
+    },
+    {
+      "zell_id": "rachen-kehlkopf-plattenepithelzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "rachen-kehlkopf-plattenepithelzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Unverhorntes mehrschichtiges Plattenepithel im Oro- und Hypopharynx sowie auf den membranösen Stimmlippen. Die respiratorischen Abschnitte haben Flimmerepithel."
+      }
+    },
+    {
+      "zell_id": "retikulozyt",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "retikulozyt.json#/zelltypen",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Zirkulierende erythroide Vorläuferzelle. Das Profil Binde- und Stützgewebe dieser App deckt Blut nicht ab."
+      }
+    },
+    {
+      "zell_id": "retinaler-l-zapfen",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "retinaler-l-zapfen.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (L-Zapfen der Netzhaut) entsprechen der Grundgewebekategorie Nervengewebe."
+      }
+    },
+    {
+      "zell_id": "retinales-pigmentepithel",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "retinales-pigmentepithel.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "https://doi.org/10.1111/j.1742-4658.2009.07021.x",
+        "begruendung": "Einschichtiges Pigmentepithel zwischen der Aderhaut und den Außensegmenten der Photorezeptoren."
+      }
+    },
+    {
+      "zell_id": "riechrezeptorneuron",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "riechrezeptorneuron.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Bipolares sensorisches Neuron mit Axon, dessen Soma im Riechepithel liegt."
+      }
+    },
+    {
+      "zell_id": "samenblase-luminale-druesenzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "samenblase-luminale-druesenzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Luminales, überwiegend hochprismatisches Epithel der gefalteten Schleimhaut der Samenblase."
+      }
+    },
+    {
+      "zell_id": "samenleiter-glatte-muskelzelle",
+      "gewebe_id": "muskel",
+      "beleg": {
+        "zellpaket": "samenleiter-glatte-muskelzelle.json#/zelltypen",
+        "profil": "../histologie/muskel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Glatte Längs- und Ringmuskulatur des Ductus deferens."
+      }
+    },
+    {
+      "zell_id": "sammelrohr-hauptzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "sammelrohr-hauptzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Sammelrohr-Hauptzelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "schilddruese",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "schilddruese.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Thyreozyt) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "schlemmkanal-endothelzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "schlemmkanal-endothelzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Das Endothel bildet die epitheliale Kanalauskleidung."
+      }
+    },
+    {
+      "zell_id": "sebozyt",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "sebozyt.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Sebozyt) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "serosa-mesothelzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "serosa-mesothelzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Einschichtiges Mesothel der Pleura und des Peritoneums, einschließlich der Bauchfellduplikaturen."
+      }
+    },
+    {
+      "zell_id": "sertoli-zelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "sertoli-zelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Sertoli-Zelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "sinusknoten",
+      "gewebe_id": "muskel",
+      "beleg": {
+        "zellpaket": "sinusknoten.json#/zelltypen",
+        "profil": "../histologie/muskel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Spezialisierte Herzmuskelzelle des Erregungsbildungsgewebes."
+      }
+    },
+    {
+      "zell_id": "somatotrophe-zelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "somatotrophe-zelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Somatotrophe Zelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "speicheldruese-seroese-azinuszelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "speicheldruese-seroese-azinuszelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Seröse Endstücke der Glandula parotidea und der gemischten Glandula submandibularis."
+      }
+    },
+    {
+      "zell_id": "spermatide",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "spermatide.json#/zelltypen",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Keimzelle in einem Reifungsstadium innerhalb des Samenepithels. Das Epithelprofil beschreibt somatische Epithelzellen."
+      }
+    },
+    {
+      "zell_id": "sublingualdruesen-mukoese-zelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "sublingualdruesen-mukoese-zelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Muköse Endstücke der Glandula sublingualis, einer überwiegend mukösen großen Speicheldrüse."
+      }
+    },
+    {
+      "zell_id": "tenozyt",
+      "gewebe_id": "stuetzgewebe",
+      "beleg": {
+        "zellpaket": "tenozyt.json#/zelltypen",
+        "profil": "../histologie/stuetzgewebe.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Tenozyt) entsprechen der Grundgewebekategorie Binde- und Stützgewebe."
+      }
+    },
+    {
+      "zell_id": "thymus-kortikale-epithelzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "thymus-kortikale-epithelzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Epitheliales Stroma der Thymusrinde. Zellfortsätze bilden Kontaktflächen zu unreifen Thymozyten."
+      }
+    },
+    {
+      "zell_id": "thyreozyt",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "thyreozyt.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Thyreozyt) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "trachea-flimmerzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "trachea-flimmerzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Tracheale Flimmerzelle) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "tracheale-becherzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "tracheale-becherzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Die im Paket beschriebenen Zelltypen (Becherzelle der Trachea) entsprechen der Grundgewebekategorie Epithelgewebe."
+      }
+    },
+    {
+      "zell_id": "traenendruese-seroese-azinuszelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "traenendruese-seroese-azinuszelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Sekretorisches Epithel der Azini der menschlichen Glandula lacrimalis."
+      }
+    },
+    {
+      "zell_id": "tuba-uterina-flimmerzelle",
+      "gewebe_id": "flimmerepithel",
+      "beleg": {
+        "zellpaket": "tuba-uterina-flimmerzelle.json#/zelltypen",
+        "profil": "../histologie/flimmerepithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Multiziliierte Zellen im einschichtig hochprismatischen Tubenepithel, besonders in den Fimbrien und der Ampulle."
+      }
+    },
+    {
+      "zell_id": "ureter-glatte-muskelzelle",
+      "gewebe_id": "muskel",
+      "beleg": {
+        "zellpaket": "ureter-glatte-muskelzelle.json#/zelltypen",
+        "profil": "../histologie/muskel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Glatte Muskelbündel der Harnleiterwand zwischen Urothel/Lamina propria und Adventitia."
+      }
+    },
+    {
+      "zell_id": "urethra-meatus-epithelzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "urethra-meatus-epithelzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Mehrschichtiges Plattenepithel im distalen Abschnitt nahe der äußeren Harnröhrenöffnung. Die proximalen Abschnitte haben andere Epithelien."
+      }
+    },
+    {
+      "zell_id": "urothel-basale-epithelzelle",
+      "gewebe_id": "urothel",
+      "beleg": {
+        "zellpaket": "urothel-basale-epithelzelle.json#/zelltypen",
+        "profil": "../histologie/urothel.json",
+        "grundlage": "https://pure.york.ac.uk/portal/en/publications/expression-and-in-vitro-regulation-of-integrins-by-normal-human-u/",
+        "begruendung": "Basallamina-nahe Zelllage des mehrschichtigen Übergangsepithels der Harnblase."
+      }
+    },
+    {
+      "zell_id": "vagina-suprabasale-epithelzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "vagina-suprabasale-epithelzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Unverhorntes mehrschichtiges Plattenepithel der Vaginalschleimhaut, hier die differenzierenden suprabasalen Schichten."
+      }
+    },
+    {
+      "zell_id": "vestibulaere-haarzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "vestibulaere-haarzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "Einordnung aus der Zellbeschreibung",
+        "begruendung": "Mechanosensorische Zelle des vestibulären Sinnesepithels."
+      }
+    },
+    {
+      "zell_id": "wachstumsfugen-chondrozyt",
+      "gewebe_id": "stuetzgewebe",
+      "beleg": {
+        "zellpaket": "wachstumsfugen-chondrozyt.json#/zelltypen",
+        "profil": "../histologie/stuetzgewebe.json",
+        "grundlage": "Profilverweis",
+        "begruendung": "Das Profil nennt Wachstumsfugen-Chondrozyt direkt."
+      }
+    },
+    {
+      "zell_id": "kortikale-pyramidenzelle",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "kortikale-pyramidenzelle.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "https://doi.org/10.1038/s41586-019-1506-7",
+        "begruendung": "Erregendes Projektionsneuron der Großhirnrinde mit apikaler und basaler Dendritendomäne."
+      }
+    },
+    {
+      "zell_id": "kleinhirn-koernerzelle",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "kleinhirn-koernerzelle.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "https://v24.proteinatlas.org/humanproteome/brain/cerebellum",
+        "begruendung": "Kleines erregendes Neuron der inneren Körnerschicht der Kleinhirnrinde."
+      }
+    },
+    {
+      "zell_id": "spinalganglion-satellitenzelle",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "spinalganglion-satellitenzelle.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "https://doi.org/10.1038/s41467-023-36014-0",
+        "begruendung": "Periphere Gliazelle in der unmittelbaren Hülle um das Soma eines sensorischen Spinalganglienneurons."
+      }
+    },
+    {
+      "zell_id": "spinales-alpha-motoneuron",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "spinales-alpha-motoneuron.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10044516/",
+        "begruendung": "Somatisches Projektionsneuron im Vorderhorn des Rückenmarks, dessen Axon extrafusale Muskelfasern innerviert."
+      }
+    },
+    {
+      "zell_id": "spinalganglion-nozizeptor",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "spinalganglion-nozizeptor.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9272153/",
+        "begruendung": "Primär afferentes pseudounipolares Neuron des Spinalganglions mit peripheren und zentralen Axonästen."
+      }
+    },
+    {
+      "zell_id": "kortikales-pvalb-interneuron",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "kortikales-pvalb-interneuron.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "https://doi.org/10.1038/s41586-019-1506-7",
+        "begruendung": "Lokales inhibitorisches Neuron mit PVALB-Expression in der Großhirnrinde."
+      }
+    },
+    {
+      "zell_id": "kleinhirn-golgi-zelle",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "kleinhirn-golgi-zelle.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4876488/",
+        "begruendung": "Hemmendes Interneuron mit Soma in der Körnerschicht der Kleinhirnrinde."
+      }
+    },
+    {
+      "zell_id": "gyrus-dentatus-koernerzelle",
+      "gewebe_id": "nerven",
+      "beleg": {
+        "zellpaket": "gyrus-dentatus-koernerzelle.json#/zelltypen",
+        "profil": "../histologie/nerven.json",
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11495544/",
+        "begruendung": "Glutamaterges Projektionsneuron der Körnerzellschicht des Gyrus dentatus im Hippocampusverbund."
+      }
+    },
+    {
+      "zell_id": "epidermis-basale-keratinozyt",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "epidermis-basale-keratinozyt.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9939370/",
+        "begruendung": "Basale Zelllage der interfolliculären Epidermis in Kontakt mit der Basalmembran."
+      }
+    },
+    {
+      "zell_id": "epidermis-spinosum-keratinozyt",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "epidermis-spinosum-keratinozyt.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9939370/",
+        "begruendung": "Suprabasale Differenzierungsstufe der Epidermis zwischen Basal- und Körnerzellschicht."
+      }
+    },
+    {
+      "zell_id": "epidermis-corneum-korneozyt",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "epidermis-corneum-korneozyt.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "https://www.sciencedirect.com/science/article/pii/S0021925817480008",
+        "begruendung": "Abgeflachtes, kernloses Endstadium der Keratinozytendifferenzierung an der Epidermisoberfläche."
+      }
+    },
+    {
+      "zell_id": "epidermale-langerhans-zelle",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "epidermale-langerhans-zelle.json#/zelltypen",
+        "profil": null,
+        "grundlage": "https://pubmed.ncbi.nlm.nih.gov/10661407/",
+        "begruendung": "Myeloische antigenpräsentierende Zelle in der Epidermis, typischerweise zwischen suprabasalen Keratinozyten. Für diesen Immunzelltyp gibt es im Bestand kein eigenes Gewebeprofil."
+      }
+    },
+    {
+      "zell_id": "epidermale-merkel-zelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "epidermale-merkel-zelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "https://doi.org/10.1038/nature13251",
+        "begruendung": "Spezialisierte epitheliale Tastzelle in basalen epidermalen Kompartimenten mit sensorischer Afferenz."
+      }
+    },
+    {
+      "zell_id": "apokrine-schweissdruesen-sekretzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "apokrine-schweissdruesen-sekretzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "https://doi.org/10.1038/jid.2009.254",
+        "begruendung": "Luminale Epithelzelle im sekretorischen Endstück einer apokrinen Duftdrüse der Achselhaut."
+      }
+    },
+    {
+      "zell_id": "dermaler-fibroblast",
+      "gewebe_id": "stuetzgewebe",
+      "beleg": {
+        "zellpaket": "dermaler-fibroblast.json#/zelltypen",
+        "profil": "../histologie/stuetzgewebe.json",
+        "grundlage": "https://doi.org/10.1038/s42003-020-0922-4",
+        "begruendung": "Mesenchymale Zelle im interstitiellen Bindegewebe der Dermis."
+      }
+    },
+    {
+      "zell_id": "ekkrine-schweissdruesen-helle-sekretzelle",
+      "gewebe_id": "epithel",
+      "beleg": {
+        "zellpaket": "ekkrine-schweissdruesen-helle-sekretzelle.json#/zelltypen",
+        "profil": "../histologie/epithel.json",
+        "grundlage": "https://pubmed.ncbi.nlm.nih.gov/23473857/",
+        "begruendung": "Helle Zelle des sekretorischen Endstücks einer ekkrinen Schweißdrüse, mit Zugang zu interzellulären Sekretkanälchen."
+      }
+    },
+    {
+      "zell_id": "av-knoten-zelle",
+      "gewebe_id": "herzmuskel",
+      "beleg": {
+        "zellpaket": "av-knoten-zelle.json#/zelltypen",
+        "profil": "../histologie/herzmuskel.json",
+        "grundlage": "https://doi.org/10.1038/s41586-023-06311-1",
+        "begruendung": "Spezialisierte Herzmuskelzelle im kompakten Atrioventrikularknoten am unteren Vorhofseptum."
+      }
+    },
+    {
+      "zell_id": "glatte-gefaessmuskelzelle",
+      "gewebe_id": "muskel",
+      "beleg": {
+        "zellpaket": "glatte-gefaessmuskelzelle.json#/zelltypen",
+        "profil": "../histologie/muskel.json",
+        "grundlage": "https://azimuth.hubmapconsortium.org/references/human_heart/",
+        "begruendung": "Spindelförmige glatte Muskelzelle in der Tunica media einer Arterie. In Arteriolen reguliert diese Zellklasse den Gefäßwiderstand."
+      }
+    },
+    {
+      "zell_id": "mikrovaskulaerer-perizyt",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "mikrovaskulaerer-perizyt.json#/zelltypen",
+        "profil": null,
+        "grundlage": "https://doi.org/10.1038/s41586-020-2797-4",
+        "begruendung": "Abluminale Muralzelle von Kapillaren und kleinen Venolen innerhalb bzw. in enger Beziehung zur endothelialen Basalmembran. Der Bestand hat kein spezifisches Muralzellprofil."
+      }
+    },
+    {
+      "zell_id": "aortenklappen-fibroblast",
+      "gewebe_id": "stuetzgewebe",
+      "beleg": {
+        "zellpaket": "aortenklappen-fibroblast.json#/zelltypen",
+        "profil": "../histologie/stuetzgewebe.json",
+        "grundlage": "https://doi.org/10.3389/fcell.2021.794058",
+        "begruendung": "Fibroblastenartige interstitielle Zelle im Klappensegel, zwischen den endothelbedeckten Oberflächen der Aortenklappe."
+      }
+    },
+    {
+      "zell_id": "myokard-fibroblast",
+      "gewebe_id": "stuetzgewebe",
+      "beleg": {
+        "zellpaket": "myokard-fibroblast.json#/zelltypen",
+        "profil": "../histologie/stuetzgewebe.json",
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7666104/",
+        "begruendung": "Interstitieller Fibroblast zwischen Herzmuskelfasern und Mikrogefäßen des Arbeitsmyokards."
+      }
+    },
+    {
+      "zell_id": "atrialer-arbeitskardiomyozyt",
+      "gewebe_id": "herzmuskel",
+      "beleg": {
+        "zellpaket": "atrialer-arbeitskardiomyozyt.json#/zelltypen",
+        "profil": "../histologie/herzmuskel.json",
+        "grundlage": "https://azimuth.hubmapconsortium.org/references/human_heart/",
+        "begruendung": "Kontraktiler Kardiomyozyt des Vorhofmyokards. Er gehört zum Arbeitsmyokard außerhalb des spezialisierten Erregungsleitungssystems."
+      }
+    },
+    {
+      "zell_id": "eosinophiler-granulozyt",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "eosinophiler-granulozyt.json#/zelltypen",
+        "profil": null,
+        "grundlage": "https://doi.org/10.3389/fimmu.2022.946643",
+        "begruendung": "Granulozyt in Blut und Gewebe mit gewöhnlich zweilappigem Kern und groben eosinophilen Granula. Für Blutzellen besteht kein eigenes Gewebeprofil."
+      }
+    },
+    {
+      "zell_id": "basophiler-granulozyt",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "basophiler-granulozyt.json#/zelltypen",
+        "profil": null,
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256280/",
+        "begruendung": "Seltener zirkulierender Granulozyt mit stark basophilen Granula. Für Blutzellen besteht kein eigenes Gewebeprofil."
+      }
+    },
+    {
+      "zell_id": "klassischer-monozyt",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "klassischer-monozyt.json#/zelltypen",
+        "profil": null,
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5775029/",
+        "begruendung": "Zirkulierende myeloische Zelle der klassischen CD14-hohen/CD16-niedrigen Population. Für Blutzellen besteht kein eigenes Gewebeprofil."
+      }
+    },
+    {
+      "zell_id": "thrombozyt",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "thrombozyt.json#/zelltypen",
+        "profil": null,
+        "grundlage": "https://doi.org/10.1038/nature02976",
+        "begruendung": "Kernloses zytoplasmatisches Fragment aus einem Megakaryozyten. Für Blutbestandteile besteht kein eigenes Gewebeprofil."
+      }
+    },
+    {
+      "zell_id": "natuerliche-killerzelle",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "natuerliche-killerzelle.json#/zelltypen",
+        "profil": null,
+        "grundlage": "https://doi.org/10.1084/jem.186.7.1129",
+        "begruendung": "Angeborene zytotoxische lymphoide Zelle in Blut und Geweben. Der Bestand hat dafür kein eigenes Gewebeprofil."
+      }
+    },
+    {
+      "zell_id": "cd4-t-helferzelle",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "cd4-t-helferzelle.json#/zelltypen",
+        "profil": null,
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/",
+        "begruendung": "Reife konventionelle T-Zelle des CD4-positiven Helferkompartiments, zirkulierend und in lymphatischen Organen. Es gibt kein passendes Gewebeprofil im Bestand."
+      }
+    },
+    {
+      "zell_id": "cd8-zytotoxische-t-zelle",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "cd8-zytotoxische-t-zelle.json#/zelltypen",
+        "profil": null,
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/",
+        "begruendung": "Aktivierter zytotoxischer Effektor der konventionellen CD8-T-Zelllinie in Blut, lymphatischen Organen und Zielgeweben. Eigenes Gewebeprofil fehlt im Bestand."
+      }
+    },
+    {
+      "zell_id": "iga-plasmazelle",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "iga-plasmazelle.json#/zelltypen",
+        "profil": null,
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/",
+        "begruendung": "Terminal differenzierte antikörpersezernierende B-Linien-Zelle, hier als mukosale IgA-Plasmazelle. Für Immunzellen besteht kein eigenes Gewebeprofil."
+      }
+    },
+    {
+      "zell_id": "dendritische-zelle-cdc1",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "dendritische-zelle-cdc1.json#/zelltypen",
+        "profil": null,
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5775029/",
+        "begruendung": "Professionell antigenpräsentierende Zelle der konventionellen cDC1-Linie, in Blut und Geweben nachweisbar. Ein passendes Gewebeprofil fehlt im Bestand."
+      }
+    },
+    {
+      "zell_id": "megakaryozyt",
+      "gewebe_id": null,
+      "beleg": {
+        "zellpaket": "megakaryozyt.json#/zelltypen",
+        "profil": null,
+        "grundlage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5908394/",
+        "begruendung": "Große, bei Reife meist polyploide Zelle des Knochenmarks mit gelapptem Kern. Blutbildendes Mark ist bisher kein eigenes Gewebeprofil."
+      }
+    }
+  ]
+}

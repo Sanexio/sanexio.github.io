@@ -1,0 +1,256 @@
+{
+  "organsysteme": [
+    "bewegungsapparat"
+  ],
+  "id": "knochenfestigkeit",
+  "gewebe": "stuetzgewebe",
+  "label": "Knochenfestigkeit und Belastungsrichtung",
+  "form": "Kombination",
+  "beziehungsart": "Schwellenantwort",
+  "begruendung": "Kompakter Knochen ist anisotrop. Zug, Druck, Biegung und Torsion belasten die Knochenstruktur unterschiedlich. Bei Biegung entstehen auf gegenüberliegenden Seiten Zug- und Druckspannungen.",
+  "formel": "Axiale Nennspannung im Materialversuch · σ = F/A",
+  "einordnung": "Im Sinne des Wolffschen Gesetzes passt sich Knochen über Umbau an wiederkehrende mechanische Beanspruchung an. Frakturgrenzen hängen unter anderem von Querschnitt, Lastverteilung, Belastungsgeschwindigkeit und Materialzustand ab. Die Probenfestigkeiten illustrieren die Richtungsabhängigkeit der Bruchschwelle.",
+  "messwerte": [
+    {
+      "id": "zugfestigkeit-quer",
+      "label": "Bruchspannung bei Zug quer zur Längsachse",
+      "einheit": "MPa",
+      "normalwert": 53,
+      "bereich": {
+        "min": 42.3,
+        "max": 63.7,
+        "bezug": "Kompakte menschliche Femurproben. Mittelwert und Band von einer Standardabweichung.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Reilly und Burstein (1975), The elastic and ultimate properties of compact bone tissue",
+        "fundstelle": "Tabellen der Zugfestigkeit menschlicher kompakter Femurknochenproben",
+        "url": "https://doi.org/10.1016/0021-9290(75)90075-5",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Quer zur Längsachse war die Zugfestigkeit geringer."
+      },
+      "strukturen": [
+        {
+          "name": "Oberschenkelknochen"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "zugfestigkeit-laengs",
+      "label": "Bruchspannung bei Zug entlang der Längsachse",
+      "einheit": "MPa",
+      "normalwert": 133,
+      "bereich": {
+        "min": 117.4,
+        "max": 148.6,
+        "bezug": "Kompakte menschliche Femurproben. Mittelwert und Band von einer Standardabweichung.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Reilly und Burstein (1975), The elastic and ultimate properties of compact bone tissue",
+        "fundstelle": "Tabellen der Zugfestigkeit menschlicher kompakter Femurknochenproben",
+        "url": "https://doi.org/10.1016/0021-9290(75)90075-5",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "In Längsrichtung war die Zugfestigkeit größer."
+      },
+      "strukturen": [
+        {
+          "name": "Oberschenkelknochen"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "anpassung-an-belastung",
+      "label": "Anpassung an wiederkehrende Belastung",
+      "reiz": "Wiederkehrende dynamische Verformung.",
+      "rezeptor": null,
+      "signalweg": "Mechanische Reize beeinflussen die lokale Knochenbildung und den Umbau.",
+      "antwort": "Die Verteilung der Knochensubstanz kann sich über die Zeit ändern.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Rubin und Lanyon (1984), Regulation of bone formation by applied dynamic loads",
+        "fundstelle": "Abstract, dynamische Belastung und Knochenbildung im Tierexperiment",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6699056/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Oberschenkelknochen"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Oberschenkelknochen": [
+      "kms2:bone:femur-l:L",
+      "kms2:bone:femur-r:R",
+      "female:node:998",
+      "female:node:1028"
+    ]
+  },
+  "katalogluecken": [],
+  "molekularkette": {
+    "label": "Einfluss der Hydroxyapatitfraktion auf die Zugfestigkeit",
+    "einordnung": "Die Rechnung beschreibt die maximale Zugspannung von Kortikalis aus dem Rinderfemur. Sie interpoliert exponentiell zwischen den Endpunkten der EDTA-Versuche von Todoh et al. Die intakte Kortikalis enthielt 46,5 Vol.-% Hydroxyapatit und erreichte 77 MPa. Nach weitgehender Demineralisierung verblieben 0,3 Vol.-% Mineral und 12 MPa Zugfestigkeit. Die 77 MPa liegen innerhalb der in Abb. 5b für intakte Rinderproben abgelesenen Streuung. Die Differenz von 65 MPa beschreibt den Versuchsvergleich. Eine Aufteilung der Zugfestigkeit in unabhängige Mineral- und Kollagenanteile ist daraus nicht ableitbar, da sich bei der Demineralisierung auch der Wassergehalt änderte. Typ-I-Kollagen bildet die verformbare Matrix, die steifen Hydroxyapatitplättchen verstärken den Verbund. Bei Zug übertragen Kollagenlagen durch Scherung Last zwischen den Mineralplättchen. In feuchten fibrolamellären Proben aus dem Rinderfemur betrugen die Längsdehnungen der mineralisierten Fibrillen und Mineralpartikel im Mittel rund 41 % bzw. 16 % der Gewebedehnung. Das sind Dehnungsverhältnisse. Für längs belastete Kortikalisproben aus der Mitte des menschlichen Femurs werden als Vergleich 133 MPa maximale Zugspannung und 193 MPa maximale Druckspannung angegeben. Bei Zug öffnen sich Querrisse, während unter Druck schräg verlaufende Scherrisse auftreten. Die beiden Lastarten beanspruchen die Kortikalis somit über verschiedene Versagensmechanismen. In menschlichen Femurproben bestimmten Bayraktar et al. auf Gewebeebene 19,9 ± 1,8 GPa für die Kortikalis im Zugversuch und 18,0 ± 2,8 GPa für das Material der Schenkelhalstrabekel, geschätzt aus Druckversuchen und Mikro-Finite-Element-Modellen. Der zweite Wert gilt für das Material der Trabekel. Die Steifigkeit der porösen Spongiosa als Ganzes hängt zusätzlich von ihrer Architektur ab. In einer menschlichen Kadavertibia betrug der Ascheanteil 66,34 % der fettfreien Trockenmasse des gesamten Knochens. In menschlicher Kortikalis trägt das Gleiten mineralisierter Kollagenfibrillen zur plastischen Verformung vor der Rissspitze und damit zur intrinsischen Zähigkeit bei. Rissablenkung und Rissbrücken tragen auf größerer Skala zusätzlich zur Zähigkeit bei. Ein separater Prozentanteil der Fibrillen an der Gesamtzähigkeit ist in diesen Versuchen nicht bestimmt. Im menschlichen Schenkelhals überwog im Belastungsversuch die Kortikalis. Bei paarigen menschlichen Kadaverfemora unterschieden sich die Bruchlasten nach Entfernung der Schenkelhalsspongiosa gegenüber den intakten Vergleichsseiten im Mittel um 7,0 % (ΔF bezogen auf die mittlere Bruchlast). Ein allgemeiner prozentualer Anteil der Spongiosa am Gesamtwiderstand des Femurs ist damit nicht belegt. Osteoblasten bilden die Typ-I-Kollagenmatrix und fördern über gewebsunspezifische alkalische Phosphatase den Abbau von mineralisationshemmendem Pyrophosphat. Diese regulatorische Rolle wurde unter anderem in primären Osteoblastenkulturen aus der Mauskalotte untersucht. Ein eigener quantitativer Beitrag der Osteoblasten zur gemessenen Zugfestigkeit ist in diesen Versuchen nicht bestimmt.",
+    "einordnung_quellen": [
+      {
+        "werk": "Todoh et al., Effect of Gradual Demineralization on the Mineral Fraction and Mechanical Properties of Cortical Bone (2009)",
+        "fundstelle": "Results und Discussion, Abb. 3 und 5b, Volumenanteile, Hydratation und Zugfestigkeit der Rinderkortikalis",
+        "url": "https://www.jstage.jst.go.jp/article/jbse/4/2/4_2_230/_pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Gupta et al., Cooperative deformation of mineral and collagen in bone at the nanoscale (2006)",
+        "fundstelle": "Tabelle 1 (Wet samples), Abb. 4–5 und Sample Preparation, bovine fibrolamelläre Femurproben",
+        "url": "https://www.physics.mcgill.ca/~peter/334A/PNAS.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Reilly und Burstein, The elastic and ultimate properties of compact bone tissue (1975)",
+        "fundstelle": "Humanes Kompaktgewebe, richtungsabhängige Festigkeitsversuche",
+        "url": "https://doi.org/10.1016/0021-9290(75)90075-5",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Biomechanics of Bone, Kapitel 2",
+        "fundstelle": "Tabelle Mean Values for Human Bone Material Parameters, Cortical (midfemur), longitudinal tension und compression",
+        "url": "https://api.pageplace.de/preview/DT0400.9780080539607_A23527675/preview-9780080539607_A23527675.pdf#page=54",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Holzer et al., Hip Fractures and the Contribution of Cortical Versus Trabecular Bone to Femoral Neck Strength (2009)",
+        "fundstelle": "Materials and Methods und Results, paarige menschliche Kadaverfemora und ΔF/Fmean nach Spongiosaentfernung",
+        "url": "https://www.orthopaedics.or.at/wp-content/uploads/2020/04/17os_prelearning.pdf#page=64",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Murshed et al., Unique coexpression in osteoblasts of broadly expressed genes accounts for the spatial restriction of ECM mineralization to bone (2005)",
+        "fundstelle": "Abstract und Materials and Methods, Typ-I-Kollagen, TNAP, Pyrophosphat und primäre Osteoblasten aus Mauskalotten",
+        "url": "https://escholarship.mcgill.ca/downloads/8s45qf17f?locale=en",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Nordin und Frankel (Hrsg.), Basic Biomechanics of the Musculoskeletal System",
+        "fundstelle": "Kapitel 2, Tensile Loading und Compressive Loading, Abb. 2-14 und 2-15",
+        "url": "https://physiolair.com/wp-content/uploads/2022/06/book13.pdf#page=98",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Bayraktar et al., Comparison of the elastic and yield properties of human femoral trabecular and cortical bone tissue (2004)",
+        "fundstelle": "Abstract und Methods, kortikaler Zugversuch und mikrostrukturbasierte Schätzung des Trabekel-Gewebemoduls",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0021929003002574",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Mitchell et al., The Chemical Composition of the Adult Human Body and Its Bearing on the Biochemistry of Growth (1945)",
+        "fundstelle": "Tabelle II und anschließender Text, Ascheanteil der gesamten Tibia auf fettfreier Trockenbasis",
+        "url": "https://dl.icdst.org/pdfs/files/4691c30685cabcaedb0d3594c154a84f.pdf#page=8",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Zimmermann et al., Age-related changes in the plasticity and toughness of human cortical bone at multiple length scales (2011)",
+        "fundstelle": "Discussion, fibrilläres Gleiten, Rissablenkung und Rissbrücken in menschlicher Kortikalis",
+        "url": "https://natap.org/2011/HIV/PNAS-2011-Zimmermann-1107966108.pdf",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "mineral",
+        "label": "Hydroxyapatit-Volumenanteil",
+        "einheit": "Vol.-%",
+        "beispiel": 46.5,
+        "bereich": {
+          "min": 0.3,
+          "max": 46.5,
+          "art": "studie",
+          "bezug": "Kortikalisproben aus Rinderfemora, von vollständig EDTA-demineralisiert bis intakt."
+        },
+        "quelle": {
+          "werk": "Todoh et al. (2009), Journal of Biomechanical Science and Engineering",
+          "fundstelle": "Results und Discussion, Abb. 3 und 5b, Mineralanteil und Zugfestigkeit der Endpunkte",
+          "url": "https://www.jstage.jst.go.jp/article/jbse/4/2/4_2_230/_pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "strength",
+        "label": "Interpolierte maximale Zugspannung",
+        "einheit": "MPa",
+        "beispiel": 77,
+        "bereich": {
+          "min": 70,
+          "max": 85,
+          "art": "studie",
+          "bezug": "Ungefähre Messspanne der intakten Rinderfemur-Kortikalis. Aus den äußeren Messpunkten der Gruppe mit dem höchsten Hydroxyapatitanteil in Abb. 5b auf ganze MPa abgelesen."
+        },
+        "quelle": {
+          "werk": "Todoh et al. (2009), Journal of Biomechanical Science and Engineering",
+          "fundstelle": "Results und Abb. 5b, Zugfestigkeit der intakten Rinderfemur-Kortikalis",
+          "url": "https://www.jstage.jst.go.jp/article/jbse/4/2/4_2_230/_pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Die gewebsunspezifische alkalische Phosphatase (ALPL, P05186) hydrolysiert Pyrophosphat. Dadurch sinkt die Hemmung der Hydroxyapatit-Kristallbildung.",
+        "quelle": {
+          "werk": "UniProtKB P05186",
+          "fundstelle": "Function, Pyrophosphat-Hydrolyse und Skelettmineralisierung",
+          "url": "https://www.uniprot.org/uniprot/PPBT_HUMAN",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Fibrilläres Typ-I-Kollagen mit α1-Ketten (COL1A1, P02452) bildet die organische Matrix des Verbunds.",
+        "quelle": {
+          "werk": "UniProtKB P02452",
+          "fundstelle": "Function, COL1A1 im fibrillären Typ-I-Kollagen",
+          "url": "https://www.uniprot.org/uniprot/P02452",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Die Hydroxyapatitfraktion beeinflusst die Lastübertragung im Mineral-Kollagen-Verbund. Entsprechend der beobachteten exponentiellen Abhängigkeit interpoliert σ = 12 × (77 / 12)^((Mineralanteil − 0,3) / (46,5 − 0,3)) die beiden publizierten Endpunkte.",
+        "quelle": {
+          "werk": "Todoh et al. (2009), Journal of Biomechanical Science and Engineering",
+          "fundstelle": "Results und Discussion, Abb. 3 und 5b, Mineralanteil und Zugfestigkeit der Endpunkte",
+          "url": "https://www.jstage.jst.go.jp/article/jbse/4/2/4_2_230/_pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "knochen-umbau",
+        "zelltyp": "osteoblast",
+        "label": "Osteoblast",
+        "rolle": "ALPL unterstützt die Mineralisierung der organischen Knochenmatrix.",
+        "molekuele": [
+          "ALPL"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Linker Oberschenkelknochen",
+        "ta2": "TA2:1360",
+        "ziel": "female:node:1028"
+      }
+    ],
+    "regler": "mineral"
+  }
+}

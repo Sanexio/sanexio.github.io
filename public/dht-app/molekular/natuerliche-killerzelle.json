@@ -1,0 +1,263 @@
+{
+  "id": "natuerliche-killerzelle",
+  "titel": "Blut · NK-Zelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "natuerliche-killerzelle",
+      "name": "Natürliche Killerzelle",
+      "praeparat_id": "blutausstrich-thrombozyten",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "NCR1",
+        "CD56",
+        "CD3 (negativ)"
+      ],
+      "funktion": "Integriert aktivierende und hemmende Rezeptorsignale und kann auffällige Zielzellen durch gerichtete Granulafreisetzung beseitigen.",
+      "molekuel_ids": [
+        "NCR1",
+        "prf1",
+        "gzmb",
+        "fcgr3a",
+        "ncam1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Plasmamembran",
+      "funktion": "Koppelt über ITAM-tragende Adapter an aktivierende Signalwege.",
+      "zelltyp_ids": [
+        "natuerliche-killerzelle"
+      ],
+      "molekuel_ids": [
+        "NCR1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "NCR1",
+      "name": "Aktivierungsrezeptor NKp46",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Koppelt über ITAM-tragende Adapter an aktivierende Signalwege.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "NCR1",
+      "hgnc_id": "HGNC:6731",
+      "uniprot_id": "O76036",
+      "quellen": [
+        {
+          "werk": "Sivori et al. (1997)",
+          "fundstelle": "Ergebnisse zur aktivierenden p46-Rezeptorwirkung und Assoziation mit der signalübertragenden CD3ζ-Kette in humanen NK-Zellen",
+          "url": "https://doi.org/10.1084/jem.186.7.1129"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O76036 · Natural cytotoxicity triggering receptor 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O76036.json"
+        }
+      ]
+    },
+    {
+      "id": "prf1",
+      "name": "Perforin-1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Zytotoxische natürliche Killerzellen setzen Perforin aus Granula frei, damit Granzyme das Zytosol der erkannten Zielzelle erreichen. [High-dimensional single-cell analysis of human natural killer cell heterogeneity. UniProtKB P14222, Function.]",
+      "hgnc_symbol": "PRF1",
+      "hgnc_id": "HGNC:9360",
+      "uniprot_id": "P14222",
+      "id_hinweis": "AlphaFold DB: AF-P14222-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Perforin forms transient pores on the target cell plasma membrane to facilitate rapid access of granzymes during killer cell attack",
+          "fundstelle": "Zeitaufgelöste Mikroskopie der Perforinexozytose und vorübergehenden Zielzellpermeabilisierung beim Kontakt mit primären zytotoxischen Lymphozyten",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23377437/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P14222 · Perforin-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P14222.json"
+        }
+      ]
+    },
+    {
+      "id": "gzmb",
+      "name": "Granzym B",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Zytotoxische natürliche Killerzellen geben Granzym B an der Kontaktstelle zur Zielzelle ab, wo seine Proteaseaktivität nach Aufnahme die Apoptose auslöst. [High-dimensional single-cell analysis of human natural killer cell heterogeneity. UniProtKB P10144, Function.]",
+      "hgnc_symbol": "GZMB",
+      "hgnc_id": "HGNC:4709",
+      "uniprot_id": "P10144",
+      "id_hinweis": "AlphaFold DB: AF-P10144-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Perforin activates clathrin- and dynamin-dependent endocytosis, which is required for plasma membrane repair and delivery of granzyme B for granzyme-mediated apoptosis",
+          "fundstelle": "Einleitung zur gerichteten Granulaexozytose von NK-Zellen und Funktionsversuche zur Granzym-B-abhängigen Apoptose in Zielzellen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20038786/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P10144 · Granzyme B · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P10144.json"
+        }
+      ]
+    },
+    {
+      "id": "fcgr3a",
+      "name": "Fcγ-Rezeptor IIIa",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "CD16A bindet an die Fc-Region von IgG auf markierten Zielzellen und löst die antikörperabhängige Degranulation der natürlichen Killerzelle aus. [High-dimensional single-cell analysis of human natural killer cell heterogeneity. UniProtKB P08637, Function.]",
+      "hgnc_symbol": "FCGR3A",
+      "hgnc_id": "HGNC:3619",
+      "uniprot_id": "P08637",
+      "id_hinweis": "AlphaFold DB: AF-P08637-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Identification of human NK cells that are deficient for signaling adaptor FcRγ and specialized for antibody-dependent immune functions",
+          "fundstelle": "Ergebnisse zur CD16-vermittelten Degranulation und antikörperabhängigen Antwort humaner NK-Zellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3621379/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P08637 · Low affinity immunoglobulin gamma Fc region receptor III-A · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P08637.json"
+        }
+      ]
+    },
+    {
+      "id": "ncam1",
+      "name": "Neuronales Zelladhäsionsmolekül 1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "CD56 vermittelt Adhäsionskontakte natürlicher Killerzellen und kennzeichnet im Blut die besonders CD56-reiche NK-Subpopulation. [High-dimensional single-cell analysis of human natural killer cell heterogeneity. UniProtKB P13591, Function.]",
+      "hgnc_symbol": "NCAM1",
+      "hgnc_id": "HGNC:7656",
+      "uniprot_id": "P13591",
+      "id_hinweis": "AlphaFold DB: AF-P13591-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "CD56/NCAM mediates cell migration of human NK cells by promoting integrin-mediated adhesion turnover",
+          "fundstelle": "CD56-Lokalisation und Verlustexperimente zur Regulation der integrinvermittelten Adhäsion in humanen NK-Zellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11151098/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P13591 · Neural cell adhesion molecule 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P13591.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Zielgerichtete Granulafreisetzung",
+      "rolle": "Bei überwiegender Aktivierung kann die NK-Zelle an der Kontaktstelle zytotoxische Granula abgeben."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Aktivierende NK-Rezeptorsignale",
+      "quellen": [
+        {
+          "werk": "Sivori et al. (1997)",
+          "fundstelle": "NKp46 und humaner NK-Zell-Aktivierungsbefund",
+          "url": "https://doi.org/10.1084/jem.186.7.1129"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O76036 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O76036.json"
+        },
+        {
+          "werk": "Domínguez Conde et al. (2022)",
+          "fundstelle": "Humaner Immunatlas: T-Zell-, NK-, Plasma- und myeloische Populationen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "NCR1",
+          "nach": "zellantwort",
+          "wirkung": "Bei überwiegender Aktivierung kann die NK-Zelle an der Kontaktstelle zytotoxische Granula abgeben.",
+          "zellkontext": "Natürliche Killerzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Lymphocytus necator naturalis",
+    "herkunftsgewebe": "Angeborene zytotoxische lymphoide Zelle in Blut und Geweben. Der Bestand hat dafür kein eigenes Gewebeprofil.",
+    "stoffwechselwege": [
+      {
+        "name": "Adaptervermittelte Aktivierung",
+        "beschreibung": "Der Rezeptor koppelt über Adapter an intrazelluläre Tyrosinphosphorylierung.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O76036 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O76036.json"
+        }
+      },
+      {
+        "name": "Lymphoide Zellidentität",
+        "beschreibung": "NK-Zellen bilden im humanen Atlas eine von T-Zellen unterscheidbare lymphoide Population.",
+        "quelle": {
+          "werk": "Domínguez Conde et al. (2022)",
+          "fundstelle": "Humaner Immunatlas: T-Zell-, NK-, Plasma- und myeloische Populationen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Zu welcher Immunitätsform gehört die klassische NK-Zelle?",
+        "antwort": "Zur angeborenen Immunität.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welchen Rezeptor kodiert NCR1?",
+        "antwort": "NKp46.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/O76036.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Wie unterscheiden sich klassische NK-Zellen und zytotoxische T-Zellen beim Antigenrezeptor?",
+        "antwort": "Zytotoxische T-Zellen besitzen einen rearrangierten T-Zell-Rezeptor und exprimieren CD3. Klassische NK-Zellen verwenden andere Aktivierungsrezeptoren.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wofür stehen aktivierende Adapter im NKp46-Weg?",
+        "antwort": "Sie koppeln den Oberflächenrezeptor über phosphorylierbare Motive an intrazelluläre Signale.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/O76036.json"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Wie ordnet man eine CD3-negative, CD56-positive, NKp46-positive Lymphozytenpopulation im Blut ein?",
+        "antwort": "Das kombinierte Profil stützt die Zuordnung zu NK-Zellen.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was zeigt die beobachtete Zytotoxizität nach experimenteller Aktivierung von NKp46?",
+        "antwort": "NKp46 kann aktivierend zur zytotoxischen Antwort beitragen.",
+        "beleg": "https://doi.org/10.1084/jem.186.7.1129"
+      }
+    ]
+  }
+}

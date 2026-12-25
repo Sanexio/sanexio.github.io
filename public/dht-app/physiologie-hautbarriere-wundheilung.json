@@ -1,0 +1,311 @@
+{
+  "animationsdatei": "haut.json",
+  "organsysteme": [
+    "haut"
+  ],
+  "id": "hautbarriere-wundheilung",
+  "gewebe": "epithel",
+  "label": "Hautbarriere und Bindegewebsreparatur",
+  "form": "Regelkreis",
+  "beziehungsart": "Zeitkurve",
+  "begruendung": "Reepithelisierung schließt die Barriere. Dermale Matrix gewinnt über Wochen an mechanischer Festigkeit.",
+  "formel": "Barriereverlust → Migration und Proliferation → Wundverschluss. Matrixumbau → Zugfestigkeit ↑",
+  "einordnung": "Die Hornschicht begrenzt Wasserverlust und Fremdstoffeintritt. Die Zeitwerte veranschaulichen die Heilung einer Schnittwunde und die langsame Reifung des Bindegewebes.",
+  "rueckwirkung": [
+    "− Der Wundverschluss verringert Exposition und lokale Schadenssignale."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "StatPearls: Physiology, Epithelialization",
+    "fundstelle": "Mechanism, Barrierebildung und Wundverschluss",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK532977/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "reifungszeit",
+      "label": "Zeit bis zur maximalen Zugfestigkeit einer Schnittwunde",
+      "einheit": "Wochen",
+      "normalwert": 12,
+      "bereich": {
+        "min": 11,
+        "max": 14,
+        "bezug": "Lehrbuchspanne für den beschriebenen Typ der Schnittwunde. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Physiologische Spanne"
+      },
+      "quelle": {
+        "werk": "StatPearls: Wound Healing Phases",
+        "fundstelle": "Maturational Phase, Zeit und maximale Zugfestigkeit",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470443/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "phasisch",
+        "bezug": "Kollagenumbau und Vernetzung lassen die Zugfestigkeit nach dem Wundverschluss weiter ansteigen."
+      },
+      "strukturen": [
+        {
+          "name": "Haut"
+        },
+        {
+          "name": "Epidermis"
+        },
+        {
+          "name": "Dermis"
+        },
+        {
+          "name": "Keratinozyten"
+        },
+        {
+          "name": "Fibroblasten"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "narbenfestigkeit",
+      "label": "Relative Zugfestigkeit der reifen Narbe",
+      "einheit": "%",
+      "normalwert": 80,
+      "bereich": {
+        "min": 80,
+        "max": 80,
+        "bezug": "Orientierung relativ zur unverletzten Haut nach Ausreifung.",
+        "art": "Lehrbuchrichtwert"
+      },
+      "quelle": {
+        "werk": "StatPearls: Wound Healing Phases",
+        "fundstelle": "Maturational Phase, Zeit und maximale Zugfestigkeit",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470443/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Reifung und Anordnung des Kollagennetzes erhöhen die Belastbarkeit."
+      },
+      "strukturen": [
+        {
+          "name": "Haut"
+        },
+        {
+          "name": "Epidermis"
+        },
+        {
+          "name": "Dermis"
+        },
+        {
+          "name": "Keratinozyten"
+        },
+        {
+          "name": "Fibroblasten"
+        },
+        {
+          "name": "Hornschicht"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "barriere-reparatur",
+      "label": "Wiederherstellung der Hautbarriere",
+      "reiz": "Die Epidermis wird unterbrochen.",
+      "rezeptor": "Keratinozyten und ortsständige Immunzellen reagieren auf Gewebeschadenssignale.",
+      "signalweg": "Nach initialer Hämostase und Entzündung migrieren Keratinozyten vom Wundrand. Fibroblasten bilden Matrix. Neue Gefäße stützen das Granulationsgewebe.",
+      "antwort": "Die Oberfläche schließt sich. Die dermale Matrix wird anschließend umgebaut.",
+      "rueckkopplung": "− Der Wundverschluss verringert Exposition und lokale Schadenssignale.",
+      "quelle": {
+        "werk": "StatPearls: Physiology, Epithelialization",
+        "fundstelle": "Mechanism, Barrierebildung und Wundverschluss",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK532977/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Haut"
+        },
+        {
+          "name": "Epidermis"
+        },
+        {
+          "name": "Dermis"
+        },
+        {
+          "name": "Keratinozyten"
+        },
+        {
+          "name": "Fibroblasten"
+        },
+        {
+          "name": "Hornschicht"
+        },
+        {
+          "name": "Gefäßendothel"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Dermis": [
+      "TA2:7047:detail:male",
+      "TA2:7047:detail:female"
+    ],
+    "Epidermis": [
+      "TA2:7046:detail:male",
+      "TA2:7046:detail:female"
+    ],
+    "Haut": [
+      "female:node:2",
+      "female:skin",
+      "AHF2_male_study_envelope"
+    ]
+  },
+  "katalogluecken": [
+    "Fibroblasten",
+    "Gefäßendothel",
+    "Hornschicht",
+    "Keratinozyten"
+  ],
+  "molekularkette": {
+    "label": "EGF-Signal und Bewegung von Keratinozyten",
+    "einordnung": "Unmittelbar nach der Verletzung bilden Thrombozyten mit Fibrin einen vorläufigen Wundverschluss. In der anschließenden Entzündung dominierten neutrophile Granulozyten im oberflächlichen Wundbett standardisierter Schnittwunden erwachsener Menschen. Ihr Anteil an allen gezählten Zellen erreichte an Tag 1 im Mittel 44 ± 3 % (SEM). Makrophagen erreichten an Tag 2 ihren höchsten Anteil (30 ± 8 %, SEM).\n\nKeratinozyten vom Wundrand schlossen die Epidermislücke bei 5 von 11 Personen binnen 48 Stunden, bei den übrigen 6 zwischen Tag 2 und 4. In oberflächlichen Kratzwunden der Mausrückenhaut bewegten sich vor allem basale Keratinozyten gerichtet zur Wunde. Ihr Median betrug rund 3 µm/h in weniger als 0,5 mm Abstand und rund 1,5 µm/h in mehr als 1 mm Abstand. Suprabasale Zellen bewegten sich wenig und überwiegend ungerichtet. Die Anteile beider Schichten am menschlichen Wundverschluss sind damit nicht quantifiziert.\n\nDie Hornschicht begrenzt den transepidermalen Wasserverlust (TEWL). An menschlicher Wangenhaut stieg er nach Klebestreifenabtrag an und erreichte nach vier Wochen wieder den Ausgangswert. Bei menschlichen Saugblasenwunden am Unterarm war die Epithelisierung nach acht Tagen fast abgeschlossen. Der TEWL zeigte erst nach rund drei Wochen eine vollständige Erholung der Barriere.\n\nIn der Granulation tragen Fibroblasten die Bildung der dermalen Matrix. Laut Lehrbuch haben sie an Tag 5–7 bereits mit der Ablagerung von Kollagen begonnen. Das Gefäßendothel trägt zur Neovaskularisierung bei. In menschlichen Oberarm-Stanzwunden stieg die CD31-basierte Gefäßdichte bis Tag 7 um 76 % und fiel anschließend bis Tag 14 um 14 %. In der Reifung überwiegt Kollagen I in der Narbe. Die getrennten Beiträge von Epidermis, Fibroblastenmatrix und Gefäßendothel zur Zugfestigkeit sind nicht quantifiziert. Primär vernähte Rückenhautschnitte bei Sprague-Dawley-Ratten erreichten an Tag 7 im Mittel 4 % der Zugfestigkeit unverletzter Haut. Die häufig genannten rund 80 % für reife Narben sind ein Lehrbuchrichtwert ohne ausgewiesenes Einzelpräparat oder Streubereich.\n\nDie Rechnung beschreibt die relative Migration der humanen HaCaT-Zelllinie im Phagokinetic-Track-Assay nach 24 Stunden EGF-Exposition. Der Arbeitspunkt von 50 ng/mL ist eine getestete Dosis im Kulturmedium. Die Dosisreihe liefert weder einen physiologischen Ruhewert noch eine Geschwindigkeit oder einen Anteil am Wundverschluss in vivo.",
+    "einordnung_quellen": [
+      {
+        "werk": "Engelhardt et al. (1998), Chemokines IL-8, GROα, MCP-1, IP-10, and Mig Are Sequentially and Differentially Expressed During Phase-Specific Infiltration of Leukocyte Subsets in Human Wound Healing",
+        "fundstelle": "Results, Histology and Infiltration Kinetics, Abb. 1 und 8: Epithelschluss, Zellanteile und Zellkinetik in Schnittwundbiopsien erwachsener Menschen.",
+        "url": "https://ajp.amjpathol.org/article/S0002944010656994/pdf#page=4",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Gorcea et al., In vivo barrier challenge and long-term recovery in human facial skin",
+        "fundstelle": "Synopsis: Hornschichtabtrag, Anstieg und Rückkehr des TEWL an menschlicher Wangenhaut in vivo.",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/ics.12034",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Ud-Din et al., Noninvasive device readouts validated by immunohistochemical analysis enable objective quantitative assessment of acute wound healing in human skin",
+        "fundstelle": "Methods, Abb. 4 und Discussion: CD31-Gefäßdichte und Kollagen I/III bei humanen Stanzwunden am Oberarm.",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/wrr.12344",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "StatPearls, Wound Healing Phases",
+        "fundstelle": "Inflammatory, Proliferative und Maturational Phase: unmittelbare Blutstillung, Fibroblastenmatrix ab Tagen 5–7 und Lehrbuchrichtwert zur Zugfestigkeit ohne ausgewiesenes Einzelpräparat oder Streuung.",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470443/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Cao et al. (2006), EGFR-mediated expression of aquaporin-3 is involved in human skin fibroblast migration",
+        "fundstelle": "Abb. 1C–D und Legende: EGF-Dosisreihe über 24 Stunden im Phagokinetic-Track-Assay mit der humanen HaCaT-Zelllinie.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16848764/?dopt=Abstract",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Bornes et al., Scratch-induced partial skin wounds re-epithelialize by sheets of independently migrating keratinocytes",
+        "fundstelle": "Results, Abb. 2E–H: intravital gemessene Mediane 0,05 und rund 0,025 µm/min (×60 für µm/h) sowie gerichtete basale und geringe suprabasale Bewegung bei oberflächlichen Kratzwunden der Mausrückenhaut.",
+        "url": "https://www.life-science-alliance.org/content/lsa/4/1/e202000765.full.pdf#page=5",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Kottner et al., Characterisation of epidermal regeneration in vivo: a 60-day follow-up study",
+        "fundstelle": "Abstract, Methods und Results: Epithelisierung und TEWL nach Saugblasenwunden am menschlichen Unterarm in vivo.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23924838/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Early changes in the tensile strength and morphology of primary sutured skin wounds in rats",
+        "fundstelle": "Abstract, Methods und Results: Zugversuch an primär vernähten Rückenhautschnitten von Sprague-Dawley-Ratten, Festigkeit an Tag 7 relativ zu unverletzter Haut.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17116282/",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "egf",
+        "label": "EGF im Kulturmedium",
+        "einheit": "ng/mL",
+        "beispiel": 50,
+        "quelle": {
+          "werk": "Cao et al., EGFR-mediated expression of aquaporin-3 is involved in human skin fibroblast migration",
+          "fundstelle": "Results und Abb. 1D, HaCaT-Dosisreihe im Phagokinetic-Track-Assay; Abb. 2, AQP3-Expression",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1652825/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 1,
+          "max": 200,
+          "bezug": "Humane HaCaT-Keratinozyten-Zelllinie; Phagokinetic-Track-Assay nach 24 Stunden EGF-Exposition; minimale und maximale getestete Dosis.",
+          "art": "studie"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "motility",
+        "label": "Keratinozytenmigration relativ zur Kontrolle",
+        "einheit": "1",
+        "beispiel": 2.2,
+        "quelle": {
+          "werk": "Cao et al., EGFR-mediated expression of aquaporin-3 is involved in human skin fibroblast migration",
+          "fundstelle": "Results und Abb. 1D, HaCaT-Dosisreihe im Phagokinetic-Track-Assay; Abb. 2, AQP3-Expression",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1652825/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 1.2,
+          "max": 3.2,
+          "bezug": "Humane HaCaT-Keratinozyten-Zelllinie; Phagokinetic-Track-Assay nach 24 Stunden EGF-Exposition; gemessene Spannweite unter EGF.",
+          "art": "studie"
+        }
+      }
+    ],
+    "regler": "egf",
+    "rechenweg": [
+      {
+        "formel": "EGF (EGF, UniProt P01133) bindet den Rezeptor EGFR (UniProt P00533). Die Rezeptor-Tyrosinkinase wandelt den Ligandenreiz in ein Signal um, das Zellmigration unterstützen kann.",
+        "quelle": {
+          "werk": "UniProtKB, EGFR (P00533)",
+          "fundstelle": "Function und Interactions, Ligandenbindung und migratorisches Signal",
+          "url": "https://www.uniprot.org/uniprotkb/P00533/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Nach EGF wurde in Keratinozyten mehr Aquaporin-3 nachgewiesen. AQP3 (UniProt Q92482) leitet Wasser und Glycerol. Die kausalen AQP3-Interventionsversuche der Studie betrafen überwiegend Fibroblasten.",
+        "quelle": {
+          "werk": "Cao et al., EGFR-mediated expression of aquaporin-3 is involved in human skin fibroblast migration",
+          "fundstelle": "Results und Abb. 1D, HaCaT-Dosisreihe im Phagokinetic-Track-Assay; Abb. 2, AQP3-Expression",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1652825/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Die EGF-abhängige HaCaT-Motilität M wird zwischen benachbarten Messpunkten mit M = M₀ + (M₁ − M₀) × ln(EGF/C₀) / ln(C₁/C₀) interpoliert. Die Dosen 1, 10, 50, 100 und 200 ng/mL entsprechen 1,2-, 1,7-, 2,2-, 2,8- und 3,2-facher Migration.",
+        "quelle": {
+          "werk": "Cao et al., EGFR-mediated expression of aquaporin-3 is involved in human skin fibroblast migration",
+          "fundstelle": "Results und Abb. 1D, HaCaT-Dosisreihe im Phagokinetic-Track-Assay; Abb. 2, AQP3-Expression",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1652825/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "epidermis-basale-keratinozyt",
+        "zelltyp": "epidermis-basale-keratinozyt",
+        "label": "Basaler Keratinozyt",
+        "rolle": "KRT14 markiert den epithelialen Zelltyp. Die Messdaten stammen aus der HaCaT-Zelllinie.",
+        "molekuele": [
+          "KRT14"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Epidermis",
+        "ta2": "TA2:7046",
+        "ziel": "TA2:7046:detail:male"
+      }
+    ]
+  }
+}

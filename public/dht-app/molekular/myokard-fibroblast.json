@@ -1,0 +1,237 @@
+{
+  "id": "myokard-fibroblast",
+  "titel": "Herz · Kardiofibroblast",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "myokard-fibroblast",
+      "name": "Fibroblast des Myokardinterstitiums",
+      "praeparat_id": "herzmuskel",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "DCN",
+        "PDGFRA"
+      ],
+      "funktion": "Unterhält die extrazelluläre Matrix des Herzmuskels und reagiert auf Gewebebelastung mit verändertem Matrixumsatz.",
+      "molekuel_ids": [
+        "DCN",
+        "col1a1",
+        "col3a1",
+        "pdgfra",
+        "fn1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Extrazelluläre kollagene Matrix",
+      "funktion": "Bindet an Kollagenfibrillen und beeinflusst deren Aufbau und Durchmesser.",
+      "zelltyp_ids": [
+        "myokard-fibroblast"
+      ],
+      "molekuel_ids": [
+        "DCN"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "DCN",
+      "name": "Decorin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Bindet an Kollagenfibrillen und beeinflusst deren Aufbau und Durchmesser.",
+      "lokalisation": "Extrazelluläre kollagene Matrix",
+      "hgnc_symbol": "DCN",
+      "hgnc_id": "HGNC:2705",
+      "uniprot_id": "P07585",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PGS2_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P07585.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P07585"
+    },
+    {
+      "id": "col1a1",
+      "name": "Kollagen Typ I, α1-Kette",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Extrazelluläre Matrix",
+      "funktion": "Kardiale Fibroblasten liefern α1-Ketten für das Typ-I-Kollagen, das die Zugbelastung im Myokardinterstitium aufnimmt.",
+      "hgnc_symbol": "COL1A1",
+      "hgnc_id": "HGNC:2197",
+      "uniprot_id": "P02452",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CO1A1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02452.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P02452"
+    },
+    {
+      "id": "col3a1",
+      "name": "Kollagen III",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Extrazelluläre Matrix",
+      "funktion": "Kardiale Fibroblasten bilden Typ-III-Kollagen, das sich zwischen den Myozyten mit Typ-I-Kollagen zu fibrillären Verbänden organisiert.",
+      "hgnc_symbol": "COL3A1",
+      "hgnc_id": "HGNC:2201",
+      "uniprot_id": "P02461",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CO3A1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02461.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P02461"
+    },
+    {
+      "id": "pdgfra",
+      "name": "PDGFRα",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "PDGFRα empfängt in kardialen Fibroblasten PDGF-Signale, die ihr Wachstum und ihre Migration beeinflussen.",
+      "hgnc_symbol": "PDGFRA",
+      "hgnc_id": "HGNC:8803",
+      "uniprot_id": "P16234",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PGFRA_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P16234.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P16234"
+    },
+    {
+      "id": "fn1",
+      "name": "Fibronectin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Extrazelluläre Matrix",
+      "funktion": "Kardiale Fibroblasten bauen Fibronectin in die interstitielle Matrix ein und schaffen dort Integrin-Bindungsstellen für Zellhaftung.",
+      "hgnc_symbol": "FN1",
+      "hgnc_id": "HGNC:3778",
+      "uniprot_id": "P02751",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "FINC_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02751.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P02751"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Fibrillenarchitektur",
+      "rolle": "Decorin beeinflusst die seitliche Anlagerung von Kollagenmolekülen und die Ordnung der Fasern."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Organisation interstitieller Kollagenfibrillen",
+      "quellen": [
+        {
+          "werk": "Tucker et al. (2020)",
+          "fundstelle": "Humane Herzfibroblasten: DCN-positive Populationen und Matrixprogramme",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7666104/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P07585 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P07585.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "DCN",
+          "nach": "zellantwort",
+          "wirkung": "Decorin beeinflusst die seitliche Anlagerung von Kollagenmolekülen und die Ordnung der Fasern.",
+          "zellkontext": "Fibroblast des Myokardinterstitiums"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Fibroblastus interstitialis myocardii",
+    "herkunftsgewebe": "Interstitieller Fibroblast zwischen Herzmuskelfasern und Mikrogefäßen des Arbeitsmyokards.",
+    "stoffwechselwege": [
+      {
+        "name": "Proteoglykansekretion",
+        "beschreibung": "Decorin wird als kleines leucinreiches Matrixproteoglykan abgegeben.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P07585 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P07585.json"
+        }
+      },
+      {
+        "name": "Matrixumsatz",
+        "beschreibung": "Kardiale Fibroblasten exprimieren Gene für Matrixkomponenten und für die Organisation von Kollagenfibrillen.",
+        "quelle": {
+          "werk": "Tucker et al. (2020)",
+          "fundstelle": "Humane Herzfibroblasten: DCN-positive Populationen und Matrixprogramme",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7666104/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo liegt der Kardiofibroblast im Arbeitsmyokard?",
+        "antwort": "Im Interstitium zwischen Muskelzellen und Gefäßen.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7666104/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Protein kodiert DCN?",
+        "antwort": "Decorin.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P07585.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Wie beeinflusst Decorin die extrazelluläre Matrix?",
+        "antwort": "Es bindet Kollagen und moduliert die Fibrillenorganisation.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P07585.json"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Was beschreibt der Nachweis von DCN-mRNA im Einzelkernprofil unmittelbar?",
+        "antwort": "Transkripte des Decorin-Gens in der zugeordneten Zellpopulation.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7666104/"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Welche Ergänzung braucht die Zuordnung eines DCN-positiven Fibroblasten zum Myokard?",
+        "antwort": "Die Lage im Myokard und ein passendes Expressionsprofil.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7666104/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Welche Struktur kann sich bei einer Störung der Decorin-Kollagen-Wechselwirkung verändern?",
+        "antwort": "Die Größe und Ordnung extrazellulärer Kollagenfibrillen.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P07585.json"
+      }
+    ]
+  }
+}

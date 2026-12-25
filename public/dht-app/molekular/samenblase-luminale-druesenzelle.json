@@ -1,0 +1,323 @@
+{
+  "id": "samenblase-luminale-druesenzelle",
+  "titel": "Samenblase · Luminale Drüsenepithelzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "samenblase-luminale-druesenzelle",
+      "name": "Luminale Drüsenepithelzelle",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "SEMG1",
+        "SEMG2"
+      ],
+      "funktion": "Liefert fructose- und proteinreiches Sekret zum Ejakulat. Semenogelin aus der Samenblase trägt zum vorübergehenden Seminalgel bei.",
+      "molekuel_ids": [
+        "EPCAM",
+        "AR",
+        "SEMG1",
+        "SORD",
+        "AQP3"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "r-er",
+      "typ": "Raues ER",
+      "funktion": "Synthetisiert Sekretproteine wie Semenogelin.",
+      "zelltyp_ids": [
+        "samenblase-luminale-druesenzelle"
+      ],
+      "molekuel_ids": [
+        "SEMG1"
+      ]
+    },
+    {
+      "id": "golgi",
+      "typ": "Golgi-Apparat",
+      "funktion": "Verarbeitet und sortiert Sekretproteine vor der apikalen Abgabe.",
+      "zelltyp_ids": [
+        "samenblase-luminale-druesenzelle"
+      ],
+      "molekuel_ids": [
+        "SEMG1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "EPCAM",
+      "name": "EpCAM",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Epithelialer Oberflächenmarker, der an Zellkontakten beteiligt ist.",
+      "lokalisation": "Plasmamembran des Drüsenepithels",
+      "hgnc_symbol": "EPCAM",
+      "hgnc_id": "HGNC:11529",
+      "uniprot_id": "P16422",
+      "quellen": [
+        {
+          "werk": "Epithelial Cell Adhesion Molecule (EpCAM) Expression in Human Tumors: A Comparison with Pan-Cytokeratin and TROP2 in 14,832 Tumors",
+          "fundstelle": "Normalgewebe-Kontrollen mit kräftiger EpCAM-Immunfärbung des menschlichen Samenblasenepithels",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11120328/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P16422 · Epithelial cell adhesion molecule · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P16422.json"
+        }
+      ]
+    },
+    {
+      "id": "AR",
+      "name": "Androgenrezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Steuert nach Ligandenbindung die Transkription androgenabhängiger Programme.",
+      "lokalisation": "Zytosol und Zellkern",
+      "hgnc_symbol": "AR",
+      "hgnc_id": "HGNC:644",
+      "uniprot_id": "P10275",
+      "quellen": [
+        {
+          "werk": "Testosterone-induced metabolic changes in seminal vesicle epithelium modify seminal plasma components with potential to improve sperm motility",
+          "fundstelle": "Vergleich des sekretorischen Epithelprogramms und der Samenblasenflüssigkeit nach Androgenrezeptor-Blockade in Mäusen",
+          "url": "https://elifesciences.org/articles/95541"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P10275 · Androgen receptor · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P10275.json"
+        }
+      ]
+    },
+    {
+      "id": "SEMG1",
+      "name": "Semenogelin-1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Bildet mit anderen Sekretproteinen das Gerüst des initialen Seminalgels.",
+      "lokalisation": "Sekretorischer Weg und Lumen",
+      "hgnc_symbol": "SEMG1",
+      "hgnc_id": "HGNC:10742",
+      "uniprot_id": "P04279",
+      "quellen": [
+        {
+          "werk": "The predominant protein in human seminal coagulate",
+          "fundstelle": "Ergebnisse zur Herkunft des strukturgebenden Proteins des Seminalkoagulats aus humanem Samenblasensekret",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2866578/"
+        },
+        {
+          "werk": "Lundwall et al. (2002)",
+          "fundstelle": "Ergebnisse zur immunhistochemischen Lokalisation der Semenogeline und zur Samenblase als Sekretquelle",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12200457/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P04279 · Semenogelin-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P04279.json"
+        }
+      ]
+    },
+    {
+      "id": "SORD",
+      "name": "Sorbitoldehydrogenase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Oxidiert Sorbitol NAD⁺-abhängig zu Fructose im Polyolweg.",
+      "lokalisation": "Zytosol",
+      "hgnc_symbol": "SORD",
+      "hgnc_id": "HGNC:11184",
+      "uniprot_id": "Q00796",
+      "quellen": [
+        {
+          "werk": "Concomitant and discrete expressions of aldose reductase and sorbitol dehydrogenase in the male reproductive tract",
+          "fundstelle": "Nachweis der Sorbitoldehydrogenase in der Samenblase der Ratte und Einordnung des Polyolwegs zur Fructosebildung",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27692814/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q00796 · Sorbitol dehydrogenase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q00796.json"
+        }
+      ]
+    },
+    {
+      "id": "AQP3",
+      "name": "Aquaporin-3",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Erhöht die Permeabilität für Wasser und Glycerol entlang ihrer Gradienten.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "AQP3",
+      "hgnc_id": "HGNC:636",
+      "uniprot_id": "Q92482",
+      "quellen": [
+        {
+          "werk": "The Human Protein Atlas",
+          "fundstelle": "AQP3-Immunfärbung in Drüsenzellen humaner Samenblasen",
+          "url": "https://www.proteinatlas.org/ENSG00000165272-AQP3/tissue/seminal%2Bvesicle"
+        },
+        {
+          "werk": "Molecular cloning and expression of a member of the aquaporin family with permeability to glycerol and urea in addition to water expressed at the basolateral membrane of kidney collecting duct cells",
+          "fundstelle": "Transportversuche in Xenopus-Oozyten mit exprimiertem AQP3: Wasser- und Glycerolpermeabilität",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7517548/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q92482 · Aquaporin-3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92482.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "androgen",
+      "name": "Androgensignal",
+      "rolle": "Ligandenaktivierung des Androgenrezeptors."
+    },
+    {
+      "id": "sekretion",
+      "name": "Sekretorisches Genprogramm",
+      "rolle": "Androgenabhängiger luminaler Funktionszustand."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Androgenabhängige Sekretionsdifferenzierung",
+      "quellen": [
+        {
+          "werk": "Lundwall et al. · Semenogelin I and II are also expressed in non-genital tissues",
+          "fundstelle": "Immunhistochemie und Herkunft der Semenogeline überwiegend aus der Samenblase",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12200457/"
+        },
+        {
+          "werk": "The High Content of Fructose in Human Semen",
+          "fundstelle": "Fructose im menschlichen Seminalplasma und Bezug zur Samenblasenfunktion",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7163146/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "EPCAM (P16422) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P16422/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AR (P10275) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P10275/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SEMG1 (P04279) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P04279/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SORD (Q00796) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q00796/entry"
+        },
+        {
+          "werk": "Human Protein Atlas · AQP3",
+          "fundstelle": "Immunhistochemie im humanen Drüsenepithel der Samenblase",
+          "url": "https://www.proteinatlas.org/ENSG00000165272-AQP3/evolutionary/seminal%2Bvesicle"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AQP3 (Q92482) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q92482/entry"
+        },
+        {
+          "werk": "Human Protein Atlas · SORD",
+          "fundstelle": "Immunhistochemie im humanen Drüsenepithel der Samenblase",
+          "url": "https://www.proteinatlas.org/ENSG00000140263-SORD/tissue/seminal+vesicle"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "androgen",
+          "nach": "AR",
+          "wirkung": "Aktiviert die steroidabhängige Transkriptionsregulation.",
+          "zellkontext": "Luminale Drüsenepithelzelle"
+        },
+        {
+          "von": "AR",
+          "nach": "sekretion",
+          "wirkung": "Erhält ein androgenabhängiges Sekretionsprogramm.",
+          "zellkontext": "Luminale Drüsenepithelzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Cellula epithelialis secretoria glandulae vesiculosae",
+    "herkunftsgewebe": "Luminales, überwiegend hochprismatisches Epithel der gefalteten Schleimhaut der Samenblase.",
+    "stoffwechselwege": [
+      {
+        "name": "Polyolweg",
+        "beschreibung": "Glucose wird im Polyolweg zuerst zu Sorbitol reduziert. Die Sorbitoldehydrogenase oxidiert Sorbitol anschließend zu Fructose.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SORD (Q00796) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q00796/entry"
+        }
+      },
+      {
+        "name": "Proteinbiosynthese und Gelbildung",
+        "beschreibung": "Das Epithel bildet Semenogeline, die im Ejakulat zum temporären Gel beitragen. Spätere Proteolyse, vor allem durch prostatisches PSA, verflüssigt das Gel.",
+        "quelle": {
+          "werk": "Lundwall et al. · Semenogelin I and II are also expressed in non-genital tissues",
+          "fundstelle": "Immunhistochemie und Herkunft der Semenogeline überwiegend aus der Samenblase",
+          "url": "https://doi.org/10.1093/molehr/8.9.805"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Welcher Zelltyp gibt das Semenogelin-reiche Sekret ab?",
+        "antwort": "Das luminale Drüsenepithel der Samenblase.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/12200457/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welcher Zucker kennzeichnet das Sekret der Samenblase?",
+        "antwort": "Fructose.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7163146/"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Welche beiden Reaktionen gehören zum Polyolweg von Glucose zu Fructose?",
+        "antwort": "Die Reduktion zu Sorbitol und dessen anschließende Oxidation durch SORD.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q00796/entry"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wie trägt Semenogelin-1 zur Konsistenz des frischen Ejakulats bei?",
+        "antwort": "Es ist ein Gerüstprotein des vorübergehenden Seminalgels.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/12200457/"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Was folgt, wenn die Proteolyse des Seminalgels ausbleibt?",
+        "antwort": "Das Gel wird verzögert verflüssigt.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/12200457/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was zeigt Aquaporin-3 über die Wasserbewegung?",
+        "antwort": "Es ermöglicht passiven Wasserfluss entlang eines vorhandenen Gradienten.",
+        "beleg": "https://www.proteinatlas.org/ENSG00000165272-AQP3/evolutionary/seminal%2Bvesicle"
+      }
+    ]
+  }
+}

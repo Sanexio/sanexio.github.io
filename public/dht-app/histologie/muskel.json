@@ -1,0 +1,107 @@
+{
+  "id": "muskel",
+  "titel": "Muskelgewebe",
+  "bauplan": [
+    "Im quergestreiften Herzmuskel verzweigen sich Kardiomyozyten und verbinden sich über Glanzstreifen. Die Querstreifung entsteht durch regelmäßig angeordnete Sarkomere. Zwischen den Zellen liegen lockeres kollagenhaltiges Bindegewebe und Kapillaren. Ein Sarkomer reicht von Z-Scheibe zu Z-Scheibe. Die I-Bande enthält nur dünne Filamente, die A-Bande entspricht der Länge der dicken Filamente einschließlich der Überlappungszonen, und in der zentralen H-Zone liegen nur dicke Filamente.",
+    "Im Myometrium verlaufen spindelförmige glatte Myozyten mit zentralen Kernen in verflochtenen Bündeln. Ihre Filamente sind an dichten Körperchen verankert. Kollagenreiche Zwischenzellsubstanz und Gefäße liegen zwischen den Bündeln. Glatte Muskulatur hat keine Sarkomere.",
+    "Der Skelettmuskel ist ein eigener Typ quergestreifter Muskulatur mit langen, vielkernigen Muskelfasern und randständigen Kernen. Ein Motoneuron erregt die Faser an der motorischen Endplatte."
+  ],
+  "organe": [
+    {
+      "id": "FMA7264",
+      "name": "Oberer Papillarmuskel der linken Herzkammer"
+    },
+    {
+      "id": "FMA17558",
+      "name": "Gebärmutter"
+    }
+  ],
+  "zellen": [
+    {
+      "kandidat": "myokard-arbeitszelle.json",
+      "id": "ventrikulaere-arbeitszelle",
+      "name": "Ventrikuläre Arbeitszelle"
+    },
+    {
+      "kandidat": "myometrium-myozyt.json",
+      "id": "myometrium-myozyt",
+      "name": "Glatte Muskelzelle des Myometriums"
+    },
+    {
+      "kandidat": "motorische-endplatte.json",
+      "id": "muskelfaser",
+      "name": "Adulte Skelettmuskelfaser an der motorischen Endplatte"
+    }
+  ],
+  "praeparate": [
+    {
+      "id": "herzmuskel",
+      "sha256": "4fe510204f8d62e939de8b431c88d8fd94ae6597bdcd6fb75cbd3e0a9b7081fd"
+    },
+    {
+      "id": "myometrium",
+      "sha256": "eb3b92304217538e085dfa57972172ff55650cfed22298d2ceacc88d150a0790"
+    },
+    {
+      "id": "motorische-endplatte",
+      "sha256": "a8ab8e20069a4c856b5e97d190c0a968e530e934c06e37ccabd35a90e30f2117"
+    }
+  ],
+  "kennzahlen": [
+    {
+      "name": "Flächenäquivalenter Kardiomyozytendurchmesser im linken Ventrikel",
+      "einheit": "µm",
+      "wert": 27.78,
+      "bereich": {
+        "min": 23.32,
+        "max": 31.66,
+        "typ": "Kreisdurchmesser aus der mittleren Fläche und den kleinsten und größten Herzmittelwerten"
+      },
+      "quelle": {
+        "werk": "Tang et al. (2009), The Application of Stereological Methods for Estimating Structural Parameters in the Human Heart",
+        "fundstelle": "Tabelle 6, linksventrikuläres Arbeitsmyokard aus sechs humanen Herzen ohne kardialen Pathologiebefund. Aus der Querschnittsfläche A abgeleitet als √(4A/π).",
+        "url": "https://doi.org/10.1002/ar.20952",
+        "abruf": "2026-12-24"
+      }
+    },
+    {
+      "name": "Kardiomyozyten-Querschnittsfläche im linken Ventrikel",
+      "einheit": "µm²",
+      "wert": 606,
+      "bereich": {
+        "min": 475,
+        "max": 737,
+        "typ": "Mittelwert ± Standardabweichung"
+      },
+      "quelle": {
+        "werk": "Tang et al. (2009), The Application of Stereological Methods for Estimating Structural Parameters in the Human Heart",
+        "fundstelle": "Tabelle 6, linksventrikuläres Arbeitsmyokard aus sechs humanen Herzen ohne kardialen Pathologiebefund",
+        "url": "https://doi.org/10.1002/ar.20952",
+        "abruf": "2026-12-24"
+      }
+    },
+    {
+      "name": "Ca²⁺ bei halbmaximaler Kraft (Ratte)",
+      "einheit": "µmol/L",
+      "wert": null,
+      "bereich": {
+        "min": 3.16,
+        "max": 4.28,
+        "typ": "Spannweite über die publizierten Sarkomerlängen im Ratten-Trabekelversuch"
+      },
+      "quelle": {
+        "werk": "Dupuis et al. (2016), Mechano-chemical Interactions in Cardiac Sarcomere Contraction: A Computational Modeling Study",
+        "fundstelle": "Abb. 4B und Tabelle 1, Hill-Fit an permeabilisierten Ratten-Trabekeln",
+        "url": "https://doi.org/10.1371/journal.pcbi.1005126",
+        "abruf": "2026-12-24"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": "Kooperativität",
+    "begruendung": "Bei 1,85 µm Sarkomerlänge beschreibt ein Hill-Fit die steile Ca²⁺-Kraft-Antwort. Die relative Kraft ist bei der aus Tabelle 1 entnommenen Halbmaximalkonzentration 4,28 µmol/L genau 50 %. Das Beispiel gilt für den Ratten-Trabekelversuch.",
+    "calcium": 4.28,
+    "halbmaximum": 4.28,
+    "ergebnis": 50
+  }
+}

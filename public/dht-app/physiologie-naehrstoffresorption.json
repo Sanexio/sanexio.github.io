@@ -1,0 +1,427 @@
+{
+  "organsysteme": [
+    "verdauung"
+  ],
+  "id": "naehrstoffresorption",
+  "gewebe": "epithel",
+  "label": "Resorption von Kohlenhydraten, Proteinen und Fetten",
+  "form": "Kombination",
+  "beziehungsart": "Sättigung",
+  "begruendung": "Monosaccharide, Aminosäuren, kleine Peptide und Lipidspaltprodukte gelangen auf unterschiedlichen Wegen durch das Dünndarmepithel. Die Transportproteine sind nach Membranseite und Substrat organisiert.",
+  "formel": "Glukose und Galaktose · SGLT1 → Enterozyt → GLUT2 → Pfortader",
+  "einordnung": "SGLT1 nutzt apikal den Natriumgradienten. Fruktose gelangt vorwiegend über GLUT5 hinein. Der übliche basolaterale Weg für Monosaccharide führt über GLUT2. Bei langkettigen Fettspaltprodukten erleichtern Gallensalzmizellen den Zugang zur Oberfläche.",
+  "messwerte": [
+    {
+      "id": "sglt1-kopplung",
+      "label": "Natriumionen pro Glukosemolekül über SGLT1",
+      "einheit": "Na⁺/Glukose",
+      "normalwert": 2,
+      "bereich": {
+        "min": 2,
+        "max": 2,
+        "bezug": "Stöchiometrie des gekoppelten Transportzyklus von humanem SGLT1.",
+        "art": "Modellwert"
+      },
+      "quelle": {
+        "werk": "Zeuthen et al. (2001), Isotonic transport by the Na⁺–glucose cotransporter SGLT1 from humans and rabbit",
+        "fundstelle": "Transportzyklus des exprimierten humanen SGLT1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2278509/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Der Natriumgradient stellt die treibende Kraft bereit."
+      },
+      "strukturen": [
+        {
+          "name": "Leerdarm"
+        },
+        {
+          "name": "Enterozyten"
+        }
+      ]
+    },
+    {
+      "id": "pept1-peptidlaenge",
+      "label": "Kettenlänge der regulären PepT1-Substrate",
+      "einheit": "Aminosäurereste",
+      "bereich": {
+        "min": 2,
+        "max": 3,
+        "bezug": "PepT1 transportiert Di- und Tripeptide zusammen mit Protonen.",
+        "art": "Modellwert"
+      },
+      "quelle": {
+        "werk": "Fei et al. (1994), Expression cloning of a mammalian proton-coupled oligopeptide transporter",
+        "fundstelle": "Abstract, protonengekoppelter Transport kleiner Peptide durch PepT1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8139693/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Die Substratlänge begrenzt die Aufnahme intakter Peptide über PepT1."
+      },
+      "strukturen": [
+        {
+          "name": "Leerdarm"
+        },
+        {
+          "name": "Enterozyten"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [],
+  "regelkreise": [
+    {
+      "id": "kohlenhydrate",
+      "label": "Kohlenhydrate · Fruktoseaufnahme",
+      "reiz": "Fruktose erreicht die Bürstensaummembran.",
+      "rezeptor": null,
+      "signalweg": "GLUT5 vermittelt erleichterte Diffusion entlang des Fruktosegradienten.",
+      "antwort": "Aufgenommene Monosaccharide gelangen über die basolaterale Seite in Richtung Pfortader.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Burant et al. (1992), Fructose transporter in human spermatozoa and small intestine is GLUT5",
+        "fundstelle": "Abstract, Substratspezifität und Expression im menschlichen Dünndarm",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1634504/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Leerdarm"
+        },
+        {
+          "name": "Enterozyten"
+        },
+        {
+          "name": "Bürstensaum der Enterozyten"
+        },
+        {
+          "name": "Pfortader"
+        }
+      ]
+    },
+    {
+      "id": "proteine-peptide",
+      "label": "Proteine · Peptide",
+      "reiz": "Die Verdauung liefert Di- und Tripeptide.",
+      "rezeptor": null,
+      "signalweg": "PepT1 transportiert sie protonengekoppelt über die apikale Membran.",
+      "antwort": "Die kleinen Peptide werden intrazellulär überwiegend zu Aminosäuren hydrolysiert.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Fei et al. (1994), Expression cloning of a mammalian proton-coupled oligopeptide transporter",
+        "fundstelle": "Abstract, protonengekoppelter Transport kleiner Peptide durch PepT1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8139693/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Leerdarm"
+        },
+        {
+          "name": "Enterozyten"
+        }
+      ]
+    },
+    {
+      "id": "aminosaeuren",
+      "label": "Proteine · freie Aminosäuren",
+      "reiz": "Freie Aminosäuren erreichen die apikale Membran.",
+      "rezeptor": null,
+      "signalweg": "Mehrere Systeme vermitteln die Aufnahme. B⁰AT1 nutzt Natrium für den Transport neutraler Aminosäuren.",
+      "antwort": "Basolaterale Transporter geben Aminosäuren in Richtung Pfortader ab.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Bröer et al. (2005), Neutral amino acid transport in epithelial cells and its malfunction in Hartnup disorder",
+        "fundstelle": "Abstract, Transport neutraler Aminosäuren über B⁰AT1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15667315/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Leerdarm"
+        },
+        {
+          "name": "Enterozyten"
+        },
+        {
+          "name": "Pfortader"
+        }
+      ]
+    },
+    {
+      "id": "fette",
+      "label": "Fette · Aufnahme und Abtransport langkettiger Lipide",
+      "reiz": "Mizellen liefern Fettsäuren und Monoacylglycerine an den Bürstensaum.",
+      "rezeptor": null,
+      "signalweg": "Langkettige Lipidbestandteile gelangen über die apikale Membran. CD36 unterstützt die Verarbeitung und effiziente Chylomikronenabgabe.",
+      "antwort": "Nach Rückbildung von Triacylglycerinen werden Chylomikronen an die Lymphkapillaren der Darmzotten abgegeben.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Drover et al. (2005), CD36 deficiency impairs intestinal lipid secretion and clearance of chylomicrons from the blood",
+        "fundstelle": "Ergebnisse zur lipoproteinvermittelten Abgabe in die Lymphe im Mausmodell",
+        "url": "https://www.jci.org/articles/view/21514",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Zwölffingerdarm"
+        },
+        {
+          "name": "Leerdarm"
+        },
+        {
+          "name": "Enterozyten"
+        },
+        {
+          "name": "Bürstensaum der Enterozyten"
+        },
+        {
+          "name": "Lymphkapillaren der Darmzotten"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Zwölffingerdarm": [
+      "TA2:2944:M",
+      "female:node:499",
+      "female:node:501",
+      "female:node:503",
+      "female:node:504"
+    ],
+    "Leerdarm": [
+      "TA2:2958:M",
+      "female:node:505"
+    ],
+    "Pfortader": [
+      "gefaesse:68",
+      "za-c795c8e360ee8e8a",
+      "female:node:793"
+    ]
+  },
+  "katalogluecken": [
+    "Bürstensaum der Enterozyten",
+    "Enterozyten",
+    "Lymphkapillaren der Darmzotten"
+  ],
+  "molekularkette": {
+    "label": "Sättigbarer Glukosetransport über humanes SGLT1",
+    "einordnung": "Der postprandiale Arbeitspunkt von 25,0 mmol/L stammt aus menschlichem Dünndarmaspirat 41–50 min nach Mahlzeit I, 90 cm ab Zahnreihe. Mit der Kinetik von humanem SGLT1 in transfizierten HEK293T-Zellen ergeben sich rund 93,3 % des Maximalstroms. Der Bereich bildet dieselbe Aspiratserie auf der Modellskala ab. Aus ihm lässt sich kein klinischer Referenzbereich für die Gesamtresorption ableiten.\n\nDer gesamte Modellstrom entfällt auf die apikale SGLT1-Aufnahme der Zottenenterozyten. Basolateraler GLUT2-Transport ist ein nachgeschalteter Schritt. Sekretorische Becherzellen tragen keinen Modellterm bei. In humanen Schleimhautproben war die SGLT1-mRNA im Duodenum und proximalen Jejunum am stärksten exprimiert. Bei menschlicher Jejunumperfusion überwog die trägervermittelte Glukoseaufnahme gegenüber der passiven.\n\nDas Duodenum ist ein Hauptort der Eisen- und Kalziumaufnahme. Bei ausgedehnter proximaler Resektion sinkt die Aufnahmekapazität für beide. Duodenum und Jejunum tragen den Großteil der Kohlenhydrat- und Proteinresorption. Bei gesunden Erwachsenen nahm das Duodenum nach einer semielementaren Testmahlzeit im zweistündigen Aspiratversuch im Mittel 62 % der zugeführten duodenalen Kohlenhydratlast und 23 % der Proteinlast auf. Bei Humanperfusion nahm das Jejunum Glukose und die meisten untersuchten freien Aminosäuren schneller auf als das Ileum. Jejunumverlust vermindert diese frühe Kapazität, die Restresorption hängt vom verbliebenen Darm ab. Das terminale Ileum trägt die spezialisierte Gallensäurerückresorption und die rezeptorvermittelte Aufnahme von Vitamin B₁₂ gebunden an Intrinsic Factor. Sein Verlust beeinträchtigt beide Wege und kann über Gallensäureverlust auch die Fettaufnahme mindern. Bei Menschen mit Morbus Crohn waren nach Ileumresektionen ab 50 cm die duodenale Gallensäurekonzentration nach Testmahlzeit und die B₁₂-Resorption fast durchweg vermindert. Die angeführten Studien liefern keine festen Prozentanteile der drei Segmente an der Gesamtaufnahme oder am modellierten SGLT1-Strom.",
+    "messwerte": [
+      {
+        "id": "glucose",
+        "label": "D-Glukose im Dünndarmlumen",
+        "einheit": "mmol/L",
+        "beispiel": 25.0,
+        "quelle": {
+          "werk": "Olsen und Ingelfinger, The Role of Sodium in Intestinal Glucose Absorption in Man (1968)",
+          "fundstelle": "Tabelle IV, Mahlzeit I, Entnahmestelle 90 cm ab Zahnreihe",
+          "url": "https://www.jci.org/articles/view/105802/files/pdf#page=7",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 16.3,
+          "max": 31.2,
+          "bezug": "Gemessene Streubreite der seriellen Dünndarmaspirate beim Menschen nach Mahlzeit I, Entnahmestelle 90 cm ab Zahnreihe (Tabelle IV).",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "km",
+        "label": "D-Glukose bei halbmaximalem SGLT1-Strom",
+        "einheit": "mmol/L",
+        "beispiel": 1.8,
+        "quelle": {
+          "werk": "Hummel et al., Glucose transport by human renal Na⁺/D-glucose cotransporters SGLT1 and SGLT2 (2011)",
+          "fundstelle": "Results: Kinetics, Tabelle 1 und Gleichung 2",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023189/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 1.6,
+          "max": 2.0,
+          "bezug": "Mittelwert ± Standardfehler für humanes SGLT1 in transfizierten HEK293T-Zellen bei 37 °C und −60 mV.",
+          "art": "studie"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "uptake",
+        "label": "Relativer SGLT1-Transportstrom",
+        "einheit": "%",
+        "beispiel": 93.28358208955224,
+        "quelle": {
+          "werk": "Olsen und Ingelfinger, The Role of Sodium in Intestinal Glucose Absorption in Man (1968)",
+          "fundstelle": "Tabelle IV, Mahlzeit I, Entnahmestelle 90 cm ab Zahnreihe",
+          "url": "https://www.jci.org/articles/view/105802/files/pdf#page=7",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 90.05524861878452,
+          "max": 94.54545454545455,
+          "bezug": "Modellwerte an den gemessenen Konzentrationsgrenzen aus Tabelle IV (Mahlzeit I, 90 cm ab Zahnreihe), berechnet mit der SGLT1-Kinetik aus transfizierten HEK293T-Zellen nach Hummel et al., Tabelle 1.",
+          "art": "studie"
+        }
+      }
+    ],
+    "regler": "glucose",
+    "rechenweg": [
+      {
+        "formel": "SGLT1 koppelt am apikalen Bürstensaum die Aufnahme von D-Glukose an den Na⁺-Gradienten. GLUT2 vermittelt den basolateralen Glukoseaustritt.",
+        "quelle": {
+          "werk": "Turner et al., Carboxyl-terminal vesicular stomatitis virus G protein-tagged intestinal Na⁺-dependent glucose cotransporter (SGLT1)",
+          "fundstelle": "Einleitung, apikaler SGLT1-Kotransport und basolateraler GLUT2-Transport",
+          "url": "https://jrturnerlab.com/wp-content/uploads/2020/06/Turner-1996-Carboxy-terminal-ves.pdf#page=1",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Bei konstanten Na⁺- und Spannungsbedingungen ergibt die Sättigungsfunktion I/Imax in Prozent als 100 × [D-Glukose] / (K₀.₅ + [D-Glukose]).",
+        "quelle": {
+          "werk": "Hummel et al., Glucose transport by human renal Na⁺/D-glucose cotransporters SGLT1 and SGLT2 (2011)",
+          "fundstelle": "Results: Kinetics, Tabelle 1 und Gleichung 2",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023189/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "duenndarm-enterozyt",
+        "zelltyp": "enterozyt",
+        "label": "Enterozyt",
+        "rolle": "Apikale Aufnahme über SGLT1 und basolaterale Zuckerabgabe über GLUT2.",
+        "molekuele": [
+          "SLC5A1",
+          "SLC2A2"
+        ],
+        "cl": "CL:0000584",
+        "quelle": {
+          "werk": "HuBMAP, Human Reference Atlas, ASCT+B Small Intestine v1.3",
+          "fundstelle": "Epithelzeilen für Duodenum, Jejunum und terminales Ileum, Enterozyten und Becherzellen",
+          "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/main/v1.3/asct-b/asct-b-vh-small-intestine.csv",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Zwölffingerdarm",
+        "ta2": "TA2:2944",
+        "ziel": "TA2:2944:M",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, Caput V, TA2:2941, 2944, 2958, 2959",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=7",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Leerdarm",
+        "ta2": "TA2:2958",
+        "ziel": "TA2:2958:M",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, Caput V, TA2:2941, 2944, 2958, 2959",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=7",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Ileum",
+        "ta2": "TA2:2959",
+        "ziel": "female:node:506",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, Caput V, TA2:2941, 2944, 2958, 2959",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=7",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "strukturverweise_ohne_katalogziel": [
+      {
+        "label": "Dünndarmzotten",
+        "ta2": "TA2:2941",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, Caput V, TA2:2941, 2944, 2958, 2959",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=7",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "einordnung_quellen": [
+      {
+        "werk": "HuBMAP, Human Reference Atlas, ASCT+B Small Intestine v1.3",
+        "fundstelle": "Epithelzeilen für Duodenum, Jejunum und terminales Ileum, Enterozyten und Becherzellen",
+        "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/main/v1.3/asct-b/asct-b-vh-small-intestine.csv",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "van der Wielen et al. (2014), Cross-Species Comparison of Genes Related to Nutrient Sensing Mechanisms Expressed along the Intestine",
+        "fundstelle": "Abb. 2 / S3 und Diskussion, SGLT1-Expression in humanen Darmproben",
+        "url": "https://doi.org/10.1371/journal.pone.0107531",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Fine et al. (1993), Effect of D-glucose on intestinal permeability and its passive absorption in human small intestine in vivo",
+        "fundstelle": "Abstract, jejunale Perfusion beim Menschen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8405857/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Olsen und Ingelfinger, The Role of Sodium in Intestinal Glucose Absorption in Man (1968)",
+        "fundstelle": "Tabelle IV, Mahlzeit I, Entnahmestelle 90 cm ab Zahnreihe",
+        "url": "https://www.jci.org/articles/view/105802/files/pdf#page=7",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Hummel et al., Glucose transport by human renal Na⁺/D-glucose cotransporters SGLT1 and SGLT2 (2011)",
+        "fundstelle": "Results: Kinetics, Tabelle 1 und Gleichung 2",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023189/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Wright et al. (2011), Biology of Human Sodium Glucose Transporters",
+        "fundstelle": "Intestinal sugar absorption, reife Enterozyten mit apikalem SGLT1 und basolateralem GLUT2",
+        "url": "https://doi.org/10.1152/physrev.00055.2009",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Silk et al. (1974), Functional differentiation of human jejunum and ileum: A comparison of the handling of glucose, peptides, and amino acids",
+        "fundstelle": "Abstract und Results, segmentale Perfusion bei gesunden Menschen, Vergleich von Glukose, Glycin und L-Alanin",
+        "url": "https://gut.bmj.com/content/15/6/444",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Keller und Layer (2014), The Pathophysiology of Malabsorption",
+        "fundstelle": "Short Bowel Syndrome, proximaler Verlust der Mineralstoffaufnahme und terminal-ileale Spezialtransporte",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4513829/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Jeejeebhoy (2002), Short bowel syndrome: a nutritional and medical approach",
+        "fundstelle": "Absorptive function of the small bowel und clinical assessment, proximale Makronährstoffaufnahme, Intrinsic Factor und Kompensation nach Resektion",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC111082/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Miller et al. (1978), Postprandial duodenal function in man",
+        "fundstelle": "S. 703, Results, mittlere Anteile der duodenalen Last über zwei Stunden nach semielementarer Testmahlzeit",
+        "url": "https://gut.bmj.com/content/gutjnl/19/8/699.full.pdf#page=5",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "The effect of the site of lesion and extent of resection on duodenal bile acid concentration and vitamin B12 absorption in Crohn’s disease (1975)",
+        "fundstelle": "Abstract, menschliche Resektionskohorte, Testmahlzeit und Vitamin-B₁₂-Resorption nach Ileumresektion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1138325/",
+        "abrufdatum": "2026-12-25"
+      }
+    ]
+  }
+}

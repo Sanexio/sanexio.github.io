@@ -1,0 +1,297 @@
+{
+  "id": "tracheale-becherzelle",
+  "titel": "Becherzelle der Trachea",
+  "andockpunkte": [
+    {
+      "praeparat_id": "trachea-flimmerepithel",
+      "lehrversuch_id": "tracheal-mucus-transit",
+      "bezug": "Sie ergänzt die vorhandene Flimmerzelle der Trachea um die Bildung des Gels, das die Zilien im Lehrversuch transportieren."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "tracheale-becherzelle",
+      "name": "Becherzelle der Trachea",
+      "praeparat_id": "trachea-flimmerepithel",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "MUC5AC"
+      ],
+      "funktion": "MUC5AC ist ein gelbildendes Muzin der Atemwege, dessen Expression bei sekretorischer Metaplasie zunehmen kann. MUC5B ist ein gelbildendes Atemwegsmuzin. Ein Maus-Knockout zeigt seine Bedeutung für die mukoziliäre Clearance.",
+      "molekuel_ids": [
+        "muc5ac",
+        "muc5b",
+        "spdef",
+        "agr2",
+        "clca1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "tracheale-becherzelle-1",
+      "typ": "Apikale Sekretgranula",
+      "funktion": "MUC5AC ist ein gelbildendes Muzin der Atemwege, dessen Expression bei sekretorischer Metaplasie zunehmen kann.",
+      "zelltyp_ids": [
+        "tracheale-becherzelle"
+      ],
+      "molekuel_ids": [
+        "muc5ac"
+      ]
+    },
+    {
+      "id": "tracheale-becherzelle-2",
+      "typ": "Apikale Sekretgranula",
+      "funktion": "MUC5B ist ein gelbildendes Atemwegsmuzin. Ein Maus-Knockout zeigt seine Bedeutung für die mukoziliäre Clearance.",
+      "zelltyp_ids": [
+        "tracheale-becherzelle"
+      ],
+      "molekuel_ids": [
+        "muc5b"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "muc5ac",
+      "name": "MUC5AC",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "MUC5AC ist ein gelbildendes Muzin der Atemwege, dessen Expression bei sekretorischer Metaplasie zunehmen kann.",
+      "hgnc_symbol": "MUC5AC",
+      "hgnc_id": "HGNC:7515",
+      "uniprot_id": "P98088",
+      "quellen": [
+        {
+          "werk": "Chen et al. (2009)",
+          "fundstelle": "Abb. 1–2 zur SPDEF-abhängigen sekretorischen Differenzierung und Atemwegs-Muzinexpression im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2752084/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P98088 · Mucin-5AC · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P98088.json"
+        }
+      ]
+    },
+    {
+      "id": "muc5b",
+      "name": "MUC5B",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "MUC5B ist ein gelbildendes Atemwegsmuzin. Ein Maus-Knockout zeigt seine Bedeutung für die mukoziliäre Clearance.",
+      "hgnc_symbol": "MUC5B",
+      "hgnc_id": "HGNC:7516",
+      "uniprot_id": "Q9HC84",
+      "quellen": [
+        {
+          "werk": "Roy et al. (2014)",
+          "fundstelle": "Ergebnisse zur beeinträchtigten mukoziliären Clearance beim Muc5b-Knockout der Maus",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3933203/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9HC84 · Mucin-5B · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HC84.json"
+        }
+      ]
+    },
+    {
+      "id": "spdef",
+      "name": "Transkriptionsfaktor SPDEF",
+      "klasse": "Transkriptionsfaktor",
+      "entitaet": "protein",
+      "funktion": "SPDEF aktiviert das sekretorische Differenzierungsprogramm, durch das Atemwegsepithelzellen zu muzinsynthetisierenden Becherzellen werden. [Primäre humane Atemwegsepithelien und murine Funktionsbelege. UniProtKB O95238, Function.]",
+      "hgnc_symbol": "SPDEF",
+      "hgnc_id": "HGNC:17257",
+      "uniprot_id": "O95238",
+      "id_hinweis": "AlphaFold DB: AF-O95238-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Chen et al. (2009)",
+          "fundstelle": "Abb. 1–2 zur SPDEF-abhängigen sekretorischen Differenzierung und Atemwegs-Muzinexpression im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2752084/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O95238 · SAM pointed domain-containing Ets transcription factor · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O95238.json"
+        }
+      ]
+    },
+    {
+      "id": "agr2",
+      "name": "Disulfidisomerase AGR2",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "AGR2 bindet im endoplasmatischen Retikulum der Atemwegsbecherzelle unreifes MUC5AC und unterstützt die Muzinproduktion. [AGR2 Is Induced in Asthma and Promotes Allergen-Induced Mucin Overproduction. UniProtKB O95994, Function.]",
+      "hgnc_symbol": "AGR2",
+      "hgnc_id": "HGNC:328",
+      "uniprot_id": "O95994",
+      "id_hinweis": "AlphaFold DB: AF-O95994-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "AGR2 Is Induced in Asthma and Promotes Allergen-Induced Mucin Overproduction",
+          "fundstelle": "Abb. 1–2 zur ER-Lokalisation in humanen trachealen Schleimzellen und zur physischen Assoziation von AGR2 mit unreifem MUC5AC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3423459/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O95994 · Anterior gradient protein 2 homolog · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O95994.json"
+        }
+      ]
+    },
+    {
+      "id": "clca1",
+      "name": "Chloridkanal-Regulator CLCA1",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "CLCA1 wird gemeinsam mit MUC5AC von humanen trachealen Schleimzellen sezerniert und trägt zur durch IL-13 ausgelösten Muzinproduktion bei. [IL-13–induced airway mucus production is attenuated by MAPK13 inhibition. UniProtKB A8K7I4, Function.]",
+      "hgnc_symbol": "CLCA1",
+      "hgnc_id": "HGNC:2015",
+      "uniprot_id": "A8K7I4",
+      "id_hinweis": "AlphaFold DB: AF-A8K7I4-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "IL-13–induced airway mucus production is attenuated by MAPK13 inhibition",
+          "fundstelle": "Abb. 1–2 zur Induktion und Freisetzung von CLCA1 und MUC5AC durch IL-13 sowie zur CLCA1-Absenkung in humanen Atemwegsepithelkulturen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3533556/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "A8K7I4 · Calcium-activated chloride channel regulator 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/A8K7I4.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "ziel-1",
+      "name": "Schleimgel",
+      "rolle": "MUC5AC ist ein gelbildendes Muzin der Atemwege, dessen Expression bei sekretorischer Metaplasie zunehmen kann."
+    },
+    {
+      "id": "ziel-2",
+      "name": "Mukoziliäre Clearance",
+      "rolle": "MUC5B ist ein gelbildendes Atemwegsmuzin. Ein Maus-Knockout zeigt seine Bedeutung für die mukoziliäre Clearance."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "tracheale-becherzelle-weg",
+      "name": "Becherzelle der Trachea und Organfunktion",
+      "quellen": [
+        {
+          "werk": "Chen et al.",
+          "fundstelle": "Abb. 1 und 2 · sekretorische Differenzierung und Muzinexpression im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2752084/"
+        },
+        {
+          "werk": "Roy et al.",
+          "fundstelle": "Muc5b-Knockout und mukoziliäre Clearance",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3933203/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "MUC5AC · Funktion und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P98088.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "MUC5B · Funktion und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HC84.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "muc5ac",
+          "nach": "ziel-1",
+          "wirkung": "MUC5AC ist ein gelbildendes Muzin der Atemwege, dessen Expression bei sekretorischer Metaplasie zunehmen kann.",
+          "zellkontext": "Becherzelle der Trachea"
+        },
+        {
+          "von": "muc5b",
+          "nach": "ziel-2",
+          "wirkung": "MUC5B ist ein gelbildendes Atemwegsmuzin. Ein Maus-Knockout zeigt seine Bedeutung für die mukoziliäre Clearance.",
+          "zellkontext": "Becherzelle der Trachea"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "tracheale-becherzelle-rechnung",
+      "molekuel_id": "muc5ac",
+      "modelltyp": "Kompartiment",
+      "formel": "ende - start + 1",
+      "kontext": "Die kanonische Referenz von MUC5AC umfasst 5654 Reste. Die reife Kette beginnt bei Position 28. Die Rechnung zählt Vorläufer, Signalpeptid und reife Kette jeweils einschließlich beider Grenzen.",
+      "parameter": [
+        {
+          "name": "start",
+          "einheit": "Sequenzposition",
+          "normalwert": 1,
+          "bereich": {
+            "min": 1,
+            "max": 28,
+            "bedeutung": "Startposition des Vorläufers, Signalpeptids oder der reifen Kette."
+          },
+          "quelle": {
+            "werk": "UniProtKB",
+            "fundstelle": "MUC5AC · kanonische Sequenz und Chain 28–5654",
+            "url": "https://rest.uniprot.org/uniprotkb/P98088.json"
+          }
+        },
+        {
+          "name": "ende",
+          "einheit": "Sequenzposition",
+          "normalwert": 5654,
+          "bereich": {
+            "min": 27,
+            "max": 5654,
+            "bedeutung": "Endposition des Signalpeptids oder der kanonischen Sequenz."
+          },
+          "quelle": {
+            "werk": "UniProtKB",
+            "fundstelle": "MUC5AC · kanonische Sequenz und Chain 28–5654",
+            "url": "https://rest.uniprot.org/uniprotkb/P98088.json"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "start": "1"
+          },
+          "erwartet": 5654,
+          "einheit": "Aminosäurereste",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die kanonische Referenz von MUC5AC umfasst 5654 Reste. Die reife Kette beginnt bei Position 28. Die Rechnung zählt Vorläufer, Signalpeptid und reife Kette jeweils einschließlich beider Grenzen."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "start": "1",
+            "ende": "27"
+          },
+          "erwartet": 27,
+          "einheit": "Aminosäurereste",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die kanonische Referenz von MUC5AC umfasst 5654 Reste. Die reife Kette beginnt bei Position 28. Die Rechnung zählt Vorläufer, Signalpeptid und reife Kette jeweils einschließlich beider Grenzen."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "start": "28"
+          },
+          "erwartet": 5627,
+          "einheit": "Aminosäurereste",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die kanonische Referenz von MUC5AC umfasst 5654 Reste. Die reife Kette beginnt bei Position 28. Die Rechnung zählt Vorläufer, Signalpeptid und reife Kette jeweils einschließlich beider Grenzen."
+        }
+      ]
+    }
+  ]
+}

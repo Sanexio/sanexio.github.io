@@ -1,0 +1,339 @@
+{
+  "organsysteme": [
+    "sinne"
+  ],
+  "id": "beruehrung",
+  "gewebe": "nerven",
+  "label": "Berührung und sensomotorische Greifregelung",
+  "form": "Regelkreis",
+  "beziehungsart": "Regelkennlinie",
+  "begruendung": "Hautmechanorezeptoren zerlegen die Information über Dehnung, Textur und Vibration in Kanäle mit unterschiedlicher Empfindlichkeit.",
+  "formel": "Schlupf ↑ → taktile Afferenz ↑ → Greifkraft ↑ → Schlupf ↓",
+  "einordnung": "Die Frequenzfenster sind Bereiche erhöhter Sensitivität, keine harten Grenzen der Berührungswahrnehmung. Die Greifantwort veranschaulicht die Rückkopplung mit der Motorik.",
+  "rueckwirkung": [
+    "− Die erhöhte Greifkraft vermindert das Rutschen und damit den taktilen Fehlerreiz."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Johansson und Westling (1984), Roles of glabrous skin receptors and sensorimotor memory in automatic control of precision grip",
+    "fundstelle": "Abstract, Anpassung der Greifkraft nach Schlupf",
+    "url": "https://doi.org/10.1007/BF00237997",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "meissner-frequenz",
+      "label": "Wirksames Vibrationsband für Meissner-Körperchen",
+      "einheit": "Hz",
+      "normalwert": 40,
+      "bereich": {
+        "min": 30,
+        "max": 50,
+        "bezug": "Lehrbuchfenster für niederfrequente Vibration bei Oberflächenbewegung. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Physiologische Spanne"
+      },
+      "quelle": {
+        "werk": "Purves et al. (2001), Neuroscience, 2. Auflage",
+        "fundstelle": "Mechanoreceptors Specialized to Receive Tactile Information, Meissner and Pacinian Corpuscles",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK10895/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Die Aktivität steigt bei geeigneter niederfrequenter Hautverformung."
+      },
+      "strukturen": [
+        {
+          "name": "Haut der Fingerbeere"
+        },
+        {
+          "name": "Mittelarmnerv",
+          "fma_id": "FMA14385",
+          "ta2_id": "TA2:6459"
+        },
+        {
+          "name": "Ellennerv",
+          "fma_id": "FMA37319",
+          "ta2_id": "TA2:6449"
+        },
+        {
+          "name": "Meissner-Körperchen"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "pacini-frequenz",
+      "label": "Wirksames Vibrationsband für Pacini-Körperchen",
+      "einheit": "Hz",
+      "normalwert": 300,
+      "bereich": {
+        "min": 250,
+        "max": 350,
+        "bezug": "Lehrbuchfenster besonderer Empfindlichkeit für rasche Vibration. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Physiologische Spanne"
+      },
+      "quelle": {
+        "werk": "Purves et al. (2001), Neuroscience, 2. Auflage",
+        "fundstelle": "Mechanoreceptors Specialized to Receive Tactile Information, Meissner and Pacinian Corpuscles",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK10895/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Rasche mechanische Schwankungen lösen besonders gut Entladungen aus."
+      },
+      "strukturen": [
+        {
+          "name": "Haut der Fingerbeere"
+        },
+        {
+          "name": "Mittelarmnerv",
+          "fma_id": "FMA14385",
+          "ta2_id": "TA2:6459"
+        },
+        {
+          "name": "Ellennerv",
+          "fma_id": "FMA37319",
+          "ta2_id": "TA2:6449"
+        },
+        {
+          "name": "Pacini-Körperchen"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "schlupfkorrektur",
+      "label": "Taktile Greifkraftkorrektur",
+      "reiz": "Ein gegriffener Gegenstand rutscht geringfügig.",
+      "rezeptor": "Mechanorezeptoren der unbehaarten Fingerhaut erfassen rasche Verformung und Schlupf.",
+      "signalweg": "Taktile Afferenzen gelangen zu zentralen sensomotorischen Netzwerken, die den Motoneuronenantrieb anpassen.",
+      "antwort": "Die Finger erhöhen rasch die Greifkraft.",
+      "rueckkopplung": "− Die erhöhte Greifkraft vermindert das Rutschen und damit den taktilen Fehlerreiz.",
+      "quelle": {
+        "werk": "Johansson und Westling (1984), Roles of glabrous skin receptors and sensorimotor memory in automatic control of precision grip",
+        "fundstelle": "Abstract, Anpassung der Greifkraft nach Schlupf",
+        "url": "https://doi.org/10.1007/BF00237997",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Haut der Fingerbeere"
+        },
+        {
+          "name": "Mittelarmnerv",
+          "fma_id": "FMA14385",
+          "ta2_id": "TA2:6459"
+        },
+        {
+          "name": "Ellennerv",
+          "fma_id": "FMA37319",
+          "ta2_id": "TA2:6449"
+        },
+        {
+          "name": "Mechanorezeptoren der Haut"
+        },
+        {
+          "name": "Greifmuskulatur der Hand"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Ellennerv": [
+      "nerven:ulnaris-l",
+      "nerven:ulnaris-r",
+      "za-6e355adbbd22980f",
+      "za-f473c14b471786ff"
+    ],
+    "Greifmuskulatur der Hand": [
+      "kms2:muscle:2486:L",
+      "kms2:muscle:2486:R",
+      "kms2:muscle:2491:L",
+      "kms2:muscle:2491:R"
+    ],
+    "Mittelarmnerv": [
+      "nerven:medianus-l",
+      "nerven:medianus-r",
+      "za-6ac62e71c269551e",
+      "za-c8bdfee1019bd5b3"
+    ]
+  },
+  "katalogluecken": [
+    "Haut der Fingerbeere",
+    "Mechanorezeptoren der Haut",
+    "Meissner-Körperchen",
+    "Pacini-Körperchen"
+  ],
+  "molekularkette": {
+    "label": "Adaptation des Merkel-Zellstroms bei anhaltender Berührung",
+    "einordnung": "Der Fit beschreibt ausschließlich den mechanisch ausgelösten Piezo2-Strom isolierter epidermaler Merkel-Zellen der Maus bei gehaltener Eindellung. In der Ganzzellableitung fiel der Strombetrag von 370 ± 80 pA am Gipfel auf 20 ± 6 pA im späten Abschnitt (Mittelwert ± SEM), mit einer Inaktivierungszeitkonstante von 8,1 ± 1,7 ms. Im ex vivo abgeleiteten Haut-Nerven-Präparat der Maus antworteten die sensiblen Aβ-Endigungen an Tastkuppeln auch ohne Merkel-Zellen auf Eindellung. Ohne Merkel-Zellen war die Dauerantwort verkürzt, während Kontrollafferenzen über den 5-s-Reiz feuerten. Selektive Merkel-Zell-Aktivierung reproduzierte die Dauerphase. Eine quantitative Aufteilung der Afferenzantwort zwischen Merkel-Zelle und Nervenendigung lässt sich aus diesen Experimenten nicht ableiten. In mikroneurographischen Ableitungen an der unbehaarten Hand wacher Menschen reagieren SA I (Merkel-Komplexe) in kleinen, scharf begrenzten Feldern auf lokale Eindellung und feuern bei gehaltener Eindellung weiter. FA I (Meissner-Körperchen) haben ebenfalls kleine, scharf begrenzte Felder und antworten vorwiegend während der Bewegung bei Berührung, besonders empfindlich bei etwa 5–50 Hz. FA II (Pacini-Körperchen) haben große, unscharf begrenzte Felder und reagieren ebenfalls rasch adaptierend auf Bewegung, mit höherer Empfindlichkeit oberhalb etwa 50 Hz. SA II haben große Felder und antworten anhaltend auf Hautdehnung, häufig richtungsabhängig. Ruffini-Körperchen sind ein möglicher anatomischer Träger dieser Antwort, in histologischen Präparaten der menschlichen Zeigefingerbeere fanden sich jedoch nur vereinzelt entsprechende Strukturen. Die Adaptation der menschlichen Afferenzen ist hier durch ihr Verhalten während der Haltephase charakterisiert. Eine gemeinsame Zeitkonstante pro Typ und prozentuale Beiträge der vier Typen zur Tastwahrnehmung sind mit diesen Ableitungen nicht belegt.",
+    "einordnung_quellen": [
+      {
+        "werk": "Maksimovic et al. (2014), Nature",
+        "fundstelle": "Abb. 1–3, Extended Data Table 1 und Methods: Electrophysiology",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097312/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Johansson und Vallbo (1979), Journal of Physiology",
+        "fundstelle": "Abstract, Feldgrenzen und Verteilung der vier Afferenztypen in der menschlichen Hand",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/439026/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Knibestöl (1975), Journal of Physiology",
+        "fundstelle": "Abstract und Results, statische Antwort bei Eindellung und Empfindlichkeit für laterale Dehnung",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1330845/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Lundström (1986), Scandinavian Journal of Work, Environment & Health",
+        "fundstelle": "Abstract und Einleitung, Frequenzempfindlichkeit und Antwort während Hautbewegung bzw. konstanter Deformation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3775331/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Paré, Behets und Cornu (2003), Journal of Comparative Neurology",
+        "fundstelle": "Abstract, Immunhistologie der unbehaarten Haut der distalen menschlichen Zeigefingerphalanx",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12528190/",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "time",
+        "label": "Zeit seit dem Stromgipfel",
+        "einheit": "ms",
+        "beispiel": 47,
+        "bereich": {
+          "min": 0,
+          "max": 47,
+          "art": "studie",
+          "bezug": "Zeitfenster für den Exponentialfit an Merkel-Zellen der Maus."
+        },
+        "quelle": {
+          "werk": "Maksimovic et al., Nature (2014)",
+          "fundstelle": "Abb. 1, Extended Data Table 1 und Methods: In vitro electrophysiology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097312/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "peak",
+        "label": "Spitzenstrombetrag",
+        "einheit": "pA",
+        "beispiel": 370,
+        "bereich": {
+          "min": 370,
+          "max": 370,
+          "art": "studie",
+          "bezug": "Mittelwert der mechanisch ausgelösten Spitzenströme in Merkel-Zellen der Maus."
+        },
+        "quelle": {
+          "werk": "Maksimovic et al., Nature (2014)",
+          "fundstelle": "Abb. 1, Extended Data Table 1 und Methods: In vitro electrophysiology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097312/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "steady",
+        "label": "Später Strombetrag",
+        "einheit": "pA",
+        "beispiel": 20,
+        "bereich": {
+          "min": 20,
+          "max": 20,
+          "art": "studie",
+          "bezug": "Mittelwert des späten mechanisch ausgelösten Stroms in Merkel-Zellen der Maus."
+        },
+        "quelle": {
+          "werk": "Maksimovic et al., Nature (2014)",
+          "fundstelle": "Abb. 1, Extended Data Table 1 und Methods: In vitro electrophysiology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097312/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "tau",
+        "label": "Inaktivierungszeitkonstante",
+        "einheit": "ms",
+        "beispiel": 8.1,
+        "bereich": {
+          "min": 8.1,
+          "max": 8.1,
+          "art": "studie",
+          "bezug": "Zentraler Fitwert für Merkel-Zellen der Maus."
+        },
+        "quelle": {
+          "werk": "Maksimovic et al., Nature (2014)",
+          "fundstelle": "Abb. 1, Extended Data Table 1 und Methods: In vitro electrophysiology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097312/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "current",
+        "label": "Betrag des Rezeptorstroms",
+        "einheit": "pA",
+        "beispiel": 21.057030983019168,
+        "bereich": {
+          "min": 14,
+          "max": 26,
+          "art": "studie",
+          "bezug": "Mittelwert ± SEM des späten Strombetrags im Mauspräparat. Gilt als Vergleich am Ende des Fitfensters. Frühe Rechenwerte dürfen darüber liegen."
+        },
+        "quelle": {
+          "werk": "Maksimovic et al., Nature (2014)",
+          "fundstelle": "Abb. 1, Extended Data Table 1 und Methods: In vitro electrophysiology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097312/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "|I(t)| = Ispät + (Igipfel − Ispät) · exp(−t/τ).",
+        "quelle": {
+          "werk": "Maksimovic et al., Nature (2014)",
+          "fundstelle": "Abb. 1, Extended Data Table 1 und Methods: In vitro electrophysiology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097312/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Lokale Hauteindellung öffnet den mechanosensitiven Kationenkanal Piezo2 (Maus: Q8CD54) in der Merkel-Zelle. Der Einwärtsstrom depolarisiert die Zelle und trägt zur Erregung der langsam adaptierenden Tastafferenz bei.",
+        "quelle": {
+          "werk": "Woo et al., Nature (2014) und UniProtKB",
+          "fundstelle": "Abb. 3 und Funktion von Piezo2 Q8CD54",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039622/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "epidermale-merkel-zelle",
+        "zelltyp": "epidermale-merkel-zelle",
+        "label": "Epidermale Merkel-Zelle",
+        "rolle": "Piezo2 vermittelt den mechanisch aktivierten Einwärtsstrom.",
+        "molekuele": [
+          "PIEZO2"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Epidermis",
+        "ta2": "TA2:7046",
+        "ziel": "TA2:7046:detail:male"
+      }
+    ],
+    "regler": "time"
+  }
+}

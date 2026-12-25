@@ -1,0 +1,393 @@
+{
+  "organsysteme": [
+    "sinne"
+  ],
+  "id": "riechen-schmecken",
+  "gewebe": "nerven",
+  "label": "Riechen und Schmecken",
+  "form": "Verstärkungskette",
+  "beziehungsart": "Sättigung",
+  "begruendung": "Chemische Reize aktivieren unterschiedliche Rezeptorpopulationen. Kontinuierlicher Geruchsreiz verringert die Empfindlichkeit.",
+  "formel": "Duftstoff → cAMP ↑ → Kationenstrom ↑. Anhaltender Reiz → Ca²⁺/Calmodulin → Kanalsensitivität ↓",
+  "einordnung": "Geschmacksqualitäten beschreiben Modalitäten der Geschmacksknospen. Retronasales Riechen trägt wesentlich zum Gesamteindruck beim Essen bei.",
+  "rueckwirkung": [
+    "− Der durch die Transduktion ausgelöste Calciumanstieg verringert die weitere Kanalantwort."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Purves et al. (2001), Neuroscience, 2. Auflage",
+    "fundstelle": "The Transduction of Olfactory Signals, Adaptation",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK11039/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "riechrezeptor-typen",
+      "label": "Typen olfaktorischer Rezeptorgene",
+      "einheit": "Anzahl",
+      "normalwert": 350,
+      "bereich": {
+        "min": 350,
+        "max": 350,
+        "bezug": "Gerundete Lehrbuchschätzung für Menschen. Schätzungen variieren mit der Genklassifikation.",
+        "art": "Lehrbuchrichtwert"
+      },
+      "quelle": {
+        "werk": "Gottfried (Hrsg., 2011), Neurobiology of Sensation and Reward, Kapitel Smell",
+        "fundstelle": "Anzahl menschlicher olfaktorischer Rezeptorgene",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK92786/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Das genetische Repertoire bleibt bei kurzfristiger sensorischer Adaptation konstant."
+      },
+      "strukturen": [
+        {
+          "name": "Riechschleimhaut"
+        },
+        {
+          "name": "Riechsinneszellen"
+        },
+        {
+          "name": "Bulbus olfactorius"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "geschmacksqualitaeten",
+      "label": "Klassische Geschmacksqualitäten",
+      "einheit": "Anzahl",
+      "normalwert": 5,
+      "bereich": {
+        "min": 5,
+        "max": 5,
+        "bezug": "Süß, sauer, salzig, bitter und umami als physiologische Grundqualitäten im Lehrmodell.",
+        "art": "Lehrbuchrichtwert"
+      },
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 14.1, Audition, Equilibrium, Vision, Gustation und Olfaction",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Änderungen von Reizstoff und Konzentration verändern die Rezeptorantwort innerhalb des Repertoires."
+      },
+      "strukturen": [
+        {
+          "name": "Zunge",
+          "fma_id": "FMA54640",
+          "ta2_id": "TA2:2820"
+        },
+        {
+          "name": "Geschmacksknospen"
+        },
+        {
+          "name": "Nucleus tractus solitarii"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "olfaktorische-adaptation",
+      "label": "Olfaktorische Adaptation",
+      "reiz": "Ein Duftstoff liegt anhaltend an.",
+      "rezeptor": "G-Protein-gekoppelte Rezeptoren der Riechsinneszellen.",
+      "signalweg": "Gₒₗf aktiviert Adenylatcyclase. cAMP öffnet Kationenkanäle. Calcium bindet an Calmodulin und senkt deren cAMP-Empfindlichkeit.",
+      "antwort": "Die Entladung passt sich bei länger anhaltendem Reiz an.",
+      "rueckkopplung": "− Der durch die Transduktion ausgelöste Calciumanstieg verringert die weitere Kanalantwort.",
+      "quelle": {
+        "werk": "Purves et al. (2001), Neuroscience, 2. Auflage",
+        "fundstelle": "The Transduction of Olfactory Signals, Adaptation",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK11039/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Riechschleimhaut"
+        },
+        {
+          "name": "Riechsinneszellen"
+        },
+        {
+          "name": "Bulbus olfactorius"
+        }
+      ]
+    },
+    {
+      "id": "gustatorische-bahn",
+      "label": "Geschmacksbahn",
+      "reiz": "Gelöste Stoffe erreichen Geschmacksknospen.",
+      "rezeptor": "Geschmackssinneszellen nutzen je nach Qualität Ionenkanäle oder G-Protein-gekoppelte Rezeptoren.",
+      "signalweg": "Gesichts-, Zungen-Rachen- und Vagusnerv → Nucleus tractus solitarii → Thalamus → gustatorischer Kortex.",
+      "antwort": "Das Aktivitätsmuster vermittelt Geschmacksqualität und Intensität.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 14.1, Audition, Equilibrium, Vision, Gustation und Olfaction",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Zunge",
+          "fma_id": "FMA54640",
+          "ta2_id": "TA2:2820"
+        },
+        {
+          "name": "Geschmacksknospen"
+        },
+        {
+          "name": "Nucleus tractus solitarii"
+        },
+        {
+          "name": "Nervus facialis"
+        },
+        {
+          "name": "Nervus glossopharyngeus"
+        },
+        {
+          "name": "Nervus vagus"
+        },
+        {
+          "name": "Thalamus"
+        },
+        {
+          "name": "Gustatorischer Kortex"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Bulbus olfactorius": [
+      "female:node:220",
+      "female:node:84"
+    ],
+    "Geschmacksknospen": [
+      "TA2:7037:detail:male",
+      "TA2:7037:detail:female"
+    ],
+    "Nervus facialis": [
+      "za-097dc9c0cbbc5b4b",
+      "za-bc48828b47d0a6ab"
+    ],
+    "Nervus glossopharyngeus": [
+      "za-8161802b5bcc03be",
+      "za-fe39c12c2227a1ea"
+    ],
+    "Nervus vagus": [
+      "za-b50e8234ce8fbe65",
+      "za-f2224d84526b1369"
+    ],
+    "Nucleus tractus solitarii": [
+      "georest:6f10a6de3fb82ea0",
+      "georest:eac70b5b91996558"
+    ],
+    "Riechschleimhaut": [
+      "TA2:3163:detail:male",
+      "TA2:3163:detail:female"
+    ],
+    "Thalamus": [
+      "female:node:110",
+      "female:node:246"
+    ],
+    "Zunge": [
+      "TA2:2820:M"
+    ]
+  },
+  "katalogluecken": [
+    "Gustatorischer Kortex",
+    "Riechsinneszellen"
+  ],
+  "molekularkette": {
+    "label": "Riechen: cAMP-gesteuerter Zilienstrom",
+    "einordnung": "Die Rechnung erfasst den cAMP-aktivierten Kationenstrom der Riechrezeptorneurone im Zilienknopf des Riechepithels. Frings et al. setzten 3 µmol/L cAMP in einem exzidierten Inside-out-Patch der Ratte ein. Mit dem Fit bei −50 mV (Halbaktivierung bei 4 µmol/L) erreicht die Rechnung rund 37,3 % des CNG-Sättigungsstroms. Der Bereich bis 50 % beschreibt einen Abschnitt dieser Versuchskurve. Die Patchdaten liefern weder eine cAMP-Ruhekonzentration beim Menschen noch einen menschlichen Referenzbereich für den relativen Strom. In isolierten Frosch-Riechrezeptorneuronen löste der Ca²⁺-Einstrom über CNG-Kanäle einen verstärkenden Chloridstrom aus. Bei gesättigten oder nahezu gesättigten Duftantworten war die Spitze des Chloridstroms im Mittel 2,38-mal so groß wie die CNG-Stromspitze. Die Spitzen können zeitlich auseinanderliegen. Eine entsprechende Aufteilung für menschliche Riechrezeptorneurone ist mit diesen Daten nicht belegt. Die Axone menschlicher Riechrezeptorneurone ziehen durch die Lamina cribrosa zu den Glomeruli des Bulbus olfactorius. Beide Strukturen liegen hinter dem Ort der modellierten Strommessung. Eine Analyse des menschlichen Referenzgenoms fand 388 potenziell funktionsfähige Riechrezeptorgene. Die Studie bestimmt keinen Anteil einzelner Rezeptortypen am Zilienstrom. Geschmack entsteht in eigenen Rezeptorzellen der Geschmacksknospen und trägt zum modellierten CNG-Strom nichts bei. In Mauspräparaten vermitteln getrennte Zellgruppen Süß über T1R2/T1R3, Umami über T1R1/T1R3 und Bitter über T2R-Rezeptoren. Diese G-Protein-gekoppelten Rezeptoren nutzen PLCβ2 und TRPM5 zur Signalweitergabe. Für niedrige NaCl-Konzentrationen ist der Natriumkanal ENaC in einer eigenen Rezeptorzellgruppe der Maus entscheidend. In Typ-III-Geschmackszellen der Maus trägt der Protonenkanal OTOP1 maßgeblich zur Säureantwort bei. Die Mausversuche beziffern die Anteile dieser Zellgruppen an der menschlichen Geschmackswahrnehmung nicht. Bei erwachsenen Frauen lagen die mittleren Detektionsschwellen im Mundtest mit wässrigen Lösungen bei 10,9 mmol/L Saccharose (süß), 1,38 mmol/L Mononatriumglutamat (umami), 0,78 mmol/L Koffein (bitter), 4,97 mmol/L NaCl (salzig) und 0,70 mmol/L Citronensäure (sauer). Diese Schwellen gelten für die jeweiligen Testsubstanzen und das verwendete Messverfahren.",
+    "einordnung_quellen": [
+      {
+        "werk": "Frings, Lynch und Lindemann (1992), Properties of cyclic nucleotide-gated channels mediating olfactory transduction",
+        "fundstelle": "Abb. 2F, Tab. II und Abb. 3D: cAMP-Kennlinie und applizierte Konzentration im Ratten-Patch",
+        "url": "https://rupress.org/jgp/article-pdf/100/1/45/1456498/45.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Li et al. (2016), Cyclic-nucleotide-gated cation current and Ca2+-activated Cl current elicited by odorant in vertebrate olfactory receptor neurons",
+        "fundstelle": "Methoden und Ergebnisse, Abb. 4–6 und Tab. S1: isolierte Froschneurone, Verhältnis der Stromspitzen",
+        "url": "https://www.pnas.org/content/pnas/113/40/11078.full.pdf#page=5",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Visualizing the human olfactory projection and ancillary structures in a 3D reconstruction (2024)",
+        "fundstelle": "Abb. 6: menschliches Präparat, Fila olfactoria durch die Lamina cribrosa bis zum Bulbus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549439/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Niimura und Nei (2003), Evolution of olfactory receptor genes in the human genome",
+        "fundstelle": "Results, OR Functional Genes and Pseudogenes in the Human Genome: intakte offene Leserahmen",
+        "url": "https://yosniimura.net/papers/Niimura%26Nei_2003.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Zhao et al. (2003), The receptors for mammalian sweet and umami taste",
+        "fundstelle": "Abstract und Ergebnisse: T1R-Heteromere und selektive Ausfälle in Mausmodellen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14636554/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Zhang et al. (2003), Coding of sweet, bitter, and umami tastes",
+        "fundstelle": "Ergebnisse: getrennte Rezeptorzellgruppen und gemeinsamer PLCβ2/TRPM5-Signalweg bei Mäusen",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0092867403000710",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Chandrashekar et al. (2010), The cells and peripheral representation of sodium taste in mice",
+        "fundstelle": "Abb. 1–4: ENaC-abhängige Antwort auf niedrige NaCl-Dosen und spezialisierte Zellen der Maus",
+        "url": "https://www.nature.com/articles/nature08783",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Teng et al. (2019), Cellular and neural responses to sour stimuli require the proton channel Otop1",
+        "fundstelle": "Abb. 2–5: Typ-III-Zellen und Geschmacksnerven von Wildtyp- und Otop1-Knockout-Mäusen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7299528/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Low et al. (2015), The Relationships Between Common Measurements of Taste Function",
+        "fundstelle": "Methoden und Tab. 3, Spalte Detection threshold: Mittelwerte für fünf Geschmacksstoffe im oralen Lösungstest",
+        "url": "https://doi.org/10.1007/s12078-015-9183-x",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "camp",
+        "label": "cAMP am CNG-Kanal",
+        "einheit": "µmol/L",
+        "beispiel": 3,
+        "bereich": {
+          "min": 0,
+          "max": 4,
+          "art": "modell",
+          "bezug": "Ausschnitt vom ligandfreien Patch bis zur Halbaktivierung des Ratten-Fits. 3 µmol/L sind eine Versuchskonzentration in Abb. 3D."
+        },
+        "quelle": {
+          "werk": "Frings, Lynch und Lindemann, Journal of General Physiology (1992)",
+          "fundstelle": "Tab. II, Ratte bei −50 mV, Abb. 2F und Abb. 3D",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2229120/pdf/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "half",
+        "label": "Halbaktivierung",
+        "einheit": "µmol/L",
+        "beispiel": 4,
+        "bereich": {
+          "min": 4,
+          "max": 4,
+          "art": "studie",
+          "bezug": "cAMP-Fit an Rattenpräparaten bei −50 mV."
+        },
+        "quelle": {
+          "werk": "Frings, Lynch und Lindemann, Journal of General Physiology (1992)",
+          "fundstelle": "Tab. II, Ratte bei −50 mV, Abb. 2F und Abb. 3D",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2229120/pdf/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "hill",
+        "label": "Hill-Koeffizient",
+        "einheit": "1",
+        "beispiel": 1.8,
+        "bereich": {
+          "min": 1.8,
+          "max": 1.8,
+          "art": "studie",
+          "bezug": "cAMP-Fit an Rattenpräparaten bei −50 mV."
+        },
+        "quelle": {
+          "werk": "Frings, Lynch und Lindemann, Journal of General Physiology (1992)",
+          "fundstelle": "Tab. II, Ratte bei −50 mV, Abb. 2F und Abb. 3D",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2229120/pdf/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "fraction",
+        "label": "CNG-Strom relativ zum Sättigungsstrom",
+        "einheit": "1",
+        "beispiel": 0.3733603231029938,
+        "bereich": {
+          "min": 0,
+          "max": 0.5,
+          "art": "studie",
+          "bezug": "Kurvenabschnitt vom ligandfreien Ausgangspunkt bis zum Halbmaximum des publizierten Ratten-Fits."
+        },
+        "quelle": {
+          "werk": "Frings, Lynch und Lindemann, Journal of General Physiology (1992)",
+          "fundstelle": "Tab. II, Ratte bei −50 mV, Abb. 2F und Abb. 3D",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2229120/pdf/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "I/Imax = [cAMP]ⁿ / (K½ⁿ + [cAMP]ⁿ).",
+        "quelle": {
+          "werk": "Frings, Lynch und Lindemann, Journal of General Physiology (1992)",
+          "fundstelle": "Tab. II, Ratte bei −50 mV, Abb. 2F und Abb. 3D",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2229120/pdf/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Die Aktivierung eines Duftstoffrezeptors stimuliert über das olfaktorische G-Protein die Adenylylcyclase ADCY3 (O60266). Sie bildet cAMP.",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "ADCY3 O60266, Function",
+          "url": "https://rest.uniprot.org/uniprotkb/O60266.json",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "cAMP öffnet den zilialen Kanal mit CNGA2 (Q16280), CNGA4 (Q8IV77) und der olfaktorischen CNGB1-Variante (Q14028). Kationeneinstrom depolarisiert das Riechrezeptorneuron.",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "CNGA2 Q16280, Function und Subunit",
+          "url": "https://rest.uniprot.org/uniprotkb/Q16280.json",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "riechrezeptorneuron",
+        "zelltyp": "riechrezeptorneuron",
+        "label": "Riechrezeptorneuron",
+        "rolle": "Die Cyclase koppelt den Duftreiz an die cAMP-abhängigen Kanaluntereinheiten.",
+        "molekuele": [
+          "adcy3",
+          "cnga2",
+          "cnga4",
+          "cngb1"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Riechschleimhaut",
+        "ta2": "TA2:3163",
+        "ziel": "TA2:3163:detail:male"
+      }
+    ],
+    "regler": "camp"
+  }
+}

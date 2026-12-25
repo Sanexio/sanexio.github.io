@@ -1,0 +1,242 @@
+{
+  "id": "atrialer-arbeitskardiomyozyt",
+  "titel": "Vorhofmyokard · Arbeitskardiomyozyt",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "atrialer-arbeitskardiomyozyt",
+      "name": "Atrialer Arbeitskardiomyozyt",
+      "praeparat_id": "herzmuskel-glanzstreifen",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "NPPA",
+        "MYL7 (vorhofangereichert)"
+      ],
+      "funktion": "Trägt zur Vorhofkontraktion bei und besitzt eine zusätzliche endokrine Funktion durch atriales natriuretisches Peptid.",
+      "molekuel_ids": [
+        "NPPA",
+        "kcna5",
+        "kcnj3",
+        "gja5",
+        "myl7"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Sekretorische Granula und extrazellulärer Raum",
+      "funktion": "Der gespeicherte Vorläufer wird bei der Sekretion unter anderem durch Corin zum biologisch aktiven ANP gespalten.",
+      "zelltyp_ids": [
+        "atrialer-arbeitskardiomyozyt"
+      ],
+      "molekuel_ids": [
+        "NPPA"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "NPPA",
+      "name": "Vorläufer des atrialen natriuretischen Peptids",
+      "klasse": "Hormon",
+      "entitaet": "protein",
+      "funktion": "Der gespeicherte Vorläufer wird bei der Sekretion unter anderem durch Corin zum biologisch aktiven ANP gespalten.",
+      "lokalisation": "Sekretorische Granula und extrazellulärer Raum",
+      "hgnc_symbol": "NPPA",
+      "hgnc_id": "HGNC:7939",
+      "uniprot_id": "P01160",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ANF_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01160.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P01160"
+    },
+    {
+      "id": "kcna5",
+      "name": "Kv1.5",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Sarkolemm",
+      "funktion": "Kv1.5 vermittelt in Vorhofmyozyten einen ultraraschen Kaliumausstrom, der die Repolarisation unterstützt.",
+      "hgnc_symbol": "KCNA5",
+      "hgnc_id": "HGNC:6224",
+      "uniprot_id": "P22460",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "KCNA5_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P22460.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P22460"
+    },
+    {
+      "id": "kcnj3",
+      "name": "GIRK1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Sarkolemm",
+      "funktion": "GIRK1 bildet mit GIRK4 den muskarinisch aktivierten Kaliumkanal, über den Acetylcholin Vorhofmyozyten hyperpolarisieren kann.",
+      "hgnc_symbol": "KCNJ3",
+      "hgnc_id": "HGNC:6264",
+      "uniprot_id": "P48549",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "KCNJ3_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P48549.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P48549"
+    },
+    {
+      "id": "gja5",
+      "name": "Connexin-40",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Glanzstreifen",
+      "funktion": "Connexin-40 bildet Gap Junctions, die die elektrische Erregung zwischen Vorhofmyozyten weitergeben.",
+      "hgnc_symbol": "GJA5",
+      "hgnc_id": "HGNC:4279",
+      "uniprot_id": "P36382",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CXA5_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P36382.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P36382"
+    },
+    {
+      "id": "myl7",
+      "name": "Regulatorische Myosinleichtkette 7",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Sarkomer",
+      "funktion": "MYL7 gehört in Vorhofmyozyten zu den regulatorischen Leichtketten des Sarkomermyosins und moduliert die Kontraktion.",
+      "hgnc_symbol": "MYL7",
+      "hgnc_id": "HGNC:21719",
+      "uniprot_id": "Q01449",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MLRA_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q01449.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q01449"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Natriuretische Signalwirkung",
+      "rolle": "Biologisch aktives ANP fördert über natriuretische Peptidrezeptoren und cGMP die Natriumausscheidung."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Vorhofdehnung und ANP-Abgabe",
+      "quellen": [
+        {
+          "werk": "HuBMAP Azimuth Human Heart Reference",
+          "fundstelle": "Marker der glatten Gefäßmuskelzellen und atrialen Kardiomyozyten aus dem humanen Referenzatlas",
+          "url": "https://azimuth.hubmapconsortium.org/references/human_heart/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P01160 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01160.json"
+        },
+        {
+          "werk": "Litviňuková et al. (2020)",
+          "fundstelle": "Gesunde humane Herzzellen, vaskuläre Zelltypen und Kardiomyozyten der Vorhöfe",
+          "url": "https://doi.org/10.1038/s41586-020-2797-4"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "NPPA",
+          "nach": "zellantwort",
+          "wirkung": "Biologisch aktives ANP fördert über natriuretische Peptidrezeptoren und cGMP die Natriumausscheidung.",
+          "zellkontext": "Atrialer Arbeitskardiomyozyt"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Cardiomyocytus contractilis atrii",
+    "herkunftsgewebe": "Kontraktiler Kardiomyozyt des Vorhofmyokards. Er gehört zum Arbeitsmyokard außerhalb des spezialisierten Erregungsleitungssystems.",
+    "stoffwechselwege": [
+      {
+        "name": "Prohormonprozessierung",
+        "beschreibung": "Die proteolytische Spaltung von proANP setzt das reife natriuretische Peptid frei.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P01160 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01160.json"
+        }
+      },
+      {
+        "name": "Vorhofspezifisches Expressionsprofil",
+        "beschreibung": "NPPA und MYL7 gehören im humanen Referenzatlas zu vorhofangereicherten Kardiomyozytenmarkern.",
+        "quelle": {
+          "werk": "HuBMAP Azimuth Human Heart Reference",
+          "fundstelle": "Marker der glatten Gefäßmuskelzellen und atrialen Kardiomyozyten aus dem humanen Referenzatlas",
+          "url": "https://azimuth.hubmapconsortium.org/references/human_heart/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "In welchem Myokard liegt dieser kontraktile Zelltyp?",
+        "antwort": "Im Vorhofmyokard.",
+        "beleg": "https://azimuth.hubmapconsortium.org/references/human_heart/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Prohormon kodiert NPPA?",
+        "antwort": "Den Vorläufer des atrialen natriuretischen Peptids ANP.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P01160.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Was leistet Corin im ANP-Sekretionsweg?",
+        "antwort": "Es spaltet proANP zum biologisch aktiven Peptid.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P01160.json"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wie tragen Vorhofarbeitszellen zur Pumpfunktion bei?",
+        "antwort": "Ihre koordinierte Kontraktion befördert Blut aus den Vorhöfen in die Kammern.",
+        "beleg": "https://doi.org/10.1038/s41586-020-2797-4"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Welche Marker stützen im gesunden Herzen die Zuordnung zum atrialen Arbeitsmyokard?",
+        "antwort": "NPPA und MYL7 in einem zusammenhängenden atrialen Expressionsprofil.",
+        "beleg": "https://azimuth.hubmapconsortium.org/references/human_heart/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Welche systemische Wirkung passt zu erhöhter ANP-Aktivität?",
+        "antwort": "Vermehrte Natriumausscheidung und damit ein Beitrag zur Volumenregulation.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P01160.json"
+      }
+    ]
+  }
+}

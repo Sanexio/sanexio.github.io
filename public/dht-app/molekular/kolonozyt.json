@@ -1,0 +1,287 @@
+{
+  "id": "kolonozyt",
+  "titel": "Resorptiver Kolonozyt",
+  "andockpunkte": [
+    {
+      "praeparat_id": "kolon-krypten",
+      "lehrversuch_id": "digestion-absorption",
+      "bezug": "Der Präparatanker liegt im Dickdarm. Der vorhandene Resorptionsversuch liefert einen allgemeinen Lernbezug zur epithelialen Aufnahme. Die DRA-Rechnung ergänzt ihn um einen spezifischen Kolon-Assay."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "kolonozyt",
+      "name": "Resorptiver Kolonozyt",
+      "praeparat_id": "kolon-krypten",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "SLC26A3"
+      ],
+      "funktion": "Eine apikale Membran trennt beim polaren Kolonepithel Lumen und Zelle. DRA tauscht Chlorid gegen Bicarbonat. Zusammen mit apikalem Na⁺/H⁺-Austausch über NHE3 trägt dieser Mechanismus zur elektroneutralen NaCl-Aufnahme bei. Die DRA-Studie weist apikales Protein in menschlichem proximalem Kolon und differenzierten Kolonoiden nach. [DRA-Transportstudie in Humankolon und Kolonoiden]",
+      "molekuel_ids": [
+        "slc26a3",
+        "slc9a3",
+        "slc16a1",
+        "aqp3",
+        "atp1a1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kolonozyt-kompartiment",
+      "typ": "Apikale Plasmamembran",
+      "funktion": "Eine apikale Membran trennt beim polaren Kolonepithel Lumen und Zelle. DRA tauscht Chlorid gegen Bicarbonat. Zusammen mit apikalem Na⁺/H⁺-Austausch über NHE3 trägt dieser Mechanismus zur elektroneutralen NaCl-Aufnahme bei. Die DRA-Studie weist apikales Protein in menschlichem proximalem Kolon und differenzierten Kolonoiden nach. [DRA-Transportstudie in Humankolon und Kolonoiden]",
+      "zelltyp_ids": [
+        "kolonozyt"
+      ],
+      "molekuel_ids": [
+        "slc26a3"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "slc26a3",
+      "name": "DRA",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Elektroneutraler Chlorid/Bicarbonat-Austauscher. [UniProtKB P40879]",
+      "hgnc_symbol": "SLC26A3",
+      "hgnc_id": "HGNC:3018",
+      "uniprot_id": "P40879",
+      "quellen": [
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "P40879 · Function und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P40879.json"
+        },
+        {
+          "werk": "DRA-Transportstudie in Humankolon und Kolonoiden",
+          "fundstelle": "Volltext, Results · Effect of DRA inhibitor, Abb. 4. Kolonoide 0,22 ± 0,08 µmol/L und Caco-2 0,53 ± 0,10 µmol/L. Der Ergebnisteil ordnet die Werte ausdrücklich zu.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6438990/pdf/#page=5"
+        },
+        {
+          "werk": "DRA-Affinitätsstudie",
+          "fundstelle": "Abstract: DRA und NHE3 bei elektroneutraler NaCl-Absorption im proximalen Kolon.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16715296/"
+        }
+      ]
+    },
+    {
+      "id": "slc9a3",
+      "name": "NHE3",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Apikaler Natrium/Protonen-Austauscher. [UniProtKB P48764]",
+      "hgnc_symbol": "SLC9A3",
+      "hgnc_id": "HGNC:11073",
+      "uniprot_id": "P48764",
+      "quellen": [
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "P48764 · Function und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P48764.json"
+        },
+        {
+          "werk": "DRA-Transportstudie in Humankolon und Kolonoiden",
+          "fundstelle": "Volltext, Results · Effect of DRA inhibitor, Abb. 4. Kolonoide 0,22 ± 0,08 µmol/L und Caco-2 0,53 ± 0,10 µmol/L. Der Ergebnisteil ordnet die Werte ausdrücklich zu.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6438990/pdf/#page=5"
+        },
+        {
+          "werk": "DRA-Affinitätsstudie",
+          "fundstelle": "Abstract: DRA und NHE3 bei elektroneutraler NaCl-Absorption im proximalen Kolon.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16715296/"
+        }
+      ]
+    },
+    {
+      "id": "slc16a1",
+      "name": "MCT1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "MCT1 vermittelt an der Oberfläche humaner Kolonozyten die Aufnahme von mikrobiellem Butyrat, das ihnen als oxidierbarer Brennstoff dient.",
+      "hgnc_symbol": "SLC16A1",
+      "hgnc_id": "HGNC:10922",
+      "uniprot_id": "P53985",
+      "quellen": [
+        {
+          "werk": "Molecular changes in the expression of human colonic nutrient transporters during the transition from normality to malignancy",
+          "fundstelle": "Normales humanes Kolon, apikale MCT1-Färbung",
+          "url": "https://www.nature.com/articles/6600264"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MOT1_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P53985.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P53985",
+      "id_hinweis": "AlphaFold DB: AF-P53985-F1 (Strukturvorhersage)"
+    },
+    {
+      "id": "aqp3",
+      "name": "Aquaporin 3",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "AQP3 ermöglicht an der basolateralen Membran humaner Kolonozyten den passiven Transport von Wasser und Glycerin.",
+      "hgnc_symbol": "AQP3",
+      "hgnc_id": "HGNC:636",
+      "uniprot_id": "Q92482",
+      "quellen": [
+        {
+          "werk": "Characterization of AQPs in Mouse, Rat, and Human Colon and Their Selective Regulation by Bile Acids",
+          "fundstelle": "Abb. 6, AQP3 im humanen Kolonepithel",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5056181/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AQP3_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92482.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q92482",
+      "id_hinweis": "AlphaFold DB: AF-Q92482-F1 (Strukturvorhersage)"
+    },
+    {
+      "id": "atp1a1",
+      "name": "Na⁺/K⁺-ATPase α1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Die basolaterale Na⁺/K⁺-ATPase α1 erhält in humanen Kolonozyten den einwärts gerichteten Natriumgradienten, der den apikalen Natriumtransport antreibt.",
+      "hgnc_symbol": "ATP1A1",
+      "hgnc_id": "HGNC:799",
+      "uniprot_id": "P05023",
+      "quellen": [
+        {
+          "werk": "Na,K-ATPase Isozymes in Colorectal Cancer and Liver Metastases",
+          "fundstelle": "Abb. 1A und 1C, α1 in normalen humanen Kolonkrypten",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4731494/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AT1A1_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P05023.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P05023",
+      "id_hinweis": "AlphaFold DB: AF-P05023-F1 (Strukturvorhersage)"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "luminales-chlorid",
+      "name": "Luminales Chlorid",
+      "rolle": "Substrat des apikalen Anionenaustauschs."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "kolonozyt-weg",
+      "name": "Resorptiver Kolonozyt und Organfunktion",
+      "quellen": [
+        {
+          "werk": "DRA-Transportstudie in Humankolon und Kolonoiden",
+          "fundstelle": "Volltext, Results · Effect of DRA inhibitor, Abb. 4. Kolonoide 0,22 ± 0,08 µmol/L und Caco-2 0,53 ± 0,10 µmol/L. Der Ergebnisteil ordnet die Werte ausdrücklich zu.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6438990/pdf/#page=5"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "P40879 · Function und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P40879.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "P48764 · Function und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P48764.json"
+        },
+        {
+          "werk": "DRA-Affinitätsstudie",
+          "fundstelle": "Abstract: DRA und NHE3 bei elektroneutraler NaCl-Absorption im proximalen Kolon.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16715296/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "luminales-chlorid",
+          "nach": "slc26a3",
+          "wirkung": "Chloridaufnahme im Austausch gegen Bicarbonat; Beitrag zur NaCl-Resorption.",
+          "zellkontext": "Apikale Membran"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "kolonozyt-modell",
+      "molekuel_id": "slc26a3",
+      "modelltyp": "Michaelis-Menten",
+      "formel": "c / (ic + c)",
+      "kontext": "Sättigung. ANNAHME: Die normierte Hemmfraktion folgt der Michaelis-Menten-Form mit vollständiger maximaler Hemmung. Der veröffentlichte IC50-Anker stammt aus differenzierten humanen Kolonoiden. Die Punkte um den IC50 sind Lehrwerte.",
+      "parameter": [
+        {
+          "name": "ic",
+          "einheit": "µmol/L",
+          "normalwert": 0.22,
+          "bereich": {
+            "min": 0.14,
+            "max": 0.3,
+            "bedeutung": "IC50 im Kolonoid-Assay mit publizierter ±-Angabe."
+          },
+          "quelle": {
+            "werk": "DRA-Transportstudie in Humankolon und Kolonoiden",
+            "fundstelle": "Volltext, Results · Effect of DRA inhibitor, Abb. 4. Kolonoide 0,22 ± 0,08 µmol/L und Caco-2 0,53 ± 0,10 µmol/L. Der Ergebnisteil ordnet die Werte ausdrücklich zu.",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6438990/pdf/#page=5"
+          }
+        },
+        {
+          "name": "c",
+          "einheit": "µmol/L",
+          "normalwert": 0.22,
+          "bereich": {
+            "min": 0,
+            "max": 0.44,
+            "bedeutung": "ANNAHME: Eingabefenster bis zum Doppelten des zentralen IC50."
+          },
+          "quelle": {
+            "werk": "DRA-Transportstudie in Humankolon und Kolonoiden",
+            "fundstelle": "Volltext, Results · Effect of DRA inhibitor, Abb. 4. Kolonoide 0,22 ± 0,08 µmol/L und Caco-2 0,53 ± 0,10 µmol/L. Der Ergebnisteil ordnet die Werte ausdrücklich zu.",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6438990/pdf/#page=5"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "c": "0"
+          },
+          "erwartet": 0,
+          "einheit": "dimensionslos",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Ohne Inhibitor."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "c": ".22"
+          },
+          "erwartet": 0.5,
+          "einheit": "dimensionslos",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Am Assayanker."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "c": ".44"
+          },
+          "erwartet": 0.6666666666666666,
+          "einheit": "dimensionslos",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Doppelter Assayanker."
+        }
+      ]
+    }
+  ]
+}

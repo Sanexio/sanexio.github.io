@@ -1,0 +1,253 @@
+{
+  "id": "melanozyt",
+  "titel": "Epidermaler Melanozyt",
+  "andockpunkte": [
+    {
+      "praeparat_id": "melanozyt-mikroskopie",
+      "lehrversuch_id": "haut-talgdruese-sebozytenfluss",
+      "bezug": "Verbindungsart Kombination. Im Hautmodell ergänzt die melanosomale Pigmentbildung den Talgdrüsenversuch um eine eigenständige Funktion der Epidermis."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "melanozyt",
+      "name": "Epidermaler Melanozyt",
+      "praeparat_id": "melanozyt-mikroskopie",
+      "gewebe_bezug": "morphologie",
+      "marker": [
+        "TYR"
+      ],
+      "funktion": "Tyrosinase katalysiert frühe Oxidationsschritte der Melaninbiosynthese.",
+      "molekuel_ids": [
+        "tyr",
+        "dct",
+        "tyrp1",
+        "pmel",
+        "oca2"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "melanozyt-kompartiment",
+      "typ": "Melanosom",
+      "funktion": "Tyrosinase katalysiert frühe Oxidationsschritte der Melaninbiosynthese.",
+      "zelltyp_ids": [
+        "melanozyt"
+      ],
+      "molekuel_ids": [
+        "tyr"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "tyr",
+      "name": "TYR",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Tyrosinase katalysiert frühe Oxidationsschritte der Melaninbiosynthese.",
+      "hgnc_symbol": "TYR",
+      "hgnc_id": "HGNC:12442",
+      "uniprot_id": "P14679",
+      "quellen": [
+        {
+          "werk": "Albinism-Causing Mutations in Recombinant Human Tyrosinase Alter Intrinsic Enzymatic Activity",
+          "fundstelle": "Abb. 4 zu den beiden frühen melanogenen Reaktionen mit Tyrosin beziehungsweise L-DOPA in Aktivitätsversuchen der humanen Tyrosinase",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3879332/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P14679 · Tyrosinase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P14679.json"
+        }
+      ]
+    },
+    {
+      "id": "dct",
+      "name": "Dopachrom-Tautomerase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "DCT lenkt die Eumelaninsynthese im Melanosom des Melanozyten, indem sie Dopachrom in 5,6-Dihydroxyindol-2-carbonsäure umwandelt. [UniProtKB · Function und Subcellular location in Melanosomen. UniProtKB P40126, Function.]",
+      "hgnc_symbol": "DCT",
+      "hgnc_id": "HGNC:2709",
+      "uniprot_id": "P40126",
+      "id_hinweis": "AlphaFold DB: AF-P40126-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "A second tyrosinase-related protein, TRP-2, is a melanogenic enzyme termed DOPAchrome tautomerase",
+          "fundstelle": "Ergebnisse zur Dopachrom-Tautomeraseaktivität von TRP-2 und zur Bildung von DHICA",
+          "url": "https://doi.org/10.1002/j.1460-2075.1992.tb05082.x"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P40126 · L-dopachrome tautomerase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P40126.json"
+        }
+      ]
+    },
+    {
+      "id": "tyrp1",
+      "name": "Tyrosinase-verwandtes Protein 1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "TYRP1 unterstützt im menschlichen Melanozyten die Stabilität der Tyrosinase und damit die Melaninsynthese im Melanosom. [UniProtKB · Function und Subcellular location in Melanosomen. UniProtKB P17643, Function.]",
+      "hgnc_symbol": "TYRP1",
+      "hgnc_id": "HGNC:12450",
+      "uniprot_id": "P17643",
+      "id_hinweis": "AlphaFold DB: AF-P17643-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "The TYRP1-mediated protection of human tyrosinase activity does not involve stable interactions of tyrosinase domains",
+          "fundstelle": "Kinetische Versuche mit humanen intramelanosomalen TYR- und TYRP1-Domänen zeigen die Stabilisierung der Tyrosinaseaktivität bei melanosomalem pH",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31077632/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P17643 · 5,6-dihydroxyindole-2-carboxylic acid oxidase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P17643.json"
+        }
+      ]
+    },
+    {
+      "id": "pmel",
+      "name": "Premelanosomenprotein PMEL",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "PMEL bildet im unreifen Melanosom Fibrillen, an denen der Melanozyt Melanin ablagert. [UniProtKB · Function und Subcellular location in Melanosomen. UniProtKB P40967, Function.]",
+      "hgnc_symbol": "PMEL",
+      "hgnc_id": "HGNC:10880",
+      "uniprot_id": "P40967",
+      "id_hinweis": "AlphaFold DB: AF-P40967-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Proprotein convertase cleavage liberates a fibrillogenic fragment of a resident glycoprotein to initiate melanosome biogenesis",
+          "fundstelle": "Elektronenmikroskopie und Mutagenese zur Entstehung der Matrixfibrillen aus PMEL in unreifen Melanosomen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2172928/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P40967 · Melanocyte protein PMEL · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P40967.json"
+        }
+      ]
+    },
+    {
+      "id": "oca2",
+      "name": "Melanosomales Protein P",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "OCA2 vermittelt einen Anionenstrom an der Melanosomenmembran und erhöht dadurch den intramelanosomalen pH für die pigmentbildende Tyrosinase. [UniProtKB · Function und Subcellular location in Melanosomen. UniProtKB Q04671, Function.]",
+      "hgnc_symbol": "OCA2",
+      "hgnc_id": "HGNC:8101",
+      "uniprot_id": "Q04671",
+      "id_hinweis": "AlphaFold DB: AF-Q04671-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Bellono et al. (2014)",
+          "fundstelle": "Abb. 1 und 5, OCA2-abhängiger Chloridstrom, Organell-pH und Wiederherstellung der Melanisierung in Mausmelanozyten",
+          "url": "https://elifesciences.org/articles/04543"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q04671 · P protein · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q04671.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "wirkebene",
+      "name": "L-DOPA-Oxidation",
+      "rolle": "Im Hautmodell ergänzt die melanosomale Pigmentbildung den Talgdrüsenversuch um eine eigenständige Funktion der Epidermis."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "melanozyt-signalweg",
+      "name": "L-DOPA-Oxidation",
+      "quellen": [
+        {
+          "werk": "Kus et al. (2018)",
+          "fundstelle": "Tabelle 1, vollständige humane Tyrosinase mit hTriton X-100",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5988326/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "TYR · Funktion und humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P14679.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "tyr",
+          "nach": "wirkebene",
+          "wirkung": "Tyrosinase katalysiert frühe Oxidationsschritte der Melaninbiosynthese.",
+          "zellkontext": "Epidermaler Melanozyt"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "melanozyt-rechnung",
+      "molekuel_id": "tyr",
+      "modelltyp": "Michaelis-Menten",
+      "formel": "S / (Km + S)",
+      "kontext": "Sättigung. Die normierte L-DOPA-Oxidationsrate nähert sich bei steigendem Substrat der Sättigungsgrenze. Km stammt aus dem Assay mit isoliertem rekombinantem Humanenzym.",
+      "parameter": [
+        {
+          "name": "Km",
+          "einheit": "mmol/L",
+          "normalwert": 0.23,
+          "bereich": {
+            "min": 0.17,
+            "max": 0.29,
+            "bedeutung": "Nominalwert ± publizierter Fehler, keine physiologische Streubreite."
+          },
+          "quelle": {
+            "werk": "Kus et al. (2018)",
+            "fundstelle": "Tabelle 1, vollständige humane Tyrosinase mit hTriton X-100",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5988326/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "S": "0.23",
+            "Km": "0.23"
+          },
+          "erwartet": 0.5,
+          "einheit": "1",
+          "abs_toleranz": 1e-08,
+          "beschreibung": "Bei S = 0,23 mmol/L gilt 0,23 / (0,23 + 0,23) = 0,5 der Maximalrate."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "S": "0",
+            "Km": "0.23"
+          },
+          "erwartet": 0,
+          "einheit": "1",
+          "abs_toleranz": 1e-08,
+          "beschreibung": "Ohne L-DOPA ergibt die Modellgleichung null."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "S": "0.46",
+            "Km": "0.23"
+          },
+          "erwartet": 0.6666666666666666,
+          "einheit": "1",
+          "abs_toleranz": 1e-08,
+          "beschreibung": "Beim Doppelten des Km ergeben sich zwei Drittel."
+        }
+      ]
+    }
+  ]
+}

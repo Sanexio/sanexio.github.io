@@ -1,0 +1,378 @@
+{
+  "id": "renale-glukosebilanz",
+  "label": "Transportmaximum und Glukosurie",
+  "organsysteme": [
+    "harn"
+  ],
+  "strukturverweise": {
+    "Niere – Organkontext des proximalen Tubulus": [
+      "female:node:723"
+    ]
+  },
+  "gewebe": "epithel",
+  "form": "Kennlinie",
+  "beziehungsart": "Schwellenantwort",
+  "begruendung": "Unterhalb des Transportmaximums kann die gesamte filtrierte Last rückresorbiert werden. Oberhalb davon steigt die modellierte Ausscheidung mit der zusätzlichen filtrierten Last.",
+  "formel": "F = GFR × G / 100 | R = min(F, TₘG) | E = F − R | G(Schwelle) = 100 × TₘG / GFR",
+  "einordnung": "Ein idealisiertes Schwellenmodell verbindet die im Menschen gemessene Filtration mit der begrenzten Rückresorption. Die Rechnung kombiniert veröffentlichte Gruppenwerte. In der Studie begann die Glukosurie im Mittel schon bei 171 mg/dL. Dieser reale, abgerundete Übergang (Splay) ist in der idealen Bilanz nicht parametrisiert.",
+  "rueckwirkung": [
+    "SGLT2 und SGLT1 begrenzen die Rückresorption. Bei gesättigtem Transport erhöht zusätzliche filtrierte Glukose im Modell die Ausscheidung."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+    "fundstelle": "Abb. 1 und Abschnitt Calculations: ideale Titrationskurve ohne abgerundeten Übergang (Splay). Der beobachtete Schwellenwert bei Gesunden lag im Mittel bei 171 mg/dL.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "glucose",
+      "label": "Plasmaglukose",
+      "einheit": "mg/dL",
+      "normalwert": 550,
+      "bereich": {
+        "min": 100,
+        "max": 550,
+        "bezug": "Niedrigstes und höchstes Clamp-Ziel im Humanversuch."
+      },
+      "quelle": {
+        "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+        "fundstelle": "S. 3170, Experimental design: Clamp-Ziele 100 bis 550 mg/dL.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "filtration",
+      "label": "Glomeruläre Filtrationsrate",
+      "einheit": "mL/min",
+      "normalwert": 128,
+      "bereich": {
+        "min": 128,
+        "max": 128,
+        "bezug": "Baseline-Mittelwert der gesunden Studiengruppe."
+      },
+      "quelle": {
+        "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+        "fundstelle": "S. 3171, Glomerular filtration rate: mittlere Baseline-GFR der gesunden Gruppe 128 mL/min.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "capacity",
+      "label": "Maximale renale Rückresorption TₘG",
+      "einheit": "mg/min",
+      "normalwert": 317,
+      "bereich": {
+        "min": 317,
+        "max": 317,
+        "bezug": "Ausgewiesener Baseline-Schätzwert nach Ausschluss des Ausreißers."
+      },
+      "quelle": {
+        "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+        "fundstelle": "S. 3171, Renal glucose threshold, TₘG, and splay sowie Abb. 2B: berechnetes TₘG der gesunden Gruppe nach Ausreißerausschluss 317 mg/min.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "filtered",
+      "label": "Filtrierte Glukoselast",
+      "einheit": "mg/min",
+      "normalwert": 704,
+      "bereich": {
+        "min": 128,
+        "max": 704,
+        "bezug": "Aus den Clamp-Grenzen bei fixierter GFR abgeleitet."
+      },
+      "quelle": {
+        "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+        "fundstelle": "Abb. 1 und Abschnitt Calculations: ideale Titrationskurve ohne abgerundeten Übergang (Splay). Der beobachtete Schwellenwert bei Gesunden lag im Mittel bei 171 mg/dL.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "reabsorbed",
+      "label": "Rückresorbierte Glukose",
+      "einheit": "mg/min",
+      "normalwert": 317,
+      "bereich": {
+        "min": 128,
+        "max": 317,
+        "bezug": "Berechnete Rückresorption über die Clamp-Spanne bei fixierter GFR bis zum Transportmaximum."
+      },
+      "quelle": {
+        "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+        "fundstelle": "S. 3171, Renal glucose threshold, TₘG, and splay sowie Abb. 2B: berechnetes TₘG der gesunden Gruppe nach Ausreißerausschluss 317 mg/min.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "idealThreshold",
+      "label": "Ideale Plasmaglukoseschwelle",
+      "einheit": "mg/dL",
+      "normalwert": 247.65625,
+      "bereich": {
+        "min": 247.65625,
+        "max": 247.65625,
+        "bezug": "TₘG geteilt durch GFR, umgerechnet auf dL. Der beobachtete Mittelwert ist in der Quelle ausgewiesen."
+      },
+      "quelle": {
+        "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+        "fundstelle": "Abb. 1 und Abschnitt Calculations: ideale Titrationskurve ohne abgerundeten Übergang (Splay). Der beobachtete Schwellenwert bei Gesunden lag im Mittel bei 171 mg/dL.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "excreted",
+      "label": "Glukoseausscheidung im idealen Modell",
+      "einheit": "mg/min",
+      "normalwert": 387,
+      "bereich": {
+        "min": 0,
+        "max": 387,
+        "bezug": "Modellspanne ohne Splay, aus Clamp-Grenzen, GFR und TₘG berechnet."
+      },
+      "quelle": {
+        "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+        "fundstelle": "Abb. 1 und Abschnitt Calculations: ideale Titrationskurve ohne abgerundeten Übergang (Splay). Der beobachtete Schwellenwert bei Gesunden lag im Mittel bei 171 mg/dL.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ],
+  "katalogluecken": [],
+  "molekularkette": {
+    "label": "Transportmaximum und Glukosurie",
+    "einordnung": "Die Glomeruli liefern durch Filtration die gesamte Glukoselast im Primärharn. Unterhalb der Glukosurieschwelle führt das proximale Tubulusepithel sie praktisch vollständig ins Blut zurück. SGLT2 vermittelt den überwiegenden Teil der Aufnahme aus dem Lumen im frühen proximalen Tubulus. Bei der Mikropunktion an narkotisierten Mäusen waren dort im Wildtyp 78 ± 6 % der filtrierten Last rückresorbiert. Bei Sglt2-Knockout war die Rückresorption dort nicht von null unterscheidbar. Im späten proximalen Tubulus nimmt SGLT1 die verbliebene Glukose auf. Aus Clearance-Messungen und genetischen sowie pharmakologischen Eingriffen an euglykämischen Mäusen wurden rund 97 % der Rückresorption SGLT2 und 3 % SGLT1 zugerechnet. Die Mikropunktion erfasst die Last bis zum Entnahmeort, die Clearance den Beitrag der Transporter über die Niere. Basolateraler GLUT2-Ausstrom führt Glukose zum Blut zurück und ist damit ein nachgeschalteter Schritt desselben Transports. Der Human-Clamp quantifiziert die Rückresorption der ganzen Niere und weist keine Flussanteile einzelner Tubulussegmente oder Transporter aus. Für den Menschen am gewählten Clamp-Punkt ist diese Aufteilung unbelegt.\n\nIm stufenweisen hyperglykämischen Clamp an gesunden Erwachsenen betrug die Glukosurieschwelle vor Behandlung 171 ± 57 mg/dL (Mittelwert ± SD). Das geschätzte Transportmaximum beider Nieren lag bei 317 mg/min ohne und bei 349 mg/min mit Einschluss eines Ausreißers. Der Splay ist die Fläche zwischen gemessener und idealer Titrationskurve. Sie betrug in der gesunden Gruppe ohne Ausreißer 13 598 (mg/min)². Glukose erscheint im Urin bereits, bevor die gesamte Niere ihr Transportmaximum erreicht. Die Rechnung verwendet das höchste Clamp-Ziel von 550 mg/dL als Belastungspunkt. Mit der Baseline-GFR von 128 mL/min und dem geschätzten Transportmaximum von 317 mg/min ergibt der ideale Knick eine Schwelle von rund 248 mg/dL. Die Ergebnisbereiche kombinieren Clamp-Stufen, GFR-Streuung und TₘG-Schätzwerte. Die Bereiche dienen der Einordnung des Clamp-Modells. Für die Beurteilung einer nüchternen Plasmaglukose eignen sich diese Versuchsbereiche nicht.\n\nIn mikrodissezierten menschlichen proximalen Tubuli bildeten S2 und S3 aus Laktat mehr Glukose als S1. Mit Glutamin war die Kapazität ähnlich. Die Aufteilung auf Segmente im lebenden Menschen ist damit unbelegt. Bei gesunden postabsorptiven Menschen entfielen in der Tracer- und Nierenvenenbilanz rund 40 % der systemischen Glukoneogenese aus den untersuchten Vorstufen Laktat, Glutamin, Glycerol und Alanin auf die Nieren. Nach 60 Stunden Fasten schätzte eine andere Tracer- und Organbilanzstudie den renalen Beitrag bei Gesunden auf 20–25 % des gesamten Glukoseumsatzes. Der Anteil an der gesamten Glukoneogenese nach 60 Stunden wurde in dieser Studie nicht separat ausgewiesen. Die Neubildung und Abgabe von Glukose ins Blut geht in die Harnbilanz des Modells nicht ein.",
+    "einordnung_quellen": [
+      {
+        "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+        "fundstelle": "Research Design and Methods, Clamp-Ziele und Bilanz. Abb. 1 und 2 sowie Results, Renal glucose threshold, TₘG, and splay. Schwelle, TₘG und Splay der gesunden Erwachsenen vor Behandlung.",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3781504/fullTextXML",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Vallon et al. (2011), SGLT2 Mediates Glucose Reabsorption in the Early Proximal Tubule",
+        "fundstelle": "Results, Free-Flow Micropuncture und Abb. 6B. Frühe proximale Rückresorption bei narkotisierten Wildtyp- und Sglt2-Knockout-Mäusen.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3014039/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Rieg et al. (2014), Increase in SGLT1-mediated transport explains renal glucose reabsorption during genetic and pharmacological SGLT2 inhibition in euglycemia",
+        "fundstelle": "Abstract, Clearance Experiments und Diskussion. Aufteilung der renalen Rückresorption auf SGLT2 und SGLT1 bei euglykämischen Mäusen, gestützt auf Clearance-Messungen, Knockout und selektive Hemmung.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3920019/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Ghezzi, Loo und Wright (2018), Physiology of renal glucose handling via SGLT1, SGLT2 and GLUT2",
+        "fundstelle": "Cellular mechanisms for glucose reabsorption und Abb. 3. Apikaler Einstrom und basolateraler Ausstrom als serielle Schritte.",
+        "url": "https://link.springer.com/article/10.1007/s00125-018-4656-5",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Conjard et al. (2001), Gluconeogenesis from glutamine and lactate in the isolated human renal proximal tubule: longitudinal heterogeneity and lack of response to adrenaline",
+        "fundstelle": "Abstract: Glukosebildung aus Laktat und Glutamin in mikrodissezierten menschlichen proximalen Tubulussegmenten S1–S3.",
+        "url": "https://europepmc.org/article/MED/11716765",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Meyer et al. (2002), Renal substrate exchange and gluconeogenesis in normal postabsorptive humans",
+        "fundstelle": "Abstract, Tracer- und Nierenbilanz bei postabsorptiven Menschen. Renaler Anteil an der systemischen Glukoneogenese aus den vier untersuchten Vorstufen.",
+        "url": "https://europepmc.org/article/MED/11788376",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Ekberg et al. (1999), Contributions by kidney and liver to glucose production in the postabsorptive state and after 60 h of fasting",
+        "fundstelle": "Abstract: Isotopen-Tracer und arteriovenöse Bilanz bei Gesunden. Renaler Anteil am Gesamtkörper-Glukoseumsatz nach 60 Stunden Fasten.",
+        "url": "https://europepmc.org/article/MED/10334304",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "glucose",
+        "label": "Plasmaglukose",
+        "einheit": "mg/dL",
+        "beispiel": 550,
+        "bereich": {
+          "min": 100,
+          "max": 550,
+          "bezug": "Niedrigstes und höchstes Clamp-Ziel im Humanversuch.",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+          "fundstelle": "S. 3170, Experimental design: Clamp-Ziele 100 bis 550 mg/dL.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "filtration",
+        "label": "Glomeruläre Filtrationsrate",
+        "einheit": "mL/min",
+        "beispiel": 128,
+        "bereich": {
+          "min": 128,
+          "max": 128,
+          "bezug": "Baseline-Mittelwert der gesunden Studiengruppe.",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+          "fundstelle": "S. 3171, Glomerular filtration rate: mittlere Baseline-GFR der gesunden Gruppe 128 mL/min.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "capacity",
+        "label": "Maximale renale Rückresorption TₘG",
+        "einheit": "mg/min",
+        "beispiel": 317,
+        "bereich": {
+          "min": 317,
+          "max": 317,
+          "bezug": "Ausgewiesener Baseline-Schätzwert nach Ausschluss des Ausreißers.",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+          "fundstelle": "S. 3171, Renal glucose threshold, TₘG, and splay sowie Abb. 2B: berechnetes TₘG der gesunden Gruppe nach Ausreißerausschluss 317 mg/min.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "filtered",
+        "label": "Filtrierte Glukoselast",
+        "einheit": "mg/min",
+        "beispiel": 704,
+        "bereich": {
+          "min": 92,
+          "max": 902,
+          "bezug": "Modellgrenzen aus den Clamp-Zielen 100 bis 550 mg/dL und der GFR 128 ± 36 mL/min (Mittelwert ± SD) bei Gesunden.",
+          "art": "abgeleitet"
+        },
+        "quelle": {
+          "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+          "fundstelle": "Research Design and Methods (Clamp-Ziele); Results (GFR und TₘG der gesunden Gruppe vor Behandlung)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3781504/fullTextXML",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "reabsorbed",
+        "label": "Rückresorbierte Glukose",
+        "einheit": "mg/min",
+        "beispiel": 317,
+        "bereich": {
+          "min": 92,
+          "max": 349,
+          "bezug": "Berechnete Rückresorption vom Clamp-Ausgangswert bis zur Sättigung. Als obere Vergleichsgrenze dient der publizierte TₘG-Gruppenschätzer bei Einschluss aller Gesunden (349 mg/min).",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+          "fundstelle": "Research Design and Methods (Clamp-Ziele); Results (GFR und TₘG der gesunden Gruppe vor Behandlung)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3781504/fullTextXML",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "excreted",
+        "label": "Glukoseausscheidung im idealen Modell",
+        "einheit": "mg/min",
+        "beispiel": 387,
+        "bereich": {
+          "min": 0,
+          "max": 585,
+          "bezug": "Bei der niedrigsten Clamp-Stufe bleibt die Last unter TₘG. Am maximalen Clamp-Ziel ergeben die obere GFR-Grenze und das TₘG ohne Ausreißer 902 − 317 mg/min.",
+          "art": "abgeleitet"
+        },
+        "quelle": {
+          "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+          "fundstelle": "Research Design and Methods (Clamp-Ziele); Results (GFR und TₘG der gesunden Gruppe vor Behandlung)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3781504/fullTextXML",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "idealThreshold",
+        "label": "Ideale Plasmaglukoseschwelle",
+        "einheit": "mg/dL",
+        "beispiel": 247.65625,
+        "bereich": {
+          "min": 193.29268292682926,
+          "max": 379.3478260869565,
+          "bezug": "Modellgrenzen aus 100 × TₘG/GFR. Kombiniert die beiden publizierten TₘG-Gruppenschätzer (317 und 349 mg/min) mit den Grenzen der GFR (Mittelwert ± SD).",
+          "art": "abgeleitet"
+        },
+        "quelle": {
+          "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+          "fundstelle": "Research Design and Methods (Clamp-Ziele); Results (GFR und TₘG der gesunden Gruppe vor Behandlung)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3781504/fullTextXML",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Filtrierte Last = GFR × Plasmaglukose / 100. Ein Deziliter entspricht 100 Millilitern.",
+        "quelle": {
+          "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+          "fundstelle": "Abb. 1 und Abschnitt Calculations: ideale Titrationskurve ohne abgerundeten Übergang (Splay). Der beobachtete Schwellenwert bei Gesunden lag im Mittel bei 171 mg/dL.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Rückresorption = min(filtrierte Last, TₘG). Ausscheidung = filtrierte Last − Rückresorption.",
+        "quelle": {
+          "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+          "fundstelle": "Abb. 1 und Abschnitt Calculations: ideale Titrationskurve ohne abgerundeten Übergang (Splay). Der beobachtete Schwellenwert bei Gesunden lag im Mittel bei 171 mg/dL.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Die idealisierte Schwelle liegt bei 100 × TₘG / GFR. SGLT2 und SGLT1 begrenzen die proximale Rückresorption gemeinsam.",
+        "quelle": {
+          "werk": "DeFronzo et al. (2013), Characterization of Renal Glucose Reabsorption in Response to Dapagliflozin",
+          "fundstelle": "Abb. 1 und Abschnitt Calculations: ideale Titrationskurve ohne abgerundeten Übergang (Splay). Der beobachtete Schwellenwert bei Gesunden lag im Mittel bei 171 mg/dL.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781504/pdf/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "proximaler-tubulus-epithelzelle",
+        "zelltyp": "proximaler-tubulus-epithelzelle",
+        "label": "Proximale Tubulusepithelzelle",
+        "molekuele": [
+          "slc5a2",
+          "slc2a2"
+        ],
+        "rolle": "Luminaler SGLT2-Einstrom und basolateraler GLUT2-Ausstrom tragen zur Rückresorption bei."
+      }
+    ],
+    "strukturverweise": [
+      {
+        "ta2": "TA2:4269",
+        "ziel": "female:node:723",
+        "label": "Niere – Organkontext des proximalen Tubulus"
+      }
+    ],
+    "regler": "glucose"
+  }
+}

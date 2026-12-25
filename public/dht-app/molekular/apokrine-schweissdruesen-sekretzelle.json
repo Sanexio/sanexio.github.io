@@ -1,0 +1,256 @@
+{
+  "id": "apokrine-schweissdruesen-sekretzelle",
+  "titel": "Achselhaut · Apokrine Sekretzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "apokrine-schweissdruesen-sekretzelle",
+      "name": "Apokrine Schweißdrüsen-Sekretzelle",
+      "praeparat_id": "schweissdruesen-axilla",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "ABCC11"
+      ],
+      "funktion": "Gibt organische Sekretbestandteile ab, darunter Vorstufen, aus denen Hautbakterien typische Geruchsstoffe bilden können.",
+      "molekuel_ids": [
+        "ABCC11",
+        "krt7",
+        "krt8",
+        "krt18",
+        "lyz"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Apikaler Bereich sekretorischer Zellen",
+      "funktion": "Exportiert ausgewählte organische Anionen unter ATP-Verbrauch und trägt zur Abgabe axillärer Geruchsvorstufen bei.",
+      "zelltyp_ids": [
+        "apokrine-schweissdruesen-sekretzelle"
+      ],
+      "molekuel_ids": [
+        "ABCC11"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "ABCC11",
+      "name": "ATP-abhängiger Transporter ABCC11",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Exportiert ausgewählte organische Anionen unter ATP-Verbrauch und trägt zur Abgabe axillärer Geruchsvorstufen bei.",
+      "lokalisation": "Apikaler Bereich sekretorischer Zellen",
+      "hgnc_symbol": "ABCC11",
+      "hgnc_id": "HGNC:14639",
+      "uniprot_id": "Q96J66",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MRP8_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q96J66.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q96J66"
+    },
+    {
+      "id": "krt7",
+      "name": "Keratin 7",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Intermediärfilamente",
+      "funktion": "Keratin 7 gehört zum Intermediärfilamentnetz luminaler Sekretzellen der apokrinen Drüse.",
+      "hgnc_symbol": "KRT7",
+      "hgnc_id": "HGNC:6445",
+      "uniprot_id": "P08729",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "K2C7_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P08729.json"
+        },
+        {
+          "werk": "Yamamoto et al. (2000)",
+          "fundstelle": "Immunhistochemischer Keratinnachweis in normalen humanen Schweißdrüsen",
+          "url": "https://doi.org/10.1034/j.1600-0560.2000.027007367.x"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P08729"
+    },
+    {
+      "id": "krt8",
+      "name": "Keratin 8",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Intermediärfilamente",
+      "funktion": "Keratin 8 bildet in luminalen apokrinen Drüsenzellen mit Typ-I-Keratinen ein mechanisch belastbares Filamentnetz.",
+      "hgnc_symbol": "KRT8",
+      "hgnc_id": "HGNC:6446",
+      "uniprot_id": "P05787",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "K2C8_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P05787.json"
+        },
+        {
+          "werk": "Yamamoto et al. (2000)",
+          "fundstelle": "Immunhistochemischer Keratinnachweis in normalen humanen Schweißdrüsen",
+          "url": "https://doi.org/10.1034/j.1600-0560.2000.027007367.x"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P05787"
+    },
+    {
+      "id": "krt18",
+      "name": "Keratin 18",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Intermediärfilamente",
+      "funktion": "Keratin 18 paart sich in luminalen apokrinen Drüsenzellen mit Keratin 8 und stabilisiert die epithelialen Zellen.",
+      "hgnc_symbol": "KRT18",
+      "hgnc_id": "HGNC:6430",
+      "uniprot_id": "P05783",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "K1C18_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P05783.json"
+        },
+        {
+          "werk": "Yamamoto et al. (2000)",
+          "fundstelle": "Immunhistochemischer Keratinnachweis in normalen humanen Schweißdrüsen",
+          "url": "https://doi.org/10.1034/j.1600-0560.2000.027007367.x"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P05783"
+    },
+    {
+      "id": "lyz",
+      "name": "Lysozym",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "lokalisation": "Sekretionsweg",
+      "funktion": "Axilläre apokrine Sekretzellen geben Lysozym in das Lumen ab, wo es bakterielles Peptidoglykan spalten kann.",
+      "hgnc_symbol": "LYZ",
+      "hgnc_id": "HGNC:6740",
+      "uniprot_id": "P61626",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "LYSC_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P61626.json"
+        },
+        {
+          "werk": "Immunhistochemical localization of lysozyme in human axillary apocrine glands",
+          "fundstelle": "Nachweis in Sekretzellen und Drüsenlumen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6754822/"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P61626"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Apokrines Sekret",
+      "rolle": "Die Transportaktivität trägt zur Menge konjugierter Vorstufen im axillären Sekret bei."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Sekretion organischer Vorstufen",
+      "quellen": [
+        {
+          "werk": "Martin et al. (2010)",
+          "fundstelle": "ABCC11-Immunhistochemie und Sekretanalyse an humaner Achselhaut",
+          "url": "https://doi.org/10.1038/jid.2009.254"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q96J66 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q96J66.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "ABCC11",
+          "nach": "zellantwort",
+          "wirkung": "Die Transportaktivität trägt zur Menge konjugierter Vorstufen im axillären Sekret bei.",
+          "zellkontext": "Apokrine Schweißdrüsen-Sekretzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Cellula secretoria glandulae sudoriferae apocrinae",
+    "herkunftsgewebe": "Luminale Epithelzelle im sekretorischen Endstück einer apokrinen Duftdrüse der Achselhaut.",
+    "stoffwechselwege": [
+      {
+        "name": "ATP-abhängiger Export",
+        "beschreibung": "ABCC11 koppelt Substrattransport an ATP-Hydrolyse.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q96J66 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q96J66.json"
+        }
+      },
+      {
+        "name": "Extrazelluläre Geruchsstoffbildung",
+        "beschreibung": "Hautbakterien können sekretierten Aminosäurekonjugaten geruchsaktive Anteile abspalten.",
+        "quelle": {
+          "werk": "Martin et al. (2010)",
+          "fundstelle": "ABCC11-Immunhistochemie und Sekretanalyse an humaner Achselhaut",
+          "url": "https://doi.org/10.1038/jid.2009.254"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo sitzt der gezeigte apokrine Zelltyp?",
+        "antwort": "Im sekretorischen Endstück einer apokrinen Drüse der Achselhaut.",
+        "beleg": "https://doi.org/10.1038/jid.2009.254"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welcher Transporter ist für die Abgabe typischer Geruchsvorstufen bedeutsam?",
+        "antwort": "ABCC11.",
+        "beleg": "https://doi.org/10.1038/jid.2009.254"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Welche Energiequelle nutzt ABCC11?",
+        "antwort": "ATP-Hydrolyse.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q96J66.json"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wie entstehen aus zunächst geruchsarmen Konjugaten typische axilläre Geruchsstoffe?",
+        "antwort": "Bakterielle Enzyme setzen geruchsaktive Moleküle aus den Vorstufen frei.",
+        "beleg": "https://doi.org/10.1038/jid.2009.254"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Welche Drüsen liegen rechts im zugeordneten Schnitt?",
+        "antwort": "Die apokrinen Anteile. Ihr sekretorisches Lumen ist typischerweise weiter als bei ekkrinen Endstücken.",
+        "beleg": "https://doi.org/10.1038/jid.2009.254"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Welche Sekretänderung passt zu stark verminderter funktionsfähiger ABCC11-Menge?",
+        "antwort": "Eine geringere Abgabe typischer konjugierter Geruchsvorstufen.",
+        "beleg": "https://doi.org/10.1038/jid.2009.254"
+      }
+    ]
+  }
+}

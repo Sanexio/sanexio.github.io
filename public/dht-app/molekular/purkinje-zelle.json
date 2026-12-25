@@ -1,0 +1,375 @@
+{
+  "id": "purkinje-zelle",
+  "titel": "Kleinhirn-Purkinje-Zelle",
+  "andockpunkte": [
+    {
+      "praeparat_id": "kleinhirnrinde",
+      "lehrversuch_id": "nervensystem-kleinhirnrinde",
+      "bezug": "Morphologischer Einstieg. Der Bestandsversuch modelliert motorische Anpassung.",
+      "struktur_id": "dht:kleinhirnrinde",
+      "treffer_alias": "Purkinje-Zellen"
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "purkinje-zelle",
+      "name": "Purkinje-Zelle",
+      "praeparat_id": "kleinhirnrinde",
+      "gewebe_bezug": "morphologie",
+      "marker": [
+        "Große Somata zwischen Molekular- und Körnerschicht",
+        "PCP4 als Immunmarker für ergänzende Färbung"
+      ],
+      "funktion": "GABAerger Ausgang der Kleinhirnrinde.",
+      "molekuel_ids": [
+        "GRIA2",
+        "GRM1",
+        "CACNA1A",
+        "PRKCA",
+        "PLCB4",
+        "ITPR1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "dendritisches-er",
+      "typ": "Endoplasmatisches Retikulum im Dendriten",
+      "funktion": "Stellt IP₃-abhängige Ca²⁺-Freisetzung bereit.",
+      "zelltyp_ids": [
+        "purkinje-zelle"
+      ],
+      "molekuel_ids": [
+        "ITPR1"
+      ]
+    },
+    {
+      "id": "endosom",
+      "typ": "Endosom",
+      "funktion": "Nimmt internalisierte GluA2-haltige AMPA-Rezeptoren auf.",
+      "zelltyp_ids": [
+        "purkinje-zelle"
+      ],
+      "molekuel_ids": [
+        "GRIA2"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "GRIA2",
+      "name": "GluA2 (AMPA-Untereinheit)",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Ligandengesteuerte AMPA-Rezeptoruntereinheit; Oberfläche nimmt bei LTD ab.",
+      "uniprot_id": "P42262",
+      "hgnc_symbol": "GRIA2",
+      "hgnc_id": "HGNC:4572",
+      "quellen": [
+        {
+          "werk": "Matsuda et al.",
+          "fundstelle": "Ergebnisse zur GluR2-Phosphorylierung und zum Verlust synaptischer GluR2-Cluster nach LTD-Induktion in Purkinje-Zellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC203349/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P42262 · Glutamate receptor 2 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P42262.json"
+        }
+      ]
+    },
+    {
+      "id": "GRM1",
+      "name": "mGluR1",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Metabotroper Glutamatrezeptor, aktiviert über Gq/11 die PLCβ.",
+      "uniprot_id": "Q13255",
+      "hgnc_symbol": "GRM1",
+      "hgnc_id": "HGNC:4593",
+      "quellen": [
+        {
+          "werk": "Phospholipase Cβ4 is specifically involved in climbing fiber synapse elimination in the developing cerebellum",
+          "fundstelle": "Einleitung zur mGluR1-Gαq/11-PLCβ-Kaskade und Ergebnisse zum Signalweg an murinen Purkinje-Zellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC28111/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q13255 · Metabotropic glutamate receptor 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13255.json"
+        }
+      ]
+    },
+    {
+      "id": "CACNA1A",
+      "name": "CaV2.1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Spannungsabhängiger P/Q-Typ-Calciumeinstrom.",
+      "uniprot_id": "O00555",
+      "hgnc_symbol": "CACNA1A",
+      "hgnc_id": "HGNC:1388",
+      "quellen": [
+        {
+          "werk": "Cav2.1 in Cerebellar Purkinje Cells Regulates Competitive Excitatory Synaptic Wiring, Cell Survival, and Cerebellar Biochemical Compartmentalization",
+          "fundstelle": "Purkinje-zellspezifische Ausschaltung des spannungsabhängigen P/Q-Typ-Calciumkanals im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6796260/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O00555 · Voltage-dependent P/Q-type calcium channel subunit alpha-1A · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O00555.json"
+        }
+      ]
+    },
+    {
+      "id": "PRKCA",
+      "name": "PKCα",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Fördert GluA2-Phosphorylierung und Internalisierung bei LTD.",
+      "uniprot_id": "P17252",
+      "hgnc_symbol": "PRKCA",
+      "hgnc_id": "HGNC:9393",
+      "quellen": [
+        {
+          "werk": "Leitges et al. (2004)",
+          "fundstelle": "Ergebnisse zu PKCα und seiner spezifischen Funktion bei kleinhirnabhängiger LTD",
+          "url": "https://doi.org/10.1016/j.neuron.2004.10.024"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P17252 · Protein kinase C alpha type · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P17252.json"
+        }
+      ]
+    },
+    {
+      "id": "PLCB4",
+      "name": "Phospholipase Cβ4",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Erzeugt IP₃ und DAG; regional unterschiedliche Rolle im Kleinhirn.",
+      "uniprot_id": "Q15147",
+      "hgnc_symbol": "PLCB4",
+      "hgnc_id": "HGNC:9059",
+      "quellen": [
+        {
+          "werk": "Localization of Phospholipase Cβ Isozymes in the Mouse Cerebellum",
+          "fundstelle": "Regionale Immunlokalisation und unterschiedliche mGluR1-abhängige Calciumantworten im rostralen und kaudalen Kleinhirn nach PLCβ4-Verlust",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0006291X99916285"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q15147 · 1-phosphatidylinositol 4,5-bisphosphate phosphodiesterase beta-4 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q15147.json"
+        }
+      ]
+    },
+    {
+      "id": "ITPR1",
+      "name": "IP₃-Rezeptor 1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Setzt Ca²⁺ aus dem endoplasmatischen Retikulum frei.",
+      "uniprot_id": "Q14643",
+      "hgnc_symbol": "ITPR1",
+      "hgnc_id": "HGNC:6180",
+      "quellen": [
+        {
+          "werk": "Inoue et al.",
+          "fundstelle": "Ergebnisse zum IP₃-abhängigen Kalziumsignal und zur LTD nach genetischem oder akutem Funktionsverlust von IP₃R1 in Purkinje-Zellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6793478/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q14643 · Inositol 1,4,5-trisphosphate-gated calcium channel ITPR1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q14643.json"
+        }
+      ]
+    },
+    {
+      "id": "IP3",
+      "name": "Inositoltrisphosphat",
+      "klasse": "Second Messenger",
+      "entitaet": "kleinmolekuel",
+      "funktion": "Aktiviert Speicherkanäle.",
+      "id_hinweis": "Kleinmolekül; kein direktes Protein- oder Genprodukt.",
+      "quellen": [
+        {
+          "werk": "Inoue et al.",
+          "fundstelle": "Ergebnisse zum IP₃-abhängigen Kalziumsignal und zur LTD nach genetischem oder akutem Funktionsverlust von IP₃R1 in Purkinje-Zellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6793478/"
+        }
+      ]
+    },
+    {
+      "id": "DAG",
+      "name": "Diacylglycerol",
+      "klasse": "Second Messenger",
+      "entitaet": "kleinmolekuel",
+      "funktion": "Koaktiviert klassische PKC mit Ca²⁺.",
+      "id_hinweis": "Kleinmolekül; kein direktes Protein- oder Genprodukt.",
+      "quellen": [
+        {
+          "werk": "A unique PDZ ligand in PKCα confers induction of cerebellar long-term synaptic depression",
+          "fundstelle": "PKCα-abhängige synaptische Depression in Purkinje-Zellen im Signalweg aus Diacylglycerol und Calcium",
+          "url": "https://doi.org/10.1016/j.neuron.2004.10.024"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "Ca",
+      "name": "Ca²⁺",
+      "rolle": "Anorganisches Ion; intrazelluläres Signal."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "ltd",
+      "name": "Parallele Eingänge und AMPA-Internalisierung",
+      "quellen": [
+        {
+          "werk": "Kano et al., Type-1 metabotropic glutamate receptor in cerebellar Purkinje cells",
+          "fundstelle": "Abschnitt zum mGluR1-Signalweg",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610189/"
+        },
+        {
+          "werk": "Leitges et al., A unique PDZ ligand in PKCα confers induction of cerebellar LTD",
+          "fundstelle": "Results: PKCα und Induktion der LTD in Purkinje-Zellen",
+          "url": "https://doi.org/10.1016/j.neuron.2004.10.024"
+        },
+        {
+          "werk": "Matsuda et al., Disruption of AMPA receptor GluR2 clusters following LTD induction",
+          "fundstelle": "Results und Abb. 6 zur Internalisierung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC203349/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "GRM1",
+          "nach": "PLCB4",
+          "wirkung": "Parallelfaser-Glutamat aktiviert mGluR1 und über Gq/11 die PLCβ.",
+          "zellkontext": "purkinje-zelle"
+        },
+        {
+          "von": "PLCB4",
+          "nach": "IP3",
+          "wirkung": "Spaltet Membranphosphoinositid und bildet IP₃.",
+          "zellkontext": "purkinje-zelle"
+        },
+        {
+          "von": "IP3",
+          "nach": "ITPR1",
+          "wirkung": "Öffnet Speicherkanäle.",
+          "zellkontext": "purkinje-zelle"
+        },
+        {
+          "von": "ITPR1",
+          "nach": "Ca",
+          "wirkung": "Setzt Ca²⁺ aus dem ER frei.",
+          "zellkontext": "purkinje-zelle"
+        },
+        {
+          "von": "CACNA1A",
+          "nach": "Ca",
+          "wirkung": "Kletterfaserbedingte Depolarisation fördert Ca²⁺-Einstrom.",
+          "zellkontext": "purkinje-zelle"
+        },
+        {
+          "von": "PLCB4",
+          "nach": "DAG",
+          "wirkung": "Bildet membrangebundenes DAG.",
+          "zellkontext": "purkinje-zelle"
+        },
+        {
+          "von": "DAG",
+          "nach": "PRKCA",
+          "wirkung": "DAG fördert Membranrekrutierung von PKCα.",
+          "zellkontext": "purkinje-zelle"
+        },
+        {
+          "von": "Ca",
+          "nach": "PRKCA",
+          "wirkung": "Ca²⁺ unterstützt zusammen mit DAG die Aktivierung.",
+          "zellkontext": "purkinje-zelle"
+        },
+        {
+          "von": "PRKCA",
+          "nach": "GRIA2",
+          "wirkung": "Phosphorylierung erleichtert AMPA-Internalisierung und schwächt die Parallelfaserantwort.",
+          "zellkontext": "purkinje-zelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "cav-aktivierung",
+      "molekuel_id": "CACNA1A",
+      "modelltyp": "Hodgkin-Huxley/Kanal",
+      "formel": "G/Gmax = 1/(1+exp((V_halb-V)/k))",
+      "kontext": "Aktivierungsanteil bei rekombinantem humanem CaV2.1-Wildtyp. Die Kurve liefert einen Kanalbaustein; die LTD benötigt weitere Signal- und Traffickingschritte.",
+      "parameter": [
+        {
+          "name": "V_halb",
+          "einheit": "mV",
+          "normalwert": 3.8,
+          "bereich": {
+            "min": 3.2,
+            "max": 4.4,
+            "bedeutung": "Mittelwert ± publizierter SEM, kein klinischer Referenzbereich"
+          },
+          "quelle": {
+            "werk": "Bahamonde et al., PLOS ONE 2015, CaV2.1 Wildtyp-Messarm",
+            "fundstelle": "Abb. 4C, Methoden Gleichung (1); WT in tsA-201, Ca²⁺ als Ladungsträger",
+            "url": "https://doi.org/10.1371/journal.pone.0146035"
+          }
+        },
+        {
+          "name": "k",
+          "einheit": "mV",
+          "normalwert": 3.5,
+          "bereich": {
+            "min": 3.35,
+            "max": 3.65,
+            "bedeutung": "Mittelwert ± publizierter SEM, kein klinischer Referenzbereich"
+          },
+          "quelle": {
+            "werk": "Bahamonde et al., PLOS ONE 2015, CaV2.1 Wildtyp-Messarm",
+            "fundstelle": "Abb. 4C, Methoden Gleichung (1); WT in tsA-201, Ca²⁺ als Ladungsträger",
+            "url": "https://doi.org/10.1371/journal.pone.0146035"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "cav-halb",
+          "eingaben": {
+            "V": "V_halb",
+            "V_halb": "V_halb",
+            "k": "k"
+          },
+          "erwartet": 0.5,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "V = V_halb."
+        },
+        {
+          "id": "cav-plus-k",
+          "eingaben": {
+            "V": "V_halb+k",
+            "V_halb": "V_halb",
+            "k": "k"
+          },
+          "erwartet": 0.731059,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "V = V_halb + k."
+        }
+      ]
+    }
+  ]
+}

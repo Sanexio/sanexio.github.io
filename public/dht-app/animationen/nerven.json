@@ -1,0 +1,43 @@
+{
+  "organsystem": "nerven",
+  "ablaeufe": {
+    "gehirn": {
+      "titel": "Aktionspotential eines Neurons",
+      "zeit": {"von": -0.4, "bis": 4, "einheit": "ms", "achse": "Zeit relativ zum Reiz (ms)"},
+      "einordnung": "Gerundete Ablesung aus der Lehrbuchabbildung. Die Verbindung der Stützpunkte ist interpoliert. Die Zeitwerte kennzeichnen dieses Beispiel und hängen vom Neuron ab.",
+      "phasen": [
+        {"ab": -0.4, "name": "Ruhepotential", "text": "Vor dem Reiz beträgt das Membranpotential im dargestellten Beispiel −70 mV."},
+        {"ab": 0, "name": "Reiz und Schwelle", "text": "Die Membran depolarisiert bis zur eingezeichneten Schwelle von −55 mV."},
+        {"ab": 0.3, "name": "Depolarisation", "zeitfenster": "Absolute Refraktärphase ab 0,3–0,4 ms", "text": "Spannungsabhängige Na⁺-Kanäle öffnen. Der Na⁺-Einstrom treibt das Potential zum Gipfel bei +30 mV um 1 ms."},
+        {"ab": 1, "name": "Repolarisation", "text": "Na⁺-Kanäle inaktivieren und K⁺ strömt aus. Während der absoluten Refraktärphase kann kein neuer Reiz ein Aktionspotential auslösen."},
+        {"ab": 1.8, "name": "Relative Refraktärphase", "zeitfenster": "Etwa 1,7–1,8 bis 3,3–3,4 ms", "text": "Na⁺-Kanäle sind wieder aktivierbar, doch K⁺-Kanäle bleiben noch offen. Das Potential fällt kurz unter −70 mV. Ein stärkerer Reiz kann jetzt erneut auslösen."},
+        {"ab": 3.35, "name": "Erregbarkeit wiederhergestellt", "text": "Die spannungsabhängigen K⁺-Kanäle sind wieder im Ruhezustand."}
+      ],
+      "kurven": [
+        {"name": "Membranpotential", "einheit": "mV",
+          "punkte": [[-0.4, -70], [0, -68], [0.3, -55], [0.5, -24], [0.75, 8], [1, 30], [1.25, 6], [1.5, -23], [1.75, -46], [2, -63], [2.4, -77], [2.65, -72], [2.9, -68], [4, -68]],
+          "bezugslinie": [[-55, "Schwelle −55 mV"]]}
+      ],
+      "quellen": [
+        {"werk": "Amerman, Human Anatomy & Physiology", "fundstelle": "S. 401, Abb. 11.17 · Refraktärphasen und mV/ms-Kurve", "url": "https://www.pearson.com/content/dam/one-dot-com/one-dot-com/us/en/higher-ed/en/products-services/course-products/amerman-1e-info/pdf/amerman-sample-chapter11.pdf#page=21"},
+        {"werk": "OpenStax Anatomy and Physiology 2e", "fundstelle": "§ 12.4, Abb. 12.24 · Ruhepotential −70 mV und Gipfel +30 mV", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential"}
+      ]
+    },
+    "reflexe-motorik": {
+      "titel": "Chemische Signalübertragung an einer glutamatergen Synapse",
+      "bild": "synapse",
+      "phasen": [
+        {"name": "Impuls trifft ein", "text": "Das Aktionspotential depolarisiert das präsynaptische Endknöpfchen."},
+        {"name": "Calcium strömt ein", "text": "Spannungsabhängige Ca²⁺-Kanäle öffnen und Ca²⁺ tritt in das Endknöpfchen ein."},
+        {"name": "Vesikel fusionieren", "text": "Ca²⁺ löst die Exozytose aus. Glutamat diffundiert durch den synaptischen Spalt."},
+        {"name": "Rezeptor antwortet", "text": "Glutamat öffnet AMPA-Rezeptorkanäle. Der Netto-Kationeneinstrom depolarisiert die Postsynapse lokal."},
+        {"name": "Signal endet", "text": "Transporter in Gliazellen und Neuronen entfernen Glutamat aus dem Spalt."}
+      ],
+      "quellen": [
+        {"werk": "OpenStax Anatomy and Physiology 2e", "fundstelle": "§ 12.5 · Chemical Synapse und Neurotransmitter Receptors", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons"},
+        {"werk": "Purves et al., Neuroscience, 2. Auflage", "fundstelle": "Glutamate Receptors · AMPA", "url": "https://www.ncbi.nlm.nih.gov/books/NBK10802/"},
+        {"werk": "Purves et al., Neuroscience, 2. Auflage", "fundstelle": "Glutamate · Transporter an Gliazellen und präsynaptischen Endigungen", "url": "https://www.ncbi.nlm.nih.gov/books/NBK10807/"}
+      ]
+    }
+  }
+}

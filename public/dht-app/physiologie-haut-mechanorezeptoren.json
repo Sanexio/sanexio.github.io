@@ -1,0 +1,351 @@
+{
+  "organsysteme": [
+    "haut"
+  ],
+  "id": "haut-mechanorezeptoren",
+  "gewebe": "nerven",
+  "label": "Hautsensorik und Adaptation der Mechanorezeptoren",
+  "form": "Kombination",
+  "beziehungsart": "Zeitkurve",
+  "begruendung": "Merkel-Komplexe (SA I) signalisieren anhaltenden Druck und Kanten. Meissner-Körperchen (FA I) reagieren auf Bewegung und langsameres Flattern. Pacini-Körperchen (FA II) sind auf schnelle Vibration empfindlich. SA-II-Afferenzen reagieren anhaltend auf Hautdehnung und werden klassisch Ruffini-Endigungen zugeordnet.",
+  "formel": "Mechanischer Reiz → Entladung taktiler Afferenzen → zentrale Auswertung",
+  "einordnung": "Schnell und langsam adaptierend beschreibt die Antwort auf einen gehaltenen Reizsprung. Die gemessenen Zeitkonstanten unten beschreiben die Schwellenverschiebung unter andauernder Vibration. Beide Versuche erfassen unterschiedliche Vorgänge.",
+  "messwerte": [
+    {
+      "id": "saii-reizdauer",
+      "label": "Beobachtungsdauer bei Dauereindrückung von SA-II-Feldern",
+      "einheit": "s",
+      "normalwert": 30,
+      "bereich": {
+        "min": 30,
+        "max": 30,
+        "bezug": "Ungefährer Protokollwert beim Menschen. SA-II-Einheiten zeigen eine statische Entladungsphase. Das Protokoll gibt keine exponentielle SA-II-Zeitkonstante an.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Watkins et al. (2022), Slowly-adapting type II afferents contribute to conscious touch sensation in humans",
+        "fundstelle": "Methoden und Abbildung 1, Dauereindrückung und statische Entladungsphase",
+        "url": "https://doi.org/10.1113/JP282873",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Der anhaltende Reiz macht die statische Antwort messbar."
+      },
+      "strukturen": [
+        {
+          "name": "Mittelarmnerv"
+        },
+        {
+          "name": "Haut der Fingerbeere"
+        },
+        {
+          "name": "Ruffini-Endigungen"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "sai-vibrationsadaptation",
+      "label": "Schwellenadaptation von SA I bei Dauervibration",
+      "einheit": "s",
+      "bereich": {
+        "min": 9,
+        "max": 11,
+        "bezug": "Spanne zwischen den gemittelten Zeitkonstanten für Mitnahmeschwelle I₁ und absolute Schwelle I₀ im Makakenversuch.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Leung et al. (2005), Time-course of vibratory adaptation and recovery in cutaneous mechanoreceptive afferents",
+        "fundstelle": "Abbildung 4 und Time-course of adaptation, Schwellen I₀ und I₁ bei Rhesusmakaken",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1839047/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Die Reizschwelle steigt während anhaltender Vibration."
+      },
+      "strukturen": [
+        {
+          "name": "Merkel-Komplexe"
+        }
+      ]
+    },
+    {
+      "id": "fai-vibrationsadaptation",
+      "label": "Schwellenadaptation von FA I bei Dauervibration",
+      "einheit": "s",
+      "bereich": {
+        "min": 13.2,
+        "max": 17.9,
+        "bezug": "Spanne zwischen den gemittelten Zeitkonstanten für I₁ und I₀ im selben Makakenversuch.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Leung et al. (2005), Time-course of vibratory adaptation and recovery in cutaneous mechanoreceptive afferents",
+        "fundstelle": "Abbildung 4 und Time-course of adaptation, Schwellen I₀ und I₁ bei Rhesusmakaken",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1839047/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Die Reizschwelle steigt während anhaltender Vibration."
+      },
+      "strukturen": [
+        {
+          "name": "Meissner-Körperchen"
+        }
+      ]
+    },
+    {
+      "id": "faii-vibrationsadaptation",
+      "label": "Schwellenadaptation von FA II bei Dauervibration",
+      "einheit": "s",
+      "bereich": {
+        "min": 28.1,
+        "max": 41.8,
+        "bezug": "Spanne zwischen den gemittelten Zeitkonstanten für I₁ und I₀ im selben Makakenversuch.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Leung et al. (2005), Time-course of vibratory adaptation and recovery in cutaneous mechanoreceptive afferents",
+        "fundstelle": "Abbildung 4 und Time-course of adaptation, Schwellen I₀ und I₁ bei Rhesusmakaken",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1839047/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "In diesem Versuchsprotokoll änderten sich die Schwellen langsamer als bei den beiden anderen Gruppen."
+      },
+      "strukturen": [
+        {
+          "name": "Pacini-Körperchen"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "reizsprung",
+      "label": "Antwort auf gehaltene mechanische Reize",
+      "reiz": "Die unbehaarte Haut wird kurz oder anhaltend verformt.",
+      "rezeptor": "Vier Klassen niederschwelliger taktiler Afferenzen.",
+      "signalweg": "FA-Einheiten antworten vor allem während einer Reizänderung. SA-Einheiten feuern auch in der Haltephase.",
+      "antwort": "Anhaltender Druck, Hautdehnung und Bewegung lassen sich über die Antwortmuster unterscheiden.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Johansson und Vallbo (1979), Tactile sensibility in the human hand",
+        "fundstelle": "Abstract, vier Klassen mechanorezeptiver Einheiten der unbehaarten menschlichen Handhaut",
+        "url": "https://doi.org/10.1113/jphysiol.1979.sp012619",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Mittelarmnerv"
+        },
+        {
+          "name": "Haut der Fingerbeere"
+        },
+        {
+          "name": "Merkel-Komplexe"
+        },
+        {
+          "name": "Meissner-Körperchen"
+        },
+        {
+          "name": "Pacini-Körperchen"
+        },
+        {
+          "name": "Ruffini-Endigungen"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Epidermis": [
+      "TA2:7046:detail:male",
+      "TA2:7046:detail:female"
+    ],
+    "Dermis": [
+      "TA2:7047:detail:male",
+      "TA2:7047:detail:female"
+    ],
+    "Mittelarmnerv": [
+      "nerven:medianus-l",
+      "nerven:medianus-r",
+      "za-6ac62e71c269551e",
+      "za-c8bdfee1019bd5b3"
+    ]
+  },
+  "katalogluecken": [
+    "Haut der Fingerbeere",
+    "Meissner-Körperchen",
+    "Merkel-Komplexe",
+    "Pacini-Körperchen",
+    "Ruffini-Endigungen"
+  ],
+  "molekularkette": {
+    "label": "Rekrutierung des Merkel-Zellstroms durch Eindellung",
+    "einordnung": "Der Boltzmann-Fit beschreibt den normierten Spitzenstrom aus Ganzzellableitungen an isolierten epidermalen Merkel-Zellen der Maus. Die Eindellung ist auf die Halbaktivierung bezogen. Der Beispielreiz liegt um einen experimentellen Reizschritt darüber. In separaten Haut-Nerv-Präparaten der Maus stützen Maksimovic et al. eine Arbeitsteilung im Merkel-Zell-Neurit-Komplex: Merkel-Zellen tragen vor allem zur anhaltenden Antwort bei, die Afferenz kann die dynamische Antwort auch ohne Merkel-Zellen auslösen.\n\nBeim Menschen liegen Merkel-Zellen basal in der Epidermis, Meissner-Körperchen in dermalen Papillen und Pacini-Körperchen tiefer in der Dermis. Die Zuordnung von SA II zu Ruffini-Endigungen ist indirekt. Typische Ruffini-Körperchen sind in immunhistologischen Schnitten menschlicher Fingerhaut selten.\n\nJohansson und Vallbo kombinierten Medianus-Mikroneurografie an wachen Menschen mit anatomischen Faserzahlen. Für die unbehaarte Fingerbeere schätzten sie 241 niedrigschwellige Einheiten/cm² gegenüber 58/cm² in der Hohlhand. Die folgenden Dichten beziehen sich auf die Fingerbeere, die Rezeptivfeldflächen auf die unbehaarte Handhaut und die Frequenzbefunde auf dreieckförmige Vibration der unbehaarten menschlichen Handhaut bei Toma und Nakajima.\n\n• Meissner (FA I) reagiert schnell adaptierend auf Reizänderungen und ist mit 141 Einheiten/cm² am dichtesten vertreten. Die mediane Feldfläche lag bei 12,6 mm². Die Fasern reagierten empfindlich bei 30–40 Hz.\n• Merkel (SA I) antwortet langsam adaptierend auch bei gehaltener Eindellung. Mit 70 Einheiten/cm² ist SA I der zweithäufigste Typ. Die mediane Feldfläche lag bei 11,0 mm². Die Fasern reagierten besonders auf Vibration unter 15 Hz.\n• Ruffini-assoziiertes SA II antwortet langsam adaptierend und ist mit 9 Einheiten/cm² am seltensten. Die mediane Feldfläche lag bei etwa 59 mm². Die Fasern reagierten besonders auf Vibration unter 15 Hz.\n• Pacini (FA II) reagiert schnell adaptierend auf Vibration. Es wurden 21 Einheiten/cm² geschätzt. Die mediane Feldfläche lag bei etwa 101 mm². Die Empfindlichkeit stieg im Bereich von 60–100 Hz steil an.\n\nTalbot et al. leiteten bei narkotisierten Rhesusaffen einzelne Medianusfasern ab und verglichen ihre Antwort auf Sinusschwingungen mit menschlichen Wahrnehmungsschwellen. Die Frequenzangaben oben stammen aus den Humanableitungen von Toma und Nakajima. Für die behaarte menschliche Rückenhaut schätzten Corniani und Saal rund 9 Aβ-Einheiten/cm² aus Spinalwurzel-Faserzahlen und Hautflächen.\n\nBei gesunden Erwachsenen korrelierten die Spitzenabstände für 95 % korrekte Antworten mit den geschätzten Rezeptivfeldabständen. Beim klassischen Ein-gegen-zwei-Test können auch nichträumliche Hinweise helfen. Tong et al. prüften dies mit einer zusätzlichen Aufgabe zur Orientierung zweier Punkte. Die Anteile der vier Fasertypen an der psychophysischen Schwelle wurden dabei nicht bestimmt.",
+    "einordnung_quellen": [
+      {
+        "werk": "Maksimovic et al. (2014), Nature",
+        "fundstelle": "Abb. 1d–e und Methods, In vitro electrophysiology · Ganzzellableitungen und Reizschritte an isolierten Merkel-Zellen der Maus. Abb. 3–4 · statische und dynamische Antwort in Maus-Haut-Nerv-Präparaten.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097312/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "García-Mesa et al. (2017), Journal of Anatomy",
+        "fundstelle": "Results, Abb. 1–3: Merkel-Zellen, Meissner- und Pacini-Körperchen in menschlicher Fingerhaut",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5696134/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Johansson und Vallbo (1979), Journal of Physiology",
+        "fundstelle": "Abstract und Results, Absolute unit densities · Medianus-Mikroneurografie und anatomische Faserzahlen beim Menschen, Gesamtdichten und Dichte je Fasertyp an der Fingerbeere.",
+        "url": "https://doi.org/10.1113/jphysiol.1979.sp012619",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Corniani und Saal (2020), Journal of Neurophysiology",
+        "fundstelle": "Results, Hairy skin, Abb. 3 und Tabelle 1: Aβ-Dichteschätzung für den Rücken",
+        "url": "https://doi.org/10.1152/jn.00313.2020",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Tong, Mao und Goldreich (2013), Frontiers in Human Neuroscience",
+        "fundstelle": "Methods, Results und Abb. 5: Psychophysik und Zusammenhang mit dem Rezeptivfeldabstand",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3772339/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Johansson und Vallbo (1980), Spatial properties of the population of mechanoreceptive units in the glabrous skin of human hand",
+        "fundstelle": "Summary · perkutane Medianus-Ableitungen und von-Frey-Kartierung an wachen Menschen, mediane Feldflächen und Größenverhältnisse der vier Fasertypen",
+        "url": "https://doi.org/10.1016/0006-8993(80)90804-5",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Vallbo und Johansson (1984), Properties of cutaneous mechanoreceptors in the human hand related to touch sensation",
+        "fundstelle": "S. 16–18 und Abb. 5 · Adaptationsmuster, mediane Rezeptivfeldflächen und Dichteschätzungen der Humanableitungen nach Fasertyp",
+        "url": "https://www.diva-portal.org/smash/get/diva2:793392/FULLTEXT01.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Toma und Nakajima (1995), Response characteristics of cutaneous mechanoreceptors to vibratory stimuli in human glabrous skin",
+        "fundstelle": "Abstract · menschliche Einzelafferenten bei dreieckförmiger Vibration, frequenz- und druckabhängige Empfindlichkeit",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7478256/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Cobo et al. (2021), Verification and characterisation of human digital Ruffini’s sensory corpuscles",
+        "fundstelle": "Abstract und Discussion · seltene Ruffini-Körperchen in immunhistologischen Schnitten menschlicher Fingerhaut und indirekte Zuordnung zu SA II",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7754963/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Talbot et al. (1968), The sense of flutter-vibration",
+        "fundstelle": "Methods: Animal experiments, S. 303–304, und Summary · Medianus-Einzelfaserableitungen bei narkotisierten Rhesusaffen und menschliche Psychophysik",
+        "url": "https://www.cns.nyu.edu/~david/courses/sm12/Readings/Talbot_etal%20JNP1968.pdf",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "offset",
+        "label": "Eindellung relativ zum Halbmaximum",
+        "einheit": "µm",
+        "beispiel": 0.3,
+        "bereich": {
+          "min": -0.8,
+          "max": 0.8,
+          "art": "abgeleitet",
+          "bezug": "Der publizierte 10–90-%-Arbeitsbereich der Maus-Merkel-Zellen ist im Mittel 1,6 µm breit. Hier symmetrisch um das Halbmaximum dargestellt. Das Beispiel liegt einen mechanischen Reizschritt des Versuchs über dem Halbmaximum."
+        },
+        "quelle": {
+          "werk": "Maksimovic et al., Nature (2014)",
+          "fundstelle": "Abb. 1, Extended Data Table 1 und Methods: In vitro electrophysiology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097312/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "width",
+        "label": "Breite des 10–90-%-Arbeitsbereichs",
+        "einheit": "µm",
+        "beispiel": 1.6,
+        "bereich": {
+          "min": 1.6,
+          "max": 1.6,
+          "art": "studie",
+          "bezug": "Mittlerer Arbeitsbereich der isolierten Merkel-Zellen der Maus."
+        },
+        "quelle": {
+          "werk": "Maksimovic et al., Nature (2014)",
+          "fundstelle": "Abb. 1, Extended Data Table 1 und Methods: In vitro electrophysiology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097312/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "fraction",
+        "label": "Spitzenstrom relativ zum Maximum",
+        "einheit": "1",
+        "beispiel": 0.6950761249684393,
+        "bereich": {
+          "min": 0.1,
+          "max": 0.9,
+          "art": "studie",
+          "bezug": "10–90-%-Arbeitsbereich der Boltzmann-Fits in isolierten Merkel-Zellen der Maus, Abb. 1e."
+        },
+        "quelle": {
+          "werk": "Maksimovic et al., Nature (2014)",
+          "fundstelle": "Abb. 1, Extended Data Table 1 und Methods: In vitro electrophysiology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097312/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "I/Imax = 1 / (1 + exp(−2 · ln(9) · Δx / w)). Δx ist die Auslenkung relativ zur Halbaktivierung. w ist die 10–90-%-Breite.",
+        "quelle": {
+          "werk": "Maksimovic et al., Nature (2014)",
+          "fundstelle": "Abb. 1, Extended Data Table 1 und Methods: In vitro electrophysiology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097312/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Lokale Hauteindellung öffnet den mechanosensitiven Kationenkanal Piezo2 (Maus: Q8CD54) in der Merkel-Zelle. Der Einwärtsstrom depolarisiert die Zelle und trägt zur Erregung der langsam adaptierenden Tastafferenz bei.",
+        "quelle": {
+          "werk": "Woo et al., Nature (2014) und UniProtKB",
+          "fundstelle": "Abb. 3 und Funktion von Piezo2 Q8CD54",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039622/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "epidermale-merkel-zelle",
+        "zelltyp": "epidermale-merkel-zelle",
+        "label": "Epidermale Merkel-Zelle",
+        "rolle": "Mit stärkerer Eindellung wächst der Piezo2-abhängige Spitzenstrom.",
+        "molekuele": [
+          "PIEZO2"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Epidermis",
+        "ta2": "TA2:7046",
+        "ziel": "TA2:7046:detail:male"
+      }
+    ],
+    "regler": "offset"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "organsystem": "blut_immunsystem",
+  "ablaeufe": {
+    "blutgerinnung-fibrinolyse": {
+      "titel": "Gerinnung an Gewebefaktor und Thrombozyten",
+      "bild": "gerinnung",
+      "phasen": [
+        {
+          "name": "Initiation",
+          "text": "Nach Gefäßschaden bindet Gewebefaktor (TF) Faktor VIIa. TF–VIIa aktiviert IX und X. Erste geringe Mengen Thrombin entstehen."
+        },
+        {
+          "name": "Amplifikation",
+          "text": "Diese Thrombinmenge aktiviert Thrombozyten und die Gerinnungsfaktoren V, VIII und XI."
+        },
+        {
+          "name": "Propagation",
+          "text": "Auf aktivierten Thrombozyten erzeugt IXa–VIIIa mehr Xa. Xa–Va wandelt viel Prothrombin in Thrombin um."
+        },
+        {
+          "name": "Fibrinnetz",
+          "text": "Thrombin spaltet Fibrinogen. Die Fibrinmonomere polymerisieren und Faktor XIIIa vernetzt die Fasern."
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "Hoffman und Monroe, A cell-based model of hemostasis",
+          "fundstelle": "Thrombosis and Haemostasis 85, 958–965 · Initiation, Amplifikation und Propagation",
+          "url": "https://scholars.duke.edu/publication/673778"
+        },
+        {
+          "werk": "Platelet dysfunction in injured patients",
+          "fundstelle": "Abb. 1 · Zellbasiertes Modell der Hämostase",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4451966/"
+        },
+        {
+          "werk": "OpenStax Anatomy and Physiology 2e",
+          "fundstelle": "§ 18.5 · Fibrinbildung und Faktor XIII",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis"
+        }
+      ],
+      "einordnung": "Die Phasen überlappen sich. Dargestellt ist die zellgebundene Hämostase nach einer Gefäßverletzung."
+    },
+    "immunantwort": {
+      "titel": "Leukozyten verlassen die postkapilläre Venole",
+      "bild": "extravasation",
+      "phasen": [
+        {
+          "name": "Fangen und Rollen",
+          "text": "Kurzlebige Bindungen zwischen endothelialen Selektinen und Leukozytenliganden bremsen die Zelle. Sie rollt weiter in Strömungsrichtung."
+        },
+        {
+          "name": "Integrine aktivieren",
+          "text": "Endothelgebundene Chemokine aktivieren Leukozytenrezeptoren. Dadurch steigt die Bindungsfähigkeit von Integrinen."
+        },
+        {
+          "name": "Feste Adhäsion",
+          "text": "Integrine wie LFA-1 binden an ICAM-1. Der Leukozyt stoppt und kann zur nächsten Zellgrenze kriechen."
+        },
+        {
+          "name": "Diapedese",
+          "text": "Die Zelle folgt chemotaktischen Signalen durch den Endothelkontakt und anschließend durch die Basalmembran in das Gewebe."
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "Selectins: initiators of leucocyte adhesion and signalling at the vascular wall",
+          "fundstelle": "Abb. 1 · Adhäsionskaskade an der Gefäßwand",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4592324/"
+        },
+        {
+          "werk": "β1- and β2-integrins",
+          "fundstelle": "Abb. 1 · Rollen, Arrest, Crawling und Transmigration",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8082787/"
+        }
+      ],
+      "einordnung": "Gezeigt ist die parazelluläre Route an einer Endothelzellgrenze."
+    }
+  }
+}

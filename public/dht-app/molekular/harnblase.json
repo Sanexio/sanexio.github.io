@@ -1,0 +1,494 @@
+{
+  "id": "harnblase",
+  "titel": "Harnblase, Urothel und Detrusor",
+  "andockpunkte": [
+    {
+      "praeparat_id": "harnblase-urothel",
+      "lehrversuch_id": "harnsystem-harnblase-fuellung",
+      "bezug": "Urothel und Lamina propria; Lehrversuch als Quereinstieg.",
+      "struktur_id": "TA2:3401:M",
+      "treffer_alias": "Harnblase"
+    },
+    {
+      "praeparat_id": "harnblase-detrusor",
+      "lehrversuch_id": "harnsystem-harnblase-fuellung",
+      "bezug": "Glatte Muskelbündel des Detrusors; Lehrversuch als Quereinstieg.",
+      "struktur_id": "TA2:3401:M",
+      "treffer_alias": "Harnblase"
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "urothel-deckzelle",
+      "name": "Urotheliale Deckzelle",
+      "praeparat_id": "harnblase-urothel",
+      "gewebe_bezug": "morphologie",
+      "marker": [
+        "Apikale Deckzellschicht",
+        "UPK3A als Differenzierungsmarker"
+      ],
+      "funktion": "Dehnbare luminale Barriere.",
+      "molekuel_ids": [
+        "UPK1A",
+        "UPK1B",
+        "UPK2",
+        "UPK3A"
+      ]
+    },
+    {
+      "id": "detrusor-muskelzelle",
+      "name": "Glatte Detrusormuskelzelle",
+      "praeparat_id": "harnblase-detrusor",
+      "gewebe_bezug": "morphologie",
+      "marker": [
+        "Glatte Muskelbündel",
+        "Kontraktiler Marker MYLK"
+      ],
+      "funktion": "Kontraktion bei Miktion, Relaxation bei Speicherung.",
+      "molekuel_ids": [
+        "CHRM3",
+        "GNAQ",
+        "ADRB3",
+        "MYLK",
+        "ITPR1",
+        "IP3"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "deckzell-er",
+      "typ": "Endoplasmatisches Retikulum",
+      "funktion": "Bildet Uroplakin-Paare für den Export zur apikalen Membran.",
+      "zelltyp_ids": [
+        "urothel-deckzelle"
+      ],
+      "molekuel_ids": [
+        "UPK1A",
+        "UPK1B",
+        "UPK2",
+        "UPK3A"
+      ]
+    },
+    {
+      "id": "detrusor-sr",
+      "typ": "Sarkoplasmatisches Retikulum",
+      "funktion": "Setzt gespeichertes Ca²⁺ über IP₃-Rezeptoren frei.",
+      "zelltyp_ids": [
+        "detrusor-muskelzelle"
+      ],
+      "molekuel_ids": [
+        "ITPR1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "UPK1A",
+      "name": "Uroplakin Ia",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Paart sich mit UPK2.",
+      "uniprot_id": "O00322",
+      "hgnc_symbol": "UPK1A",
+      "hgnc_id": "HGNC:12577",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "UPK1A_HUMAN · humane Proteinreferenz (Uroplakin-1a)",
+          "url": "https://rest.uniprot.org/uniprotkb/O00322.json"
+        },
+        {
+          "werk": "Organization of uroplakin subunits: transmembrane topology, pair formation and plaque composition",
+          "fundstelle": "Native Urothelplaques: spezifische Paarbildung UPIa/II und UPIb/III durch Vernetzung und Fraktionierung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1221706/"
+        }
+      ]
+    },
+    {
+      "id": "UPK1B",
+      "name": "Uroplakin Ib",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Paart sich mit UPK3A.",
+      "uniprot_id": "O75841",
+      "hgnc_symbol": "UPK1B",
+      "hgnc_id": "HGNC:12578",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "UPK1B_HUMAN · humane Proteinreferenz (Uroplakin-1b)",
+          "url": "https://rest.uniprot.org/uniprotkb/O75841.json"
+        },
+        {
+          "werk": "Organization of uroplakin subunits: transmembrane topology, pair formation and plaque composition",
+          "fundstelle": "Native Urothelplaques: spezifische Paarbildung UPIa/II und UPIb/III durch Vernetzung und Fraktionierung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1221706/"
+        }
+      ]
+    },
+    {
+      "id": "UPK2",
+      "name": "Uroplakin II",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Plaque-Baustein mit UPK1A.",
+      "uniprot_id": "O00526",
+      "hgnc_symbol": "UPK2",
+      "hgnc_id": "HGNC:12579",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "UPK2_HUMAN · humane Proteinreferenz (Uroplakin-2)",
+          "url": "https://rest.uniprot.org/uniprotkb/O00526.json"
+        },
+        {
+          "werk": "Organization of uroplakin subunits: transmembrane topology, pair formation and plaque composition",
+          "fundstelle": "Native Urothelplaques: spezifische Paarbildung UPIa/II und UPIb/III durch Vernetzung und Fraktionierung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1221706/"
+        }
+      ]
+    },
+    {
+      "id": "UPK3A",
+      "name": "Uroplakin IIIa",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Plaque-Baustein mit UPK1B.",
+      "uniprot_id": "O75631",
+      "hgnc_symbol": "UPK3A",
+      "hgnc_id": "HGNC:12580",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "UPK3A_HUMAN · humane Proteinreferenz (Uroplakin-3a)",
+          "url": "https://rest.uniprot.org/uniprotkb/O75631.json"
+        },
+        {
+          "werk": "Organization of uroplakin subunits: transmembrane topology, pair formation and plaque composition",
+          "fundstelle": "Native Urothelplaques: spezifische Paarbildung UPIa/II und UPIb/III durch Vernetzung und Fraktionierung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1221706/"
+        }
+      ]
+    },
+    {
+      "id": "CHRM3",
+      "name": "M₃-Rezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Muskarinischer Rezeptor; kontraktiler Signalweg.",
+      "uniprot_id": "P20309",
+      "hgnc_symbol": "CHRM3",
+      "hgnc_id": "HGNC:1952",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ACM3_HUMAN · humane Proteinreferenz (Muscarinic acetylcholine receptor M3)",
+          "url": "https://rest.uniprot.org/uniprotkb/P20309.json"
+        },
+        {
+          "werk": "The intracellular pathway of the acetylcholine-induced contraction in cat detrusor muscle cells",
+          "fundstelle": "Detrusormyozyten der Katze: Beteiligung von M₃, Gq/11, PLCβ1 und IP₃-abhängiger Ca²⁺-Mobilisierung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1573577/"
+        }
+      ]
+    },
+    {
+      "id": "GNAQ",
+      "name": "Gαq",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Regulatorische GTPase; aktiviert PLCβ.",
+      "uniprot_id": "P50148",
+      "hgnc_symbol": "GNAQ",
+      "hgnc_id": "HGNC:4390",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "GNAQ_HUMAN · humane Proteinreferenz (Guanine nucleotide-binding protein G(q) subunit alpha)",
+          "url": "https://rest.uniprot.org/uniprotkb/P50148.json"
+        },
+        {
+          "werk": "The intracellular pathway of the acetylcholine-induced contraction in cat detrusor muscle cells",
+          "fundstelle": "Detrusormyozyten der Katze: Beteiligung von M₃, Gq/11, PLCβ1 und IP₃-abhängiger Ca²⁺-Mobilisierung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1573577/"
+        }
+      ]
+    },
+    {
+      "id": "ITPR1",
+      "name": "IP₃-Rezeptor 1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Repräsentiert IP₃-abhängige Freisetzung aus dem Speicher.",
+      "uniprot_id": "Q14643",
+      "hgnc_symbol": "ITPR1",
+      "hgnc_id": "HGNC:6180",
+      "quellen": [
+        {
+          "werk": "Muscarinic Receptor Induced Contractions of the Detrusor are Mediated by Activation of TRPC4 Channels",
+          "fundstelle": "Results · RT-PCR weist IP₃R1 in isolierten Detrusormyozyten der Maus nach",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27287524/"
+        },
+        {
+          "werk": "Nerve-released acetylcholine contracts urinary bladder smooth muscle by inducing action potentials independently of IP3-mediated calcium release",
+          "fundstelle": "Results · IP₃-Photolyse und Messung der Ca²⁺-Freisetzung in Blasenglattem Muskel der Maus",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2944423/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q14643 · Inositol 1,4,5-trisphosphate-gated calcium channel ITPR1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q14643.json"
+        }
+      ]
+    },
+    {
+      "id": "MYLK",
+      "name": "Myosin-Leichtketten-Kinase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Ca²⁺/Calmodulin-abhängiger Effektor für Kontraktion.",
+      "uniprot_id": "Q15746",
+      "hgnc_symbol": "MYLK",
+      "hgnc_id": "HGNC:7590",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MYLK_HUMAN · humane Proteinreferenz (Myosin light chain kinase, smooth muscle)",
+          "url": "https://rest.uniprot.org/uniprotkb/Q15746.json"
+        },
+        {
+          "werk": "Signalling to contractile proteins by muscarinic and purinergic pathways in neurally stimulated bladder smooth muscle",
+          "fundstelle": "Ca²⁺/Calmodulin-abhängige Aktivierung der MLCK und Kraftmessung am Mausdetrusor",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3497566/"
+        }
+      ]
+    },
+    {
+      "id": "ADRB3",
+      "name": "β₃-Adrenozeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Trägt zur Detrusorrelaxation bei.",
+      "uniprot_id": "P13945",
+      "hgnc_symbol": "ADRB3",
+      "hgnc_id": "HGNC:288",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ADRB3_HUMAN · humane Proteinreferenz (Beta-3 adrenergic receptor)",
+          "url": "https://rest.uniprot.org/uniprotkb/P13945.json"
+        },
+        {
+          "werk": "Takeda et al. (1999)",
+          "fundstelle": "Expression des β₃-Adrenozeptors und isometrische Relaxation des humanen Detrusors",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10027879/"
+        }
+      ]
+    },
+    {
+      "id": "IP3",
+      "name": "Inositoltrisphosphat",
+      "klasse": "Second Messenger",
+      "entitaet": "kleinmolekuel",
+      "funktion": "Signal zwischen PLCβ und Ca²⁺-Speicher.",
+      "id_hinweis": "Kleinmolekül; kein direktes Protein- oder Genprodukt.",
+      "quellen": [
+        {
+          "werk": "The intracellular pathway of the acetylcholine-induced contraction in cat detrusor muscle cells",
+          "fundstelle": "Detrusormyozyten der Katze: Beteiligung von M₃, Gq/11, PLCβ1 und IP₃-abhängiger Ca²⁺-Mobilisierung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1573577/"
+        }
+      ]
+    },
+    {
+      "id": "cAMP",
+      "name": "Cyclisches AMP",
+      "klasse": "Second Messenger",
+      "entitaet": "kleinmolekuel",
+      "funktion": "Möglicher Zweig adrenerger Relaxationssignale.",
+      "id_hinweis": "Kleinmolekül; kein direktes Protein- oder Genprodukt.",
+      "quellen": [
+        {
+          "werk": "β3 Adrenoceptor-induced cholinergic inhibition in human and rat urinary bladders",
+          "fundstelle": "β₃-adrenerge Hemmung über einen cAMP/EPAC-Zweig in Detrusorpräparaten von Mensch und Ratte",
+          "url": "https://doi.org/10.1111/bph.14921"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "ACh",
+      "name": "Acetylcholin",
+      "rolle": "Neurotransmitter und CHRM3-Ligand."
+    },
+    {
+      "id": "Ca",
+      "name": "Ca²⁺",
+      "rolle": "Anorganisches Ion; intrazelluläres Signal."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "plaques",
+      "name": "Uroplakin-Paare",
+      "quellen": [
+        {
+          "werk": "Hu et al., Roles of uroplakins in plaque formation",
+          "fundstelle": "Einleitung und Diskussion zur ER-Assemblierung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2172608/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "UPK1A",
+          "nach": "UPK2",
+          "wirkung": "Heterodimerisierung im ER.",
+          "zellkontext": "urothel-deckzelle"
+        },
+        {
+          "von": "UPK1B",
+          "nach": "UPK3A",
+          "wirkung": "Heterodimerisierung im ER; beide Paare bilden apikale Plaques.",
+          "zellkontext": "urothel-deckzelle"
+        }
+      ]
+    },
+    {
+      "id": "miktion",
+      "name": "M₃–Gq–IP₃–Ca²⁺",
+      "quellen": [
+        {
+          "werk": "Lazareno & Birdsall, Br J Pharmacol 1993",
+          "fundstelle": "S. 1123, Tabelle 1, humaner M3 in CHO-Membranen, ACh-stimulierte [³⁵S]GTPγS-Bindung",
+          "url": "https://doi.org/10.1111/j.1476-5381.1993.tb13738.x"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "ACh",
+          "nach": "CHRM3",
+          "wirkung": "Aktiviert den muskarinischen Rezeptor.",
+          "zellkontext": "detrusor-muskelzelle"
+        },
+        {
+          "von": "CHRM3",
+          "nach": "GNAQ",
+          "wirkung": "Aktiviert Gq.",
+          "zellkontext": "detrusor-muskelzelle"
+        },
+        {
+          "von": "GNAQ",
+          "nach": "IP3",
+          "wirkung": "PLCβ erzeugt IP₃ aus Membranphosphoinositid.",
+          "zellkontext": "detrusor-muskelzelle"
+        },
+        {
+          "von": "IP3",
+          "nach": "ITPR1",
+          "wirkung": "Aktiviert IP₃-abhängigen Speicherkanal.",
+          "zellkontext": "detrusor-muskelzelle"
+        },
+        {
+          "von": "ITPR1",
+          "nach": "Ca",
+          "wirkung": "Erhöht zytosolisches Calcium.",
+          "zellkontext": "detrusor-muskelzelle"
+        },
+        {
+          "von": "Ca",
+          "nach": "MYLK",
+          "wirkung": "Ca²⁺/Calmodulin aktiviert MYLK; Myosinphosphorylierung ermöglicht Kontraktion.",
+          "zellkontext": "detrusor-muskelzelle"
+        }
+      ]
+    },
+    {
+      "id": "speicherung",
+      "name": "β₃-abhängige Relaxation",
+      "quellen": [
+        {
+          "werk": "Takeda et al., human urinary bladder detrusor",
+          "fundstelle": "Abstract, Expression und isometrische Relaxation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10027879/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "ADRB3",
+          "nach": "cAMP",
+          "wirkung": "Gs/cAMP ist ein möglicher Signalzweig; funktioneller Endpunkt ist Relaxation, mit weiteren gewebespezifischen Mechanismen.",
+          "zellkontext": "detrusor-muskelzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "ach-hill",
+      "molekuel_id": "CHRM3",
+      "modelltyp": "Hill",
+      "formel": "EC50_µM = 10^(6-pEC50); y = C^n/(EC50^n+C^n)",
+      "kontext": "Normierte ACh-induzierte M3/G-Protein-Antwort im CHO-Membranassay. EC50 und Grenzen aus pEC50 = 5,34 ± 0,08 monoton transformiert.",
+      "parameter": [
+        {
+          "name": "EC50",
+          "einheit": "µM",
+          "normalwert": 4.570882,
+          "bereich": {
+            "min": 3.801894,
+            "max": 5.495409,
+            "bedeutung": "Aus pEC50 ± SEM berechnet, Endpunkte in umgekehrter Reihenfolge"
+          },
+          "quelle": {
+            "werk": "Lazareno & Birdsall, Br J Pharmacol 1993",
+            "fundstelle": "S. 1123, Tabelle 1, humaner M3 in CHO-Membranen, ACh-stimulierte [³⁵S]GTPγS-Bindung",
+            "url": "https://doi.org/10.1111/j.1476-5381.1993.tb13738.x"
+          }
+        },
+        {
+          "name": "n",
+          "einheit": "1",
+          "normalwert": 0.81,
+          "bereich": {
+            "min": 0.78,
+            "max": 0.84,
+            "bedeutung": "Mittelwert ± publizierter SEM, kein klinischer Referenzbereich"
+          },
+          "quelle": {
+            "werk": "Lazareno & Birdsall, Br J Pharmacol 1993",
+            "fundstelle": "S. 1123, Tabelle 1, humaner M3 in CHO-Membranen, ACh-stimulierte [³⁵S]GTPγS-Bindung",
+            "url": "https://doi.org/10.1111/j.1476-5381.1993.tb13738.x"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "m3-halb",
+          "eingaben": {
+            "C": "EC50",
+            "EC50": "EC50",
+            "n": "n"
+          },
+          "erwartet": 0.5,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "C = EC50."
+        },
+        {
+          "id": "m3-doppelt",
+          "eingaben": {
+            "C": "2*EC50",
+            "EC50": "EC50",
+            "n": "n"
+          },
+          "erwartet": 0.636788,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "C = 2 × EC50."
+        }
+      ]
+    }
+  ]
+}

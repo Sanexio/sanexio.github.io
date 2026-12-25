@@ -1,0 +1,297 @@
+{
+  "type": "object",
+  "properties": {
+    "wirkstoff": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inn": {
+          "type": "string",
+          "minLength": 1
+        },
+        "chembl_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^CHEMBL[0-9]+$"
+        },
+        "atc": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Z][0-9]{2}[A-Z]{2}[0-9]{2}$"
+        },
+        "atc_quelle": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^https://"
+        }
+      },
+      "required": [
+        "name",
+        "inn",
+        "chembl_id",
+        "atc",
+        "atc_quelle"
+      ],
+      "additionalProperties": false
+    },
+    "ziel": {
+      "type": "object",
+      "properties": {
+        "uniprot_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Z0-9]{6,10}$"
+        },
+        "gen": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kandidat_ref": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^DHTMOL[1-5]/ergebnis/kandidaten/[a-z0-9-]+/kandidat\\.json$"
+        }
+      },
+      "required": [
+        "uniprot_id",
+        "gen",
+        "kandidat_ref"
+      ],
+      "additionalProperties": false
+    },
+    "mechanismus": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bindungsort": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mechanismus_quelle": {
+      "type": "object",
+      "properties": {
+        "kennung": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^https://"
+        },
+        "fundstelle": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kennung",
+        "url",
+        "fundstelle"
+      ],
+      "additionalProperties": false
+    },
+    "effekt_signalweg": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "schritt_nr": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "effekt": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "schritt_nr",
+        "effekt"
+      ],
+      "additionalProperties": false
+    },
+    "effekt_physiologie": {
+      "type": "string",
+      "minLength": 1
+    },
+    "beziehungsart": {
+      "enum": [
+        "Sättigung",
+        "Regelkennlinie",
+        "Kooperativität",
+        "Verhältnis zweier Gegenspieler",
+        "Schwellenantwort",
+        "Zeitkurve"
+      ]
+    },
+    "zuordnung": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kinetik": {
+      "type": "object",
+      "properties": {
+        "modell": {
+          "enum": [
+            "hill_hemmung",
+            "hill_aktivierung"
+          ]
+        },
+        "ic50_oder_ec50": {
+          "type": "object",
+          "properties": {
+            "typ": {
+              "enum": [
+                "IC50",
+                "EC50",
+                "Kd"
+              ]
+            },
+            "wert": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "einheit": {
+              "enum": [
+                "pM",
+                "nM",
+                "µM"
+              ]
+            },
+            "herkunft": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "typ",
+            "wert",
+            "einheit",
+            "herkunft"
+          ],
+          "additionalProperties": false
+        },
+        "n": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "n_quelle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "quelle": {
+          "type": "object",
+          "properties": {
+            "kennung": {
+              "type": "string",
+              "minLength": 1
+            },
+            "url": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^https://"
+            },
+            "fundstelle": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "kennung",
+            "url",
+            "fundstelle"
+          ],
+          "additionalProperties": false
+        },
+        "messgroesse": {
+          "type": "string",
+          "minLength": 1
+        },
+        "grenze": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "modell",
+        "ic50_oder_ec50",
+        "n",
+        "n_quelle",
+        "quelle",
+        "messgroesse",
+        "grenze"
+      ],
+      "additionalProperties": false
+    },
+    "rechenbeispiele": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "faktor": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "konzentration": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "einheit": {
+            "enum": [
+              "pM",
+              "nM",
+              "µM"
+            ]
+          },
+          "anteil": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "quelle": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "faktor",
+          "konzentration",
+          "einheit",
+          "anteil",
+          "quelle"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "warnhinweis_lehre": {
+      "const": "Lehrmodell, keine Therapieempfehlung"
+    }
+  },
+  "required": [
+    "wirkstoff",
+    "ziel",
+    "mechanismus",
+    "bindungsort",
+    "mechanismus_quelle",
+    "effekt_signalweg",
+    "effekt_physiologie",
+    "beziehungsart",
+    "zuordnung",
+    "kinetik",
+    "rechenbeispiele",
+    "warnhinweis_lehre"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema#",
+  "title": "DHT Pharmakologie",
+  "description": "Lehrmodell, keine Therapieempfehlung"
+}

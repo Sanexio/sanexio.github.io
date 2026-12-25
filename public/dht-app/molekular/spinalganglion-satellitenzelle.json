@@ -1,0 +1,261 @@
+{
+  "id": "spinalganglion-satellitenzelle",
+  "titel": "Spinalganglion · Satellitengliazelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "spinalganglion-satellitenzelle",
+      "name": "Satellitengliazelle des Spinalganglions",
+      "praeparat_id": "spinalganglion-thorakal",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "GLUL"
+      ],
+      "funktion": "Stützt das perisomatische chemische Milieu sensorischer Neurone, unter anderem durch Glutamat- und Ionenhomöostase.",
+      "molekuel_ids": [
+        "GLUL",
+        "kcnj10",
+        "slc1a3",
+        "gja1",
+        "fasn"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Zytosol",
+      "funktion": "Setzt Glutamat und Ammonium unter ATP-Verbrauch zu Glutamin um.",
+      "zelltyp_ids": [
+        "spinalganglion-satellitenzelle"
+      ],
+      "molekuel_ids": [
+        "GLUL"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "GLUL",
+      "name": "Glutaminsynthetase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Setzt Glutamat und Ammonium unter ATP-Verbrauch zu Glutamin um.",
+      "lokalisation": "Zytosol",
+      "hgnc_symbol": "GLUL",
+      "hgnc_id": "HGNC:4341",
+      "uniprot_id": "P15104",
+      "quellen": [
+        {
+          "werk": "Koeppen et al. (2016)",
+          "fundstelle": "Abb. 1, immunhistochemischer Nachweis der Glutaminsynthetase in der humanen Satellitenzellhülle",
+          "url": "https://doi.org/10.1186/s40478-016-0288-5"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P15104 · Glutamine synthetase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P15104.json"
+        }
+      ]
+    },
+    {
+      "id": "kcnj10",
+      "name": "Kir4.1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Kir4.1 vermittelt in Satellitenglia die einwärtsgerichtete Kaliumleitfähigkeit und unterstützt so die Stabilisierung des Kaliumspiegels um das sensible Neuron. [Kir4.1 is Responsible for the Native Inward Potassium Conductance of Satellite Glial Cells in Sensory Ganglia · Maus. UniProtKB P78508, Function.]",
+      "hgnc_symbol": "KCNJ10",
+      "hgnc_id": "HGNC:6256",
+      "uniprot_id": "P78508",
+      "id_hinweis": "AlphaFold DB: AF-P78508-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Kir4.1 is Responsible for the Native Inward Potassium Conductance of Satellite Glial Cells in Sensory Ganglia",
+          "fundstelle": "Patch-Clamp-Messungen und Kir4.1-Verlustmodelle in Satellitenglia muriner Hinterwurzelganglien",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2823846/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P78508 · ATP-sensitive inward rectifier potassium channel 10 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P78508.json"
+        }
+      ]
+    },
+    {
+      "id": "slc1a3",
+      "name": "EAAT1 / GLAST",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "EAAT1 kann in GLAST-positiver Satellitenglia Glutamat aus dem schmalen Raum um den neuronalen Zellkörper aufnehmen. [Kir4.1 is Responsible for the Native Inward Potassium Conductance of Satellite Glial Cells in Sensory Ganglia · Maus. UniProtKB P43003, Function.]",
+      "hgnc_symbol": "SLC1A3",
+      "hgnc_id": "HGNC:10941",
+      "uniprot_id": "P43003",
+      "id_hinweis": "AlphaFold DB: AF-P43003-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Evidence for Glutamate as a Neuroglial Transmitter within Sensory Ganglia",
+          "fundstelle": "Messung der Glutamataufnahme in Satellitenglia aus sensorischen Rattenganglien und Einordnung des Glutamat-Aspartat-Transporters GLAST",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3699553/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P43003 · Excitatory amino acid transporter 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P43003.json"
+        }
+      ]
+    },
+    {
+      "id": "gja1",
+      "name": "Connexin-43",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Connexin-43 erlaubt gekoppelten Satellitenglia-Zellen den Austausch von Ionen und kleinen Metaboliten über Gap Junctions. [Kir4.1 is Responsible for the Native Inward Potassium Conductance of Satellite Glial Cells in Sensory Ganglia · Maus. UniProtKB P17302, Function.]",
+      "hgnc_symbol": "GJA1",
+      "hgnc_id": "HGNC:4274",
+      "uniprot_id": "P17302",
+      "id_hinweis": "AlphaFold DB: AF-P17302-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Evidence for a Role of Connexin 43 in Trigeminal Pain Using RNA Interference In Vivo",
+          "fundstelle": "Connexin-43-Nachweis und Elektronenmikroskopie der Gap Junctions zwischen Satellitenglia in einem sensorischen Rattenganglion",
+          "url": "https://doi.org/10.1152/jn.90722.2008"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P17302 · Gap junction alpha-1 protein · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P17302.json"
+        }
+      ]
+    },
+    {
+      "id": "fasn",
+      "name": "Fettsäuresynthase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "FASN liefert in Spinalganglion-Satellitenglia des Mausmodells Lipide für einen PPARα-abhängigen Beitrag zum Axonwachstum nach peripherer Nervenverletzung. [Satellite glial cells promote regenerative growth in sensory neurons. UniProtKB P49327, Function.]",
+      "hgnc_symbol": "FASN",
+      "hgnc_id": "HGNC:3594",
+      "uniprot_id": "P49327",
+      "id_hinweis": "AlphaFold DB: AF-P49327-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Avraham et al. (2020)",
+          "fundstelle": "Ergebnisse zu FASN in Satellitenglia und PPARα-abhängigem Regenerationswachstum nach peripherer Nervenverletzung im Mausmodell",
+          "url": "https://doi.org/10.1038/s41467-020-18642-y"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P49327 · Fatty acid synthase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P49327.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Glutaminbildung",
+      "rolle": "Die ATP-abhängige Amidierung bindet Ammonium in Glutamin."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Glutamat-Glutamin-Umsatz",
+      "quellen": [
+        {
+          "werk": "Jung et al. (2023)",
+          "fundstelle": "Humanes Spinalganglion, Abb. 1: histologische und transkriptomische Zellklassen",
+          "url": "https://doi.org/10.1038/s41467-023-36014-0"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P15104 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P15104.json"
+        },
+        {
+          "werk": "Koeppen et al. (2016)",
+          "fundstelle": "Abb. 1 · Glutaminsynthetase und S100 in der humanen Satellitenzellhülle",
+          "url": "https://doi.org/10.1186/s40478-016-0288-5"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "GLUL",
+          "nach": "zellantwort",
+          "wirkung": "Die ATP-abhängige Amidierung bindet Ammonium in Glutamin.",
+          "zellkontext": "Satellitengliazelle des Spinalganglions"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Gliocytus satellitaris ganglii spinalis",
+    "herkunftsgewebe": "Periphere Gliazelle in der unmittelbaren Hülle um das Soma eines sensorischen Spinalganglienneurons.",
+    "stoffwechselwege": [
+      {
+        "name": "Stickstoffbindung",
+        "beschreibung": "Glutamat und Ammonium werden enzymatisch zu Glutamin umgesetzt.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P15104 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P15104.json"
+        }
+      },
+      {
+        "name": "Perisomatisches Milieu",
+        "beschreibung": "Die enge Hülle um das neuronale Soma definiert einen eigenen glialen Kontaktbereich.",
+        "quelle": {
+          "werk": "Jung et al. (2023)",
+          "fundstelle": "Humanes Spinalganglion, Abb. 1: histologische und transkriptomische Zellklassen",
+          "url": "https://doi.org/10.1038/s41467-023-36014-0"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Welchen Abschnitt des Neurons umhüllen die beschriebenen Gliazellen?",
+        "antwort": "Den Zellkörper im Spinalganglion.",
+        "beleg": "https://doi.org/10.1038/s41467-023-36014-0"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Enzym kodiert GLUL?",
+        "antwort": "Glutaminsynthetase.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P15104.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Woran lässt sich im Schnitt die perisomatische Glia erkennen?",
+        "antwort": "An kleinen Zellen mit flachen Kernen rings um das große neuronale Soma.",
+        "beleg": "https://doi.org/10.1186/s40478-016-0288-5"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Welche Ausgangsstoffe liefern das Kohlenstoffgerüst und den zusätzlichen Stickstoff für Glutamin?",
+        "antwort": "Glutamat liefert das Gerüst, Ammonium den Stickstoff.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P15104.json"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Wo wird die Satellitenzellhülle gesucht, wenn im Schnitt zugleich ein Nervenfaserbündel liegt?",
+        "antwort": "Direkt um die Ganglienzellsomata. Die Glia entlang peripherer Axone gehört zu den Schwann-Zellen.",
+        "beleg": "https://doi.org/10.1038/s41467-023-36014-0"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was geschieht mit der Glutaminbildung bei ausbleibender ATP-Zufuhr zur Glutaminsynthetase?",
+        "antwort": "Die ATP-abhängige Bildung sinkt.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P15104.json"
+      }
+    ]
+  }
+}

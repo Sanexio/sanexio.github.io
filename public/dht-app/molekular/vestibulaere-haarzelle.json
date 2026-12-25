@@ -1,0 +1,290 @@
+{
+  "id": "vestibulaere-haarzelle",
+  "titel": "Vestibuläre Haarzelle der Otolithenorgane",
+  "andockpunkte": [
+    {
+      "praeparat_id": "sacculus-otokonien-detail",
+      "lehrversuch_id": "utricular-tilt-translation",
+      "bezug": "Das Sacculus-Präparat zeigt den Gewebekontext eines Otolithenorgans. Der Lehrversuch behandelt Utrikulusmechanik und die Studie misst im Maus-Utrikulus."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "vestibulaere-haarzelle",
+      "name": "Vestibuläre Haarzelle der Otolithenorgane",
+      "praeparat_id": "sacculus-otokonien-detail",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "MYO7A"
+      ],
+      "funktion": "Vestibuläre Rezeptorzelle, deren Transduktionsstrom auf Auslenkung des Haarbündels reagiert.",
+      "molekuel_ids": [
+        "myo7a",
+        "myo1c",
+        "cdh23",
+        "pcdh15",
+        "tmc1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "vestibulaere-haarzelle-kompartiment",
+      "typ": "Stereozilienbündel",
+      "funktion": "Ort der mechanisch ausgelösten Umwandlung von Bündelauslenkung in einen Transduktionsstrom.",
+      "zelltyp_ids": [
+        "vestibulaere-haarzelle"
+      ],
+      "molekuel_ids": [
+        "myo7a",
+        "myo1c",
+        "cdh23",
+        "pcdh15",
+        "tmc1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "myo7a",
+      "name": "MYO7A",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Aktinabhängiges Motorprotein im Haarzellkontext.",
+      "hgnc_symbol": "MYO7A",
+      "hgnc_id": "HGNC:7606",
+      "uniprot_id": "Q13402",
+      "quellen": [
+        {
+          "werk": "Unconventional Myosins in Inner-Ear Sensory Epithelia",
+          "fundstelle": "Immunlokalisation von Myosin VIIa an aktinreichen Stereozilien vestibulärer Haarzellen und Einordnung als aktinbasierter Motor",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2132524/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q13402 · Unconventional myosin-VIIa · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13402.json"
+        }
+      ]
+    },
+    {
+      "id": "myo1c",
+      "name": "MYO1C",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Aktinabhängiges Motorprotein mit experimentellem Bezug zur Adaptation vestibulärer Haarzellen.",
+      "hgnc_symbol": "MYO1C",
+      "hgnc_id": "HGNC:7597",
+      "uniprot_id": "O00159",
+      "quellen": [
+        {
+          "werk": "A Chemical-Genetic Strategy Implicates Myosin-1c in Adaptation by Hair Cells",
+          "fundstelle": "Ergebnisse zur Hemmung der mechanosensorischen Adaptation in Haarzellen des Maus-Utrikulus",
+          "url": "https://doi.org/10.1016/S0092-8674(02)00629-3"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O00159 · Unconventional myosin-Ic · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O00159.json"
+        }
+      ]
+    },
+    {
+      "id": "cdh23",
+      "name": "CDH23",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Cadherin-Komponente des Tip Links.",
+      "hgnc_symbol": "CDH23",
+      "hgnc_id": "HGNC:13733",
+      "uniprot_id": "Q9H251",
+      "quellen": [
+        {
+          "werk": "Mutations in Protocadherin 15 and Cadherin 23 Affect Tip Links and Mechanotransduction in Mammalian Sensory Hair Cells",
+          "fundstelle": "Ergebnisse zur Rolle von CDH23 und PCDH15 beim Aufbau der Tip Links sensorischer Haarzellen",
+          "url": "https://doi.org/10.1371/journal.pone.0019183"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9H251 · Cadherin-23 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9H251.json"
+        }
+      ]
+    },
+    {
+      "id": "pcdh15",
+      "name": "PCDH15",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Protocadherin-Komponente des Tip Links.",
+      "hgnc_symbol": "PCDH15",
+      "hgnc_id": "HGNC:14674",
+      "uniprot_id": "Q96QU1",
+      "quellen": [
+        {
+          "werk": "Mutations in Protocadherin 15 and Cadherin 23 Affect Tip Links and Mechanotransduction in Mammalian Sensory Hair Cells",
+          "fundstelle": "Ergebnisse zur Rolle von CDH23 und PCDH15 beim Aufbau der Tip Links sensorischer Haarzellen",
+          "url": "https://doi.org/10.1371/journal.pone.0019183"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q96QU1 · Protocadherin-15 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q96QU1.json"
+        }
+      ]
+    },
+    {
+      "id": "tmc1",
+      "name": "TMC1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Komponente des mechanosensitiven Transduktionskanals im Haarzellkontext.",
+      "hgnc_symbol": "TMC1",
+      "hgnc_id": "HGNC:16513",
+      "uniprot_id": "Q8TDI8",
+      "quellen": [
+        {
+          "werk": "Kawashima et al. (2011)",
+          "fundstelle": "Ergebnisse zu fehlender Mechanotransduktion vestibulärer Haarzellen nach Doppelverlust von Tmc1 und Tmc2 im Mausmodell",
+          "url": "https://doi.org/10.1172/JCI60405"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q8TDI8 · Transmembrane channel-like protein 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8TDI8.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [],
+  "signalwege": [
+    {
+      "id": "vestibulaere-haarzelle-weg",
+      "name": "Stereozilienbündel",
+      "quellen": [
+        {
+          "werk": "OpenStax Anatomy and Physiology, 2. Auflage",
+          "fundstelle": "§17.3 Hearing and Vestibular Sensation, Vestibular Sensation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-hearing-and-vestibular-sensation"
+        },
+        {
+          "werk": "A Chemical-Genetic Strategy Implicates Myosin-1c in Adaptation by Hair Cells",
+          "fundstelle": "Ergebnisse, Adaptation in vestibulären Haarzellen",
+          "url": "https://doi.org/10.1016/S0092-8674(02)00629-3"
+        },
+        {
+          "werk": "Mechanoelectrical Transduction and Adaptation in Hair Cells of the Mouse Utricle",
+          "fundstelle": "Abstract, Zeitkonstante der adaptiven Kennlinienverschiebung im Maus-Utrikulus 10–20 ms",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6573088/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "MYO7A · Q13402 · Function, Subunit und Gewebekontext soweit annotiert",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13402.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "MYO1C · O00159 · Function, Subunit und Gewebekontext soweit annotiert",
+          "url": "https://rest.uniprot.org/uniprotkb/O00159.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "CDH23 · Q9H251 · Function, Subunit und Gewebekontext soweit annotiert",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9H251.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "PCDH15 · Q96QU1 · Function, Subunit und Gewebekontext soweit annotiert",
+          "url": "https://rest.uniprot.org/uniprotkb/Q96QU1.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "TMC1 · Q8TDI8 · Function, Subunit und Gewebekontext soweit annotiert",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8TDI8.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "cdh23",
+          "nach": "pcdh15",
+          "wirkung": "Die extrazellulären Abschnitte verbinden sich zum Tip Link.",
+          "zellkontext": "Stereozilienbündel"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "vestibulaere-haarzelle-modell",
+      "molekuel_id": "myo7a",
+      "modelltyp": "Kompartiment",
+      "formel": "1 - exp(-t / tau)",
+      "kontext": "Zeitkurve. Monexponentieller Lehrverlauf des Anteils an der asymptotischen adaptiven Kennlinienverschiebung. Die Zeitkonstante stammt aus dem Maus-Utrikulus. Die Formel beschreibt die normierte Verschiebung und keine absolute Stromstärke.",
+      "parameter": [
+        {
+          "name": "tau",
+          "einheit": "ms",
+          "normalwert": 15,
+          "bereich": {
+            "min": 10,
+            "max": 20,
+            "bedeutung": "Experimentelle Spanne im Maus-Utrikulus. Rechenstart ist die Intervallmitte."
+          },
+          "quelle": {
+            "werk": "Mechanoelectrical Transduction and Adaptation in Hair Cells of the Mouse Utricle",
+            "fundstelle": "Abstract, Zeitkonstante der adaptiven Kennlinienverschiebung im Maus-Utrikulus 10–20 ms. Abruf 2026-12-24 (UTC)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6573088/"
+          }
+        },
+        {
+          "name": "t",
+          "einheit": "ms",
+          "normalwert": 15,
+          "bereich": {
+            "min": 0,
+            "max": 40,
+            "bedeutung": "Didaktisches Zeitfenster nach Beginn der Auslenkung."
+          },
+          "quelle": {
+            "werk": "Mechanoelectrical Transduction and Adaptation in Hair Cells of the Mouse Utricle",
+            "fundstelle": "Abstract, Zeitkonstante der adaptiven Kennlinienverschiebung im Maus-Utrikulus 10–20 ms. Abruf 2026-12-24 (UTC)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6573088/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "start",
+          "eingaben": {
+            "t": "0"
+          },
+          "erwartet": 0,
+          "einheit": "Anteil (dimensionslos)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "start"
+        },
+        {
+          "id": "eine-zeitkonstante",
+          "eingaben": {
+            "tau": "15"
+          },
+          "erwartet": 0.6321205588285577,
+          "einheit": "Anteil (dimensionslos)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "eine zeitkonstante"
+        },
+        {
+          "id": "zwei-zeitkonstanten",
+          "eingaben": {
+            "t": "40",
+            "tau": "20"
+          },
+          "erwartet": 0.8646647167633873,
+          "einheit": "Anteil (dimensionslos)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "zwei zeitkonstanten"
+        }
+      ]
+    }
+  ]
+}

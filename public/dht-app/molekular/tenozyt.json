@@ -1,0 +1,286 @@
+{
+  "id": "tenozyt",
+  "titel": "Tenozyt",
+  "andockpunkte": [
+    {
+      "praeparat_id": "sehne-kollagenbuendel",
+      "lehrversuch_id": "tendon-relative-strain",
+      "bezug": "Das Sehnenpräparat liefert den Matrixkontext. Der Gewebeversuch zur relativen Dehnung ergänzt das In-vitro-Protokoll mechanisch. [OpenStax, Anatomy and Physiology, 2. Auflage, §4.3 · Dense Connective Tissue]"
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "tenozyt",
+      "name": "Tenozyt",
+      "praeparat_id": "sehne-kollagenbuendel",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "COL1A1"
+      ],
+      "funktion": "Humane Tenozyten zeigen im publizierten Dehnversuch eine Änderung von Kollagen-I-Transkript und Prokollagen-I-Signal [In-vitro-Studie, PMID 25414072, Results].",
+      "molekuel_ids": [
+        "col1a1",
+        "col1a2",
+        "col3a1",
+        "col5a1",
+        "tgfb1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "tenozyt-kompartiment",
+      "typ": "Extrazelluläre Matrix",
+      "funktion": "Kollagen Typ I ist ein fibrilläres Strukturprotein der Matrix [UniProtKB P02452, Function und Subcellular location].",
+      "zelltyp_ids": [
+        "tenozyt"
+      ],
+      "molekuel_ids": [
+        "col1a1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "col1a1",
+      "name": "Kollagen-I-Alpha-1-Kette",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Alpha-1-Kette des fibrillären Kollagens Typ I. [UniProtKB P02452, Function]",
+      "hgnc_symbol": "COL1A1",
+      "hgnc_id": "HGNC:2197",
+      "uniprot_id": "P02452",
+      "quellen": [
+        {
+          "werk": "Enhanced collagen type I synthesis by human tenocytes subjected to periodic in vitro mechanical stimulation",
+          "fundstelle": "Ergebnisse zum Anstieg der Typ-I-Kollagensynthese in mechanisch stimulierten humanen Tenozyten",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25414072/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P02452 · Collagen alpha-1(I) chain · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02452.json"
+        }
+      ]
+    },
+    {
+      "id": "col1a2",
+      "name": "Kollagen-I-Alpha-2-Kette",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Alpha-2-Kette des fibrillären Kollagens Typ I. [UniProtKB P08123, Function]",
+      "hgnc_symbol": "COL1A2",
+      "hgnc_id": "HGNC:2198",
+      "uniprot_id": "P08123",
+      "quellen": [
+        {
+          "werk": "Enhanced collagen type I synthesis by human tenocytes subjected to periodic in vitro mechanical stimulation",
+          "fundstelle": "Ergebnisse zum Anstieg der Typ-I-Kollagensynthese in mechanisch stimulierten humanen Tenozyten",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25414072/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P08123 · Collagen alpha-2(I) chain · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P08123.json"
+        }
+      ]
+    },
+    {
+      "id": "col3a1",
+      "name": "Kollagen-III-Alpha-1-Kette",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Kette des fibrillären Kollagens Typ III. [UniProtKB P02461, Function]",
+      "hgnc_symbol": "COL3A1",
+      "hgnc_id": "HGNC:2201",
+      "uniprot_id": "P02461",
+      "quellen": [
+        {
+          "werk": "Expression of transforming growth factor beta isoforms and their roles in tendon healing",
+          "fundstelle": "Messung von COL3A1-mRNA in kultivierten Sehnenfibroblasten und Nachweis von Prokollagen III im Sehnenheilungsmodell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18471258/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P02461 · Collagen alpha-1(III) chain · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02461.json"
+        }
+      ]
+    },
+    {
+      "id": "col5a1",
+      "name": "Kollagen-V-Alpha-1-Kette",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Kette des fibrillären Kollagens Typ V. [UniProtKB P20908, Function]",
+      "hgnc_symbol": "COL5A1",
+      "hgnc_id": "HGNC:2209",
+      "uniprot_id": "P20908",
+      "quellen": [
+        {
+          "werk": "Col V siRNA engineered tenocytes for tendon tissue engineering",
+          "fundstelle": "Versuche mit selektiver Absenkung der α1-Kette von Kollagen V und elektronenmikroskopischer Messung der Fibrillen in Ratten-Tenozytenkulturen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21713001/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P20908 · Collagen alpha-1(V) chain · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P20908.json"
+        }
+      ]
+    },
+    {
+      "id": "tgfb1",
+      "name": "TGF-β1",
+      "klasse": "Hormon",
+      "entitaet": "protein",
+      "funktion": "Sekretierter Regulator zellulärer und extrazellulärer Prozesse. [UniProtKB P01137, Function]",
+      "hgnc_symbol": "TGFB1",
+      "hgnc_id": "HGNC:11766",
+      "uniprot_id": "P01137",
+      "quellen": [
+        {
+          "werk": "Expression of transforming growth factor beta isoforms and their roles in tendon healing",
+          "fundstelle": "TGF-β1-Nachweis im Sehnenheilungsmodell und Messungen zur Regulation der Kollagentranskripte in Sehnenfibroblasten",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18471258/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P01137 · Transforming growth factor beta-1 proprotein · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01137.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "dehnung",
+      "name": "Zyklische Dehnung",
+      "rolle": "Mechanischer Eingangsreiz im In-vitro-Protokoll [PMID 25414072, Methods]."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "tenozyt-weg",
+      "name": "Tenozyt · molekularer Bezug",
+      "quellen": [
+        {
+          "werk": "Enhanced collagen type I synthesis by human tenocytes subjected to periodic in vitro mechanical stimulation (2014)",
+          "fundstelle": "Methods: humane Tenozyten in vitro, zyklische äquibiaxiale Dehnung bei 0,1 Hz, 100 oder 1000 Zyklen, kontinuierlich oder mit Pausen; Results: Kollagen-I-Transkript und Prokollagen-I-Signal",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25414072/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "P02452 · Function und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P02452.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "P08123 · Function und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P08123.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "P02461 · Function und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P02461.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "P20908 · Function und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P20908.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "P01137 · Function und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P01137.json"
+        },
+        {
+          "werk": "OpenStax, Anatomy and Physiology, 2. Auflage",
+          "fundstelle": "§4.3 · Dense Connective Tissue",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "dehnung",
+          "nach": "col1a1",
+          "wirkung": "Das Versuchsprotokoll mit eingefügten Pausen zeigte mehr Typ-I-Kollagen-mRNA und Prokollagen-I-Signal als kontinuierliche Dehnung [PMID 25414072, Results].",
+          "zellkontext": "Extrazelluläre Matrix"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "tenozyt-modell",
+      "molekuel_id": "col1a1",
+      "modelltyp": "Kompartiment",
+      "formel": "f * t",
+      "kontext": "Zeitkurve. Die Gerade zählt äquivalente Dehnzyklen während der aktiven Stimulation bei konstanter Frequenz. Die Zuordnung zu COL1A1 bezeichnet den biologischen Messkontext der Studie. Die Zahl der Zyklen berechnet kein Kollagensignal.",
+      "parameter": [
+        {
+          "name": "f",
+          "einheit": "Hz",
+          "normalwert": 0.1,
+          "bereich": {
+            "min": 0.1,
+            "max": 0.1,
+            "bedeutung": "Fixe Protokollfrequenz."
+          },
+          "quelle": {
+            "werk": "Enhanced collagen type I synthesis by human tenocytes subjected to periodic in vitro mechanical stimulation (2014)",
+            "fundstelle": "Methods: humane Tenozyten in vitro, zyklische äquibiaxiale Dehnung bei 0,1 Hz, 100 oder 1000 Zyklen, kontinuierlich oder mit Pausen; Results: Kollagen-I-Transkript und Prokollagen-I-Signal. Abruf 2026-12-24 (UTC)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25414072/"
+          }
+        },
+        {
+          "name": "t",
+          "einheit": "s",
+          "normalwert": 1000,
+          "bereich": {
+            "min": 0,
+            "max": 10000,
+            "bedeutung": "Lehrfenster der aktiven Stimulationszeit bis zur längsten Versuchsreihe; Pausenzeit ausgeschlossen."
+          },
+          "quelle": {
+            "werk": "Enhanced collagen type I synthesis by human tenocytes subjected to periodic in vitro mechanical stimulation (2014)",
+            "fundstelle": "Methods: humane Tenozyten in vitro, zyklische äquibiaxiale Dehnung bei 0,1 Hz, 100 oder 1000 Zyklen, kontinuierlich oder mit Pausen; Results: Kollagen-I-Transkript und Prokollagen-I-Signal. Abruf 2026-12-24 (UTC)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25414072/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "start",
+          "eingaben": {
+            "t": "0"
+          },
+          "erwartet": 0,
+          "einheit": "Zyklen",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Beginn der aktiven Stimulation."
+        },
+        {
+          "id": "kurzes-protokoll",
+          "eingaben": {
+            "t": "1000"
+          },
+          "erwartet": 100,
+          "einheit": "Zyklen",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Kurze Studienreihe."
+        },
+        {
+          "id": "langes-protokoll",
+          "eingaben": {
+            "t": "10000"
+          },
+          "erwartet": 1000,
+          "einheit": "Zyklen",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Lange Studienreihe."
+        }
+      ]
+    }
+  ]
+}

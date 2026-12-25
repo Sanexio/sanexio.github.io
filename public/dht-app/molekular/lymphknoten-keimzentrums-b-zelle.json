@@ -1,0 +1,333 @@
+{
+  "id": "lymphknoten-keimzentrums-b-zelle",
+  "titel": "Lymphknoten · Keimzentrums-B-Zelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "lymphknoten-keimzentrums-b-zelle",
+      "name": "Keimzentrums-B-Zelle",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "CD19",
+        "AICDA",
+        "BCL6"
+      ],
+      "funktion": "Verändert Immunglobulingene und durchläuft Selektion. Geeignete Klone können Gedächtnis- oder Antikörper-produzierende Zellen bilden.",
+      "molekuel_ids": [
+        "CD79A",
+        "CD40",
+        "CXCR4",
+        "AICDA",
+        "SLC7A5"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "zellkern",
+      "typ": "Zellkern",
+      "funktion": "Ort der gezielten Desaminierung und der Verarbeitung von Läsionen in Immunglobulingenen.",
+      "zelltyp_ids": [
+        "lymphknoten-keimzentrums-b-zelle"
+      ],
+      "molekuel_ids": [
+        "AICDA"
+      ]
+    },
+    {
+      "id": "endosom",
+      "typ": "Endosomen",
+      "funktion": "Prozessieren nach Aufnahme über den B-Zell-Rezeptor Antigen für die Präsentation.",
+      "zelltyp_ids": [
+        "lymphknoten-keimzentrums-b-zelle"
+      ],
+      "molekuel_ids": []
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "CD79A",
+      "name": "Igα des B-Zell-Rezeptors",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Leitet zusammen mit Igβ das Antigensignal des membranständigen Immunglobulins weiter.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "CD79A",
+      "hgnc_id": "HGNC:1698",
+      "uniprot_id": "P11912",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CD79A_HUMAN · humane Proteinreferenz (B-cell antigen receptor complex-associated protein alpha chain)",
+          "url": "https://rest.uniprot.org/uniprotkb/P11912.json"
+        },
+        {
+          "werk": "Modulation of Igβ is essential for the B cell selection in germinal center",
+          "fundstelle": "Igα/Igβ als Signaluntereinheiten des B-Zell-Rezeptors und Messungen in Keimzentrums-B-Zellen",
+          "url": "https://www.nature.com/articles/srep10303"
+        }
+      ]
+    },
+    {
+      "id": "CD40",
+      "name": "CD40-Rezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Empfängt über CD40L Kontakt- und Überlebenssignale von T-Helferzellen.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "CD40",
+      "hgnc_id": "HGNC:11919",
+      "uniprot_id": "P25942",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "TNR5_HUMAN · humane Proteinreferenz (Tumor necrosis factor receptor superfamily member 5)",
+          "url": "https://rest.uniprot.org/uniprotkb/P25942.json"
+        },
+        {
+          "werk": "TFEB activation hallmarks antigenic experience of B lymphocytes and directs germinal center fate decisions",
+          "fundstelle": "CD40-abhängige Überlebenssignale von T-Zellen an B-Zellen im murinen Keimzentrum",
+          "url": "https://www.nature.com/articles/s41467-024-51166-3"
+        }
+      ]
+    },
+    {
+      "id": "CXCR4",
+      "name": "CXCR4-Chemokinrezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Antwortet auf CXCL12 und unterstützt die Positionierung in der Dunkelzone.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "CXCR4",
+      "hgnc_id": "HGNC:2561",
+      "uniprot_id": "P61073",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CXCR4_HUMAN · humane Proteinreferenz (C-X-C chemokine receptor type 4)",
+          "url": "https://rest.uniprot.org/uniprotkb/P61073.json"
+        },
+        {
+          "werk": "Allen et al. (2004)",
+          "fundstelle": "CXCL12-abhängige Migration und Ausschluss CXCR4-defizienter B-Zellen aus der Dunkelzone",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15300245/"
+        }
+      ]
+    },
+    {
+      "id": "AICDA",
+      "name": "Aktivierungsinduzierte Cytidindesaminase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Desaminiert Cytidin in DNA und leitet somatische Hypermutation sowie Klassenwechsel ein.",
+      "lokalisation": "Zellkern, shuttelt mit Zytosol",
+      "hgnc_symbol": "AICDA",
+      "hgnc_id": "HGNC:13203",
+      "uniprot_id": "Q9GZX7",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AICDA_HUMAN · humane Proteinreferenz (Single-stranded DNA cytosine deaminase)",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9GZX7.json"
+        },
+        {
+          "werk": "Muramatsu et al. (2000)",
+          "fundstelle": "AID-Verlust verhindert Klassenwechsel und somatische Hypermutation im Mausmodell",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0092867400000787"
+        },
+        {
+          "werk": "Human activation-induced cytidine deaminase causes transcription-dependent, strand-biased C to U deaminations",
+          "fundstelle": "Humanes AID desaminiert Cytosin in DNA im biochemischen Assay",
+          "url": "https://doi.org/10.1093/nar/gkg464"
+        }
+      ]
+    },
+    {
+      "id": "SLC7A5",
+      "name": "Aminosäuretransporter LAT1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Heterodimerisiert mit CD98 und tauscht große neutrale Aminosäuren aus. Im humanen Lymphknoten-Keimzentrum ist eine schwache Immunreaktivität beschrieben.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "SLC7A5",
+      "hgnc_id": "HGNC:11063",
+      "uniprot_id": "Q01650",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "LAT1_HUMAN · humane Proteinreferenz (Large neutral amino acids transporter small subunit 1)",
+          "url": "https://rest.uniprot.org/uniprotkb/Q01650.json"
+        },
+        {
+          "werk": "The Human Protein Atlas v21",
+          "fundstelle": "Lymph node · Germinal center cells: Low. Immunhistochemische Annotation in humanem Gewebe",
+          "url": "https://v21.proteinatlas.org/ENSG00000103257-SLC7A5/tissue/lymph%2Bnode"
+        },
+        {
+          "werk": "Kanai et al. (1998)",
+          "fundstelle": "Transport großer neutraler Aminosäuren durch LAT1 in funktioneller Koexpression mit der CD98-Schwerkette",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9726963/"
+        },
+        {
+          "werk": "Expression of L-type amino acid transporter 1 is a poor prognostic factor for Non-Hodgkin’s lymphoma",
+          "fundstelle": "Abb. 1B: unterschiedliche Färbeintensität in normalen und reaktiven humanen Lymphknoten",
+          "url": "https://doi.org/10.1038/s41598-021-00811-8"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "cxcl12",
+      "name": "CXCL12",
+      "rolle": "Chemokin der Dunkelzone."
+    },
+    {
+      "id": "migration",
+      "name": "Positionierung in der Dunkelzone",
+      "rolle": "Fördert Begegnung mit Signalen des proliferativen Kompartiments."
+    },
+    {
+      "id": "cd40l",
+      "name": "CD40-Ligand",
+      "rolle": "Kontaktsignal der follikulären T-Helferzelle."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Zonenpositionierung und T-Zell-Hilfe",
+      "quellen": [
+        {
+          "werk": "Massoni-Badosa et al. · An atlas of cells in the human tonsil",
+          "fundstelle": "Humane Keimzentrumsprogramme und B-Zell-Zustände in lymphatischem Gewebe",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869140/"
+        },
+        {
+          "werk": "Tabula Sapiens",
+          "fundstelle": "Humane B-Zell-Populationen in sekundären lymphatischen Organen einschließlich Lymphknoten",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35549404/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CD79A (P11912) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P11912/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CD40 (P25942) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P25942/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CXCR4 (P61073) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P61073/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AICDA (Q9GZX7) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q9GZX7/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SLC7A5 (Q01650) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q01650/entry"
+        },
+        {
+          "werk": "Human Protein Atlas · SLC7A5",
+          "fundstelle": "Schwache Färbung in humanen Keimzentrumszellen",
+          "url": "https://v22.proteinatlas.org/ENSG00000103257-SLC7A5/tissue/primary%2Bdata"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "cxcl12",
+          "nach": "CXCR4",
+          "wirkung": "Aktiviert den Chemokinrezeptor der B-Zelle.",
+          "zellkontext": "Keimzentrums-B-Zelle"
+        },
+        {
+          "von": "CXCR4",
+          "nach": "migration",
+          "wirkung": "Vermittelt gerichtete Zellwanderung entlang eines Chemokingradienten.",
+          "zellkontext": "Keimzentrums-B-Zelle"
+        },
+        {
+          "von": "cd40l",
+          "nach": "CD40",
+          "wirkung": "Überträgt kontaktabhängige T-Zell-Hilfe.",
+          "zellkontext": "Keimzentrums-B-Zelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Lymphocytus B centri germinativi",
+    "herkunftsgewebe": "Sekundärfollikel des Lymphknotenkortex, mit Proliferation in der Dunkelzone und Selektion in der Hellzone.",
+    "stoffwechselwege": [
+      {
+        "name": "Cytidin-Desaminierung in Immunglobulin-DNA",
+        "beschreibung": "AID wandelt Cytidin in einzelsträngiger DNA in Uracil um. Nachgeschaltete Reparaturwege erzeugen das Mutationsspektrum der somatischen Hypermutation.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AICDA (Q9GZX7) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q9GZX7/entry"
+        }
+      },
+      {
+        "name": "Antigenverarbeitung",
+        "beschreibung": "Aufgenommenes Protein wird endosomal in Peptide zerlegt und über MHC Klasse II an follikuläre T-Helferzellen präsentiert.",
+        "quelle": {
+          "werk": "Massoni-Badosa et al. · An atlas of cells in the human tonsil",
+          "fundstelle": "Humane Keimzentrumsprogramme und B-Zell-Zustände in lymphatischem Gewebe",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869140/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "In welchem Bereich des Lymphknotens liegt das Keimzentrum?",
+        "antwort": "In einem aktivierten sekundären Follikel des Kortex.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/35549404/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Enzym stößt die somatische Hypermutation an?",
+        "antwort": "Die aktivierungsinduzierte Cytidindesaminase AID.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q9GZX7/entry"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Warum ist CXCR4 für die räumliche Organisation wichtig?",
+        "antwort": "Die Antwort auf CXCL12 fördert die Positionierung von Keimzentrums-B-Zellen in der Dunkelzone.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869140/"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wie kann Antigenaufnahme zu Hilfe durch eine T-Zelle führen?",
+        "antwort": "Die B-Zelle präsentiert Peptide des aufgenommenen Antigens über MHC II. Eine passende T-Helferzelle kann über CD40L zusätzliche Hilfe liefern.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869140/"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Welche unmittelbare Folge hat ein Ausfall der AID-Aktivität?",
+        "antwort": "Die gezielte Cytidin-Desaminierung als Ausgangspunkt der Hypermutation und des Klassenwechsels fehlt.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q9GZX7/entry"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Garantiert eine neu entstandene Immunglobulinmutation einen Vorteil für die B-Zelle?",
+        "antwort": "Die Mutation kann die Affinität erhöhen, senken oder unverändert lassen. Entsprechende Klone werden anschließend selektiert.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869140/"
+      }
+    ]
+  }
+}

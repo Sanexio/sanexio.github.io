@@ -1,0 +1,650 @@
+{
+  "organsysteme": [
+    "harn"
+  ],
+  "id": "miktion",
+  "gewebe": "urothel",
+  "label": "Harnspeicherung und Miktion",
+  "form": "Regelkreis",
+  "beziehungsart": "Schwellenantwort",
+  "begruendung": "Eine dehnbare Blase speichert bei geringem Druckanstieg. Der koordinierte Wechsel zu Detrusorkontraktion und Öffnung des Auslasses ermöglicht Entleerung.",
+  "formel": "Füllvolumen ↑ → Wanddehnung ↑ → Afferenz ↑. Freigabe → Detrusoraktivität ↑ und Auslasswiderstand ↓",
+  "einordnung": "Die Schwellen streuen mit Situation und Messmethode. Die Füllungsempfindung kann der willentlich ausgelösten Entleerung weit vorausgehen.",
+  "rueckwirkung": [
+    "− Die Entleerung vermindert Wanddehnung und afferentes Füllungssignal."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "StatPearls: Physiology, Urination",
+    "fundstelle": "Storage and Compliance, First Sensation und Micturition Reflex",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK562181/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "fuellempfindung",
+      "label": "Blasenvolumen bei erster Füllungsempfindung",
+      "einheit": "mL",
+      "normalwert": 200,
+      "bereich": {
+        "min": 150,
+        "max": 250,
+        "bezug": "Typischer Bereich normaler Erwachsener. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Physiologische Spanne"
+      },
+      "quelle": {
+        "werk": "StatPearls: Physiology, Urination",
+        "fundstelle": "Storage and Compliance, First Sensation und Micturition Reflex",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK562181/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Während der Speicherphase füllt der Harnzufluss die Blase."
+      },
+      "strukturen": [
+        {
+          "name": "Harnblase",
+          "fma_id": "FMA15900",
+          "ta2_id": "TA2:3401"
+        },
+        {
+          "name": "Blasenentleerungsmuskel",
+          "fma_id": "FMA68018",
+          "ta2_id": "TA2:3413"
+        },
+        {
+          "name": "Harnröhre",
+          "fma_id": "FMA19667",
+          "ta2_id": "TA2:3425"
+        },
+        {
+          "name": "Äußerer Harnröhrenschließmuskel"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "voelle",
+      "label": "Blasenvolumen beim Völlegefühl",
+      "einheit": "mL",
+      "normalwert": 375,
+      "bereich": {
+        "min": 350,
+        "max": 400,
+        "bezug": "Typischer Bereich des ausgeprägten Füllungsgefühls beim Erwachsenen. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Physiologische Spanne"
+      },
+      "quelle": {
+        "werk": "StatPearls: Physiology, Urination",
+        "fundstelle": "Storage and Compliance, First Sensation und Micturition Reflex",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK562181/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Dehnung steigert die Afferenz und das Füllungsgefühl. Nach Entleerung nimmt beides ab."
+      },
+      "strukturen": [
+        {
+          "name": "Harnblase",
+          "fma_id": "FMA15900",
+          "ta2_id": "TA2:3401"
+        },
+        {
+          "name": "Blasenentleerungsmuskel",
+          "fma_id": "FMA68018",
+          "ta2_id": "TA2:3413"
+        },
+        {
+          "name": "Harnröhre",
+          "fma_id": "FMA19667",
+          "ta2_id": "TA2:3425"
+        },
+        {
+          "name": "Äußerer Harnröhrenschließmuskel"
+        },
+        {
+          "name": "Sakrales Rückenmark"
+        }
+      ]
+    },
+    {
+      "id": "kapazitaet",
+      "label": "Maximale zystometrische Blasenkapazität",
+      "einheit": "mL",
+      "normalwert": 552,
+      "bereich": {
+        "min": 317,
+        "max": 927,
+        "bezug": "Beobachtete Spannweite bei gesunden erwachsenen Männern während der Füllzystometrie. Der Anzeigewert ist der Stichprobenmittelwert.",
+        "art": "Studienbereich"
+      },
+      "quelle": {
+        "werk": "D’Ancona et al., ICS terminology report on adult male lower urinary tract and pelvic floor symptoms and dysfunction",
+        "fundstelle": "Abschnitt 3.14 · Maximum cystometric capacity",
+        "url": "https://www.ics.org/Publications/ICS%20Standards%202023.pdf#page=222",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Die Kapazität ist für diesen Speicherzyklus ein Referenzparameter. Das tatsächliche Füllvolumen ändert sich."
+      },
+      "strukturen": [
+        {
+          "name": "Harnblase",
+          "fma_id": "FMA15900",
+          "ta2_id": "TA2:3401"
+        },
+        {
+          "name": "Blasenentleerungsmuskel",
+          "fma_id": "FMA68018",
+          "ta2_id": "TA2:3413"
+        },
+        {
+          "name": "Harnröhre",
+          "fma_id": "FMA19667",
+          "ta2_id": "TA2:3425"
+        },
+        {
+          "name": "Äußerer Harnröhrenschließmuskel"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "entleerungsreflex",
+      "label": "Miktionsreflex",
+      "reiz": "Die Blasenwand dehnt sich bei Füllung.",
+      "rezeptor": "Dehnungssensitive Afferenzen der Blasenwand.",
+      "signalweg": "Sakrale Afferenzen erreichen das Rückenmark und übergeordnete Zentren. Nach Freigabe aktiviert das pontine Miktionszentrum sakrale Parasympathikusbahnen und hemmt die Verschlussaktivität.",
+      "antwort": "Detrusorkontraktion und Sphinkterrelaxation erlauben Urinabfluss.",
+      "rueckkopplung": "− Die Entleerung vermindert Wanddehnung und afferentes Füllungssignal.",
+      "quelle": {
+        "werk": "StatPearls: Physiology, Urination",
+        "fundstelle": "Storage and Compliance, First Sensation und Micturition Reflex",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK562181/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Harnblase",
+          "fma_id": "FMA15900",
+          "ta2_id": "TA2:3401"
+        },
+        {
+          "name": "Blasenentleerungsmuskel",
+          "fma_id": "FMA68018",
+          "ta2_id": "TA2:3413"
+        },
+        {
+          "name": "Harnröhre",
+          "fma_id": "FMA19667",
+          "ta2_id": "TA2:3425"
+        },
+        {
+          "name": "Äußerer Harnröhrenschließmuskel"
+        },
+        {
+          "name": "Sakrales Rückenmark"
+        },
+        {
+          "name": "Pontines Miktionszentrum"
+        },
+        {
+          "name": "Nervus pudendus"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Blasenentleerungsmuskel": [
+      "TA2:3413:detail:male",
+      "TA2:3413:detail:female"
+    ],
+    "Fundus und Trigonum der Harnblase": [
+      "female:node:665",
+      "female:node:667",
+      "female:node:668"
+    ],
+    "Harnblase": [
+      "TA2:3401:M",
+      "female:node:665",
+      "female:node:667",
+      "female:node:668"
+    ],
+    "Harnröhre": [
+      "TA2:3425:M"
+    ],
+    "Nervus pudendus": [
+      "za-0c18537bb0c66e0d",
+      "za-145f112d82883d6b"
+    ],
+    "Sakrales Rückenmark": [
+      "female:node:393",
+      "female:node:394",
+      "female:node:395",
+      "female:node:396"
+    ],
+    "Äußerer Harnröhrenschließmuskel": [
+      "kms2:muscle:2421:M",
+      "kms2:muscle:2422:M"
+    ]
+  },
+  "katalogluecken": [
+    "Pontines Miktionszentrum"
+  ],
+  "molekularkette": {
+    "label": "Muskarinisch ausgelöste Detrusorkontraktion",
+    "einordnung": "Die Hill-Kurve mit angesetzter Steigung n = 1 nähert die normierte Zusatzkontraktion humaner Detrusorstreifen nach Zystektomie an. Das Rechenbeispiel verwendet die in Kirschstein et al., Abb. 1B, geprüfte Carbachol-Dosis von 2 µmol/L. Vor der Zugabe zeigen die Streifen Basaltonus mit rhythmischer Aktivität. Für den Bereich dient diese Ausgangsphase als Nullpunkt der Zusatzkraft und das Plateau der Dosisreihe als Bezugsmaximum. Der Bereich beschreibt die Organbadantwort. Koordination mit dem Sphinkter, Füllungszustand und Harnfluss liegen außerhalb des Modells. Die modellierte Zusatzkraft stammt aus dem Detrusorpräparat. In separaten Hemmversuchen an menschlichen Detrusorstreifen sank die Carbachol-Antwort mit ROCK-Hemmung auf 150 ± 14 % und mit MLCK-Hemmung auf 136 ± 10 % der KCl-Referenzkraft. Bei kombinierter Hemmung blieben 94 ± 6 % der KCl-Referenzkraft (Mittelwert ± Standardfehler). Beide Signalwege tragen in vergleichbarer Größenordnung zur Kraft bei. Eine unabhängige prozentuale Aufteilung der Gesamtkraft lässt sich aus dem Hemmversuch nicht bestimmen. Eine quantitative Aufteilung auf einzelne glatte Muskelzellen oder Blasenregionen ist unbelegt. Bei der Füllung kann die nachgiebige Blasenwand dank passiver viskoelastischer Dehnung und Spannungsrelaxation Volumen mit geringem Druckanstieg aufnehmen. In der sitzenden Füllzystometrie mit körperwarmer Kochsalzlösung berichteten die gesunden jungen Männer der Kohorte von 2000 die erste Füllungsempfindung bei 222 ± 151 ml und starken Harndrang bei 453 ± 93 ml. Der Detrusordruck betrug dabei 2,6 ± 1,9 bzw. 5,4 ± 3,7 cmH₂O (Mittelwert ± Standardabweichung). Bei der freien Uroflowmetrie einer anderen Gruppe gesunder junger Männer betrug der maximale Harnfluss bei starkem Harndrang 29,6 ± 6,5 ml/s (Mittelwert ± Standardabweichung). Beim Entleeren erzeugen glatte Detrusormuskelzellen den Austreibungsdruck. Autonom regulierte glatte Muskulatur am Blasenhals und an der proximalen Harnröhre gibt den Auslass frei. Beim Mann ist der innere Schließmuskel anatomisch benannt. Bei der Frau bilden Blasenhals und proximale Harnröhre einen funktionellen inneren Verschluss. Die quergestreiften Fasern des äußeren Schließmuskels sichern die willkürliche Kontinenz. Bei der Miktion nimmt ihre somatische Aktivierung über den Nervus pudendalis ab. Das Urothel in der Blasenschleimhaut bildet die dehnbare Barriere und vermittelt Füllungssignale an benachbarte Afferenzen. Menschliche Urothelpräparate setzen bei Dehnung ATP frei. Die Deckzellen passen ihre Oberfläche an die Füllung an. Basalzellen verankern das Epithel an der Basalmembran. Der Beitrag von Deck-, Intermediär- und Basalzellen zur dehnungsabhängigen ATP-Freisetzung ist am menschlichen Präparat nicht getrennt quantifiziert. Sakrales Rückenmark, periaquäduktales Grau und pontines Miktionszentrum koordinieren den Wechsel zwischen Speicherung und Entleerung. Pelvine parasympathische Bahnen treiben den Detrusor an, hypogastrische sympathische Bahnen unterstützen die Speicherphase. Die Anteile von Auslass, Urothel und neuronalen Stationen an der Miktion in vivo sind mit der Organbadkurve nicht quantifizierbar. Eigene Netzkatalogziele fehlen für den inneren Sphinkter, den Blasenhals, die Blasenschleimhaut und das Urothel, das pontine Miktionszentrum sowie die pelvinen und hypogastrischen Nerven. Pudendus und sakrale Rückenmarksabschnitte sind in den Organverweisen verlinkt. Ihren Katalogobjekten fehlt die passende Kennungszuordnung für die Kettenprüfung. Der Nervus pudendalis ist TA2:6554, das sakrale Rückenmark FMA:256623. Für das pontine Miktionszentrum ließ sich keine eigenständige TA2- oder FMA-Kennung verifizieren.",
+    "messwerte": [
+      {
+        "id": "agonist",
+        "label": "Carbachol im Organbad",
+        "einheit": "µmol/L",
+        "beispiel": 2,
+        "quelle": {
+          "werk": "Age-dependent contribution of Rho kinase in carbachol-induced contraction of human detrusor smooth muscle in vitro",
+          "fundstelle": "Abb. 1A–C · Ausgangsphase, Konzentrationsreihe und 2 µmol/L Carbachol",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4075738/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0,
+          "max": 100,
+          "bezug": "Humane Detrusorstreifen im Organbad nach Zystektomie. Unstimulierte Ausgangsphase und anschließende experimentelle Dosisreihe.",
+          "art": "abgeleitet"
+        }
+      },
+      {
+        "id": "ec50",
+        "label": "Halbmaximale Carbachol-Konzentration",
+        "einheit": "µmol/L",
+        "beispiel": 1.1,
+        "quelle": {
+          "werk": "Age-dependent contribution of Rho kinase in carbachol-induced contraction of human detrusor smooth muscle in vitro",
+          "fundstelle": "Abb. 1A–D und Results · Konzentrationsreihe und halbmaximale Kontraktion",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4075738/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 1.1,
+          "max": 1.1,
+          "bezug": "Humane Detrusorstreifen im Organbad nach Zystektomie. Stimulation mit Carbachol.",
+          "art": "studie"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "contraction",
+        "label": "Kontraktion relativ zum Carbachol-Maximum",
+        "einheit": "%",
+        "beispiel": 64.51612903225806,
+        "quelle": {
+          "werk": "Age-dependent contribution of Rho kinase in carbachol-induced contraction of human detrusor smooth muscle in vitro",
+          "fundstelle": "Abb. 1A–D und Results · Konzentrationsreihe und halbmaximale Kontraktion",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4075738/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0,
+          "max": 100,
+          "bezug": "Humane Detrusorstreifen im Organbad nach Zystektomie. Auf die Zusatzkraft bezogen: Ausgangsphase vor Carbachol als 0 %, Plateau der Dosis-Wirkungs-Kurve als 100 % (Abb. 1A und 1C). Experimentelle Reizspanne.",
+          "art": "studie"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Physiologisch wirkt Acetylcholin. Im Organbad aktiviert Carbachol muskarinische Rezeptoren. CHRM3 (P20309) vermittelt die Phosphoinositid-Antwort.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P20309 · Function",
+          "url": "https://rest.uniprot.org/uniprotkb/P20309.txt",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "GNAQ (P50148) vermittelt die Kopplung an PLC mit nachfolgender IP₃-abhängiger Ca²⁺-Freisetzung.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P50148 · Function",
+          "url": "https://rest.uniprot.org/uniprotkb/P50148.txt",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Ca²⁺/Calmodulin aktiviert MYLK (Q15746). Die Phosphorylierung von Myosin-Leichtketten fördert die Kontraktion.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q15746 · Function",
+          "url": "https://rest.uniprot.org/uniprotkb/Q15746.txt",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Normierte Kontraktion (%) = 100 × Carbachol / (EC₅₀ + Carbachol). MLCK- und ROCK-Beiträge sind in der Gesamtantwort enthalten.",
+        "quelle": {
+          "werk": "Age-dependent contribution of Rho kinase in carbachol-induced contraction of human detrusor smooth muscle in vitro",
+          "fundstelle": "Abb. 1A–D und Results · Konzentrationsreihe und halbmaximale Kontraktion",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4075738/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "harnblase",
+        "zelltyp": "detrusor-muskelzelle",
+        "label": "Detrusormuskelzelle",
+        "rolle": "Muskarinischer Rezeptor, Gq und kontraktiler Signalweg.",
+        "molekuele": [
+          "CHRM3",
+          "GNAQ",
+          "MYLK"
+        ],
+        "cl": "CL:0000192",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:0000192, smooth muscle cell",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=smooth+muscle+cell&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "paket": "harnblase",
+        "zelltyp": "urothel-deckzelle",
+        "label": "Urotheliale Deckzelle",
+        "rolle": "Apikale Dehnungsbarriere. Der Anteil an der ATP-Freisetzung des Urothels ist nicht quantifiziert.",
+        "molekuele": [
+          "UPK3A"
+        ],
+        "cl": "CL:4030056",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:4030056, umbrella cell of urothelium",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=umbrella+cell+of+urothelium&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "paket": "urothel-basale-epithelzelle",
+        "zelltyp": "urothel-basale-epithelzelle",
+        "label": "Urotheliale Basalzelle",
+        "rolle": "Basale Verankerung und Erneuerung. Ihr Anteil am dehnungsabhängigen Signal ist unbelegt.",
+        "molekuele": [
+          "KRT5"
+        ],
+        "cl": "CL:1000486",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:1000486, basal cell of urothelium",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=basal+cell+of+urothelium&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Detrusor (männlicher Katalog)",
+        "ta2": "TA2:3413",
+        "ziel": "TA2:3413:detail:male",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, TA2:3413",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=23",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Detrusor (weiblicher Katalog)",
+        "ta2": "TA2:3413",
+        "ziel": "TA2:3413:detail:female",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, TA2:3413",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=23",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Äußerer Harnröhrensphinkter des Mannes",
+        "ta2": "TA2:2421",
+        "ziel": "kms2:muscle:2421:M",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 2, TA2:2421",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=67",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Äußerer Harnröhrensphinkter der Frau",
+        "ta2": "TA2:2422",
+        "ziel": "kms2:muscle:2422:M",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 2, TA2:2422",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=67",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Periaquäduktales Grau (männlicher Katalog)",
+        "ta2": "TA2:5909",
+        "ziel": "TA2:5909:detail:male",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, TA2:5909",
+          "url": "https://blenderartists.org/uploads/short-url/ddogxxhqv2aB3Fr01fG1FDAfLQy.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Periaquäduktales Grau (weiblicher Katalog)",
+        "ta2": "TA2:5909",
+        "ziel": "TA2:5909:detail:female",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, TA2:5909",
+          "url": "https://blenderartists.org/uploads/short-url/ddogxxhqv2aB3Fr01fG1FDAfLQy.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "regler": "agonist",
+    "zellbezug_ohne_paket": [
+      {
+        "label": "Glatte Auslassmuskelzelle",
+        "cl": "CL:0000192",
+        "rolle": "Reguliert autonom den Widerstand am Blasenhals und in der proximalen Harnröhre. Die Kennung bezeichnet die übergeordnete Zellklasse.",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:0000192, smooth muscle cell",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=smooth+muscle+cell&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Quergestreifte Fasern des äußeren Sphinkters",
+        "cl": "CL:0008002",
+        "rolle": "Somatischer Verschluss und Freigabe der Harnröhre. Die Kennung bezeichnet die übergeordnete Zellklasse.",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:0008002, skeletal muscle fiber",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=skeletal+muscle+fiber&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Urotheliale Intermediärzelle",
+        "cl": "CL:4030055",
+        "rolle": "Mittlere Epithelschicht. Ihr Beitrag zur dehnungsabhängigen ATP-Freisetzung ist unbelegt.",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:4030055, intermediate cell of urothelium",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=intermediate+cell+of+urothelium&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Spinale Blasenafferenz",
+        "cl": "CL:0009000",
+        "rolle": "Leitet Füllungssignale zum Rückenmark. Die Kennung bezeichnet die übergeordnete Zellklasse.",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:0009000, sensory neuron of spinal nerve",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=sensory+neuron+of+spinal+nerve&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Sakrales somatisches Motoneuron",
+        "cl": "CL:0005024",
+        "rolle": "Steuert über den Pudendus den äußeren Sphinkter. Die Kennung bezeichnet die übergeordnete Zellklasse.",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:0005024, somatomotor neuron",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=somatomotor+neuron&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "strukturverweise_ohne_katalogziel": [
+      {
+        "label": "Innerer Harnröhrensphinkter des Mannes",
+        "ta2": "TA2:3444",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, TA2:3444",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=23",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Innerer Harnröhrensphinkter der Frau (TA2-Bezeichnung des funktionellen Verschlusses)",
+        "ta2": "TA2:3428",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, TA2:3428",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=23",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Blasenhals",
+        "ta2": "TA2:3405",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, TA2:3405",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=23",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Blasenschleimhaut",
+        "ta2": "TA2:3420",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, TA2:3420",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=23",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Urothel der Blase",
+        "fma": "FMA:67695",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+          "fundstelle": "FMA:67695, Urothelium",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Urothelium&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Nervi splanchnici pelvici",
+        "fma": "FMA:16901",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+          "fundstelle": "FMA:16901, Pelvic splanchnic nerve",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Pelvic+splanchnic+nerve&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Nervi hypogastrici",
+        "fma": "FMA:77596",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+          "fundstelle": "FMA:77596, Hypogastric nerve",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Hypogastric+nerve&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "einordnung_quellen": [
+      {
+        "werk": "Fowler, Griffiths und de Groat · The neural control of micturition",
+        "fundstelle": "Abb. 1–3 und Abschnitte zu peripherer Innervation und zentraler Kontrolle",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2897743/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Abelson et al. · Sex differences in lower urinary tract biology and physiology",
+        "fundstelle": "Anatomie von Blasenhals und weiblicher proximaler Urethra",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6196569/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Kumar et al. · In vitro release of adenosine triphosphate from the urothelium of human bladders with detrusor overactivity, both neurogenic and idiopathic",
+        "fundstelle": "Abstract · Humanpräparate, mechanische Dehnung und ATP-Freisetzung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20022422/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Dalghi et al. · The Urothelium: Life in a Liquid Environment",
+        "fundstelle": "Aufbau des Urothels und Abschnitte zur dehnungsabhängigen Signalübertragung",
+        "url": "https://doi.org/10.1152/physrev.00041.2019",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+        "fundstelle": "Teil 5, TA2:6554",
+        "url": "https://blenderartists.org/uploads/short-url/ddogxxhqv2aB3Fr01fG1FDAfLQy.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+        "fundstelle": "FMA:256623, Sacral segment of spinal cord",
+        "url": "https://www.ebi.ac.uk/ols4/api/search?q=Sacral+segment+of+spinal+cord&ontology=fma",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Kirschstein et al., Age-dependent contribution of Rho kinase in carbachol-induced contraction of human detrusor smooth muscle in vitro (2014)",
+        "fundstelle": "Methods, Results und Abb. 1A–C und 2A–B, humanes Organbadpräparat, Bezugsdosis und Kinasehemmung",
+        "url": "https://www.chinaphar.com/article/download/8445/9104",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Viscoelastic properties of the normal human bladder (1989)",
+        "fundstelle": "Abstract, kontinuierliche und stufenweise suprapubische Füllzystometrie bei gesunden jungen Menschen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2756358/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Wyndaele und De Wachter, The normal pattern of perception of bladder filling during cystometry studied in two groups of young healthy volunteers with 5 years interval",
+        "fundstelle": "Methods und Tabelle 1, Männer der Kohorte von 2000, erste Füllungsempfindung und starker Harndrang",
+        "url": "https://www.ics.org/Abstracts/Publish/39/000016.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "The effect of bladder sensation on uroflowmetry parameters in healthy young men",
+        "fundstelle": "Abstract, Methods und Results, Qmax beim höchsten Harndranggrad",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25850360/",
+        "abrufdatum": "2026-12-25"
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "id": "lymphgefaess-kapillar-endothelzelle",
+  "titel": "Lymphgefäße · Endothelzelle der initialen Lymphkapillare",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "lymphgefaess-kapillar-endothelzelle",
+      "name": "Endothelzelle der initialen Lymphkapillare",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "PROX1",
+        "LYVE1",
+        "PDPN"
+      ],
+      "funktion": "Leitet Gewebeflüssigkeit und Makromoleküle in die Lymphe und vermittelt Interaktionen mit wandernden Immunzellen.",
+      "molekuel_ids": [
+        "LYVE1",
+        "FLT4",
+        "PDPN",
+        "CDH5",
+        "CPT1A"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "golgi",
+      "typ": "Golgi-Apparat",
+      "funktion": "Reift Oberflächenproteine der Adhäsion und Signalübertragung.",
+      "zelltyp_ids": [
+        "lymphgefaess-kapillar-endothelzelle"
+      ],
+      "molekuel_ids": [
+        "LYVE1",
+        "PDPN"
+      ]
+    },
+    {
+      "id": "endosomen",
+      "typ": "Rezeptor-Endosomen",
+      "funktion": "Beteiligen sich an Internalisierung und Sortierung aktivierter Oberflächenrezeptoren.",
+      "zelltyp_ids": [
+        "lymphgefaess-kapillar-endothelzelle"
+      ],
+      "molekuel_ids": [
+        "FLT4"
+      ]
+    },
+    {
+      "id": "mitochondrien",
+      "typ": "Mitochondrien",
+      "funktion": "Oxidieren Fettsäuren und stellen Acetyl-CoA für nachgeschaltete Prozesse bereit.",
+      "zelltyp_ids": [
+        "lymphgefaess-kapillar-endothelzelle"
+      ],
+      "molekuel_ids": [
+        "CPT1A"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "LYVE1",
+      "name": "LYVE-1",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Bindet Hyaluronan und vermittelt Kontakt zu hyaluronanhaltigen Zelloberflächen.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "LYVE1",
+      "hgnc_id": "HGNC:14687",
+      "uniprot_id": "Q9Y5Y7",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "LYVE1_HUMAN · humane Proteinreferenz (Lymphatic vessel endothelial hyaluronic acid receptor 1)",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y5Y7.json"
+        },
+        {
+          "werk": "Johnson et al. (2017)",
+          "fundstelle": "Hyaluronanabhängige Anheftung dendritischer Zellen am LYVE-1-Rezeptor lymphatischer Endothelzellen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28504698/"
+        }
+      ]
+    },
+    {
+      "id": "FLT4",
+      "name": "VEGFR-3",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Reagiert auf VEGF-C und steuert Wachstum und Erhalt des Lymphendothels.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "FLT4",
+      "hgnc_id": "HGNC:3767",
+      "uniprot_id": "P35916",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "VGFR3_HUMAN · humane Proteinreferenz (Vascular endothelial growth factor receptor 3)",
+          "url": "https://rest.uniprot.org/uniprotkb/P35916.json"
+        },
+        {
+          "werk": "VEGFR3 does not sustain retinal angiogenesis without VEGFR2",
+          "fundstelle": "Zusatzbefund: VEGFR3-Verlust stört postnatale Lymphangiogenese und Erhalt dermaler Lymphgefäße der adulten Maus",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4311859/"
+        },
+        {
+          "werk": "Isolated lymphatic endothelial cells transduce growth, survival and migratory signals via the VEGF-C/D receptor VEGFR-3",
+          "fundstelle": "Primäre humane Lymphendothelzellen: VEGFR-3-abhängige Wachstums-, Überlebens- und Migrationsantwort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11532940/"
+        }
+      ]
+    },
+    {
+      "id": "PDPN",
+      "name": "Podoplanin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Lymphendothelialer Marker; kann an CLEC-2 auf Thrombozyten binden.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "PDPN",
+      "hgnc_id": "HGNC:29602",
+      "uniprot_id": "Q86YL7",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PDPN_HUMAN · humane Proteinreferenz (Podoplanin)",
+          "url": "https://rest.uniprot.org/uniprotkb/Q86YL7.json"
+        },
+        {
+          "werk": "Platelet Activation Receptor CLEC-2 Regulates Blood/Lymphatic Vessel Separation",
+          "fundstelle": "Interaktion von CLEC-2 mit Podoplanin und Versuche mit humanen Lymphendothelzellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3381185/"
+        }
+      ]
+    },
+    {
+      "id": "CDH5",
+      "name": "VE-Cadherin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Bildet endotheliale Zellkontakte. In initialen Lymphgefäßen sind diskontinuierliche Kontakte tierexperimentell nachgewiesen.",
+      "lokalisation": "Laterale Plasmamembran",
+      "hgnc_symbol": "CDH5",
+      "hgnc_id": "HGNC:1764",
+      "uniprot_id": "P33151",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CADH5_HUMAN · humane Proteinreferenz (Cadherin-5)",
+          "url": "https://rest.uniprot.org/uniprotkb/P33151.json"
+        },
+        {
+          "werk": "Baluk et al. (2007)",
+          "fundstelle": "Diskontinuierliche VE-Cadherin-positive Zellkontakte in initialen Lymphgefäßen der Maus",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2118470/"
+        }
+      ]
+    },
+    {
+      "id": "CPT1A",
+      "name": "Carnitin-Palmitoyltransferase 1A",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Überträgt langkettige Acylgruppen auf Carnitin und speist damit den Carnitinweg vor der β-Oxidation.",
+      "lokalisation": "Äußere Mitochondrienmembran",
+      "hgnc_symbol": "CPT1A",
+      "hgnc_id": "HGNC:2328",
+      "uniprot_id": "P50416",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CPT1A_HUMAN · humane Proteinreferenz (Carnitine O-palmitoyltransferase 1, liver isoform)",
+          "url": "https://rest.uniprot.org/uniprotkb/P50416.json"
+        },
+        {
+          "werk": "The Role of Fatty Acid β-Oxidation in Lymphangiogenesis",
+          "fundstelle": "Humane lymphatische Endothelzellen und Mausmodelle: CPT1A als Eintritt in die mitochondriale Fettsäureoxidation",
+          "url": "https://doi.org/10.1038/nature21028"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "vegfc",
+      "name": "VEGF-C",
+      "rolle": "Lymphangiogenes Signalprotein."
+    },
+    {
+      "id": "growth",
+      "name": "Endotheliales Wachstumsprogramm",
+      "rolle": "Antwort auf VEGFR-3-Aktivierung."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "VEGF-C und lymphendotheliale Reaktion",
+      "quellen": [
+        {
+          "werk": "Identification of Vascular Lineage-Specific Genes by Transcriptional Profiling",
+          "fundstelle": "Menschliche Haut, Vergleich isolierter Blut- und Lymphgefäßendothelzellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1851142/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "LYVE1 (Q9Y5Y7) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q9Y5Y7/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "FLT4 (P35916) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P35916/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PDPN (Q86YL7) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q86YL7/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CDH5 (P33151) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P33151/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CPT1A (P50416) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P50416/entry"
+        },
+        {
+          "werk": "The Role of Fatty Acid β-Oxidation in Lymphangiogenesis",
+          "fundstelle": "CPT1A und Fettsäureoxidation in humanen lymphatischen Endothelzellen und komplementären Tiermodellen",
+          "url": "https://doi.org/10.1038/nature21028"
+        },
+        {
+          "werk": "Functionally specialized junctions between endothelial cells of lymphatic vessels",
+          "fundstelle": "Diskontinuierliche VE-Cadherin-Kontakte in initialen Lymphgefäßen der Maus",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2118470/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "vegfc",
+          "nach": "FLT4",
+          "wirkung": "Bindet und aktiviert die Rezeptor-Tyrosinkinase.",
+          "zellkontext": "Endothelzelle der initialen Lymphkapillare"
+        },
+        {
+          "von": "FLT4",
+          "nach": "growth",
+          "wirkung": "Aktiviert nachgeschaltete Signale für Wachstum und Migration.",
+          "zellkontext": "Endothelzelle der initialen Lymphkapillare"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Endotheliocytus lymphaticus capillaris",
+    "herkunftsgewebe": "Einschichtige Auskleidung blind beginnender Lymphkapillaren, hier beispielhaft der Haut.",
+    "stoffwechselwege": [
+      {
+        "name": "Hyaluronanbindung und Membranumsatz",
+        "beschreibung": "LYVE-1 bindet extrazelluläres Hyaluronan. Internalisierung und Recycling regulieren die verfügbare Oberflächenfraktion.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "LYVE1 (Q9Y5Y7) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q9Y5Y7/entry"
+        }
+      },
+      {
+        "name": "Fettsäure-β-Oxidation",
+        "beschreibung": "CPT1A ermöglicht die Einspeisung langkettiger Fettsäuren in den Carnitinweg. Aus der β-Oxidation entsteht Acetyl-CoA, das in Lymphendothelmodellen auch zur Regulation lymphangiogener Genprogramme beiträgt.",
+        "quelle": {
+          "werk": "The Role of Fatty Acid β-Oxidation in Lymphangiogenesis",
+          "fundstelle": "CPT1A und Fettsäureoxidation in humanen lymphatischen Endothelzellen und komplementären Tiermodellen",
+          "url": "https://doi.org/10.1038/nature21028"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo sitzt die Zelle dieses Profils?",
+        "antwort": "In der Wand einer initialen Lymphkapillare, etwa in der Haut.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1851142/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welche drei Marker unterstützen die lymphendotheliale Zuordnung?",
+        "antwort": "PROX1, LYVE-1 und Podoplanin.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1851142/"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Warum ist Podoplanin allein kein eindeutiger Marker?",
+        "antwort": "Es kommt auch in anderen Zelltypen vor, etwa in Mesothelzellen.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q86YL7/entry"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Welche Rolle hat VEGFR-3?",
+        "antwort": "Er wandelt das VEGF-C-Signal in Phosphorylierung und nachgeschaltete Wachstumsantwort um.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P35916/entry"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Was folgt aus Verlust der VEGFR-3-Kinaseaktivität trotz VEGF-C-Bindung?",
+        "antwort": "Die tyrosinphosphorylierungsabhängige Weiterleitung fällt aus.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P35916/entry"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was zeigt eine positive LYVE-1-Färbung im Gefäßkontext?",
+        "antwort": "Sie unterstützt eine lymphendotheliale Zuordnung. Lage und weitere Marker helfen, verwandte Zelltypen abzugrenzen.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1851142/"
+      }
+    ]
+  }
+}

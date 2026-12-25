@@ -1,0 +1,321 @@
+{
+  "id": "sinusknoten",
+  "titel": "Herz · Sinusknoten und autonome Gegenregulation",
+  "andockpunkte": [
+    {
+      "praeparat_id": "sinusknoten-he",
+      "lehrversuch_id": "herz-sinusknoten-rampe",
+      "bezug": "W81-Knotenpräparat. In c99cb53 fehlt ein Sinusknoten-Präparat."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "schrittmacher",
+      "name": "Sinusknoten-Schrittmacherzelle",
+      "praeparat_id": "sinusknoten-he",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "HCN4",
+        "CACNA1D",
+        "CACNA1G",
+        "KCNQ1",
+        "KCNE1",
+        "ADRB1",
+        "CHRM2"
+      ],
+      "molekuel_ids": [
+        "HCN4",
+        "CACNA1D",
+        "CACNA1G",
+        "KCNQ1",
+        "KCNE1",
+        "ADRB1",
+        "CHRM2"
+      ],
+      "funktion": "Spontane diastolische Depolarisation und rhythmische Erregung."
+    }
+  ],
+  "organellen": [
+    {
+      "id": "membran",
+      "typ": "Sarkolemm",
+      "funktion": "Trägt spannungs- und ligandengesteuerte Komponenten.",
+      "zelltyp_ids": [
+        "schrittmacher"
+      ],
+      "molekuel_ids": [
+        "HCN4",
+        "CACNA1D",
+        "CACNA1G",
+        "KCNQ1",
+        "KCNE1",
+        "ADRB1",
+        "CHRM2"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "HCN4",
+      "name": "HCN4",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Träger des hyperpolarisationsaktivierten gemischten Natrium-Kalium-Stroms If.",
+      "uniprot_id": "Q9Y3Q4",
+      "hgnc_symbol": "HCN4",
+      "hgnc_id": "HGNC:16882"
+    },
+    {
+      "id": "CACNA1D",
+      "name": "CaV1.3",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "L-Typ-Calciumkanal, trägt zur späten Diastole und zur Erregung bei.",
+      "uniprot_id": "Q01668",
+      "hgnc_symbol": "CACNA1D",
+      "hgnc_id": "HGNC:1391"
+    },
+    {
+      "id": "CACNA1G",
+      "name": "CaV3.1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "T-Typ-Calciumkanal, unterstützt bei relativ negativen Potenzialen die Depolarisation.",
+      "uniprot_id": "O43497",
+      "hgnc_symbol": "CACNA1G",
+      "hgnc_id": "HGNC:1394"
+    },
+    {
+      "id": "KCNQ1",
+      "name": "Kv7.1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Porenbildende Untereinheit von IKs als Teil der Repolarisationsreserve.",
+      "uniprot_id": "P51787",
+      "hgnc_symbol": "KCNQ1",
+      "hgnc_id": "HGNC:6294"
+    },
+    {
+      "id": "KCNE1",
+      "name": "MinK",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Modulator von Kv7.1 im langsam aktivierenden verzögerten Kaliumstrom IKs.",
+      "uniprot_id": "P15382",
+      "hgnc_symbol": "KCNE1",
+      "hgnc_id": "HGNC:6240"
+    },
+    {
+      "id": "ADRB1",
+      "name": "β1-Adrenozeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Erhöht über Gs die cAMP-Bildung.",
+      "uniprot_id": "P08588",
+      "hgnc_symbol": "ADRB1",
+      "hgnc_id": "HGNC:285"
+    },
+    {
+      "id": "CHRM2",
+      "name": "Muskarinischer M2-Rezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Senkt über Gi cAMP und aktiviert über Gβγ den GIRK-Pfad.",
+      "uniprot_id": "P08172",
+      "hgnc_symbol": "CHRM2",
+      "hgnc_id": "HGNC:1951"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "na",
+      "name": "Noradrenalin",
+      "rolle": "Sympathischer Transmitter"
+    },
+    {
+      "id": "ach",
+      "name": "Acetylcholin",
+      "rolle": "Parasympathischer Transmitter"
+    },
+    {
+      "id": "camp",
+      "name": "cAMP",
+      "rolle": "Direkter Ligand der cytosolischen HCN4-Domäne"
+    },
+    {
+      "id": "girk",
+      "name": "GIRK / IKACh",
+      "rolle": "Zusätzlicher hyperpolarisierender Kaliumstrom"
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "sympathikus",
+      "name": "Steilere Diastole",
+      "quellen": [
+        {
+          "werk": "Verkerk et al., Effects of Acetylcholine and Noradrenalin on Action Potentials",
+          "fundstelle": "Results, Abb. 2–3, isolierte Kaninchen-Sinusknotenzellen",
+          "url": "https://doi.org/10.3389/fphys.2012.00174"
+        },
+        {
+          "werk": "DiFrancesco, From Funny Current to HCN Channels",
+          "fundstelle": "Abb. 1 und Abschnitt Control of the f-Channel",
+          "url": "https://doi.org/10.1152/physiologyonline.2002.17.1.32"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "na",
+          "nach": "ADRB1",
+          "wirkung": "Aktiviert β1.",
+          "zellkontext": "schrittmacher"
+        },
+        {
+          "von": "ADRB1",
+          "nach": "camp",
+          "wirkung": "Gs steigert cAMP.",
+          "zellkontext": "schrittmacher"
+        },
+        {
+          "von": "camp",
+          "nach": "HCN4",
+          "wirkung": "Verschiebt die Aktivierung zu positiveren Potenzialen.",
+          "zellkontext": "schrittmacher"
+        }
+      ]
+    },
+    {
+      "id": "parasympathikus",
+      "name": "Flachere Diastole",
+      "quellen": [
+        {
+          "werk": "Verkerk et al., Effects of Acetylcholine and Noradrenalin on Action Potentials",
+          "fundstelle": "Results, Abb. 2–3, isolierte Kaninchen-Sinusknotenzellen",
+          "url": "https://doi.org/10.3389/fphys.2012.00174"
+        },
+        {
+          "werk": "DiFrancesco, From Funny Current to HCN Channels",
+          "fundstelle": "Abb. 1 und Abschnitt Control of the f-Channel",
+          "url": "https://doi.org/10.1152/physiologyonline.2002.17.1.32"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "ach",
+          "nach": "CHRM2",
+          "wirkung": "Aktiviert M2.",
+          "zellkontext": "schrittmacher"
+        },
+        {
+          "von": "CHRM2",
+          "nach": "camp",
+          "wirkung": "Gi senkt cAMP.",
+          "zellkontext": "schrittmacher"
+        },
+        {
+          "von": "camp",
+          "nach": "HCN4",
+          "wirkung": "Weniger Bindung verschiebt die Aktivierung zu negativeren Potenzialen.",
+          "zellkontext": "schrittmacher"
+        },
+        {
+          "von": "CHRM2",
+          "nach": "girk",
+          "wirkung": "Gβγ aktiviert einen zusätzlichen Kaliumstrom.",
+          "zellkontext": "schrittmacher"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "if-rampe",
+      "molekuel_id": "HCN4",
+      "modelltyp": "Hodgkin-Huxley/Kanal",
+      "formel": "V_start + dV_dt * t",
+      "kontext": "Lineare W81-Näherung für die frühe bis späte Diastole. dV_dt ist die resultierende Nettosteigung des Zellpotenzials. Die Endpunkte des W81-Reglers illustrieren die beiden Richtungen der Modulation. Sie sind Modellwerte, keine agonistenspezifischen Messungen. Das Kaninchenexperiment stützt die Wirkungsrichtung.",
+      "parameter": [
+        {
+          "name": "V_start",
+          "einheit": "mV",
+          "normalwert": -60,
+          "bereich": {
+            "min": -60,
+            "max": -60,
+            "bedeutung": "Publizierter oder definierter Einzelreferenzwert ohne Referenzintervall"
+          },
+          "quelle": {
+            "werk": "DHT SAMMEL23 W81 b4a254e",
+            "fundstelle": "dht-app/herz-sinusknoten-kern.js, PARAMETERS. Lehrmodellgrenzen",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3385584/"
+          }
+        },
+        {
+          "name": "V_schwelle",
+          "einheit": "mV",
+          "normalwert": -40,
+          "bereich": {
+            "min": -40,
+            "max": -40,
+            "bedeutung": "Publizierter oder definierter Einzelreferenzwert ohne Referenzintervall"
+          },
+          "quelle": {
+            "werk": "DHT SAMMEL23 W81 b4a254e",
+            "fundstelle": "dht-app/herz-sinusknoten-kern.js, PARAMETERS. Lehrmodellgrenzen",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3385584/"
+          }
+        },
+        {
+          "name": "dV_dt",
+          "einheit": "mV/s",
+          "normalwert": 33.333333333333336,
+          "bereich": {
+            "min": 20.5761316872428,
+            "max": 45.59270516717326,
+            "bedeutung": "Unveränderte W81-Reglergrenzen"
+          },
+          "quelle": {
+            "werk": "DHT SAMMEL23 W81 b4a254e",
+            "fundstelle": "dht-app/herz-sinusknoten-kern.js, PARAMETERS. Lehrmodellgrenzen",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3385584/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "basis-halb-schwelle",
+          "eingaben": {
+            "t": "0.3"
+          },
+          "erwartet": -50,
+          "einheit": "mV",
+          "abs_toleranz": 1e-08,
+          "beschreibung": "Halbe W81-Rampenzeit aus Spannungsdifferenz und Referenzsteigung."
+        },
+        {
+          "id": "sympathisch-schwelle",
+          "eingaben": {
+            "t": "0.4386666666666667",
+            "dV_dt": "45.59270516717326"
+          },
+          "erwartet": -40,
+          "einheit": "mV",
+          "abs_toleranz": 1e-08,
+          "beschreibung": "Zeit bis zur Schwelle aus W81-Maximalsteigung."
+        },
+        {
+          "id": "parasympathisch-schwelle",
+          "eingaben": {
+            "t": "0.972",
+            "dV_dt": "20.5761316872428"
+          },
+          "erwartet": -40,
+          "einheit": "mV",
+          "abs_toleranz": 1e-08,
+          "beschreibung": "Zeit bis zur Schwelle aus W81-Minimalsteigung."
+        }
+      ]
+    }
+  ]
+}

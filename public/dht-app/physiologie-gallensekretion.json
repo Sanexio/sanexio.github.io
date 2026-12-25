@@ -1,0 +1,681 @@
+{
+  "organsysteme": [
+    "verdauung"
+  ],
+  "id": "gallensekretion",
+  "gewebe": "epithel",
+  "label": "Gallensekretion und enterohepatischer Kreislauf",
+  "form": "Regelkreis",
+  "beziehungsart": "Regelkennlinie",
+  "begruendung": "Gallensäuren werden überwiegend rückgewonnen. Der Rückfluss steuert die Neusynthese und trägt zur erneuten Sekretion bei.",
+  "formel": "Ilealer Rücklauf ↑ → FXR/FGF19-Signal ↑ → hepatische Gallensäureneusynthese ↓",
+  "einordnung": "Galle hilft bei der Aufnahme langkettiger Fette. Zwischen Mahlzeiten sammelt und konzentriert sie sich in der Gallenblase. Konjugiertes Bilirubin wird mit der Galle ausgeschieden.",
+  "rueckwirkung": [
+    "− Mehr ileales Gallensäuresignal dämpft die Neusynthese und begrenzt den Pool."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Holt et al. (2003), Definition of a novel growth factor-dependent signal cascade for the suppression of bile acid biosynthesis",
+    "fundstelle": "Einleitung und Ergebnisse zum Signalweg FXR–FGF19–CYP7A1",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC196131/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "gallenfluss",
+      "label": "Täglicher Gallenfluss",
+      "einheit": "mL/Tag",
+      "normalwert": 600,
+      "bereich": {
+        "min": 600,
+        "max": 600,
+        "bezug": "Gerundeter Tagesbezug aus hepatozellulärem und cholangiozellulärem Fluss.",
+        "art": "Lehrbuchrichtwert"
+      },
+      "quelle": {
+        "werk": "StatPearls: Physiology, Bile Secretion",
+        "fundstelle": "Bile flow, Enterohepatic Circulation und Regulation",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470209/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Sekretin erhöht die Bikarbonat- und Wassersekretion der Gallengänge."
+      },
+      "strukturen": [
+        {
+          "name": "Leber"
+        },
+        {
+          "name": "Gallenblase",
+          "fma_id": "FMA7202",
+          "ta2_id": "TA2:3081"
+        },
+        {
+          "name": "Zwölffingerdarm",
+          "fma_id": "FMA7206",
+          "ta2_id": "TA2:2944"
+        },
+        {
+          "name": "Endabschnitt des Ileums",
+          "fma_id": "FMA14966",
+          "ta2_id": "TA2:2961"
+        },
+        {
+          "name": "Pfortader"
+        },
+        {
+          "name": "Cholangiozyten"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "gallensaeure-rueckresorption",
+      "label": "Im distalen Ileum rückresorbierter Gallensäureanteil",
+      "einheit": "%",
+      "normalwert": 95,
+      "bereich": {
+        "min": 95,
+        "max": 95,
+        "bezug": "Gerundeter Anteil nach der Darmpassage einer Sekretionsrunde.",
+        "art": "Lehrbuchrichtwert"
+      },
+      "quelle": {
+        "werk": "NIDDK, LiverTox: Bile Acids",
+        "fundstelle": "Introduction, ileale Rückresorption",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK548626/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Bei größerer ilealer Transportkapazität kann mehr der angebotenen Gallensäuren rückresorbiert werden."
+      },
+      "strukturen": [
+        {
+          "name": "Leber"
+        },
+        {
+          "name": "Gallenblase",
+          "fma_id": "FMA7202",
+          "ta2_id": "TA2:3081"
+        },
+        {
+          "name": "Zwölffingerdarm",
+          "fma_id": "FMA7206",
+          "ta2_id": "TA2:2944"
+        },
+        {
+          "name": "Endabschnitt des Ileums",
+          "fma_id": "FMA14966",
+          "ta2_id": "TA2:2961"
+        },
+        {
+          "name": "Pfortader"
+        },
+        {
+          "name": "Enterozyten"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "ileale-rueckmeldung",
+      "label": "Regulation des Gallensäurepools",
+      "reiz": "Gallensäuren gelangen ins terminale Ileum.",
+      "rezeptor": "Gallensäureaufnahme in Enterozyten und Aktivierung des nukleären Rezeptors FXR.",
+      "signalweg": "Gallensäuren gelangen über die Pfortader zur Leber. Ileales FGF19 senkt dort die Aktivität des Synthesewegs über CYP7A1.",
+      "antwort": "Der Rücklauf wird wieder sezerniert. Die Neusynthese ersetzt überwiegend Verluste.",
+      "rueckkopplung": "− Mehr ileales Gallensäuresignal dämpft die Neusynthese und begrenzt den Pool.",
+      "quelle": {
+        "werk": "Holt et al. (2003), Definition of a novel growth factor-dependent signal cascade for the suppression of bile acid biosynthesis",
+        "fundstelle": "Einleitung und Ergebnisse zum Signalweg FXR–FGF19–CYP7A1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC196131/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Leber"
+        },
+        {
+          "name": "Gallenblase",
+          "fma_id": "FMA7202",
+          "ta2_id": "TA2:3081"
+        },
+        {
+          "name": "Zwölffingerdarm",
+          "fma_id": "FMA7206",
+          "ta2_id": "TA2:2944"
+        },
+        {
+          "name": "Endabschnitt des Ileums",
+          "fma_id": "FMA14966",
+          "ta2_id": "TA2:2961"
+        },
+        {
+          "name": "Pfortader"
+        },
+        {
+          "name": "Enterozyten"
+        },
+        {
+          "name": "Hepatozyten"
+        }
+      ]
+    },
+    {
+      "id": "gallenabgabe",
+      "label": "Gallenabgabe nach einer Mahlzeit",
+      "reiz": "Nahrungsfett gelangt in das Duodenum.",
+      "rezeptor": "Enteroendokrine I-Zellen setzen Cholecystokinin frei.",
+      "signalweg": "CCK fördert die Gallenblasenkontraktion und die Öffnung des Auslasses.",
+      "antwort": "Galle tritt in das Duodenum ein und trägt zur Mizellenbildung bei.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 23.6, Pankreassekret und Gallenabgabe",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Gallenblase",
+          "fma_id": "FMA7202",
+          "ta2_id": "TA2:3081"
+        },
+        {
+          "name": "Zwölffingerdarm",
+          "fma_id": "FMA7206",
+          "ta2_id": "TA2:2944"
+        },
+        {
+          "name": "I-Zellen des Duodenums"
+        },
+        {
+          "name": "Sphincter Oddi"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Endabschnitt des Ileums": [
+      "female:node:507"
+    ],
+    "Gallenblase": [
+      "TA2:3081:M",
+      "female:node:560"
+    ],
+    "Leber": [
+      "TA2:3023:M"
+    ],
+    "Pfortader": [
+      "gefaesse:68",
+      "za-c795c8e360ee8e8a",
+      "female:node:793"
+    ],
+    "Sphincter Oddi": [
+      "female:node:502"
+    ],
+    "Zwölffingerdarm": [
+      "TA2:2944:M",
+      "female:node:499",
+      "female:node:501",
+      "female:node:503",
+      "female:node:504"
+    ]
+  },
+  "katalogluecken": [
+    "Cholangiozyten",
+    "Enterozyten",
+    "Hepatozyten",
+    "I-Zellen des Duodenums"
+  ],
+  "molekularkette": {
+    "label": "Hepatozellulärer Gallensäuretransport und Rückkopplung",
+    "einordnung": "Der Vesikelassay isoliert die BSEP-Transportkinetik bei festem ATP-Angebot. Zelluläre Gallensäureaufnahme, Rückkopplung, andere Gallensalze und das Gallenvolumen liegen außerhalb des Modells.\n\nLeberläppchen (TA2:3060) und Gallenkanälchen (FMA:17547). Hepatozyten (CL:0000182) geben Taurocholat über kanalikuläres BSEP in die Primärgalle ab. Der berechnete Taurocholatfluss gehört vollständig zum isolierten BSEP-Assay mit humanem Transporter in Sf9-Membranvesikeln. Die nachfolgenden Organstationen haben darin keinen eigenen Term.\n\nInterlobuläre Gallengänge (TA2:3064) und extrahepatische Gallenwege (TA2:3091). Cholangiozyten (CL:1000488) ergänzen Flüssigkeit und Bikarbonat. Die Erythritol-Clearance nach Gallensteinoperation mit T-Drainage schätzte den gesamten Gangbeitrag auf 0,11 mL/min und den gallensäureunabhängigen kanalikulären Beitrag auf 0,16 mL/min, entsprechend 35 % des mittleren Galleflusses der Messreihe. Das sind Flussanteile aus dem klinischen Versuchsaufbau. Der AE2-abhängige Bikarbonatschutz wurde an einer humanen Cholangiozyten-Zelllinie untersucht. Die Aufteilung auf einzelne Gangabschnitte ist unbelegt.\n\nGallenblase (TA2:3081) und Gallenblasengang (TA2:3101). Das resorptive Epithel (CL:1000415) der Schleimhaut (TA2:3089) entzieht der gespeicherten Galle Elektrolyte und Wasser. Natriumaufnahme wurde an isoliertem menschlichem Gewebe nach Cholezystektomie bei Cholelithiasis gemessen. Glatte Muskelzellen (CL:0000192) der Blasenwand (TA2:3088) und der biliären Schließmuskeln (TA2:3107 und TA2:3112) steuern Speicherung und Abgabe. Die Galle gelangt über Hauptgallengang (TA2:3103), Ampulle (TA2:3111) und große Papille (TA2:2955) ins Duodenum (TA2:2944). Die quantitative Aufteilung der Eindickung und Entleerung auf Wandabschnitte und Zelltypen ist unbelegt.\n\nDünndarm und Rückfluss. Menschliche Perfusionsversuche belegen aktive Aufnahme konjugierter Gallensäuren im Ileum (TA2:2959) und passive Aufnahme im Jejunum (TA2:2958). Enterozyten (CL:0019033) im terminalen Ileum (TA2:2961) tragen ASBT. Die resorbierten Gallensäuren gelangen über die Pfortader (TA2:5092) zurück zur Leber. Die Aufteilung des rückgeführten Taurocholats auf einzelne menschliche Darmabschnitte und Zelltypen ist für den Arbeitspunkt unbelegt. Für die glatte Muskulatur der Gallenblase und Schließmuskeln fehlt ein ortsspezifisches verlinkbares Zellprofil.\n\nEin eigenes Katalogziel fehlt für Leberläppchen (TA2:3060), Interlobuläre Gallengänge (TA2:3064), Extrahepatische Gallenwege (TA2:3091), Gallenblasenschleimhaut (TA2:3089), Gallenblasenmuskulatur (TA2:3088), Schließmuskel des Gallengangs (TA2:3107), Große Duodenalpapille (TA2:2955), Gallenkanälchen (FMA:17547).",
+    "messwerte": [
+      {
+        "id": "taurocholate",
+        "label": "Taurocholat im Assay",
+        "einheit": "µmol/L",
+        "beispiel": 50,
+        "quelle": {
+          "werk": "Pedersen et al., Early Identification of Clinically Relevant Drug Interactions With the Human Bile Salt Export Pump",
+          "fundstelle": "Materials and Methods, BSEP vesicle assay und Results, Abb. 2B",
+          "url": "https://doi.org/10.1093/toxsci/kft197",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.8,
+          "max": 100,
+          "bezug": "In-vitro-Assay mit invertierten Membranvesikeln aus Sf9-Insektenzellen mit humanem BSEP; geprüfte Substratkonzentrationen.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "km",
+        "label": "Michaelis-Konstante",
+        "einheit": "µmol/L",
+        "beispiel": 17.8,
+        "quelle": {
+          "werk": "Pedersen et al., Early Identification of Clinically Relevant Drug Interactions With the Human Bile Salt Export Pump",
+          "fundstelle": "Materials and Methods, BSEP vesicle assay und Results, Abb. 2B",
+          "url": "https://doi.org/10.1093/toxsci/kft197",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 17.8,
+          "max": 17.8,
+          "bezug": "In-vitro-Assay mit invertierten Membranvesikeln aus Sf9-Insektenzellen mit humanem BSEP; Punktschätzer des Fits.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "vmax",
+        "label": "Maximale Transportrate",
+        "einheit": "pmol/(min·mg Protein)",
+        "beispiel": 286.2,
+        "quelle": {
+          "werk": "Pedersen et al., Early Identification of Clinically Relevant Drug Interactions With the Human Bile Salt Export Pump",
+          "fundstelle": "Materials and Methods, BSEP vesicle assay und Results, Abb. 2B",
+          "url": "https://doi.org/10.1093/toxsci/kft197",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 286.2,
+          "max": 286.2,
+          "bezug": "In-vitro-Assay mit invertierten Membranvesikeln aus Sf9-Insektenzellen mit humanem BSEP; Punktschätzer des Fits.",
+          "art": "studie"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "taurocholateFlux",
+        "label": "ATP-abhängige Taurocholat-Transportrate",
+        "einheit": "pmol/(min·mg Protein)",
+        "beispiel": 211.06194690265488,
+        "quelle": {
+          "werk": "Pedersen et al., Early Identification of Clinically Relevant Drug Interactions With the Human Bile Salt Export Pump",
+          "fundstelle": "Materials and Methods, BSEP vesicle assay und Results, Abb. 2B",
+          "url": "https://doi.org/10.1093/toxsci/kft197",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 10,
+          "max": 240,
+          "bezug": "In-vitro-Assay mit invertierten Membranvesikeln aus Sf9-Insektenzellen mit humanem BSEP; niedrigster und höchster Mittelwert grafisch gerundet aus Abb. 2B.",
+          "art": "studie"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "NTCP (SLC10A1) nimmt konjugierte Gallensalze zusammen mit Natrium aus dem sinusoidalen Blut auf.",
+        "quelle": {
+          "werk": "UniProtKB (Swiss-Prot), SLC10A1 (Q14973)",
+          "fundstelle": "Homo sapiens, Function",
+          "url": "https://www.uniprot.org/uniprotkb/Q14973/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "OATP1B1 (SLCO1B1) trägt natriumunabhängig zur Aufnahme organischer Anionen bei, darunter Taurocholat.",
+        "quelle": {
+          "werk": "UniProtKB (Swiss-Prot), SLCO1B1 (Q9Y6L6)",
+          "fundstelle": "Homo sapiens, Function",
+          "url": "https://www.uniprot.org/uniprotkb/Q9Y6L6/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "BSEP (ABCB11) exportiert Gallensalze ATP-abhängig in den Gallenkanalikulus.",
+        "quelle": {
+          "werk": "UniProtKB (Swiss-Prot), ABCB11 (O95342)",
+          "fundstelle": "Homo sapiens, Function",
+          "url": "https://www.uniprot.org/uniprotkb/O95342/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "MRP2 (ABCC2) sezerniert ATP-abhängig organische Konjugate in den Gallenkanalikulus, darunter Bilirubinglucuronide.",
+        "quelle": {
+          "werk": "UniProtKB (Swiss-Prot), ABCC2 (Q92887)",
+          "fundstelle": "Homo sapiens, Function",
+          "url": "https://www.uniprot.org/uniprotkb/Q92887/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Gallensäuren aktivieren den nukleären Rezeptor FXR (NR1H4).",
+        "quelle": {
+          "werk": "UniProtKB (Swiss-Prot), NR1H4 (Q96RI1)",
+          "fundstelle": "Homo sapiens, Function",
+          "url": "https://www.uniprot.org/uniprotkb/Q96RI1/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Ileale FXR-Aktivierung induziert FGF19. Das Signal dämpft die CYP7A1-Expression in der Leber.",
+        "quelle": {
+          "werk": "Holt et al. (2003), Definition of a novel growth factor-dependent signal cascade for the suppression of bile acid biosynthesis",
+          "fundstelle": "FXR-vermittelte FGF19-Induktion und Repression der CYP7A1-Expression",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC196131/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "CYP7A1 katalysiert die Cholesterin-7α-Hydroxylierung im klassischen Gallensäuresyntheseweg.",
+        "quelle": {
+          "werk": "UniProtKB (Swiss-Prot), CYP7A1 (P22680)",
+          "fundstelle": "Homo sapiens, Function",
+          "url": "https://www.uniprot.org/uniprotkb/P22680/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Für BSEP (ABCB11, UniProt O95342) beschreibt v = Vmax × [Taurocholat] / (Km + [Taurocholat]) die Sättigung des ATP-abhängigen Transports.",
+        "quelle": {
+          "werk": "Pedersen et al., Early Identification of Clinically Relevant Drug Interactions With the Human Bile Salt Export Pump",
+          "fundstelle": "Materials and Methods, BSEP vesicle assay und Results, Abb. 2B",
+          "url": "https://doi.org/10.1093/toxsci/kft197",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "leber-hepatozyt",
+        "zelltyp": "hepatozyt",
+        "label": "Hepatozyt",
+        "molekuele": [
+          "CYP3A4"
+        ],
+        "rolle": "Zellprofil des hepatischen Aufnahme-, Synthese- und Sekretionsorts. CYP3A4 ist ein Profilanker."
+      },
+      {
+        "paket": "cholangiocyt",
+        "zelltyp": "cholangiocyt",
+        "label": "Cholangiozyt (CL:1000488)",
+        "molekuele": [
+          "cftr"
+        ],
+        "rolle": "Modifiziert die Primärgalle durch Gangsekretion. CFTR verknüpft das Gangepithelprofil.",
+        "quelle": {
+          "werk": "Hohenester et al., A biliary HCO₃⁻ umbrella constitutes a protective mechanism against bile acid-induced injury in human cholangiocytes",
+          "fundstelle": "Abstract und Methods, humane Cholangiozyten-Zelllinie mit AE2-Knockdown",
+          "url": "https://epub.ub.uni-muenchen.de/16827/1/10_1159_000324687.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "paket": "gallenblase-resorptionszelle",
+        "zelltyp": "gallenblase-resorptionszelle",
+        "label": "Resorptive Gallenblasenepithelzelle (CL:1000415)",
+        "molekuele": [
+          "ATP1A1"
+        ],
+        "rolle": "Resorbiert Elektrolyte und trägt zur Eindickung bei. ATP1A1 verknüpft das Resorptionsprofil.",
+        "quelle": {
+          "werk": "The effect of secretin on sodium ion absorption by the isolated human gallbladder",
+          "fundstelle": "Abstract, Natriumfluss durch isolierte menschliche Gallenblasenschleimhaut nach Cholezystektomie bei Cholelithiasis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2520625/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "paket": "duenndarm-enterozyt",
+        "zelltyp": "enterozyt",
+        "label": "Enterozyt (CL:0019033)",
+        "molekuele": [
+          "ATP1A1"
+        ],
+        "rolle": "Enterozyten des terminalen Ileums nehmen Gallensäuren über ASBT auf. ATP1A1 verknüpft das erhaltene Dünndarmprofil.",
+        "quelle": {
+          "werk": "Human ileal bile acid transporter gene ASBT (SLC10A2) is transactivated by the glucocorticoid receptor",
+          "fundstelle": "Methods und Results, ASBT-Protein in Biopsien des terminalen Ileums",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1773940/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Leber",
+        "ta2": "TA2:3023",
+        "ziel": "TA2:3023:M",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Rechter Lebergang",
+        "ta2": "TA2:3093",
+        "ziel": "female:node:510",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Linker Lebergang",
+        "ta2": "TA2:3096",
+        "ziel": "female:node:511",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Gemeinsamer Lebergang",
+        "ta2": "TA2:3092",
+        "ziel": "female:node:512",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Gallenblasengang",
+        "ta2": "TA2:3101",
+        "ziel": "female:node:519",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Gallenblase",
+        "ta2": "TA2:3081",
+        "ziel": "TA2:3081:M",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Hauptgallengang",
+        "ta2": "TA2:3103",
+        "ziel": "TA2:3103:M",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Hepatopankreatische Ampulle",
+        "ta2": "TA2:3111",
+        "ziel": "female:node:514",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Schließmuskel der Ampulle",
+        "ta2": "TA2:3112",
+        "ziel": "female:node:502",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Duodenum",
+        "ta2": "TA2:2944",
+        "ziel": "TA2:2944:M",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Jejunum",
+        "ta2": "TA2:2958",
+        "ziel": "TA2:2958:M",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Ileum",
+        "ta2": "TA2:2959",
+        "ziel": "female:node:506",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Terminales Ileum",
+        "ta2": "TA2:2961",
+        "ziel": "female:node:507",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Pfortader",
+        "ta2": "TA2:5092",
+        "ziel": "female:node:798",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
+          "fundstelle": "Caput XI, Vena portae hepatis 5092",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "regler": "taurocholate",
+    "einordnung_quellen": [
+      {
+        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+        "fundstelle": "Caput V, Duodenum 2944, Papilla major 2955, Jejunum 2958, Ileum 2959 und Pars terminalis 2961, Hepar 3023, Lobuli 3060, Ductus biliferi 3064, Gallenblase und Gallenwege 3081–3112",
+        "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
+        "fundstelle": "Caput XI, Vena portae hepatis 5092",
+        "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Foundational Model of Anatomy, EBI OLS",
+        "fundstelle": "Bile canaliculus, FMA:17547",
+        "url": "https://www.ebi.ac.uk/ols4/api/search?q=bile%20canaliculus&ontology=fma&exact=true",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Cell Ontology",
+        "fundstelle": "CL:0000182, CL:1000488, CL:1000415, CL:0019033 und CL:0000192",
+        "url": "https://raw.githubusercontent.com/obophenotype/cell-ontology/master/cl.obo",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Canalicular bile production in man",
+        "fundstelle": "Abstract, Erythritol-Clearance und Gallefluss nach Gallensteinoperation bei liegender T-Drainage",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1122919/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Boyer und Bloomer, Canalicular Bile Secretion in Man",
+        "fundstelle": "Abstract, Mannitol-Clearance und kanalikulärer Fluss nach Cholezystektomie",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC301617/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Hohenester et al., A biliary HCO₃⁻ umbrella constitutes a protective mechanism against bile acid-induced injury in human cholangiocytes",
+        "fundstelle": "Abstract und Methods, humane Cholangiozyten-Zelllinie mit AE2-Knockdown",
+        "url": "https://epub.ub.uni-muenchen.de/16827/1/10_1159_000324687.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "The effect of secretin on sodium ion absorption by the isolated human gallbladder",
+        "fundstelle": "Abstract, Natriumfluss durch isolierte menschliche Gallenblasenschleimhaut nach Cholezystektomie bei Cholelithiasis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2520625/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "The Concentration of Biliary Constituents in the Human Gall-Bladder",
+        "fundstelle": "Vergleich menschlicher Leber- und Blasengalle, Tabelle 2 und Summary",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5971879/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Krag und Phillips, Active and Passive Bile Acid Absorption in Man",
+        "fundstelle": "Abstract und Tabelle IV, Perfusion von Ileum und Jejunum gesunder Freiwilliger",
+        "url": "https://www.jci.org/articles/view/107720",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Human ileal bile acid transporter gene ASBT (SLC10A2) is transactivated by the glucocorticoid receptor",
+        "fundstelle": "Methods und Results, ASBT-Protein in Biopsien des terminalen Ileums",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1773940/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Dynamics of the enterohepatic circulation of bile acids in healthy humans",
+        "fundstelle": "Introduction und Modellbeschreibung, Gallenblase, Darmpassage und Pfortaderrückfluss",
+        "url": "https://journals.physiology.org/doi/full/10.1152/ajpgi.00476.2020",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Methods to Evaluate Biliary Excretion of Drugs in Humans",
+        "fundstelle": "Physiology of bile secretion, Passage in Duodenum, Blasenspeicherung und Sphinkterfunktion",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2572858/",
+        "abrufdatum": "2026-12-25"
+      }
+    ]
+  }
+}

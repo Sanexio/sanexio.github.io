@@ -1,0 +1,443 @@
+{
+  "organsysteme": [
+    "atmung"
+  ],
+  "id": "saeure-basen",
+  "label": "Säure-Basen-Haushalt",
+  "form": "Regelkreis",
+  "beziehungsart": "Verhältnis zweier Gegenspieler",
+  "begruendung": "Der pH folgt dem Logarithmus des Verhältnisses von Bikarbonat zu gelöstem CO₂. Bei konstanten übrigen Größen wirken Zähler und Nenner entgegengesetzt.",
+  "formel": "pH = pK′ + log₁₀([HCO₃⁻] / (α × PaCO₂))",
+  "einordnung": "Jede Kurve zeigt den PaCO₂-Effekt bei gewähltem Bikarbonat. Bei 80 mmHg lassen sich 24 mmol/L ohne Kompensation, etwa 28 akut und etwa 38 chronisch vergleichen. Die Regler erlauben die manuelle Einstellung beider Größen. Der pH ergibt sich aus dem Verhältnis von Bikarbonat zu gelöstem CO₂. Erythrozyten vermitteln den CO₂-Transport, die Lunge reguliert die CO₂-Abgabe und die Nierentubuli regulieren Bikarbonatrückgewinnung und Säureausscheidung. Die molekulare Kette nennt die beteiligten Strukturen und die belegten Anteile der Tubulussegmente.",
+  "rueckwirkung": [
+    "− Ein pH-Abfall stimuliert die Ventilation. Die stärkere Abatmung von CO₂ hebt den pH in Richtung seines Ausgangswerts.",
+    "− Bei anhaltendem respiratorischem pH-Abfall erhöhen die Nieren die Netto-Säureausscheidung und das Plasma-Bikarbonat."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Occhipinti und Boron (2015), Mathematical modeling of acid-base physiology",
+    "fundstelle": "Gl. 4 und arterielles Referenzbeispiel, Abschnitt zur Regulation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666298/",
+    "abrufdatum": "2026-12-24"
+  },
+  "messwerte": [
+    {
+      "id": "co2",
+      "label": "Arterieller CO₂-Partialdruck",
+      "einheit": "mmHg",
+      "normalwert": 40,
+      "bereich": {
+        "min": 30,
+        "max": 80,
+        "bezug": "Lehrintervall der isobikarbonatischen Kurve"
+      },
+      "quelle": {
+        "werk": "Manual of Clinical Problems in Pulmonary Medicine, 7. Auflage",
+        "fundstelle": "S. 46, Abb. 1a, CO₂-Intervall bei konstantem Bikarbonat",
+        "url": "https://ndl.ethernet.edu.et/bitstream/123456789/21724/1/1900.pdf#page=46",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "bicarbonate",
+      "label": "Bikarbonat",
+      "einheit": "mmol/L",
+      "normalwert": 24,
+      "bereich": {
+        "min": 10,
+        "max": 40,
+        "bezug": "Lehrbereich für metabolische Änderungen und Kompensation"
+      },
+      "quelle": {
+        "werk": "Occhipinti und Boron (2015), Mathematical modeling of acid-base physiology",
+        "fundstelle": "Gl. 4 und arterielles Referenzbeispiel, Abschnitt zur Regulation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666298/",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "alpha",
+      "label": "Löslichkeit von CO₂",
+      "einheit": "mmol/(L·mmHg)",
+      "normalwert": 0.03,
+      "bereich": {
+        "min": 0.03,
+        "max": 0.03,
+        "bezug": "Fixierter Modellbezug"
+      },
+      "quelle": {
+        "werk": "Occhipinti und Boron (2015), Mathematical modeling of acid-base physiology",
+        "fundstelle": "Gl. 4 und arterielles Referenzbeispiel, Abschnitt zur Regulation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666298/",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "pk",
+      "label": "Scheinbarer pK′",
+      "einheit": "1",
+      "normalwert": 6.1,
+      "bereich": {
+        "min": 6.1,
+        "max": 6.1,
+        "bezug": "Fixierter Modellbezug"
+      },
+      "quelle": {
+        "werk": "Occhipinti und Boron (2015), Mathematical modeling of acid-base physiology",
+        "fundstelle": "Gl. 4 und arterielles Referenzbeispiel, Abschnitt zur Regulation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666298/",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "dissolved",
+      "label": "Gelöstes CO₂",
+      "einheit": "mmol/L",
+      "normalwert": 1.2,
+      "bereich": {
+        "min": 0.9,
+        "max": 2.4,
+        "bezug": "Berechnetes Intervall aus α und PaCO₂"
+      },
+      "quelle": {
+        "werk": "Occhipinti und Boron (2015), Mathematical modeling of acid-base physiology",
+        "fundstelle": "Gl. 4 und arterielles Referenzbeispiel, Abschnitt zur Regulation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666298/",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "ph",
+      "label": "Arterieller pH",
+      "einheit": "1",
+      "normalwert": 7.401029995663981,
+      "bereich": {
+        "min": 6.719788758288393,
+        "max": 7.747817481888637,
+        "bezug": "Berechnete Eckwerte für beide unabhängigen Regler"
+      },
+      "quelle": {
+        "werk": "Occhipinti und Boron (2015), Mathematical modeling of acid-base physiology",
+        "fundstelle": "Gl. 4 und arterielles Referenzbeispiel, Abschnitt zur Regulation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666298/",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "chart": {
+    "min": 6.8,
+    "max": 7.8
+  },
+  "strukturverweise": {
+    "Lunge": [
+      "org1:organ:lung-left",
+      "org1:organ:lung-right",
+      "TA2:3284:R",
+      "TA2:3289:R",
+      "TA2:3293:R",
+      "TA2:3300:L",
+      "TA2:3308:L"
+    ],
+    "Lungensegmente der weiblichen Figur": [
+      "female:node:854",
+      "female:node:855",
+      "female:node:856",
+      "female:node:857",
+      "female:node:858",
+      "female:node:860",
+      "female:node:861",
+      "female:node:862",
+      "female:node:863",
+      "female:node:864",
+      "female:node:869",
+      "female:node:870",
+      "female:node:871",
+      "female:node:872",
+      "female:node:873",
+      "female:node:876",
+      "female:node:877",
+      "female:node:880",
+      "female:node:881",
+      "female:node:882"
+    ],
+    "Niere": [
+      "org1:organ:kidney-left",
+      "org1:organ:kidney-right"
+    ],
+    "Nierenrinde": [
+      "female:node:594",
+      "female:node:599"
+    ]
+  },
+  "katalogluecken": [
+    "Erythrozyten",
+    "Sammelrohr"
+  ],
+  "molekularkette": {
+    "label": "Bicarbonatpuffer und arterieller pH",
+    "einordnung": "Die Henderson–Hasselbalch-Gleichung berechnet den arteriellen pH aus dem Verhältnis von Plasma-Bikarbonat zu gelöstem CO₂. Der Regler variiert PaCO₂ bei festem Bikarbonat. Die Pufferbasen umfassen Bikarbonat und protonenbindende Formen der Nichtbikarbonatpuffer, vor allem Proteine und in kleinerem Umfang Phosphat. Ihre Konzentrationssumme und die Pufferkapazität sind verschiedene Größen. Im offenen System kann die Lunge das bei der Bikarbonatpufferung entstehende CO₂ abatmen. Bei der Titration menschlicher Blutproben im geschlossenen System dominiert dagegen Hämoglobin. Für menschliches Vollblut wird sein Anteil unter diesen Bedingungen auf etwa 65 % der Pufferkapazität geschätzt. Organische und anorganische Phosphate sind kleinere erythrozytäre Puffer. Ein fester Prozentanteil von Bikarbonat oder Phosphat am arteriellen pH ist nicht belegt. In systemischen Kapillaren beschleunigt die erythrozytäre Carboanhydrase einschließlich CA II die reversible CO₂-Hydratation. AE1 tauscht Bikarbonat gegen Chlorid, Hämoglobin bindet einen Teil der frei werdenden Protonen. In den Lungenkapillaren läuft der Austausch in Gegenrichtung und CO₂ gelangt durch Kapillarendothel, Interstitium und Alveolarepithel in die Alveolen beider Lungen. In morphometrisch untersuchten normalen menschlichen Lungenpräparaten bedeckten die dünnen Typ-I-Pneumozyten 93 % der Alveolaroberfläche. Das ist ein Flächenanteil. Getrennte Anteile von Endothel, Pneumozyten und einzelnen Lungenabschnitten am arteriellen pH sind nicht belegt. In beiden Nieren gewinnen die Epithelzellen des gewundenen und geraden proximalen Tubulus zusammen den größten Teil des filtrierten Bikarbonats zurück. Die nephronphysiologische Übersicht von Imenez Silva und Mohebbi nennt etwa 70–80 % proximal, 10–15 % im dicken aufsteigenden Henle-Schenkel, 4–6 % im distalen gewundenen Tubulus und den Rest im Sammelrohr. Das sind zusammengefasste Segmentabschätzungen ohne einheitliches menschliches Messpräparat. Eine weitere Aufteilung innerhalb des proximalen Tubulus ist damit nicht belegt. Im Sammelrohr sezernieren α-Schaltzellen Protonen und geben Bikarbonat ans Blut ab. β-Schaltzellen und Pendrin-positive Nicht-A/Nicht-B-Schaltzellen vermitteln Bikarbonatsekretion ins Lumen. Die Pendrin-Abhängigkeit wurde an isoliert perfundierten kortikalen Sammelrohren alkalibelasteter Mäuse untersucht. Separate quantitative Beiträge dieser Schaltzelltypen beim Menschen sind nicht belegt. Proximale Ammoniagenese und distale Ausscheidung von Ammonium und titrierbarer Säure ermöglichen die Neubildung von Bikarbonat. Phosphat bindet dabei Protonen im Tubuluslumen. Die respiratorische Antwort auf eine metabolische Azidose senkt PaCO₂ über erhöhte alveoläre Ventilation, klinisch mit voller Ausprägung nach etwa 12–24 Stunden. Bei gesunden erwachsenen Männern stieg die renale Ammoniumausscheidung nach oraler Ammoniumchloridbelastung über mehrere Tage. Auch die renale Anpassung an anhaltendes CO₂ ist langsamer: Für die Einstellung des neuen Gleichgewichts nach 3–5 Tagen stammen die kontrollierten Zeitverlaufsdaten von Hunden unter CO₂-Exposition. Die Kette enthält keine dynamische Kompensation und liefert keine Aufteilung des pH auf Lunge, Niere und Erythrozyten.",
+    "einordnung_quellen": [
+      {
+        "werk": "Allison, Blood Gases Made Easy (2015)",
+        "fundstelle": "Folien 10–11, Henderson–Hasselbalch-Gleichung und arterielles Normalbeispiel",
+        "url": "https://cms.ifcc.org/media/406973/TREVOR_ALLISON_PoCT_2015_MX.pdf#page=11",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Siggaard-Andersen und Fogh-Andersen, Base excess or buffer base (1995)",
+        "fundstelle": "S. 123–126, Definition der Pufferbasen und Beiträge der Nichtbikarbonatpuffer",
+        "url": "https://siggaard-andersen.dk/BaseExcessOrBufferBase.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Bellelli, Blood buffers: The viewpoint of a biochemist (2025)",
+        "fundstelle": "Abschnitt zur Pufferkapazität des menschlichen Bluts bei geschlossener Titration, Schätzung des Hämoglobinanteils und Beitrag von Phosphaten",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12051385/pdf/#page=2",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Ellison et al., Buffer Capacities of Human Blood and Plasma (1958)",
+        "fundstelle": "S. 452–461, Titration menschlicher Vollblut- und Plasmaproben",
+        "url": "https://www.researchgate.net/publication/285667274_Buffer_Capacities_of_Human_Blood_and_Plasma",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Swietach et al., Hydrogen ion dynamics in human red blood cells (2010)",
+        "fundstelle": "Abstract und Einleitung, isolierte menschliche Erythrozyten, AE1 und Carboanhydrase",
+        "url": "https://laser.ceb.cam.ac.uk/system/files/documents/pdf-hydrogen-ion-dynamics-in-human-red-blood-cells.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Rapid Cl−/HCO₃− exchange kinetics of AE1 in HEK293 cells and hereditary stomatocytosis red blood cells (2013)",
+        "fundstelle": "Abb. 1, CA II und Richtung des Chloridshifts in Gewebe und Lunge",
+        "url": "https://journals.physiology.org/doi/full/10.1152/ajpcell.00142.2013",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Knudsen und Ochs, The micromechanics of lung alveoli (2018)",
+        "fundstelle": "Abschnitt zur alveolären Architektur, Epithel, Interstitium und Kapillarendothel als Diffusionsbarriere",
+        "url": "https://link.springer.com/content/pdf/10.1007/s00418-018-1747-9.pdf#page=2",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Crapo et al., Cell number and cell characteristics of the normal human lung (1982)",
+        "fundstelle": "Abstract, morphometrische Flächenaufteilung normaler menschlicher Lungen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7103258/?dopt=Abstract",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Imenez Silva und Mohebbi, Kidney metabolism and acid–base control: back to the basics (2022)",
+        "fundstelle": "Abschnitte zur segmentalen Bikarbonatrückresorption, Ammoniagenese, Phosphat und Sammelrohr",
+        "url": "https://link.springer.com/article/10.1007/s00424-022-02696-6",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Wagner et al., Renal Vacuolar H⁺-ATPase (2004)",
+        "fundstelle": "Abschnitt zu Schaltzellen, Typ A und Pendrin in Nicht-Typ-A-Zellen, kortikale Sammelrohre der Maus",
+        "url": "https://journals.physiology.org/doi/full/10.1152/physrev.00045.2003",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Hamm, Nakhoul und Hering-Smith, Acid-Base Homeostasis (2015)",
+        "fundstelle": "Abschnitte Physiologic Responses to Acid–Base Disorders und Respiratory Compensation, klinischer Verlauf und offener Bikarbonatpuffer",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4670772/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Sartorius, Roemmelt und Pitts, The renal regulation of acid-base balance in man (1949)",
+        "fundstelle": "Methoden und Abb. 1, serieller Urin nach oraler Ammoniumchloridbelastung bei gesunden erwachsenen Männern",
+        "url": "https://www.jci.org/articles/view/102087",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "González et al., Secondary Response to Chronic Respiratory Acidosis in Humans: A Prospective Study (2018)",
+        "fundstelle": "Einleitung, kontrollierte Zeitverlaufsdaten an Hunden; Methoden der Humanstudie im stabilen Gleichgewicht",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6127438/pdf/#page=2",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "c(CO₂, gelöst) = α × PaCO₂",
+        "quelle": {
+          "werk": "Allison, IFCC POCT (2015)",
+          "fundstelle": "Folie 11, Normalwerte und Henderson–Hasselbalch-Beispiel",
+          "url": "https://cms.ifcc.org/media/406973/TREVOR_ALLISON_PoCT_2015_MX.pdf#page=11",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "pH = pK′ + log₁₀([HCO₃⁻] / c(CO₂, gelöst))",
+        "quelle": {
+          "werk": "Allison, IFCC POCT (2015)",
+          "fundstelle": "Folie 11, Normalwerte und Henderson–Hasselbalch-Beispiel",
+          "url": "https://cms.ifcc.org/media/406973/TREVOR_ALLISON_PoCT_2015_MX.pdf#page=11",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "co2",
+        "label": "Arterieller CO₂-Partialdruck",
+        "einheit": "mmHg",
+        "beispiel": 40,
+        "bereich": {
+          "min": 35,
+          "max": 45,
+          "art": "norm",
+          "bezug": "Blutgasreferenz für Erwachsene."
+        },
+        "quelle": {
+          "werk": "Allison, IFCC POCT (2015)",
+          "fundstelle": "Folie 11, Normalwerte und Henderson–Hasselbalch-Beispiel",
+          "url": "https://cms.ifcc.org/media/406973/TREVOR_ALLISON_PoCT_2015_MX.pdf#page=11",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "bicarbonate",
+        "label": "Plasmabicarbonat",
+        "einheit": "mmol/L",
+        "beispiel": 24,
+        "bereich": {
+          "min": 22,
+          "max": 26,
+          "art": "norm",
+          "bezug": "Blutgasreferenz für Erwachsene."
+        },
+        "quelle": {
+          "werk": "Allison, IFCC POCT (2015)",
+          "fundstelle": "Folie 11, Normalwerte und Henderson–Hasselbalch-Beispiel",
+          "url": "https://cms.ifcc.org/media/406973/TREVOR_ALLISON_PoCT_2015_MX.pdf#page=11",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "alpha",
+        "label": "CO₂-Löslichkeitskoeffizient",
+        "einheit": "mmol/(L·mmHg)",
+        "beispiel": 0.03,
+        "bereich": {
+          "min": 0.03,
+          "max": 0.03,
+          "art": "modell",
+          "bezug": "Konstante der Blutgasrechnung."
+        },
+        "quelle": {
+          "werk": "Allison, IFCC POCT (2015)",
+          "fundstelle": "Folie 11, Normalwerte und Henderson–Hasselbalch-Beispiel",
+          "url": "https://cms.ifcc.org/media/406973/TREVOR_ALLISON_PoCT_2015_MX.pdf#page=11",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "pk",
+        "label": "Apparenter pK′ des Bicarbonatpuffers",
+        "einheit": "1",
+        "beispiel": 6.1,
+        "bereich": {
+          "min": 6.1,
+          "max": 6.1,
+          "art": "modell",
+          "bezug": "Konstante der Blutgasrechnung."
+        },
+        "quelle": {
+          "werk": "Allison, IFCC POCT (2015)",
+          "fundstelle": "Folie 11, Normalwerte und Henderson–Hasselbalch-Beispiel",
+          "url": "https://cms.ifcc.org/media/406973/TREVOR_ALLISON_PoCT_2015_MX.pdf#page=11",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "dissolved",
+        "label": "Gelöstes CO₂",
+        "einheit": "mmol/L",
+        "beispiel": 1.2,
+        "bereich": {
+          "min": 1.05,
+          "max": 1.35,
+          "art": "abgeleitet",
+          "bezug": "α multipliziert mit den Grenzen des PaCO₂-Referenzbereichs."
+        },
+        "quelle": {
+          "werk": "Allison, IFCC POCT (2015)",
+          "fundstelle": "Folie 11, Normalwerte und Henderson–Hasselbalch-Beispiel",
+          "url": "https://cms.ifcc.org/media/406973/TREVOR_ALLISON_PoCT_2015_MX.pdf#page=11",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "ph",
+        "label": "Arterieller pH",
+        "einheit": "1",
+        "beispiel": 7.401029995663981,
+        "bereich": {
+          "min": 7.35,
+          "max": 7.45,
+          "art": "norm",
+          "bezug": "Blutgasreferenz für Erwachsene."
+        },
+        "quelle": {
+          "werk": "Allison, IFCC POCT (2015)",
+          "fundstelle": "Folie 11, Normalwerte und Henderson–Hasselbalch-Beispiel",
+          "url": "https://cms.ifcc.org/media/406973/TREVOR_ALLISON_PoCT_2015_MX.pdf#page=11",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "erythrozyt",
+        "zelltyp": "erythrozyt",
+        "label": "Reifer Erythrozyt (FMA:62845)",
+        "molekuele": [
+          "CA2",
+          "SLC4A1"
+        ],
+        "rolle": "CA II beschleunigt die reversible CO₂-Hydratation; AE1 tauscht Bikarbonat gegen Chlorid. In der Lungenkapillare kehrt sich der Chloridshift um und CO₂ wird zur Abatmung freigesetzt."
+      },
+      {
+        "paket": "proximaler-tubulus-epithelzelle",
+        "zelltyp": "proximaler-tubulus-epithelzelle",
+        "label": "Epithelzelle des proximalen Tubulus (FMA:70973)",
+        "molekuele": [
+          "slc9a3",
+          "slc4a4"
+        ],
+        "rolle": "NHE3 sezerniert apikal H⁺, NBCe1 führt Bikarbonat basolateral dem Blut wieder zu. Der proximale Tubulus trägt den größten Teil der Rückgewinnung."
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Oberlappen der rechten Lunge",
+        "ta2": "TA2:3284",
+        "ziel": "TA2:3284:R"
+      },
+      {
+        "label": "Mittellappen der rechten Lunge",
+        "ta2": "TA2:3289",
+        "ziel": "TA2:3289:R"
+      },
+      {
+        "label": "Unterlappen der rechten Lunge",
+        "ta2": "TA2:3293",
+        "ziel": "TA2:3293:R"
+      },
+      {
+        "label": "Oberlappen der linken Lunge",
+        "ta2": "TA2:3300",
+        "ziel": "TA2:3300:L"
+      },
+      {
+        "label": "Unterlappen der linken Lunge",
+        "ta2": "TA2:3308",
+        "ziel": "TA2:3308:L"
+      }
+    ],
+    "regler": "co2"
+  }
+}

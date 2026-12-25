@@ -1,0 +1,100 @@
+{
+  "file": "plexus-chorioideus.glb",
+  "sha256": "6b69264b5583d7c51f501343227fd477b1cd3cb6a130c191f00fa6e9ae808aad",
+  "bytes": 160888,
+  "frame": {
+    "nativeCatalogSHA256": "dc42ad77371c7b6b1332c1e631e315f19c2eedc3c3bddbda2013010ae8ffe8f2",
+    "browserCatalogSHA256": "849f281bd87a2e3744bc81de7229c3ef448c9253f81af76a7644b9e4fedb6202",
+    "toBrowserMatrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "thresholdMM": 5,
+    "anchors": [
+      {
+        "id": "TA2-641-L",
+        "nativeToBrowserP95MM": 0.0,
+        "browserToNativeP95MM": 0.0,
+        "browserGeometrySHA256": "b4b64112aa9057b3dd961df26930c59f4a8b36134f040a0ca310f05f79032e14",
+        "nativeGeometrySHA256": "b4b64112aa9057b3dd961df26930c59f4a8b36134f040a0ca310f05f79032e14",
+        "identicalBytes": true,
+        "nativePoints": 8396,
+        "browserPoints": 8396
+      },
+      {
+        "id": "TA2-641-R",
+        "nativeToBrowserP95MM": 0.0,
+        "browserToNativeP95MM": 0.0,
+        "browserGeometrySHA256": "71e90a63cf61d68461c637a46534753f09df932a00b2aba42db513d6a048f9b8",
+        "nativeGeometrySHA256": "71e90a63cf61d68461c637a46534753f09df932a00b2aba42db513d6a048f9b8",
+        "identicalBytes": true,
+        "nativePoints": 8396,
+        "browserPoints": 8396
+      },
+      {
+        "id": "TA2-552-M",
+        "nativeToBrowserP95MM": 0.0,
+        "browserToNativeP95MM": 0.0,
+        "browserGeometrySHA256": "5136af4044c65f7f1ada6f51238dcd23528a633563a633de853a58bbdaff4449",
+        "nativeGeometrySHA256": "5136af4044c65f7f1ada6f51238dcd23528a633563a633de853a58bbdaff4449",
+        "identicalBytes": true,
+        "nativePoints": 4372,
+        "browserPoints": 4372
+      },
+      {
+        "id": "TA2-1143-L",
+        "nativeToBrowserP95MM": 0.0017125095946837674,
+        "browserToNativeP95MM": 0.0017125061818134223,
+        "browserGeometrySHA256": "1b97e7c20f18208effd1bbfd522545e859d1b35e3fa104900b98e1c31dfd0d37",
+        "nativeGeometrySHA256": "22e3a07752e30b7feda12f9fd7fb72d3a17786e4b74b3c3068dd1a534ddcba72",
+        "identicalBytes": false,
+        "nativePoints": 12664,
+        "browserPoints": 12665
+      }
+    ]
+  },
+  "source": "https://github.com/Z-Anatomy/Models-of-human-anatomy/tree/bb293be456f6d2245191f37752d14ec76894740d",
+  "credit": "Z-Anatomy · Gauthier Kervyn",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "repackaging": "Nur Containerwechsel. Eckpunkte, Indizes, Farben und Orientierung übernommen.",
+  "nativePackageSHA256": "9b4599af345378ad2213b3af5210e5ae5b5dcc6058545cbeeb1b12db4766e211",
+  "structures": [
+    {
+      "id": "georest:1eccde2020e7bdd9",
+      "title": "Plexus chorioideus links",
+      "original": "Choroid plexus.l",
+      "originalSHA256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+      "triangles": 2647
+    },
+    {
+      "id": "georest:ba6f1d5f2b252df3",
+      "title": "Plexus chorioideus rechts",
+      "original": "Choroid plexus.r",
+      "originalSHA256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+      "triangles": 2647
+    }
+  ]
+}

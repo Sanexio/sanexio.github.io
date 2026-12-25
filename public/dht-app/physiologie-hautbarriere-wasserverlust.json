@@ -1,0 +1,323 @@
+{
+  "organsysteme": [
+    "haut"
+  ],
+  "id": "hautbarriere-wasserverlust",
+  "gewebe": "epithel",
+  "label": "Hautbarriere und transepidermaler Wasserverlust",
+  "form": "Kombination",
+  "beziehungsart": "Regelkennlinie",
+  "begruendung": "Die Hornschicht begrenzt den passiven Wasserfluss nach außen. Korneozyten liegen in einer Matrix aus geordneten Lipidlamellen mit Ceramiden, Cholesterin und freien Fettsäuren.",
+  "formel": "Transepidermaler Wasserverlust (TEWL) = passiver Wasserfluss pro Hautfläche",
+  "einordnung": "Die Messung erfasst den Wasserdampfgradienten über der Haut. Messstelle, Temperatur, Luftfeuchte und Schweiß können das Signal beeinflussen. Bei reproduzierbaren Bedingungen kann ein höherer TEWL auf eine durchlässigere Barriere hinweisen.",
+  "messwerte": [
+    {
+      "id": "tewl-unterarm",
+      "label": "TEWL am volaren Unterarm",
+      "einheit": "g/(m²·h)",
+      "normalwert": 9.69,
+      "bereich": {
+        "min": 6.75,
+        "max": 12.63,
+        "bezug": "Mittelwert und Band von einer Standardabweichung bei gesunden jungen Erwachsenen am volaren Unterarm.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Montero-Vilchez et al., Cutaneous homeostasis and epidermal barrier function in a young healthy Caucasian population",
+        "fundstelle": "Abstract, TEWL nach Messstelle bei gesunden jungen Erwachsenen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34001469/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Bei höherer Barrierepermeabilität kann der passive Wasserverlust zunehmen."
+      },
+      "strukturen": [
+        {
+          "name": "Epidermis"
+        },
+        {
+          "name": "Hornschicht"
+        }
+      ]
+    },
+    {
+      "id": "tewl-handflaeche",
+      "label": "TEWL an der Handfläche",
+      "einheit": "g/(m²·h)",
+      "normalwert": 49.32,
+      "bereich": {
+        "min": 34.77,
+        "max": 63.87,
+        "bezug": "Mittelwert und Band von einer Standardabweichung am selben Kollektiv. Der Vergleich gilt für dieses Messprotokoll.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Montero-Vilchez et al., Cutaneous homeostasis and epidermal barrier function in a young healthy Caucasian population",
+        "fundstelle": "Abstract, TEWL nach Messstelle bei gesunden jungen Erwachsenen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34001469/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Die Messstelle beeinflusst den Wasserfluss."
+      },
+      "strukturen": [
+        {
+          "name": "Epidermis"
+        },
+        {
+          "name": "Hornschicht"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "lipidlamelle-kurz",
+      "label": "Wiederholungsabstand der kürzeren Lipidlamellenphase",
+      "einheit": "nm",
+      "normalwert": 6.4,
+      "bereich": {
+        "min": 6.4,
+        "max": 6.4,
+        "bezug": "Abstand aus Kleinwinkel-Röntgenstreuung. Eine Lamellenphase hat einen charakteristischen periodischen Abstand.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Bouwstra et al. (1991), Structural investigations of human stratum corneum by small-angle X-ray scattering",
+        "fundstelle": "Abstract, Wiederholungsabstände der Lipidlamellen in menschlicher Hornschicht",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1748810/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Der Wert beschreibt die Anordnung der Lipide im Probenmaterial."
+      },
+      "strukturen": [
+        {
+          "name": "Hornschicht"
+        }
+      ]
+    },
+    {
+      "id": "lipidlamelle-lang",
+      "label": "Wiederholungsabstand der längeren Lipidlamellenphase",
+      "einheit": "nm",
+      "normalwert": 13.4,
+      "bereich": {
+        "min": 13.4,
+        "max": 13.4,
+        "bezug": "Zweiter periodischer Abstand in den Hornschichtproben bei Raumtemperatur.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Bouwstra et al. (1991), Structural investigations of human stratum corneum by small-angle X-ray scattering",
+        "fundstelle": "Abstract, Wiederholungsabstände der Lipidlamellen in menschlicher Hornschicht",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1748810/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Die Anordnung hängt unter anderem von der Hydratation der Probe ab."
+      },
+      "strukturen": [
+        {
+          "name": "Hornschicht"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "lamellen",
+      "label": "Lipidlamellen der Hornschicht",
+      "reiz": "Wasser diffundiert von innen zur Hautoberfläche.",
+      "rezeptor": null,
+      "signalweg": "Zwischen den Korneozyten bilden die Lipide einen diffusionshemmenden Weg.",
+      "antwort": "Eine intakte Hornschicht verringert den passiven Wasserverlust.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Bouwstra et al. (1991), Structural investigations of human stratum corneum by small-angle X-ray scattering",
+        "fundstelle": "Abstract, Wiederholungsabstände der Lipidlamellen in menschlicher Hornschicht",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1748810/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Epidermis"
+        },
+        {
+          "name": "Hornschicht"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Epidermis": [
+      "TA2:7046:detail:male",
+      "TA2:7046:detail:female"
+    ]
+  },
+  "katalogluecken": [
+    "Hornschicht",
+    "Korneozyten"
+  ],
+  "molekularkette": {
+    "label": "Wasserdiffusion durch die lipidhaltige Hornschicht",
+    "einordnung": "In der Epidermis bildet die Hornschicht die wichtigste Diffusionsbarriere für Wasser. Keratinreiche Korneozyten bilden die Ziegel, extrazelluläre Lamellen aus Ceramiden, Cholesterin und langkettigen freien Fettsäuren den Mörtel. Permeabilitätsanalysen an menschlicher Hornschicht schreiben den überwiegenden Diffusionswiderstand der Lipidmatrix zu. Korneozyten nehmen Wasser auf und quellen, tragen nach diesen Analysen aber weniger zum Widerstand bei. Eine direkt gemessene prozentuale Aufteilung zwischen beiden Komponenten ist in diesen Untersuchungen nicht belegt. Menschliche Körnerzellen beliefern die Lamellen über ABCA12 und lamelläre Granula mit Lipidvorstufen. Das ist ein Beitrag zum Aufbau der Barriere, dessen Anteil am gemessenen Wasserverlust die Lokalisationsstudie nicht quantifiziert.\n\nBei gesunden jungen Erwachsenen betrug der transepidermale Wasserverlust (TEWL) in vivo im Mittel ± Standardabweichung 9,69 ± 2,94 am volaren Unterarm, 15,16 ± 5,28 an der Wange und 49,32 ± 14,55 an der Handfläche, jeweils in g/(m²·h). Bei den menschlichen Tape-Stripping-Pilotmessungen dienten rund 10 µm und 8,0 g/(m²·h) vor Abtrag als Ausgangswerte für die Lehrrechnung. Die verbleibenden 2,5 µm sind eine Abtragsbedingung. Die Rechnung behandelt die Hornschicht als homogene Diffusionsbarriere mit konstantem Konzentrationsgefälle. Die Ergebnisgrenzen beziehen sich auf Ausgangsmittel und beobachtetes Maximum der Abtragsmessungen.",
+    "einordnung_quellen": [
+      {
+        "werk": "Micron-scale assessment of molecular lipid organization in human stratum corneum using microprobe X-ray diffraction",
+        "fundstelle": "Einleitung und Röntgenbeugung an ex vivo untersuchter menschlicher Hornschicht: Zusammensetzung und lamellare Organisation.",
+        "url": "https://www.jlr.org/article/S0022-2275%2820%2934989-0/fulltext",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Mobility of Water in Human Stratum Corneum",
+        "fundstelle": "Abstract, Discussion und Conclusions: Modellabschätzung des Widerstands von Lipid- und Korneozytenphase aus menschlichen Hornschichtdaten.",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022354916313594",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Water Distribution and Related Morphology in Human Stratum Corneum at Different Hydration Levels",
+        "fundstelle": "Einleitung sowie Diskussion zu Abb. 4 und 5: Diffusionsbarriere und Quellung der Korneozyten in ex vivo hydratisierter menschlicher Hornschicht.",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022202X15302566",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Localization of ABCA12 from Golgi apparatus to lamellar granules in human upper epidermal keratinocytes",
+        "fundstelle": "Abstract: Kolokalisation von ABCA12 und Glucosylceramid in menschlicher Epidermis und kultivierten Keratinozyten.",
+        "url": "https://doi.org/10.1111/j.1600-0625.2007.00614.x",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Montero-Vilchez et al., Cutaneous homeostasis and epidermal barrier function in a young healthy Caucasian population",
+        "fundstelle": "Tabelle 2: TEWL-Mittelwerte und Standardabweichungen an Wange, volarem Unterarm und Handfläche.",
+        "url": "https://stm.cairn.info/article/EJD_312_0176/pdf?lang=en",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "An Alternative Approach Based on Skin Electrical Impedance to Determine Transepidermal Water Loss for Skin Barrier Function Assessments",
+        "fundstelle": "Discussion: Hornschichtdicke und TEWL vor und nach Tape-Stripping.",
+        "url": "https://ousar.lib.okayama-u.ac.jp/files/public/6/69310/20250905142854630531/fulltext.pdf",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "thickness",
+        "label": "Verbleibende Hornschichtdicke",
+        "einheit": "µm",
+        "beispiel": 2.5,
+        "quelle": {
+          "werk": "An Alternative Approach Based on Skin Electrical Impedance to Determine Transepidermal Water Loss for Skin Barrier Function Assessments",
+          "fundstelle": "Discussion, Pilotmessungen der Hornschichtdicke und gemessene TEWL vor/nach Tape-Stripping",
+          "url": "https://doi.org/10.1007/s40846-025-00967-y",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 2.5,
+          "max": 10,
+          "bezug": "Tape-Stripping-Pilotmessungen an erwachsener menschlicher Haut in vivo; minimale Dicke nach Abtrag bis zur mittleren Ausgangsdicke.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "referenceThickness",
+        "label": "Mittlere Hornschichtdicke vor Abtrag",
+        "einheit": "µm",
+        "beispiel": 10,
+        "quelle": {
+          "werk": "An Alternative Approach Based on Skin Electrical Impedance to Determine Transepidermal Water Loss for Skin Barrier Function Assessments",
+          "fundstelle": "Discussion, Pilotmessungen der Hornschichtdicke und gemessene TEWL vor/nach Tape-Stripping",
+          "url": "https://doi.org/10.1007/s40846-025-00967-y",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 10,
+          "max": 10,
+          "bezug": "Tape-Stripping-Pilotmessungen an erwachsener menschlicher Haut in vivo; Mittelwert vor Tape-Stripping.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "referenceFlux",
+        "label": "Mittlerer Wasserverlust vor Abtrag",
+        "einheit": "g/(m²·h)",
+        "beispiel": 8,
+        "quelle": {
+          "werk": "An Alternative Approach Based on Skin Electrical Impedance to Determine Transepidermal Water Loss for Skin Barrier Function Assessments",
+          "fundstelle": "Discussion, Pilotmessungen der Hornschichtdicke und gemessene TEWL vor/nach Tape-Stripping",
+          "url": "https://doi.org/10.1007/s40846-025-00967-y",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 8,
+          "max": 8,
+          "bezug": "Tape-Stripping-Pilotmessungen an erwachsener menschlicher Haut in vivo; gemessener Ausgangsmittelwert.",
+          "art": "studie"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "waterFlux",
+        "label": "Transepidermaler Wasserverlust",
+        "einheit": "g/(m²·h)",
+        "beispiel": 32,
+        "quelle": {
+          "werk": "An Alternative Approach Based on Skin Electrical Impedance to Determine Transepidermal Water Loss for Skin Barrier Function Assessments",
+          "fundstelle": "Discussion, Pilotmessungen der Hornschichtdicke und gemessene TEWL vor/nach Tape-Stripping",
+          "url": "https://doi.org/10.1007/s40846-025-00967-y",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 8,
+          "max": 49.2,
+          "bezug": "Tape-Stripping-Pilotmessungen an erwachsener menschlicher Haut in vivo; Ausgangsmittelwert bis beobachtetes Maximum nach Abtrag.",
+          "art": "studie"
+        }
+      }
+    ],
+    "regler": "thickness",
+    "rechenweg": [
+      {
+        "formel": "ABCA12 (UniProt Q86UK0, Gen ABCA12) unterstützt die Bereitstellung von Glucosylceramiden über lamelläre Granula aus Körnerzellen. Die freigesetzten Lipide bilden extrazelluläre Lamellen und begrenzen den Wassertransport.",
+        "quelle": {
+          "werk": "Akiyama et al., Mutations in lipid transporter ABCA12 in harlequin ichthyosis and functional recovery by corrective gene transfer",
+          "fundstelle": "Results und Discussion, lamelläre Granula und Glucosylceramid-Verteilung",
+          "url": "https://doi.org/10.1172/JCI24834",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Wasser diffundiert aus tieferen Hautschichten durch das Stratum corneum. Für stationäre Fick-Diffusion mit konstantem D und Konzentrationsgefälle gilt J = D × Δc / L. Mit dem Ausgangspaar folgt J = Jref × Lref / L.",
+        "quelle": {
+          "werk": "Schwindt, Wilhelm und Maibach, Water Diffusion Characteristics of Human Stratum Corneum at Different Anatomical Sites In Vivo",
+          "fundstelle": "Abstract, Fick-Diffusion und Zusammenhang von TEWL und abgetragener Hornschicht",
+          "url": "https://doi.org/10.1046/j.1523-1747.1998.00321.x",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "epidermis-granulosum-keratinozyt",
+        "zelltyp": "epidermis-granulosum-keratinozyt",
+        "label": "Körnerzelle der Epidermis",
+        "rolle": "Liefert über lamelläre Granula die Lipide für die extrazelluläre Wasserbarriere.",
+        "molekuele": [
+          "ABCA12"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Epidermis",
+        "ta2": "TA2:7046",
+        "ziel": "TA2:7046:detail:male"
+      }
+    ]
+  }
+}

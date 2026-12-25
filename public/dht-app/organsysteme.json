@@ -1,0 +1,311 @@
+{
+  "figures": {
+    "m": {
+      "files": [
+        "organ.glb"
+      ],
+      "systems": [
+        {
+          "id": "verdauung",
+          "title": "Verdauungstrakt",
+          "ids": [
+            "modelle/viszera/TA2-2780-M/lod0.glb",
+            "modelle/viszera/TA2-2781-M/lod0.glb",
+            "modelle/viszera/TA2-2790-M/lod0.glb",
+            "modelle/viszera/TA2-2800-L/lod0.glb",
+            "modelle/viszera/TA2-2800-R/lod0.glb",
+            "modelle/viszera/TA2-2805-L/lod0.glb",
+            "modelle/viszera/TA2-2805-R/lod0.glb",
+            "modelle/viszera/TA2-2806-L/lod0.glb",
+            "modelle/viszera/TA2-2806-R/lod0.glb",
+            "modelle/viszera/TA2-2807-L/lod0.glb",
+            "modelle/viszera/TA2-2807-R/lod0.glb",
+            "modelle/viszera/TA2-2810-L/lod0.glb",
+            "modelle/viszera/TA2-2810-R/lod0.glb",
+            "modelle/viszera/TA2-2811-L/lod0.glb",
+            "modelle/viszera/TA2-2811-R/lod0.glb",
+            "modelle/viszera/TA2-2820-M/lod0.glb",
+            "modelle/viszera/TA2-2862-M/lod0.glb",
+            "modelle/viszera/TA2-2875-M/lod0.glb",
+            "modelle/viszera/TA2-2879-M/lod0.glb",
+            "modelle/viszera/TA2-2887-M/lod0.glb",
+            "modelle/viszera/TA2-2914-M/lod0.glb",
+            "modelle/viszera/TA2-2944-M/lod0.glb",
+            "modelle/viszera/TA2-2958-M/lod0.glb",
+            "modelle/viszera/TA2-2976-M/lod0.glb",
+            "modelle/viszera/TA2-2982-M/lod0.glb",
+            "modelle/viszera/TA2-2984-M/lod0.glb",
+            "modelle/viszera/TA2-2986-M/lod0.glb",
+            "modelle/viszera/TA2-2987-M/lod0.glb",
+            "modelle/viszera/TA2-2994-M/lod0.glb",
+            "modelle/viszera/TA2-2995-M/lod0.glb",
+            "modelle/viszera/TA2-2996-M/lod0.glb",
+            "modelle/viszera/TA2-3744-M/lod0.glb",
+            "modelle/viszera/TA2-3749-M/lod0.glb",
+            "modelle/viszera/TA2-3750-M/lod0.glb",
+            "modelle/viszera/TA2-3757-M/lod0.glb",
+            "org1/stomach.glb"
+          ]
+        },
+        {
+          "id": "leber-galle-pankreas",
+          "title": "Leber, Galle und Pankreas",
+          "ids": [
+            "modelle/viszera/TA2-3023-M/lod0.glb",
+            "modelle/viszera/TA2-3068-M/lod0.glb",
+            "modelle/viszera/TA2-3069-M/lod0.glb",
+            "modelle/viszera/TA2-3071-M/lod0.glb",
+            "modelle/viszera/TA2-3073-M/lod0.glb",
+            "modelle/viszera/TA2-3076-M/lod0.glb",
+            "modelle/viszera/TA2-3077-M/lod0.glb",
+            "modelle/viszera/TA2-3079-M/lod0.glb",
+            "modelle/viszera/TA2-3080-M/lod0.glb",
+            "modelle/viszera/TA2-3081-M/lod0.glb",
+            "modelle/viszera/TA2-3103-M/lod0.glb",
+            "modelle/viszera/TA2-3114-M/lod0.glb",
+            "modelle/viszera/TA2-3129-M/lod0.glb",
+            "modelle/viszera/TA2-3131-M/lod0.glb"
+          ]
+        },
+        {
+          "id": "atmung",
+          "title": "Atmungsorgane",
+          "ids": [
+            "modelle/viszera/TA2-3158-M/lod0.glb",
+            "modelle/viszera/TA2-3190-M/lod0.glb",
+            "modelle/viszera/TA2-3213-M/lod0.glb",
+            "modelle/viszera/TA2-3237-R/lod0.glb",
+            "modelle/viszera/TA2-3238-R/lod0.glb",
+            "modelle/viszera/TA2-3239-R/lod0.glb",
+            "modelle/viszera/TA2-3240-R/lod0.glb",
+            "modelle/viszera/TA2-3241-R/lod0.glb",
+            "modelle/viszera/TA2-3242-R/lod0.glb",
+            "modelle/viszera/TA2-3243-R/lod0.glb",
+            "modelle/viszera/TA2-3244-R/lod0.glb",
+            "modelle/viszera/TA2-3245-R/lod0.glb",
+            "modelle/viszera/TA2-3246-R/lod0.glb",
+            "modelle/viszera/TA2-3247-R/lod0.glb",
+            "modelle/viszera/TA2-3248-R/lod0.glb",
+            "modelle/viszera/TA2-3249-R/lod0.glb",
+            "modelle/viszera/TA2-3250-R/lod0.glb",
+            "modelle/viszera/TA2-3251-R/lod0.glb",
+            "modelle/viszera/TA2-3252-L/lod0.glb",
+            "modelle/viszera/TA2-3253-L/lod0.glb",
+            "modelle/viszera/TA2-3254-L/lod0.glb",
+            "modelle/viszera/TA2-3255-L/lod0.glb",
+            "modelle/viszera/TA2-3256-L/lod0.glb",
+            "modelle/viszera/TA2-3257-L/lod0.glb",
+            "modelle/viszera/TA2-3258-L/lod0.glb",
+            "modelle/viszera/TA2-3259-L/lod0.glb",
+            "modelle/viszera/TA2-3260-L/lod0.glb",
+            "modelle/viszera/TA2-3261-L/lod0.glb",
+            "modelle/viszera/TA2-3262-L/lod0.glb",
+            "modelle/viszera/TA2-3263-L/lod0.glb",
+            "modelle/viszera/TA2-3264-L/lod0.glb",
+            "modelle/viszera/TA2-3284-R/lod0.glb",
+            "modelle/viszera/TA2-3289-R/lod0.glb",
+            "modelle/viszera/TA2-3293-R/lod0.glb",
+            "modelle/viszera/TA2-3300-L/lod0.glb",
+            "modelle/viszera/TA2-3308-L/lod0.glb",
+            "modelle/viszera/TA2-3322-M/lod0.glb"
+          ]
+        },
+        {
+          "id": "harnorgane",
+          "title": "Harnorgane",
+          "ids": [
+            "look1/kidney-left.glb",
+            "look1/kidney-right.glb",
+            "modelle/viszera/TA2-3394-L/lod0.glb",
+            "modelle/viszera/TA2-3394-R/lod0.glb",
+            "modelle/viszera/TA2-3401-M/lod0.glb",
+            "modelle/viszera/TA2-3425-M/lod0.glb"
+          ]
+        },
+        {
+          "id": "fortpflanzung",
+          "title": "Fortpflanzungsorgane",
+          "ids": [
+            "modelle/viszera/TA2-3576-L/lod0.glb",
+            "modelle/viszera/TA2-3576-R/lod0.glb",
+            "modelle/viszera/TA2-3603-L/lod0.glb",
+            "modelle/viszera/TA2-3603-R/lod0.glb",
+            "modelle/viszera/TA2-3621-L/lod0.glb",
+            "modelle/viszera/TA2-3621-R/lod0.glb",
+            "modelle/viszera/TA2-3631-L/lod0.glb",
+            "modelle/viszera/TA2-3631-R/lod0.glb",
+            "modelle/viszera/TA2-3636-L/lod0.glb",
+            "modelle/viszera/TA2-3636-R/lod0.glb",
+            "modelle/viszera/TA2-3637-M/lod0.glb",
+            "modelle/viszera/TA2-3668-M/lod0.glb",
+            "modelle/viszera/TA2-3678-M/lod0.glb",
+            "modelle/viszera/TA2-3681-M/lod0.glb"
+          ]
+        },
+        {
+          "id": "herz",
+          "title": "Herz",
+          "ids": [
+            "org1/heart.glb"
+          ]
+        },
+        {
+          "id": "endokrin",
+          "title": "Endokrine Organe",
+          "ids": [
+            "modelle/viszera/TA2-3855-M/lod0.glb",
+            "modelle/viszera/TA2-3859-M/lod0.glb",
+            "modelle/viszera/TA2-3862-M/lod0.glb",
+            "modelle/viszera/TA2-3863-M/lod0.glb",
+            "modelle/viszera/TA2-3874-L/lod0.glb",
+            "modelle/viszera/TA2-3874-R/lod0.glb"
+          ]
+        },
+        {
+          "id": "lymphatisch",
+          "title": "Lymphatische Organe",
+          "ids": [
+            "org1/spleen.glb"
+          ]
+        },
+        {
+          "id": "gehirn",
+          "title": "Gehirn",
+          "ids": [
+            "org1/brain.glb"
+          ]
+        }
+      ]
+    },
+    "w": {
+      "files": [
+        "weiblich-organ.glb",
+        "weiblich-urinary.glb",
+        "weiblich-reproductive.glb"
+      ],
+      "systems": [
+        {
+          "id": "verdauung",
+          "title": "Verdauungstrakt",
+          "ids": [
+            "female:node:487",
+            "female:node:488",
+            "female:node:489",
+            "female:node:490",
+            "female:node:491",
+            "female:node:493",
+            "female:node:494",
+            "female:node:495",
+            "female:node:496",
+            "female:node:499",
+            "female:node:501",
+            "female:node:503",
+            "female:node:504",
+            "female:node:505",
+            "female:node:506",
+            "female:node:507"
+          ]
+        },
+        {
+          "id": "leber-galle-pankreas",
+          "title": "Leber, Galle und Pankreas",
+          "ids": [
+            "female:node:528",
+            "female:node:529",
+            "female:node:554",
+            "female:node:555",
+            "female:node:556",
+            "female:node:557",
+            "female:node:558",
+            "female:node:560"
+          ]
+        },
+        {
+          "id": "atmung",
+          "title": "Atmungsorgane",
+          "ids": [
+            "female:node:854",
+            "female:node:855",
+            "female:node:856",
+            "female:node:857",
+            "female:node:858",
+            "female:node:860",
+            "female:node:861",
+            "female:node:862",
+            "female:node:863",
+            "female:node:864",
+            "female:node:869",
+            "female:node:870",
+            "female:node:871",
+            "female:node:872",
+            "female:node:873",
+            "female:node:876",
+            "female:node:877",
+            "female:node:880",
+            "female:node:881",
+            "female:node:882"
+          ]
+        },
+        {
+          "id": "harnorgane",
+          "title": "Harnorgane",
+          "ids": [
+            "female:node:565",
+            "female:node:596",
+            "female:node:642",
+            "female:node:643",
+            "female:node:662",
+            "female:node:663",
+            "female:node:665",
+            "female:node:666",
+            "female:node:667",
+            "female:node:668",
+            "female:node:670",
+            "female:node:671"
+          ]
+        },
+        {
+          "id": "fortpflanzung",
+          "title": "Fortpflanzungsorgane",
+          "ids": [
+            "female:node:431",
+            "female:node:435",
+            "female:node:436",
+            "female:node:437",
+            "female:node:438",
+            "female:node:440",
+            "female:node:441",
+            "female:node:442",
+            "female:node:443",
+            "female:node:469",
+            "female:node:470",
+            "female:node:473",
+            "female:node:474",
+            "female:node:479"
+          ]
+        },
+        {
+          "id": "herz",
+          "title": "Herz",
+          "ids": [
+            "female:node:676",
+            "female:node:677",
+            "female:node:678",
+            "female:node:679"
+          ]
+        },
+        {
+          "id": "lymphatisch",
+          "title": "Lymphatische Organe",
+          "ids": [
+            "female:node:945",
+            "female:node:946",
+            "female:node:947",
+            "female:node:948",
+            "female:node:949"
+          ]
+        }
+      ]
+    }
+  }
+}

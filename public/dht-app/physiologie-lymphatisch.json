@@ -1,0 +1,337 @@
+{
+  "organsysteme": [
+    "blut_immunsystem"
+  ],
+  "id": "lymphatisch",
+  "label": "Lymphatische Organe und Immunsystem",
+  "einordnung": "Initiale Lymphkapillaren nehmen interstitielle Flüssigkeit auf. In den zuführenden Sammelgefäßen treiben glatte Muskelzellen durch rhythmische Kontraktionen der Lymphangione den Fluss an, Klappen begrenzen den Rückstrom. Für menschliche Beine in Ruhe werden rund zwei Drittel des Transports der Eigenpumpe der Sammelgefäße und ein Drittel der Kompression durch Skelettmuskeln zugeschrieben. Für den menschlichen Ductus thoracicus werden etwa 1–3 Liter postnodaler Lymphe pro Tag berichtet. Atembedingte Druckwechsel beeinflussen die Entleerung am linken Venenwinkel. Ein eigener prozentualer Beitrag des venösen Drucks gegenüber der Atempumpe ist in den ausgewerteten Humanbefunden nicht belegt. Am initialen Lymphgefäß liefert das Endothel CCL21 als räumliches Leitsignal. Dendritische Zellen wanderten in Maus-Hautpräparaten aus bis zu 90 µm Entfernung gerichtet auf Lymphgefäße zu. In drainierenden Lymphknoten wie den Hinterhauptlymphknoten kontrollieren T-Zellen in der T-Zell-Zone Antigene, die ihnen dendritische Zellen präsentieren. Die Milz überwacht blutgetragene Antigene, ihre weiße Pulpa enthält T-Zell-Areale und B-Zell-Follikel. Der Thymus ist der zentrale Reifungsort der T-Zellen. Die Lymphozyten- und CD3-Zellzahlen beruhen auf durchflusszytometrischer Messung im peripheren Blut erwachsener Menschen. Anteile einzelner Lymphknoten, der Milz oder des linken Thymuslappens an diesen Blutwerten sind aus dieser Referenzstudie nicht bestimmbar.",
+  "einordnung_quellen": [
+    {
+      "werk": "Scallan et al. (2016), Lymphatic pumping: mechanics, mechanisms and malfunction",
+      "fundstelle": "Einleitung, intrinsische und extrinsische Pumpe, Schätzung für menschliche Beine in Ruhe",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5063934/",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "The Physiological Society, Physiology News 72 (2008), Besprechung von Olszewski und Engeset (1980)",
+      "fundstelle": "Zusammenfassung der Kanülierung pränodaler Beingefäße in Physiological Society, Physiology News, S. 17",
+      "url": "https://static.physoc.org/app/uploads/2019/03/22194805/72-a.pdf#page=17",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "The lymphatic vascular system: much more than just a sewer (2022), Cell & Bioscience",
+      "fundstelle": "Abschnitt zur täglichen Lymphmenge, postnodaler Abfluss im Ductus thoracicus",
+      "url": "https://link.springer.com/article/10.1186/s13578-022-00898-0",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "The physiology of thoracic duct pressure and flow: A review of the literature",
+      "fundstelle": "Humanbefunde zu Atemmanövern und Entleerung am lymphovenösen Übergang",
+      "url": "https://physoc.onlinelibrary.wiley.com/doi/full/10.14814/phy2.70742",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Weber et al. (2013), Interstitial dendritic cell guidance by haptotactic chemokine gradients",
+      "fundstelle": "Abstract, CCL21 in Maushaut und Reichweite gerichteter Migration",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23329049/",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+      "fundstelle": "Abschnitt 21.3, Antigenpräsentation und T-Zell-Aktivierung im Lymphknoten",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+      "fundstelle": "Abschnitt 21.1, Lymphknoten als Lymphfilter und Milz als Ort der Immunantwort auf blutgetragene Antigene",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Steiniger et al. (2003), The Three-dimensional Structure of Human Splenic White Pulp Compartments",
+      "fundstelle": "Abstract und Discussion, T-Zell-Areale und B-Zell-Follikel der humanen weißen Pulpa",
+      "url": "https://journals.sagepub.com/doi/10.1177/002215540305100511",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Park et al. (2020), A cell atlas of human thymic development defines T cell repertoire formation",
+      "fundstelle": "Einleitung und Ergebnisse, T-Zell-Reifung im humanen Thymus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7611066/",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Dias et al. (2025), Establishing the reference intervals for subpopulations of T lymphocytes, B lymphocytes, and natural killer cells",
+      "fundstelle": "Methoden zur Durchflusszytometrie und Tabelle 4, Lymphozyten im peripheren Blut",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12534013/",
+      "abrufdatum": "2026-12-25"
+    }
+  ],
+  "messwerte": [
+    {
+      "id": "lymphozyten",
+      "label": "Absolute Lymphozytenzahl",
+      "einheit": "10³/µL",
+      "bereich": {
+        "min": 1.0,
+        "max": 2.9,
+        "bezug": "Median und zentrales 95-%-Referenzintervall im peripheren Blut des ELSA-Brasil-Kollektivs, Erwachsene im Alter von 42 bis 82 Jahren."
+      },
+      "struktur_ids": [
+        "org1:organ:spleen",
+        "geoorg-b5161367253b6a5c",
+        "female:node:959"
+      ],
+      "quelle": {
+        "werk": "Dias et al., Brazilian Journal of Medical and Biological Research (2025), ELSA-Brasil-Lymphozytenreferenzen",
+        "fundstelle": "Tabelle 4, Total lymphocytes; Altersspanne aus Tabelle 1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12534013/"
+      },
+      "normalwert": 1.8
+    },
+    {
+      "id": "t-lymphozyten",
+      "label": "Absolute Zahl der CD3-positiven T-Lymphozyten",
+      "einheit": "Zellen/µL",
+      "bereich": {
+        "min": 721.0,
+        "max": 2311.5,
+        "bezug": "Median und zentrales 95-%-Referenzintervall im peripheren Blut des ELSA-Brasil-Kollektivs, Erwachsene im Alter von 42 bis 82 Jahren."
+      },
+      "struktur_ids": [
+        "female:node:951",
+        "geoorg-b5161367253b6a5c",
+        "female:node:959"
+      ],
+      "quelle": {
+        "werk": "Dias et al., Brazilian Journal of Medical and Biological Research (2025), ELSA-Brasil-Lymphozytenreferenzen",
+        "fundstelle": "Tabelle 4, T lymphocytes (CD3+), Absolute number; Altersspanne aus Tabelle 1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12534013/"
+      },
+      "normalwert": 1339.6
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "lymphpumpe",
+      "label": "Füllungsabhängige Lymphpumpe",
+      "reiz": "Der Lymphzufluss nimmt zu und dehnt einen muskulären Gefäßabschnitt zwischen zwei Klappen.",
+      "rezeptor": "Die glatte Lymphgefäßmuskulatur reagiert mechanosensitiv auf Wanddehnung.",
+      "signalweg": "Stärkere Füllung kann die spontane Schrittmacheraktivität der Gefäßmuskulatur steigern. Depolarisation und Calciumeinstrom aktivieren die phasische Kontraktion; Klappen richten den Ausstrom aus.",
+      "antwort": "Die vorwärts gerichtete Lymphförderung nimmt unter geeigneten Vor- und Nachlastbedingungen zu.",
+      "rueckkopplung": "Die Entleerung mindert die Füllung und Dehnung. Lage, Gefäßabschnitt und Strömung beeinflussen die Pumpantwort.",
+      "struktur_ids": [
+        "female:node:954"
+      ],
+      "quelle": {
+        "werk": "Scallan et al., Journal of Physiology (2016), Lymphatic pumping: mechanics, mechanisms and malfunction",
+        "fundstelle": "Abschnitte zu Lymphgefäßmuskulatur, Gefäßklappen und druckabhängiger Pumpfunktion",
+        "url": "https://doi.org/10.1113/JP272088"
+      }
+    },
+    {
+      "id": "t-zell-antwort",
+      "label": "Adaptive Immunantwort im Lymphknoten",
+      "reiz": "Antigen gelangt mit der Lymphe oder in dendritischen Zellen in den Lymphknoten.",
+      "rezeptor": "T-Zell-Rezeptoren an naiven, passenden T-Zellen erkennen das von dendritischen Zellen auf MHC präsentierte Peptid.",
+      "signalweg": "T-Zell-Rezeptor und CD28-Kostimulation → intrazelluläre Aktivierung → Interleukin-2-abhängige klonale Expansion und Differenzierung.",
+      "antwort": "Antigenspezifische Effektor- und Gedächtniszellen entstehen.",
+      "rueckkopplung": "Die Beseitigung der Antigenquelle mindert die Stimulation. Nach Abklingen der Antwort bleibt ein Teil der Zellen als Gedächtnispopulation erhalten.",
+      "struktur_ids": [
+        "geoorg-b5161367253b6a5c",
+        "female:node:959"
+      ],
+      "quelle": {
+        "werk": "Betts et al., OpenStax Anatomy and Physiology, 2. Auflage (2022)",
+        "fundstelle": "Abschnitt 21.3, Antigenpräsentation und T-Zell-Aktivierung",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types"
+      }
+    }
+  ],
+  "strukturverweise": {
+    "Lobus thymi links": [
+      "female:node:951"
+    ],
+    "Milz": [
+      "org1:organ:spleen"
+    ],
+    "Nodi occipitales links": [
+      "geoorg-b5161367253b6a5c"
+    ],
+    "T-Zell-Zone des Lymphknotens": [
+      "female:node:959"
+    ],
+    "Zuführendes Lymphgefäß": [
+      "female:node:954"
+    ]
+  },
+  "molekularkette": {
+    "label": "CCL21-Gradient am initialen Lymphgefäß",
+    "einordnung": "Das Modell beschreibt ein normiertes Maus-Explantatprofil mit grafisch abgelesenen Ankern. Es bestimmt weder absolute Chemokinkonzentrationen noch die Wanderungsgeschwindigkeit oder den Lymphfluss beim Menschen.",
+    "messwerte": [
+      {
+        "id": "distance",
+        "label": "Abstand zum Lymphgefäßrand",
+        "einheit": "µm",
+        "beispiel": 40,
+        "quelle": {
+          "werk": "Schwarz, Quantitative Analysis of Haptotactic Cell Migration",
+          "fundstelle": "Abschnitt 3.2.3.1 und Abb. 29E–F, S. 70–72, eigene Fluoreszenzmessungen",
+          "url": "https://research-explorer.ista.ac.at/download/1129/9181/2016_Thesis_JSchwarz.pdf#page=90",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0,
+          "max": 100,
+          "bezug": "Dermale Mausohrexplantate; normalisierte CCL21-Immunfluoreszenz neben initialen Lymphgefäßen; Messfenster aus Abb. 29E–F.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "decayLength",
+        "label": "Abfalllänge des exponentiellen Profils",
+        "einheit": "µm",
+        "beispiel": 54.3,
+        "quelle": {
+          "werk": "Schwarz, Quantitative Analysis of Haptotactic Cell Migration",
+          "fundstelle": "Abschnitt 3.2.3.1 und Abb. 29E–F, S. 70–72, eigene Fluoreszenzmessungen",
+          "url": "https://research-explorer.ista.ac.at/download/1129/9181/2016_Thesis_JSchwarz.pdf#page=90",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 54.3,
+          "max": 54.3,
+          "bezug": "Dermale Mausohrexplantate; normalisierte CCL21-Immunfluoreszenz neben initialen Lymphgefäßen; Fit aus Abb. 29F.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "nearSignal",
+        "label": "Signal am Gefäßrand",
+        "einheit": "1",
+        "beispiel": 0.96,
+        "quelle": {
+          "werk": "Schwarz, Quantitative Analysis of Haptotactic Cell Migration",
+          "fundstelle": "Abschnitt 3.2.3.1 und Abb. 29E–F, S. 70–72, eigene Fluoreszenzmessungen",
+          "url": "https://research-explorer.ista.ac.at/download/1129/9181/2016_Thesis_JSchwarz.pdf#page=90",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.96,
+          "max": 0.96,
+          "bezug": "Dermale Mausohrexplantate; normalisierte CCL21-Immunfluoreszenz neben initialen Lymphgefäßen; Fit bei x = 0 grafisch gerundet.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "farDistance",
+        "label": "Abstand des äußeren Ankers",
+        "einheit": "µm",
+        "beispiel": 100,
+        "quelle": {
+          "werk": "Schwarz, Quantitative Analysis of Haptotactic Cell Migration",
+          "fundstelle": "Abschnitt 3.2.3.1 und Abb. 29E–F, S. 70–72, eigene Fluoreszenzmessungen",
+          "url": "https://research-explorer.ista.ac.at/download/1129/9181/2016_Thesis_JSchwarz.pdf#page=90",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 100,
+          "max": 100,
+          "bezug": "Dermale Mausohrexplantate; normalisierte CCL21-Immunfluoreszenz neben initialen Lymphgefäßen; Außenpunkt in Abb. 29F.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "farSignal",
+        "label": "Signal am äußeren Anker",
+        "einheit": "1",
+        "beispiel": 0.42,
+        "quelle": {
+          "werk": "Schwarz, Quantitative Analysis of Haptotactic Cell Migration",
+          "fundstelle": "Abschnitt 3.2.3.1 und Abb. 29E–F, S. 70–72, eigene Fluoreszenzmessungen",
+          "url": "https://research-explorer.ista.ac.at/download/1129/9181/2016_Thesis_JSchwarz.pdf#page=90",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.42,
+          "max": 0.42,
+          "bezug": "Dermale Mausohrexplantate; normalisierte CCL21-Immunfluoreszenz neben initialen Lymphgefäßen; Fit bei x = 100 µm grafisch gerundet.",
+          "art": "studie"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "ccl21Signal",
+        "label": "Relative CCL21-Immunfluoreszenz",
+        "einheit": "1",
+        "beispiel": 0.6254620996134586,
+        "quelle": {
+          "werk": "Schwarz, Quantitative Analysis of Haptotactic Cell Migration",
+          "fundstelle": "Abschnitt 3.2.3.1 und Abb. 29E–F, S. 70–72, eigene Fluoreszenzmessungen",
+          "url": "https://research-explorer.ista.ac.at/download/1129/9181/2016_Thesis_JSchwarz.pdf#page=90",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.4,
+          "max": 1,
+          "bezug": "Dermale Mausohrexplantate; normalisierte CCL21-Immunfluoreszenz neben initialen Lymphgefäßen; grafisch gerundeter Wertebereich des gemessenen Profils.",
+          "art": "studie"
+        }
+      }
+    ],
+    "regler": "distance",
+    "rechenweg": [
+      {
+        "formel": "Initiale Lymphgefäße bilden einen ortsfesten Gradienten des murinen CCL21 (Ccl21a, UniProt P84444). Heparansulfat bindet das Chemokin in der perilymphatischen Matrix.",
+        "quelle": {
+          "werk": "Weber et al., Interstitial dendritic cell guidance by haptotactic chemokine gradients",
+          "fundstelle": "Abstract, perilymphatische CCL21-Verteilung und Haptotaxis in der Maus",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23329049/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Matrixgebundenes CCL21 aktiviert CCR7 (Ccr7, UniProt P47774) auf dendritischen Zellen und bietet einen Richtungsreiz zur Gefäßwand.",
+        "quelle": {
+          "werk": "Reactome, Ccl21a [extracellular region] (Mus musculus)",
+          "fundstelle": "P84444 und Reaktion Receptor CCR7 binds CCL19 and 21 ligands",
+          "url": "https://www.reactome.org/content/detail/R-MMU-373116",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Die Studie beschreibt S(x) = c₀ + a × exp(−x/λ). Mit Signal S₀ am Rand und Signal S₁ beim Abstand x₁ ergibt sich S(x) = S₁ + (S₀ − S₁) × (exp(−x/λ) − exp(−x₁/λ)) / (1 − exp(−x₁/λ)).",
+        "quelle": {
+          "werk": "Schwarz, Quantitative Analysis of Haptotactic Cell Migration",
+          "fundstelle": "Abschnitt 3.2.3.1 und Abb. 29E–F, S. 70–72, eigene Fluoreszenzmessungen",
+          "url": "https://research-explorer.ista.ac.at/download/1129/9181/2016_Thesis_JSchwarz.pdf#page=90",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "lymphgefaess-kapillar-endothelzelle",
+        "zelltyp": "lymphgefaess-kapillar-endothelzelle",
+        "label": "Lymphkapillar-Endothelzelle",
+        "rolle": "LYVE1 markiert das Lymphendothel am Ursprung des gemessenen Gradienten.",
+        "molekuele": [
+          "LYVE1"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Dermis mit initialen Lymphgefäßen",
+        "ta2": "TA2:7047",
+        "ziel": "TA2:7047:detail:male"
+      },
+      {
+        "label": "Lymphknotenkapsel am nachgeschalteten Lymphknoten",
+        "ta2": "TA2:5193",
+        "ziel": "female:node:955"
+      }
+    ]
+  }
+}

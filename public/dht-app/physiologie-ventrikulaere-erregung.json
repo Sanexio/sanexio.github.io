@@ -1,0 +1,373 @@
+{
+  "id": "ventrikulaere-erregung",
+  "label": "Erregungsablauf und Repolarisation der Herzkammer",
+  "organsysteme": [
+    "herz_kreislauf"
+  ],
+  "strukturverweise": {
+    "Linker Ventrikel": [
+      "female:node:677"
+    ],
+    "Rechter Ventrikel": [
+      "female:node:679"
+    ]
+  },
+  "gewebe": "muskel",
+  "form": "Kombination",
+  "beziehungsart": "Zeitdifferenz",
+  "begruendung": "Die Differenz der lokalen APD₈₀-Werte beschreibt den Unterschied der Repolarisationsdauer zwischen innerer und äußerer Schicht im Präparat. Der Vergleichsabstand zieht die gemessene innere APD₈₀ vom gewählten Reizintervall ab.",
+  "formel": "ΔAPD₈₀ = APD₈₀(innen) − APD₈₀(außen) | Vergleichsabstand = Reizintervall − Labor-APD₈₀(innen)",
+  "einordnung": "In isolierten, perfundierten menschlichen Herzen begann die Kammererregung links an mehreren endokardnahen Stellen und breitete sich durch das Arbeitsmyokard zum Epikard aus. Bei Menschen mit normalem QRS unter offener Herzoperation erschien die erste epikardiale Erregungsfront am vorderen rechten Ventrikel, 7–25 ms nach QRS-Beginn. Die letzten epikardialen Messstellen lagen in basalen Segmenten und wurden nach 63–96 ms erreicht.\n\nIm optisch kartierten, koronarperfundierten Keil aus der posterolateralen linken Kammerwand nichtinsuffizienter menschlicher Herzen betrug die mittlere APD₈₀ bei 2000 ms Reizintervall in der mittleren Wandschicht 455 ± 20 ms (Mittelwert ± Standardfehler). Dieser Messwert liegt zwischen den beiden in der Kette verglichenen Wandlagen.",
+  "einordnung_quellen": [
+    {
+      "werk": "Durrer et al. (1970), Total Excitation of the Isolated Human Heart",
+      "fundstelle": "Abstract · endokardnahe Initialareale und Ausbreitung zum Epikard in isolierten perfundierten menschlichen Herzen",
+      "url": "https://www.ahajournals.org/doi/pdf/10.1161/01.cir.41.6.899#page=1",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Wyndham et al. (1979), Epicardial Activation of the Intact Human Heart without Conduction Defect",
+      "fundstelle": "Abstract · zeitliche und räumliche Abfolge der epikardialen Aktivierung bei Menschen mit normalem QRS während offener Herzoperation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/758108/",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Glukhov et al. (2010), Transmural Dispersion of Repolarization in Failing and Nonfailing Human Ventricle",
+      "fundstelle": "Abstract, Statistical Analysis und Abb. 3 · APD₈₀ der mittleren Wandschicht in nichtinsuffizienten humanen linksventrikulären Keilpräparaten",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2842469/",
+      "abrufdatum": "2026-12-25"
+    }
+  ],
+  "rueckwirkung": [
+    "Repolarisierende Kaliumströme führen das Membranpotential zum Ruhewert zurück. Nach Erreichen von 80 % Repolarisation folgt die restliche Repolarisation."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "O’Hara et al. (2011), Simulation of the Undiseased Human Cardiac Ventricular Action Potential",
+    "fundstelle": "Abb. 1 (Zellmodell und Strompfade), Abb. 7 (humane AP-Aufnahmen und Repolarisationsdauer).",
+    "url": "https://doi.org/10.1371/journal.pcbi.1002061",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "cycle",
+      "label": "Reizintervall",
+      "einheit": "ms",
+      "normalwert": 913.2420091324201,
+      "bereich": {
+        "min": 319.318786588611,
+        "max": 1039.8613518197574,
+        "bezug": "Gesunde Frauen der Regressionsgruppe. Vom Mittelwert bei maximaler Belastung (187,9/min) bis zur langsameren Ruhegrenze (65,7 − 8,0/min).",
+        "art": "studie"
+      },
+      "quelle": {
+        "werk": "Aerobic Training for Healthy Men and Women: Determining Intensities by Different Equations (2022)",
+        "fundstelle": "Abschnitte 2.2 und 3, weibliche Regressionsgruppe (RG): Ruhefrequenz 65,7 ± 8,0/min, mittlere maximale Belastungsfrequenz 187,9/min. Umrechnung: 60.000 ms geteilt durch Schläge pro Minute.",
+        "url": "https://www.mdpi.com/1660-4601/19/19/12862/",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "outer",
+      "label": "APD₈₀ subepikardial",
+      "einheit": "ms",
+      "normalwert": 383,
+      "bereich": {
+        "min": 383,
+        "max": 383,
+        "bezug": "Gruppenmittel nicht insuffizienter Spenderherzen."
+      },
+      "quelle": {
+        "werk": "Glukhov et al. (2010), Transmural Dispersion of Repolarization in Failing and Nonfailing Human Ventricle",
+        "fundstelle": "Abstract, Methods and Results, und Abb. 3C/D: humane linksventrikuläre Keilpräparate bei 2.000 ms Reizintervall. APD₈₀ außen 383 ms, innen 494 ms, Differenz 111 ms.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20093630/",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "inner",
+      "label": "APD₈₀ subendokardial",
+      "einheit": "ms",
+      "normalwert": 494,
+      "bereich": {
+        "min": 494,
+        "max": 494,
+        "bezug": "Gruppenmittel derselben Präparate."
+      },
+      "quelle": {
+        "werk": "Glukhov et al. (2010), Transmural Dispersion of Repolarization in Failing and Nonfailing Human Ventricle",
+        "fundstelle": "Abstract, Methods and Results, und Abb. 3C/D: humane linksventrikuläre Keilpräparate bei 2.000 ms Reizintervall. APD₈₀ außen 383 ms, innen 494 ms, Differenz 111 ms.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20093630/",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "spread",
+      "label": "Transmurale Differenz der APD₈₀",
+      "einheit": "ms",
+      "normalwert": 111,
+      "bereich": {
+        "min": 98,
+        "max": 124,
+        "bezug": "Mittelwert ± Standardfehler der transmuralen APD₈₀-Differenz (111 ± 13 ms) in nichtinsuffizienten humanen linksventrikulären Keilpräparaten bei 2000 ms Reizintervall.",
+        "art": "studie"
+      },
+      "quelle": {
+        "werk": "Glukhov et al. (2010), Transmural Dispersion of Repolarization in Failing and Nonfailing Human Ventricle",
+        "fundstelle": "Abstract, Statistical Analysis und Abb. 3D.",
+        "url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCRESAHA.109.204891",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "remainingInterval",
+      "label": "Reizintervall minus subendokardiale Labor-APD₈₀",
+      "einheit": "ms",
+      "normalwert": 419.2420091324201,
+      "bereich": {
+        "min": 397.2420091324201,
+        "max": 441.2420091324201,
+        "bezug": "Mittleres Ruheintervall aus der Belastungsstudie (60.000/65,7 ms) minus subendokardiale Labor-APD₈₀ von 494 ± 22 ms (Mittelwert ± Standardfehler, nichtinsuffiziente humane Keilpräparate bei 2000 ms). Bezugsbereich des Vergleichs am Ruhearbeitspunkt.",
+        "art": "abgeleitet"
+      },
+      "quelle": {
+        "werk": "Glukhov et al. (2010), Transmural Dispersion of Repolarization in Failing and Nonfailing Human Ventricle",
+        "fundstelle": "Abstract, Statistical Analysis und Abb. 3C.",
+        "url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCRESAHA.109.204891",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ],
+  "katalogluecken": [],
+  "molekularkette": {
+    "label": "Erregungsablauf und Repolarisation der Herzkammer",
+    "einordnung": "Die Rechnung verwendet für den Ruhearbeitspunkt 65,7 Schläge/min, den Mittelwert gesunder Frauen der Regressionsgruppe der Belastungsstudie. Im Regler entspricht die kurze Intervallgrenze der mittleren maximalen Belastungsfrequenz und die lange Grenze der Ruhefrequenz eine Standardabweichung unter dem Mittelwert.\n\nGlukhov et al. maßen in koronar perfundierten, nichtinsuffizienten humanen Keilpräparaten der posterolateralen linken Ventrikelwand bei 2.000 ms Reizintervall eine APD₈₀ von 383 ± 21 ms subepikardial, 455 ± 20 ms in der Wandmitte und 494 ± 22 ms subendokardial (Mittelwert ± Standardfehler). Die innere Wandlage repolarisierte damit später als die äußere, mit einer Differenz von 111 ± 13 ms. Die Wandmitte wurde mitgemessen. In die Differenz gehen nur die äußere und die innere Wandlage ein. Das zweite Ergebnis zieht nur den subendokardialen Laborwert vom gewählten Reizintervall ab. Ein negativer Abstand zeigt ein gegenüber dieser festen Labor-APD₈₀ kürzeres Intervall. Glukhov et al. zeigen eine frequenzabhängige APD₈₀. Der berechnete Abstand beziffert weder die tatsächliche diastolische Pause noch die Refraktärzeit. Die APD₈₀-Messung liefert keinen rechten Ventrikelwert und quantifiziert den Anteil von Purkinje- und Arbeitszellen an der Wanddifferenz nicht.\n\nDer Aufstrich in Phase 0 beruht im Modell einer menschlichen linksventrikulären Arbeitszelle auf dem schnellen Natriumeinstrom, das Plateau in Phase 2 auf dem Zusammenspiel von L-Typ-Calciumeinstrom und auswärts gerichteten Strömen. Kaliumströme tragen die späte Repolarisation in Phase 3 und stabilisieren in Phase 4 das Ruhepotential. Johnson et al. zeigten an isolierten linksventrikulären Arbeitszellen aus nichtinsuffizienten menschlichen Herzen, dass der schnelle transiente Kaliumausstrom die frühe Kerbe in Phase 1 mitbestimmt, die besonders subepikardial ausgeprägt war. Die APD₈₀ erfasst die Zeit bis zur teilweisen Repolarisation. Eine Aufteilung dieser Dauer auf Einzelphasen oder Ionenströme ist aus dem optischen Keilversuch nicht belegt.\n\nPurkinje-Faserzellen verteilen die Erregung über das subendokardiale Leitungsnetz an das Arbeitsmyokard. Durrer et al. kartierten in isolierten perfundierten menschlichen Herzen den frühen linksventrikulären Beginn an mehreren endokardnahen Stellen und den rechtsventrikulären Beginn nahe dem Ansatz des vorderen Papillarmuskels. Sie maßen bei intramuraler Stimulation in einem Herzen im Mittel 46,4 cm/s durch die Muskelwand. Für die Purkinje-Leitung schätzten sie aus zwei subendokardialen Ableitungen an der linken Septumfläche eines Herzens etwa 2 m/s. Die beiden Werte stammen aus verschiedenen Messanordnungen und stützen die Rangfolge einer schnelleren Verteilung im spezialisierten Leitungsgewebe. Hillestad et al. fanden in fixierten menschlichen Spenderherzen MYL4-positive Purkinje-Fasern gehäuft subendokardial und auch tief in beiden Kammerwänden und im Septum. Die Immunfärbung bestimmt keinen Anteil der intramuralen Fasern an der Erregungsausbreitung.\n\nDangman et al. fanden bei 800 ms Reizintervall in nichtinfarktierten Gewebeschnitten erkrankter menschlicher Explantatherzen einen steileren Aufstrich bei Purkinje-Fasern als bei Arbeitsfasern (387,9 gegenüber 297,1 V/s, Mittelwerte). Bei Unterbrechung der Stimulation beobachteten sie spontane diastolische Depolarisation bei den als Purkinje-Fasern eingeordneten Ableitungen. Josephson und Kastor zeigen als klinisches Einzelbeispiel bei programmierter Ventrikelstimulation eines Menschen und 600 ms Grundintervall 275 ms effektive Refraktärzeit des retrograd geprüften His-Purkinje-Systems und 195 ms des Ventrikels. Diese Werte betreffen das Leitungsnetz bzw. Ventrikelgewebe unter diesem Protokoll und erlauben keine Refraktärzeitzuordnung zu einzelnen Zelltypen in der Keilrechnung.",
+    "einordnung_quellen": [
+      {
+        "werk": "Aerobic Training for Healthy Men and Women: Determining Intensities by Different Equations (2022)",
+        "fundstelle": "Abschnitte 2.2 und 3, weibliche Regressionsgruppe (RG): Ruhefrequenz 65,7 ± 8,0/min, mittlere maximale Belastungsfrequenz 187,9/min. Umrechnung: 60.000 ms geteilt durch Schläge pro Minute.",
+        "url": "https://www.mdpi.com/1660-4601/19/19/12862/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Glukhov et al. (2010), Transmural Dispersion of Repolarization in Failing and Nonfailing Human Ventricle",
+        "fundstelle": "Abstract, Statistical Analysis, Abb. 3 und 5 · humane linksventrikuläre Keilpräparate, Wandgradient und frequenzabhängige APD₈₀",
+        "url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCRESAHA.109.204891#page=1",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Iyer, Mazhari und Winslow · A Computational Model of the Human Left-Ventricular Epicardial Myocyte",
+        "fundstelle": "Modellbeschreibung, Membranströme I_Na, I_CaL, I_Kr, I_Ks und I_K1 · Rechenmodell einer menschlichen linksventrikulären Zelle",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1304558/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Johnson et al. · Differential Expression and Remodeling of Transient Outward Potassium Currents in Human Left Ventricles",
+        "fundstelle": "Abstract, Methods and Results · isolierte menschliche linksventrikuläre Myozyten, Phase-1-Kerbe und Dynamic Clamp",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIRCEP.117.005914",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Durrer et al. · Total Excitation of the Isolated Human Heart",
+        "fundstelle": "Abstract, Results: Right Ventricle und Intramural Conduction Velocity (S. 907) · isolierte perfundierte menschliche Herzen",
+        "url": "https://dspace.library.uu.nl/bitstream/handle/1874/206909/062%20Total%20excitation%20of%20the%20isolated%20human%20heart.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Hillestad et al. · MYL4 Identifies Intramural Anatomy of Purkinje Fibers in Human Hearts",
+        "fundstelle": "Results: MYL4 Quantifies Human PF Distribution, Abb. 3–6 · Immunfärbung an fixierten menschlichen Spenderherzen",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacep.2025.03.039",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Dangman et al. · Electrophysiologic Characteristics of Human Ventricular and Purkinje Fibers",
+        "fundstelle": "Methods, Results: Transmembrane Potential Characteristics of Noninfarcted Tissues, Tab. 1 und Abb. 1 · nichtinfarktierte Schnitte aus erkrankten humanen Explantaten",
+        "url": "https://www.ahajournals.org/doi/pdf/10.1161/01.CIR.65.2.362#page=3",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Josephson und Kastor · His-Purkinje Conduction during Retrograde Stress",
+        "fundstelle": "Methods und Tab. I, erster Datensatz · effektive Refraktärzeiten bei programmierter ventrikulärer Stimulation am Menschen",
+        "url": "https://dm5migu4zj3pb.cloudfront.net/manuscripts/108000/108915/JCI78108915.pdf#page=2",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "cycle",
+        "label": "Reizintervall",
+        "einheit": "ms",
+        "beispiel": 913.2420091324201,
+        "bereich": {
+          "min": 319.318786588611,
+          "max": 1039.8613518197574,
+          "bezug": "Gesunde Frauen der Regressionsgruppe. Vom Mittelwert bei maximaler Belastung (187,9/min) bis zur langsameren Ruhegrenze (65,7 − 8,0/min).",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "Aerobic Training for Healthy Men and Women: Determining Intensities by Different Equations (2022)",
+          "fundstelle": "Abschnitte 2.2 und 3, weibliche Regressionsgruppe (RG): Ruhefrequenz 65,7 ± 8,0/min, mittlere maximale Belastungsfrequenz 187,9/min. Umrechnung: 60.000 ms geteilt durch Schläge pro Minute.",
+          "url": "https://www.mdpi.com/1660-4601/19/19/12862/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "outer",
+        "label": "APD₈₀ subepikardial",
+        "einheit": "ms",
+        "beispiel": 383,
+        "bereich": {
+          "min": 383,
+          "max": 383,
+          "bezug": "Gruppenmittel nicht insuffizienter Spenderherzen.",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "Glukhov et al. (2010), Transmural Dispersion of Repolarization in Failing and Nonfailing Human Ventricle",
+          "fundstelle": "Abstract, Methods and Results, und Abb. 3C/D: humane linksventrikuläre Keilpräparate bei 2.000 ms Reizintervall. APD₈₀ außen 383 ms, innen 494 ms, Differenz 111 ms.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20093630/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "inner",
+        "label": "APD₈₀ subendokardial",
+        "einheit": "ms",
+        "beispiel": 494,
+        "bereich": {
+          "min": 494,
+          "max": 494,
+          "bezug": "Gruppenmittel derselben Präparate.",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "Glukhov et al. (2010), Transmural Dispersion of Repolarization in Failing and Nonfailing Human Ventricle",
+          "fundstelle": "Abstract, Methods and Results, und Abb. 3C/D: humane linksventrikuläre Keilpräparate bei 2.000 ms Reizintervall. APD₈₀ außen 383 ms, innen 494 ms, Differenz 111 ms.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20093630/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "spread",
+        "label": "Transmurale Differenz der APD₈₀",
+        "einheit": "ms",
+        "beispiel": 111,
+        "bereich": {
+          "min": 98,
+          "max": 124,
+          "bezug": "Mittelwert ± Standardfehler der transmuralen APD₈₀-Differenz (111 ± 13 ms) in nichtinsuffizienten humanen linksventrikulären Keilpräparaten bei 2000 ms Reizintervall.",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "Glukhov et al. (2010), Transmural Dispersion of Repolarization in Failing and Nonfailing Human Ventricle",
+          "fundstelle": "Abstract, Statistical Analysis und Abb. 3D.",
+          "url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCRESAHA.109.204891",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "remainingInterval",
+        "label": "Reizintervall minus subendokardiale Labor-APD₈₀",
+        "einheit": "ms",
+        "beispiel": 419.2420091324201,
+        "bereich": {
+          "min": 397.2420091324201,
+          "max": 441.2420091324201,
+          "bezug": "Mittleres Ruheintervall aus der Belastungsstudie (60.000/65,7 ms) minus subendokardiale Labor-APD₈₀ von 494 ± 22 ms (Mittelwert ± Standardfehler, nichtinsuffiziente humane Keilpräparate bei 2000 ms). Bezugsbereich des Vergleichs am Ruhearbeitspunkt.",
+          "art": "abgeleitet"
+        },
+        "quelle": {
+          "werk": "Glukhov et al. (2010), Transmural Dispersion of Repolarization in Failing and Nonfailing Human Ventricle",
+          "fundstelle": "Abstract, Statistical Analysis und Abb. 3C.",
+          "url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCRESAHA.109.204891",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Aufstrich → frühe Repolarisation → Ca²⁺-Plateau → abschließende Repolarisation. APD₈₀ misst ab lokaler Aktivierung bis zur 80-%-Repolarisation.",
+        "quelle": {
+          "werk": "O’Hara et al. (2011), Simulation of the Undiseased Human Cardiac Ventricular Action Potential",
+          "fundstelle": "Abb. 1 (Zellmodell und Strompfade), Abb. 7 (humane AP-Aufnahmen und Repolarisationsdauer).",
+          "url": "https://doi.org/10.1371/journal.pcbi.1002061",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "ΔAPD₈₀ = APD₈₀ subendokardial − APD₈₀ subepikardial.",
+        "quelle": {
+          "werk": "Glukhov et al. (2010), Transmural Dispersion of Repolarization in Failing and Nonfailing Human Ventricle",
+          "fundstelle": "Abstract, Methods and Results, und Abb. 3C/D: humane linksventrikuläre Keilpräparate bei 2.000 ms Reizintervall. APD₈₀ außen 383 ms, innen 494 ms, Differenz 111 ms.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20093630/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Vergleichsabstand = gewähltes Reizintervall − subendokardiale Labor-APD₈₀. Die Labor-APD₈₀ bleibt beim Verstellen fest.",
+        "quelle": {
+          "werk": "Glukhov et al. (2010), Transmural Dispersion of Repolarization in Failing and Nonfailing Human Ventricle",
+          "fundstelle": "Abstract, Methods and Results, und Abb. 3C/D: humane linksventrikuläre Keilpräparate bei 2.000 ms Reizintervall. APD₈₀ außen 383 ms, innen 494 ms, Differenz 111 ms.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20093630/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "herzmuskelzelle",
+        "zelltyp": "kardiomyozyt",
+        "label": "Ventrikuläre Arbeitszelle",
+        "molekuele": [
+          "CACNA1C",
+          "RYR2"
+        ],
+        "rolle": "Der L-Typ-Kanal lässt Ca²⁺ einströmen. Lokales Ca²⁺ öffnet RyR2 am sarkoplasmatischen Retikulum."
+      },
+      {
+        "paket": "kardiale-purkinje-faserzelle",
+        "zelltyp": "kardiale-purkinje-faserzelle",
+        "label": "Kardiale Purkinje-Faserzelle",
+        "molekuele": [
+          "GJA5",
+          "MYL4"
+        ],
+        "rolle": "Leitet die Erregung an das ventrikuläre Arbeitsmyokard weiter. MYL4 und GJA5 kennzeichnen humane Purkinje-Fasern in der Immunfärbung.",
+        "quelle": {
+          "werk": "MYL4 Identifies Intramural Anatomy of Purkinje Fibers in Human Hearts",
+          "fundstelle": "Abb. 1–2 und Supplemental Figure 1, humane Ventrikelpräparate",
+          "url": "https://doi.org/10.1016/j.jacep.2025.03.039",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "strukturverweise": [
+      {
+        "ta2": "TA2:4062",
+        "ziel": "female:node:677",
+        "label": "Linker Ventrikel",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
+          "fundstelle": "S. 184, Ventriculus sinister (4062)",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391ece2763f3c1aeb4ab7/1747161581610/FIPAT-TA2-Part-4.pdf#page=10",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "ta2": "TA2:4038",
+        "ziel": "female:node:679",
+        "label": "Rechter Ventrikel",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
+          "fundstelle": "S. 183, Ventriculus dexter (4038)",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391ece2763f3c1aeb4ab7/1747161581610/FIPAT-TA2-Part-4.pdf#page=9",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "regler": "cycle"
+  }
+}

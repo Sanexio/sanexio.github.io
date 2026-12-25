@@ -1,0 +1,404 @@
+{
+  "organsysteme": [
+    "verdauung"
+  ],
+  "id": "darmmotilitaet",
+  "gewebe": "muskel",
+  "label": "Darmmotilität und migratorischer Motorkomplex",
+  "form": "Kombination",
+  "beziehungsart": "Zeitkurve",
+  "begruendung": "Peristaltik befördert Darminhalt abwärts. Segmentierende Kontraktionen mischen den Inhalt und bringen ihn an die Schleimhaut. Im Nüchternzustand kehrt der migrierende Motorkomplex wieder.",
+  "formel": "Nüchternzyklus · motorische Ruhe → unregelmäßige Kontraktionen → wandernde Phase intensiver Kontraktionen",
+  "einordnung": "Bei der Peristaltik kontrahiert die Darmwand typischerweise oral des Inhalts und relaxiert aboral. Bei der Segmentation verengen sich benachbarte Darmabschnitte wechselnd. Nach einer Mahlzeit wird das Nüchternmuster durch das Verdauungsmuster ersetzt.",
+  "messwerte": [
+    {
+      "id": "mmc-zyklusdauer",
+      "label": "Dauer vollständiger Nüchternzyklen",
+      "einheit": "min",
+      "normalwert": 112.5,
+      "bereich": {
+        "min": 101,
+        "max": 124,
+        "bezug": "Manometriegruppe gesunder Probanden. Mittelwert vollständiger Zyklen und auf Minuten gerundetes Band von einem Standardfehler.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Vantrappen et al. (1977), The interdigestive motor complex of normal subjects and patients with bacterial overgrowth of the small intestine",
+        "fundstelle": "Results, S. 1159, vollständige Zyklen in der nüchternen Kontrollgruppe",
+        "url": "https://jci.org/articles/view/108740",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Die Dauer variiert. Eine Mahlzeit unterbricht das Nüchternmuster."
+      },
+      "strukturen": [
+        {
+          "name": "Zwölffingerdarm"
+        },
+        {
+          "name": "Leerdarm"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [],
+  "regelkreise": [
+    {
+      "id": "peristaltischer-reflex",
+      "label": "Peristaltischer Transport",
+      "reiz": "Inhalt dehnt die Darmwand.",
+      "rezeptor": "Dehnung wird über lokale enterische Schaltkreise verarbeitet.",
+      "signalweg": "Die Ringmuskulatur kontrahiert oral und die Darmwand entspannt sich typischerweise aboral.",
+      "antwort": "Darminhalt wird in Richtung des entspannten Abschnitts bewegt.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Brookes et al. (1999), Initiation of peristalsis by circumferential stretch of flat sheets of guinea-pig ileum",
+        "fundstelle": "Abstract und Diskussion, Dehnung und polarisierte Motorantwort des Ileums",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2269259/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Ileum"
+        },
+        {
+          "name": "Ringmuskulatur des Dünndarms"
+        },
+        {
+          "name": "Plexus myentericus"
+        }
+      ]
+    },
+    {
+      "id": "segmentation",
+      "label": "Mischen durch Segmentation",
+      "reiz": "Nahrungsbrei befindet sich im Dünndarm.",
+      "rezeptor": null,
+      "signalweg": "Wiederkehrende lokale Kontraktionen teilen den Inhalt vorübergehend in Abschnitte. Interstitielle Cajal-Zellen können das Muster prägen.",
+      "antwort": "Der Darminhalt wird gemischt und die Kontaktfläche zur Schleimhaut wiederholt erneuert.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Huizinga et al. (2014), The origin of segmentation motor activity in the intestine",
+        "fundstelle": "Abstract, Segmentationsmuster und Schrittmacheraktivität im Tiermodell",
+        "url": "https://www.nature.com/articles/ncomms4326",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Leerdarm"
+        },
+        {
+          "name": "Interstitielle Cajal-Zellen"
+        }
+      ]
+    },
+    {
+      "id": "mmc",
+      "label": "Wandernde Aktivität im Nüchternzustand",
+      "reiz": "Eine längere Nahrungspause erlaubt das Nüchternmuster.",
+      "rezeptor": null,
+      "signalweg": "Auf Phasen schwacher und unregelmäßiger Aktivität folgt eine wandernde Kontraktionsserie.",
+      "antwort": "Die Serie fördert den Transport verbliebener Inhalte.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Vantrappen et al. (1977), The interdigestive motor complex of normal subjects and patients with bacterial overgrowth of the small intestine",
+        "fundstelle": "Results, S. 1159, vollständige Zyklen in der nüchternen Kontrollgruppe",
+        "url": "https://jci.org/articles/view/108740",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Zwölffingerdarm"
+        },
+        {
+          "name": "Leerdarm"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Zwölffingerdarm": [
+      "TA2:2944:M",
+      "female:node:499",
+      "female:node:501",
+      "female:node:503",
+      "female:node:504"
+    ],
+    "Leerdarm": [
+      "TA2:2958:M",
+      "female:node:505"
+    ],
+    "Ileum": [
+      "female:node:506"
+    ]
+  },
+  "katalogluecken": [
+    "Interstitielle Cajal-Zellen",
+    "Plexus myentericus",
+    "Ringmuskulatur des Dünndarms"
+  ],
+  "molekularkette": {
+    "label": "Kalziumabhängiger ANO1-Strom am Schrittmacher der Darmmuskulatur",
+    "einordnung": "Der Arbeitspunkt gehört zur experimentellen Ca²⁺-Stimulation von Maus-ANO1 in Inside-out-Patches transfizierter humaner HEK293-Zellen. Der Quotient gibt den Anteil am Maximalstrom unter diesen Versuchsbedingungen an. Die normierte Skala liefert keinen klinischen Referenzbereich für Darmmotilität.\n\nMyenterische Cajal-Zellen zwischen Ring- und Längsmuskulatur geben den elektrischen Takt vor. ANO1 wurde in Cajal-Zellen menschlicher Dünndarmresektate lokalisiert. Im präparierten Dünndarm neonataler Tmem16a-Knockout-Mäuse fehlten die langsamen Wellen trotz erhaltener Cajal-Netze. Humanmessungen mit intraluminaler Elektrode ergaben im Übergang Duodenum–Jejunum am Treitz-Band 11,80 langsame Wellen/min und weiter aboral bei 225–239 cm ab Zahnreihe 9,39/min. Im isolierten terminalen Ileum des Menschen wurden im Organbad 6,17 myogene Kontraktionen/min gemessen. Dieser mechanische Messwert ist präparatspezifisch.\n\nGlatte Ringmuskelzellen verengen das Lumen, Längsmuskelzellen verkürzen das Segment. Enterische Neurone des Plexus myentericus koordinieren fortgeleitete Muster. Im isolierten terminalen Ileum traten niederschwellige myogene Wellen in allen 14 Präparaten auf, größere fortgeleitete Kontraktionsgruppen in 5 davon. Lidocain hob die Gruppen auf, die myogenen Wellen blieben erhalten. Peristaltische Fortleitung dient dem Transport, lokale Segmentation der Durchmischung. In der humanen Dünndarmmanometrie nahm nach der Mahlzeit die nicht fortgeleitete segmentale Aktivität zu. Nüchtern zeigte die antroduodenale Manometrie gesunder Männer mittlere MMC-Zyklen von 80,5 min nach duodenalem und 156,1 min nach antralem Beginn der Phase III. Die Befunde erlauben keine prozentuale Aufteilung des ANO1-Stroms nach Darmabschnitt oder Zellpopulation und keine Aufteilung der Motilität nach Muskelschicht oder Zelltyp.",
+    "messwerte": [
+      {
+        "id": "calcium",
+        "label": "Freies zytosolisches Ca²⁺",
+        "einheit": "µmol/L",
+        "beispiel": 0.5,
+        "quelle": {
+          "werk": "De Jesús-Pérez et al., Gating and anion selection in TMEM16A",
+          "fundstelle": "Gleichung 1 und Abb. 2A–C, extrazelluläres Chlorid; Methods, WT-Konstrukt",
+          "url": "https://doi.org/10.1085/jgp.202113027",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.02,
+          "max": 12,
+          "bezug": "Inside-out-Patches der humanen HEK293-Zelllinie mit Maus-TMEM16A (ac), bei +80 mV und extrazellulärem Chlorid; geprüfte Stufen aus Abb. 2A.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "ec50",
+        "label": "Halbmaximal wirksames Ca²⁺",
+        "einheit": "µmol/L",
+        "beispiel": 0.55,
+        "quelle": {
+          "werk": "De Jesús-Pérez et al., Gating and anion selection in TMEM16A",
+          "fundstelle": "Gleichung 1 und Abb. 2A–C, extrazelluläres Chlorid; Methods, WT-Konstrukt",
+          "url": "https://doi.org/10.1085/jgp.202113027",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.55,
+          "max": 0.55,
+          "bezug": "Inside-out-Patches der humanen HEK293-Zelllinie mit Maus-TMEM16A (ac), bei +80 mV und extrazellulärem Chlorid; aus Abb. 2C grafisch gerundeter EC₅₀.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "hill",
+        "label": "Hill-Koeffizient",
+        "einheit": "1",
+        "beispiel": 2.7,
+        "quelle": {
+          "werk": "De Jesús-Pérez et al., Gating and anion selection in TMEM16A",
+          "fundstelle": "Gleichung 1 und Abb. 2A–C, extrazelluläres Chlorid; Methods, WT-Konstrukt",
+          "url": "https://doi.org/10.1085/jgp.202113027",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 2.7,
+          "max": 2.7,
+          "bezug": "Inside-out-Patches der humanen HEK293-Zelllinie mit Maus-TMEM16A (ac), bei +80 mV und extrazellulärem Chlorid; aus Abb. 2C grafisch gerundet.",
+          "art": "studie"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "chlorideCurrent",
+        "label": "Normierter ANO1-Chloridstrom",
+        "einheit": "1",
+        "beispiel": 0.4360183255118446,
+        "quelle": {
+          "werk": "De Jesús-Pérez et al., Gating and anion selection in TMEM16A",
+          "fundstelle": "Gleichung 1 und Abb. 2A–C, extrazelluläres Chlorid; Methods, WT-Konstrukt",
+          "url": "https://doi.org/10.1085/jgp.202113027",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0,
+          "max": 1,
+          "bezug": "Inside-out-Patches der humanen HEK293-Zelllinie mit Maus-TMEM16A (ac), bei +80 mV und extrazellulärem Chlorid; Skala der gemessenen Stromantwort in Abb. 2B.",
+          "art": "studie"
+        }
+      }
+    ],
+    "regler": "calcium",
+    "rechenweg": [
+      {
+        "formel": "Zytosolisches Ca²⁺ bindet an Maus-Anoctamin-1 (Ano1/Tmem16a, UniProt Q8BHY3). Die Kanalpore öffnet sich und leitet Chlorid. Bei festem Haltepotenzial folgt der normierte Strom I/Imax = 1 / (1 + (EC₅₀/[Ca²⁺]ᵢ)^n).",
+        "quelle": {
+          "werk": "De Jesús-Pérez et al., Gating and anion selection in TMEM16A",
+          "fundstelle": "Gleichung 1 und Abb. 2A–C, extrazelluläres Chlorid; Methods, WT-Konstrukt",
+          "url": "https://doi.org/10.1085/jgp.202113027",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "In interstitiellen Cajal-Zellen trägt ANO1 (humanes Ortholog, UniProt Q5XXA6) zur elektrischen Schrittmacherfunktion bei. Im Mausdarm koppeln die langsamen Wellen an die Erregbarkeit der glatten Muskulatur.",
+        "quelle": {
+          "werk": "Hwang et al., Expression of anoctamin 1/TMEM16A by interstitial cells of Cajal is fundamental for slow wave activity in gastrointestinal muscles",
+          "fundstelle": "Results und Discussion, ANO1 in Cajal-Zellen und fehlende Slow Waves im Maus-Dünndarm ohne Tmem16a",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2770154/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "oesophagus-ringmuskelzelle",
+        "zelltyp": "oesophagus-ringmuskelzelle",
+        "label": "Glatte Ringmuskelzelle des Ösophagus",
+        "rolle": "Vergleichsprofil für die kontraktile glatte GI-Muskulatur mit MYH11. Der gerechnete Strom gehört zur Schrittmacherzelle.",
+        "molekuele": [
+          "myh11"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Zwölffingerdarm",
+        "ta2": "TA2:2944",
+        "ziel": "TA2:2944:M",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, Caput V, TA2:2937–2938, 2944, 2958–2959, 2961",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=7",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Leerdarm",
+        "ta2": "TA2:2958",
+        "ziel": "TA2:2958:M",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, Caput V, TA2:2937–2938, 2944, 2958–2959, 2961",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=7",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Ileum",
+        "ta2": "TA2:2959",
+        "ziel": "female:node:506",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, Caput V, TA2:2937–2938, 2944, 2958–2959, 2961",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=7",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Terminales Ileum",
+        "ta2": "TA2:2961",
+        "ziel": "female:node:507",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, Caput V, TA2:2937–2938, 2944, 2958–2959, 2961",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=7",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "strukturverweise_ohne_katalogziel": [
+      {
+        "label": "Längsmuskelschicht des Dünndarms",
+        "ta2": "TA2:2937",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, Caput V, TA2:2937–2938, 2944, 2958–2959, 2961",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=7",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Ringmuskelschicht des Dünndarms",
+        "ta2": "TA2:2938",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 3, Caput V, TA2:2937–2938, 2944, 2958–2959, 2961",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=7",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Plexus myentericus",
+        "ta2": "TA2:6727",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Plexus myentericus, TA2:6727",
+          "url": "https://fipat.library.dal.ca/wp-content/uploads/2021/08/FIPAT-TA2-Part-5.pdf#page=48",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug_ohne_paket": [
+      {
+        "label": "Interstitielle Cajal-Zelle",
+        "cl": "CL:0002088",
+        "rolle": "Schrittmacher der langsamen Wellen. Zellulärer Bezug des modellierten ANO1-Stroms.",
+        "quelle": {
+          "werk": "HuBMAP, Human Reference Atlas, ASCT+B Small Intestine v1.3",
+          "fundstelle": "Muscularis externa von Jejunum und terminalem Ileum, interstitielle Cajal-Zellen",
+          "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/main/v1.3/asct-b/asct-b-vh-small-intestine.csv",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Glatte Muskelzelle des Dünndarms",
+        "cl": "CL:1000275",
+        "rolle": "Erzeugt die mechanische Kraft in Ring- und Längsmuskulatur.",
+        "quelle": {
+          "werk": "Cell Ontology",
+          "fundstelle": "CL:1000275, Smooth muscle cell of small intestine, und CL:0007011, Enteric neuron",
+          "url": "https://purl.obolibrary.org/obo/cl.obo",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Enterisches Neuron",
+        "cl": "CL:0007011",
+        "rolle": "Steuert neurogene Kontraktionsmuster im Plexus myentericus.",
+        "quelle": {
+          "werk": "Cell Ontology",
+          "fundstelle": "CL:1000275, Smooth muscle cell of small intestine, und CL:0007011, Enteric neuron",
+          "url": "https://purl.obolibrary.org/obo/cl.obo",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "einordnung_quellen": [
+      {
+        "werk": "Hwang et al. (2009), Expression of anoctamin 1/TMEM16A by interstitial cells of Cajal is fundamental for slow wave activity in gastrointestinal muscles",
+        "fundstelle": "Abstract und Results, menschliche ANO1-Lokalisation und Tmem16a-Knockout im Mausdarm",
+        "url": "https://doi.org/10.1113/jphysiol.2009.176198",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Christensen et al. (1966), The small intestinal basic electrical rhythm (slow wave) frequency gradient in normal men and in patients with a variety of diseases",
+        "fundstelle": "Abstract, intraluminale Registrierung entlang des menschlichen Dünndarms",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0016508566800690",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Kuizenga et al. (2015), Neurally mediated propagating discrete clustered contractions superimposed on myogenic ripples in ex vivo segments of human ileum",
+        "fundstelle": "Abstract, Results und Discussion, Organbad am terminalen Ileum, Ring- und Längsmuskelaktivität, Lidocainblock",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25394659/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "De Jesús-Pérez et al. (2022), Gating and anion selectivity are reciprocally regulated in TMEM16A (ANO1)",
+        "fundstelle": "Methods, Gleichung 1 und Abb. 2A–C, Ca²⁺-Stimulation und Normierung bei extrazellulärem Chlorid",
+        "url": "https://doi.org/10.1085/jgp.202113027",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Alcala-Gonzalez et al. (2024), High-resolution versus conventional manometry for the diagnosis of small bowel motor dysfunction",
+        "fundstelle": "Results, Fasting and postprandial motor patterns, Abb. 3 und 4, segmentale und fortgeleitete Aktivität",
+        "url": "https://doi.org/10.1111/nmo.14907",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Luiking et al. (1998), Migrating motor complex cycle duration is determined by gastric or duodenal origin of phase III",
+        "fundstelle": "Abstract und Results, antroduodenale Manometrie und mittlere Zyklusdauer nach Ursprung der Phase III",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9843759/",
+        "abrufdatum": "2026-12-25"
+      }
+    ]
+  }
+}

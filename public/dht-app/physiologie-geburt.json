@@ -1,0 +1,497 @@
+{
+  "organsysteme": [
+    "geschlecht"
+  ],
+  "id": "geburt",
+  "gewebe": "muskel",
+  "label": "Geburt und Wehenregelung",
+  "form": "Regelkreis",
+  "beziehungsart": "Zeitkurve",
+  "begruendung": "Zervixdehnung verstärkt Wehen während der Austreibung. Mit der Geburt entfällt der auslösende mechanische Reiz.",
+  "formel": "Zervixdehnung ↑ → Oxytocin ↑ → Wehenkraft ↑ → Zervixdehnung ↑",
+  "einordnung": "Geburtsreife hängt zusätzlich von Prostaglandinen, Umbau des Gebärmutterhalses und Veränderungen der myometrialen Erregbarkeit ab. Die Werte dienen der Beschreibung von Phasen.",
+  "rueckwirkung": [
+    "+ Mehr Tiefertreten verstärkt die Zervixdehnung bis zur Geburt."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+    "fundstelle": "§ 28.4, Labor and Birth, Stages of Childbirth",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-4-changes-during-pregnancy-labor-and-birth",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "wehenabstand",
+      "label": "Typischer Wehenabstand bei fortgeschrittener Eröffnung",
+      "einheit": "min",
+      "normalwert": 3.5,
+      "bereich": {
+        "min": 3,
+        "max": 4,
+        "bezug": "Lehrbuchbeispiel bei fortschreitender Eröffnungsphase. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Physiologische Spanne"
+      },
+      "quelle": {
+        "werk": "Open RN: Medical Terminology, Chapter 8 Obstetrics Terminology",
+        "fundstelle": "Childbirth, First Stage",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK607441/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "sinkt",
+        "bezug": "Im beschriebenen Verlauf werden die Kontraktionen häufiger."
+      },
+      "strukturen": [
+        {
+          "name": "Gebärmutter",
+          "fma_id": "FMA17558",
+          "ta2_id": "TA2:3500"
+        },
+        {
+          "name": "Gebärmutterhals",
+          "fma_id": "FMA17740",
+          "ta2_id": "TA2:3508"
+        },
+        {
+          "name": "Myometrium"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "muttermund",
+      "label": "Muttermundweite bei vollständiger Eröffnung",
+      "einheit": "cm",
+      "normalwert": 10,
+      "bereich": {
+        "min": 10,
+        "max": 10,
+        "bezug": "Lehrbuchwert am Übergang von der Eröffnungs- zur Austreibungsphase.",
+        "art": "Lehrbuchrichtwert"
+      },
+      "quelle": {
+        "werk": "Open RN: Medical Terminology, Chapter 8 Obstetrics Terminology",
+        "fundstelle": "Childbirth, First Stage",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK607441/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Koordinierte Wehen und Druck des vorangehenden Teils fördern die Erweiterung."
+      },
+      "strukturen": [
+        {
+          "name": "Gebärmutter",
+          "fma_id": "FMA17558",
+          "ta2_id": "TA2:3500"
+        },
+        {
+          "name": "Gebärmutterhals",
+          "fma_id": "FMA17740",
+          "ta2_id": "TA2:3508"
+        },
+        {
+          "name": "Myometrium"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "ferguson-reflex",
+      "label": "Ferguson-Reflex",
+      "reiz": "Der vorangehende Teil des Fetus dehnt den Gebärmutterhals.",
+      "rezeptor": "Mechanosensitive afferente Nervenendigungen der Zervix.",
+      "signalweg": "Zentrale Weiterleitung zum Hypothalamus → Oxytocin aus der Neurohypophyse → stärkere myometriale Kontraktionen.",
+      "antwort": "Die stärkeren Kontraktionen fördern das Tiefertreten und die Öffnung der Zervix.",
+      "rueckkopplung": "+ Mehr Tiefertreten verstärkt die Zervixdehnung bis zur Geburt.",
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 28.4, Labor and Birth, Stages of Childbirth",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-4-changes-during-pregnancy-labor-and-birth",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Gebärmutter",
+          "fma_id": "FMA17558",
+          "ta2_id": "TA2:3500"
+        },
+        {
+          "name": "Gebärmutterhals",
+          "fma_id": "FMA17740",
+          "ta2_id": "TA2:3508"
+        },
+        {
+          "name": "Myometrium"
+        },
+        {
+          "name": "Hypothalamus"
+        },
+        {
+          "name": "Neurohypophyse"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Gebärmutter": [
+      "female:node:473",
+      "female:node:474",
+      "female:node:479"
+    ],
+    "Gebärmutterhals": [
+      "female:node:479"
+    ],
+    "Gebärmutterwand": [
+      "female:node:477",
+      "female:node:478"
+    ],
+    "Hypothalamus": [
+      "female:node:355",
+      "female:node:356",
+      "georest:95ee49ea7637be5b"
+    ],
+    "Myometrium": [
+      "TA2:3520:detail:female"
+    ],
+    "Neurohypophyse": [
+      "TA2:3859:M"
+    ]
+  },
+  "katalogluecken": [],
+  "molekularkette": {
+    "label": "Oxytocinbindung im Myometrium",
+    "einordnung": "Die Rechnung schätzt die Gleichgewichtsbindung an Membranen kultivierter menschlicher Uterusmuskelzellen mit der Radioligandkonzentration aus dem Kompetitionsassay. Sie liefert keine Wehenkraft oder -dauer. Die glatten Myometriumzellen erzeugen die Wehen. Connexin-43-haltige Zellkontakte koppeln sie während der Wehen. In menschlichen Myometriumproben stieg die mittlere Dichte der Oxytocin-Bindungsstellen vom ersten Trimenon bis zum Termin von 205 auf 671 fmol/mg Protein und lag nach Wehenbeginn bei 254 fmol/mg Protein. Die Werte in Amnion und Dezidua waren in derselben Studie niedriger und änderten sich nicht signifikant. Beim Ferguson-Reflex fördert die Dehnung von Muttermund und Vagina die Freisetzung von Oxytocin. Es verstärkt die Kontraktionen und damit die erneute Dehnung. Bei menschlichen Geburten wurde nach mechanischer Stimulation bei Amniotomie ein pulsartiger Anstieg im mütterlichen Blut beobachtet. Welchen Anteil die Zervixdehnung für sich trägt, belegt der Versuch nicht. Klinische Lehrwerte für einzelne Wehen beim Menschen sind 30–45 s in der Latenzphase, 40–90 s in der aktiven Eröffnungsphase und 60–90 s in der Austreibungsphase. Für einzelne Nachgeburtswehen nennt diese Quelle keinen Vergleichswert. In der Zervixwand wird die kollagenreiche Stromamatrix umgebaut. Humane Stromazellkulturen zeigen veränderte Matrixgenexpression, glatte Zervixmuskelzellen können zur Kontraktilität beitragen. Die Anteile beider Zelltypen an der Öffnung sind nicht belegt. In getrennten Zellpräparationen aus menschlichen Eihäuten am Termin stieg bei spontaner Geburt die PGE₂- und PGF₂α-Produktion im Amnion stärker als in der Dezidua. Im glatten Chorion überwog der Prostaglandinabbau. Deziduazellen und Choriontrophoblasten exprimieren Enzyme des Prostaglandinstoffwechsels, ihre Einzelanteile wurden nicht gemessen. In getrennten Primärkulturen aus menschlichem Amnion produzierten mesenchymale Stromazellen nach 72 bzw. 120 Stunden 22- bzw. 32-mal so viel PGE₂ wie Epithelzellen. In menschlichen Gewebeschnitten war das Epithel stärker für PTGS2 gefärbt. Die Aufteilung der Prostaglandinproduktion im Körper und die relativen Beiträge von Myometrium, Zervix und Eihäuten zum Geburtsfortschritt sind aus diesen Daten nicht bestimmbar.",
+    "einordnung_quellen": [
+      {
+        "werk": "Tahara et al. · Pharmacologic characterization of the oxytocin receptor in human uterine smooth muscle cells",
+        "fundstelle": "Results · Abb. 1 und 2, Sättigungs- und Kompetitionsassay mit Membranen kultivierter menschlicher Uterusmuskelzellen",
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1038/sj.bjp.0702996#page=4",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Chow und Lye · Expression of the gap junction protein connexin-43 is increased in the human myometrium toward term and with the onset of labor",
+        "fundstelle": "Abstract · Immunfluoreszenz menschlicher Myometriumbiopsien",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8141203/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Study of Oxytocin Receptor II · Oxytocin and Prostaglandin F₂α Receptors in Human Myometria and Amnion-Decidua Complex during Pregnancy and Labor",
+        "fundstelle": "Abstract · Oxytocin-Bindungsstellen in humanen Gewebepräparationen nach Schwangerschafts- und Wehenstadium",
+        "url": "https://doi.org/10.1507/endocrj1954.31.565",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "The hormonal control of parturition",
+        "fundstelle": "Abschnitt zu Oxytocin · neuroendokrine positive Rückkopplung bei Zervixöffnung und Vaginaldehnung",
+        "url": "https://doi.org/10.1152/physrev.00019.2023",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Spurt release of oxytocin during surgical induction of labor in women",
+        "fundstelle": "Abstract · Oxytocin im mütterlichen Blut bei Amniotomie, Vaginaldehnung als wahrscheinlicher Stimulus",
+        "url": "https://www.sciencedirect.com/science/article/pii/0002937883904507",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Open RN · Maternal-Newborn Nursing · Labor & Delivery Care",
+        "fundstelle": "Tab. 10.3a und 10.3b, Zeile Contractions · Dauer einer einzelnen Wehe je Phase",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK615337/?report=reader",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Granström et al. · Changes in the connective tissue of corpus and cervix uteri during ripening and labour in term pregnancy",
+        "fundstelle": "Abstract · Kollagenumbau in menschlichen Zervixproben am Termin",
+        "url": "https://doi.org/10.1111/j.1471-0528.1989.tb03196.x",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Progesterone Receptor Signaling Selectively Modulates Cytokine-Induced Global Gene Expression in Human Cervical Stromal Cells",
+        "fundstelle": "Diskussion und Supplementtabelle 1 · Zytokinantwort und Matrixgenexpression in humanen Zervixstromazellen in vitro",
+        "url": "https://doi.org/10.3389/fgene.2020.00883",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "A new paradigm for the role of smooth muscle cells in the human cervix",
+        "fundstelle": "Abstract · Immunhistochemie und ex vivo gemessene Kontraktilität menschlicher Zervixproben",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0002937816301909",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Skinner und Challis · Changes in the synthesis and metabolism of prostaglandins by human fetal membranes and decidua at labor",
+        "fundstelle": "Abstract · Prostaglandine und Metaboliten in getrennten humanen Zellpräparationen",
+        "url": "https://doi.org/10.1016/0002-9378(85)90281-9",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Prostaglandin pathway gene expression in human placenta, amnion and choriodecidua is differentially affected by preterm and term labour and by uterine inflammation",
+        "fundstelle": "Ergebnisse, Abb. 5 und Tab. 3 · Lokalisation von Enzymen in humanen Deziduazellen und Choriontrophoblasten",
+        "url": "https://doi.org/10.1186/1471-2393-14-241",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Whittle et al. · The characterization of human amnion epithelial and mesenchymal cells",
+        "fundstelle": "Abstract · PGE₂-Produktion in getrennten Primärkulturen aus menschlichem Amnion nach 72 und 120 Stunden",
+        "url": "https://doi.org/10.1053/plac.1999.0482",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Lee et al. · Evidence for a spatial and temporal regulation of prostaglandin-endoperoxide synthase 2 expression in human amnion in term and preterm parturition",
+        "fundstelle": "Ergebnisse · PTGS2-Immunhistochemie in Epithel und Mesenchym menschlicher Eihäute",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2936056/",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "oxytocin",
+        "label": "Oxytocin im Bindungsassay",
+        "einheit": "nM",
+        "beispiel": 0.7,
+        "quelle": {
+          "werk": "Tahara et al. · Pharmacologic characterization of the oxytocin receptor in human uterine smooth muscle cells",
+          "fundstelle": "Abb. 1a/b und Saturability of [³H]-oxytocin binding · Bindungsisotherme und Scatchard-Auswertung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1621120/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.1,
+          "max": 6,
+          "bezug": "Membranen kultivierter humaner Uterusmuskelzellen, [³H]-Oxytocin. Sättigungsassay 0,1–6 nM. Das Beispiel nutzt die Radioligandkonzentration aus dem Kompetitionsassay.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "kd",
+        "label": "Dissoziationskonstante",
+        "einheit": "nM",
+        "beispiel": 0.76,
+        "quelle": {
+          "werk": "Tahara et al. · Pharmacologic characterization of the oxytocin receptor in human uterine smooth muscle cells",
+          "fundstelle": "Abb. 1a/b und Saturability of [³H]-oxytocin binding · Bindungsisotherme und Scatchard-Auswertung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1621120/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.76,
+          "max": 0.76,
+          "bezug": "Membranen kultivierter humaner Uterusmuskelzellen, [³H]-Oxytocin.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "capacity",
+        "label": "Maximale spezifische Bindung",
+        "einheit": "fmol/mg Protein",
+        "beispiel": 153,
+        "quelle": {
+          "werk": "Tahara et al. · Pharmacologic characterization of the oxytocin receptor in human uterine smooth muscle cells",
+          "fundstelle": "Abb. 1a/b und Saturability of [³H]-oxytocin binding · Bindungsisotherme und Scatchard-Auswertung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1621120/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 153,
+          "max": 153,
+          "bezug": "Membranen kultivierter humaner Uterusmuskelzellen, [³H]-Oxytocin.",
+          "art": "studie"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "bound",
+        "label": "Spezifisch gebundenes Oxytocin",
+        "einheit": "fmol/mg Protein",
+        "beispiel": 73.35616438356165,
+        "quelle": {
+          "werk": "Tahara et al. · Pharmacologic characterization of the oxytocin receptor in human uterine smooth muscle cells",
+          "fundstelle": "Abb. 1a/b und Saturability of [³H]-oxytocin binding · Bindungsisotherme und Scatchard-Auswertung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1621120/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0,
+          "max": 153,
+          "bezug": "Membranen kultivierter humaner Uterusmuskelzellen, [³H]-Oxytocin. Spannweite der publizierten Sättigungsisotherme von Leerbindung bis zum geschätzten Plateau.",
+          "art": "studie"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Oxytocin bindet an OXTR (P30559) auf der Uterusmuskelzelle.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P30559 · Function",
+          "url": "https://rest.uniprot.org/uniprotkb/P30559.txt",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Die hyperbolische Isotherme ergibt gebundenes Oxytocin = maximale spezifische Bindung × Oxytocin / (Kd + Oxytocin).",
+        "quelle": {
+          "werk": "Tahara et al. · Pharmacologic characterization of the oxytocin receptor in human uterine smooth muscle cells",
+          "fundstelle": "Abb. 1a/b und Saturability of [³H]-oxytocin binding · Bindungsisotherme und Scatchard-Auswertung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1621120/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Aktivierter OXTR mobilisiert über Phospholipase C und IP₃ intrazelluläres Ca²⁺.",
+        "quelle": {
+          "werk": "Tahara et al. · Pharmacologic characterization of the oxytocin receptor",
+          "fundstelle": "Discussion · Ca²⁺-Mobilisierung über PLC und IP₃",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1621120/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Ca²⁺/Calmodulin aktiviert MYLK (Q15746), das Myosin-Leichtketten phosphoryliert und so die Kontraktion ermöglicht.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q15746 · Function",
+          "url": "https://rest.uniprot.org/uniprotkb/Q15746.txt",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "myometrium-myozyt",
+        "zelltyp": "myometrium-myozyt",
+        "label": "Myometrium-Myozyt",
+        "rolle": "OXTR bindet Oxytocin und löst den Ca²⁺-Anstieg aus.",
+        "molekuele": [
+          "oxtr"
+        ],
+        "kennung": "CL:0002601"
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Myometrium",
+        "ta2": "TA2:3520",
+        "ziel": "TA2:3520:detail:female"
+      }
+    ],
+    "strukturkontext": [
+      {
+        "label": "Gebärmutterhals",
+        "kennung": "TA2:3508",
+        "ziel": "female:node:479"
+      },
+      {
+        "label": "Wand des Gebärmutterhalses",
+        "kennung": "FMA:17757",
+        "ziel": null
+      },
+      {
+        "label": "Dezidua",
+        "kennung": "FMA:85538",
+        "ziel": null
+      },
+      {
+        "label": "Amnion",
+        "kennung": "FMA:80223",
+        "ziel": null
+      },
+      {
+        "label": "Glattes Chorion",
+        "kennung": "FMA:323121",
+        "ziel": null
+      }
+    ],
+    "zellkontext": [
+      {
+        "label": "Stromazelle der Zervix",
+        "kennung": "CL:0020146",
+        "ziel": null
+      },
+      {
+        "label": "Glatte Muskelzelle der Zervix",
+        "kennung": "CL:0020157",
+        "ziel": null
+      },
+      {
+        "label": "Deziduazelle",
+        "kennung": "FMA:86480",
+        "ziel": null
+      },
+      {
+        "label": "Amnionepithelzelle",
+        "kennung": "CL:0002536",
+        "ziel": null
+      },
+      {
+        "label": "Mesenchymale Stromazelle des Amnions",
+        "kennung": "CL:2000061",
+        "ziel": null
+      },
+      {
+        "label": "Choriontrophoblast",
+        "kennung": "CL:0011101",
+        "ziel": null
+      }
+    ],
+    "kontextquellen": [
+      {
+        "werk": "FIPAT · Terminologia Anatomica, zweite Auflage",
+        "fundstelle": "Teil 3 · Cervix uteri (3508), Myometrium (3520)",
+        "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "University of Washington · Foundational Model of Anatomy",
+        "fundstelle": "OWL-Klassen FMA:17757, FMA:85538, FMA:80223, FMA:323121, FMA:86480",
+        "url": "https://github.com/uw-sig/FMA/blob/main/fma.owl",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Cell Ontology",
+        "fundstelle": "CL:0002601, CL:0020146, CL:0020157, CL:0002536, CL:2000061, CL:0011101",
+        "url": "https://github.com/obophenotype/cell-ontology/blob/master/cl.obo",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Chow und Lye · Expression of the gap junction protein connexin-43 is increased in the human myometrium toward term and with the onset of labor",
+        "fundstelle": "Abstract · Immunfluoreszenz menschlicher Myometriumbiopsien",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8141203/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Hao et al. · Characterization of collagen microstructural organization of human cervical tissue",
+        "fundstelle": "Ergebnisse · regionenspezifische Kollagenarchitektur menschlicher Zervixproben",
+        "url": "https://doi.org/10.1530/REP-17-0763",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Granström et al. · Changes in the connective tissue of corpus and cervix uteri during ripening and labour in term pregnancy",
+        "fundstelle": "Abstract · Umbau des Bindegewebes bei Reifung und Geburt am Termin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2590655/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Skinner und Challis · Changes in the synthesis and metabolism of prostaglandins by human fetal membranes and decidua at labor",
+        "fundstelle": "Abstract · Ex-vivo-Prostaglandinproduktion und Metaboliten in getrennten humanen Zellpräparationen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3856386/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Whittle et al. · The characterization of human amnion epithelial and mesenchymal cells",
+        "fundstelle": "Abstract · getrennte primäre humane Zellpräparationen und substratabhängige Prostaglandinproduktion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10833375/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Lee et al. · Evidence for a spatial and temporal regulation of prostaglandin-endoperoxide synthase 2 expression in human amnion in term and preterm parturition",
+        "fundstelle": "Ergebnisse · PTGS2-Immunhistochemie und PGE₂ in humanen Eihäuten",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2936056/",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "regler": "oxytocin"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "title": "Atlas und Axis – Nicken und Drehen des Kopfes",
+  "sources": {
+    "ta2c": {
+      "title": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+      "locator": "PDF-S. 22, Nr. 1038–1049 (Atlas) und 1050–1054 (Axis mit Dens axis)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=22"
+    },
+    "ta2m": {
+      "title": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+      "locator": "PDF-S. 62, Nr. 2252, lateinischer Hauptbegriff Musculus obliquus inferior capitis",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=62"
+    },
+    "fmaAtlas": {
+      "title": "Foundational Model of Anatomy, NCBO BioPortal",
+      "locator": "Atlas, FMAID 12519, Synonym C1 vertebra",
+      "url": "https://bioportal.bioontology.org/ontologies/FMA/?conceptid=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma12519&jump_to_nav=true&p=classes"
+    },
+    "fmaAxis": {
+      "title": "Foundational Model of Anatomy, NCBO BioPortal",
+      "locator": "Axis, FMAID 12520, Synonym C2 vertebra",
+      "url": "https://bioportal.bioontology.org/ontologies/FMA/?conceptid=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma12520&jump_to_nav=true&p=classes"
+    },
+    "fmaObliquus": {
+      "title": "Foundational Model of Anatomy, NCBO BioPortal",
+      "locator": "Obliquus capitis inferior, FMAID 32528",
+      "url": "https://bioportal.bioontology.org/ontologies/FMA/?conceptid=http%3A%2F%2Fpurl.org%2Fsig%2Font%2Ffma%2Ffma32528&p=classes"
+    },
+    "vertebrae": {
+      "title": "OpenStax, Anatomy and Physiology 2e (2022)",
+      "locator": "Kap. 7.3 The Vertebral Column, Abschnitt Cervical Vertebrae, Abb. 7.25",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+    },
+    "joints": {
+      "title": "OpenStax, Anatomy and Physiology 2e (2022)",
+      "locator": "Kap. 9.6 Anatomy of Selected Synovial Joints, Abschnitt Articulations of the Vertebral Column, Abb. 9.14",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints"
+    },
+    "nape": {
+      "title": "George und Tadi, Anatomy, Head and Neck, Suboccipital Muscles. StatPearls, Stand 01.01.2023",
+      "locator": "Structure and Function, Abschnitte Obliquus Capitis Inferior und Suboccipital Triangle, sowie Nerves",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK567762/?report=printable"
+    },
+    "aoi": {
+      "title": "Rojas et al., Reassessment of the Craniocervical Junction. AJNR 28 (2007), 1819–1823",
+      "locator": "Abb. 5 und Tab. 1, Messung des atlanto-okzipitalen Intervalls (AOI). Die Untergrenze weicht im Abstract vom Abschnitt Results ab.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8134200/"
+    },
+    "ship": {
+      "title": "Nell et al., Reference values for the cervical spinal canal and the vertebral bodies by MRI in a general population. PLOS ONE 14 (2019), e0222682",
+      "locator": "Abb. 2, Strecke A. Tab. 3, OSC, Zeile C2, Perzentile 2,5 und 97,5 für Männer und Frauen",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0222682"
+    },
+    "ociStudy": {
+      "title": "Suk Cho et al., Sonography of the normal greater occipital nerve and obliquus capitis inferior muscle. J Clin Ultrasound 38 (2010), 299–304",
+      "locator": "Abstract, Methods und Results, sonografischer Muskelquerschnitt bei 30 beschwerdefreien Personen im Alter von 22 bis 35 Jahren",
+      "url": "https://doi.org/10.1002/jcu.20693"
+    }
+  },
+  "structures": [
+    {
+      "id": "atlas-c1",
+      "de": "Erster Halswirbel (Atlas)",
+      "la": "Atlas",
+      "fma": "FMA:12519",
+      "namesSource": "ta2c",
+      "fmaSource": "fmaAtlas",
+      "topography": [
+        {
+          "layer": "skelett",
+          "mesh": "modelle/skelett/TA2-1038-M/lod0.glb",
+          "text": "Der Atlas trägt den Schädel. Vorderer und hinterer Bogen bilden einen Ring ohne Wirbelkörper und ohne Dornfortsatz.",
+          "source": "vertebrae"
+        },
+        {
+          "layer": "skelett",
+          "mesh": "modelle/skelett/TA2-552-M/lod0.glb",
+          "text": "In den oberen Gelenkflächen des Atlas liegen die Gelenkknorren des Hinterhauptbeins. Hier bewegt sich der Kopf beim Nicken nach vorn und hinten.",
+          "source": "joints"
+        },
+        {
+          "layer": "skelett",
+          "text": "Den oberen Gelenkspalt misst man mittig zwischen Hinterhauptskondylus und Seitenmasse des Atlas, senkrecht zu den Gelenkflächen. Rojas et al. mittelten beide Seiten.",
+          "source": "aoi"
+        },
+        {
+          "layer": "muskel",
+          "mesh": "modelle/muskulatur/TA2-2252-R/lod0.glb",
+          "text": "Am rechten Querfortsatz setzt der rechte untere schräge Kopfmuskel an. Sein Zug unterstützt die Kopfdrehung nach rechts.",
+          "source": "nape"
+        }
+      ],
+      "measurements": [],
+      "measurementGap": "Ein eindeutiges 95-%-Intervall für den oberen Gelenkspalt ist bei Rojas et al. (2007) nicht belegt. Kurzfassung und Ergebnisteil nennen unterschiedliche Untergrenzen.",
+      "models": [
+        {
+          "figure": "m",
+          "layer": "skelett",
+          "meshes": [
+            "modelle/skelett/TA2-1038-M/lod0.glb"
+          ]
+        },
+        {
+          "figure": "w",
+          "layer": "skelett",
+          "meshes": [
+            "female:node:1066"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "axis-c2",
+      "de": "Zweiter Halswirbel (Axis)",
+      "la": "Axis",
+      "fma": "FMA:12520",
+      "namesSource": "ta2c",
+      "fmaSource": "fmaAxis",
+      "topography": [
+        {
+          "layer": "skelett",
+          "mesh": "modelle/skelett/TA2-1050-M/lod0.glb",
+          "text": "Der Zahn der Axis (Dens axis) ragt vom Wirbelkörper nach oben in den Atlasring. Um ihn dreht sich der Atlas mit dem Kopf.",
+          "source": "vertebrae"
+        },
+        {
+          "layer": "skelett",
+          "mesh": "modelle/skelett/TA2-1038-M/lod0.glb",
+          "text": "Seitlich gleiten die beiden unteren Gelenkflächen des Atlas auf den oberen Gelenkflächen der Axis. In der Mitte berührt der Dens die Innenseite des vorderen Atlasbogens.",
+          "source": "joints"
+        },
+        {
+          "layer": "binde",
+          "text": "Das Querband des Atlas hält den Dens am vorderen Atlasbogen.",
+          "source": "vertebrae"
+        },
+        {
+          "layer": "muskel",
+          "mesh": "modelle/muskulatur/TA2-2252-R/lod0.glb",
+          "text": "Am Dornfortsatz der Axis entspringt der untere schräge Kopfmuskel. Von hier zieht er zum Querfortsatz des Atlas.",
+          "source": "nape"
+        }
+      ],
+      "measurements": [
+        {
+          "name": "Knöcherner Spinalkanal auf Höhe C2, Durchmesser von vorn nach hinten",
+          "min": 15,
+          "max": 20,
+          "unit": "mm",
+          "population": "SHIP, 1.259 Frauen, Gesamtkohorte 21–89 Jahre. Mittsagittales 1,5-T-MRT auf halber Wirbelkörperhöhe, 2,5. bis 97,5. Perzentil.",
+          "source": "ship"
+        },
+        {
+          "name": "Knöcherner Spinalkanal auf Höhe C2, Durchmesser von vorn nach hinten",
+          "min": 15,
+          "max": 21,
+          "unit": "mm",
+          "population": "SHIP, 1.194 Männer, Gesamtkohorte 21–89 Jahre. Mittsagittales 1,5-T-MRT auf halber Wirbelkörperhöhe, 2,5. bis 97,5. Perzentil.",
+          "source": "ship"
+        }
+      ],
+      "models": [
+        {
+          "figure": "m",
+          "layer": "skelett",
+          "meshes": [
+            "modelle/skelett/TA2-1050-M/lod0.glb"
+          ]
+        },
+        {
+          "figure": "w",
+          "layer": "skelett",
+          "meshes": [
+            "female:node:1067"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obliquus-inferior-capitis",
+      "de": "Unterer schräger Kopfmuskel",
+      "la": "Musculus obliquus inferior capitis",
+      "fma": "FMA:32528",
+      "namesSource": "ta2m",
+      "fmaSource": "fmaObliquus",
+      "topography": [
+        {
+          "layer": "muskel",
+          "mesh": "modelle/muskulatur/TA2-2252-R/lod0.glb",
+          "text": "Der Muskel liegt tief im Nacken und bildet die untere seitliche Grenze des subokzipitalen Dreiecks. Einseitig dreht er den Kopf zur selben Seite.",
+          "source": "nape"
+        },
+        {
+          "layer": "skelett",
+          "mesh": "modelle/skelett/TA2-1050-M/lod0.glb",
+          "text": "Beide Befestigungen liegen an Halswirbeln. Der Muskel zieht vom Dornfortsatz der Axis zum Querfortsatz des Atlas.",
+          "source": "nape"
+        },
+        {
+          "layer": "nerven",
+          "text": "Der Nervus suboccipitalis, der hintere Ast des ersten Halsnervs, versorgt den Muskel motorisch.",
+          "source": "nape"
+        },
+        {
+          "layer": "gefaesse",
+          "text": "Im subokzipitalen Dreieck liegen der dritte Abschnitt der Wirbelarterie (V3) und ein Venengeflecht.",
+          "source": "nape"
+        },
+        {
+          "layer": "nerven",
+          "text": "Im Ultraschall lässt sich neben dem Muskel auch der große Hinterhauptnerv (Nervus occipitalis major) darstellen.",
+          "source": "ociStudy"
+        }
+      ],
+      "measurements": [],
+      "measurementGap": "Ein zweiseitiges Referenzintervall für den Muskelquerschnitt ist im Abstract von Suk Cho et al. (2010) nicht belegt. Die Autoren berichten einen Mittelwert mit Streuung.",
+      "models": [
+        {
+          "figure": "m",
+          "layer": "muskel",
+          "meshes": [
+            "modelle/muskulatur/TA2-2252-R/lod0.glb",
+            "modelle/muskulatur/TA2-2252-L/lod0.glb"
+          ]
+        }
+      ],
+      "modelGap": "Das Einzelnetz ist in der männlichen Referenzfigur belegt."
+    }
+  ],
+  "questions": [
+    {
+      "id": "atlas-q1",
+      "stufe": "leicht",
+      "frage": "Welcher Halswirbel trägt unmittelbar den Schädel?",
+      "antwort": "Der Atlas (C1). Auf ihm ruhen die beiden Gelenkknorren des Hinterhauptbeins.",
+      "source": "vertebrae"
+    },
+    {
+      "id": "atlas-q2",
+      "stufe": "leicht",
+      "frage": "Woran erkennt man die Axis in der Ansicht von vorn?",
+      "antwort": "Am Dens axis, einem zahnförmigen Fortsatz, der vom Wirbelkörper nach oben ragt.",
+      "source": "vertebrae"
+    },
+    {
+      "id": "atlas-q3",
+      "stufe": "mittel",
+      "frage": "Ein Halswirbel besteht aus einem vorderen und einem hinteren Bogen. Welche zwei typischen Wirbelteile fehlen ihm?",
+      "antwort": "Dem Atlas fehlen der Wirbelkörper und der Dornfortsatz.",
+      "source": "vertebrae"
+    },
+    {
+      "id": "atlas-q4",
+      "stufe": "mittel",
+      "frage": "Wie unterscheiden sich die Bewegungen beim Nicken und beim Kopfschütteln an den Kopfgelenken?",
+      "antwort": "Beim Nicken kippt der Schädel auf dem Atlas nach vorn und hinten. Beim Kopfschütteln dreht sich der Atlas mit dem Schädel um den Dens der Axis.",
+      "source": "joints"
+    },
+    {
+      "id": "atlas-q5",
+      "stufe": "schwer",
+      "frage": "Welche drei Gelenkkontakte führen die Bewegung zwischen Atlas und Axis?",
+      "antwort": "Rechts und links treffen die unteren Gelenkflächen des Atlas auf die oberen der Axis. Mittig bildet der Dens mit der Innenseite des vorderen Atlasbogens ein Drehgelenk.",
+      "source": "joints"
+    },
+    {
+      "id": "atlas-q6",
+      "stufe": "schwer",
+      "frage": "Ein Muskel zieht vom Dornfortsatz C2 zum rechten Querfortsatz C1. Welche Bewegung unterstützt er und welcher Nervenast aktiviert ihn?",
+      "antwort": "Der rechte untere schräge Kopfmuskel unterstützt die Drehung nach rechts. Sein motorischer Nerv ist der Nervus suboccipitalis, der hintere Ast des ersten Halsnervs.",
+      "source": "nape"
+    }
+  ],
+  "scope": "Oberer Halsabschnitt · oberste Halswirbel und tiefer Nackenmuskel."
+}

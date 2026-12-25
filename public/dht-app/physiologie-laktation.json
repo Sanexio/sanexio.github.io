@@ -1,0 +1,580 @@
+{
+  "organsysteme": [
+    "geschlecht"
+  ],
+  "id": "laktation",
+  "gewebe": "epithel",
+  "label": "Laktation",
+  "form": "Regelkreis",
+  "beziehungsart": "Zeitkurve",
+  "begruendung": "Milchbildung und Milchejektion folgen Signalen mit verschiedenen Zeitskalen.",
+  "formel": "Saugreiz → Oxytocin → Milchejektion. Wiederholte wirksame Entleerung → Aufrechterhaltung der Bildung",
+  "einordnung": "Die Mengen beziehen sich auf etablierte Laktation. Nach der Plazentageburt ermöglicht der Progesteronabfall die sekretorische Aktivierung.",
+  "rueckwirkung": [
+    "− Bei anhaltender Füllung sinkt die Bildungsrate und begrenzt weitere Füllung."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "WHO (2009), Infant and Young Child Feeding: Model Chapter",
+    "fundstelle": "Session 2, Zusammensetzung, Prolaktin und Oxytocin",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK148970/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "laktose",
+      "label": "Laktose in reifer Muttermilch",
+      "einheit": "g/100 mL",
+      "normalwert": 7,
+      "bereich": {
+        "min": 7,
+        "max": 7,
+        "bezug": "Gerundeter Zusammensetzungswert reifer Milch.",
+        "art": "Lehrbuchrichtwert"
+      },
+      "quelle": {
+        "werk": "WHO (2009), Infant and Young Child Feeding: Model Chapter",
+        "fundstelle": "Session 2, Zusammensetzung, Prolaktin und Oxytocin",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK148970/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Bei etablierter Laktation beschreibt die Konzentration die Milchzusammensetzung. Mehr entnommene Milch erhöht die abgegebene Laktosemenge."
+      },
+      "strukturen": [
+        {
+          "name": "Brustdrüse"
+        },
+        {
+          "name": "Brustwarze"
+        },
+        {
+          "name": "Milchgänge"
+        },
+        {
+          "name": "Myoepithel der Brustdrüse"
+        },
+        {
+          "name": "Sekretorisches Alveolarepithel der Brustdrüse"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "milchproduktion",
+      "label": "Tägliche Milchproduktion",
+      "einheit": "mL/Tag",
+      "normalwert": 750,
+      "bereich": {
+        "min": 600,
+        "max": 900,
+        "bezug": "Typischer Tagesbereich bei gesunder etablierter Laktation. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Physiologische Spanne"
+      },
+      "quelle": {
+        "werk": "StatPearls: Physiology, Postpartum Changes",
+        "fundstelle": "Lactation, tägliche Milchproduktion",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK555904/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Regelmäßige wirksame Milchabfuhr begünstigt die weitere Produktion."
+      },
+      "strukturen": [
+        {
+          "name": "Brustdrüse"
+        },
+        {
+          "name": "Brustwarze"
+        },
+        {
+          "name": "Milchgänge"
+        },
+        {
+          "name": "Myoepithel der Brustdrüse"
+        },
+        {
+          "name": "Hypophysenvorderlappen"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "milchejektion",
+      "label": "Oxytocinabhängige Milchejektion",
+      "reiz": "Saugen verformt Brustwarze und Warzenhof.",
+      "rezeptor": "Mechanosensible Afferenzen von Brustwarze und Warzenhof.",
+      "signalweg": "Hypothalamus → Neurohypophyse → Oxytocin → Kontraktion der Myoepithelzellen.",
+      "antwort": "Milch wird aus den Alveolen in die Milchgänge und zur Brustwarze befördert.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "WHO (2009), Infant and Young Child Feeding: Model Chapter",
+        "fundstelle": "Session 2, Zusammensetzung, Prolaktin und Oxytocin",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK148970/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Brustdrüse"
+        },
+        {
+          "name": "Brustwarze"
+        },
+        {
+          "name": "Milchgänge"
+        },
+        {
+          "name": "Myoepithel der Brustdrüse"
+        },
+        {
+          "name": "Hypothalamus"
+        },
+        {
+          "name": "Neurohypophyse"
+        }
+      ]
+    },
+    {
+      "id": "lokales-angebot",
+      "label": "Bedarfsgerechte Milchbildung",
+      "reiz": "Wird Milch seltener entfernt, füllen sich die Alveolen.",
+      "rezeptor": "Lokale mechanische und chemische Signale im Alveolarepithel.",
+      "signalweg": "Füllung bremst die Sekretion lokal. Saugen fördert zusätzlich Prolaktin aus dem Hypophysenvorderlappen.",
+      "antwort": "Nach guter Entleerung kann die Bildungsrate wieder zunehmen.",
+      "rueckkopplung": "− Bei anhaltender Füllung sinkt die Bildungsrate und begrenzt weitere Füllung.",
+      "quelle": {
+        "werk": "WHO (2009), Infant and Young Child Feeding: Model Chapter",
+        "fundstelle": "Session 2, Zusammensetzung, Prolaktin und Oxytocin",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK148970/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Brustdrüse"
+        },
+        {
+          "name": "Brustwarze"
+        },
+        {
+          "name": "Milchgänge"
+        },
+        {
+          "name": "Myoepithel der Brustdrüse"
+        },
+        {
+          "name": "Hypophysenvorderlappen"
+        },
+        {
+          "name": "Sekretorisches Alveolarepithel der Brustdrüse"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Brustdrüse": [
+      "female:node:9",
+      "female:node:20"
+    ],
+    "Brustwarze": [
+      "female:node:16",
+      "female:node:7"
+    ],
+    "Hypophysenvorderlappen": [
+      "TA2:3855:M"
+    ],
+    "Hypothalamus": [
+      "female:node:355",
+      "female:node:356",
+      "georest:95ee49ea7637be5b"
+    ],
+    "Milchgänge": [
+      "female:node:10",
+      "female:node:19"
+    ],
+    "Neurohypophyse": [
+      "TA2:3859:M"
+    ]
+  },
+  "katalogluecken": [
+    "Myoepithel der Brustdrüse",
+    "Sekretorisches Alveolarepithel der Brustdrüse"
+  ],
+  "molekularkette": {
+    "regler": "prl",
+    "label": "Prolaktinbindung am Brustdrüsenepithel",
+    "einordnung": "Das Gleichgewichtsmodell beschreibt die spezifische Prolaktinbindung im Mauspräparat. Das beim Stillen ansteigende Serumprolaktin ist der Eingang der Bindungskurve und bestimmt bei festem Kd die berechnete Belegung. Rezeptoraktivierung, Milchmenge und Milchejektion werden nicht berechnet. Der Arbeitspunkt stammt aus dem basalen Median von 68 ng/mL Gesamtprolaktin im Serum ausschließlich stillender Frauen beim Acht-Wochen-Termin (Stuebe et al., Tab. 2). Die menschliche Serumkonzentration dient als Eingang der Maus-Bindungskurve; die freie Konzentration am menschlichen Rezeptor und dessen Belegung wurden dabei nicht gemessen. Das Bindungsergebnis gehört zum dissoziierten Brustdrüsenepithel der laktierenden Maus. Sakai et al. bestimmten die Bindung im Radioligand-Assay an kollagenase-dissoziierten Maus-Epithelzellen. Der Ergebnisbereich entsteht durch Einsetzen der Human-Serumgrenzen aus zwei Messzeitpunkten in diese Bindungskurve. Ein humaner Referenzbereich für besetzte Bindungsstellen ist damit nicht belegt. Eine quantitative Aufteilung auf Zelltypen oder Drüsenläppchen ist unbelegt. Beim Menschen bilden sekretorische Laktozyten im luminalen Epithel der Alveolen die Milch und geben sie ins Alveolarlumen ab. Laktotrophe Zellen der Adenohypophyse liefern das Prolaktin und liefern damit das Signal für die Modellrechnung. In der menschlichen Laktation unterstützt Prolaktin die Milchsynthese. Aus der Serumkonzentration lässt sich kein mengenmäßiger Anteil an der Tagesproduktion ableiten (Stuebe et al., Diskussion). Sensorische Afferenzen der Mamille leiten den Saugreiz weiter. Magnozelluläre Neurone im Nucleus supraopticus und im Nucleus paraventricularis bilden Oxytocin, das aus ihren Endigungen in der Neurohypophyse ins Blut gelangt. Oxytocin lässt die alveolären Myoepithelzellen kontrahieren. Sie treiben die vorhandene Milch in die Milchgänge, die sie zur Mamille leiten. Das Gangepithel kleidet den Leitungsweg aus. Bei stillenden Frauen zeigte der Ultraschall im Hauptmilchgang der Gegenseite die erste Ejektion im Mittel 53 s nach Anlegen (Gardner et al.). Diese Latenz umfasst den gesamten Reflex und erlaubt keine Zeitanteile für Afferenzen, einzelne Hypothalamuskerne, Neurohypophyse oder Myoepithel. Ein quantitativer Beitrag der Myoepithelzellen zur Bindung im Mauspräparat und eine Aufteilung der ausgeworfenen Milchmenge nach einzelnen Läppchen oder Zelltypen sind unbelegt. Eigene Netzkatalogziele fehlen für Läppchen, alveoläres Luminalepithel und Myoepithel sowie die beiden Hypothalamuskerne. Die Organverweise führen Milchgänge (TA2:7103) und Mamillen (TA2:7105). Ihren vorhandenen Katalogobjekten fehlt die Kennungszuordnung für die Kettenprüfung. In der Deuterium-Verdünnungsstudie von Wells et al. an ausschließlich gestillten pakistanischen Säuglingen lag die aufgenommene Milchmenge im Mittel bei 703 mL/Tag im Alter von einem Monat und 900 mL/Tag im Alter von drei Monaten. Das ist die übertragene Milchmenge. In der Human-Längsschnittstudie von Kent et al. sank die durch Wiegen ermittelte Tagesproduktion je Brust nach Einführung der Beikost von im Mittel 369,3 g bei neun Monaten auf 260,3 g bei zwölf Monaten. In abgepumpter Milch von Frauen nach Termingeburt verglichen Sever et al. Kolostrum mit Tag 14. Die Mittelwerte in g/L betrugen 19,0 gegenüber 8,5 für Protein, 20,7 gegenüber 42,9 für Fett und 50,2 gegenüber 55,2 für Laktose (Tab. 2, aus g/100 mL umgerechnet). Diese Analysen erfassen die Milchprobe insgesamt. Die Sekretionsmengen einzelner Laktozyten, Alveolen oder Läppchen wurden dabei nicht aufgelöst.",
+    "messwerte": [
+      {
+        "id": "prl",
+        "label": "Serumprolaktin (Monomeräquivalent)",
+        "einheit": "nM",
+        "beispiel": 2.9565217391304346,
+        "quelle": {
+          "werk": "Stuebe et al. · Maternal Neuroendocrine Serum Levels in Exclusively Breastfeeding Mothers",
+          "fundstelle": "Tab. 2 · Woche 8, basaler Median und 5. Perzentil vor dem Stillen sowie 95. Perzentil zehn Minuten danach",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4410437/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.391304347826087,
+          "max": 17.08695652173913,
+          "bezug": "Ausschließlich stillende Frauen acht Wochen nach Entbindung. Spanne vom basalen 5. Perzentil bis zum 95. Perzentil zehn Minuten nach dem Stillen. Gesamtprolaktin als Monomeräquivalent; die Bindungsausgabe verwendet Parameter aus dissoziierten Brustdrüsenepithelzellen laktierender BALB/c-Mäuse.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "kd",
+        "label": "Dissoziationskonstante",
+        "einheit": "nM",
+        "beispiel": 0.9,
+        "quelle": {
+          "werk": "Sakai et al. · Prolactin receptor on dissociated mammary epithelial cells at different stages of development",
+          "fundstelle": "Abstract · Lineare Scatchard-Auswertung, Kd und Bindungsstellen pro laktierender Zelle",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/216595/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.9,
+          "max": 0.9,
+          "bezug": "Dissoziierte Brustdrüsenepithelzellen laktierender BALB/c-Mäuse, Radioligand-Assay.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "capacity",
+        "label": "Maximale Bindungskapazität",
+        "einheit": "Bindungsstellen/Zelle",
+        "beispiel": 1540,
+        "quelle": {
+          "werk": "Sakai et al. · Prolactin receptor on dissociated mammary epithelial cells at different stages of development",
+          "fundstelle": "Abstract · Lineare Scatchard-Auswertung, Kd und Bindungsstellen pro laktierender Zelle",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/216595/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 1540,
+          "max": 1540,
+          "bezug": "Dissoziierte Brustdrüsenepithelzellen laktierender BALB/c-Mäuse, Radioligand-Assay.",
+          "art": "studie"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "bound",
+        "label": "Besetzte Bindungsstellen",
+        "einheit": "Bindungsstellen/Zelle",
+        "beispiel": 1180.608793686584,
+        "quelle": {
+          "werk": "Sakai et al. · Prolactin receptor on dissociated mammary epithelial cells at different stages of development",
+          "fundstelle": "Abstract · Lineare Scatchard-Auswertung, Kd und Bindungsstellen pro laktierender Zelle",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/216595/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 466.6666666666667,
+          "max": 1384.2696629213483,
+          "bezug": "Ausschließlich stillende Frauen acht Wochen nach Entbindung. Gesamtprolaktin als Monomeräquivalent; die Bindungsausgabe verwendet Parameter aus dissoziierten Brustdrüsenepithelzellen laktierender BALB/c-Mäuse. Die Grenzen sind durch Einsetzen in die Modellkurve berechnet.",
+          "art": "studie"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Modellinput PRL (nM) = gemessenes Gesamtprolaktin (ng/mL) / 23. Die Umrechnung gibt das Monomeräquivalent an.",
+        "quelle": {
+          "werk": "Reference ranges for serum total and monomeric prolactin for the current generation Abbott Architect assay",
+          "fundstelle": "Introduction · Molekülmasse des Monomers (23 kDa)",
+          "url": "https://journals.sagepub.com/doi/10.1177/0004563214547779",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Prolaktin bindet Prlr (Maus Q08501).",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q08501 · Function",
+          "url": "https://rest.uniprot.org/uniprotkb/Q08501.txt",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Im Ein-Klassen-Modell gilt: besetzte Stellen = maximale Bindungskapazität × freies Prolaktin / (Kd + freies Prolaktin).",
+        "quelle": {
+          "werk": "Sakai et al. · Prolactin receptor on dissociated mammary epithelial cells at different stages of development",
+          "fundstelle": "Abstract · Lineare Scatchard-Auswertung, Kd und Bindungsstellen pro laktierender Zelle",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/216595/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Der aktivierte Rezeptorkomplex signalisiert über Jak2 (Maus Q62120).",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q62120 · Function",
+          "url": "https://rest.uniprot.org/uniprotkb/Q62120.txt",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Stat5a (Maus P42230) vermittelt die prolaktinabhängige Transkription von Milchprotein-Genen.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P42230 · Function",
+          "url": "https://rest.uniprot.org/uniprotkb/P42230.txt",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "brustdruese-laktozyt",
+        "zelltyp": "brustdruese-laktozyt",
+        "label": "Laktozyt",
+        "rolle": "Humanes Zellprofil des homologen Prolaktinrezeptors.",
+        "molekuele": [
+          "PRLR"
+        ],
+        "cl": "CL:0002325",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:0002325, lactocyte",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=lactocyte&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Lobi glandulae mammariae links",
+        "ta2": "TA2:7101",
+        "ziel": "female:node:9",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, TA2:7101",
+          "url": "https://blenderartists.org/uploads/short-url/ddogxxhqv2aB3Fr01fG1FDAfLQy.pdf#page=59",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Lobi glandulae mammariae rechts",
+        "ta2": "TA2:7101",
+        "ziel": "female:node:20",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, TA2:7101",
+          "url": "https://blenderartists.org/uploads/short-url/ddogxxhqv2aB3Fr01fG1FDAfLQy.pdf#page=59",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Adenohypophyse (Prolaktinquelle)",
+        "ta2": "TA2:3855",
+        "ziel": "TA2:3855:M",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 4, TA2:3855",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391ece2763f3c1aeb4ab7/1747161581610/FIPAT-TA2-Part-4.pdf#page=2",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Neurohypophyse (Oxytocinabgabe)",
+        "ta2": "TA2:3859",
+        "ziel": "TA2:3859:M",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 4, TA2:3859",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391ece2763f3c1aeb4ab7/1747161581610/FIPAT-TA2-Part-4.pdf#page=2",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug_ohne_paket": [
+      {
+        "label": "Alveoläre Myoepithelzelle",
+        "cl": "CL:1000418",
+        "rolle": "Erzeugt durch Kontraktion die Milchejektion auf Oxytocinreiz. Ihr Anteil am Prolaktin-Bindungsergebnis ist unbelegt.",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:1000418, myoepithelial cell of lactiferous alveolus",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=myoepithelial+cell+of+lactiferous+alveolus&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Luminale Gangepithelzelle",
+        "cl": "CL:0002326",
+        "rolle": "Kleidet den Milchgang aus. Die Kennung bezeichnet die übergeordnete Zellklasse.",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:0002326, luminal epithelial cell of mammary gland",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=luminal+epithelial+cell+of+mammary+gland&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Laktotrophe Zelle der Adenohypophyse",
+        "cl": "CL:0002311",
+        "rolle": "Gibt Prolaktin in die Zirkulation ab und beeinflusst den Modelleingang.",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:0002311, mammotroph",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=mammotroph&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Magnozelluläres Oxytocinneuron",
+        "cl": "CL:0011003",
+        "rolle": "Liefert den Oxytocinreiz für die Milchejektion. Die Kennung bezeichnet die übergeordnete Zellklasse.",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:0011003, magnocellular neurosecretory cell",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=magnocellular+neurosecretory+cell&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Sensorisches Neuron der Mamille",
+        "cl": "CL:0000101",
+        "rolle": "Meldet den Saugreiz. Die Kennung bezeichnet die übergeordnete Zellklasse.",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:0000101, sensory neuron",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=sensory+neuron&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "strukturverweise_ohne_katalogziel": [
+      {
+        "label": "Lobuli glandulae mammariae",
+        "ta2": "TA2:7102",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, TA2:7102",
+          "url": "https://blenderartists.org/uploads/short-url/ddogxxhqv2aB3Fr01fG1FDAfLQy.pdf#page=59",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Sekretorisches Alveolarepithel",
+        "fma": "FMA:62140",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+          "fundstelle": "FMA:62140, Luminal epithelium of lactiferous alveolus",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Luminal+epithelium+of+lactiferous+alveolus&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Alveoläres Myoepithel",
+        "fma": "FMA:67797",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+          "fundstelle": "FMA:67797, Myo-epithelium of lactiferous alveolus",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Myo-epithelium+of+lactiferous+alveolus&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Nucleus supraopticus",
+        "ta2": "TA2:5721",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, TA2:5721",
+          "url": "https://blenderartists.org/uploads/short-url/ddogxxhqv2aB3Fr01fG1FDAfLQy.pdf#page=12",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Nucleus paraventricularis hypothalami",
+        "ta2": "TA2:5722",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, TA2:5722",
+          "url": "https://blenderartists.org/uploads/short-url/ddogxxhqv2aB3Fr01fG1FDAfLQy.pdf#page=12",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "einordnung_quellen": [
+      {
+        "werk": "WHO · Infant and Young Child Feeding: Model Chapter",
+        "fundstelle": "Session 2 · Breast anatomy, Prolactin und Oxytocin",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK148970/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Ramsay et al. · Anatomy of the lactating human breast redefined with ultrasound imaging",
+        "fundstelle": "Einleitung zur Alveolarhistologie, Results zu den Milchgängen und Diskussion",
+        "url": "https://doi.org/10.1111/j.1469-7580.2005.00417.x",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Augustine et al. · Integrative neuro-humoral regulation of oxytocin neuron activity in pregnancy and lactation",
+        "fundstelle": "Abstract · hypothalamische Synthese und pulsatile Freisetzung aus der Neurohypophyse",
+        "url": "https://doi.org/10.1111/jne.12569",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Jurek und Neumann · The Oxytocin Receptor: From Intracellular Signaling to Behavior",
+        "fundstelle": "Abschnitt zur Milchejektion · somatosensorischer Saugreiz und myoepitheliale Kontraktion",
+        "url": "https://doi.org/10.1152/physrev.00031.2017",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+        "fundstelle": "Teil 5, TA2:7103",
+        "url": "https://blenderartists.org/uploads/short-url/ddogxxhqv2aB3Fr01fG1FDAfLQy.pdf#page=59",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+        "fundstelle": "Teil 5, TA2:7105",
+        "url": "https://blenderartists.org/uploads/short-url/ddogxxhqv2aB3Fr01fG1FDAfLQy.pdf#page=60",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Stuebe et al. (2015) · Maternal Neuroendocrine Serum Levels in Exclusively Breastfeeding Mothers",
+        "fundstelle": "Tab. 2 · Basales Serumprolaktin und Perzentile am Acht-Wochen-Termin. Diskussion · permissive Rolle und Grenzen der Zuordnung zur Milchproduktion",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4410437/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Sakai et al. (1978) · Prolactin receptor on dissociated mammary epithelial cells at different stages of development",
+        "fundstelle": "Abstract · Radioligandbindung am dissoziierten Brustdrüsenepithel der laktierenden Maus, Scatchard-Auswertung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/216595/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Gardner et al. (2015) · Milk ejection patterns: an intra-individual comparison of breastfeeding and pumping",
+        "fundstelle": "Methods und Discussion · erste Durchmesserzunahme eines Milchgangs der kontralateralen Brust beim Stillen",
+        "url": "https://doi.org/10.1186/s12884-015-0583-3",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Wells et al. (2007) · Breast-milk intake in exclusively breastfed Pakistani infants: an estimation by deuterium dilution method",
+        "fundstelle": "Abstract · Methoden und Ergebnisse, Milchtransfer bei einem und drei Monaten",
+        "url": "https://pakmedinet.com/11544",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Kent et al. (1999) · Breast volume and milk production during extended lactation in women",
+        "fundstelle": "Results · 24 h milk production, Mittelwerte pro Brust bei neun und zwölf Monaten",
+        "url": "https://doi.org/10.1111/j.1469-445X.1999.01808.x",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Sever et al. (2015) · Macronutrients in Human Milk",
+        "fundstelle": "Methods und Tab. 2 · gepaarte abgepumpte Kolostrum- und Tag-14-Proben, Mittelwerte in g/100 mL",
+        "url": "https://doi.org/10.1177/1941406415577676",
+        "abrufdatum": "2026-12-25"
+      }
+    ]
+  }
+}

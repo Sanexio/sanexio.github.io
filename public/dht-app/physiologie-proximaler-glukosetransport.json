@@ -1,0 +1,243 @@
+{
+  "id": "proximaler-glukosetransport",
+  "label": "SGLT2-Sättigung im proximalen Tubulus",
+  "organsysteme": [
+    "harn"
+  ],
+  "strukturverweise": {
+    "Niere – Organkontext des proximalen Tubulus": [
+      "female:node:723"
+    ]
+  },
+  "gewebe": "epithel",
+  "form": "Kennlinie",
+  "beziehungsart": "Sättigung",
+  "begruendung": "Mit steigender Glukosekonzentration nähert sich der glukoseabhängige Strombetrag dem Maximum des Transporters.",
+  "formel": "I = Imax × G / (K₀․₅ + G)",
+  "einordnung": "Humaner SGLT2 wurde in HEK293T-Zellen exprimiert und spannungsgeklemmt. Das Modell berechnet den Betrag des glukoseabhängigen Natrium-Kotransportstroms eines publizierten Assaybeispiels. Das Transportmaximum beider Nieren hängt zusätzlich von Transporterdichte, Filtration und dem nachgeschalteten SGLT1 ab. Der Arbeitspunkt entspricht der medianen Nüchtern-Plasmaglukose junger Erwachsener ohne Diabetes als Näherung für die Glukosekonzentration im frisch gebildeten Filtrat.",
+  "rueckwirkung": [
+    "Bei gleicher Glukoseanlieferung lässt mehr Aufnahme über SGLT2 weniger luminale Glukose für SGLT1 im späteren proximalen Tubulus."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Hummel et al. (2011), Glucose transport by human renal Na⁺/D-glucose cotransporters SGLT1 and SGLT2",
+    "fundstelle": "Einleitung, räumliche Abfolge der Glukoserückresorption durch SGLT2 und SGLT1.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023189/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "glucose",
+      "label": "Glukose außerhalb der Zelle",
+      "einheit": "mmol/L",
+      "normalwert": 5.1,
+      "bereich": {
+        "min": 3.0,
+        "max": 5.4,
+        "bezug": "Referenzintervall für Nüchternglukose in venösem Plasma oder Serum nach RCPA, Glucose, Reference Interval (https://www.rcpa.edu.au/manuals/rcpa-manual/pathology-tests/g/glucose)."
+      },
+      "quelle": {
+        "werk": "Fasting plasma glucose in young adults free of diabetes is associated with cognitive function in midlife",
+        "fundstelle": "Tabelle 1, nüchterne Plasmaglukose (Median)",
+        "url": "https://academic.oup.com/eurpub/article/28/3/496/4621431",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "half",
+      "label": "Halbsättigung für D-Glukose",
+      "einheit": "mmol/L",
+      "normalwert": 4.9,
+      "bereich": {
+        "min": 4.9,
+        "max": 4.9,
+        "bezug": "Fit der Beispielzelle mit humanem SGLT2."
+      },
+      "quelle": {
+        "werk": "Hummel et al. (2011), Glucose transport by human renal Na⁺/D-glucose cotransporters SGLT1 and SGLT2",
+        "fundstelle": "Abb. 4A und Results, Steady-state kinetics: Imax 39 pA und K₀․₅ 4,9 mmol/L derselben hSGLT2-exprimierenden HEK293T-Zelle.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023189/",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "maximum",
+      "label": "Maximaler glukoseabhängiger Strombetrag",
+      "einheit": "pA",
+      "normalwert": 39,
+      "bereich": {
+        "min": 39,
+        "max": 39,
+        "bezug": "Individuelles Maximum dieser Beispielzelle."
+      },
+      "quelle": {
+        "werk": "Hummel et al. (2011), Glucose transport by human renal Na⁺/D-glucose cotransporters SGLT1 and SGLT2",
+        "fundstelle": "Abb. 4A und Results, Steady-state kinetics: Imax 39 pA und K₀․₅ 4,9 mmol/L derselben hSGLT2-exprimierenden HEK293T-Zelle.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023189/",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "current",
+      "label": "Glukoseabhängiger Strombetrag",
+      "einheit": "pA",
+      "normalwert": 19.889999999999997,
+      "bereich": {
+        "min": 14.81012658227848,
+        "max": 20.446601941747574,
+        "bezug": "Berechneter Strom in der hSGLT2-exprimierenden HEK293T-Beispielzelle über das menschliche Nüchtern-Referenzintervall nach RCPA (https://www.rcpa.edu.au/manuals/rcpa-manual/pathology-tests/g/glucose). Eingabespanne: Fasting plasma glucose in young adults free of diabetes is associated with cognitive function in midlife, Tabelle 1, nüchterne Plasmaglukose (Median). https://academic.oup.com/eurpub/article/28/3/496/4621431"
+      },
+      "quelle": {
+        "werk": "Hummel et al. (2011), Glucose transport by human renal Na⁺/D-glucose cotransporters SGLT1 and SGLT2",
+        "fundstelle": "Abb. 4A und Results, Steady-state kinetics: Imax 39 pA und K₀․₅ 4,9 mmol/L derselben hSGLT2-exprimierenden HEK293T-Zelle.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023189/",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ],
+  "katalogluecken": [],
+  "molekularkette": {
+    "label": "SGLT2-Sättigung im proximalen Tubulus",
+    "einordnung": "In menschlichen Nierenschnitten sitzt SGLT2 am luminalen Bürstensaum proximaler Tubulusepithelzellen in S1/S2, SGLT1 im nachgeschalteten S3. In spannungsgeklemmten humanen HEK293T-Zellen mit jeweils einem der beiden Transporter beträgt die Na⁺-Glukose-Kopplung 1:1 für SGLT2 und 2:1 für SGLT1. SGLT1 kann dadurch bei gleichem Natriumgradienten und Membranpotenzial Glukose gegen einen stärkeren Konzentrationsgradienten aufnehmen. Die scheinbaren Glukose-Halbsättigungskonzentrationen (K₀․₅) bei 37 °C und −60 mV betragen 4,9 ± 0,6 mmol/L für SGLT2 und 1,8 ± 0,2 mmol/L für SGLT1 (Mittelwert ± Standardfehler).\n\nAus In-vivo-Nierenfunktionsmessungen und Knockout-Vergleichen bei euglykämischen Mäusen wurden ohne SGLT2-Hemmung etwa 97 % der filtrierten Glukose SGLT2 und 3 % SGLT1 zugerechnet. Das stützt die Rollen des frühen Abschnitts (S1/S2 gemeinsam) bei der Hauptresorption und des späten Abschnitts (S3) bei der Restaufnahme. Getrennte Prozentsätze für S1 und S2 sowie eine quantitative Aufteilung beim gesunden Menschen sind damit unbelegt. In Rattennierenpräparaten waren GLUT2 und GLUT1 basolateral im frühen Tubulus nachweisbar, im späten nur GLUT1. Das stützt den erleichterten Glukoseausstrom zur Blutseite. Die jeweiligen Flussanteile beim Menschen sind unbelegt.\n\nDie Rechnung liefert den SGLT2-Kotransportstrom einer spannungsgeklemmten HEK293T-Beispielzelle. Als Näherung für die Glukosekonzentration im frischen Filtrat dient der Median von 5,1 mmol/L im Nüchternplasma junger Erwachsener ohne Diabetes.",
+    "einordnung_quellen": [
+      {
+        "werk": "Vrhovac et al. (2015), Localizations of Na(+)-D-glucose cotransporters SGLT1 and SGLT2 in human kidney and of SGLT1 in human small intestine, liver, lung, and heart",
+        "fundstelle": "Abstract: Immunlokalisation von SGLT2 in S1/S2 und SGLT1 in S3 des menschlichen proximalen Tubulus.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25304002/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Hummel et al. (2011), Glucose transport by human renal Na⁺/D-glucose cotransporters SGLT1 and SGLT2",
+        "fundstelle": "Methods, Determination of stoichiometry, Gl. 3, Abb. 4A, Tabelle 1 und Discussion · Ganzzell-Spannungsklemme an humanen HEK293T-Zellen, Na⁺-Glukose-Kopplung, Konzentrierungsvermögen und Glukose-K₀․₅.",
+        "url": "https://journals.physiology.org/doi/full/10.1152/ajpcell.00388.2010",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Rieg et al. (2014), Increase in SGLT1-mediated transport explains renal glucose reabsorption during genetic and pharmacological SGLT2 inhibition in euglycemia",
+        "fundstelle": "Abstract, Methods und Discussion · renale Clearance und Knockout-Vergleiche an euglykämischen Mäusen, Zuordnung der Resorptionsanteile zu SGLT2 und SGLT1.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3920019/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Dominguez et al. (1992), Glucose transporters of rat proximal tubule: differential expression and subcellular distribution",
+        "fundstelle": "Abstract · Western Blots aus proximalen gewundenen und geraden Rattentubuli sowie subzelluläre Membranlokalisation von GLUT2 und GLUT1.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1590425/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Fasting plasma glucose in young adults free of diabetes is associated with cognitive function in midlife",
+        "fundstelle": "Tabelle 1 und Results: mediane Nüchtern-Plasmaglukose beim Ausgangsbesuch.",
+        "url": "https://academic.oup.com/eurpub/article/28/3/496/4621431",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "glucose",
+        "label": "Glukose außerhalb der Zelle",
+        "einheit": "mmol/L",
+        "beispiel": 5.1,
+        "bereich": {
+          "min": 3.0,
+          "max": 5.4,
+          "bezug": "Referenzintervall für Nüchternglukose in venösem Plasma oder Serum nach RCPA, Glucose, Reference Interval (https://www.rcpa.edu.au/manuals/rcpa-manual/pathology-tests/g/glucose).",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "Fasting plasma glucose in young adults free of diabetes is associated with cognitive function in midlife",
+          "fundstelle": "Tabelle 1, nüchterne Plasmaglukose (Median)",
+          "url": "https://academic.oup.com/eurpub/article/28/3/496/4621431",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "half",
+        "label": "Halbsättigung für D-Glukose",
+        "einheit": "mmol/L",
+        "beispiel": 4.9,
+        "bereich": {
+          "min": 4.9,
+          "max": 4.9,
+          "bezug": "Fit der Beispielzelle mit humanem SGLT2.",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "Hummel et al. (2011), Glucose transport by human renal Na⁺/D-glucose cotransporters SGLT1 and SGLT2",
+          "fundstelle": "Abb. 4A und Results, Steady-state kinetics: Imax 39 pA und K₀․₅ 4,9 mmol/L derselben hSGLT2-exprimierenden HEK293T-Zelle.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023189/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "maximum",
+        "label": "Maximaler glukoseabhängiger Strombetrag",
+        "einheit": "pA",
+        "beispiel": 39,
+        "bereich": {
+          "min": 39,
+          "max": 39,
+          "bezug": "Individuelles Maximum dieser Beispielzelle.",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "Hummel et al. (2011), Glucose transport by human renal Na⁺/D-glucose cotransporters SGLT1 and SGLT2",
+          "fundstelle": "Abb. 4A und Results, Steady-state kinetics: Imax 39 pA und K₀․₅ 4,9 mmol/L derselben hSGLT2-exprimierenden HEK293T-Zelle.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023189/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "current",
+        "label": "Glukoseabhängiger Strombetrag",
+        "einheit": "pA",
+        "beispiel": 19.889999999999997,
+        "bereich": {
+          "min": 14.81012658227848,
+          "max": 20.446601941747574,
+          "bezug": "Berechneter Strom in der hSGLT2-exprimierenden HEK293T-Beispielzelle über das menschliche Nüchtern-Referenzintervall nach RCPA (https://www.rcpa.edu.au/manuals/rcpa-manual/pathology-tests/g/glucose). Eingabespanne: Fasting plasma glucose in young adults free of diabetes is associated with cognitive function in midlife, Tabelle 1, nüchterne Plasmaglukose (Median). https://academic.oup.com/eurpub/article/28/3/496/4621431",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "Hummel et al. (2011), Glucose transport by human renal Na⁺/D-glucose cotransporters SGLT1 and SGLT2",
+          "fundstelle": "Abb. 4A und Results, Steady-state kinetics: Imax 39 pA und K₀․₅ 4,9 mmol/L derselben hSGLT2-exprimierenden HEK293T-Zelle.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023189/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Glukoseaufnahme über humanes SGLT2 erzeugt einen Natrium-Kotransportstrom. I = Imax × G / (K₀․₅ + G).",
+        "quelle": {
+          "werk": "Hummel et al. (2011), Glucose transport by human renal Na⁺/D-glucose cotransporters SGLT1 and SGLT2",
+          "fundstelle": "Methods, Steady-state kinetics, Gln. 1–2. Für die Glukose-Kennlinie wird einfache Sättigung verwendet.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023189/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "proximaler-tubulus-epithelzelle",
+        "zelltyp": "proximaler-tubulus-epithelzelle",
+        "label": "Proximale Tubulusepithelzelle",
+        "molekuele": [
+          "slc5a2",
+          "slc2a2"
+        ],
+        "rolle": "SGLT2 nimmt luminal Glukose auf. GLUT2 vermittelt den basolateralen Glukoseausstrom."
+      }
+    ],
+    "strukturverweise": [
+      {
+        "ta2": "TA2:4269",
+        "ziel": "female:node:723",
+        "label": "Niere – Organkontext des proximalen Tubulus"
+      }
+    ],
+    "regler": "glucose"
+  }
+}

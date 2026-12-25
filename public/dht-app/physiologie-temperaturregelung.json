@@ -1,0 +1,443 @@
+{
+  "animationsdatei": "haut.json",
+  "organsysteme": [
+    "haut"
+  ],
+  "id": "temperaturregelung",
+  "label": "Temperaturregelung",
+  "gewebe": "epithel",
+  "gewebebezug": "Ekkrine Schweißdrüsen sind epitheliale Effektoren der Wärmeabgabe. Die Hautdurchblutung beeinflusst zusätzlich den Wärmetransport an die Oberfläche.",
+  "form": "Regelkreis",
+  "beziehungsart": "Schwellenantwort",
+  "kinetik": "mol13Calculations.keratin-ortskurve",
+  "begruendung": "Das Vorzeichen der Soll-Ist-Abweichung schaltet zwischen Wärmeabgabe und Wärmeerhalt um. mol13Calculations.keratin-ortskurve in kinetik.js bildet die beiden Schwellen ab. Am Gleichgewicht sind beide zusätzlichen Modellantworten aus.",
+  "formel": "ΔT = Sollwert − Kerntemperatur · Wärmeerhalt bei ΔT > 0 · zusätzliche Wärmeabgabe bei ΔT < 0 · Verdunstungsleistung = verdunstete Masse pro Zeit × Verdunstungsenthalpie",
+  "einordnung": "Das Fieberszenario veranschaulicht einen erhöhten Sollwert und dessen Rückkehr beim Entfiebern. Im menschlichen Endotoxinversuch ging der Anstieg der Kerntemperatur je nach Person zunächst mit gesteigerter Wärmeproduktion oder mit einer Umverteilung der Wärme einher.\n\nIm Hypothalamus koordinieren wärmesensitive Neurone der Area preoptica die Antwort auf Wärme. Ihre optogenetische Aktivierung steigerte bei wachen Mäusen die Wärmeabgabe und drosselte die Thermogenese im braunen Fett. Die Größe dieses Beitrags zur Temperaturantwort des Menschen ist damit unbelegt.\n\nIn der menschlichen Akrenhaut regulieren glatte Gefäßmuskelzellen die Weite arteriovenöser Anastomosen. Deren Durchblutung speist oberflächliche Venen und beeinflusst den Wärmetransport zur Haut. Beim Menschen sprechen Dopplermessungen während lokaler Handkühlung für den Verschluss dieser Kurzschlüsse. Der Anteil an der gesamten Wärmeabgabe wurde dabei nicht gemessen.\n\nIn menschlichen ekkrinen Schweißdrüsen bilden helle Sekretzellen vorwiegend den wässrigen Primärschweiß. Dunkle Sekretzellen geben Glykoproteine ab. Myoepithelzellen umgeben das Sekretionsknäuel, und Gangepithelzellen resorbieren Salz. Kühlwirksam ist der auf der Haut verdunstende Schweißanteil. Die Drüsenbefunde erlauben keine Aufteilung der Kühlleistung nach Zelltyp.\n\nBeim Kältezittern erzeugen kontrahierende Skelettmuskelfasern Wärme. Bei akuter milder Kälte in gesunden Männern war die Glukoseaufnahme in tiefen, zentralen Muskeln besonders ausgeprägt. Diese PET-Messungen liefern keine Wärmeanteile einzelner Muskeln.",
+  "einordnung_quellen": [
+    {
+      "werk": "Clinical Manual of Fever in Children · Pathogenesis of Fever",
+      "fundstelle": "Abschnitt zum Sollwertanstieg und zur Normalisierung der Temperatur beim Menschen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7122269/",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Heat exchange in men and women following intravenous injection of endotoxin",
+      "fundstelle": "Abstract · menschliche In-vivo-Messreihe zur Reihenfolge von Wärmeerzeugung und Wärmeumverteilung",
+      "url": "https://journals.physiology.org/doi/pdf/10.1152/jappl.1964.19.5.907",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Tan et al. · Warm-Sensitive Neurons that Control Body Temperature",
+      "fundstelle": "Abstract und Results, Warm-sensitive neurons control autonomic responses to heat · wache Mäuse, optogenetische Aktivierung und Thermogenese im braunen Fett",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27616062/",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Walløe · Arterio-venous anastomoses in the human skin and their role in temperature control",
+      "fundstelle": "Abschnitte zur menschlichen Akrenhaut, zur glatten Muskulatur der Gefäßwand und zum venösen Wärmetransport",
+      "url": "https://doi.org/10.1080/23328940.2015.1088502",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Bergersen et al. · Local constriction of arteriovenous anastomoses in the cooled finger",
+      "fundstelle": "Abstract · beidseitige Dopplermessung der Fingerarterien bei lokaler Handkühlung am Menschen",
+      "url": "https://doi.org/10.1152/ajpregu.1997.273.3.R880",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Ito und Shibasaki · Electron Microscopic Study on Human Eccrine Sweat Glands",
+      "fundstelle": "Abstract · Elektronenmikroskopie menschlicher Achseldrüsen, helle und dunkle Sekretzellen sowie Myoepithel",
+      "url": "https://www.jstage.jst.go.jp/article/aohc1950/27/1-5/27_1-5_81/_article/-char/en",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Eccrine sweat gland development and sweat secretion",
+      "fundstelle": "Abb. 1 und Abschnitte zu Sekretionsknäuel und Ausführungsgang · helle und dunkle Sekretzellen sowie Myoepithel menschlicher Drüsen",
+      "url": "https://doi.org/10.1111/exd.12773",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Na+/H+ exchangers in the human eccrine sweat duct",
+      "fundstelle": "Einleitung und Methoden · NaCl-Rückresorption und isolierte menschliche Schweißdrüsengänge",
+      "url": "https://doi.org/10.1152/ajpcell.00581.2002",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Dose-dependent nonthermal modulation of whole body heat exchange during dynamic exercise in humans",
+      "fundstelle": "Methoden, Whole body heat exchange · direkte Luftkalorimetrie bei körperlicher Belastung am Menschen",
+      "url": "https://doi.org/10.1152/ajpregu.00203.2023",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Blondin et al. · Contributions of white and brown adipose tissues and skeletal muscles to acute cold-induced metabolic responses in healthy men",
+      "fundstelle": "Abstract · PET und Elektromyografie bei akuter milder Kälte in gesunden Männern",
+      "url": "https://doi.org/10.1113/jphysiol.2014.283598",
+      "abrufdatum": "2026-12-25"
+    }
+  ],
+  "rueckwirkung": [
+    "− Während der Sollwert über der Kerntemperatur liegt, mindert Vasokonstriktion die Wärmeabgabe und Zittern kann Wärme erzeugen. Die Kerntemperatur nähert sich dem erhöhten Sollwert.",
+    "− Nach der Rückstellung des Sollwerts fördern Vasodilatation und Schwitzen die Wärmeabgabe. Die Kerntemperatur sinkt in Richtung Sollwert."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Clinical Methods, 3. Auflage, Temperature",
+    "fundstelle": "Basic Science, Sollwert, Wärmeabgabe und Fieber",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK331/?report=printable",
+    "abrufdatum": "2026-12-24"
+  },
+  "messwerte": [
+    {
+      "id": "core",
+      "label": "Kerntemperatur",
+      "einheit": "°C",
+      "normalwert": 38,
+      "bereich": {
+        "min": 37,
+        "max": 38,
+        "bezug": "Internes Temperaturintervall aus dem Fachhandbuch, oberer Eckpunkt als warmer Start"
+      },
+      "quelle": {
+        "werk": "MSD Manual Professional, Fever",
+        "fundstelle": "Pathophysiology of Fever, interner Temperaturbereich und Wärmeabgabe nach Sollwertsenkung",
+        "url": "https://www.msdmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "target",
+      "label": "Hypothalamischer Sollwert",
+      "einheit": "°C",
+      "normalwert": 37,
+      "bereich": {
+        "min": 37,
+        "max": 38,
+        "bezug": "Lehrmodell mit Normal-Sollwert und Anhebung bis zum oberen Quellenwert, Modellbereich"
+      },
+      "quelle": {
+        "werk": "MSD Manual Professional, Fever",
+        "fundstelle": "Pathophysiology of Fever, interner Temperaturbereich und Wärmeabgabe nach Sollwertsenkung",
+        "url": "https://www.msdmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "evaporation",
+      "label": "Tatsächlich verdunsteter Schweiß",
+      "einheit": "g/min",
+      "normalwert": 12,
+      "bereich": {
+        "min": 0,
+        "max": 12,
+        "bezug": "Von keiner Verdunstung bis zum Belastungsbeispiel der National Academies"
+      },
+      "quelle": {
+        "werk": "National Academies, Dietary Reference Intakes for Water (2005)",
+        "fundstelle": "Kapitel 4, Rechenbeispiel zur Verdunstungskühlung bei körperlicher Belastung",
+        "url": "https://www.nationalacademies.org/read/10925/chapter/6",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "latentHeat",
+      "label": "Verdunstungsenthalpie",
+      "einheit": "kJ/g",
+      "normalwert": 2.43,
+      "bereich": {
+        "min": 2.43,
+        "max": 2.43,
+        "bezug": "Publizierte spezifische Verdunstungsenthalpie"
+      },
+      "quelle": {
+        "werk": "National Academies, Dietary Reference Intakes for Water (2005)",
+        "fundstelle": "Kapitel 4, Rechenbeispiel zur Verdunstungskühlung bei körperlicher Belastung",
+        "url": "https://www.nationalacademies.org/read/10925/chapter/6",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "difference",
+      "label": "Sollwert minus Kerntemperatur",
+      "einheit": "K",
+      "normalwert": -1,
+      "bereich": {
+        "min": -1,
+        "max": 1,
+        "bezug": "Berechnete Differenz der Eckpunkte"
+      },
+      "quelle": {
+        "werk": "MSD Manual Professional, Fever",
+        "fundstelle": "Pathophysiology of Fever, interner Temperaturbereich und Wärmeabgabe nach Sollwertsenkung",
+        "url": "https://www.msdmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "conservation",
+      "label": "Zusätzlicher Wärmeerhalt aktiv",
+      "einheit": "1",
+      "normalwert": 0,
+      "bereich": {
+        "min": 0,
+        "max": 1,
+        "bezug": "Binäre Modellkodierung der Kältereaktion"
+      },
+      "quelle": {
+        "werk": "Clinical Methods, 3. Auflage, Temperature",
+        "fundstelle": "Basic Science, Sollwert, Wärmeabgabe und Fieber",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK331/?report=printable",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "evaporativeLoss",
+      "label": "Wärmeabgabe durch Verdunstung",
+      "einheit": "kJ/min",
+      "normalwert": 29.16,
+      "bereich": {
+        "min": 0,
+        "max": 29.16,
+        "bezug": "Aus den Eckwerten der verdunsteten Masse berechnet"
+      },
+      "quelle": {
+        "werk": "National Academies, Dietary Reference Intakes for Water (2005)",
+        "fundstelle": "Kapitel 4, Rechenbeispiel zur Verdunstungskühlung bei körperlicher Belastung",
+        "url": "https://www.nationalacademies.org/read/10925/chapter/6",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "cooling",
+      "label": "Zusätzliche Wärmeabgabe aktiv",
+      "einheit": "1",
+      "normalwert": 1,
+      "bereich": {
+        "min": 0,
+        "max": 1,
+        "bezug": "Binäre Modellkodierung der Wärmeabgabe"
+      },
+      "quelle": {
+        "werk": "Clinical Methods, 3. Auflage, Temperature",
+        "fundstelle": "Basic Science, Sollwert, Wärmeabgabe und Fieber",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK331/?report=printable",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "zellbezug": [
+    "ekkrine-schweissdruesen-gangzelle",
+    "ekkrine-schweissdruesen-helle-sekretzelle",
+    "glatte-gefaessmuskelzelle",
+    "motorische-endplatte"
+  ],
+  "strukturverweise": {
+    "Epidermis": [
+      "TA2:7046:detail:male",
+      "TA2:7046:detail:female"
+    ],
+    "Langer Halsmuskel": [
+      "kms2:muscle:2148:L",
+      "kms2:muscle:2148:R"
+    ],
+    "Großer Brustmuskel": [
+      "kms2:muscle:2301:L",
+      "kms2:muscle:2301:R"
+    ],
+    "Ekkrine Schweißdrüsen": [
+      "TA2:7080:detail:male",
+      "TA2:7080:detail:female"
+    ],
+    "Haut": [
+      "female:node:2",
+      "female:skin",
+      "AHF2_male_study_envelope"
+    ],
+    "Hypothalamus": [
+      "female:node:355",
+      "female:node:356",
+      "georest:95ee49ea7637be5b"
+    ]
+  },
+  "katalogluecken": [
+    "Hautgefäße"
+  ],
+  "molekularkette": {
+    "label": "Passiver Wasserverlust über die Haut",
+    "einordnung": "Der Arbeitspunkt von 29,4 °C und der Ausgangsfluss von 8,8 g/(m²·h) sind Mittelwerte am volaren Unterarm gesunder Erwachsener vor lokaler Erwärmung (Mayrovitz et al., Abschnitte 3.1 und 3.5). Die Rechnung verbindet diesen Ausgangswert mit der Temperaturabhängigkeit aus dem Humanversuch von Grice et al. Dort verdoppelte sich der transepidermale Wasserverlust bei einem Temperaturanstieg von 7–8 K und vollständig gehemmtem Schwitzen. Mayrovitz et al. berichten für die Erwärmungsgruppe vor dem Heizreiz 8,8 ± 1,8 g/(m²·h) (Mittelwert ± Standardabweichung). Diese Streuung ordnet den Ruhefluss unter den Bedingungen des Versuchs ein. Der Ergebnisbereich der Kette beschreibt die modellierten Flüsse über die Temperaturspanne von Grice et al.\n\nDer berechnete Fluss entfällt vollständig auf die passive Wasserpassage durch die Epidermis der Unterarmhaut. Die Schweißsekretion ist in diesem Modell ausgeschlossen (Grice et al.). In der Hornschicht bilden keratinreiche Korneozyten und die interzelluläre Lipidmatrix gemeinsam die Diffusionsbarriere, wie Röntgenbeugungsmessungen an menschlicher Hornschicht ex vivo zeigen. Körnerschicht-Keratinozyten tragen zur Bildung dieser Barriere bei: Die Untersuchung von menschlicher Epidermis und kultivierten menschlichen Keratinozyten durch Akiyama et al. belegt die Rolle von ABCA12 beim Lipidtransport in Lamellengranula. Schwindt et al. folgern aus Messungen nach schrittweisem Abtragen der Hornschicht bei Frauen in vivo, unter anderem am Unterarm, dass Wasser vermutlich überwiegend zwischen den Korneozyten durch die interzelluläre Lipidmatrix diffundiert. Diese Rangfolge ist eine Interpretation der Diffusionsmessungen. Die Aufteilung des Flusses auf den Weg zwischen und durch Korneozyten sowie der Anteil der Körnerschicht-Keratinozyten am temperaturbedingten Flussanstieg sind in diesen Versuchen nicht quantifiziert.",
+    "einordnung_quellen": [
+      {
+        "werk": "Schwindt, Wilhelm und Maibach · Water Diffusion Characteristics of Human Stratum Corneum at Different Anatomical Sites In Vivo",
+        "fundstelle": "Abstract · sequenzielles Tape-Stripping an vier Hautregionen bei Frauen in vivo und Interpretation des interzellulären Diffusionswegs",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022202X15401939",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Mayrovitz et al. · Effects of local forearm skin heating on skin properties",
+        "fundstelle": "Abschnitte 2, 3.1 und 3.5, Abb. 3 und 5b · menschlicher volarer Unterarm vor lokaler Erwärmung, Ausgangstemperatur und Wasserfluss",
+        "url": "https://www.mayrovitz.com/PAPERS-HNM/2020_Heat-Related-SBF_TDC_TEWL_ClinPhys.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Grice et al. · Skin Temperature and Transepidermal Water Loss",
+        "fundstelle": "Abstract, S. 108 · Temperaturreihe und exponentielle Verdopplung des Wasserflusses",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022202X15480327",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Micron-scale assessment of molecular lipid organization in human stratum corneum using microprobe X-ray diffraction",
+        "fundstelle": "Einleitung und Röntgenbeugung an ex vivo präparierter menschlicher Hornschicht · keratinreiche Korneozyten und interzelluläre Lipidmatrix",
+        "url": "https://www.jlr.org/article/S0022-2275%2820%2934989-0/fulltext",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Akiyama et al. · Mutations in lipid transporter ABCA12 in harlequin ichthyosis and functional recovery by corrective gene transfer",
+        "fundstelle": "Results, Abb. 2–5 · Lokalisation in menschlicher Epidermis und Lipidtransport in kultivierten menschlichen Keratinozyten",
+        "url": "https://jci.org/articles/view/24834",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "regler": "skinTemperature",
+    "messwerte": [
+      {
+        "id": "skinTemperature",
+        "label": "Hauttemperatur am Unterarm",
+        "einheit": "°C",
+        "beispiel": 29.4,
+        "quelle": {
+          "werk": "Mayrovitz et al. · Effects of local forearm skin heating on skin properties",
+          "fundstelle": "Abschnitt 3.1 · Ausgangstemperatur vor Erwärmung",
+          "url": "https://www.mayrovitz.com/PAPERS-HNM/2020_Heat-Related-SBF_TDC_TEWL_ClinPhys.pdf",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 25,
+          "max": 39,
+          "bezug": "Ruhewert vor Erwärmung nach Mayrovitz et al.; Reglerspanne der Versuchsreihe von Grice et al. mit gehemmtem Schwitzen.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "referenceTemperature",
+        "label": "Hauttemperatur bei Referenzmessung",
+        "einheit": "°C",
+        "beispiel": 29.4,
+        "quelle": {
+          "werk": "Mayrovitz et al. · Effects of local forearm skin heating on skin properties",
+          "fundstelle": "Abschnitt 3.1 · Ausgangstemperatur vor Erwärmung",
+          "url": "https://www.mayrovitz.com/PAPERS-HNM/2020_Heat-Related-SBF_TDC_TEWL_ClinPhys.pdf",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 29.4,
+          "max": 29.4,
+          "bezug": "Mittlere Ausgangstemperatur vor Erwärmung am volaren Unterarm gesunder Erwachsener.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "referenceFlux",
+        "label": "Transepidermaler Wasserfluss in Ruhe",
+        "einheit": "g/(m²·h)",
+        "beispiel": 8.8,
+        "quelle": {
+          "werk": "Mayrovitz et al. · Effects of local forearm skin heating on skin properties",
+          "fundstelle": "Abschnitt 3.5 · Transepidermaler Wasserverlust vor Erwärmung",
+          "url": "https://www.mayrovitz.com/PAPERS-HNM/2020_Heat-Related-SBF_TDC_TEWL_ClinPhys.pdf",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 7,
+          "max": 10.6,
+          "bezug": "Mittelwert ± eine Standardabweichung vor Erwärmung, volarer Unterarm gesunder Erwachsener.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "doublingInterval",
+        "label": "Temperaturanstieg pro Flussverdopplung",
+        "einheit": "K",
+        "beispiel": 7.5,
+        "quelle": {
+          "werk": "Grice et al. · Skin Temperature and Transepidermal Water Loss",
+          "fundstelle": "Abstract, S. 108 · Temperaturreihe und exponentielle Verdopplung des Wasserflusses",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0022202X15480327",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 7,
+          "max": 8,
+          "bezug": "Mittelpunkt des beobachteten Verdopplungsintervalls bei gehemmtem Schwitzen.",
+          "art": "studie"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "waterFlux",
+        "label": "Temperaturabhängiger Wasserfluss durch die Haut",
+        "einheit": "g/(m²·h)",
+        "beispiel": 8.8,
+        "quelle": {
+          "werk": "Grice et al. · Skin Temperature and Transepidermal Water Loss",
+          "fundstelle": "Abstract, S. 108 · Temperaturreihe und exponentielle Verdopplung des Wasserflusses",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0022202X15480327",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 5.859740829456432,
+          "max": 21.369829965352828,
+          "bezug": "Modellfluss über die Temperaturspanne von Grice et al. beim mittleren Ausgangsfluss nach Mayrovitz et al.",
+          "art": "studie"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Mit steigender Hauttemperatur wächst der passive Wasserfluss bei gehemmtem Schwitzen exponentiell. J = J₀ × 2^((T − T₀)/ΔT₂); ΔT₂ ist das experimentelle Verdopplungsintervall.",
+        "quelle": {
+          "werk": "Grice et al. · Skin Temperature and Transepidermal Water Loss",
+          "fundstelle": "Abstract, S. 108 · Temperaturreihe und exponentielle Verdopplung des Wasserflusses",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0022202X15480327",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "ABCA12 unterstützt in menschlichen Keratinozyten den Lipidtransport in Lamellengranula. Deren Lipide tragen zur Barriere der Hornschicht bei.",
+        "quelle": {
+          "werk": "Akiyama et al. · Mutations in lipid transporter ABCA12 in harlequin ichthyosis and functional recovery by corrective gene transfer",
+          "fundstelle": "Results, Abb. 2 · ABCA12 in der Körnerschicht und Lipidtransport",
+          "url": "https://jci.org/articles/view/24834",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "epidermis-granulosum-keratinozyt",
+        "zelltyp": "epidermis-granulosum-keratinozyt",
+        "label": "Keratinozyt der Körnerschicht",
+        "rolle": "Liefert Lipide für die Diffusionsbarriere der Hornschicht.",
+        "molekuele": [
+          "ABCA12"
+        ]
+      },
+      {
+        "paket": "epidermis-corneum-korneozyt",
+        "zelltyp": "epidermis-corneum-korneozyt",
+        "label": "Korneozyt der Hornschicht",
+        "rolle": "Korneozyten bilden mit den interzellulären Lipidlamellen die Diffusionsbarriere der Hornschicht.",
+        "molekuele": [
+          "LORICRIN"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "ta2": "TA2:7046",
+        "ziel": "TA2:7046:detail:female",
+        "label": "Epidermis · passive Wasserpassage durch die Hornschicht"
+      }
+    ]
+  }
+}

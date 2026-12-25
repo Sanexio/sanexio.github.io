@@ -1,0 +1,88 @@
+{
+  "id": "urothel",
+  "titel": "Übergangsepithel (Urothel)",
+  "grundgewebe": "epithel",
+  "bauplan": [
+    "Eine Lage kleiner Basalzellen sitzt auf der Basallamina. Darüber folgen intermediäre Zelllagen und zum Lumen hin eine geschlossene Lage großer Deckzellen. Die Zellen liegen eng aneinander, und unter der Basallamina beginnt die bindegewebige Lamina propria.",
+    "Kuppelförmige Deckzellen flachen bei Blasenfüllung ab. Uroplakinreiche Membranplaques und die Tight Junctions zwischen den Deckzellen begrenzen den Durchtritt von Urinbestandteilen. In der Harnröhre findet sich Urothel im blasennahen Abschnitt."
+  ],
+  "organe": [
+    {
+      "id": "FMA15900",
+      "name": "Harnblase"
+    },
+    {
+      "id": "FMA9704",
+      "name": "Harnleiter"
+    },
+    {
+      "id": "FMA19667",
+      "name": "Harnröhre"
+    }
+  ],
+  "zellen": [
+    {
+      "kandidat": "harnblase.json",
+      "id": "urothel-deckzelle",
+      "name": "Urotheliale Deckzelle"
+    },
+    {
+      "kandidat": "urothel-basale-epithelzelle.json",
+      "id": "urothel-basale-epithelzelle",
+      "name": "Urotheliale Basalzelle"
+    }
+  ],
+  "praeparate": [
+    {
+      "id": "harnblase-urothel",
+      "sha256": "15abd168ff18cd0753863210c92428b903acccf5ae4af3ef492e75ea7a34198c"
+    }
+  ],
+  "kennzahlen": [
+    {
+      "name": "Apikale Oberfläche einer Deckzelle",
+      "einheit": "µm²",
+      "wert": 4300,
+      "bereich": {
+        "min": 2900,
+        "max": 4300,
+        "typ": "Ungefähre Mittelwerte ohne Dehnung und nach 5 h Dehnung im Kaninchenpräparat"
+      },
+      "quelle": {
+        "werk": "Truschel et al. (2002), Stretch-regulated Exocytosis/Endocytosis in Bladder Umbrella Cells",
+        "fundstelle": "Abstract, morphometrische Bestimmung der luminalen Oberfläche",
+        "url": "https://doi.org/10.1091/mbc.01-09-0435",
+        "abruf": "2026-12-24"
+      }
+    },
+    {
+      "name": "Kapazitätszunahme bei anhaltender Dehnung",
+      "einheit": "%",
+      "wert": 50,
+      "bereich": {
+        "min": 15,
+        "max": 50,
+        "typ": "Ungefähre Messwerte nach 20 min und 5 h im Kaninchenpräparat"
+      },
+      "quelle": {
+        "werk": "Truschel et al. (2002), Stretch-regulated Exocytosis/Endocytosis in Bladder Umbrella Cells",
+        "fundstelle": "Abb. 2, Ussing-Kammer mit mechanisch gedehntem Urothel",
+        "url": "https://doi.org/10.1091/mbc.01-09-0435",
+        "abruf": "2026-12-24"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": "Zeitkurve",
+    "begruendung": "Bei anhaltender Dehnung stieg die Kapazität gegenüber dem Ausgangswert nach 20 min um etwa 15 % und nach 300 min um etwa 50 %. Das ergibt rund 35 Prozentpunkte zusätzlichen Anstieg. Die beiden Messpunkte beschreiben die Zeitabhängigkeit dieses Kaninchenversuchs.",
+    "zeitpunkte_min": [
+      20,
+      300
+    ],
+    "zunahmen_prozent": [
+      15,
+      50
+    ],
+    "ergebnis": 35
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "id": "appendix-m-zelle",
+  "titel": "Wurmfortsatz · Mikrofaltenzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "appendix-m-zelle",
+      "name": "Mikrofaltenzelle",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "GP2",
+        "SPIB"
+      ],
+      "funktion": "Nimmt luminales Material auf und bringt es per Transzytose in Kontakt mit Immunzellen unter dem Epithel.",
+      "molekuel_ids": [
+        "GP2",
+        "TNFRSF11A",
+        "ICAM2",
+        "VIM",
+        "ITGB1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "vesikel",
+      "typ": "Endozytose- und Transzytosevesikel",
+      "funktion": "Schleusen aufgenommenes Material von der luminalen zur basolateralen Seite.",
+      "zelltyp_ids": [
+        "appendix-m-zelle"
+      ],
+      "molekuel_ids": []
+    },
+    {
+      "id": "golgi",
+      "typ": "Golgi-Apparat",
+      "funktion": "Verarbeitet und sortiert Oberflächen-Glykoproteine für die Membran.",
+      "zelltyp_ids": [
+        "appendix-m-zelle"
+      ],
+      "molekuel_ids": []
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "GP2",
+      "name": "Glykoprotein 2",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Bindet bestimmte luminale Partikel und markiert reife humane intestinale M-Zellen.",
+      "lokalisation": "Apikale Plasmamembran, GPI-verankert",
+      "hgnc_symbol": "GP2",
+      "hgnc_id": "HGNC:4441",
+      "uniprot_id": "P55259",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "GP2 (P55259) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P55259/entry"
+        },
+        {
+          "werk": "Ultrastructural demonstration of antigen presenting cells in appendix",
+          "fundstelle": "Humaner Appendix, Morphologie der M-Zelle im follikelassoziierten Epithel",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0003277817300023"
+        },
+        {
+          "werk": "Human gut M cells resemble dendritic cells and present gluten antigen",
+          "fundstelle": "Abb. 2–3, Marker und Differenzierung humaner intestinaler M-Zellen",
+          "url": "https://www.nature.com/articles/s41586-025-09829-8"
+        }
+      ]
+    },
+    {
+      "id": "TNFRSF11A",
+      "name": "RANK",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Vermittelt das epitheliale Differenzierungssignal von RANKL.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "TNFRSF11A",
+      "hgnc_id": "HGNC:11908",
+      "uniprot_id": "Q9Y6Q6",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "TNFRSF11A (Q9Y6Q6) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q9Y6Q6/entry"
+        },
+        {
+          "werk": "Ultrastructural demonstration of antigen presenting cells in appendix",
+          "fundstelle": "Humaner Appendix, Morphologie der M-Zelle im follikelassoziierten Epithel",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0003277817300023"
+        },
+        {
+          "werk": "Human gut M cells resemble dendritic cells and present gluten antigen",
+          "fundstelle": "Abb. 2–3, Marker und Differenzierung humaner intestinaler M-Zellen",
+          "url": "https://www.nature.com/articles/s41586-025-09829-8"
+        }
+      ]
+    },
+    {
+      "id": "ICAM2",
+      "name": "Interzelluläres Adhäsionsmolekül 2",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Adhäsionsprotein, das Zwischenstadien humaner intestinaler M-Zellen markiert.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "ICAM2",
+      "hgnc_id": "HGNC:5345",
+      "uniprot_id": "P13598",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ICAM2 (P13598) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P13598/entry"
+        },
+        {
+          "werk": "Ultrastructural demonstration of antigen presenting cells in appendix",
+          "fundstelle": "Humaner Appendix, Morphologie der M-Zelle im follikelassoziierten Epithel",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0003277817300023"
+        },
+        {
+          "werk": "Human gut M cells resemble dendritic cells and present gluten antigen",
+          "fundstelle": "Abb. 2–3, Marker und Differenzierung humaner intestinaler M-Zellen",
+          "url": "https://www.nature.com/articles/s41586-025-09829-8"
+        }
+      ]
+    },
+    {
+      "id": "VIM",
+      "name": "Vimentin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Vimentin bildet ein Intermediärfilamentnetz nahe der basolateralen Tasche, nachgewiesen an Mikrofaltenzellen der Kaninchenappendix.",
+      "hgnc_symbol": "VIM",
+      "hgnc_id": "HGNC:12692",
+      "uniprot_id": "P08670",
+      "quellen": [
+        {
+          "werk": "Co-localization of vimentin and cytokeratins in M-cells of rabbit gut-associated lymphoid tissue (GALT)",
+          "fundstelle": "Immunlokalisation in den M-Zellen der Kaninchenappendix",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1384978/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "VIME_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P08670.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P08670",
+      "id_hinweis": "AlphaFold DB: AF-P08670-F1 (Strukturvorhersage)"
+    },
+    {
+      "id": "ITGB1",
+      "name": "Integrin β1",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Integrin β1 kann an der apikalen Oberfläche von Mikrofaltenzellen als Bindungspartner für luminale Partikel dienen, belegt anhand der Invasinbindung im murinen Peyer-Plaque-Modell.",
+      "hgnc_symbol": "ITGB1",
+      "hgnc_id": "HGNC:6153",
+      "uniprot_id": "P05556",
+      "quellen": [
+        {
+          "werk": "M-cell surface beta1 integrin expression and invasin-mediated targeting of Yersinia pseudotuberculosis to mouse Peyer's patch M cells",
+          "fundstelle": "Maus-Peyer-Plaques, apikale β1-Lokalisation und Invasinbindung; vergleichender Darm-M-Zellbeleg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9488419/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ITB1_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P05556.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P05556",
+      "id_hinweis": "AlphaFold DB: AF-P05556-F1 (Strukturvorhersage)"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "rankl",
+      "name": "RANK-Ligand",
+      "rolle": "Differenzierungssignal aus der follikelnahen Umgebung."
+    },
+    {
+      "id": "differenzierung",
+      "name": "M-Zell-Differenzierung",
+      "rolle": "Ausbildung eines für Transzytose spezialisierten epithelialen Zellzustands."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "RANKL-gesteuerte Differenzierung in humanen intestinalen Modellen",
+      "quellen": [
+        {
+          "werk": "Ultrastructural demonstration of antigen presenting cells in appendix",
+          "fundstelle": "Humaner Appendix, Morphologie der M-Zelle im follikelassoziierten Epithel",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0003277817300023"
+        },
+        {
+          "werk": "Human gut M cells resemble dendritic cells and present gluten antigen",
+          "fundstelle": "Abb. 2–3, Marker und Differenzierung humaner intestinaler M-Zellen",
+          "url": "https://www.nature.com/articles/s41586-025-09829-8"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "GP2 (P55259) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P55259/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "TNFRSF11A (Q9Y6Q6) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q9Y6Q6/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ICAM2 (P13598) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P13598/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "rankl",
+          "nach": "TNFRSF11A",
+          "wirkung": "Aktiviert den Oberflächenrezeptor.",
+          "zellkontext": "Mikrofaltenzelle"
+        },
+        {
+          "von": "TNFRSF11A",
+          "nach": "differenzierung",
+          "wirkung": "Steuert über nachgelagerte Transkriptionssignale die Entwicklung der M-Zell-Identität.",
+          "zellkontext": "Mikrofaltenzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Cellula microplicata appendicis vermiformis",
+    "herkunftsgewebe": "Follikelassoziiertes Epithel über lymphatischen Follikeln der Appendix vermiformis.",
+    "stoffwechselwege": [
+      {
+        "name": "Membranumsatz und Transzytose",
+        "beschreibung": "Membran und Fracht werden apikal in Vesikel aufgenommen. Ein Teil der Fracht wird basolateral abgegeben, während Membranmaterial recycelt wird.",
+        "quelle": {
+          "werk": "Ultrastructural demonstration of antigen presenting cells in appendix",
+          "fundstelle": "Humaner Appendix, Morphologie der M-Zelle im follikelassoziierten Epithel",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0003277817300023"
+        }
+      },
+      {
+        "name": "Glykoproteinbiosynthese",
+        "beschreibung": "Oberflächen-GP2 wird im sekretorischen Weg gebildet und über einen GPI-Anker an die Membran gebunden. Die humane intestinale Referenz zeigt GP2 bei reifen M-Zellen.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "GP2 (P55259) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P55259/entry"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo befindet sich die Mikrofaltenzelle der Appendix?",
+        "antwort": "Im Epithel unmittelbar über lymphatischen Follikeln.",
+        "beleg": "https://www.sciencedirect.com/science/article/pii/S0003277817300023"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Oberflächenprotein markiert reife humane intestinale M-Zellen?",
+        "antwort": "Unter anderem GP2, ein GPI-verankertes Glykoprotein.",
+        "beleg": "https://www.nature.com/articles/s41586-025-09829-8"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Wie unterscheiden sich die apikalen Fortsätze vom Bürstensaum eines resorptiven Enterozyten?",
+        "antwort": "Die M-Zelle besitzt kurze unregelmäßige Mikrofalten anstelle eines dichten einheitlichen Bürstensaums.",
+        "beleg": "https://www.sciencedirect.com/science/article/pii/S0003277817300023"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Warum ist der Weg zwischen apikaler und basaler Seite wichtig?",
+        "antwort": "Er bringt luminales Antigen in die Nähe der Zellen des schleimhautassoziierten Immunsystems.",
+        "beleg": "https://www.sciencedirect.com/science/article/pii/S0003277817300023"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Was ist bei ausbleibender RANK-Aktivierung im humanen intestinalen Differenzierungsmodell zu erwarten?",
+        "antwort": "Die Ausbildung des RANKL-abhängigen M-Zell-Programms wird vermindert.",
+        "beleg": "https://www.nature.com/articles/s41586-025-09829-8"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Kann man allein aus einem GP2-Transkript auf Antigentransport in einem Appendixpräparat schließen?",
+        "antwort": "Dazu muss man die Zelle und ihren Ort nachweisen und den Frachttransport funktionell prüfen.",
+        "beleg": "https://www.sciencedirect.com/science/article/pii/S0003277817300023"
+      }
+    ]
+  }
+}

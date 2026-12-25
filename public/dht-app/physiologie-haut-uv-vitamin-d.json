@@ -1,0 +1,329 @@
+{
+  "organsysteme": [
+    "haut"
+  ],
+  "id": "haut-uv-vitamin-d",
+  "gewebe": "epithel",
+  "label": "UV-Schutz der Haut und Vitamin-D-Synthese",
+  "form": "Kombination",
+  "beziehungsart": "Schwellenantwort",
+  "begruendung": "Melanin aus Melanozyten wird an Keratinozyten abgegeben. Über dem Zellkern angeordnetes Pigment mindert UV-bedingte DNA-Schäden. UVB kann zugleich die Bildung von Prävitamin D₃ in der Epidermis anstoßen.",
+  "formel": "7-Dehydrocholesterin → unter UVB Prävitamin D₃ → durch Wärme Vitamin D₃",
+  "einordnung": "Die Wellenlängenabhängigkeit wurde in Hautproben untersucht. Pigmentierung und wirksames Spektrum beeinflussen die UV-Reaktion. Vitamin D₃ wird nach dem Transport weiter umgewandelt. Das Laboroptimum gibt keine Expositionsdauer vor.",
+  "messwerte": [
+    {
+      "id": "praevitamin-optimum",
+      "label": "Spektraloptimum der Prävitamin-D₃-Bildung im Versuch",
+      "einheit": "nm",
+      "bereich": {
+        "min": 295,
+        "max": 300,
+        "bezug": "Wellenlängenfenster in menschlicher Haut bei schmalbandiger Bestrahlung.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "MacLaughlin, Anderson und Holick (1982), Spectral character of sunlight modulates photosynthesis of previtamin D3 and its photoisomers in human skin",
+        "fundstelle": "Abstract, Wellenlängenoptimum für Prävitamin D₃ unter schmalbandiger Bestrahlung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6281884/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Die Bildungsrate hängt von der Wellenlänge und der eingestrahlten Dosis ab."
+      },
+      "strukturen": [
+        {
+          "name": "Epidermis"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [],
+  "regelkreise": [
+    {
+      "id": "pigment",
+      "label": "Pigment und Schutz des Zellkerns",
+      "reiz": "UV erreicht die Epidermis.",
+      "rezeptor": null,
+      "signalweg": "Keratinozyten enthalten Melanin oberhalb des Zellkerns.",
+      "antwort": "In Kernbereichen unter Melaninkappen wurden weniger UV-bedingte DNA-Photoprodukte gemessen.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Kobayashi et al. (1998), Supranuclear melanin caps reduce ultraviolet induced DNA photoproducts in human epidermis",
+        "fundstelle": "Abstract, DNA-Photoprodukte in exponierter menschlicher Epidermis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9579550/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Epidermis"
+        },
+        {
+          "name": "Melanozyten"
+        },
+        {
+          "name": "Keratinozyten"
+        }
+      ]
+    },
+    {
+      "id": "vitamin-d-vorstufe",
+      "label": "Photochemische Bildung der Vitamin-D-Vorstufe",
+      "reiz": "UVB erreicht die Epidermis.",
+      "rezeptor": null,
+      "signalweg": "7-Dehydrocholesterin absorbiert UVB. Das entstehende Prävitamin D₃ kann sich thermisch umlagern.",
+      "antwort": "Vitamin D₃ steht für den Weitertransport zur Verfügung.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "MacLaughlin, Anderson und Holick (1982), Spectral character of sunlight modulates photosynthesis of previtamin D3 and its photoisomers in human skin",
+        "fundstelle": "Abstract, Wellenlängenoptimum für Prävitamin D₃ unter schmalbandiger Bestrahlung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6281884/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Epidermis"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Epidermis": [
+      "TA2:7046:detail:male",
+      "TA2:7046:detail:female"
+    ]
+  },
+  "katalogluecken": [
+    "Keratinozyten",
+    "Melanozyten"
+  ],
+  "molekularkette": {
+    "label": "Kutane Vitamin-D₃-Bildung, Aktivierung und Abbau",
+    "einordnung": "In der Epidermis liefern Melanozyten das Pigment und Keratinozyten nehmen es auf, wie Kokulturen menschlicher Hautzellen zeigen. In UVB-bestrahlten menschlichen Hautexplantaten bildeten Keratinozyten mit Melaninkappen über dem Kern weniger Cyclobutan-Pyrimidindimere und 6–4-Photoprodukte als benachbarte Zellen ohne Kappe. Der Schutz nahm mit dem Melaningehalt der Kappe zu. Die Versuche liefern keine getrennten Prozentanteile von Melanozyten und Keratinozyten am Schutz. In der menschlichen Epidermis wandelt UVB 7-Dehydrocholesterin ohne Enzym in Prävitamin D₃ um. Bei lang anhaltender simulierter Sonnenbestrahlung menschlicher Hautproben erreichte das Prävitamin einen Anteil von etwa 10–15 % des ursprünglich vorhandenen epidermalen 7-Dehydrocholesterins. Ein eigener Anteil der basalen Keratinozyten ist in diesen Gewebemessungen nicht bestimmt. In Fraktionen menschlicher Epidermis lagen rund 80 % des epidermalen 7-Dehydrocholesterins und Prävitamins in der Membranfraktion, etwa 20 % im Zytosol. Anschließend entsteht Vitamin D₃ durch thermische Isomerisierung ohne Enzym. In bestrahlten menschlichen Hautproben ex vivo bei 37 °C betrug die Halbzeit 2,5 Stunden und der Gleichgewichtswert 91,96 ± 0,58 % des Prävitamin-D₃/Vitamin-D₃-Pools. Der Modellbereich beschreibt den Anstieg in dieser Probe bis zum Gleichgewicht. Die Leber bildet mit CYP2R1 als zentraler 25-Hydroxylase 25-Hydroxyvitamin D. In der Niere bildet CYP27B1 daraus durch 1α-Hydroxylierung Calcitriol. Die renale 1α-Hydroxylierung ist der hormonell regulierte Aktivierungsschritt. In der Haut bestimmen dagegen Bestrahlung und danach die temperaturabhängige Isomerisierung den Verlauf. Eine gemeinsame geschwindigkeitsbestimmende Stufe oder Prozentaufteilung für Haut, Leber und Niere ergibt sich aus diesen getrennten Versuchen nicht. Hauptzellen der Nebenschilddrüse sind Zielzellen der Rückkopplung: Calcitriol senkt die PTH-Produktion. In Kulturen menschlicher Nebenschilddrüsenfragmente bei sekundärem Hyperparathyreoidismus lag die PTH-Sekretion bei 10⁻⁹ beziehungsweise 10⁻⁸ mol/L Calcitriol bei 69 ± 28 % beziehungsweise 46 ± 19 % der Kontrolle. Der Anteil allein der Hauptzellen ist in der Gewebekultur nicht bestimmt.",
+    "einordnung_quellen": [
+      {
+        "werk": "Ando et al. (2011), Involvement of pigment globules containing multiple melanosomes in the transfer of melanosomes from melanocytes to keratinocytes",
+        "fundstelle": "Results, Kokultur normaler menschlicher Melanozyten und Keratinozyten",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3109459/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Kobayashi et al. (1998), Supranuclear Melanin Caps Reduce Ultraviolet Induced DNA Photoproducts in Human Epidermis",
+        "fundstelle": "Methods und Abb. 3–4: Hautexplantate, Zellvergleich und Abhängigkeit vom Melaningehalt",
+        "url": "https://www.jidonline.org/article/S0022202X15400855/pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Holick et al. (1981), Regulation of cutaneous previtamin D3 photosynthesis in man: skin pigment is not an essential regulator",
+        "fundstelle": "Abstract: simulierte Sonnenbestrahlung menschlicher Haut und Plateau bezogen auf epidermales 7-Dehydrocholesterin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6256855/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Tian et al. (1993), Kinetic and thermodynamic studies of the conversion of previtamin D3 to vitamin D3 in human skin",
+        "fundstelle": "Abstract und Results, Abb. 2–3A: subzelluläre Fraktionen, Halbzeit und Gleichgewicht bei 37 °C",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0021925818824164",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Cheng et al. (2004), Genetic evidence that the human CYP2R1 enzyme is a key vitamin D 25-hydroxylase",
+        "fundstelle": "Abstract und Results: Funktionsverlust einer humanen Variante und Bedeutung der hepatischen 25-Hydroxylierung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15128933/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Fu et al. (1997), Cloning of human 25-hydroxyvitamin D-1 alpha-hydroxylase and mutations causing vitamin D-dependent rickets type 1",
+        "fundstelle": "Abstract: humane 1α-Hydroxylase, Nierenexpression und biologische Aktivierung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9415400/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Miller und Portale (2000), Human 25-hydroxyvitamin D-1alpha-hydroxylase: cloning, mutations, and gene expression",
+        "fundstelle": "Abstract: Einordnung der 1α-Hydroxylierung als hormonell regulierter Aktivierungsschritt",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10912530/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Response of parathyroid glands to calcitriol in culture: Is this response mediated by the genetic polymorphisms in vitamin D receptor?",
+        "fundstelle": "Methods und Results: PTH-Sekretion menschlicher Nebenschilddrüsenfragmente relativ zur Kontrolle",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0085253815492592",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Local NF-κB Activation Promotes Parathyroid Hormone Synthesis and Secretion in Uremic Patients",
+        "fundstelle": "Discussion: Hauptzellen und lokale Calcitriol-Rückkopplung im Nebenschilddrüsengewebe",
+        "url": "https://academic.oup.com/endo/article/162/7/bqab084/6257872",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "hours",
+        "label": "Zeit nach UVB",
+        "einheit": "h",
+        "beispiel": 2,
+        "quelle": {
+          "werk": "Tian et al., Kinetic and thermodynamic studies of the conversion of previtamin D3 to vitamin D3 in human skin",
+          "fundstelle": "S. 14889–14890, Gleichungen 1–2 und Abb. 2–3A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8392061/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0,
+          "max": 24,
+          "bezug": "UVB-bestrahlte humane Hautproben ex vivo bei 37 °C; Beginn und experimenteller Gleichgewichtszeitpunkt.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "halfTime",
+        "label": "Halbwertszeit der Annäherung ans Gleichgewicht",
+        "einheit": "h",
+        "beispiel": 2.5,
+        "quelle": {
+          "werk": "Tian et al., Kinetic and thermodynamic studies of the conversion of previtamin D3 to vitamin D3 in human skin",
+          "fundstelle": "S. 14889–14890, Gleichungen 1–2 und Abb. 2–3A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8392061/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 2.5,
+          "max": 2.5,
+          "bezug": "UVB-bestrahlte humane Hautproben ex vivo bei 37 °C; aus der Kinetik bestimmt.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "equilibriumD3",
+        "label": "Vitamin-D₃-Anteil im Gleichgewicht",
+        "einheit": "%",
+        "beispiel": 91.96,
+        "quelle": {
+          "werk": "Tian et al., Kinetic and thermodynamic studies of the conversion of previtamin D3 to vitamin D3 in human skin",
+          "fundstelle": "S. 14889–14890, Gleichungen 1–2 und Abb. 2–3A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8392061/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 91.96,
+          "max": 91.96,
+          "bezug": "UVB-bestrahlte humane Hautproben ex vivo bei 37 °C; gemessener Gleichgewichtsmittelwert.",
+          "art": "studie"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "formedD3",
+        "label": "Vitamin D₃ im Prävitamin-D₃/Vitamin-D₃-Pool",
+        "einheit": "%",
+        "beispiel": 39.14284963723633,
+        "quelle": {
+          "werk": "Tian et al., Kinetic and thermodynamic studies of the conversion of previtamin D3 to vitamin D3 in human skin",
+          "fundstelle": "S. 14889–14890, Gleichungen 1–2 und Abb. 2–3A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8392061/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0,
+          "max": 91.96,
+          "bezug": "UVB-bestrahlte humane Hautproben ex vivo bei 37 °C; Ausgangswert und beobachteter Gleichgewichtsmittelwert der Konversion.",
+          "art": "studie"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "UVB wandelt 7-Dehydrocholesterin in Prävitamin D₃ um. In menschlichen Hautproben war die Bildung bei 295–300 nm maximal.",
+        "quelle": {
+          "werk": "MacLaughlin, Anderson und Holick (1982), Science 216, 1001–1003",
+          "fundstelle": "Abstract, Wirkungsspektrum der Prävitamin-D₃-Bildung in menschlicher Haut",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6281884/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Prävitamin D₃ lagert sich thermisch zu Vitamin D₃ um.",
+        "quelle": {
+          "werk": "NIH Office of Dietary Supplements, Vitamin D Fact Sheet for Health Professionals",
+          "fundstelle": "Tabelle 1, Serumkonzentrationen von 25(OH)D und Einheitenumrechnung",
+          "url": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Hepatisches CYP2R1 hydroxiliert Vitamin D₃ am C25 zu Calcidiol.",
+        "quelle": {
+          "werk": "UniProtKB (Swiss-Prot), CYP2R1 (Q6VVX0)",
+          "fundstelle": "Homo sapiens, Function",
+          "url": "https://www.uniprot.org/uniprotkb/Q6VVX0/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Renales CYP27B1 hydroxiliert Calcidiol am C1α zum aktiven Calcitriol.",
+        "quelle": {
+          "werk": "UniProtKB (Swiss-Prot), CYP27B1 (O15528)",
+          "fundstelle": "Homo sapiens, Function",
+          "url": "https://www.uniprot.org/uniprotkb/O15528/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Calcitriol bindet den nukleären Vitamin-D-Rezeptor VDR und verändert die Transkription.",
+        "quelle": {
+          "werk": "UniProtKB (Swiss-Prot), VDR (P11473)",
+          "fundstelle": "Homo sapiens, Function",
+          "url": "https://www.uniprot.org/uniprotkb/P11473/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "CYP24A1 leitet den Abbau von Calcidiol und Calcitriol durch Oxidation ein.",
+        "quelle": {
+          "werk": "UniProtKB (Swiss-Prot), CYP24A1 (Q07973)",
+          "fundstelle": "Homo sapiens, Function",
+          "url": "https://www.uniprot.org/uniprotkb/Q07973/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Die reversible thermische Isomerisierung folgt einer Kinetik erster Ordnung. Für einen anfänglich aus Prävitamin D₃ bestehenden Pool gilt D(t) = D∞ × (1 − 2^(−t/t½)). D∞ ist der Vitamin-D₃-Anteil im Gleichgewicht.",
+        "quelle": {
+          "werk": "Tian et al., Kinetic and thermodynamic studies of the conversion of previtamin D3 to vitamin D3 in human skin",
+          "fundstelle": "S. 14889–14890, Gleichungen 1–2 und Abb. 2–3A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8392061/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "epidermis-basale-keratinozyt",
+        "zelltyp": "epidermis-basale-keratinozyt",
+        "label": "Basaler Keratinozyt",
+        "molekuele": [
+          "KRT14"
+        ],
+        "rolle": "Epidermales Zellprofil am Ort der Photokonversion. KRT14 markiert den Zelltyp."
+      },
+      {
+        "paket": "nebenschilddruese-hauptzelle",
+        "zelltyp": "hauptzelle",
+        "label": "Hauptzelle der Nebenschilddrüse",
+        "molekuele": [
+          "VDR"
+        ],
+        "rolle": "Beispiel eines Zielzelltyps für Calcitriol."
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Epidermis",
+        "ta2": "TA2:7046",
+        "ziel": "TA2:7046:detail:male"
+      }
+    ],
+    "regler": "hours"
+  }
+}

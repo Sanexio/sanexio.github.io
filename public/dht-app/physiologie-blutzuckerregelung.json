@@ -1,0 +1,508 @@
+{
+  "organsysteme": [
+    "endokrin"
+  ],
+  "id": "blutzuckerregelung",
+  "label": "Blutzuckerregelung",
+  "form": "Regelkreis",
+  "beziehungsart": "Schwellenantwort und Sättigung",
+  "kinetik": "mol13Calculations.keratin-ortskurve; mol11Calculations.glukose-insulin-sigmoide",
+  "begruendung": "Bei steigender Glukose steigt die Insulinsekretion sigmoid. Bei sinkender Glukose erscheinen Insulindrosselung und hormonelle Gegenregulation als Schwellenantworten.",
+  "formel": "Relative Insulinsekretion = Gⁿ / (G₅₀ⁿ + Gⁿ), G in mmol/L | Gegenantwort aktiv bei Glukose ≤ Schwelle",
+  "einordnung": "Der Hill-Fit menschlicher Inseln zeigt ab etwa 90 mg/dL einen deutlicheren Anstieg. Bei sinkender Glukose folgt auf die Insulindrosselung die Gegenregulation. Adrenalin ist neben Glukagon eine rasche Gegenantwort und bei Glukagonausfall besonders wichtig. Wachstumshormon und Cortisol wirken langsamer. Die Schwellen zeigen den Sekretionsbeginn.",
+  "rueckwirkung": [
+    "− Sinkt die Glukose, drosseln β-Zellen die Insulinfreisetzung. Die verminderte Insulinwirkung begünstigt die Glukoseabgabe der Leber und bremst den weiteren Abfall.",
+    "− Sinkt die Glukose weiter, setzen α-Zellen mehr Glukagon frei. Die Leber steigert ihre Glukoseabgabe durch Glykogenolyse und Glukoneogenese.",
+    "− Bei steigender Glukose fördert Insulin die Aufnahme und hemmt die hepatische Glukosefreisetzung.",
+    "− Bei fallender Glukose mobilisiert Adrenalin Glukose. Wachstumshormon und Cortisol unterstützen die längerfristige Gegenregulation."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Hypoglycemia Physiology and Diverse Consequences",
+    "fundstelle": "Kapitel 1, hormonelle Gegenregulation bei sinkender Plasmaglukose",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK624617/",
+    "abrufdatum": "2026-12-24"
+  },
+  "messwerte": [
+    {
+      "id": "glucose",
+      "label": "Plasmaglukose",
+      "einheit": "mg/dL",
+      "normalwert": 90,
+      "bereich": {
+        "min": 40,
+        "max": 250,
+        "bezug": "Lehrbereich für niedrige und erhöhte Glukose"
+      },
+      "quelle": {
+        "werk": "Schwartz et al. (1987), Journal of Clinical Investigation",
+        "fundstelle": "Abstract und Methods, abgestufter Clamp und Glukagonschwelle",
+        "url": "https://www.jci.org/articles/view/112884",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "insulinThreshold",
+      "label": "Beginn verminderter Insulinsekretion",
+      "einheit": "mg/dL",
+      "normalwert": 85,
+      "bereich": {
+        "min": 80,
+        "max": 85,
+        "bezug": "Publiziertes Schwellenintervall für fallende Plasmaglukose"
+      },
+      "quelle": {
+        "werk": "Hypoglycemia Physiology and Diverse Consequences",
+        "fundstelle": "Kapitel 1, hormonelle Gegenregulation bei sinkender Plasmaglukose",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK624617/",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "glucagonThreshold",
+      "label": "Beginn erhöhter Glukagonsekretion",
+      "einheit": "mg/dL",
+      "normalwert": 68,
+      "bereich": {
+        "min": 66,
+        "max": 70,
+        "bezug": "Studienmittel ± Standardfehler"
+      },
+      "quelle": {
+        "werk": "Schwartz et al. (1987), Journal of Clinical Investigation",
+        "fundstelle": "Abstract und Methods, abgestufter Clamp und Glukagonschwelle",
+        "url": "https://www.jci.org/articles/view/112884",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "adrenalineThreshold",
+      "label": "Adrenalin · Schwelle",
+      "einheit": "mg/dL",
+      "normalwert": 69,
+      "bereich": {
+        "min": 67,
+        "max": 71,
+        "bezug": "Studienmittel ± Standardfehler"
+      },
+      "quelle": {
+        "werk": "Schwartz et al. (1987), Journal of Clinical Investigation",
+        "fundstelle": "Abstract, Schwellen der Gegenregulationshormone",
+        "url": "https://www.jci.org/articles/view/112884",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "growthHormoneThreshold",
+      "label": "Wachstumshormon · Schwelle",
+      "einheit": "mg/dL",
+      "normalwert": 66,
+      "bereich": {
+        "min": 64,
+        "max": 68,
+        "bezug": "Studienmittel ± Standardfehler"
+      },
+      "quelle": {
+        "werk": "Schwartz et al. (1987), Journal of Clinical Investigation",
+        "fundstelle": "Abstract, Schwellen der Gegenregulationshormone",
+        "url": "https://www.jci.org/articles/view/112884",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "cortisolThreshold",
+      "label": "Cortisol · Schwelle",
+      "einheit": "mg/dL",
+      "normalwert": 58,
+      "bereich": {
+        "min": 55,
+        "max": 61,
+        "bezug": "Studienmittel ± Standardfehler"
+      },
+      "quelle": {
+        "werk": "Schwartz et al. (1987), Journal of Clinical Investigation",
+        "fundstelle": "Abstract, Schwellen der Gegenregulationshormone",
+        "url": "https://www.jci.org/articles/view/112884",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "insulin",
+      "label": "Insulinabnahme aktiv",
+      "einheit": "1",
+      "normalwert": 0,
+      "bereich": {
+        "min": 0,
+        "max": 1,
+        "bezug": "Binärer Modellzustand aus der publizierten Insulinschwelle"
+      },
+      "quelle": {
+        "werk": "Hypoglycemia Physiology and Diverse Consequences",
+        "fundstelle": "Kapitel 1, hormonelle Gegenregulation bei sinkender Plasmaglukose",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK624617/",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "glucagon",
+      "label": "Glukagonanstieg aktiv",
+      "einheit": "1",
+      "normalwert": 0,
+      "bereich": {
+        "min": 0,
+        "max": 1,
+        "bezug": "Binärer Modellzustand aus der Clamp-Schwelle"
+      },
+      "quelle": {
+        "werk": "Schwartz et al. (1987), Journal of Clinical Investigation",
+        "fundstelle": "Abstract und Methods, abgestufter Clamp und Glukagonschwelle",
+        "url": "https://www.jci.org/articles/view/112884",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "adrenaline",
+      "label": "Adrenalin aktiv",
+      "einheit": "1",
+      "normalwert": 0,
+      "bereich": {
+        "min": 0,
+        "max": 1,
+        "bezug": "Binäre Clamp-Schwellenantwort"
+      },
+      "quelle": {
+        "werk": "Schwartz et al. (1987), Journal of Clinical Investigation",
+        "fundstelle": "Abstract, Schwellen der Gegenregulationshormone",
+        "url": "https://www.jci.org/articles/view/112884",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "growthHormone",
+      "label": "Wachstumshormon aktiv",
+      "einheit": "1",
+      "normalwert": 0,
+      "bereich": {
+        "min": 0,
+        "max": 1,
+        "bezug": "Binäre Clamp-Schwellenantwort"
+      },
+      "quelle": {
+        "werk": "Schwartz et al. (1987), Journal of Clinical Investigation",
+        "fundstelle": "Abstract, Schwellen der Gegenregulationshormone",
+        "url": "https://www.jci.org/articles/view/112884",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "cortisol",
+      "label": "Cortisol aktiv",
+      "einheit": "1",
+      "normalwert": 0,
+      "bereich": {
+        "min": 0,
+        "max": 1,
+        "bezug": "Binäre Clamp-Schwellenantwort"
+      },
+      "quelle": {
+        "werk": "Schwartz et al. (1987), Journal of Clinical Investigation",
+        "fundstelle": "Abstract, Schwellen der Gegenregulationshormone",
+        "url": "https://www.jci.org/articles/view/112884",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "insulinSecretion",
+      "label": "Relative Insulinsekretion",
+      "einheit": "1",
+      "normalwert": 0.18789299122427322,
+      "bereich": {
+        "min": 0,
+        "max": 1,
+        "bezug": "Normierter Hill-Fit menschlicher Inseln"
+      },
+      "quelle": {
+        "werk": "Alcazar und Buchwald (2019)",
+        "fundstelle": "Gl. 1 und Abb. 5",
+        "url": "https://doi.org/10.3389/fendo.2019.00680",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "strukturverweise": {
+    "Bauchspeicheldrüse": [
+      "TA2:3114:M",
+      "female:node:554",
+      "female:node:555",
+      "female:node:556",
+      "female:node:557",
+      "female:node:558"
+    ],
+    "Hypophysenvorderlappen": [
+      "TA2:3855:M"
+    ],
+    "Langerhans-Inseln": [
+      "TA2:3128:detail:male",
+      "TA2:3128:detail:female"
+    ],
+    "Leber": [
+      "TA2:3023:M"
+    ],
+    "Nebenniere": [
+      "TA2:3874:L",
+      "TA2:3874:R"
+    ],
+    "Nebennierenrinde": [
+      "TA2:3881:detail:male",
+      "TA2:3881:detail:female"
+    ]
+  },
+  "katalogluecken": [],
+  "molekularkette": {
+    "label": "Insulinabhängige Glukoseaufnahme im Clamp",
+    "einordnung": "Das Beispiel verwendet eine lineare Interpolation der Ganzkörper-Glukoseaufnahme zwischen der halbmaximalen und der 80-prozentigen Aufnahme bei gesunden jungen Erwachsenen im euglykämischen Insulinclamp. Thiebaud et al. geben die obere Insulinmarke nur näherungsweise an. Der Ergebnisbereich beschreibt das Interpolationsintervall dieses Versuchs. Im insulinisierten Zustand überwiegt die Aufnahme durch die Skelettmuskulatur. In einem separaten euglykämischen Clamp beim Menschen schätzten DeFronzo et al. den Muskelanteil auf 85 % der Ganzkörperverwertung, unter der Annahme, dass andere Muskeln wie die Beinmuskulatur reagieren. Weiße Adipozyten tragen über GLUT4 zur Aufnahme bei. Der Beitrag ist für subkutanes Bauchfett beim Menschen durch arterio-venöse Messungen belegt, sein Anteil am Modellwert ist nicht bestimmt. Insulin drosselt in Hepatozyten die Glukoseabgabe. Im Tracerversuch an Gesunden lag die halbmaximale Hemmung der endogenen Produktion bei 29 ± 2 µU/mL, die halbmaximale Steigerung der Verwertung bei 55 ± 7 µU/mL. Der hepatische Anteil an der im Modell berechneten Aufnahme ist nicht belegt. β-Zellen der Langerhans-Inseln liefern das blutzuckersenkende Insulin. Isolierte menschliche Spenderinseln antworten auf steigende Glukose mit einer raschen ersten und einer anhaltenden zweiten Sekretionsphase. Im Modellclamp wird Insulin infundiert. Ein Anteil der β-Zell-Sekretion an der errechneten Aufnahme lässt sich daraus nicht bestimmen. Bei fallender Glukose sinkt zunächst die endogene Insulinsekretion. In stufenweisen hypoglykämischen Clamps bei Gesunden stieg in arterialisiertem Venenplasma Adrenalin aus dem Nebennierenmark bei 69 ± 2 mg/dL, Glukagon aus den Insel-α-Zellen bei 68 ± 2 mg/dL, Wachstumshormon aus dem Hypophysenvorderlappen bei 66 ± 2 mg/dL und Cortisol aus der Nebennierenrinde bei 58 ± 3 mg/dL. Glukagon mobilisiert akut Glukose aus der Leber. Adrenalin wirkt ebenfalls akut und gewinnt bei Ausfall der Glukagonantwort entscheidend an Bedeutung. Wachstumshormon und Cortisol tragen über Stunden zur Gegenregulation bei. In Versuchen mit selektiver Hormonunterdrückung bei länger anhaltender Hypoglykämie verstärkte das Ausbleiben des Wachstumshormonanstiegs die Hypoglykämie um etwa 25 %. Ohne Cortisolanstieg war die hepatische Produktion etwa 22 % niedriger und die periphere Verwertung etwa 15 % höher. Diese Effekte stammen aus getrennten Humanversuchen und ergeben keine addierbaren Anteile am euglykämischen Modellwert.",
+    "einordnung_quellen": [
+      {
+        "werk": "Thiebaud et al., Diabetes (1982)",
+        "fundstelle": "Abstract · Ganzkörperaufnahme im euglykämischen Clamp gesunder junger Erwachsener, Dosis-Wirkungs-Marken",
+        "url": "https://scholars.uthscsa.edu/es/publications/the-effect-of-graded-doses-of-insulin-on-total-glucose-uptake-glu/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "DeFronzo et al., Diabetes (1981)",
+        "fundstelle": "Abstract · euglykämischer Humanclamp, femorale Bilanz und Hochrechnung des Skelettmuskelanteils",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7030826/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Coppack et al., Clinical Science (1989)",
+        "fundstelle": "Abstract · euglykämischer Humanclamp mit arterio-venöser Bilanz des subkutanen Bauchfetts",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2691176/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Colocalization of insulin receptor and insulin receptor substrate-1 to caveolae in primary human adipocytes, European Journal of Biochemistry (2004)",
+        "fundstelle": "Abstract und Einleitung · Insulinsignal, GLUT4 und Glukoseaufnahme in primären menschlichen Adipozyten",
+        "url": "https://febs.onlinelibrary.wiley.com/doi/10.1111/j.1432-1033.2004.04177.x",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Rizza, Mandarino und Gerich, American Journal of Physiology (1981)",
+        "fundstelle": "Abstract · isotopisch gemessene endogene Produktion und Verwertung in insulinisierten gesunden Probanden",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7018254/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Henquin et al., American Journal of Physiology (2015)",
+        "fundstelle": "Abstract und Results · biphasische Sekretion in perifundierten isolierten menschlichen Spenderinseln",
+        "url": "https://journals.physiology.org/doi/full/10.1152/ajpendo.00251.2015",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Schwartz et al., JCI (1987)",
+        "fundstelle": "Abstract · Hormonschwellen aus arterialisiertem Venenplasma gesunder Probanden im gestuften hypoglykämischen Clamp",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC424197/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Bolli et al., Diabetes (1984)",
+        "fundstelle": "Abstract · verminderte Insulinsekretion und hormonelle Gegenregulation bei verlängerter insulininduzierter Hypoglykämie gesunder Probanden",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6380307/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Rizza, Cryer und Gerich, JCI (1979)",
+        "fundstelle": "Abstract und Results · Glukagonersatz und adrenerge Blockade bei akuter insulininduzierter Hypoglykämie beim Menschen",
+        "url": "https://content-assets.jci.org/manuscripts/109000/109464/JCI79109464.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "De Feo et al., American Journal of Physiology (1989)",
+        "fundstelle": "Abstract · selektiv fehlender Wachstumshormonanstieg im Hypophysen-Nebennieren-Pankreas-Clamp bei gesunden Probanden",
+        "url": "https://journals.physiology.org/doi/abs/10.1152/ajpendo.1989.256.6.E835",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "De Feo et al., Journal of Clinical Endocrinology & Metabolism (1989)",
+        "fundstelle": "Abstract · selektiv fehlender Cortisolanstieg im Hypophysen-Nebennieren-Pankreas-Clamp beim Menschen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2665516/",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Anteil = 0,5 + (f₈₀ − 0,5) × (Insulin − I₅₀) / (I₈₀ − I₅₀)",
+        "quelle": {
+          "werk": "Thiebaud et al., Diabetes (1982)",
+          "fundstelle": "Abstract, euglykämischer Clamp, halbmaximale und 80-prozentige Ganzkörper-Aufnahme",
+          "url": "https://scholars.uthscsa.edu/en/publications/the-effect-of-graded-doses-of-insulin-on-total-glucose-uptake-glu/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Aufnahmerate = Anteil × Rₘₐₓ",
+        "quelle": {
+          "werk": "Thiebaud et al., Diabetes (1982)",
+          "fundstelle": "Abstract, euglykämischer Clamp, halbmaximale und 80-prozentige Ganzkörper-Aufnahme",
+          "url": "https://scholars.uthscsa.edu/en/publications/the-effect-of-graded-doses-of-insulin-on-total-glucose-uptake-glu/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "insulin",
+        "label": "Plasmainsulin im Clamp",
+        "einheit": "µU/mL",
+        "beispiel": 103,
+        "bereich": {
+          "min": 72,
+          "max": 200,
+          "art": "studie",
+          "bezug": "103 ist ein mittleres Insulinplateau. Interpolation von I₅₀ bis zum publizierten Näherungswert I₈₀."
+        },
+        "quelle": {
+          "werk": "Thiebaud et al., Diabetes (1982)",
+          "fundstelle": "Abstract, euglykämischer Clamp, halbmaximale und 80-prozentige Ganzkörper-Aufnahme",
+          "url": "https://scholars.uthscsa.edu/en/publications/the-effect-of-graded-doses-of-insulin-on-total-glucose-uptake-glu/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "insulinHalf",
+        "label": "I₅₀",
+        "einheit": "µU/mL",
+        "beispiel": 72,
+        "bereich": {
+          "min": 72,
+          "max": 72,
+          "art": "studie",
+          "bezug": "Plasmainsulin bei halbmaximaler Aufnahme."
+        },
+        "quelle": {
+          "werk": "Thiebaud et al., Diabetes (1982)",
+          "fundstelle": "Abstract, euglykämischer Clamp, halbmaximale und 80-prozentige Ganzkörper-Aufnahme",
+          "url": "https://scholars.uthscsa.edu/en/publications/the-effect-of-graded-doses-of-insulin-on-total-glucose-uptake-glu/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "insulinHigh",
+        "label": "I₈₀",
+        "einheit": "µU/mL",
+        "beispiel": 200,
+        "bereich": {
+          "min": 200,
+          "max": 200,
+          "art": "studie",
+          "bezug": "Von den Autoren als circa 200 µU/mL angegeben."
+        },
+        "quelle": {
+          "werk": "Thiebaud et al., Diabetes (1982)",
+          "fundstelle": "Abstract, euglykämischer Clamp, halbmaximale und 80-prozentige Ganzkörper-Aufnahme",
+          "url": "https://scholars.uthscsa.edu/en/publications/the-effect-of-graded-doses-of-insulin-on-total-glucose-uptake-glu/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "fractionHigh",
+        "label": "Anteil des Maximums an I₈₀",
+        "einheit": "1",
+        "beispiel": 0.8,
+        "bereich": {
+          "min": 0.8,
+          "max": 0.8,
+          "art": "studie",
+          "bezug": "Publizierte 80-prozentige Antwort."
+        },
+        "quelle": {
+          "werk": "Thiebaud et al., Diabetes (1982)",
+          "fundstelle": "Abstract, euglykämischer Clamp, halbmaximale und 80-prozentige Ganzkörper-Aufnahme",
+          "url": "https://scholars.uthscsa.edu/en/publications/the-effect-of-graded-doses-of-insulin-on-total-glucose-uptake-glu/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "uptakeMax",
+        "label": "Maximale Glukoseaufnahme im Clamp",
+        "einheit": "mg/(kg·min)",
+        "beispiel": 12.6,
+        "bereich": {
+          "min": 12.6,
+          "max": 12.6,
+          "art": "studie",
+          "bezug": "Maximalrate bei fortgesetzter Euglykämie."
+        },
+        "quelle": {
+          "werk": "Thiebaud et al., Diabetes (1982)",
+          "fundstelle": "Abstract, euglykämischer Clamp, halbmaximale und 80-prozentige Ganzkörper-Aufnahme",
+          "url": "https://scholars.uthscsa.edu/en/publications/the-effect-of-graded-doses-of-insulin-on-total-glucose-uptake-glu/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "uptake",
+        "label": "Ganzkörper-Glukoseaufnahme",
+        "einheit": "mg/(kg·min)",
+        "beispiel": 7.215468749999999,
+        "bereich": {
+          "min": 6.3,
+          "max": 10.08,
+          "art": "studie",
+          "bezug": "Modellspanne zwischen den publizierten Marken von 50 und 80 Prozent des Maximums. Kein Referenzintervall für Nüchternwerte oder individuelle Insulinwirkung."
+        },
+        "quelle": {
+          "werk": "Thiebaud et al., Diabetes (1982)",
+          "fundstelle": "Abstract, euglykämischer Clamp, halbmaximale und 80-prozentige Ganzkörper-Aufnahme",
+          "url": "https://scholars.uthscsa.edu/en/publications/the-effect-of-graded-doses-of-insulin-on-total-glucose-uptake-glu/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "adipozyt-weiss",
+        "zelltyp": "adipozyt-weiss",
+        "label": "Weißer Adipozyt",
+        "molekuele": [
+          "slc2a4"
+        ],
+        "rolle": "GLUT4 vermittelt Glukosetransport in Adipozyten als einen Beitrag zur Ganzkörperaufnahme."
+      },
+      {
+        "paket": "leber-hepatozyt",
+        "zelltyp": "hepatozyt",
+        "label": "Hepatozyt",
+        "molekuele": [
+          "INSR"
+        ],
+        "rolle": "Der Rezeptor vermittelt die hepatische Insulinwirkung. Die Interpolation schätzt die Gesamtaufnahme, die sich vom hepatischen Glukoseausstoß unterscheidet."
+      },
+      {
+        "paket": "pankreas-betazelle",
+        "zelltyp": "betazelle",
+        "label": "Pankreas-Betazelle",
+        "molekuele": [
+          "INS"
+        ],
+        "rolle": "Die β-Zelle bildet das Hormon. Im Clamp wird die Insulinkonzentration experimentell eingestellt."
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Leber",
+        "ta2": "TA2:3023",
+        "ziel": "TA2:3023:M"
+      },
+      {
+        "label": "Langerhans-Inseln",
+        "ta2": "TA2:3128",
+        "ziel": "TA2:3128:detail:male"
+      }
+    ],
+    "regler": "insulin"
+  }
+}

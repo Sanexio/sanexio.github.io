@@ -1,0 +1,84 @@
+{
+  "organsystem": "haut",
+  "ablaeufe": {
+    "temperaturregelung": {
+      "titel": "Wärmeabgabe und Wärmeerhalt über die Haut",
+      "bild": "thermo",
+      "phasen": [
+        {
+          "name": "Wärmesignal",
+          "text": "Temperatursignale aus Körperkern und Haut werden im Hypothalamus integriert. Bei Wärme aktiviert er Mechanismen der Wärmeabgabe."
+        },
+        {
+          "name": "Wärme abgeben",
+          "text": "Hautgefäße erweitern sich. Mehr Durchblutung bringt Wärme zur Oberfläche. Ekkrine Drüsen bilden Schweiß. Seine Verdunstung entzieht der Haut Wärme und dämpft mit sinkender Körpertemperatur den Antrieb."
+        },
+        {
+          "name": "Kältesignal",
+          "text": "Kältereize steigern den sympathischen vasokonstriktorischen Antrieb an der Haut. Die Schweißsekretion ist gering."
+        },
+        {
+          "name": "Wärme im Kern halten",
+          "text": "Engere Hautgefäße senken die Hautdurchblutung und verringern den Wärmetransport vom Kern zur Oberfläche."
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "Cramer et al., Human temperature regulation under heat stress",
+          "fundstelle": "Autonomic Thermoeffectors · Hautdurchblutung und Verdunstung",
+          "url": "https://doi.org/10.1152/physrev.00047.2021"
+        },
+        {
+          "werk": "OpenStax Anatomy and Physiology 2e",
+          "fundstelle": "§ 5.3, Abb. 5.16 · Wärme- und Kälteantwort der Haut",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+        }
+      ],
+      "einordnung": "Wärme und Kälte sind zwei getrennte Versuche. Trockene Wärmeabgabe setzt ein passendes Temperaturgefälle voraus. Nur verdunstender Schweiß kühlt."
+    },
+    "hautbarriere-wundheilung": {
+      "titel": "Vier überlappende Phasen der Wundheilung",
+      "bild": "wunde",
+      "phasen": [
+        {
+          "name": "Hämostase",
+          "text": "Gefäßverengung und Thrombozytenaggregation begrenzen den Blutverlust. Fibrin stabilisiert den Pfropf.",
+          "zeitfenster": "Sofort nach der Verletzung"
+        },
+        {
+          "name": "Entzündung",
+          "text": "Neutrophile wandern ein. Makrophagen beseitigen Zelltrümmer und setzen Signale für die Reparatur frei.",
+          "zeitfenster": "Frühe Tage; überlappt den Beginn der Proliferation"
+        },
+        {
+          "name": "Proliferation",
+          "text": "Fibroblasten bilden vorläufige Matrix, Kapillaren sprossen ein und Keratinozyten schließen die Oberfläche vom Wundrand her.",
+          "zeitfenster": "Beginn etwa nach 2–3 Tagen, bis etwa Woche 3"
+        },
+        {
+          "name": "Remodellierung",
+          "text": "Kollagen wird umgebaut und ausgerichtet. Die Gefäßdichte nimmt ab und die Narbe gewinnt an Zugfestigkeit.",
+          "zeitfenster": "Ab etwa Woche 3 bis etwa Monat 12"
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "Wound Healing: A Comprehensive Review",
+          "fundstelle": "Akute Hautwunde · Hämostase, Entzündung und Proliferation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8432991/"
+        },
+        {
+          "werk": "Guo und DiPietro, Factors Affecting Wound Healing",
+          "fundstelle": "Abb. 1 · Phasenfolge und Mechanismen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2903966/"
+        },
+        {
+          "werk": "Current and Future Developments in Wound Healing",
+          "fundstelle": "Wound Healing · Narbenreifung ab etwa Woche 3 bis etwa Monat 12",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11121504/"
+        }
+      ],
+      "einordnung": "Verlauf einer akuten Hautwunde. Die Zeitfenster können sich überlappen und hängen unter anderem von Wundtiefe und Heilungsbedingungen ab."
+    }
+  }
+}

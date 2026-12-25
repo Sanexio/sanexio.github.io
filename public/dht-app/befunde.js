@@ -1,3 +1,13 @@
+import { bindChoroidPlexus } from './plexus-chorioideus.js';
+import bicepsSources from './bizeps-ursprung.json' with { type: 'json' };
+import bronchusVariants from './bronchus-varianten.json' with { type: 'json' };
+import pectoralisSources from './pectoralis-ansatz.json' with { type: 'json' };
+import pectoralisOriginSources from './pectoralis-ursprung.json' with { type: 'json' };
+import tricepsSources from './trizeps-ursprung.json' with { type: 'json' };
+import rectusFemorisSources from './rectus-femoris-ansatz.json' with { type: 'json' };
+import renalPyramidSource from './nierenpyramide-c.json' with { type: 'json' };
+import monroSource from './foramina-monroi.json' with { type: 'json' };
+
 const number = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 2 });
 const date = new Intl.DateTimeFormat('de-DE', { timeZone: 'UTC', dateStyle: 'medium' });
 const value = (row) => [number.format(row.wert), row.einheit].filter(Boolean).join(' ');
@@ -108,9 +118,25 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
   const names = new Map();
   let catalogPromise, searchRequest = 0;
   function loadCatalog() {
-    catalogPromise ??= fetch(new URL('./strukturkatalog.json', import.meta.url)).then(async response => {
-      if (!response.ok) throw new Error('Strukturkatalog fehlt.');
-      const catalog = await response.json();
+    catalogPromise ??= anatomy.loadStructureCatalog().then(async data => {
+      const catalog = { ...data };
+      catalog.female = await anatomy.prepareFemaleCatalog(catalog.female);
+      catalog.male = [monroSource, ...catalog.male.filter(entry => entry.id !== monroSource.id).map(bindChoroidPlexus), ...bicepsSources, ...pectoralisSources,
+        ...pectoralisOriginSources, ...tricepsSources, ...rectusFemorisSources];
+      const femaleEntries = new Map(catalog.female.map(entry => [entry.id, entry]));
+      const variants = [];
+      for (const group of bronchusVariants.groups) {
+        const segments = group.segments.map(id => femaleEntries.get(id));
+        if (segments.some((part, index) => !part || part.layer !== group.layer
+            || part.web.length !== 1 || part.web[0] !== group.segments[index])) continue;
+        variants.push({
+          id: group.id, title: group.title, latin: group.latin, layer: group.layer,
+          names: [group.keyword], aliases: [], web: group.segments, isolateInFigure: true,
+          credit: segments[0].credit, sourceURL: bronchusVariants.sourceURL,
+          license: 'CC BY 4.0', licenseURL: bronchusVariants.licenseURL, scopeNote: group.scopeNote,
+        });
+      }
+      catalog.female = [...variants, renalPyramidSource, ...catalog.female];
       catalog.lookup = Object.fromEntries(['male','female'].map(figure => [figure, {
         ids: new Map(catalog[figure].map(entry => [entry.id, entry])),
         meshes: new Map(catalog[figure].flatMap(entry => entry.web.map(id => [id, entry]))),
@@ -158,6 +184,7 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
     const latin = names.get(id)?.latein;
     const terms = [label, latin].filter(Boolean).join(' · ');
     node('p', terms, summary);
+    addLabLinks(summary, anatomy.entry(id), anatomy.figure());
     if (!neighbors.length) return;
     const list = node('details', undefined, summary);
     node('summary', 'Benachbarte Organnetze', list);
@@ -166,6 +193,16 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
     for (const neighbor of neighbors) {
       const match = [...organs].find(([, label]) => label === neighbor);
       if (match) button(neighbor, buttons, () => focus(match[0], true));
+    }
+  }
+
+  function addLabLinks(location, entry, figure) {
+    if (!entry) return;
+    for (const lab of anatomy.experiments(entry, figure)) {
+      const link = button(lab.title, location, () => {
+        if (figure === anatomy.figure()) anatomy.openLab(lab.id, link);
+      });
+      link.dataset.structureLab = lab.id;
     }
   }
 
@@ -218,7 +255,9 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
     location.hidden = false;
     structure.textContent = entry.title;
     node('h3', entry.title, location);
-    node('p', [entry.latin, layerNames[entry.layer], entry.id].filter(Boolean).join(' · '), location);
+    if (entry.namingReason) node('p', entry.namingReason, location);
+    const system = catalog.systems?.[entry.system] ?? layerNames[entry.layer];
+    node('p', [entry.latin, system, entry.id].filter(Boolean).join(' · '), location);
     const aliases = [...new Set(entry.names)].filter(name => name !== entry.title && name !== entry.latin);
     if (aliases.length) node('p', aliases.join(' · '), location);
     const binding = catalog.lexicon[entry.id];
@@ -227,7 +266,16 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
       node('p', binding[1], location);
       node('small', binding[2], location);
     }
-    if (entry.credit) node('p', [entry.credit, entry.license].filter(Boolean).join(' · '), location);
+    if (entry.sourceURL) {
+      const source = node('p', undefined, location);
+      node('a', entry.credit, source).href = entry.sourceURL;
+      source.append(' · ');
+      node('a', entry.license, source).href = entry.licenseURL;
+    } else if (entry.credit) {
+      node('p', [entry.credit, entry.license].filter(Boolean).join(' · '), location);
+    }
+    if (entry.scopeNote) node('p', entry.scopeNote, location);
+    addLabLinks(location, entry, figure);
     button('Befunde anzeigen', location, async () => {
       if (organs.has(entry.id)) {
         await focus(entry.id, true);
@@ -561,6 +609,23 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
 
   return {
     openMarker,
+    async openStructure(ids) {
+      const catalog = await loadCatalog();
+      const current = anatomy.figure();
+      const alternate = current === 'female' ? 'male' : 'female';
+      for (const figure of [current, alternate]) {
+        const entry = Array.from(ids, id => catalog.lookup[figure].ids.get(id)).find(Boolean);
+        if (!entry) continue;
+        panel.open = true;
+        await detailAtlas(entry, catalog, figure);
+        const heading = get('strukturdetails').querySelector('h3');
+        if (heading) {
+          heading.tabIndex = -1;
+          heading.focus();
+        }
+        return;
+      }
+    },
     figureChanged() { if (get('suche').value.trim()) search(); },
     complaintsChanged() {
       if (!exams.length) return;

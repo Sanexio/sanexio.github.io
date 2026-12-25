@@ -1,0 +1,482 @@
+{
+  "animationsdatei": "bewegungsapparat.json",
+  "organsysteme": [
+    "bewegungsapparat"
+  ],
+  "id": "skelettmuskelkontraktion",
+  "gewebe": "muskel",
+  "label": "Skelettmuskelkontraktion",
+  "form": "Verstärkungskette",
+  "beziehungsart": "Sättigung",
+  "begruendung": "Rekrutierung und Frequenzsummation erhöhen die Spannung bis zur Sättigung. Die verfügbare Kraft hängt von der Filamentüberlappung ab.",
+  "formel": "Aktivierung ↑ → Ca²⁺ im Sarkoplasma ↑ → Querbrückenaktivität ↑ → Kraft ↑",
+  "einordnung": "Für das Längenexperiment ist die Aktivierung konstant. Für die Zuckung gilt ein einzelnes Motoneuron-Aktionspotenzial. Über Sehnen wird Kraft auf das Skelett übertragen.",
+  "rueckwirkung": [
+    "− Die Kraftzunahme wirkt der auslösenden Dehnung entgegen."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Walker (1990), Clinical Methods, 3. Auflage",
+    "fundstelle": "Deep Tendon Reflexes, Basic Science und Technique",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK396/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "sarkomerlaenge-relativ",
+      "label": "Sarkomerlänge im Bereich maximaler aktiver Spannung",
+      "einheit": "%",
+      "normalwert": 100,
+      "bereich": {
+        "min": 80,
+        "max": 120,
+        "bezug": "Anteil der Ruhelänge im didaktischen Längen-Spannungs-Modell. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Physiologische Spanne"
+      },
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 10.4, Motor Units, Length-Tension Range und Frequency of Motor Neuron Stimulation",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Muskeldehnung vergrößert, konzentrische Verkürzung verkleinert die Sarkomerlänge."
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel",
+          "fma_id": "FMA38928",
+          "ta2_id": "TA2:2614"
+        },
+        {
+          "name": "Gerader Oberschenkelmuskel",
+          "fma_id": "FMA38929",
+          "ta2_id": "TA2:2614"
+        },
+        {
+          "name": "Kniescheibe rechts",
+          "fma_id": "FMA24486",
+          "ta2_id": "TA2:1390"
+        },
+        {
+          "name": "Kniescheibe links",
+          "fma_id": "FMA24487",
+          "ta2_id": "TA2:1390"
+        },
+        {
+          "name": "Sarkomer"
+        }
+      ]
+    },
+    {
+      "id": "motoneurone-pro-faser",
+      "label": "Motorneurone pro extrafusaler Muskelfaser",
+      "einheit": "Anzahl",
+      "normalwert": 1,
+      "bereich": {
+        "min": 1,
+        "max": 1,
+        "bezug": "Lehrbuchbezug für die reguläre motorische Innervation erwachsener Skelettmuskelfasern.",
+        "art": "Lehrbuchrichtwert"
+      },
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 10.4, Motor Units, Length-Tension Range und Frequency of Motor Neuron Stimulation",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Bei mehr Kraftbedarf werden zusätzliche motorische Einheiten rekrutiert. Die Innervation der einzelnen Faser bleibt gleich."
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel",
+          "fma_id": "FMA38928",
+          "ta2_id": "TA2:2614"
+        },
+        {
+          "name": "Gerader Oberschenkelmuskel",
+          "fma_id": "FMA38929",
+          "ta2_id": "TA2:2614"
+        },
+        {
+          "name": "Kniescheibe rechts",
+          "fma_id": "FMA24486",
+          "ta2_id": "TA2:1390"
+        },
+        {
+          "name": "Kniescheibe links",
+          "fma_id": "FMA24487",
+          "ta2_id": "TA2:1390"
+        },
+        {
+          "name": "Alpha-Motoneuron"
+        },
+        {
+          "name": "Motorische Endplatte"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "sarkomer-ruhelaenge",
+      "label": "Typische Sarkomer-Ruhelänge",
+      "einheit": "µm",
+      "normalwert": 2,
+      "bereich": {
+        "min": 2,
+        "max": 2,
+        "bezug": "Gerundete Länge eines Sarkomers zwischen zwei Z-Scheiben.",
+        "art": "Lehrbuchrichtwert"
+      },
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 10.2, Skeletal Muscle Fibers, Sarcomere",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "sinkt",
+        "bezug": "Bei Verkürzung rücken die Z-Scheiben zusammen."
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel",
+          "fma_id": "FMA38928",
+          "ta2_id": "TA2:2614"
+        },
+        {
+          "name": "Gerader Oberschenkelmuskel",
+          "fma_id": "FMA38929",
+          "ta2_id": "TA2:2614"
+        },
+        {
+          "name": "Kniescheibe rechts",
+          "fma_id": "FMA24486",
+          "ta2_id": "TA2:1390"
+        },
+        {
+          "name": "Kniescheibe links",
+          "fma_id": "FMA24487",
+          "ta2_id": "TA2:1390"
+        },
+        {
+          "name": "Sarkomer"
+        },
+        {
+          "name": "Z-Scheibe"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "erregungs-kontraktions-kopplung",
+      "label": "Erregungs-Kontraktions-Kopplung",
+      "reiz": "Ein Motoneuron setzt Acetylcholin frei.",
+      "rezeptor": "Nikotinerge Acetylcholinrezeptoren der motorischen Endplatte.",
+      "signalweg": "Muskelaktionspotenzial → T-Tubulus/CaV1.1 → RyR1 → Calcium aus dem sarkoplasmatischen Retikulum → Troponin C.",
+      "antwort": "Aktin und Myosin bilden ATP-abhängig Querbrücken. SERCA transportiert Calcium bei nachlassender Erregung zurück.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 10.3, Excitation-Contraction Coupling und Sliding Filament Model",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel",
+          "fma_id": "FMA38928",
+          "ta2_id": "TA2:2614"
+        },
+        {
+          "name": "Gerader Oberschenkelmuskel",
+          "fma_id": "FMA38929",
+          "ta2_id": "TA2:2614"
+        },
+        {
+          "name": "Kniescheibe rechts",
+          "fma_id": "FMA24486",
+          "ta2_id": "TA2:1390"
+        },
+        {
+          "name": "Kniescheibe links",
+          "fma_id": "FMA24487",
+          "ta2_id": "TA2:1390"
+        },
+        {
+          "name": "Motorische Endplatte"
+        },
+        {
+          "name": "T-Tubuli der Skelettmuskelfaser"
+        },
+        {
+          "name": "Sarkoplasmatisches Retikulum"
+        }
+      ]
+    },
+    {
+      "id": "dehnungsstabilisierung",
+      "label": "Kraftantwort auf Dehnung",
+      "reiz": "Ein Lastanstieg dehnt die aktive Muskulatur.",
+      "rezeptor": "Muskelspindeln erfassen Längenänderungen.",
+      "signalweg": "Ia-Afferenz → Rückenmark → Alpha-Motoneuron.",
+      "antwort": "Die Aktivierung des gedehnten Muskels nimmt zu.",
+      "rueckkopplung": "− Die Kraftzunahme wirkt der auslösenden Dehnung entgegen.",
+      "quelle": {
+        "werk": "Walker (1990), Clinical Methods, 3. Auflage",
+        "fundstelle": "Deep Tendon Reflexes, Basic Science und Technique",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK396/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel",
+          "fma_id": "FMA38928",
+          "ta2_id": "TA2:2614"
+        },
+        {
+          "name": "Gerader Oberschenkelmuskel",
+          "fma_id": "FMA38929",
+          "ta2_id": "TA2:2614"
+        },
+        {
+          "name": "Kniescheibe rechts",
+          "fma_id": "FMA24486",
+          "ta2_id": "TA2:1390"
+        },
+        {
+          "name": "Kniescheibe links",
+          "fma_id": "FMA24487",
+          "ta2_id": "TA2:1390"
+        },
+        {
+          "name": "Muskelspindel"
+        },
+        {
+          "name": "Rückenmark"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Gerader Oberschenkelmuskel": [
+      "female:node:415",
+      "female:node:418",
+      "kms2:muscle:2614:L",
+      "kms2:muscle:2614:R"
+    ],
+    "Kniescheibe links": [
+      "female:node:1044",
+      "kms2:bone:patella-l:L"
+    ],
+    "Kniescheibe rechts": [
+      "female:node:1016",
+      "kms2:bone:patella-r:R"
+    ],
+    "Rückenmark": [
+      "nerven:rueckenmark"
+    ]
+  },
+  "katalogluecken": [
+    "Alpha-Motoneuron",
+    "Motorische Endplatte",
+    "Muskelspindel",
+    "Sarkomer",
+    "Sarkoplasmatisches Retikulum",
+    "T-Tubuli der Skelettmuskelfaser",
+    "Z-Scheibe"
+  ],
+  "molekularkette": {
+    "label": "Calciumabhängige isometrische Kraft einer schnellen Muskelfaser",
+    "einordnung": "Der Hill-Fit beschreibt den stationären Anteil der isometrischen Maximalkraft in mechanisch permeabilisierten menschlichen Typ-II-Einzelfasern aus dem M. vastus lateralis bei gepuffertem freiem Ca²⁺. Bei 1 µmol/L erreichte die in Lamboleys Abb. 1A gezeigte Typ-I-Faser über 40 % ihrer Maximalkraft, die Typ-II-Faser unter 20 %. Damit ist die langsamere Typ-I-Faser in diesem Vergleich bei gleicher Calciumkonzentration stärker aktiviert. Der Arbeitspunkt beruht auf 0,11 ± 0,02 µmol/L freiem Ca²⁺ (Mittelwert ± SEM) in ruhenden menschlichen Interkostalmuskelfasern der Kontrollgruppe bei López. Der Fasertyp dieser Fasern ist im Abstract nicht angegeben. Der Kraftwert in Ruhe und sein Bereich sind Extrapolationen des Typ-II-Fits aus dieser Calciummessung. Das Katalogziel M. rectus femoris veranschaulicht einen Skelettmuskel. Sein Anteil an der Kraft des Quadrizeps ist aus dem Einzelfaserfit nicht bestimmbar.\n\nDie motorische Endplatte vermittelt die Erregung vom Motoneuron zur Muskelfaser. Im T-Tubulus wirkt der DHPR (CaV1.1) als Spannungssensor. Seine Konformationsänderung öffnet RyR1 im benachbarten sarkoplasmatischen Retikulum mechanisch. Ein einwärtsgerichteter Ca²⁺-Strom durch den DHPR ist für diese Auslösung entbehrlich. Bei der kardialen Kopplung löst der Ca²⁺-Einstrom dagegen die Freisetzung über RyR2 aus. Nach einem einzelnen Aktionspotenzial stieg freies Ca²⁺ in intakten Mausfasern bei 16 °C im Spitzenwert um 9,4 µmol/L im langsamen Soleus und um 18,5 µmol/L im schnellen M. extensor digitorum longus. Das sind Anstiege gegenüber der jeweiligen Ruhekonzentration. Im Sarkomer reguliert Ca²⁺-Bindung an Troponin C die Zugänglichkeit von Aktin für Myosin. Die Querbrücken erzeugen die aktive Kraft. In permeabilisierten Kaninchen-Psoasfasern verblieben bei Hemmung starker Myosin-Aktin-Bindung weniger als 5 % der Kontrollkraft. SERCA transportiert Calcium bei der Relaxation zurück ins Retikulum. Separate Kraftanteile von Endplatte, T-Tubulus, Retikulum und Troponin C lassen sich aus dem stationären Fit nicht ableiten.\n\nBeim elektrisch gereizten menschlichen M. gastrocnemius medialis wurden vor Ermüdung ab Beginn der Muskelaktionspotenziale im Oberflächen-EMG bis zum mechanischen Muskelsignal 11,2 ms und von dort bis zur messbaren Kraft weitere 13,1 ms im Mittel gemessen. In einem separaten Ultraschallversuch am menschlichen M. gastrocnemius medialis entfielen auf die Weiterleitung über die Aponeurose 20,3 % und über die Sehne 27,6 % der Verzögerung vom Reiz bis zur externen Kraft. Die Anteile von synaptischer Übertragung, Erregungs-Kontraktions-Kopplung und aktiver Serienelastizität wurden dort nicht einzeln bestimmt.",
+    "einordnung_quellen": [
+      {
+        "werk": "Lamboley et al. (2013), Journal of Physiology",
+        "fundstelle": "Methods und Results, Abb. 1A–B, S. 6058–6059: Kraft–pCa-Fits, Vergleich humaner Fasertypen und Rolle von SERCA",
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1113/jphysiol.2013.265900#page=7",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "López et al. (1985), Muscle & Nerve",
+        "fundstelle": "Abstract, freies Ruhecalcium in menschlichen Interkostalfasern der Kontrollgruppe",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16758579/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Subtype specificity of the ryanodine receptor for Ca²⁺ signal amplification in excitation-contraction coupling (1996), PNAS",
+        "fundstelle": "Abstract, Expression in RyR1-defizienten Skelettmuskelzellen und Vergleich der Kopplungstypen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC452438/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Ríos (2018), Journal of General Physiology",
+        "fundstelle": "Abschnitt zur spannungsabhängigen Freisetzung, DHPR im T-Tubulus und konformationelle Kopplung",
+        "url": "https://rupress.org/jgp/article/150/4/521/43678/Calcium-induced-release-of-calcium-in-muscle-50",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Baylor und Hollingworth (2003), Journal of Physiology",
+        "fundstelle": "Methods und Tab. 1, Abschnitt zu Δ[Ca²⁺] bei 16 °C, intakte Soleus- und EDL-Fasern der Maus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2343150/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Fusi et al. (2014), PNAS",
+        "fundstelle": "Einleitung und Results, Abb. 4 und Tab. S1, Hemmung starker Querbrückenbindung in permeabilisierten Kaninchen-Psoasfasern",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3970506/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Cè et al. (2017), European Journal of Applied Physiology",
+        "fundstelle": "Abstract, Methods und Results, EMG–MMG- und MMG–Kraft-Intervalle vor Ermüdung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27858153/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Nordez et al. (2009), Journal of Applied Physiology",
+        "fundstelle": "Methods, Discussion und Abb. 4, Aponeurose und Sehne bei elektrischer Reizung des menschlichen Gastrocnemius medialis",
+        "url": "https://staps.univ-nantes.fr/medias/fichier/nordez_et_al_jap_2009_1266252141159.pdf?ID_FICHE=1284028&INLINE=FALSE#page=5",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "pCa",
+        "label": "Freies Calcium (pCa)",
+        "einheit": "1",
+        "beispiel": 6.958607314841775,
+        "bereich": {
+          "min": 6.886056647693163,
+          "max": 7.045757490560675,
+          "art": "studie",
+          "bezug": "Aus 0,11 ± 0,02 µmol/L (Mittelwert ± SEM) in menschlichen Kontrollfasern berechnet."
+        },
+        "quelle": {
+          "werk": "López et al. (1985), Muscle & Nerve",
+          "fundstelle": "Abstract, freies myoplasmatisches Calcium der menschlichen Kontrollfasern, Mittelwert ± SEM",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16758579/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "half",
+        "label": "pCa bei halber Maximalkraft",
+        "einheit": "1",
+        "beispiel": 5.83,
+        "bereich": {
+          "min": 5.83,
+          "max": 5.83,
+          "art": "studie",
+          "bezug": "Mittlerer Fitparameter der menschlichen Typ-II-Fasern."
+        },
+        "quelle": {
+          "werk": "Lamboley et al. (2013)",
+          "fundstelle": "Results, Ca²⁺ sensitivity of the contractile apparatus, Abb. 1A und Gleichung (2)",
+          "url": "https://doi.org/10.1113/jphysiol.2013.265900",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "hill",
+        "label": "Hill-Koeffizient",
+        "einheit": "1",
+        "beispiel": 5.1,
+        "bereich": {
+          "min": 5.1,
+          "max": 5.1,
+          "art": "studie",
+          "bezug": "Mittlerer Fitparameter derselben Typ-II-Fasern."
+        },
+        "quelle": {
+          "werk": "Lamboley et al. (2013)",
+          "fundstelle": "Results, Ca²⁺ sensitivity of the contractile apparatus, Abb. 1A und Gleichung (2)",
+          "url": "https://doi.org/10.1113/jphysiol.2013.265900",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "relativeForce",
+        "label": "Isometrische Kraft relativ zum Maximum",
+        "einheit": "%",
+        "beispiel": 0.00017542922000910035,
+        "bereich": {
+          "min": 6.304294959855971e-05,
+          "max": 0.0004112532193684344,
+          "art": "studie",
+          "bezug": "Aus dem Ruhecalcium der menschlichen Kontrollfasern (Mittelwert ± SEM) mit dem Typ-II-Hill-Fit extrapoliert. Die Grenzen sind keine gemessenen Kraftwerte."
+        },
+        "quelle": {
+          "werk": "López et al. (1985), Muscle & Nerve",
+          "fundstelle": "Abstract, freies myoplasmatisches Calcium der menschlichen Kontrollfasern, Mittelwert ± SEM",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16758579/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Die Depolarisation der T-Tubuli aktiviert den Spannungssensor CaV1.1 (CACNA1S, Q13698).",
+        "quelle": {
+          "werk": "UniProtKB Q13698",
+          "fundstelle": "Function, CACNA1S",
+          "url": "https://www.uniprot.org/uniprotkb/Q13698/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "RyR1 (RYR1, P21817) setzt daraufhin Ca²⁺ aus dem sarkoplasmatischen Retikulum frei.",
+        "quelle": {
+          "werk": "UniProtKB P21817",
+          "fundstelle": "Function, RYR1",
+          "url": "https://www.uniprot.org/uniprotkb/P21817/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Ca²⁺ bindet an schnelles Troponin C (TNNC2, P02585). Dadurch fällt die Hemmung der Aktin-Myosin-Interaktion durch den Troponinkomplex.",
+        "quelle": {
+          "werk": "UniProtKB P02585",
+          "fundstelle": "Function, TNNC2",
+          "url": "https://www.uniprot.org/uniprotkb/P02585/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Die relative isometrische Kraft aus der stationären Hill-Kurve beträgt Frel = 100 / (1 + 10^(h × (pCa − pCa₅₀))).",
+        "quelle": {
+          "werk": "Lamboley et al. (2013)",
+          "fundstelle": "Results, Ca²⁺ sensitivity of the contractile apparatus, Abb. 1A und Gleichung (2)",
+          "url": "https://doi.org/10.1113/jphysiol.2013.265900",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "motorische-endplatte",
+        "zelltyp": "muskelfaser",
+        "label": "Skelettmuskelfaser",
+        "rolle": "Erregungs-Kontraktions-Kopplung und dünnes Filament",
+        "molekuele": [
+          "CACNA1S",
+          "RYR1",
+          "TNNC2"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Gerader Oberschenkelmuskel",
+        "ta2": "TA2:2614",
+        "ziel": "kms2:muscle:2614:L"
+      }
+    ],
+    "regler": "pCa"
+  }
+}

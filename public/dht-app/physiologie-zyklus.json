@@ -1,0 +1,740 @@
+{
+  "animationsdatei": "geschlecht.json",
+  "organsysteme": [
+    "geschlecht"
+  ],
+  "id": "zyklus",
+  "form": "Zeitkurve und Regelkreis",
+  "beziehungsart": "Hormonverlauf mit phasenabhängiger Rückkopplung",
+  "rueckwirkung": [
+    "− Ovarhormone hemmen in den meisten Phasen die Gonadotropinfreisetzung.",
+    "+ Anhaltend hohes Östradiol verstärkt vor dem Eisprung die LH-Freisetzung."
+  ],
+  "phasen": [
+    {
+      "id": "frueh-follikulaer",
+      "label": "Frühe Follikelphase",
+      "zeit": {
+        "min": -15,
+        "max": -6,
+        "einheit": "d",
+        "bezug": "LH-Gipfel",
+        "quelle": {
+          "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+          "fundstelle": "S. 886, Tab. 2, Zeile „Early follicular“",
+          "url": "https://doi.org/10.1515/CCLM.2006.160"
+        }
+      },
+      "rueckwirkung": [
+        "− Östradiol und Inhibin B aus den wachsenden Follikeln dämpfen die FSH-Freisetzung."
+      ],
+      "einordnung": "FSH fördert das Wachstum mehrerer Follikel. Nach der Menstruation beginnt der Wiederaufbau der Gebärmutterschleimhaut.",
+      "messwerte": [
+        {
+          "id": "lh",
+          "label": "LH",
+          "einheit": "IU/L",
+          "normalwert": 3.96,
+          "bereich": {
+            "min": 2.01,
+            "max": 7.8,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Early follicular“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "fsh",
+          "label": "FSH",
+          "einheit": "IU/L",
+          "normalwert": 6.42,
+          "bereich": {
+            "min": 3.91,
+            "max": 8.76,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Early follicular“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "e2",
+          "label": "Östradiol",
+          "einheit": "pmol/L",
+          "normalwert": 149.74,
+          "bereich": {
+            "min": 77.99,
+            "max": 266.08,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Early follicular“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "p4",
+          "label": "Progesteron",
+          "einheit": "nmol/L",
+          "normalwert": 0.64,
+          "bereich": {
+            "min": 0.32,
+            "max": 1.91,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Early follicular“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spaet-follikulaer",
+      "label": "Späte Follikelphase",
+      "zeit": {
+        "min": -5,
+        "max": -1,
+        "einheit": "d",
+        "bezug": "LH-Gipfel",
+        "quelle": {
+          "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+          "fundstelle": "S. 886, Tab. 2, Zeile „Late follicular“",
+          "url": "https://doi.org/10.1515/CCLM.2006.160"
+        }
+      },
+      "rueckwirkung": [
+        "− Inhibin B bremst weiter die FSH-Freisetzung.",
+        "+ Anhaltend hohes Östradiol aus dem dominanten Follikel verstärkt die LH-Freisetzung."
+      ],
+      "einordnung": "Der dominante Follikel reift. Unter dem Einfluss von Östradiol wächst die Gebärmutterschleimhaut.",
+      "messwerte": [
+        {
+          "id": "lh",
+          "label": "LH",
+          "einheit": "IU/L",
+          "normalwert": 5.68,
+          "bereich": {
+            "min": 3.24,
+            "max": 14.68,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Late follicular“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "fsh",
+          "label": "FSH",
+          "einheit": "IU/L",
+          "normalwert": 4.66,
+          "bereich": {
+            "min": 2.97,
+            "max": 6.99,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Late follicular“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "e2",
+          "label": "Östradiol",
+          "einheit": "pmol/L",
+          "normalwert": 450.49,
+          "bereich": {
+            "min": 195.43,
+            "max": 1146.91,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Late follicular“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "p4",
+          "label": "Progesteron",
+          "einheit": "nmol/L",
+          "normalwert": 0.64,
+          "bereich": {
+            "min": 0.32,
+            "max": 1.59,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Late follicular“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lh-gipfel",
+      "label": "LH-Gipfel",
+      "zeit": {
+        "min": 0,
+        "max": 0,
+        "einheit": "d",
+        "bezug": "LH-Gipfel",
+        "quelle": {
+          "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+          "fundstelle": "S. 886, Tab. 2, Zeile „LH peak“",
+          "url": "https://doi.org/10.1515/CCLM.2006.160"
+        }
+      },
+      "rueckwirkung": [
+        "+ Der vorausgegangene anhaltende Östradiolanstieg löst über positive Rückkopplung den LH-Schub aus."
+      ],
+      "einordnung": "LH wirkt über den LH-Rezeptor auf die reifen Granulosazellen und leitet die Gelbkörperbildung ein. Der Eisprung folgt typischerweise 10–12 Stunden nach dem LH-Gipfel bzw. 24–36 Stunden nach Beginn des LH-Anstiegs.",
+      "messwerte": [
+        {
+          "id": "lh",
+          "label": "LH",
+          "einheit": "IU/L",
+          "normalwert": 41.19,
+          "bereich": {
+            "min": 21.16,
+            "max": 73.63,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „LH peak“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "fsh",
+          "label": "FSH",
+          "einheit": "IU/L",
+          "normalwert": 12.82,
+          "bereich": {
+            "min": 5.3,
+            "max": 15.07,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „LH peak“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "e2",
+          "label": "Östradiol",
+          "einheit": "pmol/L",
+          "normalwert": 671.06,
+          "bereich": {
+            "min": 482,
+            "max": 1425.39,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „LH peak“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "p4",
+          "label": "Progesteron",
+          "einheit": "nmol/L",
+          "normalwert": 2.54,
+          "bereich": {
+            "min": 1.24,
+            "max": 4.13,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „LH peak“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        }
+      ]
+    },
+    {
+      "id": "frueh-luteal",
+      "label": "Frühe Lutealphase",
+      "zeit": {
+        "min": 1,
+        "max": 4,
+        "einheit": "d",
+        "bezug": "LH-Gipfel",
+        "quelle": {
+          "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+          "fundstelle": "S. 886, Tab. 2, Zeile „Early luteal“",
+          "url": "https://doi.org/10.1515/CCLM.2006.160"
+        }
+      },
+      "rueckwirkung": [
+        "− Nach dem LH-Schub nimmt die hemmende Wirkung des steigenden Progesterons auf die Hormonachse zu."
+      ],
+      "einordnung": "Nach dem Eisprung entsteht aus dem Follikel der Gelbkörper. Sein Progesteron leitet den sekretorischen Umbau der Schleimhaut ein.",
+      "messwerte": [
+        {
+          "id": "lh",
+          "label": "LH",
+          "einheit": "IU/L",
+          "normalwert": 7.86,
+          "bereich": {
+            "min": 3.65,
+            "max": 18.03,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Early luteal“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "fsh",
+          "label": "FSH",
+          "einheit": "IU/L",
+          "normalwert": 5.62,
+          "bereich": {
+            "min": 3.02,
+            "max": 11.09,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Early luteal“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "e2",
+          "label": "Östradiol",
+          "einheit": "pmol/L",
+          "normalwert": 313.42,
+          "bereich": {
+            "min": 178.14,
+            "max": 566.43,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Early luteal“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "p4",
+          "label": "Progesteron",
+          "einheit": "nmol/L",
+          "normalwert": 13.67,
+          "bereich": {
+            "min": 3.15,
+            "max": 39.65,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Early luteal“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mittel-luteal",
+      "label": "Mittlere Lutealphase",
+      "zeit": {
+        "min": 5,
+        "max": 9,
+        "einheit": "d",
+        "bezug": "LH-Gipfel",
+        "quelle": {
+          "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+          "fundstelle": "S. 886, Tab. 2, Zeile „Mid-luteal“",
+          "url": "https://doi.org/10.1515/CCLM.2006.160"
+        }
+      },
+      "rueckwirkung": [
+        "− Progesteron verlangsamt die GnRH-Pulsfolge im Hypothalamus. Inhibin A hemmt die FSH-Freisetzung."
+      ],
+      "einordnung": "Der Gelbkörper bildet vor allem Progesteron. Die Drüsen der Gebärmutterschleimhaut geben Sekret ab.",
+      "messwerte": [
+        {
+          "id": "lh",
+          "label": "LH",
+          "einheit": "IU/L",
+          "normalwert": 3.88,
+          "bereich": {
+            "min": 1.05,
+            "max": 9.73,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Mid-luteal“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "fsh",
+          "label": "FSH",
+          "einheit": "IU/L",
+          "normalwert": 3.14,
+          "bereich": {
+            "min": 1.48,
+            "max": 5.31,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Mid-luteal“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "e2",
+          "label": "Östradiol",
+          "einheit": "pmol/L",
+          "normalwert": 495.82,
+          "bereich": {
+            "min": 275.95,
+            "max": 761.67,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Mid-luteal“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "p4",
+          "label": "Progesteron",
+          "einheit": "nmol/L",
+          "normalwert": 36.25,
+          "bereich": {
+            "min": 21.21,
+            "max": 54.28,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Mid-luteal“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spaet-luteal",
+      "label": "Späte Lutealphase",
+      "zeit": {
+        "min": 10,
+        "max": 14,
+        "einheit": "d",
+        "bezug": "LH-Gipfel",
+        "quelle": {
+          "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+          "fundstelle": "S. 886, Tab. 2, Zeile „Late luteal“",
+          "url": "https://doi.org/10.1515/CCLM.2006.160"
+        }
+      },
+      "rueckwirkung": [
+        "+ Enthemmung von FSH. Sinkende Spiegel von Progesteron, Östradiol und Inhibin A schwächen die negative Rückkopplung (−) ab, wodurch FSH wieder ansteigt."
+      ],
+      "einordnung": "Bleibt eine Schwangerschaft aus, bildet sich der Gelbkörper zurück. Der Progesteronabfall leitet die nächste Menstruation ein.",
+      "messwerte": [
+        {
+          "id": "lh",
+          "label": "LH",
+          "einheit": "IU/L",
+          "normalwert": 2.75,
+          "bereich": {
+            "min": 0.51,
+            "max": 6.98,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Late luteal“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "fsh",
+          "label": "FSH",
+          "einheit": "IU/L",
+          "normalwert": 2.85,
+          "bereich": {
+            "min": 1.14,
+            "max": 5.64,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Late luteal“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "e2",
+          "label": "Östradiol",
+          "einheit": "pmol/L",
+          "normalwert": 327.36,
+          "bereich": {
+            "min": 100.52,
+            "max": 787.14,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Late luteal“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        },
+        {
+          "id": "p4",
+          "label": "Progesteron",
+          "einheit": "nmol/L",
+          "normalwert": 13.99,
+          "bereich": {
+            "min": 1.96,
+            "max": 49.18,
+            "bedeutung": "5.–95. Perzentil der jeweiligen Phase im Studienkollektiv"
+          },
+          "quelle": {
+            "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+            "fundstelle": "S. 886, Tab. 2, Zeile „Late luteal“",
+            "url": "https://doi.org/10.1515/CCLM.2006.160"
+          }
+        }
+      ]
+    }
+  ],
+  "quelle": {
+    "werk": "Reed und Carr, Endotext (2018)",
+    "fundstelle": "The Normal Menstrual Cycle and the Control of Ovulation · The Follicular Phase, Ovulation, Luteal Phase und Endometrium",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK279054/"
+  },
+  "strukturverweise": {
+    "Corpus luteum": [
+      "TA2:3484:detail:female"
+    ],
+    "Endometrium": [
+      "TA2:3521:detail:female"
+    ],
+    "Gebärmutter": [
+      "female:node:473",
+      "female:node:474",
+      "female:node:479"
+    ],
+    "Hypophysenvorderlappen": [
+      "TA2:3855:M"
+    ],
+    "Hypothalamus": [
+      "female:node:355",
+      "female:node:356",
+      "georest:95ee49ea7637be5b"
+    ],
+    "Ovarien": [
+      "female:node:469",
+      "female:node:470"
+    ]
+  },
+  "katalogluecken": [
+    "Ovarialfollikel"
+  ],
+  "molekularkette": {
+    "label": "Progesteronproduktion in der mittleren Lutealphase",
+    "einordnung": "Der Arbeitspunkt von 36,25 nmol/L stammt aus täglichen Serumproben von Frauen mit normalem Zyklus (Median der mittleren Lutealphase bei Stricker et al.). Die stationäre Bilanz verwendet Serumprogesteron näherungsweise als Plasmakonzentration und kombiniert es mit der mittleren metabolischen Clearance aus kontinuierlichen Infusionen bei normal menstruierenden Frauen. Die berechnete systemische Produktion liegt innerhalb der von Lin et al. für die menschliche Lutealphase geschätzten 15–50 mg/Tag.\n\nDer Gelbkörper im Ovar liefert den überwiegenden Beitrag zum lutealen Progesteronanstieg. Bei Frauen lag die Konzentration im Venenblut des Ovars mit Gelbkörper höher als auf der Gegenseite und fiel im peripheren Blut nach Entfernung des Gelbkörpers auf frühfollikuläre Werte. Im menschlichen Gelbkörper exprimieren Granulosa- und Theka-Luteinzellen die Enzyme für die Progesteronbildung, darunter CYP11A1 für die Bildung der Vorstufe Pregnenolon. Ohne zugesetzten Reiz bildeten gleich große Zellzahlen der großen, granulosaähnlichen Fraktion etwa doppelt so viel Progesteron wie die der kleinen, thekaähnlichen Fraktion (isolierte und angereicherte Zellen aus menschlichen mittellutealen Gelbkörpern, Messung im Inkubationsmedium). Die Aufteilung der systemischen Produktionsrate zwischen diesen Zelltypen und zwischen dem Gelbkörper und anderen Quellen ist durch diese Befunde nicht quantifiziert.\n\nDer Hypothalamus steuert den Hypophysenvorderlappen über pulsierendes GnRH. Dort freigesetztes FSH fördert die Follikelreifung und die Östradiolbildung in Granulosazellen. Follikuläres Östradiol und Inhibin B bremsen die FSH-Freisetzung. In der späten Follikelphase wechselt die Östradiolwirkung auf LH zur positiven Rückkopplung, die den LH-Gipfel auslöst. Als Richtwert für Frauen nennt Endotext eine Östradiolkonzentration im Blut über 200 pg/mL für etwa 50 Stunden. Estradiolversuche an Frauen zeigen eine konzentrations- und dauerabhängige Verstärkung der LH-Antwort auf GnRH. LH löst die Ovulation aus und stützt anschließend die Funktion des Gelbkörpers. Das Endometrium der Gebärmutter reagiert als Zielgewebe sekretorisch auf Progesteron. Sein Entzug leitet die Menstruation ein, wie auch die Blockade der Progesteronwirkung in der mittleren Lutealphase bei Frauen zeigt. Die Bilanz bestimmt keine Anteile der hormonellen Regler oder des Endometriums an der Produktionsrate.",
+    "einordnung_quellen": [
+      {
+        "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+        "fundstelle": "S. 886, Tabelle 2, mittlere Lutealphase, Progesteron im Humanserum",
+        "url": "https://www.dianalabs.ch/Portals/2/Documents/Estradiol_Hormones_Dianalabs.pdf#page=4",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Lin, Billiar und Little (1972), J Clin Endocrinol Metab 35, 879–886",
+        "fundstelle": "Abstract, Infusionsmessung, systemische Clearance und berechnete luteale Produktionsspanne",
+        "url": "https://doi.org/10.1210/jcem-35-6-879",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Aedo et al. (1980), Acta Endocrinol 95, 222–231",
+        "fundstelle": "Abstract, ovarielles Venenblut und periphere Blutproben vor und nach Entfernung des menschlichen Gelbkörpers",
+        "url": "https://doi.org/10.1530/acta.0.0950222",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Sasano und Suzuki (1997), Semin Reprod Endocrinol 15, 345–351",
+        "fundstelle": "Abstract, Lokalisation von P450scc und 3β-HSD in beiden luteinisierten Zellpopulationen des menschlichen Gelbkörpers",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9580943/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Ohara et al. (1987), J Clin Endocrinol Metab 65, 1192–1197",
+        "fundstelle": "Abstract, unstimulierte Steroidbildung isolierter großer und kleiner menschlicher Luteinzellen bei gleicher Zellzahl",
+        "url": "https://doi.org/10.1210/jcem-65-6-1192",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Reed und Carr (2018), Endotext, The Normal Menstrual Cycle and the Control of Ovulation",
+        "fundstelle": "The Follicular Phase, Regulation of Gonadotropin Secretion, The Luteal Phase und Hormonal Effects on the Reproductive Tract",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Young und Jaffe (1976), J Clin Endocrinol Metab 42, 432–442",
+        "fundstelle": "Abstract, konzentrations- und zeitabhängige LH-Antwort auf GnRH bei Frauen nach Östradiolgabe",
+        "url": "https://doi.org/10.1210/jcem-42-3-432",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Schmidt et al. (1991), N Engl J Med 324, Lack of Effect of Induced Menses on Symptoms in Women with Premenstrual Syndrome",
+        "fundstelle": "Versuchsaufbau und Ergebnisse zur vaginalen Blutung nach mittellutealer Mifepristongabe",
+        "url": "https://doi.org/10.1056/NEJM199104253241705",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "progesterone",
+        "label": "Serumprogesteron",
+        "einheit": "nmol/L",
+        "beispiel": 36.25,
+        "bereich": {
+          "min": 21.21,
+          "max": 54.28,
+          "art": "studie",
+          "bezug": "5.–95. Perzentil der mittleren Lutealphase bei Frauen mit normalem Zyklus, Abbott ARCHITECT"
+        },
+        "quelle": {
+          "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
+          "fundstelle": "S. 886, Tab. 2, mittlere Lutealphase, Progesteron",
+          "url": "https://www.dianalabs.ch/Portals/2/Documents/Estradiol_Hormones_Dianalabs.pdf#page=4",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "clearance",
+        "label": "Metabolische Progesteron-Clearance",
+        "einheit": "L/Tag",
+        "beispiel": 2510,
+        "bereich": {
+          "min": 2510,
+          "max": 2510,
+          "art": "modell",
+          "bezug": "Fester Mittelwert aus kontinuierlicher Infusion bei Frauen mit normalem Zyklus"
+        },
+        "quelle": {
+          "werk": "Lin, Billiar und Little (1972), J Clin Endocrinol Metab 35, 879–886",
+          "fundstelle": "Abstract, Infusionsmessung und berechnete luteale Produktionsrate",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4634487/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "molarMass",
+        "label": "Molare Masse von Progesteron",
+        "einheit": "g/mol",
+        "beispiel": 314.4617,
+        "bereich": {
+          "min": 314.4617,
+          "max": 314.4617,
+          "art": "modell",
+          "bezug": "Stoffkonstante für Progesteron"
+        },
+        "quelle": {
+          "werk": "NIST Chemistry WebBook, SRD 69",
+          "fundstelle": "Progesterone, Molecular weight",
+          "url": "https://webbook.nist.gov/cgi/cbook.cgi?Name=progesterone",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "production",
+        "label": "Systemische Progesteronproduktion",
+        "einheit": "mg/Tag",
+        "beispiel": 28.61208392875,
+        "bereich": {
+          "min": 15,
+          "max": 50,
+          "art": "studie",
+          "bezug": "Für die menschliche Lutealphase aus Plasmawerten und metabolischer Clearance geschätzte Produktionsspanne nach Lin et al."
+        },
+        "quelle": {
+          "werk": "Lin, Billiar und Little (1972), J Clin Endocrinol Metab 35, 879–886",
+          "fundstelle": "Abstract, Infusionsmessung und berechnete luteale Produktionsrate",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4634487/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Stationäre Bilanz: Produktion [nmol/Tag] = Plasmakonzentration [nmol/L] × metabolische Clearance [L/Tag].",
+        "quelle": {
+          "werk": "Lin, Billiar und Little (1972), J Clin Endocrinol Metab 35, 879–886",
+          "fundstelle": "Abstract, Infusionsmessung und berechnete luteale Produktionsrate",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4634487/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Produktion [mg/Tag] = Produktion [nmol/Tag] × molare Masse [g/mol] × 10⁻⁶.",
+        "quelle": {
+          "werk": "NIST Chemistry WebBook, SRD 69",
+          "fundstelle": "Progesterone, Molecular weight",
+          "url": "https://webbook.nist.gov/cgi/cbook.cgi?Name=progesterone",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "granulosa-luteinzelle",
+        "zelltyp": "granulosa-luteinzelle",
+        "label": "Granulosa-Luteinzelle",
+        "molekuele": [
+          "cyp11a1"
+        ],
+        "rolle": "P450scc (CYP11A1) bildet aus Cholesterin Pregnenolon als Vorstufe von Progesteron.",
+        "quelle": {
+          "werk": "Sasano und Suzuki (1997), Semin Reprod Endocrinol 15, 345–351",
+          "fundstelle": "Abstract, steroidogene Enzyme im humanen Corpus luteum während der Lutealphase",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9580943/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "strukturverweise": [
+      {
+        "ta2": "TA2:3484",
+        "ziel": "TA2:3484:detail:female",
+        "label": "Gelbkörper",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "fundstelle": "S. 150, Corpus luteum (3484)",
+          "url": "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf#page=26",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "regler": "progesterone"
+  }
+}

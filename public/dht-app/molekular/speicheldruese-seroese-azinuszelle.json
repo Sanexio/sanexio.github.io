@@ -1,0 +1,309 @@
+{
+  "id": "speicheldruese-seroese-azinuszelle",
+  "titel": "Ohr- und Unterkieferspeicheldrüse · Seröse Azinuszelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "speicheldruese-seroese-azinuszelle",
+      "name": "Seröse Azinuszelle",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "AMY1A",
+        "AQP5"
+      ],
+      "funktion": "Erzeugt einen wässrigen, enzymhaltigen Primärspeichel. Ausführungsgänge verändern anschließend seine Elektrolytzusammensetzung.",
+      "molekuel_ids": [
+        "CHRM3",
+        "ANO1",
+        "SLC12A2",
+        "AQP5",
+        "AMY1A"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "r-er",
+      "typ": "Raues ER",
+      "funktion": "Synthetisiert sekretorische Proteine wie α-Amylase.",
+      "zelltyp_ids": [
+        "speicheldruese-seroese-azinuszelle"
+      ],
+      "molekuel_ids": [
+        "AMY1A"
+      ]
+    },
+    {
+      "id": "granula",
+      "typ": "Apikale Sekretgranula",
+      "funktion": "Speichern sekretorische Proteine bis zur Exozytose.",
+      "zelltyp_ids": [
+        "speicheldruese-seroese-azinuszelle"
+      ],
+      "molekuel_ids": [
+        "AMY1A"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "CHRM3",
+      "name": "Muskarinischer Acetylcholinrezeptor M3",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Übersetzt parasympathische Stimulation in ein Gq-abhängiges Ca²⁺-Signal.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "CHRM3",
+      "hgnc_id": "HGNC:1952",
+      "uniprot_id": "P20309",
+      "quellen": [
+        {
+          "werk": "M(3) muscarinic acetylcholine receptor plays a critical role in parasympathetic control of salivation in mice",
+          "fundstelle": "Carbacholinduzierte Calciumantwort submandibulärer Zellen und Speichelsekretion im M₃-Knockout-Modell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15146045/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P20309 · Muscarinic acetylcholine receptor M3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P20309.json"
+        }
+      ]
+    },
+    {
+      "id": "ANO1",
+      "name": "TMEM16A",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Leitet Chlorid nach Ca²⁺-abhängiger Aktivierung ins Azinuslumen.",
+      "lokalisation": "Apikale Plasmamembran",
+      "hgnc_symbol": "ANO1",
+      "hgnc_id": "HGNC:21625",
+      "uniprot_id": "Q5XXA6",
+      "quellen": [
+        {
+          "werk": "A fluid secretion pathway unmasked by acinar-specific Tmem16A gene ablation in the adult mouse salivary gland",
+          "fundstelle": "Ergebnisse zur apikalen kalziumaktivierten Chloridleitfähigkeit und Sekretion nach azinusspezifischem Tmem16a-Verlust bei Mäusen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4343136/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q5XXA6 · Anoctamin-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q5XXA6.json"
+        }
+      ]
+    },
+    {
+      "id": "SLC12A2",
+      "name": "NKCC1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Lädt die Zelle mit Chlorid durch gekoppelten Na⁺-, K⁺- und Cl⁻-Einstrom.",
+      "lokalisation": "Basolaterale Plasmamembran",
+      "hgnc_symbol": "SLC12A2",
+      "hgnc_id": "HGNC:10911",
+      "uniprot_id": "P55011",
+      "quellen": [
+        {
+          "werk": "Severe impairment of salivation in Na+/K+/2Cl- cotransporter (NKCC1)-deficient mice",
+          "fundstelle": "Nachweis der NKCC1-abhängigen basolateralen Chloridaufnahme in Azinuszellen der Mausparotis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10831596/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P55011 · Solute carrier family 12 member 2 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P55011.json"
+        }
+      ]
+    },
+    {
+      "id": "AQP5",
+      "name": "Aquaporin-5",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Erhöht die Wasserpermeabilität zum Lumen.",
+      "lokalisation": "Apikale Plasmamembran",
+      "hgnc_symbol": "AQP5",
+      "hgnc_id": "HGNC:638",
+      "uniprot_id": "P55064",
+      "quellen": [
+        {
+          "werk": "Identification and localization of aquaporin water channels in human salivary glands",
+          "fundstelle": "Apikale und kanalikuläre Lokalisation des Wasserkanals in serösen humanen Azini",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11408278/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P55064 · Aquaporin-5 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P55064.json"
+        }
+      ]
+    },
+    {
+      "id": "AMY1A",
+      "name": "Speichel-α-Amylase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Spaltet innere α-1,4-Bindungen der Stärke.",
+      "lokalisation": "Sekretgranula und Speichellumen",
+      "hgnc_symbol": "AMY1A",
+      "hgnc_id": "HGNC:474",
+      "uniprot_id": "P0DUB6",
+      "quellen": [
+        {
+          "werk": "Functional Specialization of Human Salivary Glands and Origins of Proteins Intrinsic to Human Saliva",
+          "fundstelle": "Expressions- und Proteinanalysen der Speichelamylase in serösen humanen Azini und Speicheldrüsensekreten",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703872/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P0DUB6 · Alpha-amylase 1A · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P0DUB6.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "acetylcholin",
+      "name": "Acetylcholin",
+      "rolle": "Parasympathischer Transmitter."
+    },
+    {
+      "id": "calcium",
+      "name": "Zytosolisches Ca²⁺",
+      "rolle": "Kurzzeitiges intrazelluläres Signal."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Cholinerge Flüssigkeitssekretion",
+      "quellen": [
+        {
+          "werk": "Saitou et al. · Functional Specialization of Human Salivary Glands",
+          "fundstelle": "Abb. 1–3 und Sekretproteine der großen Speicheldrüsen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703872/"
+        },
+        {
+          "werk": "Lee et al. · Molecular mechanism of pancreatic and salivary gland fluid and HCO₃⁻ secretion",
+          "fundstelle": "Salivary acinar fluid secretion",
+          "url": "https://doi.org/10.1152/physrev.00011.2011"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CHRM3 (P20309) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P20309/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ANO1 (Q5XXA6) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q5XXA6/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SLC12A2 (P55011) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P55011/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AQP5 (P55064) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P55064/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AMY1A (P0DUB6) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P0DUB6/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "acetylcholin",
+          "nach": "CHRM3",
+          "wirkung": "Aktiviert den muskarinischen Rezeptor.",
+          "zellkontext": "Seröse Azinuszelle"
+        },
+        {
+          "von": "CHRM3",
+          "nach": "calcium",
+          "wirkung": "Erhöht über Gq, Phospholipase C und IP₃ die zytosolische Konzentration.",
+          "zellkontext": "Seröse Azinuszelle"
+        },
+        {
+          "von": "calcium",
+          "nach": "ANO1",
+          "wirkung": "Öffnet den apikalen Chloridkanal.",
+          "zellkontext": "Seröse Azinuszelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Cellula acinosa serosa glandulae salivariae",
+    "herkunftsgewebe": "Seröse Endstücke der Glandula parotidea und der gemischten Glandula submandibularis.",
+    "stoffwechselwege": [
+      {
+        "name": "Primärspeichelbildung",
+        "beschreibung": "Der Na⁺-Gradient treibt die Chloridaufnahme über NKCC1. Apikaler Chloridausstrom und parazellulärer Natriumfluss fördern osmotischen Wasserfluss.",
+        "quelle": {
+          "werk": "Lee et al. · Molecular mechanism of pancreatic and salivary gland fluid and HCO₃⁻ secretion",
+          "fundstelle": "Salivary acinar fluid secretion",
+          "url": "https://doi.org/10.1152/physrev.00011.2011"
+        }
+      },
+      {
+        "name": "Amylasesynthese und Stärkeabbau",
+        "beschreibung": "Die Zelle bildet α-Amylase im rauen ER und gibt sie aus Granula ab. Erst im Speichel baut sie Stärke an inneren α-1,4-Bindungen ab.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AMY1A (P0DUB6) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P0DUB6/entry"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo liegen die serösen Endstücke dieses Profils?",
+        "antwort": "In der Ohrspeicheldrüse und im serösen Anteil der Unterkieferspeicheldrüse.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703872/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Protein vermittelt den apikalen Wasserfluss?",
+        "antwort": "Aquaporin-5 erhöht die apikale Wasserpermeabilität.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P55064/entry"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Warum kann Chlorid apikal austreten?",
+        "antwort": "NKCC1 lädt Chlorid basolateral in die Zelle, sodass es bei Kanalöffnung zum Lumen ausströmen kann.",
+        "beleg": "https://doi.org/10.1152/physrev.00011.2011"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wie gelangt Amylase in den Speichel?",
+        "antwort": "Sie wird im rauen ER synthetisiert, in Sekretgranula gespeichert und apikal exozytiert.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703872/"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Welche unmittelbare Folge hat ein Ausfall der Ca²⁺-Aktivierung von TMEM16A?",
+        "antwort": "Der apikale Chloridausstrom über TMEM16A sinkt, dadurch fällt ein Antrieb für die Primärflüssigkeit weg.",
+        "beleg": "https://doi.org/10.1152/physrev.00011.2011"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Wird die typische Elektrolytzusammensetzung des Mundspeichels allein im Azinus festgelegt?",
+        "antwort": "Die Gangzellen modifizieren den im Azinus erzeugten Primärspeichel auf dem Weg in die Mundhöhle.",
+        "beleg": "https://doi.org/10.1152/physrev.00011.2011"
+      }
+    ]
+  }
+}

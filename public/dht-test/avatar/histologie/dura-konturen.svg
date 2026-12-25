@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="647" height="447" viewBox="0 0 647 447" role="img" aria-label="Dura mater mit zwei Lehrkonturen">
+  <defs>
+    <filter id="dura" color-interpolation-filters="sRGB">
+      <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  .43 .22 .35 0 -.012  0 0 0 1 0"/>
+    </filter>
+  </defs>
+  <image href="dura-normal.png" width="647" height="447" filter="url(#dura)"/>
+  <g fill="none" stroke="#f0ba77" stroke-width="7">
+    <circle cx="125" cy="248" r="52"/>
+    <circle cx="420" cy="170" r="47"/>
+  </g>
+  <g font-family="system-ui,sans-serif" font-size="21" font-weight="650" fill="#392b27" stroke="white" stroke-width="4" paint-order="stroke">
+    <text x="54" y="167">Straffe kollagene Faserbündel</text>
+    <text x="412" y="108">Faserverlauf</text>
+  </g>
+</svg>

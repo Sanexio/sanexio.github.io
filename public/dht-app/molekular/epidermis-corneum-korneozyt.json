@@ -1,0 +1,240 @@
+{
+  "id": "epidermis-corneum-korneozyt",
+  "titel": "Haut · Korneozyt der Hornschicht",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "epidermis-corneum-korneozyt",
+      "name": "Korneozyt des Stratum corneum",
+      "praeparat_id": "haut",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "LORICRIN (vernetztes Hüllprotein)"
+      ],
+      "funktion": "Bildet mit Nachbarzellen und extrazellulären Lipidlamellen eine mechanische und wasserregulierende Barriere.",
+      "molekuel_ids": [
+        "LORICRIN",
+        "flg",
+        "ivl",
+        "tgm1",
+        "cdsn"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Verhornte Proteinhülle des Korneozyten",
+      "funktion": "Liegt nach der terminalen Differenzierung als kovalent vernetzter Hauptbaustein der Hornhülle vor.",
+      "zelltyp_ids": [
+        "epidermis-corneum-korneozyt"
+      ],
+      "molekuel_ids": [
+        "LORICRIN"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "LORICRIN",
+      "name": "Loricrin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Liegt nach der terminalen Differenzierung als kovalent vernetzter Hauptbaustein der Hornhülle vor.",
+      "lokalisation": "Verhornte Proteinhülle des Korneozyten",
+      "hgnc_symbol": "LORICRIN",
+      "hgnc_id": "HGNC:6663",
+      "uniprot_id": "P23490",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "LORI_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P23490.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P23490"
+    },
+    {
+      "id": "flg",
+      "name": "Filaggrin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Keratinnetz und Abbauprodukte",
+      "funktion": "Filaggrin bündelt beim Übergang zum Korneozyten Keratinfilamente und liefert durch Abbau hygroskopische Aminosäuren für die Hornschicht.",
+      "hgnc_symbol": "FLG",
+      "hgnc_id": "HGNC:3748",
+      "uniprot_id": "P20930",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "FILA_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P20930.json"
+        }
+      ]
+    },
+    {
+      "id": "ivl",
+      "name": "Involucrin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Korneozytenhülle",
+      "funktion": "Involucrin wird bei der Verhornung kovalent in die belastbare Proteinhülle des Korneozyten eingebaut.",
+      "hgnc_symbol": "IVL",
+      "hgnc_id": "HGNC:6187",
+      "uniprot_id": "P07476",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "INVO_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P07476.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P07476"
+    },
+    {
+      "id": "tgm1",
+      "name": "Transglutaminase 1",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "lokalisation": "Peripherie des sich verhornenden Keratinozyten",
+      "funktion": "TGM1 vernetzt während der Korneozytenbildung Hüllproteine und stabilisiert die spätere Hornzellhülle.",
+      "hgnc_symbol": "TGM1",
+      "hgnc_id": "HGNC:11777",
+      "uniprot_id": "P22735",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "TGM1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P22735.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P22735"
+    },
+    {
+      "id": "cdsn",
+      "name": "Corneodesmosin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Corneodesmosomen",
+      "funktion": "Corneodesmosin trägt zur Haftung benachbarter Korneozyten bis zum kontrollierten Abbau der Corneodesmosomen bei.",
+      "hgnc_symbol": "CDSN",
+      "hgnc_id": "HGNC:1802",
+      "uniprot_id": "Q15517",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CDSN_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q15517.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q15517"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Mechanisch stabile Hülle",
+      "rolle": "Vernetztes Loricrin erhöht zusammen mit weiteren Hüllproteinen den Widerstand der Korneozyten."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Aufbau der Hornhülle vor Abschluss der Verhornung",
+      "quellen": [
+        {
+          "werk": "Steinert und Marekov",
+          "fundstelle": "Kovalente Quervernetzung in isolierten humanen Hornhüllen",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0021925817480008"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P23490 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P23490.json"
+        },
+        {
+          "werk": "Spatially resolved proteomic map shows that extracellular matrix regulates epidermal growth",
+          "fundstelle": "Abb. 1: epidermale Schichten und Basalmembranzone",
+          "url": "https://doi.org/10.1038/s41467-022-31659-9"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "LORICRIN",
+          "nach": "zellantwort",
+          "wirkung": "Vernetztes Loricrin erhöht zusammen mit weiteren Hüllproteinen den Widerstand der Korneozyten.",
+          "zellkontext": "Korneozyt des Stratum corneum"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Corneocytus strati cornei epidermidis",
+    "herkunftsgewebe": "Abgeflachtes, kernloses Endstadium der Keratinozytendifferenzierung an der Epidermisoberfläche.",
+    "stoffwechselwege": [
+      {
+        "name": "Proteinvernetzung während der Verhornung",
+        "beschreibung": "In den lebenden Vorläuferstadien erzeugen Transglutaminasen kovalente Querverbindungen der Hornhülle.",
+        "quelle": {
+          "werk": "Steinert und Marekov",
+          "fundstelle": "Kovalente Quervernetzung in isolierten humanen Hornhüllen",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0021925817480008"
+        }
+      },
+      {
+        "name": "Barriereaufbau",
+        "beschreibung": "Reife Korneozyten liegen in einer extrazellulären Lipidmatrix. Kern und membranumhüllte Organellen gehen bei der Verhornung verloren.",
+        "quelle": {
+          "werk": "Spatially resolved proteomic map shows that extracellular matrix regulates epidermal growth",
+          "fundstelle": "Abb. 1: epidermale Schichten und Basalmembranzone",
+          "url": "https://doi.org/10.1038/s41467-022-31659-9"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo liegt der Korneozyt?",
+        "antwort": "In der äußeren Hornschicht der Epidermis.",
+        "beleg": "https://doi.org/10.1038/s41467-022-31659-9"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Hüllprotein ist hier molekular dargestellt?",
+        "antwort": "Loricrin.",
+        "beleg": "https://www.sciencedirect.com/science/article/pii/S0021925817480008"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Warum kann der reife Korneozyt aus seinem eigenen Genom kein neues Loricrin synthetisieren?",
+        "antwort": "Der Zellkern und der für aktive Proteinsynthese nötige Zellapparat gingen bei der terminalen Differenzierung verloren.",
+        "beleg": "https://doi.org/10.1038/s41467-022-31659-9"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Welche Enzymgruppe vernetzt die Hornhüllenproteine während der Differenzierung?",
+        "antwort": "Transglutaminasen.",
+        "beleg": "https://www.sciencedirect.com/science/article/pii/S0021925817480008"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Ein abgeflachtes Oberflächenprofil ist kernlos und dicht verhornt. Welches Stadium passt?",
+        "antwort": "Der reife Korneozyt des Stratum corneum.",
+        "beleg": "https://doi.org/10.1038/s41467-022-31659-9"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Welche Struktur ist zu prüfen, wenn Hornhüllen stabil sind, die Wasserbarriere aber gestört ist?",
+        "antwort": "Die interzellulären Lipidlamellen, die den Wassertransport zwischen Korneozyten begrenzen.",
+        "beleg": "https://doi.org/10.1038/s41467-022-31659-9"
+      }
+    ]
+  }
+}

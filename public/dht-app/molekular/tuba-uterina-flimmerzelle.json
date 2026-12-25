@@ -1,0 +1,322 @@
+{
+  "id": "tuba-uterina-flimmerzelle",
+  "titel": "Eileiter · Flimmerzelle des Eileiters",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "tuba-uterina-flimmerzelle",
+      "name": "Flimmerzelle des Eileiters",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "FOXJ1",
+        "CAPS",
+        "DNAI1"
+      ],
+      "funktion": "Trägt durch koordinierte Zilienschläge gemeinsam mit der Tubenmuskulatur zum luminalen Transport bei.",
+      "molekuel_ids": [
+        "CDH1",
+        "ATP1A1",
+        "DNAI1",
+        "foxj1",
+        "rsph4a"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "zilien",
+      "typ": "Motile Zilien mit 9+2-Axonem",
+      "funktion": "Schlagen durch ATP-abhängige Dyneinaktivität.",
+      "zelltyp_ids": [
+        "tuba-uterina-flimmerzelle"
+      ],
+      "molekuel_ids": [
+        "DNAI1"
+      ]
+    },
+    {
+      "id": "basalkoerper",
+      "typ": "Basalkörper",
+      "funktion": "Verankern Zilien am apikalen Pol und organisieren ihre Ausrichtung.",
+      "zelltyp_ids": [
+        "tuba-uterina-flimmerzelle"
+      ],
+      "molekuel_ids": []
+    },
+    {
+      "id": "mitochondrien",
+      "typ": "Mitochondrien",
+      "funktion": "Decken einen Teil des Energiebedarfs für Zilienschlag und Gradienten.",
+      "zelltyp_ids": [
+        "tuba-uterina-flimmerzelle"
+      ],
+      "molekuel_ids": []
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "CDH1",
+      "name": "E-Cadherin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Stabilisiert den epithelialen Zellverband.",
+      "lokalisation": "Laterale Plasmamembran",
+      "hgnc_symbol": "CDH1",
+      "hgnc_id": "HGNC:1748",
+      "uniprot_id": "P12830",
+      "quellen": [
+        {
+          "werk": "The Notch and Wnt pathways regulate stemness and differentiation in human fallopian tube organoids",
+          "fundstelle": "Abb. 2a–b zur lateralen E-Cadherin-Lokalisation in polarisiertem humanem Tubenepithel mit Flimmerzellen",
+          "url": "https://www.nature.com/articles/ncomms9989"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P12830 · Cadherin-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P12830.json"
+        }
+      ]
+    },
+    {
+      "id": "ATP1A1",
+      "name": "Na⁺/K⁺-ATPase, α1-Untereinheit",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Erhält die Na⁺- und K⁺-Gradienten des polarisierten Epithels.",
+      "lokalisation": "Basolaterale Plasmamembran",
+      "hgnc_symbol": "ATP1A1",
+      "hgnc_id": "HGNC:799",
+      "uniprot_id": "P05023",
+      "quellen": [
+        {
+          "werk": "The Human Protein Atlas",
+          "fundstelle": "ATP1A1-Immunfärbung zilientragender Zellen im humanen Eileiter",
+          "url": "https://www.proteinatlas.org/ENSG00000163399-ATP1A1/tissue/fallopian%2Btube"
+        },
+        {
+          "werk": "Na-pump sites in the oviduct of Salamandra salamandra (L.) (Amphibia, Urodela)",
+          "fundstelle": "Ouabain-Autoradiografie: basolaterale Na⁺/K⁺-Pumpen in Flimmerzellen des Salamanderovidukts",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6268438/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P05023 · Sodium/potassium-transporting ATPase subunit alpha-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P05023.json"
+        }
+      ]
+    },
+    {
+      "id": "DNAI1",
+      "name": "Axonemale Dynein-Intermediärkette 1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Beteiligt sich am Aufbau des motilen Dynein-Komplexes.",
+      "lokalisation": "Äußerer Dyneinarm des Zilienaxonems",
+      "hgnc_symbol": "DNAI1",
+      "hgnc_id": "HGNC:2954",
+      "uniprot_id": "Q9UI46",
+      "quellen": [
+        {
+          "werk": "Cellular heterogeneity of human fallopian tubes in normal and hydrosalpinx disease states identified by scRNA-seq",
+          "fundstelle": "Abb. 2C und ergänzende Tabelle 4 zur Expression der Dyneinuntereinheit in reifen humanen Tubenflimmerzellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9007916/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9UI46 · Dynein axonemal intermediate chain 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9UI46.json"
+        }
+      ]
+    },
+    {
+      "id": "foxj1",
+      "name": "Transkriptionsfaktor FOXJ1",
+      "klasse": "Transkriptionsfaktor",
+      "entitaet": "protein",
+      "funktion": "FOXJ1 steuert in der Flimmerzelle des Eileiters das Differenzierungsprogramm für die Ausbildung motiler Zilien. [A high-resolution spatial map of cilia-associated proteins in the human fallopian tube. UniProtKB Q92949, Function.]",
+      "hgnc_symbol": "FOXJ1",
+      "hgnc_id": "HGNC:3816",
+      "uniprot_id": "Q92949",
+      "id_hinweis": "AlphaFold DB: AF-Q92949-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Cellular heterogeneity of human fallopian tubes identified by scRNA-seq",
+          "fundstelle": "Abb. 2, FOXJ1-positive multiziliierte Zellen im humanen Eileiterepithel",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9007916/"
+        },
+        {
+          "werk": "Foxj1 transcription factors are master regulators of the motile ciliogenic program",
+          "fundstelle": "Ergebnisse zum Foxj1-abhängigen Transkriptionsprogramm bei der Bildung motiler Zilien im Zebrafisch",
+          "url": "https://doi.org/10.1038/ng.263"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q92949 · Forkhead box protein J1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92949.json"
+        }
+      ]
+    },
+    {
+      "id": "rsph4a",
+      "name": "Radialspeichenkopf-Protein 4A",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "RSPH4A trägt als Bestandteil der Radialspeichen im Axonem zur Abstimmung des Schlags motiler Zilien bei, mit denen die Tubenflimmerzelle Flüssigkeit bewegt. [A high-resolution spatial map of cilia-associated proteins in the human fallopian tube. UniProtKB Q5TD94, Function.]",
+      "hgnc_symbol": "RSPH4A",
+      "hgnc_id": "HGNC:21558",
+      "uniprot_id": "Q5TD94",
+      "id_hinweis": "AlphaFold DB: AF-Q5TD94-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Development and characterization of human fetal female reproductive tract organoids to understand Müllerian duct anomalies",
+          "fundstelle": "RSPH4A-Immunfärbung differenzierter humaner Tubenflimmerzellen und Zuordnung zum Radialspeichenkopf motiler Zilien",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9335258/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q5TD94 · Radial spoke head protein 4 homolog A · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q5TD94.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "atp",
+      "name": "ATP",
+      "rolle": "Energieträger der Dyneinmotoren."
+    },
+    {
+      "id": "dynein",
+      "name": "Axonemaler Dyneinkomplex",
+      "rolle": "Motor der Mikrotubulusverschiebung."
+    },
+    {
+      "id": "fluss",
+      "name": "Gerichteter lokaler Flüssigkeitsfluss",
+      "rolle": "Ergebnis koordinierter Zilienschläge."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Vom ATP-Umsatz zum Zilienschlag",
+      "quellen": [
+        {
+          "werk": "Cellular heterogeneity of human fallopian tubes identified by scRNA-seq",
+          "fundstelle": "Abb. 2, FOXJ1-positive humane multiziliierte Epithelzellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9007916/"
+        },
+        {
+          "werk": "Exposure of human fallopian tube epithelium to elevated testosterone results in alteration of cilia gene expression and beating",
+          "fundstelle": "Humanes Epithel, Zilienschlag und Ziliogenese",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7550267/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CDH1 (P12830) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P12830/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ATP1A1 (P05023) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P05023/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "DNAI1 (Q9UI46) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q9UI46/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "DNAI1",
+          "nach": "dynein",
+          "wirkung": "Unterstützt Aufbau und Stabilität des äußeren Arms.",
+          "zellkontext": "Flimmerzelle des Eileiters"
+        },
+        {
+          "von": "atp",
+          "nach": "dynein",
+          "wirkung": "Liefert Energie für den Motorzyklus.",
+          "zellkontext": "Flimmerzelle des Eileiters"
+        },
+        {
+          "von": "dynein",
+          "nach": "fluss",
+          "wirkung": "Erzeugt über Biegung und koordinierten Schlag einen gerichteten Flüssigkeitsstrom.",
+          "zellkontext": "Flimmerzelle des Eileiters"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Cellula epithelialis ciliata tubae uterinae",
+    "herkunftsgewebe": "Multiziliierte Zellen im einschichtig hochprismatischen Tubenepithel, besonders in den Fimbrien und der Ampulle.",
+    "stoffwechselwege": [
+      {
+        "name": "ATP-Umsatz im Axonem",
+        "beschreibung": "Die katalytischen Dynein-Schwerketten hydrolysieren ATP und verschieben benachbarte Mikrotubuli. Die Bauform des Axonems übersetzt dies in Biegung.",
+        "quelle": {
+          "werk": "Exposure of human fallopian tube epithelium to elevated testosterone results in alteration of cilia gene expression and beating",
+          "fundstelle": "Humanes Epithel, Zilienschlag und Ziliogenese",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7550267/"
+        }
+      },
+      {
+        "name": "Ionenhomöostase des polarisierten Epithels",
+        "beschreibung": "Die Na⁺/K⁺-ATPase verbraucht ATP, um elektrochemische Gradienten für nachgeschaltete Transportprozesse zu erhalten.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ATP1A1 (P05023) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P05023/entry"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo sind Tubenflimmerzellen besonders vertreten?",
+        "antwort": "In Fimbrien und Ampulle des Eileiters.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9007916/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welcher Transkriptionsfaktor kennzeichnet multiziliierte Tubenzellen?",
+        "antwort": "FOXJ1.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9007916/"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Ist DNAI1 die ATP-hydrolysierende Dynein-Schwerkette?",
+        "antwort": "DNAI1 ist eine Intermediärkette. Die Schwerketten liefern die Motoraktivität.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q9UI46/entry"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Was machen Basalkörper?",
+        "antwort": "Sie verankern die Zilien am apikalen Zellpol und helfen deren Ausrichtung zu organisieren.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7550267/"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Welche Folge hat ein Ausfall funktioneller Dyneinarme?",
+        "antwort": "Der aktive Zilienschlag und der durch ihn erzeugte lokale Flüssigkeitstransport werden beeinträchtigt.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q9UI46/entry"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Warum erklärt eine normale Zilienschlagmessung allein noch nicht den gesamten Tubentransport?",
+        "antwort": "Auch die glatte Tubenmuskulatur, Geometrie und Flüssigkeit tragen zur Organfunktion bei.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7550267/"
+      }
+    ]
+  }
+}

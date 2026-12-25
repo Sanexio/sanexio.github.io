@@ -1,0 +1,356 @@
+{
+  "organsysteme": [
+    "herz_kreislauf"
+  ],
+  "id": "herzzeitvolumen",
+  "label": "Herzzeitvolumen",
+  "gewebe": "muskel",
+  "form": "Kombination",
+  "beziehungsart": "Regelkennlinie",
+  "kinetik": "mol11Calculations.frank-starling",
+  "begruendung": "Bei festem endsystolischem Volumen und fester Frequenz wächst das Herzzeitvolumen linear mit der Füllung. Die Frank-Starling-Kennlinie in kinetik.js verwendet dieselbe affine Form für die Längenabhängigkeit der Kraft. Hier werden stattdessen Ventrikelvolumina bilanziert und Schlagvolumen und Frequenz kombiniert.",
+  "formel": "ESV = ESV am Referenzdruck + 0,25 mL/mmHg × ΔMAP | SV = EDV − ESV | HZV = HF × SV / 1000",
+  "einordnung": "EDV dient als Maß für die Vorlast. Der arterielle Mitteldruck dient als Nachlastbezug. Der Regler verschiebt das ESV um 0,25 mL je mmHg Abweichung vom Referenzdruck, als frei gewählte Sensitivität für den Lehrvergleich bei konstanter Kontraktilität.",
+  "rueckwirkung": [
+    "− Sinkt der arterielle Druck, entlastet das die Barorezeptoren. Der erhöhte Sympathikustonus kann Frequenz und Kontraktilität steigern und dem Druckabfall entgegenwirken."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+    "fundstelle": "§ 19.4, Cardiac Output, Stroke Volume und Cardiovascular Centers",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+    "abrufdatum": "2026-12-24"
+  },
+  "messwerte": [
+    {
+      "id": "edv",
+      "label": "Enddiastolisches Volumen · Vorlastbezug",
+      "einheit": "mL",
+      "normalwert": 120,
+      "bereich": {
+        "min": 120,
+        "max": 130,
+        "bezug": "Untergrenze aus den unteren Lehrbuchwerten für Auswurf und Restvolumen addiert. Obergrenze aus dem Füllungsbeispiel."
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 19.3, Ventricular Systole",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "esv",
+      "label": "Endsystolisches Volumen am Referenzdruck",
+      "einheit": "mL",
+      "normalwert": 50,
+      "bereich": {
+        "min": 50,
+        "max": 60,
+        "bezug": "Lehrbuchbereich des Restvolumens"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 19.3, Ventricular Systole",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "hr",
+      "label": "Herzfrequenz",
+      "einheit": "Schläge/min",
+      "normalwert": 75,
+      "bereich": {
+        "min": 60,
+        "max": 100,
+        "bezug": "Ruhespanne im Lehrbuch"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 19.4, Cardiac Output, Stroke Volume und Cardiovascular Centers",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "map",
+      "label": "Arterieller Mitteldruck · Nachlastbezug",
+      "einheit": "mmHg",
+      "normalwert": 79.375,
+      "bereich": {
+        "min": 70,
+        "max": 100,
+        "bezug": "Ruheintervall der Gefäßflusskette"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 19.4, Cardiac Output, Stroke Volume und Cardiovascular Centers",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "effectiveEsv",
+      "label": "Endsystolisches Volumen bei gewählter Nachlast",
+      "einheit": "mL",
+      "normalwert": 50,
+      "bereich": {
+        "min": 47.65625,
+        "max": 65.15625,
+        "bezug": "Berechneter Lehrbereich"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 19.4, Cardiac Output, Stroke Volume und Cardiovascular Centers",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "sv",
+      "label": "Schlagvolumen",
+      "einheit": "mL/Schlag",
+      "normalwert": 70,
+      "bereich": {
+        "min": 54.84375,
+        "max": 82.34375,
+        "bezug": "Berechnete Eckwerte mit veränderlicher Nachlast"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 19.4, Cardiac Output, Stroke Volume und Cardiovascular Centers",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "co",
+      "label": "Herzzeitvolumen",
+      "einheit": "L/min",
+      "normalwert": 5.25,
+      "bereich": {
+        "min": 3.290625,
+        "max": 8.234375,
+        "bezug": "Berechnete Eckwerte mit veränderlicher Nachlast"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 19.4, Cardiac Output, Stroke Volume und Cardiovascular Centers",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "strukturverweise": {
+    "Aortenbogen": [
+      "gefaesse:12",
+      "za-2ad830978b8c83ea",
+      "female:node:835"
+    ],
+    "Herz": [
+      "org1:organ:heart"
+    ],
+    "Linker Ventrikel": [
+      "female:node:677"
+    ]
+  },
+  "molekularkette": {
+    "label": "Vom Kammerschlag zum Herzzeitvolumen",
+    "einordnung": "Der linke Ventrikel wirft sein Schlagvolumen in die Aorta aus. Der Arbeitspunkt ist ein humanes Ruhe-Lehrbeispiel aus OpenStax (§§19.3–19.4): 120 mL Füllung minus 50 mL Rest ergeben 70 mL pro Schlag und bei 75 Schlägen/min 5,25 L/min. Sinusknoten-Schrittmacherzellen geben die Frequenz vor, zu deren diastolischer Depolarisation HCN4 beiträgt. Bei Männern in Rückenlage zeigte die autonome Blockade eine vagale Ruhebremsung. Bei leichter Belastung überwog für den Frequenzanstieg der Wegfall dieser Bremsung, bei stärkerer kam sympathische Beschleunigung hinzu. Ventrikuläre Arbeitszellen erzeugen den Auswurf über die Calciumfreisetzung durch RyR2 und die Kraftaktivierung über kardiales Troponin C. Die Rechnung gibt keine prozentualen HZV-Anteile dieser Zelltypen oder Kanäle an.\n\nDie stärker gefüllte linke Kammer steigerte bei leichter Belastung ihr Schlagvolumen vor allem über die Vorlast (Frank-Starling). Bei 24 asymptomatischen Männern stieg auf dem aufrechten Fahrradergometer bis zur Ausbelastung die Frequenz im Mittel von 73 auf 167/min, der Schlagvolumenindex von 41 auf 58 mL/m² und der Herzindex von 3,0 auf 9,7 L/min/m² (Rechtsherzkatheter und Radionuklidangiographie). Bei hoher Last trug nur die weitere Frequenzsteigerung zum zusätzlichen Herzindex bei. Ein sinkendes endsystolisches Volumen hielt dabei das Schlagvolumen aufrecht, obwohl die Kammerfüllung abnahm. Bei erwachsenen Frauen und Männern überwog beim Wechsel vom Liegen zum Stehen der Verlust an Schlagvolumen gegenüber der beschleunigten Frequenz, sodass das Herzzeitvolumen fiel. Der periphere Widerstand stieg dabei. Aortaler Druck und Gefäßwiderstand beeinflussen den Auswurf über die Nachlast. Der eigene Anteil von Nachlast und Kontraktilität ist aus der Volumenbilanz nicht bestimmbar.",
+    "einordnung_quellen": [
+      {
+        "werk": "OpenStax, Anatomy and Physiology 2e",
+        "fundstelle": "§19.3 Pressures and Flow, Kammerfüllung, Restvolumen und Auswurf in die Aorta",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "OpenStax, Anatomy and Physiology 2e",
+        "fundstelle": "§19.4 Cardiac Output, Ruhebeispiel; Factors Affecting Stroke Volume, Nachlast",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Milanesi et al. (2006), N Engl J Med 354, 151–157",
+        "fundstelle": "Abstract und Functional Expression, familiäre menschliche Sinusbradykardie und humaner HCN4-Kanal in HEK293-Zellen",
+        "url": "https://doi.org/10.1056/NEJMoa052475",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Robinson et al. (1966), Circ Res 19, 400–411",
+        "fundstelle": "Abstract und Tabelle 1, Betablockade und Atropin in Ruhe und bei Belastung in Rückenlage",
+        "url": "https://doi.org/10.1161/01.RES.19.2.400",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Mechanisms of SR calcium release in healthy and failing human hearts, Biophys Rev, DOI 10.1007/s12551-014-0152-4",
+        "fundstelle": "Abschnitt Excitation–contraction coupling, Ca-induzierte Ca-Freisetzung und RyR2",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5425750/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Dyer et al. (2009), Circ Heart Fail, Functional Analysis of a Unique Troponin C Mutation",
+        "fundstelle": "Results, Kraft-Calcium-Beziehung in permeabilisierten menschlichen ventrikulären Myozyten",
+        "url": "https://doi.org/10.1161/CIRCHEARTFAILURE.108.818237",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Higginbotham et al. (1986), Circ Res 58, 281–291",
+        "fundstelle": "Abstract, Ruhe und Ausbelastung auf dem aufrechten Fahrradergometer; Vorlast und Frequenz nach Laststufe",
+        "url": "https://scholars.duke.edu/publication/643746",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Frey, Tomaselli und Hoffler (1994), J Clin Pharmacol 34",
+        "fundstelle": "Abstract, Messungen erwachsener Frauen und Männer im Liegen, Sitzen und Stehen",
+        "url": "https://ntrs.nasa.gov/citations/20050000356",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "SV = EDV − ESV",
+        "quelle": {
+          "werk": "OpenStax, Anatomy and Physiology 2e",
+          "fundstelle": "§19.3 Cardiac Cycle, Füllungsbeispiel und Restvolumen",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "HZV = HF × SV / 1000",
+        "quelle": {
+          "werk": "Duke CTICU, Hemodynamic Monitoring (2022)",
+          "fundstelle": "S. 11–12, Stroke Volume und Cardiac Output",
+          "url": "https://sites.duke.edu/cticu/files/2022/10/HEMODYNAMIC-MONITORING-9.2022.pdf#page=11",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "edv",
+        "label": "Enddiastolisches Volumen",
+        "einheit": "mL",
+        "beispiel": 120,
+        "bereich": {
+          "min": 120,
+          "max": 130,
+          "art": "modell",
+          "bezug": "Füllungswerte des Lehrbuchbeispiels."
+        },
+        "quelle": {
+          "werk": "OpenStax, Anatomy and Physiology 2e",
+          "fundstelle": "§19.3 Cardiac Cycle, Füllungsbeispiel und Restvolumen",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "esv",
+        "label": "Endsystolisches Volumen",
+        "einheit": "mL",
+        "beispiel": 50,
+        "bereich": {
+          "min": 50,
+          "max": 60,
+          "art": "modell",
+          "bezug": "Restvolumina im Lehrbuchbeispiel."
+        },
+        "quelle": {
+          "werk": "OpenStax, Anatomy and Physiology 2e",
+          "fundstelle": "§19.3 Cardiac Cycle, Füllungsbeispiel und Restvolumen",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "hr",
+        "label": "Herzfrequenz",
+        "einheit": "Schläge/min",
+        "beispiel": 75,
+        "bereich": {
+          "min": 60,
+          "max": 100,
+          "art": "norm",
+          "bezug": "Erwachsene in Ruhe."
+        },
+        "quelle": {
+          "werk": "OpenStax, Anatomy and Physiology 2e",
+          "fundstelle": "§19.4 Cardiac Physiology, Ruhefrequenz und Beispiel der Herzleistung",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "sv",
+        "label": "Schlagvolumen",
+        "einheit": "mL/Schlag",
+        "beispiel": 70,
+        "bereich": {
+          "min": 60,
+          "max": 100,
+          "art": "norm",
+          "bezug": "Duke-Referenz für den Auswurf eines Ventrikels."
+        },
+        "quelle": {
+          "werk": "Duke CTICU, Hemodynamic Monitoring (2022)",
+          "fundstelle": "S. 11–12, Stroke Volume und Cardiac Output",
+          "url": "https://sites.duke.edu/cticu/files/2022/10/HEMODYNAMIC-MONITORING-9.2022.pdf#page=11",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "co",
+        "label": "Herzzeitvolumen",
+        "einheit": "L/min",
+        "beispiel": 5.25,
+        "bereich": {
+          "min": 4,
+          "max": 8,
+          "art": "norm",
+          "bezug": "Duke-Referenz für Erwachsene, unabhängig vom berechneten Lehrbeispiel."
+        },
+        "quelle": {
+          "werk": "Duke CTICU, Hemodynamic Monitoring (2022)",
+          "fundstelle": "S. 11–12, Stroke Volume und Cardiac Output",
+          "url": "https://sites.duke.edu/cticu/files/2022/10/HEMODYNAMIC-MONITORING-9.2022.pdf#page=11",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "sinusknoten",
+        "zelltyp": "sinusknoten-schrittmacherzelle",
+        "label": "Sinusknotenzelle",
+        "molekuele": [
+          "HCN4"
+        ],
+        "rolle": "Schrittmacherstrom als Beitrag zur Herzfrequenz."
+      },
+      {
+        "paket": "myokard-arbeitszelle",
+        "zelltyp": "ventrikulaere-arbeitszelle",
+        "label": "Ventrikuläre Arbeitszelle",
+        "molekuele": [
+          "RYR2",
+          "TNNC1"
+        ],
+        "rolle": "Calciumfreisetzung und Calcium-Bindung an Troponin C ermöglichen den Auswurf."
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Linker Ventrikel",
+        "ta2": "TA2:4062",
+        "ziel": "female:node:677"
+      }
+    ],
+    "regler": "hr"
+  }
+}

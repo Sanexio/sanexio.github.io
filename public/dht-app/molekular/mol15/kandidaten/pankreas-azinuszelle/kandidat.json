@@ -1,0 +1,228 @@
+{
+  "id": "pankreas-azinuszelle",
+  "titel": "Pankreas-Azinuszelle",
+  "andockpunkte": [
+    {
+      "praeparat_id": "pankreas-schnitt",
+      "lehrversuch_id": "pancreatic-fat-absorption-coefficient",
+      "bezug": "Dunkle exokrine Azini umgeben die hellere Insel. Der Lehrversuch verankert die Bedeutung exokriner Sekrete für die Verdauung."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "pankreas-azinuszelle",
+      "name": "Pankreas-Azinuszelle",
+      "praeparat_id": "pankreas-schnitt",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "PRSS1",
+        "CPA1"
+      ],
+      "funktion": "Speichert Verdauungsenzym-Vorstufen in apikalen Granula und gibt sie ins Azinuslumen ab.",
+      "molekuel_ids": [
+        "chrm3",
+        "prss1",
+        "ctrb1",
+        "cpa1",
+        "cela3b"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "zymogengranulum",
+      "typ": "Zymogengranulum",
+      "funktion": "Speichert Enzymvorstufen für apikale Exozytose.",
+      "zelltyp_ids": [
+        "pankreas-azinuszelle"
+      ],
+      "molekuel_ids": [
+        "prss1",
+        "ctrb1",
+        "cpa1",
+        "cela3b"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "chrm3",
+      "name": "Muskarinrezeptor M3",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Cholinerger Eingang der Ca²⁺-abhängigen Exozytose.",
+      "hgnc_symbol": "CHRM3",
+      "hgnc_id": "HGNC:1952",
+      "uniprot_id": "P20309"
+    },
+    {
+      "id": "prss1",
+      "name": "Kationisches Trypsinogen",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Inaktiver Trypsinvorläufer.",
+      "hgnc_symbol": "PRSS1",
+      "hgnc_id": "HGNC:9475",
+      "uniprot_id": "P07477"
+    },
+    {
+      "id": "ctrb1",
+      "name": "Chymotrypsinogen B1",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Inaktiver Vorläufer einer Chymotrypsin-Protease.",
+      "hgnc_symbol": "CTRB1",
+      "hgnc_id": "HGNC:2521",
+      "uniprot_id": "P17538"
+    },
+    {
+      "id": "cpa1",
+      "name": "Carboxypeptidase A1",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Wird als Procarboxypeptidase sezerniert.",
+      "hgnc_symbol": "CPA1",
+      "hgnc_id": "HGNC:2296",
+      "uniprot_id": "P15085"
+    },
+    {
+      "id": "cela3b",
+      "name": "Chymotrypsin-like elastase 3B",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Wird als Vorstufe einer Verdauungsprotease sezerniert.",
+      "hgnc_symbol": "CELA3B",
+      "hgnc_id": "HGNC:15945",
+      "uniprot_id": "P08861"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "carbachol",
+      "name": "Carbachol",
+      "rolle": "Cholinerger Stimulus im Gewebeschnitt."
+    },
+    {
+      "id": "calcium",
+      "name": "Zytosolisches Ca²⁺",
+      "rolle": "Sekretorisches Signal."
+    },
+    {
+      "id": "apikal",
+      "name": "Apikale Exozytose",
+      "rolle": "Gemeinsame Ausschüttung von Granuluminhalt."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "pankreas-azinuszelle-weg",
+      "name": "Pankreas-Azinuszelle · molekularer Ablauf",
+      "quellen": [
+        {
+          "werk": "Liang et al., Ex vivo human pancreatic slice preparations offer a valuable model for studying pancreatic exocrine biology",
+          "fundstelle": "Abb. 1A und 2A: Carbachol 1–10 µmol/L, apikale Exozytose bei 10 µmol/L",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5392586/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "carbachol",
+          "nach": "chrm3",
+          "wirkung": "Aktiviert muskarinische Signalgebung.",
+          "zellkontext": "Azinuszelle"
+        },
+        {
+          "von": "chrm3",
+          "nach": "calcium",
+          "wirkung": "Mobilisiert Ca²⁺ über Gq/PLC/IP₃.",
+          "zellkontext": "Azinuszelle"
+        },
+        {
+          "von": "calcium",
+          "nach": "apikal",
+          "wirkung": "Fördert Granulumfusion.",
+          "zellkontext": "Apikaler Pol"
+        },
+        {
+          "von": "apikal",
+          "nach": "prss1",
+          "wirkung": "Gibt Trypsinogen an das Lumen ab.",
+          "zellkontext": "Azinuslumen"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "pankreas-azinuszelle-modell",
+      "molekuel_id": "chrm3",
+      "modelltyp": "Ligandenbindung",
+      "formel": "c / (k + c)",
+      "kontext": "Sättigung. Lehrkurve für cholinerg ausgelöste Sekretion im ansteigenden Konzentrationsfenster. Die Studie misst Amylasefreisetzung und apikale Exozytose. Die Kurve quantifiziert weder einzelne Zymogene noch die bei höheren Dosen beobachtete Hemmung.",
+      "parameter": [
+        {
+          "name": "c",
+          "einheit": "µmol/L",
+          "normalwert": 10,
+          "bereich": {
+            "min": 0,
+            "max": 10,
+            "bedeutung": "Pufferkontrolle bis 10 µmol/L Carbachol im humanen Schnitt."
+          },
+          "quelle": {
+            "werk": "Liang et al., Ex vivo human pancreatic slice preparations offer a valuable model for studying pancreatic exocrine biology",
+            "fundstelle": "Abb. 1A und 2A: Carbachol 1–10 µmol/L, apikale Exozytose bei 10 µmol/L. Abruf 2026-12-24 (UTC)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5392586/"
+          }
+        },
+        {
+          "name": "k",
+          "einheit": "µmol/L",
+          "normalwert": 5,
+          "bereich": {
+            "min": 5,
+            "max": 5,
+            "bedeutung": "Didaktisch gesetzter Halbwert in der Mitte des Fensters. Keine aus der Studie gefittete EC50."
+          },
+          "quelle": {
+            "werk": "Liang et al., Ex vivo human pancreatic slice preparations offer a valuable model for studying pancreatic exocrine biology",
+            "fundstelle": "Abb. 1A und 2A: Carbachol 1–10 µmol/L, apikale Exozytose bei 10 µmol/L. Abruf 2026-12-24 (UTC)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5392586/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "puffer",
+          "eingaben": {
+            "c": "0"
+          },
+          "erwartet": 0,
+          "einheit": "1 (normierte Zusatzsekretion)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Zusatzantwort bei Pufferkontrolle."
+        },
+        {
+          "id": "lehrhalbwert",
+          "eingaben": {
+            "c": "5"
+          },
+          "erwartet": 0.5,
+          "einheit": "1 (normierte Zusatzsekretion)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Halbwert des Lehrmodells."
+        },
+        {
+          "id": "oberes-fenster",
+          "eingaben": {
+            "c": "10"
+          },
+          "erwartet": 0.6666666666666666,
+          "einheit": "1 (normierte Zusatzsekretion)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Obergrenze des verwendeten Fensters."
+        }
+      ]
+    }
+  ]
+}

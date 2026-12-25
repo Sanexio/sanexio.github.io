@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="465" viewBox="0 0 760 465"
+ role="img" aria-labelledby="title description">
+<title id="title">Sinusknoten · Gegenregulation während der Diastole</title>
+<desc id="description">Gemeinsame Achsen für drei W81-Modellrampen. Sympathikus erreicht die Schwelle früher, Parasympathikus später.</desc>
+<rect width="760" height="465" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#392b27" font-size="15">
+<text x="92" y="36" font-size="25" font-weight="700">Diastolische Depolarisation</text>
+<text x="92" y="64">Membranpotenzial (mV)</text>
+<path d="M92 320 H702" stroke="#d3dce5"/><text x="80" y="325" text-anchor="end">-60</text>
+<path d="M92 265 H702" stroke="#d3dce5"/><text x="80" y="270" text-anchor="end">-55</text>
+<path d="M92 210 H702" stroke="#d3dce5"/><text x="80" y="215" text-anchor="end">-50</text>
+<path d="M92 155 H702" stroke="#d3dce5"/><text x="80" y="160" text-anchor="end">-45</text>
+<path d="M92 100 H702" stroke="#d3dce5"/><text x="80" y="105" text-anchor="end">-40</text>
+<path d="M92 100 V320 H702" fill="none" stroke="#425466" stroke-width="1.5"/><text x="698" y="92" text-anchor="end">Schwelle</text>
+<path d="M92.00 320 v6" stroke="#425466"/><text x="92.00" y="346" text-anchor="middle">0,0</text>
+<path d="M214.00 320 v6" stroke="#425466"/><text x="214.00" y="346" text-anchor="middle">0,2</text>
+<path d="M336.00 320 v6" stroke="#425466"/><text x="336.00" y="346" text-anchor="middle">0,4</text>
+<path d="M458.00 320 v6" stroke="#425466"/><text x="458.00" y="346" text-anchor="middle">0,6</text>
+<path d="M580.00 320 v6" stroke="#425466"/><text x="580.00" y="346" text-anchor="middle">0,8</text>
+<path d="M702.00 320 v6" stroke="#425466"/><text x="702.00" y="346" text-anchor="middle">1,0</text>
+<text x="397" y="374" text-anchor="middle">Zeit ab diastolischem Start (s)</text>
+<g id="sympathikus" data-slope="45.59270516717326" data-threshold-time="0.4386666666666666"><path d="M92 320 L359.5867 100" fill="none" stroke="#a63322" stroke-width="4" stroke-dasharray=""/><circle cx="359.5867" cy="100" r="5" fill="#a63322"/><path d="M92 409 h28" stroke="#a63322" stroke-width="4" stroke-dasharray=""/><text x="128" y="414">Sympathikus · 0,439 s</text></g>
+<g id="basis" data-slope="33.333333333333336" data-threshold-time="0.6"><path d="M92 320 L458.0000 100" fill="none" stroke="#392b27" stroke-width="4" stroke-dasharray="10 5"/><circle cx="458.0000" cy="100" r="5" fill="#392b27"/><path d="M322 409 h28" stroke="#392b27" stroke-width="4" stroke-dasharray="10 5"/><text x="358" y="414">Basis · 0,600 s</text></g>
+<g id="parasympathikus" data-slope="20.5761316872428" data-threshold-time="0.972"><path d="M92 320 L684.9200 100" fill="none" stroke="#6b5444" stroke-width="4" stroke-dasharray="3 5"/><circle cx="684.9200" cy="100" r="5" fill="#6b5444"/><path d="M501 409 h28" stroke="#6b5444" stroke-width="4" stroke-dasharray="3 5"/><text x="537" y="414">Parasympathikus · 0,972 s</text></g>
+<text x="92" y="446" font-size="13">DHT W81 b4a254e · Reglergrenzen als Modellbeispiele · Richtungen nach Verkerk et al., Abb. 2–3</text></g></svg>

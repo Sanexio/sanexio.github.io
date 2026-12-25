@@ -1,0 +1,275 @@
+{
+  "id": "leydig-zelle",
+  "titel": "Leydig-Zelle",
+  "andockpunkte": [
+    {
+      "praeparat_id": "hoden-spermatogenese-detail",
+      "lehrversuch_id": "testicular-axis-stationary-feedback",
+      "bezug": "Das Interstitium zwischen Samenkanälchen ist der Ort der Leydig-Zellen. Der Bestandsversuch verankert die Rückkopplung der Hodenachse."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "leydig-zelle",
+      "name": "Leydig-Zelle",
+      "praeparat_id": "hoden-spermatogenese-detail",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "STAR",
+        "CYP11A1",
+        "LHCGR"
+      ],
+      "funktion": "Bildet unter LH-Einfluss aus Cholesterin Testosteron.",
+      "molekuel_ids": [
+        "lhcgr",
+        "star",
+        "cyp11a1",
+        "cyp17a1",
+        "hsd17b3"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "mitochondrium",
+      "typ": "Mitochondrium",
+      "funktion": "Cholesterintransfer und Seitenkettenspaltung.",
+      "zelltyp_ids": [
+        "leydig-zelle"
+      ],
+      "molekuel_ids": [
+        "star",
+        "cyp11a1"
+      ]
+    },
+    {
+      "id": "glattes-er",
+      "typ": "Glattes ER",
+      "funktion": "Weiterverarbeitung der Steroidzwischenprodukte.",
+      "zelltyp_ids": [
+        "leydig-zelle"
+      ],
+      "molekuel_ids": [
+        "cyp17a1",
+        "hsd17b3"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "lhcgr",
+      "name": "LH-/Choriogonadotropin-Rezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Aktiviert bei LH-Bindung Gs und erhöht cAMP.",
+      "hgnc_symbol": "LHCGR",
+      "hgnc_id": "HGNC:6585",
+      "uniprot_id": "P22888"
+    },
+    {
+      "id": "star",
+      "name": "Steroidogenic acute regulatory protein",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Ermöglicht den akuten Cholesterintransfer zur inneren Mitochondrienmembran.",
+      "hgnc_symbol": "STAR",
+      "hgnc_id": "HGNC:11359",
+      "uniprot_id": "P49675"
+    },
+    {
+      "id": "cyp11a1",
+      "name": "Cholesterin-Seitenkettenspaltungsenzym",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Bildet Pregnenolon aus Cholesterin.",
+      "hgnc_symbol": "CYP11A1",
+      "hgnc_id": "HGNC:2590",
+      "uniprot_id": "P05108"
+    },
+    {
+      "id": "cyp17a1",
+      "name": "17α-Hydroxylase/17,20-Lyase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Katalysiert Reaktionen auf dem Weg zu Androgenvorstufen.",
+      "hgnc_symbol": "CYP17A1",
+      "hgnc_id": "HGNC:2593",
+      "uniprot_id": "P05093"
+    },
+    {
+      "id": "hsd17b3",
+      "name": "17β-Hydroxysteroid-Dehydrogenase 3",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Reduziert Androstendion zu Testosteron.",
+      "hgnc_symbol": "HSD17B3",
+      "hgnc_id": "HGNC:5212",
+      "uniprot_id": "P37058"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "lh",
+      "name": "Luteinisierendes Hormon",
+      "rolle": "Pituitärer Antrieb."
+    },
+    {
+      "id": "camp",
+      "name": "cAMP/PKA",
+      "rolle": "Koppelt LHCGR an akute Steroidbildung."
+    },
+    {
+      "id": "testosteron",
+      "name": "Testosteron",
+      "rolle": "Produkt und negatives Rücksignal der Hodenachse."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "leydig-zelle-weg",
+      "name": "Leydig-Zelle · molekularer Ablauf",
+      "quellen": [
+        {
+          "werk": "Androgen and Luteinizing Hormone Stimulate the Function of Rat Immature Leydig Cells Through Different Transcription Signals",
+          "fundstelle": "Abb. 1C/D: LH 0,1–5 ng/mL an Tag 1 und 2, unreife Leydig-Zellen der Ratte",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8011569/"
+        },
+        {
+          "werk": "Zirkin und Papadopoulos, Leydig cells: formation, function, and regulation",
+          "fundstelle": "Abschnitt Leydig cell steroidogenesis, LH–LHR–cAMP und mitochondrialer Cholesterintransport",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6044347/"
+        },
+        {
+          "werk": "DHT-Bestandslehrversuch testicular-axis-stationary-feedback und Stanley et al., Identification, Proliferation, and Differentiation of Adult Leydig Stem Cells",
+          "fundstelle": "Das DHT-Modell liefert den Regelkreisanker. Die Studie liefert den Gewebekontext der LH-abhängigen Leydig-Differenzierung.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3512003/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "lh",
+          "nach": "lhcgr",
+          "wirkung": "Aktiviert den Rezeptor.",
+          "zellkontext": "Leydig-Zelle"
+        },
+        {
+          "von": "lhcgr",
+          "nach": "camp",
+          "wirkung": "Steigert die cAMP-Bildung über Gs.",
+          "zellkontext": "Leydig-Zelle"
+        },
+        {
+          "von": "camp",
+          "nach": "star",
+          "wirkung": "Fördert die akute Cholesterinzufuhr.",
+          "zellkontext": "Leydig-Zelle"
+        },
+        {
+          "von": "star",
+          "nach": "cyp11a1",
+          "wirkung": "Stellt Cholesterin für Pregnenolonbildung bereit.",
+          "zellkontext": "Mitochondrium"
+        },
+        {
+          "von": "cyp11a1",
+          "nach": "cyp17a1",
+          "wirkung": "Pregnenolon gelangt als Steroidzwischenprodukt zur weiteren Umsetzung ins glatte ER.",
+          "zellkontext": "Mitochondrium → glattes ER"
+        },
+        {
+          "von": "cyp17a1",
+          "nach": "hsd17b3",
+          "wirkung": "CYP17A1 und weitere Enzyme liefern über Androgenvorstufen das Substrat Androstendion.",
+          "zellkontext": "Glattes ER"
+        },
+        {
+          "von": "hsd17b3",
+          "nach": "testosteron",
+          "wirkung": "Reduziert Androstendion.",
+          "zellkontext": "Glattes ER"
+        },
+        {
+          "von": "testosteron",
+          "nach": "lh",
+          "wirkung": "Vermindert im Achsenmodell den Antrieb über hypothalamisch-hypophysäre Rückwirkung.",
+          "zellkontext": "Hodenachse"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "leydig-zelle-modell",
+      "molekuel_id": "lhcgr",
+      "modelltyp": "Kompartiment",
+      "formel": "2 * (lh / 5) / (1 + g + lh / 5 + ((1 + g + lh / 5) ** 2 - 4 * g * lh / 5) ** 0.5)",
+      "kontext": "Sättigung und Regelkennlinie · Regelkreis. Stationäres Lehrmodell y = e/(1+e), e = lh/5 − g*y. Sättigung beschreibt die Leydig-Antwort auf den wirksamen Eingang e. Die fallende Regelkennlinie reduziert e bei steigendem Testosteronsignal y. Die Zellstudie belegt die LH-Skala. Rückkopplung und Halbwert sind didaktisch gesetzt.",
+      "parameter": [
+        {
+          "name": "lh",
+          "einheit": "ng/mL",
+          "normalwert": 2.5,
+          "bereich": {
+            "min": 0,
+            "max": 5,
+            "bedeutung": "0 als Kontrolle; 0,1–5 ng/mL stimulierten Androgenbildung im Rattenassay. 5 ng/mL ist im Modell die Normierungsskala."
+          },
+          "quelle": {
+            "werk": "Androgen and Luteinizing Hormone Stimulate the Function of Rat Immature Leydig Cells Through Different Transcription Signals",
+            "fundstelle": "Abb. 1C/D: LH 0,1–5 ng/mL an Tag 1 und 2, unreife Leydig-Zellen der Ratte. Abruf 2026-12-24 (UTC)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8011569/"
+          }
+        },
+        {
+          "name": "g",
+          "einheit": "1",
+          "normalwert": 1,
+          "bereich": {
+            "min": 0,
+            "max": 2,
+            "bedeutung": "Didaktische Rückkopplungsstärke. 0 öffnet den Kreis, 1 ist die Rechenreferenz; kein empirischer Achsen-Gain."
+          },
+          "quelle": {
+            "werk": "DHT-Bestandslehrversuch testicular-axis-stationary-feedback und Stanley et al., Identification, Proliferation, and Differentiation of Adult Leydig Stem Cells",
+            "fundstelle": "Das DHT-Modell liefert den Regelkreisanker. Die Studie liefert den Gewebekontext der LH-abhängigen Leydig-Differenzierung.. Abruf 2026-12-24 (UTC)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3512003/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "basal",
+          "eingaben": {
+            "lh": "0"
+          },
+          "erwartet": 0,
+          "einheit": "1 (zusätzliche Testosteronantwort / Modellmaximum)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Kein äußerer LH-Antrieb."
+        },
+        {
+          "id": "offen",
+          "eingaben": {
+            "lh": "5",
+            "g": "0"
+          },
+          "erwartet": 0.5,
+          "einheit": "1 (zusätzliche Testosteronantwort / Modellmaximum)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Ohne negative Rückkopplung."
+        },
+        {
+          "id": "geschlossen",
+          "eingaben": {
+            "lh": "5",
+            "g": "1"
+          },
+          "erwartet": 0.3819660112501051,
+          "einheit": "1 (zusätzliche Testosteronantwort / Modellmaximum)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Rückkopplung reduziert den wirksamen Antrieb."
+        }
+      ]
+    }
+  ]
+}

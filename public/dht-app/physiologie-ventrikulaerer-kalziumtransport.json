@@ -1,0 +1,378 @@
+{
+  "id": "ventrikulaerer-kalziumtransport",
+  "label": "Kalziumfreisetzung und Rückführung im Ventrikel",
+  "organsysteme": [
+    "herz_kreislauf"
+  ],
+  "strukturverweise": {
+    "Linker Ventrikel": [
+      "female:node:677"
+    ]
+  },
+  "gewebe": "muskel",
+  "form": "Kennlinie",
+  "beziehungsart": "Verhältnis zweier Gegenspieler",
+  "begruendung": "Die Kalziumspitze ergibt sich aus diastolischer Konzentration und systolischem Anstieg. Aus den inversen Abklingzeiten der elektrischen Antwort und des Koffeinversuchs lassen sich die Anteile der Rückführung abschätzen.",
+  "formel": "[Ca²⁺](Spitze) = [Ca²⁺](diastolisch) + Δ[Ca²⁺] | Anteil(NCX) ≈ 100 × τ(elektrisch) / τ(Koffein) | Anteil(SERCA) ≈ 100 − Anteil(NCX)",
+  "einordnung": "Die Vergleichsgruppe umfasst isolierte Kammermyozyten aus nicht insuffizienten menschlichen Herzen. Die Messwerte stammen aus einem Zellversuch und liefern keine klinischen Referenzintervalle.",
+  "einordnung_quellen": [
+    {
+      "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+      "fundstelle": "Methoden, Tab. 1–2 und Abb. 2 und 4: isolierte humane Kammermyozyten, Aktionspotenzial-Clamp, Zeitverlauf, SR-Beladung und Anteile an der Abklingrate.",
+      "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    }
+  ],
+  "rueckwirkung": [
+    "SERCA und NCX senken die freie Ca²⁺-Konzentration nach dem Transienten. Die Rückaufnahme über SERCA füllt zugleich den Kalziumspeicher für den nächsten Schlag."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+    "fundstelle": "S. 653–654, SR Ca²⁺ Uptake Versus NCX Function, Abb. 4A/B: τ-Reziproke und Differenzmethode. Angegebene Gruppenanteile 77 % SR-Ca²⁺-ATPase und 23 % NCX.",
+    "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "twitchTau",
+      "label": "Abklingzeitkonstante der elektrisch ausgelösten Antwort",
+      "einheit": "ms",
+      "normalwert": 209,
+      "bereich": {
+        "min": 178,
+        "max": 240,
+        "bezug": "Mittelwert ± SEM der humanen Vergleichszellen."
+      },
+      "quelle": {
+        "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+        "fundstelle": "Tab. 2, nicht insuffiziente humane Kammermyozyten: τ elektrisch 209 ± 31 ms, τ mit Koffein 870 ± 133 ms.",
+        "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "caffeineTau",
+      "label": "Abklingzeitkonstante unter Koffein",
+      "einheit": "ms",
+      "normalwert": 870,
+      "bereich": {
+        "min": 870,
+        "max": 870,
+        "bezug": "Gruppenmittel im Koffeinversuch."
+      },
+      "quelle": {
+        "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+        "fundstelle": "Tab. 2, nicht insuffiziente humane Kammermyozyten: τ elektrisch 209 ± 31 ms, τ mit Koffein 870 ± 133 ms.",
+        "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "rest",
+      "label": "Diastolisches freies Ca²⁺",
+      "einheit": "nmol/L",
+      "normalwert": 153,
+      "bereich": {
+        "min": 153,
+        "max": 153,
+        "bezug": "Diastolischer Gruppenmittelwert."
+      },
+      "quelle": {
+        "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+        "fundstelle": "Tab. 2, nicht insuffiziente humane Kammermyozyten: diastolisch 153 ± 20 nmol/L, systolischer Anstieg 804 ± 197 nmol/L.",
+        "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "rise",
+      "label": "Systolischer Anstieg des freien Ca²⁺",
+      "einheit": "nmol/L",
+      "normalwert": 804,
+      "bereich": {
+        "min": 607,
+        "max": 1001,
+        "bezug": "Anstieg als Mittelwert ± SEM."
+      },
+      "quelle": {
+        "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+        "fundstelle": "Tab. 2, nicht insuffiziente humane Kammermyozyten: diastolisch 153 ± 20 nmol/L, systolischer Anstieg 804 ± 197 nmol/L.",
+        "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "peakCalcium",
+      "label": "Freies Ca²⁺ am Gipfel",
+      "einheit": "nmol/L",
+      "normalwert": 957,
+      "bereich": {
+        "min": 760,
+        "max": 1154,
+        "bezug": "Diastolischer Mittelwert plus gemessener Anstieg ± SEM. Keine eigenständige Referenzverteilung."
+      },
+      "quelle": {
+        "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+        "fundstelle": "Tab. 2, nicht insuffiziente humane Kammermyozyten: diastolisch 153 ± 20 nmol/L, systolischer Anstieg 804 ± 197 nmol/L.",
+        "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "srContribution",
+      "label": "Anteil der SERCA an der Abklingrate",
+      "einheit": "%",
+      "normalwert": 75.97701149425288,
+      "bereich": {
+        "min": 72.41379310344827,
+        "max": 79.54022988505747,
+        "bezug": "Lehrrechnung mit publizierten Zeitkonstanten; der aus Einzelraten publizierte Gruppenwert beträgt 77 %. Die Spanne variiert nur τ der elektrischen Antwort."
+      },
+      "quelle": {
+        "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+        "fundstelle": "S. 653–654, SR Ca²⁺ Uptake Versus NCX Function, Abb. 4A/B: τ-Reziproke und Differenzmethode. Angegebene Gruppenanteile 77 % SR-Ca²⁺-ATPase und 23 % NCX.",
+        "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "ncxContribution",
+      "label": "Geschätzter NCX-Anteil an der Abklingrate",
+      "einheit": "%",
+      "normalwert": 24.022988505747126,
+      "bereich": {
+        "min": 20.45977011494253,
+        "max": 27.586206896551722,
+        "bezug": "Rechnerischer Komplementäranteil unter der Annahme dominanter NCX-Aktivität im Koffeinversuch."
+      },
+      "quelle": {
+        "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+        "fundstelle": "S. 653–654, SR Ca²⁺ Uptake Versus NCX Function, Abb. 4A/B: τ-Reziproke und Differenzmethode. Angegebene Gruppenanteile 77 % SR-Ca²⁺-ATPase und 23 % NCX.",
+        "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ],
+  "katalogluecken": [],
+  "molekularkette": {
+    "label": "Kalziumfreisetzung und Rückführung im Ventrikel",
+    "einordnung": "In ventrikulären Arbeitsmyozyten liefert der L-Typ-Kanal CaV1.2 im Sarkolemm den auslösenden Ca²⁺-Einstrom. RyR2 setzt daraufhin den größeren Anteil des aktivierenden Ca²⁺ aus dem sarkoplasmatischen Retikulum (SR) frei. An den Myofilamenten bindet Ca²⁺ an Troponin C und aktiviert die Kontraktion. Die Anteile von Einstrom und Freisetzung am freien Ca²⁺-Gipfel werden in dieser Rechnung nicht separat bestimmt.\n\nIn isolierten menschlichen Kammermyozyten aus nicht insuffizienten Herzen lag das freie zytosolische Ca²⁺ bei Stimulation mit 1 Hz im Aktionspotenzial-Clamp diastolisch bei 153 ± 20 nmol/L und stieg um 804 ± 197 nmol/L (Mittelwert ± SEM). Die Lehrrechnung addiert die Mittelwerte zu einem Gipfel von 957 nmol/L. Der Gipfel wurde nach 188 ± 38 ms erreicht, die Abklingzeitkonstante betrug 209 ± 31 ms, nach Koffeingabe 870 ± 133 ms. Die freisetzbare SR-Beladung betrug 112 ± 12 µmol/L Zytosol aus dem Integral des NCX-Stroms und 85 ± 11 µmol/L Zytosol aus dem gepufferten Ca²⁺-Transienten nach Koffeingabe. Beide Werte sind auf das Zytosolvolumen bezogen.\n\nIn isolierten menschlichen Kammermyozyten aus nicht insuffizienten Herzen entfielen nach Piacentino et al. im Mittel 77 % der Abklingrate auf die Rückaufnahme ins SR durch SERCA2a und geschätzt 23 % auf den Auswärtstransport über den sarkolemmalen Na⁺/Ca²⁺-Austauscher NCX. Der Abfall unter Koffein wird überwiegend durch NCX bestimmt. Der Versuch ermittelt keine separaten Humananteile für die sarkolemmale Ca²⁺-ATPase (PMCA), die Ca²⁺ nach außen pumpt, und den mitochondrialen Uniporter (MCU), der Ca²⁺ in die Mitochondrien aufnimmt. Kleine Beiträge beider Wege können in der NCX-Schätzung enthalten sein. Der Quotient der mittleren Zeitkonstanten in der Lehrrechnung kann vom publizierten Gruppenmittel abweichen.\n\nIn isolierten Ratten-Kammermyozyten entfallen bei der Einzelzuckung etwa 92 % auf SERCA und 7 % auf NCX und zusammen etwa 1 % auf PMCA und mitochondriale Aufnahme. Die beiden langsamen Wege sind für die Ratte in Abb. 2b nur gemeinsam quantifiziert. In isolierten Kaninchen-Kammermyozyten werden rund 70 % für SERCA, 28 % für NCX und je etwa 1 % für PMCA und mitochondriale Aufnahme geschätzt. Die kleinen Beiträge wurden beim Kaninchen anhand von Koffeinkontrakturen unter Hemmung der jeweiligen Transportwege abgeschätzt.",
+    "einordnung_quellen": [
+      {
+        "werk": "Regulation of cardiac excitation-contraction coupling: a cellular update",
+        "fundstelle": "Abschnitt Excitation-Contraction Coupling: L-Typ-Einstrom, verstärkende SR-Freisetzung über RyR2 und Ca²⁺-Bindung an Troponin C.",
+        "url": "https://doi.org/10.1152/advan.00028.2003",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+        "fundstelle": "Methoden, Tab. 1–2 und Abb. 2 und 4: isolierte humane Kammermyozyten, Aktionspotenzial-Clamp, Zeitverlauf, SR-Beladung und Anteile an der Abklingrate.",
+        "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Bers, Bassani und Bassani (1996), Na-Ca exchange and Ca fluxes during contraction and relaxation in mammalian ventricular muscle",
+        "fundstelle": "Abstract: vier Transportwege und geschätzte Anteile von SERCA und NCX bei der Einzelzuckung in Ratten-Kammermyozyten.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8659859/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Bassani et al. (1992), Mitochondrial and sarcolemmal Ca²⁺ transport reduce [Ca²⁺]i during caffeine contractures in rabbit cardiac myocytes",
+        "fundstelle": "Abstract: Einzelzuckungen und Koffeinkontrakturen mit Hemmung der langsamen Wege in isolierten Kaninchen-Kammermyozyten.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1175575/?page=1",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Bers (2002), Cardiac excitation-contraction coupling",
+        "fundstelle": "S. 199, Abb. 2b und Text: integrierte Transportanteile bei der Einzelzuckung in Kaninchen- und Ratten-Kammermyozyten.",
+        "url": "https://elearning.uniroma1.it/pluginfile.php/1564400/mod_resource/content/1/Cardiac%20excitation-contraction%20coupling.pdf#page=2",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "twitchTau",
+        "label": "Abklingzeitkonstante der elektrisch ausgelösten Antwort",
+        "einheit": "ms",
+        "beispiel": 209,
+        "bereich": {
+          "min": 178,
+          "max": 240,
+          "bezug": "Mittelwert ± SEM der humanen Vergleichszellen.",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+          "fundstelle": "Tab. 2, nicht insuffiziente humane Kammermyozyten: τ elektrisch 209 ± 31 ms, τ mit Koffein 870 ± 133 ms.",
+          "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "caffeineTau",
+        "label": "Abklingzeitkonstante unter Koffein",
+        "einheit": "ms",
+        "beispiel": 870,
+        "bereich": {
+          "min": 870,
+          "max": 870,
+          "bezug": "Gruppenmittel im Koffeinversuch.",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+          "fundstelle": "Tab. 2, nicht insuffiziente humane Kammermyozyten: τ elektrisch 209 ± 31 ms, τ mit Koffein 870 ± 133 ms.",
+          "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "rest",
+        "label": "Diastolisches freies Ca²⁺",
+        "einheit": "nmol/L",
+        "beispiel": 153,
+        "bereich": {
+          "min": 153,
+          "max": 153,
+          "bezug": "Diastolischer Gruppenmittelwert.",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+          "fundstelle": "Tab. 2, nicht insuffiziente humane Kammermyozyten: diastolisch 153 ± 20 nmol/L, systolischer Anstieg 804 ± 197 nmol/L.",
+          "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "rise",
+        "label": "Systolischer Anstieg des freien Ca²⁺",
+        "einheit": "nmol/L",
+        "beispiel": 804,
+        "bereich": {
+          "min": 607,
+          "max": 1001,
+          "bezug": "Anstieg als Mittelwert ± SEM.",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+          "fundstelle": "Tab. 2, nicht insuffiziente humane Kammermyozyten: diastolisch 153 ± 20 nmol/L, systolischer Anstieg 804 ± 197 nmol/L.",
+          "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "peakCalcium",
+        "label": "Freies Ca²⁺ am Gipfel",
+        "einheit": "nmol/L",
+        "beispiel": 957,
+        "bereich": {
+          "min": 760,
+          "max": 1154,
+          "bezug": "Diastolischer Mittelwert plus gemessener Anstieg ± SEM. Keine eigenständige Referenzverteilung.",
+          "art": "abgeleitet"
+        },
+        "quelle": {
+          "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+          "fundstelle": "Tab. 2, nicht insuffiziente humane Kammermyozyten: diastolisch 153 ± 20 nmol/L, systolischer Anstieg 804 ± 197 nmol/L.",
+          "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "srContribution",
+        "label": "Anteil der SERCA an der Abklingrate",
+        "einheit": "%",
+        "beispiel": 75.97701149425288,
+        "bereich": {
+          "min": 72.41379310344827,
+          "max": 79.54022988505747,
+          "bezug": "Lehrrechnung mit publizierten Zeitkonstanten; der aus Einzelraten publizierte Gruppenwert beträgt 77 %. Die Spanne variiert nur τ der elektrischen Antwort.",
+          "art": "studie"
+        },
+        "quelle": {
+          "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+          "fundstelle": "S. 653–654, SR Ca²⁺ Uptake Versus NCX Function, Abb. 4A/B: τ-Reziproke und Differenzmethode. Angegebene Gruppenanteile 77 % SR-Ca²⁺-ATPase und 23 % NCX.",
+          "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "ncxContribution",
+        "label": "Geschätzter NCX-Anteil an der Abklingrate",
+        "einheit": "%",
+        "beispiel": 24.022988505747126,
+        "bereich": {
+          "min": 20.45977011494253,
+          "max": 27.586206896551722,
+          "bezug": "Rechnerischer Komplementäranteil unter der Annahme dominanter NCX-Aktivität im Koffeinversuch.",
+          "art": "abgeleitet"
+        },
+        "quelle": {
+          "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+          "fundstelle": "S. 653–654, SR Ca²⁺ Uptake Versus NCX Function, Abb. 4A/B: τ-Reziproke und Differenzmethode. Angegebene Gruppenanteile 77 % SR-Ca²⁺-ATPase und 23 % NCX.",
+          "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Freies Ca²⁺ am Gipfel = diastolisches freies Ca²⁺ + systolischer Anstieg.",
+        "quelle": {
+          "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+          "fundstelle": "Tab. 2, nicht insuffiziente humane Kammermyozyten: diastolisch 153 ± 20 nmol/L, systolischer Anstieg 804 ± 197 nmol/L.",
+          "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "kgesamt = 1 / τelektrisch. kNCX ≈ 1 / τKoffein. kSERCA ≈ kgesamt − kNCX.",
+        "quelle": {
+          "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+          "fundstelle": "S. 653–654, SR Ca²⁺ Uptake Versus NCX Function, Abb. 4A/B: τ-Reziproke und Differenzmethode. Angegebene Gruppenanteile 77 % SR-Ca²⁺-ATPase und 23 % NCX.",
+          "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Anteil jedes Wegs = Rate des Wegs / kgesamt.",
+        "quelle": {
+          "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
+          "fundstelle": "S. 653–654, SR Ca²⁺ Uptake Versus NCX Function, Abb. 4A/B: τ-Reziproke und Differenzmethode. Angegebene Gruppenanteile 77 % SR-Ca²⁺-ATPase und 23 % NCX.",
+          "url": "https://www.math.utah.edu/~keener/lectures/ima/Problems/papers/piacentino.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "herzmuskelzelle",
+        "zelltyp": "kardiomyozyt",
+        "label": "Ventrikuläre Arbeitszelle",
+        "molekuele": [
+          "CACNA1C",
+          "RYR2",
+          "TNNC1",
+          "ATP2A2",
+          "SLC8A1"
+        ],
+        "rolle": "CaV1.2 und RyR2 lösen die Antwort aus. Troponin C vermittelt Kraft. SERCA2 und NCX1 führen freies Ca²⁺ zurück."
+      }
+    ],
+    "strukturverweise": [
+      {
+        "ta2": "TA2:4062",
+        "ziel": "female:node:677",
+        "label": "Linker Ventrikel"
+      }
+    ],
+    "regler": "twitchTau"
+  }
+}
