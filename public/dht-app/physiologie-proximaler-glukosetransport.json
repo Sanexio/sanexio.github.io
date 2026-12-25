@@ -14,7 +14,21 @@
   "beziehungsart": "Sättigung",
   "begruendung": "Mit steigender Glukosekonzentration nähert sich der glukoseabhängige Strombetrag dem Maximum des Transporters.",
   "formel": "I = Imax × G / (K₀․₅ + G)",
-  "einordnung": "Humaner SGLT2 wurde in HEK293T-Zellen exprimiert und spannungsgeklemmt. Das Modell berechnet den Betrag des glukoseabhängigen Natrium-Kotransportstroms eines publizierten Assaybeispiels. Das Transportmaximum beider Nieren hängt zusätzlich von Transporterdichte, Filtration und dem nachgeschalteten SGLT1 ab. Der Arbeitspunkt entspricht der medianen Nüchtern-Plasmaglukose junger Erwachsener ohne Diabetes als Näherung für die Glukosekonzentration im frisch gebildeten Filtrat.",
+  "einordnung": "Beim Menschen ergeben 180 L glomeruläres Filtrat pro Tag und eine dafür angesetzte Nüchtern-Plasmaglukose von 90 mg/dL rechnerisch rund 162 g filtrierte Glukose pro Tag. Bei gesunden Erwachsenen ergab der stufenweise hyperglykämische Clamp vor Dapagliflozin eine mittlere Glukosurieschwelle von 171 mg/dL und ein geometrisches mittleres tubuläres Transportmaximum von 317 mg/min (Ausreißer ausgeschlossen). Ein Modell derselben Humandaten schätzte bei rund 100 mg/dL ohne Hemmung 90 % der Rückresorption über SGLT2 und 10 % über SGLT1.",
+  "einordnung_quellen": [
+    {
+      "werk": "DeFronzo et al. (2013), Characterization of renal glucose reabsorption in response to dapagliflozin in healthy subjects and subjects with type 2 diabetes",
+      "fundstelle": "Einleitung (Rechenbeispiel zur filtrierten Tagesmenge beim Menschen), Methods und Results, Renal glucose threshold, TₘG, and splay, Abb. 1–2 (gesunde Erwachsene, Baseline-Clamp)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23735727/",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Lu et al. (2014), Use of systems pharmacology modeling to elucidate the operating characteristics of SGLT1 and SGLT2 in renal glucose reabsorption in humans",
+      "fundstelle": "Results, Abb. 4C · Modellschätzung aus den Clamp-Daten gesunder Erwachsener vor Dapagliflozin",
+      "url": "https://doi.org/10.3389/fphar.2014.00274",
+      "abrufdatum": "2026-12-25"
+    }
+  ],
   "rueckwirkung": [
     "Bei gleicher Glukoseanlieferung lässt mehr Aufnahme über SGLT2 weniger luminale Glukose für SGLT1 im späteren proximalen Tubulus."
   ],

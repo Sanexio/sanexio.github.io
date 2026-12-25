@@ -350,7 +350,27 @@
   ],
   "molekularkette": {
     "label": "Magensaft: von der Protonenaktivität zum pH",
-    "einordnung": "Die H⁺/K⁺-ATPase der Belegzellen sezerniert Protonen. Die Rechnung beginnt bei der Aktivität im Lumen nach Verdünnung und Pufferung. Die Aktivität ist chemisch definiert und dimensionslos. Ihr Vergleichsbereich ist aus gemessenen pH-Werten umgerechnet, daher bildet das Beispiel keine unabhängige Vorhersage der Magensäuresekretion. Die Drüsen der Magenschleimhaut (TA2:2914, TA2:2919) liefern über die Belegzellen (CL:0000162) die Säure. Der Nüchtern-Arbeitspunkt der luminalen Aktivität ist aus dem Median der Messungen bei gesunden älteren Erwachsenen von Russell et al. abgeleitet. Eine Aufteilung des gemessenen pH auf Säuresekretion, Pufferung und Verdünnung ist aus diesen Daten nicht möglich.",
+    "einordnung": "In den Drüsen der Magenschleimhaut geben Belegzellen über die H⁺/K⁺-ATPase Protonen in das Lumen ab. In frisch isolierten menschlichen Magendrüsen stimulierte Histamin die omeprazolempfindliche Pumpenaktivität, gemessen am Wiederanstieg des intrazellulären pH. Der Arbeitspunkt der Rechnung stammt aus einer anderen Messung: Russell et al. ermittelten mit der Heidelberg-Kapsel im Magen von 79 gesunden älteren Erwachsenen in vivo nüchtern einen Median von pH 1,3 (Interquartilbereich 1,1–1,6). Der Regler verwendet die daraus nach der IUPAC-Definition rückgerechnete dimensionslose Protonenaktivität. Die Rechnung gibt damit den gemessenen pH wieder. Wie viel Belegzellen einzelner Drüsenregionen beitragen und in welchem Ausmaß Pufferung und Verdünnung die luminale Aktivität beeinflussen, lässt sich aus der Kapselmessung allein nicht bestimmen.",
+    "einordnung_quellen": [
+      {
+        "werk": "Dufner et al., The calcium-sensing receptor acts as a modulator of gastric acid secretion in freshly isolated human gastric glands (2005)",
+        "fundstelle": "Results und Abb. 1–2, Immunnachweis beider Pumpenuntereinheiten und histaminstimulierte, omeprazolempfindliche intrazelluläre pH-Erholung in isolierten menschlichen Magendrüsen",
+        "url": "https://journals.physiology.org/doi/full/10.1152/ajpgi.00571.2004",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Russell et al., Upper gastrointestinal pH in seventy-nine healthy, elderly, North American men and women (1993)",
+        "fundstelle": "Abstract, Heidelberg-Kapsel in vivo, Nüchternmessung im Magen, Median und Interquartilbereich, keine nach Drüsenregionen aufgeschlüsselte Sekretionsmessung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8456064/?dopt=Abstract",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "IUPAC Gold Book, pH",
+        "fundstelle": "P04524, Definition über die dimensionslose Wasserstoffionen-Aktivität",
+        "url": "https://goldbook.iupac.org/terms/view/P04524/PDF",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
     "rechenweg": [
       {
         "formel": "a(H⁺) = γₘ × m(H⁺)/m°",

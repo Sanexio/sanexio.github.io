@@ -8,7 +8,16 @@
   "beziehungsart": "Verhältnis zweier Gegenspieler",
   "begruendung": "Der pH folgt dem Logarithmus des Verhältnisses von Bikarbonat zu gelöstem CO₂. Bei konstanten übrigen Größen wirken Zähler und Nenner entgegengesetzt.",
   "formel": "pH = pK′ + log₁₀([HCO₃⁻] / (α × PaCO₂))",
-  "einordnung": "Jede Kurve zeigt den PaCO₂-Effekt bei gewähltem Bikarbonat. Bei 80 mmHg lassen sich 24 mmol/L ohne Kompensation, etwa 28 akut und etwa 38 chronisch vergleichen. Die Regler erlauben die manuelle Einstellung beider Größen. Der pH ergibt sich aus dem Verhältnis von Bikarbonat zu gelöstem CO₂. Erythrozyten vermitteln den CO₂-Transport, die Lunge reguliert die CO₂-Abgabe und die Nierentubuli regulieren Bikarbonatrückgewinnung und Säureausscheidung. Die molekulare Kette nennt die beteiligten Strukturen und die belegten Anteile der Tubulussegmente.",
+  "einordnung": "Für menschliches arterielles Blut gelten als übliche Referenzbereiche pH 7,35–7,45, PaCO₂ 35–45 mmHg und Bikarbonat 22–26 mmol/L. Der apparente pK′ des Bikarbonatpuffers im Blutgasmodell beträgt 6,1.",
+  "einordnung_quellen": [
+    {
+      "werk": "Trevor Allison, Blood Gases Made Easy (IFCC TF-POCT, 2015)",
+      "fundstelle": "Folie 11, Referenzbereiche und apparenter pK′ in der Henderson–Hasselbalch-Gleichung",
+      "url": "https://cms.ifcc.org/media/406973/TREVOR_ALLISON_PoCT_2015_MX.pdf#page=11",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Ein pH-Abfall stimuliert die Ventilation. Die stärkere Abatmung von CO₂ hebt den pH in Richtung seines Ausgangswerts.",
     "− Bei anhaltendem respiratorischem pH-Abfall erhöhen die Nieren die Netto-Säureausscheidung und das Plasma-Bikarbonat."

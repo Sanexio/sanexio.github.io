@@ -9,7 +9,30 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Kreatinphosphat puffert ATP sofort. Glykolyse und oxidative Phosphorylierung tragen parallel zur ATP-Bildung bei. Ihre relativen Beiträge ändern sich mit Intensität, Dauer und Erholung.",
   "formel": "Kreatinphosphat + ADP + H⁺ ⇌ Kreatin + ATP",
-  "einordnung": "Bei rasch steigendem Bedarf stellt die Kreatinkinase unmittelbar ATP bereit. Die Glykolyse liefert ATP aus Glukose oder Glykogen und kann bei hoher Rate mit Laktatbildung einhergehen. Die oxidative Bereitstellung nutzt unter anderem Kohlenhydrate und Fettsäuren. In der Pause unterstützt sie den Wiederaufbau des Kreatinphosphats.",
+  "einordnung": "Beim Menschen ergab ³¹P-MRS in ruhenden Plantarflexoren 0,85 mmol/(L·min) oxidative ATP-Bildung. Aus Vastus-lateralis-Biopsien beim ersten Maximalsprint wurden für 0–6 s 14,5 mmol ATP/(kg Trockenmasse·s) geschätzt (PCr 7,0, Glykolyse 6,2, oxidativ 1,32). Ruhebiopsien ergaben 88,2 mmol PCr bzw. 317 mmol Glykogen je kg Trockenmasse.",
+  "einordnung_quellen": [
+    {
+      "werk": "Mitochondrial efficiency in resting skeletal muscle in vivo (2025), Journal of Physiology",
+      "fundstelle": "S. 1509, Abb. 3A: oxidative ATP-Bildung per ³¹P-MRS in ruhenden Plantarflexoren gesunder Erwachsener (0,85 ± 0,24 mmol/L/min).",
+      "url": "https://doi.org/10.1113/JP287412",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Parolin et al. (1999), Regulation of skeletal muscle glycogen phosphorylase and PDH during maximal intermittent exercise",
+      "fundstelle": "Methoden (Vastus-lateralis-Nadelbiopsien bei Männern), Tab. 3 (PCr vor Sprint 1), Abb. 7 und Diskussion S. E896 (geschätzte ATP-Umsatzraten in den ersten 6 s).",
+      "url": "https://doi.org/10.1152/ajpendo.1999.277.5.E890",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Effect of muscle glycogen on glucose, lactate and amino acid metabolism during exercise and recovery in human subjects",
+      "fundstelle": "Tab. 4, Rest/Normal: 317 ± 40 mmol Glykogen/kg Trockenmasse im Vastus lateralis des menschlichen Kontrollbeins.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2269057/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "messwerte": [
     {
       "id": "sprintdauer",
@@ -155,7 +178,7 @@
   "katalogluecken": [],
   "molekularkette": {
     "label": "Kreatinphosphat-Resynthese nach Muskelarbeit",
-    "einordnung": "Das Modell beschreibt die anfängliche Wiederauffüllung des Kreatinphosphats (PCr) in der Unterarm-Fingerbeugemuskulatur erwachsener Männer. Tonson et al. bestimmten die PCr-Erholung in vivo per ³¹P-MR-Spektroskopie nach drei Minuten Fingerflexion. Der Ruhewert betrug 32,5 ± 4,5 mmol/L, das PCr-Defizit am Belastungsende 62,2 ± 13,2 % des Ruhewerts. Die modellierte Anfangsrate ist ein Produkt von Gruppenmitteln. Die Studie berichtet für die individuell bestimmten Anfangsraten 11,7 ± 4,1 mmol/(L·min) (Mittelwert ± SD). Daraus stammt der Studienbereich um den Mittelwert. Das Produkt der Gruppenmittel liegt darin. Die Streuung beschreibt die untersuchte Gruppe nach diesem Belastungsprotokoll. Das Spektroskopiesignal erlaubt keine Aufteilung der Resyntheserate auf einzelne Fingerbeuger, einzelne Skelettmuskelfasern oder Fasertypen. Der verlinkte Rectus femoris veranschaulicht Skelettmuskel. Für ihn wurde diese Rate nicht erhoben. Für die gemeinsam erfasste Fingerbeugemuskulatur des Unterarms fehlt ein passendes gemeinsames Katalogziel. In den kontrahierenden Skelettmuskelfasern puffert die Kreatinkinase den ATP-Verbrauch der Kontraktion. Pro abgebautem PCr entsteht ein ATP durch Phosphatübertragung auf ADP. Dieser Puffer verbraucht in der Reaktion keine Glukose. In der Erholung läuft der Nettofluss umgekehrt: ATP liefert das Phosphat zur PCr-Resynthese. Tonson et al. nutzten die Anfangsrate zur Abschätzung der oxidativen Kapazität. Die Anteile von mitochondrial und glykolytisch erzeugtem ATP an der gemessenen PCr-Resynthese wurden nicht separat bestimmt. Die ATP-Anteile während der Belastung ändern sich mit dem Protokoll. Beim maximalen 30-s-Protokoll im medialen Gastrocnemius des Menschen in vivo entfielen anfangs rund 80 % der ATP-Syntheserate auf den PCr-Abbau. Die laktatbildende Glykolyse erreichte innerhalb von 15 s ihr Maximum. Die oxidative ATP-Synthese erreichte innerhalb von 9 s bereits 85 ± 2 % ihrer maximalen Kapazität und stellte während des Versuchs 10–30 % des ATP-Flusses. Bei Männern im maximalen Fahrradsprint sank das PCr in Biopsien des Vastus lateralis schon innerhalb der ersten 6 s um 57 %. PCr-Abbau und anaerobe Glykolyse trugen in diesem Intervall etwa gleich viel bei (Gaitanos et al.). Die Wege überlappen zeitlich. Eine allgemeine Umschaltsekunde oder eine nach Wegen getrennte Leistung in W/kg für den modellierten Unterarm ist aus diesen Messungen nicht ableitbar. Bei den dreiminütigen Fingerflexionen der erwachsenen Männer wurden zu Beginn 53 ± 12 % des ATP-Umsatzes dem PCr-Abbau und 25 ± 8 % der oxidativen Phosphorylierung zugerechnet. Am Ende deckten beide anaeroben Quellen zusammen im Mittel rund die Hälfte des ATP-Umsatzes. Die laktatbildende Glykolyse stieg in der ersten Belastungshälfte an und nahm danach leicht ab. Im Zytosol liefert die Glykolyse freier Glukose bis Laktat netto zwei ATP pro Glukose. Bei vollständiger Oxidation liefert der oxidative Anteil in der stöchiometrischen Modellrechnung bis zu 31,45 ATP pro Glukose zusätzlich zu den zwei glykolytischen ATP. Diese Maximalbilanz ist kein Messwert der arbeitenden Unterarmmuskulatur.",
+    "einordnung": "Das Modell beschreibt die anfängliche Wiederauffüllung des Kreatinphosphats (PCr) in der Unterarm-Fingerbeugemuskulatur erwachsener Männer. Tonson et al. bestimmten die PCr-Erholung in vivo per ³¹P-MR-Spektroskopie nach drei Minuten Fingerflexion. Der Ruhewert betrug 32,5 ± 4,5 mmol/L, das PCr-Defizit am Belastungsende 62,2 ± 13,2 % des Ruhewerts. Die modellierte Anfangsrate ist ein Produkt von Gruppenmitteln. Die Studie berichtet für die individuell bestimmten Anfangsraten 11,7 ± 4,1 mmol/(L·min) (Mittelwert ± SD). Daraus stammt der Studienbereich um den Mittelwert. Das Produkt der Gruppenmittel liegt darin. Die Streuung beschreibt die untersuchte Gruppe nach diesem Belastungsprotokoll. Das Spektroskopiesignal erlaubt keine Aufteilung der Resyntheserate auf einzelne Fingerbeuger, einzelne Skelettmuskelfasern oder Fasertypen. Der verlinkte Rectus femoris veranschaulicht Skelettmuskel. Für ihn wurde diese Rate nicht erhoben. Für die gemeinsam erfasste Fingerbeugemuskulatur des Unterarms fehlt ein passendes gemeinsames Katalogziel. In den kontrahierenden Skelettmuskelfasern puffert die Kreatinkinase den ATP-Verbrauch der Kontraktion. Pro abgebautem PCr entsteht ein ATP durch Phosphatübertragung auf ADP. Dieser Puffer verbraucht in der Reaktion keine Glukose. In der Erholung läuft der Nettofluss umgekehrt: ATP liefert das Phosphat zur PCr-Resynthese. Tonson et al. nutzten die Anfangsrate zur Abschätzung der oxidativen Kapazität. Die Anteile von mitochondrial und glykolytisch erzeugtem ATP an der gemessenen PCr-Resynthese wurden nicht separat bestimmt. Die ATP-Anteile während der Belastung ändern sich mit dem Protokoll. Beim maximalen 30-s-Protokoll im medialen Gastrocnemius des Menschen in vivo entfielen anfangs rund 80 % der ATP-Syntheserate auf den PCr-Abbau. Die laktatbildende Glykolyse erreichte innerhalb von 15 s ihr Maximum. Die oxidative ATP-Synthese erreichte innerhalb von 9 s bereits 85 ± 2 % ihrer maximalen Kapazität und stellte während des Versuchs 10–30 % des ATP-Flusses. Bei Männern im maximalen Fahrradsprint sank das PCr in Biopsien des Vastus lateralis schon innerhalb der ersten 6 s um 57 %. PCr-Abbau und anaerobe Glykolyse trugen in diesem Intervall etwa gleich viel bei (Gaitanos et al.). Die Wege überlappen zeitlich. Eine allgemeine Umschaltsekunde oder eine nach Wegen getrennte Leistung in W/kg für den modellierten Unterarm ist aus diesen Messungen nicht ableitbar. Bei den dreiminütigen Fingerflexionen der erwachsenen Männer wurden zu Beginn 53 ± 12 % des ATP-Umsatzes dem PCr-Abbau und 25 ± 8 % der oxidativen Phosphorylierung zugerechnet. Am Ende deckten beide anaeroben Quellen zusammen im Mittel rund die Hälfte des ATP-Umsatzes. Die laktatbildende Glykolyse stieg in der ersten Belastungshälfte an und nahm danach leicht ab. In vivo ergab die ³¹P-MR-Spektroskopie der Fingerbeuger erwachsener Männer für dieses Protokoll folgende Spitzenraten der ATP-Bereitstellung (Mittelwert ± SD): 8,4 ± 5,7 aus dem Netto-PCr-Abbau über Kreatinkinase, 12,4 ± 4,9 aus der anaeroben Glykolyse und 5,1 ± 2,6 aus oxidativer Phosphorylierung, jeweils in mmol ATP/(L·min) geteilt durch die mechanische Leistung pro Unterarmmuskelvolumen (W/dm³). Die aus der Erholung geschätzte theoretische oxidative Kapazität betrug 21,1 ± 12,2 mmol ATP/(L·min). In enzymatisch analysierten Faserpools aus Nadelbiopsien des Vastus lateralis erwachsener Männer enthielten ruhende Typ-I-Fasern 21,6 ± 0,8 mmol ATP/kg Trockenmasse und 66 ± 3 mmol PCr/kg Trockenmasse. Für Typ-II-Fasern waren es 23,6 ± 1,3 mmol ATP/kg und 80 ± 2 mmol PCr/kg Trockenmasse (Kontrollversuch, Mittelwert ± SEM). Typ-II-Fasern hatten in dieser Biopsiestudie den größeren PCr-Vorrat. Diese Konzentrationen geben keine fasertypspezifischen Anteile an der Erholungsrate der Fingerbeuger an.",
     "einordnung_quellen": [
       {
         "werk": "Tonson et al. (2010), Journal of Applied Physiology",
@@ -176,9 +199,9 @@
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Mookerjee et al. (2017), Journal of Biological Chemistry",
-        "fundstelle": "Abb. 1 und Quantifying glycolytic and oxidative ATP production, stöchiometrische ATP-Ausbeute aus Glukose",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409486/",
+        "werk": "Tsintzas et al. (2001), Journal of Physiology",
+        "fundstelle": "Tabelle 2, Kontrollversuch in Ruhe, und Methods: Muscle sample collection and analysis",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2278942/",
         "abrufdatum": "2026-12-25"
       },
       {

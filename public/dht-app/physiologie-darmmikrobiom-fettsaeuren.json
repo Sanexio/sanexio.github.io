@@ -9,7 +9,27 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Darmmikroben fermentieren Ballaststoffe und resistente Stärke, die im Dünndarm der Verdauung entgehen. Dabei entstehen unter anderem Acetat, Propionat und Butyrat.",
   "formel": "Fermentierbares Substrat → Acetat, Propionat, Butyrat → Aufnahme und Verwertung durch den Wirt",
-  "einordnung": "Butyrat ist ein wichtiger oxidativer Brennstoff des Kolonepithels. Resorbierte Fettsäuren können über die Pfortader zur Leber gelangen. Luminale Konzentrationen spiegeln das Zusammenspiel aus Bildung, Aufnahme, Wassergehalt und Passage wider. Der Arbeitspunkt ist der gemessene Mittelwert von Propionat im peripheren Plasma gesunder Spender und beschreibt eine systemische Exposition nach der Resorption.",
+  "einordnung": "In menschlichen Autopsieproben lag die Gesamtkonzentration kurzkettiger Fettsäuren im Lumen im Mittel bei 131 mmol/kg Darminhalt im Zäkum und bei 80 mmol/kg im absteigenden Kolon. Bei isolierten Kolonozyten aus menschlichen Operationsproben entfielen mit 10 mmol/L Butyrat als einzigem zugesetztem Substrat 73 % der Sauerstoffaufnahme im aufsteigenden und 75 % im absteigenden Kolon auf Butyrat. Bei isolierten Rattenkolonozyten waren es mit 10 mmol/L Butyrat allein 86 %. Der Anteil am menschlichen Energiebedarf der Kolonozyten in vivo bleibt damit offen.",
+  "einordnung_quellen": [
+    {
+      "werk": "Cummings et al. (1987), Short chain fatty acids in human large intestine, portal, hepatic and venous blood",
+      "fundstelle": "Abstract · Gesamtkonzentration in menschlichem Zäkum und absteigendem Kolon, Darminhalt aus Autopsieproben",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3678950/",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Roediger (1980), Role of anaerobic bacteria in the metabolic welfare of the colonic mucosa in man",
+      "fundstelle": "Summary und Methods, S. 793–794 · isolierte menschliche Kolonozyten aus Operationsproben, Inkubation mit Butyrat als einzigem zugesetztem Substrat",
+      "url": "https://doi.org/10.1136/gut.21.9.793",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Roediger (1982), Utilization of nutrients by isolated epithelial cells of the rat colon",
+      "fundstelle": "Abstract · isolierte Rattenkolonozyten, Inkubation mit Butyrat als einzigem zugesetztem Substrat",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7084619/",
+      "abrufdatum": "2026-12-25"
+    }
+  ],
   "messwerte": [
     {
       "id": "scfa-regionen",

@@ -8,7 +8,30 @@
   "beziehungsart": "Kooperativität",
   "begruendung": "Die Bindungsstellen des HbA führen zu einer sigmoidalen Beziehung zwischen Sauerstoffpartialdruck und Sättigung. Der Bohr-Term verschiebt ihren Mittelpunkt.",
   "formel": "P₅₀(pH) = P₅₀,ref × 10^(b × (pHᵣₑ𝒻 − pH)) | S = 1 / (1 + (P₅₀(pH) / pO₂)^n)",
-  "einordnung": "Die Kombination verbindet das lokale pH-Milieu mit O₂-Transport bei konstant gehaltener Temperatur, CO₂- und BPG-Wirkung. Der Regler zeigt einen synthetischen Lehrvergleich. b = 0,48 erfasst den reinen pH-Term. Bei CO₂-getriebener Azidose im Gewebe unterschätzt das Modell die Rechtsverschiebung durch die konstant gehaltene direkte CO₂-Wirkung (Carbamino-Anteil).",
+  "einordnung": "Frisches menschliches Vollblut: P₅₀ 26,2 ± 0,7 mmHg bei pH 7,4, pCO₂ 40 mmHg und 37 °C. In der Hill-Näherung mit n ≈ 2,7 ist der Fit für 20–98 % Sättigung beschrieben. Für Plasma-pH setzt die Vollblutkorrektur Δlog₁₀(P₅₀)/ΔpH = −0,48 an. Bei hohem 2,3-BPG flachte die P₅₀-Zunahme im Vollblutversuch ab.",
+  "einordnung_quellen": [
+    {
+      "werk": "Cambier et al. (1996), Oxygen affinity and Bohr effect responses to 2,3-diphosphoglycerate in equine and human blood",
+      "fundstelle": "Abstract: ausschließlich Humanbefund im Frischblut bei Standardbedingungen; Plateau der P₅₀-Antwort bei experimentell erhöhter 2,3-BPG-Konzentration.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8735521/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Dash und Bassingthwaighte (2010), Blood HbO₂ and HbCO₂ Dissociation Curves",
+      "fundstelle": "Einleitung, S. 1684: Hill-Exponent und Gültigkeitsintervall des Fits für normales menschliches Blut.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2862600/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Okada et al. (1977), Evaluation of Severinghaus’ Equation and its Modification for 2,3-DPG",
+      "fundstelle": "Abstract und Korrekturgleichung: logarithmischer Plasma-pH-Term bei konstanten übrigen Korrekturvariablen im menschlichen Blut.",
+      "url": "https://doi.org/10.2170/jjphysiol.27.135",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "rueckwirkung": [
     "− Im Gewebe fördert ein pH-Abfall die Sauerstoffabgabe. Die zusätzlich verfügbare Sauerstoffmenge kann bei O₂-Mangel die Abhängigkeit von anaerobem Stoffwechsel vermindern."
   ],

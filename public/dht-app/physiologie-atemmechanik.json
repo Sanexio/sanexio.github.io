@@ -11,7 +11,37 @@
   "kinetik": "mol11Calculations.frank-starling",
   "begruendung": "Bei festem anatomischem Totraum wächst das alveoläre Frischgasvolumen affin mit dem Atemzugvolumen. mol11Calculations.frank-starling in kinetik.js rechnet dieselbe affine Kennlinie mit anderen Achsen. Compliance und Resistance werden zur passiven Zeitkonstante kombiniert.",
   "formel": "Vₐ = Vₜ − Vᴅ · τ = R × C · ΔP elastisch = Vₜ / C (Vₜ in Litern)",
-  "einordnung": "Lineares Ein-Kompartiment-Modell. Der elastische Druck gilt ohne Fluss. Die Zeitkonstante beschreibt die passive Entleerung. Das alveoläre Frischgasvolumen setzt einen vernachlässigbaren alveolären Totraum voraus. Zwerchfell, Rippenkorb und Pleura treiben beziehungsweise vermitteln die Volumenänderung. Bronchien und Bronchiolen tragen den Strömungswiderstand bei. Die Belege und die Grenzen der quantitativen Zuordnung stehen in der molekularen Kette.",
+  "einordnung": "Bei gesunden Männern (mittleres Alter 31,4 Jahre) betrug die dynamische Lungencompliance im Mittel 210 mL/cmH₂O im Sitzen und 160 mL/cmH₂O in Rückenlage. Bei gesunden Erwachsenen (47–58 Jahre) betrug die Thoraxwand-Compliance bei Entspannungsmanövern zwischen 30 und 70 % der Vitalkapazität im Mittel 190 mL/cmH₂O im Sitzen bei Normalgravitation und 340 mL/cmH₂O in Rückenlage. Bei normalgewichtigen Erwachsenen (mittleres Alter 32,5 Jahre) lag der Ösophagusdruck als Näherung für den Pleuradruck in sitzender Ruheatmung im Mittel bei −3,3 cmH₂O am Ausatmungsende und erreichte bei der Einatmung −7,0 cmH₂O. Der im Sitzen plethysmographisch gemessene Atemwegswiderstand betrug bei gesunden Erwachsenen (mittleres Alter 37 Jahre) 1,40 ± 0,35 cmH₂O·s/L (Mittelwert ± Standardabweichung).",
+  "einordnung_quellen": [
+    {
+      "werk": "Behrakis et al., Lung Mechanics in Sitting and Horizontal Body Positions (1983)",
+      "fundstelle": "S. 643, Methods, und S. 644, Tab. 1, dynamische Lungencompliance im Sitzen und in Rückenlage",
+      "url": "https://journal.chestnet.org/article/S0012-3692%2815%2941893-8/abstract",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Bettinelli et al., Effect of gravity on chest wall mechanics (2002)",
+      "fundstelle": "S. 710, Tab. 1 (Alter), und S. 713, Tab. 3 (Thoraxwand-Compliance)",
+      "url": "https://journals.physiology.org/doi/pdf/10.1152/japplphysiol.00644.2001#page=5",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Owens et al., Sitting and Supine Esophageal Pressures in Overweight and Obese Subjects (2012)",
+      "fundstelle": "S. 2355–2356, Methods und Tab. 1–2, normalgewichtige Kontrollgruppe",
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1038/oby.2012.120#page=3",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Šulc et al., Flow limitation and dyspnoea in healthy supine subjects during methacholine challenge (1999)",
+      "fundstelle": "S. 1327, Methods, Subjects und Tab. 1, plethysmographischer Ausgangswert im Sitzen",
+      "url": "https://publications.ersnet.org/content/erj/14/6/1326.full.pdf#page=2",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Sinkt die alveoläre Ventilation bei konstantem Stoffwechsel, steigt der CO₂-Partialdruck. Chemorezeptoren steigern den Atemantrieb und wirken dem CO₂-Anstieg entgegen."
   ],

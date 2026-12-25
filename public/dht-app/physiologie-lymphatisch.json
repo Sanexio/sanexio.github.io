@@ -167,7 +167,27 @@
   },
   "molekularkette": {
     "label": "CCL21-Gradient am initialen Lymphgefäß",
-    "einordnung": "Das Modell beschreibt ein normiertes Maus-Explantatprofil mit grafisch abgelesenen Ankern. Es bestimmt weder absolute Chemokinkonzentrationen noch die Wanderungsgeschwindigkeit oder den Lymphfluss beim Menschen.",
+    "einordnung": "Am initialen Lymphgefäß der Maus ist das LYVE-1-positive Kapillarendothel der Ausgangspunkt des CCL21-Profils. Die Endothelzellen enthalten CCL21-Depots, während das Chemokin in der angrenzenden dermalen Matrix gebunden vorliegt. In immungefärbten Mausohr-Explantaten ist das normierte Signal nahe der Gefäßwand am stärksten und fällt nach außen ab. Schwarz ermittelte für den exponentiellen Fit eine Abfalllänge von 54,3 ± 2,8 µm. Der Regler wählt eine Position in diesem Profil. CCR7-positive dendritische Zellen reagieren auf den Gradienten und wandern gerichtet zum Gefäß. Das Studienprofil quantifiziert das interstitielle Signal nach Abstand. Aus den Messungen lässt sich weder ein eigener Anteil der Endothelzellen und der Matrix am Signal noch ein Beitrag der nachgeschalteten Lymphknotenkapsel beziffern. Für den Menschen ergeben sich daraus keine Referenzwerte.",
+    "einordnung_quellen": [
+      {
+        "werk": "Schwarz, Quantitative Analysis of Haptotactic Cell Migration (2016)",
+        "fundstelle": "Abschnitt 3.2.3.1 und Abb. 29A–F, S. 70–72, LYVE-1- und CCL21-Immunfärbung im Mausohr-Explantat, räumliches Profil und Abfalllänge",
+        "url": "https://research-explorer.ista.ac.at/download/1129/9181/2016_Thesis_JSchwarz.pdf#page=90",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Weber et al., Interstitial dendritic cell guidance by haptotactic chemokine gradients (Science, 2013)",
+        "fundstelle": "Abstract, CCL21-Depots im Lymphendothel, immobilisierter perilymphatischer Gradient und gerichtete Migration im Mausmodell",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23329049/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Schwarz, Quantitative Analysis of Haptotactic Cell Migration (2016)",
+        "fundstelle": "Abstract, S. viii–ix, Ausrichtung dendritischer Zellen am immobilisierten CCL21-Gradienten und CCL21-Bindung an CCR7",
+        "url": "https://research-explorer.ista.ac.at/download/1129/9181/2016_Thesis_JSchwarz.pdf#page=8",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
     "messwerte": [
       {
         "id": "distance",

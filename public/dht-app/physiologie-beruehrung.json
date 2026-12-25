@@ -169,7 +169,7 @@
   ],
   "molekularkette": {
     "label": "Adaptation des Merkel-Zellstroms bei anhaltender Berührung",
-    "einordnung": "Der Fit beschreibt ausschließlich den mechanisch ausgelösten Piezo2-Strom isolierter epidermaler Merkel-Zellen der Maus bei gehaltener Eindellung. In der Ganzzellableitung fiel der Strombetrag von 370 ± 80 pA am Gipfel auf 20 ± 6 pA im späten Abschnitt (Mittelwert ± SEM), mit einer Inaktivierungszeitkonstante von 8,1 ± 1,7 ms. Im ex vivo abgeleiteten Haut-Nerven-Präparat der Maus antworteten die sensiblen Aβ-Endigungen an Tastkuppeln auch ohne Merkel-Zellen auf Eindellung. Ohne Merkel-Zellen war die Dauerantwort verkürzt, während Kontrollafferenzen über den 5-s-Reiz feuerten. Selektive Merkel-Zell-Aktivierung reproduzierte die Dauerphase. Eine quantitative Aufteilung der Afferenzantwort zwischen Merkel-Zelle und Nervenendigung lässt sich aus diesen Experimenten nicht ableiten. In mikroneurographischen Ableitungen an der unbehaarten Hand wacher Menschen reagieren SA I (Merkel-Komplexe) in kleinen, scharf begrenzten Feldern auf lokale Eindellung und feuern bei gehaltener Eindellung weiter. FA I (Meissner-Körperchen) haben ebenfalls kleine, scharf begrenzte Felder und antworten vorwiegend während der Bewegung bei Berührung, besonders empfindlich bei etwa 5–50 Hz. FA II (Pacini-Körperchen) haben große, unscharf begrenzte Felder und reagieren ebenfalls rasch adaptierend auf Bewegung, mit höherer Empfindlichkeit oberhalb etwa 50 Hz. SA II haben große Felder und antworten anhaltend auf Hautdehnung, häufig richtungsabhängig. Ruffini-Körperchen sind ein möglicher anatomischer Träger dieser Antwort, in histologischen Präparaten der menschlichen Zeigefingerbeere fanden sich jedoch nur vereinzelt entsprechende Strukturen. Die Adaptation der menschlichen Afferenzen ist hier durch ihr Verhalten während der Haltephase charakterisiert. Eine gemeinsame Zeitkonstante pro Typ und prozentuale Beiträge der vier Typen zur Tastwahrnehmung sind mit diesen Ableitungen nicht belegt.",
+    "einordnung": "In isolierten epidermalen Merkel-Zellen der Maus öffnet Hauteindellung mechanosensitive Piezo2-Kationenkanäle. In Ganzzellableitungen betrugen der Spitzenstrom 370 ± 80 pA, der späte Strom 20 ± 6 pA und die Inaktivierungszeitkonstante 8,1 ± 1,7 ms (jeweils Mittelwert ± SEM). Der Beispielzeitpunkt ist das Ende des 47-ms-Fitfensters ab dem Stromgipfel bei anhaltender Eindellung. Im Haut-Nerven-Präparat der Maus feuerten Aβ-Afferenzen an Tastkuppeln auch ohne Merkel-Zellen auf Eindellung, ihre Dauerantwort war aber verkürzt. Selektive Aktivierung der Merkel-Zellen löste die Dauerphase aus. Der prozentuale Anteil der Merkel-Zelle und der Nervenendigung am afferenten Signal ist aus diesen Versuchen nicht bestimmbar. In HEK293T-Zellkultur ergab die Patch-Clamp-Messung am exprimierten Maus-Piezo2 unter Standard-Pipettenbedingungen eine Einzelkanalleitfähigkeit von 23,7 ± 0,6 pS. In perkutane Einzelableitungen aus Medianus und Ulnaris bei wachen Menschen gingen Leitungsgeschwindigkeiten von 26–91 m/s für rasch adaptierende Tastafferenzen der unbehaarten Haut und 34–61 m/s für Pacini-Afferenzen ein. Das sind Geschwindigkeiten der Weiterleitung. Die Zweipunktschwelle betrug bei gesunden jungen Erwachsenen an den volaren Fingerkuppen im Mittel 2,6 mm. In einer separaten Untersuchung gesunder Erwachsener lag sie am unteren Rücken bei 44 ± 10 mm (Mittelwert ± SD, vertikale und horizontale Testung). Diese Verhaltensmessungen erlauben keine quantitative Zuordnung zu einem einzelnen Zelltyp.",
     "einordnung_quellen": [
       {
         "werk": "Maksimovic et al. (2014), Nature",
@@ -178,27 +178,27 @@
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Johansson und Vallbo (1979), Journal of Physiology",
-        "fundstelle": "Abstract, Feldgrenzen und Verteilung der vier Afferenztypen in der menschlichen Hand",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/439026/",
+        "werk": "Coste et al. (2015), Nature Communications",
+        "fundstelle": "Results: A Piezo2 mutant with altered conductance and ion selectivity, Supplementary Table 3",
+        "url": "https://www.nature.com/articles/ncomms8223",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Knibestöl (1975), Journal of Physiology",
-        "fundstelle": "Abstract und Results, statische Antwort bei Eindellung und Empfindlichkeit für laterale Dehnung",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1330845/",
+        "werk": "Knibestöl (1973), Journal of Physiology",
+        "fundstelle": "Abstract, perkutane Einzelableitung und Leitungsgeschwindigkeiten der RA- und PC-Afferenzen",
+        "url": "https://doi.org/10.1113/jphysiol.1973.sp010279",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Lundström (1986), Scandinavian Journal of Work, Environment & Health",
-        "fundstelle": "Abstract und Einleitung, Frequenzempfindlichkeit und Antwort während Hautbewegung bzw. konstanter Deformation",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/3775331/",
+        "werk": "Nolan (1982), Physical Therapy",
+        "fundstelle": "Abstract, volare Fingerkuppen gesunder junger Erwachsener",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7089059/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Paré, Behets und Cornu (2003), Journal of Comparative Neurology",
-        "fundstelle": "Abstract, Immunhistologie der unbehaarten Haut der distalen menschlichen Zeigefingerphalanx",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/12528190/",
+        "werk": "Luomajoki und Moseley (2011), British Journal of Sports Medicine",
+        "fundstelle": "Abstract, Zweipunktschwelle am unteren Rücken der gesunden Kontrollgruppe",
+        "url": "https://bjsm.bmj.com/content/45/5/437",
         "abrufdatum": "2026-12-25"
       }
     ],
