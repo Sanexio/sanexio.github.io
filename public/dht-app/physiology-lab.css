@@ -135,6 +135,7 @@
 .physio-measures { display: grid; gap: .35rem; }
 .physio-measures dt { font-weight: 600; }
 .physio-measures dd { margin: 0; font-variant-numeric: tabular-nums; }
+[data-einordnung-quellen] .physio-measures { overflow-wrap: anywhere; }
 
 .physio-cycle-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .physio-cycle-table caption { text-align: left; font-weight: 650; }

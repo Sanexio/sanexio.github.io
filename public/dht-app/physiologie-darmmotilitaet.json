@@ -9,7 +9,44 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Peristaltik befördert Darminhalt abwärts. Segmentierende Kontraktionen mischen den Inhalt und bringen ihn an die Schleimhaut. Im Nüchternzustand kehrt der migrierende Motorkomplex wieder.",
   "formel": "Nüchternzyklus · motorische Ruhe → unregelmäßige Kontraktionen → wandernde Phase intensiver Kontraktionen",
-  "einordnung": "Bei der Peristaltik kontrahiert die Darmwand typischerweise oral des Inhalts und relaxiert aboral. Bei der Segmentation verengen sich benachbarte Darmabschnitte wechselnd. Nach einer Mahlzeit wird das Nüchternmuster durch das Verdauungsmuster ersetzt.",
+  "einordnung": "Beim Menschen wurden langsame elektrische Wellen im Magen intraoperativ mit Serosaelektroden mit etwa 2,8 Zyklen/min und im Duodenum gesunder Erwachsener intraluminal im Mittel mit 11,73 Zyklen/min gemessen. In der Ringmuskulatur menschlicher Ileumresektate zeigten intrazelluläre Mikroelektroden in vitro etwa 9–10 Zyklen/min.\n\nBeim wandernden Motorkomplex in der Nüchternphase folgt auf die motorische Ruhe (Phase I) unregelmäßige Kontraktionsaktivität (Phase II) und dann eine fortgeleitete Front regelmäßiger Kontraktionen (Phase III). Bei gesunden Erwachsenen betrugen die mittleren Phasendauern in der hochauflösenden Dünndarmmanometrie 11,9, 72,5 und 4,9 Minuten.\n\nBei gesunden Erwachsenen betrug die Passagezeit der zuerst geschluckten gasmessenden Kapsel im Tandemversuch im Dünndarm im Median 4,4 Stunden (Interquartilsabstand 3,4–5,0) und im Kolon 20,2 Stunden (16,4–38,7).",
+  "einordnung_quellen": [
+    {
+      "werk": "Detailed Measurements of Gastric Electrical Activity and Their Implications on Inverse Solutions (2009)",
+      "fundstelle": "Methods, Results und Tabelle I: intraoperative serosale Aufzeichnung langsamer Wellen im Magen.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4076344/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Christensen, Schedl und Clifton (1964), The Basic Electrical Rhythm of the Duodenum in Normal Human Subjects and in Patients with Thyroid Disease",
+      "fundstelle": "Methods und Results, S. 1662, Abb. 5: intraluminale Registrierung im Duodenum gesunder Erwachsener.",
+      "url": "https://jci.org/articles/view/105041",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Electrophysiological and Mechanical Characteristics in Human Ileal Motility (2015)",
+      "fundstelle": "Abstract und Results, Electrophysiological intracellular recordings of membrane potential, Abb. 2A: intrazelluläre Mikroelektroden in der Ringmuskulatur von Ileumresektaten.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637356/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Alcalá-González et al. (2024), High-resolution versus conventional manometry for the diagnosis of small bowel motor dysfunction",
+      "fundstelle": "Methodik zur Phasendefinition und Tabelle 2, Spalte Healthy subjects / High resolution: mittlere Dauer der Nüchternphasen.",
+      "url": "https://doi.org/10.1111/nmo.14907",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Thwaites et al. (2022), Comparison of gastrointestinal landmarks using the gas-sensing capsule and wireless motility capsule",
+      "fundstelle": "Tabelle 5, Tandem gas-sensing capsule cohort, Capsule 1: regionaler Transit bei gesunden Erwachsenen, Median und Interquartilsabstand.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9826325/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "messwerte": [
     {
       "id": "mmc-zyklusdauer",

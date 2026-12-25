@@ -113,7 +113,7 @@
   "katalogluecken": [],
   "molekularkette": {
     "label": "SGLT2-Sättigung im proximalen Tubulus",
-    "einordnung": "In menschlichen Nierenschnitten sitzt SGLT2 am luminalen Bürstensaum proximaler Tubulusepithelzellen in S1/S2, SGLT1 im nachgeschalteten S3. In spannungsgeklemmten humanen HEK293T-Zellen mit jeweils einem der beiden Transporter beträgt die Na⁺-Glukose-Kopplung 1:1 für SGLT2 und 2:1 für SGLT1. SGLT1 kann dadurch bei gleichem Natriumgradienten und Membranpotenzial Glukose gegen einen stärkeren Konzentrationsgradienten aufnehmen. Die scheinbaren Glukose-Halbsättigungskonzentrationen (K₀․₅) bei 37 °C und −60 mV betragen 4,9 ± 0,6 mmol/L für SGLT2 und 1,8 ± 0,2 mmol/L für SGLT1 (Mittelwert ± Standardfehler).\n\nAus In-vivo-Nierenfunktionsmessungen und Knockout-Vergleichen bei euglykämischen Mäusen wurden ohne SGLT2-Hemmung etwa 97 % der filtrierten Glukose SGLT2 und 3 % SGLT1 zugerechnet. Das stützt die Rollen des frühen Abschnitts (S1/S2 gemeinsam) bei der Hauptresorption und des späten Abschnitts (S3) bei der Restaufnahme. Getrennte Prozentsätze für S1 und S2 sowie eine quantitative Aufteilung beim gesunden Menschen sind damit unbelegt. In Rattennierenpräparaten waren GLUT2 und GLUT1 basolateral im frühen Tubulus nachweisbar, im späten nur GLUT1. Das stützt den erleichterten Glukoseausstrom zur Blutseite. Die jeweiligen Flussanteile beim Menschen sind unbelegt.\n\nDie Rechnung liefert den SGLT2-Kotransportstrom einer spannungsgeklemmten HEK293T-Beispielzelle. Als Näherung für die Glukosekonzentration im frischen Filtrat dient der Median von 5,1 mmol/L im Nüchternplasma junger Erwachsener ohne Diabetes.",
+    "einordnung": "In menschlichen Nierenschnitten sitzt SGLT2 am luminalen Bürstensaum proximaler Tubulusepithelzellen in S1/S2, SGLT1 im nachgeschalteten S3. Aus Umkehrpotentialen in humanen HEK293T-Zellen mit jeweils einem der beiden Transporter bestimmten Hummel et al. die Na⁺-Glukose-Kopplung: 1:1 für SGLT2 und 2:1 für SGLT1. SGLT1 kann dadurch bei gleichem Natriumgradienten und Membranpotenzial Glukose gegen einen stärkeren Konzentrationsgradienten aufnehmen. Die scheinbaren Glukose-Halbsättigungskonzentrationen (K₀․₅) bei 37 °C und −60 mV betragen 4,9 ± 0,6 mmol/L für SGLT2 und 1,8 ± 0,2 mmol/L für SGLT1 (Mittelwert ± Standardfehler).\n\nAus In-vivo-Nierenfunktionsmessungen und Knockout-Vergleichen bei euglykämischen Mäusen wurden ohne SGLT2-Hemmung etwa 97 % der filtrierten Glukose SGLT2 und 3 % SGLT1 zugerechnet. Das stützt die Rollen des frühen Abschnitts (S1/S2 gemeinsam) bei der Hauptresorption und des späten Abschnitts (S3) bei der Restaufnahme. Getrennte Prozentsätze für S1 und S2 sowie eine quantitative Aufteilung beim gesunden Menschen sind damit unbelegt. In Rattennierenpräparaten waren GLUT2 und GLUT1 basolateral im frühen Tubulus nachweisbar, im späten nur GLUT1. Das stützt den erleichterten Glukoseausstrom zur Blutseite. Bei Mäusen führte die renale Glut2-Deletion zu Glukosurie. Die jeweiligen Flussanteile von GLUT1 und GLUT2 beim Menschen sind unbelegt. In Schnitten gesunder menschlicher Nieren wurde die Na⁺/K⁺-ATPase basolateral in proximalen Tubulusepithelzellen nachgewiesen. Sie hält durch Na⁺-Ausstrom den einwärts gerichteten Na⁺-Gradienten für die luminale Glukoseaufnahme aufrecht. Der Pumpenbeitrag wurde in der SGLT2-Strommessung nicht separat bestimmt.\n\nDie Rechnung liefert den SGLT2-Kotransportstrom einer spannungsgeklemmten HEK293T-Beispielzelle. Als Näherung für die Glukosekonzentration im frischen Filtrat dient der Median von 5,1 mmol/L im Nüchternplasma junger Erwachsener ohne Diabetes.",
     "einordnung_quellen": [
       {
         "werk": "Vrhovac et al. (2015), Localizations of Na(+)-D-glucose cotransporters SGLT1 and SGLT2 in human kidney and of SGLT1 in human small intestine, liver, lung, and heart",
@@ -143,6 +143,24 @@
         "werk": "Fasting plasma glucose in young adults free of diabetes is associated with cognitive function in midlife",
         "fundstelle": "Tabelle 1 und Results: mediane Nüchtern-Plasmaglukose beim Ausgangsbesuch.",
         "url": "https://academic.oup.com/eurpub/article/28/3/496/4621431",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Apical Plasma Membrane Mispolarization of NaK-ATPase in Polycystic Kidney Disease Epithelia Is Associated with Aberrant Expression of the β2 Isoform",
+        "fundstelle": "Results, Abb. 1A: basolaterale Immunfärbung in normalen menschlichen Nierenschnitten, einschließlich proximaler Tubuli.",
+        "url": "https://ajp.amjpathol.org/article/S0002-9440%2810%2964726-8/fulltext",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Proximal Tubule Potential Difference: Dependence on Glucose, HCO3, and Amino Acids",
+        "fundstelle": "Abstract und Results: Na⁺-Pumpenhemmung mit badseitigem Ouabain und glukoseabhängige Potentialdifferenz in isolierten perfundierten proximalen Tubuli des Kaninchens.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC302399/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Loss of function of renal Glut2 reverses hyperglycaemia and normalises body weight in mouse models of diabetes and obesity",
+        "fundstelle": "Results und Abb. 1: induzierbare renale Glut2-Deletion und Glukosurie im Mausmodell.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9081162/",
         "abrufdatum": "2026-12-25"
       }
     ],

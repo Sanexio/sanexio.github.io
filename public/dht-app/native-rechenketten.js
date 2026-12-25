@@ -1,3 +1,4 @@
+import { appendEinordnungQuellen } from './physiologie-einordnung-quellen.js';
 import { homoeostaseBerechnen } from './native-homoeostase.js';
 import { physiologyChart } from './physiologie-diagramm.js';
 import { restMap } from './physiologie-ruhewerte.js';
@@ -178,7 +179,9 @@ export function mountRechenkette(panel, model) {
   const chartNodes = chart ? [chart.figure] : [];
   panel.replaceChildren(element('h3', model.label), close,
     element('p', model.beziehungsart + ' · ' + model.form), element('p', model.begruendung),
-    element('p', model.einordnung), element('p', model.formel), list,
+    element('p', model.einordnung));
+  appendEinordnungQuellen(panel, model.einordnung_quellen);
+  panel.append(element('p', model.formel), list,
     ...chartNodes, result, model.form === 'Regelkreis'
       ? renderRegelkreis(element, [axis.label, output.label], model.rueckwirkung)
       : element('p', model.rueckwirkung.join(' ')), feedbackSource);

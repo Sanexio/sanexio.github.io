@@ -165,7 +165,7 @@
   ],
   "molekularkette": {
     "label": "Wasserdiffusion durch die lipidhaltige Hornschicht",
-    "einordnung": "In der Epidermis bildet die Hornschicht die wichtigste Diffusionsbarriere für Wasser. Keratinreiche Korneozyten bilden die Ziegel, extrazelluläre Lamellen aus Ceramiden, Cholesterin und langkettigen freien Fettsäuren den Mörtel. Permeabilitätsanalysen an menschlicher Hornschicht schreiben den überwiegenden Diffusionswiderstand der Lipidmatrix zu. Korneozyten nehmen Wasser auf und quellen, tragen nach diesen Analysen aber weniger zum Widerstand bei. Eine direkt gemessene prozentuale Aufteilung zwischen beiden Komponenten ist in diesen Untersuchungen nicht belegt. Menschliche Körnerzellen beliefern die Lamellen über ABCA12 und lamelläre Granula mit Lipidvorstufen. Das ist ein Beitrag zum Aufbau der Barriere, dessen Anteil am gemessenen Wasserverlust die Lokalisationsstudie nicht quantifiziert.\n\nBei gesunden jungen Erwachsenen betrug der transepidermale Wasserverlust (TEWL) in vivo im Mittel ± Standardabweichung 9,69 ± 2,94 am volaren Unterarm, 15,16 ± 5,28 an der Wange und 49,32 ± 14,55 an der Handfläche, jeweils in g/(m²·h). Bei den menschlichen Tape-Stripping-Pilotmessungen dienten rund 10 µm und 8,0 g/(m²·h) vor Abtrag als Ausgangswerte für die Lehrrechnung. Die verbleibenden 2,5 µm sind eine Abtragsbedingung. Die Rechnung behandelt die Hornschicht als homogene Diffusionsbarriere mit konstantem Konzentrationsgefälle. Die Ergebnisgrenzen beziehen sich auf Ausgangsmittel und beobachtetes Maximum der Abtragsmessungen.",
+    "einordnung": "In der Epidermis bildet die Hornschicht die wichtigste Diffusionsbarriere für Wasser. Keratinreiche Korneozyten bilden die Ziegel, extrazelluläre Lamellen aus Ceramiden, Cholesterin und langkettigen freien Fettsäuren den Mörtel. Modellrechnungen aus Sorptions- und Permeabilitätsdaten menschlicher Hornschicht schreiben den überwiegenden Diffusionswiderstand der Lipidmatrix zu. Korneozyten nehmen Wasser auf und quellen, tragen nach diesen Analysen aber weniger zum Widerstand bei. Eine direkt gemessene prozentuale Aufteilung zwischen beiden Komponenten ist in diesen Untersuchungen nicht belegt. Norlén et al. schätzten in Lipidextrakten menschlicher Hornschicht vom Handgelenk und oberen Unterarm das molare Verhältnis Ceramide zu Cholesterin zu gesättigten langkettigen freien Fettsäuren auf 37:32:16. Weitere 15 Mol-% entfielen auf Cholesterinester. Die Anteile stammen aus Flüssigchromatographie mit Lichtstreudetektion und Gaschromatographie der Fettsäurefraktion. Sie beschreiben die Lipidzusammensetzung. Für die einzelnen Lipidklassen lässt sich daraus kein Anteil am Wasserverlust ableiten. Menschliche Körnerzellen beliefern die Lamellen über ABCA12 und lamelläre Granula mit Lipidvorstufen. Das ist ein Beitrag zum Aufbau der Barriere, dessen Anteil am gemessenen Wasserverlust die Lokalisationsstudie nicht quantifiziert.\n\nIn den Korneozyten tragen hygroskopische Filaggrin-Abbauprodukte wie Pyrrolidoncarbonsäure zur Wasserbindung bei. Bei Menschen mit atopischer Dermatitis ergaben konfokale Raman-Mikrospektroskopie und HPLC nach Tape-Stripping an unbefallener volarer Unterarmhaut niedrigere NMF-Gehalte bei Trägern von Filaggrin-Nullvarianten. Der Anteil dieses Mechanismus am Wassergehalt gesunder menschlicher Hornschicht oder am berechneten Wasserfluss ist damit nicht quantifizierbar.\n\nBei gesunden jungen Erwachsenen betrug der transepidermale Wasserverlust (TEWL) in vivo mit dem Tewameter TM 300 im Mittel ± Standardabweichung 9,69 ± 2,94 am volaren Unterarm, 15,16 ± 5,28 an der Wange und 49,32 ± 14,55 an der Handfläche, jeweils in g/(m²·h). Für die Lehrrechnung dienten die Ausgangsmittel am menschlichen Innenunterarm aus der Tape-Stripping-Pilotmessreihe: 10,0 µm mit dem konfokalen Lasermikroskop VivaScope1500 Multi und 8,0 g/(m²·h) mit dem Tewameter TM Hex. Die verbleibenden 2,5 µm sind eine Abtragsbedingung. Die Rechnung behandelt die Hornschicht als homogene Diffusionsbarriere mit konstantem Konzentrationsgefälle. Die Ergebnisgrenzen beziehen sich auf Ausgangsmittel und beobachtetes Maximum der Abtragsmessungen. Die Werte für gesunde, intakte Haut sind bei der Einordnung deshalb jeweils auf die Messstelle zu beziehen.",
     "einordnung_quellen": [
       {
         "werk": "Micron-scale assessment of molecular lipid organization in human stratum corneum using microprobe X-ray diffraction",
@@ -192,15 +192,27 @@
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Montero-Vilchez et al., Cutaneous homeostasis and epidermal barrier function in a young healthy Caucasian population",
-        "fundstelle": "Tabelle 2: TEWL-Mittelwerte und Standardabweichungen an Wange, volarem Unterarm und Handfläche.",
+        "werk": "Espinosa-Rueda et al. (2021), Cutaneous homeostasis and epidermal barrier function in a young healthy Caucasian population",
+        "fundstelle": "Materials and methods und Tabelle 2: Tewameter TM 300, TEWL-Mittelwerte und Standardabweichungen an Wange, volarem Unterarm und Handfläche.",
         "url": "https://stm.cairn.info/article/EJD_312_0176/pdf?lang=en",
         "abrufdatum": "2026-12-25"
       },
       {
         "werk": "An Alternative Approach Based on Skin Electrical Impedance to Determine Transepidermal Water Loss for Skin Barrier Function Assessments",
-        "fundstelle": "Discussion: Hornschichtdicke und TEWL vor und nach Tape-Stripping.",
-        "url": "https://ousar.lib.okayama-u.ac.jp/files/public/6/69310/20250905142854630531/fulltext.pdf",
+        "fundstelle": "Abschnitte 3.1, 3.3 und 5: Innenunterarm, VivaScope1500 Multi, Tewameter TM Hex und Pilotwerte vor und nach Tape-Stripping.",
+        "url": "https://link.springer.com/article/10.1007/s40846-025-00967-y",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Norlén et al. (1999), Inter- and intra-individual differences in human stratum corneum lipid content related to physical parameters of skin barrier function in vivo",
+        "fundstelle": "Abstract: korrigierte molare Lipidzusammensetzung menschlicher Hornschicht, HPLC mit Lichtstreudetektion und GC/MS/FID für freie Fettsäuren, Vergleich Handgelenk und oberer Unterarm.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9886267/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Determination of natural moisturizing factors in the skin: Raman microspectroscopy versus HPLC",
+        "fundstelle": "Einleitung, Methods und Results: hygroskopische Filaggrin-Abbauprodukte, NMF-Messung am unbefallenen volaren Unterarm bei Menschen mit atopischer Dermatitis, Vergleich nach FLG-Genotyp.",
+        "url": "https://www.tandfonline.com/doi/pdf/10.1080/1354750X.2016.1256428",
         "abrufdatum": "2026-12-25"
       }
     ],

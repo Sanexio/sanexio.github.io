@@ -1,3 +1,4 @@
+import { appendEinordnungQuellen } from './physiologie-einordnung-quellen.js';
 import { fachthemen } from './physiologie-datensaetze.js';
 import { physiologyChart } from './physiologie-diagramm.js';
 
@@ -78,9 +79,10 @@ export function mountPhysiologyTopic(panel, model) {
   close.type = 'button';
   close.dataset.physioClose = '';
   panel.replaceChildren(node('h3', model.label), close);
-  for (const text of [model.begruendung, model.einordnung, model.formel]) {
-    if (text) panel.append(node('p', text));
-  }
+  if (model.begruendung) panel.append(node('p', model.begruendung));
+  if (model.einordnung) panel.append(node('p', model.einordnung));
+  appendEinordnungQuellen(panel, model.einordnung_quellen);
+  if (model.formel) panel.append(node('p', model.formel));
   for (const diagram of model.diagramme ?? []) panel.append(renderDiagram(diagram));
 
   for (const [label, rows] of [['Messwerte', model.messwerte], ['Modellergebnisse', model.ergebnisse]]) {

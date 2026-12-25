@@ -1,3 +1,4 @@
+import { appendEinordnungQuellen } from './physiologie-einordnung-quellen.js';
 import { calculate } from './native-rechenketten.js';
 import { openMolecular } from './molekular/ansicht.js';
 import { physiologyChart } from './physiologie-diagramm.js';
@@ -70,6 +71,7 @@ export function mountMolekulareRechenkette(panel, model, openStructure) {
   const details = element('details');
   details.open = true;
   details.append(element('summary', chain.label), element('p', chain.einordnung));
+  appendEinordnungQuellen(details, chain.einordnung_quellen);
 
   const steps = element('ol');
   for (const step of chain.rechenweg) {
