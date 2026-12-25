@@ -177,7 +177,7 @@
   ],
   "molekularkette": {
     "label": "Kalziumabhängiger ANO1-Strom am Schrittmacher der Darmmuskulatur",
-    "einordnung": "Der Arbeitspunkt gehört zur experimentellen Ca²⁺-Stimulation von Maus-ANO1 in Inside-out-Patches transfizierter humaner HEK293-Zellen. Der Quotient gibt den Anteil am Maximalstrom unter diesen Versuchsbedingungen an. Die normierte Skala liefert keinen klinischen Referenzbereich für Darmmotilität.\n\nMyenterische Cajal-Zellen zwischen Ring- und Längsmuskulatur geben den elektrischen Takt vor. ANO1 wurde in Cajal-Zellen menschlicher Dünndarmresektate lokalisiert. Im präparierten Dünndarm neonataler Tmem16a-Knockout-Mäuse fehlten die langsamen Wellen trotz erhaltener Cajal-Netze. Humanmessungen mit intraluminaler Elektrode ergaben im Übergang Duodenum–Jejunum am Treitz-Band 11,80 langsame Wellen/min und weiter aboral bei 225–239 cm ab Zahnreihe 9,39/min. Im isolierten terminalen Ileum des Menschen wurden im Organbad 6,17 myogene Kontraktionen/min gemessen. Dieser mechanische Messwert ist präparatspezifisch.\n\nGlatte Ringmuskelzellen verengen das Lumen, Längsmuskelzellen verkürzen das Segment. Enterische Neurone des Plexus myentericus koordinieren fortgeleitete Muster. Im isolierten terminalen Ileum traten niederschwellige myogene Wellen in allen 14 Präparaten auf, größere fortgeleitete Kontraktionsgruppen in 5 davon. Lidocain hob die Gruppen auf, die myogenen Wellen blieben erhalten. Peristaltische Fortleitung dient dem Transport, lokale Segmentation der Durchmischung. In der humanen Dünndarmmanometrie nahm nach der Mahlzeit die nicht fortgeleitete segmentale Aktivität zu. Nüchtern zeigte die antroduodenale Manometrie gesunder Männer mittlere MMC-Zyklen von 80,5 min nach duodenalem und 156,1 min nach antralem Beginn der Phase III. Die Befunde erlauben keine prozentuale Aufteilung des ANO1-Stroms nach Darmabschnitt oder Zellpopulation und keine Aufteilung der Motilität nach Muskelschicht oder Zelltyp.",
+    "einordnung": "Der Arbeitspunkt gehört zur experimentellen Ca²⁺-Stimulation von Maus-ANO1 in Inside-out-Patches transfizierter humaner HEK293-Zellen. Der Quotient gibt den Anteil am Maximalstrom unter diesen Versuchsbedingungen an. Die normierte Skala liefert keinen klinischen Referenzbereich für Darmmotilität.\n\nMyenterische Cajal-Zellen zwischen Ring- und Längsmuskulatur geben den elektrischen Takt vor. ANO1 wurde in Cajal-Zellen menschlicher Dünndarmresektate lokalisiert. Im präparierten Dünndarm neonataler Tmem16a-Knockout-Mäuse fehlten die langsamen Wellen trotz erhaltener Cajal-Netze. HCN-Kanäle tragen in kultivierten Cajal-Zellen des Mauskolons zur Regulation der Schrittmacherfrequenz bei. In kultivierten Cajal-Zellen des Mausdünndarms blieben die Schrittmacherpotenziale unter HCN-Blockade unverändert. Humanmessungen mit intraluminaler Elektrode ergaben im Übergang Duodenum–Jejunum am Treitz-Band 11,80 langsame Wellen/min und weiter aboral bei 225–239 cm ab Zahnreihe 9,39/min. Im isolierten terminalen Ileum des Menschen wurden im Organbad 6,17 myogene Kontraktionen/min gemessen. Dieser mechanische Messwert ist präparatspezifisch.\n\nGlatte Ringmuskelzellen verengen das Lumen, Längsmuskelzellen verkürzen das Segment. In glatter Muskulatur aus dem Mausjejunum lieferte der L-Typ-Kanal CaV1.2 den Hauptanteil des für die Kontraktion benötigten Ca²⁺-Einstroms der Kontrolltiere. Nach muskelspezifischer Ausschaltung fehlten rhythmische Darmkontraktionen. Ca²⁺-Calmodulin aktiviert in glatten Muskelzellen MLCK, die die regulatorische Myosin-Leichtkette phosphoryliert. Im isolierten Mausileum schwächte der muskelspezifische MLCK-Verlust die peristaltische Kraft. Die glatten Ringmuskelzellen des Ösophagus dienen in der Kette als Vergleich für die kontraktile Muskulatur. Ein Anteil dieser Zellen am berechneten ANO1-Strom ist nicht belegt.\n\nEnterische Neurone des Plexus myentericus koordinieren fortgeleitete Muster. Im isolierten Mausileum vermitteln M₂- und M₃-Rezeptoren den erregenden cholinergen Anteil. Nach gleichzeitigem Ausfall beider Rezeptoren entfiel die cholinerge Kontraktion. Im isolierten Längsmuskel-Plexus-Präparat des Meerschweinchenileums trägt NO zur neurogenen Relaxation bei. Intrazelluläre Ableitungen an der Ringmuskulatur desselben Darmabschnitts stützen unter pharmakologischer Isolation einen gemeinsamen Beitrag von VIP und NO zum langsamen inhibitorischen Potenzial. Ein getrennter Anteil von VIP und NO an der menschlichen Dünndarmmotilität ist daraus nicht ableitbar. Im isolierten terminalen Ileum traten niederschwellige myogene Wellen in allen 14 Präparaten auf, größere fortgeleitete Kontraktionsgruppen in 5 davon. Lidocain hob die Gruppen auf, die myogenen Wellen blieben erhalten. Peristaltische Fortleitung dient dem Transport, lokale Segmentation der Durchmischung. In der humanen Dünndarmmanometrie nahm nach der Mahlzeit die nicht fortgeleitete segmentale Aktivität zu. Nüchtern zeigte die antroduodenale Manometrie gesunder Männer mittlere MMC-Zyklen von 80,5 min nach duodenalem und 156,1 min nach antralem Beginn der Phase III. Die Befunde erlauben keine prozentuale Aufteilung des ANO1-Stroms nach Darmabschnitt oder Zellpopulation und keine Aufteilung der Motilität nach Muskelschicht oder Zelltyp.",
     "messwerte": [
       {
         "id": "calcium",
@@ -434,6 +434,42 @@
         "werk": "Luiking et al. (1998), Migrating motor complex cycle duration is determined by gastric or duodenal origin of phase III",
         "fundstelle": "Abstract und Results, antroduodenale Manometrie und mittlere Zyklusdauer nach Ursprung der Phase III",
         "url": "https://pubmed.ncbi.nlm.nih.gov/9843759/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "The possible roles of hyperpolarization-activated cyclic nucleotide channels in regulating pacemaker activity in colonic interstitial cells of Cajal",
+        "fundstelle": "Results, Abb. 3–8, HCN in kultivierten Maus-ICC aus Kolon und Dünndarm",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4048466/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Wegener et al. (2006), Control of intestinal motility by the Ca(v)1.2 L-type calcium channel in mice",
+        "fundstelle": "Abstract, muskelspezifische Inaktivierung, Kontraktionen und Kalziumeinstrom im Mausjejunum",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16636102/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "He et al. (2008), Myosin light chain kinase is central to smooth muscle contraction and required for gastrointestinal motility in mice",
+        "fundstelle": "Einleitung, Ca²⁺-Calmodulin und Myosinphosphorylierung, Abb. 3, Mausileum nach muskelspezifischer MLCK-Deletion",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2648853/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Roles of M2 and M3 muscarinic receptors in cholinergic nerve-induced contractions in mouse ileum studied with receptor knockout mice",
+        "fundstelle": "Abstract und Results, Feldstimulation isolierter Ileumsegmente von Einzel- und Doppel-Knockout-Mäusen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2014632/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "R-type Ca2+ channels couple to inhibitory neurotransmission to the longitudinal muscle in the guinea pig ileum",
+        "fundstelle": "Abstract und Results, NO-Synthase-Hemmung im Längsmuskel-Plexus-Präparat",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5332280/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Nitric oxide involvement in the peptide VIP-associated inhibitory junction potential in the guinea-pig ileum",
+        "fundstelle": "Abstract, intrazelluläre Ableitungen aus der Ringmuskulatur und pharmakologische Isolation des langsamen inhibitorischen Potenzials",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1175268/",
         "abrufdatum": "2026-12-25"
       }
     ]

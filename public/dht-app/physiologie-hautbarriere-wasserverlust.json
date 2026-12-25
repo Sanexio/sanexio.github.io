@@ -9,7 +9,37 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "Die Hornschicht begrenzt den passiven Wasserfluss nach außen. Korneozyten liegen in einer Matrix aus geordneten Lipidlamellen mit Ceramiden, Cholesterin und freien Fettsäuren.",
   "formel": "Transepidermaler Wasserverlust (TEWL) = passiver Wasserfluss pro Hautfläche",
-  "einordnung": "Die Messung erfasst den Wasserdampfgradienten über der Haut. Messstelle, Temperatur, Luftfeuchte und Schweiß können das Signal beeinflussen. Bei reproduzierbaren Bedingungen kann ein höherer TEWL auf eine durchlässigere Barriere hinweisen.",
+  "einordnung": "Bei gesunden Erwachsenen ergab konfokale Raman-Spektroskopie in vivo eine mittlere scheinbare Hornschichtdicke von 16,8 µm an der Wange, 22,6 µm am volaren Unterarm, 29,3 µm am Handrücken und 173,0 µm an der Handfläche. In Safranin-gefärbten Kryoschnitten normaler menschlicher Haut zählte man im Mittel 9 Zelllagen im Gesicht, 10 am Hals, 12 an der Kopfhaut, 13 am Rumpf, 15 an den Extremitäten und 47 an Handflächen und Fußsohlen zusammen.\n\nKonfokale Raman-Profile gesunder menschlicher Haut in vivo zeigten am volaren Arm einen Anstieg des Wassergehalts von etwa 30 Gewichtsprozent an der Oberfläche auf etwa 65 Gewichtsprozent in rund 15 µm Tiefe. Am Daumenballen stieg der Wassergehalt im Übergang zur lebenden Epidermis in 80–120 µm Tiefe von etwa 40 auf 60 Gewichtsprozent.\n\nBei gesunden Erwachsenen schätzten Lamke et al. den unmerklichen Wasserverlust über die gesamte Haut aus lokalen Wasserdampfdruckgradienten. Für eine unbekleidete Person in Ruhe mit 1,75 m² Körperoberfläche ergab die Hochrechnung bei 30 % relativer Luftfeuchte im Mittel 381 ml/Tag bei 22 °C, 526 ml/Tag bei 27 °C und 695 ml/Tag bei 30 °C.",
+  "einordnung_quellen": [
+    {
+      "werk": "Egawa, Hirao und Takahashi (2007), In vivo estimation of stratum corneum thickness from water concentration profiles obtained with Raman spectroscopy",
+      "fundstelle": "Abstract und Ergebnisse zur Körperstellenvariation bei gesunden Erwachsenen, scheinbare Dicke aus dem Wasserprofil in vivo.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17225007/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Ya-Xian, Suetake und Tagami (1999), Number of cell layers of the stratum corneum in normal skin",
+      "fundstelle": "Abstract, mikroskopische Zählung in Safranin-gefärbten Kryoschnitten normaler Haut verschiedener Körperstellen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10552214/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Caspers et al. (2001), In vivo confocal Raman microspectroscopy of the skin: noninvasive determination of molecular concentration profiles",
+      "fundstelle": "Data Analysis zur Umrechnung in Gewichtsprozent, Abb. 5a und 5b und Discussion, S. 440–441, volarer Arm und Daumenballen.",
+      "url": "https://pure.eur.nl/ws/files/46618555/2001_Caspers-_JID-Raman_profiles.pdf",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Lamke, Nilsson und Reithner (1977), Insensible perspiration from the skin under standardized environmental conditions",
+      "fundstelle": "Abstract, lokale Wasserdampfdruckgradienten und Hochrechnung des kutanen Tagesverlusts bei drei Umgebungstemperaturen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/616059/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "messwerte": [
     {
       "id": "tewl-unterarm",

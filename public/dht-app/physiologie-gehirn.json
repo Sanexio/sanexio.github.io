@@ -5,7 +5,65 @@
   ],
   "id": "gehirn",
   "label": "Gehirn und Nervensystem",
-  "einordnung": "Der posteriore Alpharhythmus charakterisiert entspannte Wachheit. Pupillenreaktion und zerebrale Autoregulation stabilisieren den Lichteinfall beziehungsweise die Hirndurchblutung über unterschiedliche Signalwege.",
+  "einordnung": "Bei der Obduktion Erwachsener ohne Hirnerkrankung betrug die mittlere Hirnmasse 1.336 g bei Männern und 1.198 g bei Frauen. In vier postmortalen Gehirnen erwachsener Männer ergab die Kernzählung mit dem isotropen Fraktionator im Mittel 86,1 Milliarden NeuN-positive (neuronale) und 84,6 Milliarden NeuN-negative (nichtneuronale) Zellen. Von den Neuronen entfielen 80,2 % auf das Kleinhirn und 19,0 % auf den Großhirnkortex einschließlich seiner weißen Substanz. Eine separate stereologische Zählung am postmortalen menschlichen Neokortex ergab im Mittel 27,9 Milliarden Gliazellen bei Frauen und 38,9 Milliarden bei Männern. Die nichtneuronale Gesamtzahl umfasst auch andere Zellen und erlaubt daher keine Glia-Gesamtzahl. In liegender Ruhe lag die globale Hirndurchblutung gesunder junger Männer bei 54 ± 12 ml/(100 g·min) (Mittelwert ± SD, Lachgasverfahren). In einem Organmodell für gesunde Erwachsene entfielen rund 23 % des geschätzten Ganzkörper-Ruheumsatzes auf das Gehirn. Grundlage waren die MRT-basierte Hirnmasse und ein angesetzter massenspezifischer Energieumsatz. Die Studie weist keine Anteile einzelner Hirnzelltypen am Ruheumsatz aus. Im menschlichen Ruhe-EEG ist die posteriore Alpha-Aktivität bei geschlossenen Augen stärker. Melanopsinhaltige retinale Ganglienzellen tragen vor allem zur anhaltenden Pupillenverengung nach Lichtende bei. Nach einem experimentellen Blutdruckabfall zeigte der transkranielle Doppler bei wachen Menschen eine autoregulatorische Erholung der Flussgeschwindigkeit in der mittleren Hirnarterie.",
+  "einordnung_quellen": [
+    {
+      "werk": "Hartmann et al. (1994), Normalgewicht des Gehirns bei Erwachsenen",
+      "fundstelle": "Abstract, mittlere Hirnmasse Erwachsener in der Obduktionsserie ohne Hirnerkrankung.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8072950/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Azevedo et al. (2009), Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain",
+      "fundstelle": "Materials and Methods: Subjects und Isotropic Fractionation. Abb. 2, NeuN-positive und NeuN-negative Kerne und regionale Verteilung der Neurone. Medulla oblongata ausgeschlossen.",
+      "url": "https://gwern.net/doc/psychology/neuroscience/2009-azevedo.pdf#page=5",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Pelvig et al. (2008), Neocortical glial cell numbers in human brains",
+      "fundstelle": "Methods: Stereologie am postmortalen Neokortex. Results und Discussion: Gesamtzahlen der neokortikalen Gliazellen nach Geschlecht.",
+      "url": "https://www.scribd.com/document/830533425/cantidad-de-glia-en-en-nervioso-humanopelvig2008",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Kety & Schmidt (1948), The nitrous oxide method for the quantitative determination of cerebral blood flow in man",
+      "fundstelle": "S. 482, Normalwerte: 34 Messungen bei 14 gesunden jungen Männern in liegender Ruhe. Streuung zwischen Personen.",
+      "url": "https://dm5migu4zj3pb.cloudfront.net/manuscripts/101000/101994/JCI48101994.pdf#page=7",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Gallagher et al. (1998), Organ-tissue mass measurement allows modeling of REE and metabolically active tissue mass",
+      "fundstelle": "Gl. 4, Tabelle 4 und Results: REE. Quotient aus mittlerer MRT-Hirnmasse (1,58 kg) mal angesetztem spezifischem Umsatz (1.008 kJ/(kg·Tag)) und modelliertem mittlerem Gesamtruheumsatz (6.962 kJ/Tag). Abb. 4 zeigt die relativen Organbeiträge.",
+      "url": "https://www.academia.edu/112025486/Organ_tissue_mass_measurement_allows_modeling_of_REE_and_metabolically_active_tissue_mass",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Wu et al. (2010), Reactivity of hemodynamic responses and functional connectivity to different states of alpha synchrony",
+      "fundstelle": "Abstract und Results, posteriorer Alpha-Anteil bei simultaner EEG-fMRT in Ruhe mit offenen und geschlossenen Augen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20510374/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Gamlin et al. (2007), Human and macaque pupil responses driven by melanopsin-containing retinal ganglion cells",
+      "fundstelle": "Abstract, anhaltende menschliche Pupillenverengung nach Lichtende und ergänzender pharmakologischer Nachweis beim Makaken.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17320141/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens) und Makake"
+    },
+    {
+      "werk": "Aaslid et al. (1989), Cerebral autoregulation dynamics in humans",
+      "fundstelle": "Abstract, experimenteller arterieller Druckabfall und transkranielle Dopplermessung der Flussgeschwindigkeit in der A. cerebri media bei wachen Erwachsenen.",
+      "url": "https://www.ahajournals.org/doi/pdf/10.1161/01.STR.20.1.45#page=1",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "messwerte": [
     {
       "id": "eeg-alpha",
@@ -131,7 +189,7 @@
   },
   "molekularkette": {
     "label": "Spannungsabhängiger Magnesiumblock am NMDA-Rezeptor",
-    "einordnung": "Im Ratten-Hippocampusschnitt setzen die Boutons der Schaffer-Kollateralen der CA3-Pyramidenzellen Glutamat an Synapsen auf den dendritischen Dornfortsätzen der CA1-Pyramidenzellen im Stratum radiatum frei. Patch-Clamp-Messungen an kultivierten zentralen Mausneuronen zeigen den Mechanismus. Postsynaptisch blockiert extrazelluläres Mg²⁺ die aktivierte NMDA-Rezeptorpore bei negativen Potentialen. Depolarisation entlastet den Block. Diese Spannungsabhängigkeit bestimmt den gesamten berechneten Leitfähigkeitsfaktor bei konstanter Agonistenkonzentration. Der Beispielpunkt kombiniert −38 mV Haltepotential aus der Ganzzellableitung an kultivierten Ratten-Hippocampusneuronen mit 1,3 mmol/L Mg²⁺ aus dem künstlichen Liquor für Ratten-Hippocampusschnitte bei Lin et al.. Gleichung (5) ergibt damit rund 21 % der unblockierten NMDA-Leitfähigkeit im Modell. Die Ergebnisbereiche sind experimentell abgeleitete Vergleichswerte für das Rattenmodell. Ein Humanreferenzbereich lässt sich daraus nicht ableiten.\n\nIn akuten Ratten-Hippocampusschnitten waren nach Stimulation der Schaffer-Kollateralen astrozytäre Glutamat-Transportströme nachweisbar. In CA1-Pyramidenzellen lagen sie unter der Nachweisgrenze. Das spricht für eine überwiegend astrozytäre Aufnahme. Die Aufteilung zwischen Astrozyten und Pyramidenzellen ist in dieser Messung nicht quantifiziert.\n\nIm Ratten-Hippocampusschnitt löste die Paarung eines schwachen mit einem starken Schaffer-Eingang in CA1 assoziative Langzeitpotenzierung aus, wenn der schwache Reiz 3–10 ms vorausging. Bei 15 ms blieb sie unter Kontrollbedingungen aus. Der NMDA-Antagonist D,L-APV verhinderte die Induktion. Das Zeitfenster und seine obere Grenze gelten für dieses Reizprotokoll. Die Versuche liefern keine Prozentsätze für den Beitrag von CA3-Freisetzung oder astrozytärer Aufnahme zur Potenzierung. Das Leitfähigkeitsmodell erfasst den postsynaptischen Mg²⁺-Block als einen Mechanismus der Induktion. Es berechnet weder die synaptische Glutamatkonzentration noch das Ausmaß der Potenzierung.",
+    "einordnung": "Im Ratten-Hippocampusschnitt geben die Boutons der CA3-Pyramidenzellen über Schaffer-Kollateralen Glutamat in den synaptischen Spalt an CA1-Dornfortsätzen im Stratum radiatum ab. Das Glutamat aktiviert dort postsynaptische NMDA-Rezeptoren. Patch-Clamp an kultivierten zentralen Mausneuronen zeigt, dass extrazelluläres Mg²⁺ die Pore bei negativen Potentialen blockiert und Depolarisation den Block entlastet. Bei festem Agonistenangebot beschreibt dieser Block den gesamten Leitfähigkeitsfaktor des Modells. Der Beispielpunkt kombiniert −38 mV aus der Ganzzellableitung an kultivierten Ratten-Hippocampusneuronen mit 1,3 mmol/L Mg²⁺ aus dem künstlichen Liquor eines Ratten-Hippocampusschnitts. Daraus folgen nach Jahr und Stevens rund 21 % der unblockierten NMDA-Leitfähigkeit. Die Ergebnisintervalle sind Vergleichswerte des Rattenmodells.\n\nNach Stimulation der Schaffer-Kollateralen waren im akuten Ratten-Hippocampusschnitt Glutamat-Transportströme in perisynaptischen Astrozyten nachweisbar, in CA1-Pyramidenzellen lagen sie unter der Nachweisgrenze. Das stützt eine überwiegend astrozytäre Aufnahme. Quantitative Immunoblots im mikrodissezierten CA1-Stratum radiatum adulter Ratten ergaben 12.000 EAAT2- und 3.200 EAAT1-Moleküle je µm³ Gewebe. EAAT2 überwiegt nach Proteinmenge. Die Aufteilung des aufgenommenen Glutamats auf beide Transporter sowie auf Neuronen und Astrozyten ist in diesen Versuchen nicht bestimmt. Astrozyten bilden aus aufgenommenem Glutamat Glutamin und können es über SNAT3 (SN1) abgeben. Neuronen nehmen Glutamin über System-A-Transporter wie SNAT1 und SNAT2 auf und nutzen es zur Neubildung von Glutamat. Die Anteile der einzelnen SNAT-Transporter an der Rückführung an dieser Synapse sind nicht quantifiziert.\n\nIm Ratten-Hippocampusschnitt war die assoziative Langzeitpotenzierung des schwachen Schaffer-Eingangs bei Feldpotentialableitung mit einem Reizvorsprung von 3–10 ms auslösbar. D,L-APV verhinderte die Induktion. Der Versuch belegt die Rolle der postsynaptischen NMDA-Rezeptoren in diesem Protokoll. Die CA3-Freisetzung liefert den Agonisten und die astrozytäre Aufnahme begrenzt seine Verfügbarkeit. Die Studien liefern keine prozentuale Aufteilung der Potenzierung auf diese Beiträge.\n\nAls Stoffwechselkontext ergab PET bei gesunden Erwachsenen in der kortikalen grauen Substanz im Mittel eine CMRglc von 5,17 mg Glukose/(100 g·min) mit ¹⁸F-FDG und eine CMRO₂ von 3,13 mL O₂/(100 g·min) mit inhalativem ¹⁵O₂. Diese Messungen lösen einzelne Zelltypen nicht auf. Beim pentobarbitalbehandelten Hund mit isoelektrischem EEG ordneten Astrup et al. rund 40 % des verbliebenen oxidativen Umsatzes Na⁺/K⁺-Leckflüssen und zugehörigem Pumpentransport zu. Die Schätzung beruht auf Lidocain und Ouabain und auf Verbrauchsmessungen über den Sinus sagittalis. Daraus ergibt sich kein Anteil der Na⁺/K⁺-ATPase im wachen menschlichen Gehirn.\n\nIm Rattengehirn wurde GLUT1 immunzytochemisch im Kapillarendothel der Blut-Hirn-Schranke und in Astrozyten einschließlich ihrer Gefäßendfüße nachgewiesen. GLUT3 war neuronal lokalisiert und an synaptischen Endigungen angereichert. Beim Gleichgewichtsaustausch von 3-O-Methyl-D-Glukose in Xenopus-Oozyten mit exprimierten Humantransportern lag der Km für GLUT1 in zwei Experimenten bei 17,6 bzw. 16,9 mmol/L und für GLUT3 bei 10,6 ± 1,3 mmol/L (Mittelwert ± SD). Das zeigt unter diesen Assaybedingungen einen niedrigeren Km für GLUT3. Die Aufteilung der Glukoseaufnahme auf Astrozyten und Neuronen bleibt damit unbestimmt.",
     "messwerte": [
       {
         "id": "magnesium",
@@ -316,39 +374,81 @@
     ],
     "einordnung_quellen": [
       {
-        "werk": "Jahr und Stevens (1990), Voltage Dependence of NMDA-Activated Macroscopic Conductances Predicted by Single-Channel Kinetics",
-        "fundstelle": "Abb. 1: Haltepotential −38 mV bei Ganzzellableitung in hippocampaler Rattenkultur; Gl. (5)–(6): Modellfaktor und Halbmaximalpotential.",
-        "url": "https://www.researchgate.net/publication/21457679_Voltage_dependence_of_NMDA-activated_macroscopic_conductances_predicted_by_single-channel_kinetics",
+        "werk": "Jahr und Stevens (1990), Journal of Neuroscience",
+        "fundstelle": "Abb. 1 und Gl. (5)–(6), Ganzzellableitungen in hippocampaler Rattenkultur und Modell des Mg²⁺-Blocks",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6570236/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Lin et al. (2003), Enhancement of Associative Long-Term Potentiation by Activation of β-Adrenergic Receptors at CA1 Synapses in Rat Hippocampal Slices",
-        "fundstelle": "Materials and Methods, S. 4173: 1,3 mmol/L MgSO₄ im künstlichen Liquor für Sprague-Dawley-Ratten-Hippocampusschnitte.",
-        "url": "https://www.jneurosci.org/content/jneuro/23/10/4173.full.pdf#page=1",
+        "werk": "Lin et al. (2003), Journal of Neuroscience",
+        "fundstelle": "Materials and Methods: MgSO₄ im künstlichen Liquor; Abstract und Abb. 1–4: Paarungsprotokoll und D,L-APV",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741099/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Bergles und Jahr (1998), Glial Contribution to Glutamate Uptake at Schaffer Collateral–Commissural Synapses in the Hippocampus",
-        "fundstelle": "Abstract, Methods und Discussion. Glutamatfreisetzung, astrozytäre und neuronale Transportströme im akuten Ratten-Hippocampusschnitt.",
-        "url": "https://www.jneurosci.org/content/jneuro/18/19/7709.full.pdf",
-        "abrufdatum": "2026-12-25"
-      },
-      {
-        "werk": "Lin et al. (2003), Enhancement of Associative Long-Term Potentiation by Activation of β-Adrenergic Receptors at CA1 Synapses in Rat Hippocampal Slices",
-        "fundstelle": "Abstract, Results und Abb. 1–3: Zeitfenster im Sprague-Dawley-Ratten-Hippocampusschnitt; Abb. 4: Blockade durch D,L-APV.",
-        "url": "https://www.jneurosci.org/content/jneuro/23/10/4173.full.pdf",
-        "abrufdatum": "2026-12-25"
-      },
-      {
-        "werk": "Mechanism of the distance-dependent scaling of Schaffer collateral synapses in rat CA1 pyramidal neurons",
-        "fundstelle": "Einleitung, Methods und Abb. 9: glutamaterge Schaffer-Synapsen von CA3 auf CA1-Dornfortsätzen im Stratum radiatum des Ratten-Hippocampusschnitts.",
+        "werk": "Smith, Ellis-Davies und Magee (2003), Journal of Physiology",
+        "fundstelle": "Einleitung, Methods und Abb. 9, Schaffer-Kollateralen und CA1-Dornfortsätze",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2342790/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Nowak et al. (1984), Magnesium gates glutamate-activated channels in mouse central neurones",
-        "fundstelle": "Abstract: Patch-Clamp an kultivierten zentralen Mausneuronen, stärkerer Mg²⁺-Block bei Hyperpolarisation und Entlastung bei Depolarisation.",
+        "werk": "Nowak et al. (1984), Nature",
+        "fundstelle": "Abstract, Patch-Clamp an zentralen Mausneuronen und spannungsabhängiger Mg²⁺-Block",
         "url": "https://pubmed.ncbi.nlm.nih.gov/6320006/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Bergles und Jahr (1998), Journal of Neuroscience",
+        "fundstelle": "Abstract, Methods und Discussion, synaptisch ausgelöste Transportströme in Astrozyten und CA1-Pyramidenzellen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6792997/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Lehre und Danbolt (1998), Journal of Neuroscience",
+        "fundstelle": "Abstract, Methods und Tabelle 2, quantitative Immunoblots aus mikrodisseziertem CA1-Stratum radiatum",
+        "url": "https://www.jneurosci.org/content/jneuro/18/21/8751.full.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Chaudhry et al. (2002), Journal of Neuroscience",
+        "fundstelle": "Abstract und Discussion, System N (SN1) und System A (SA1/SA2) beim Glutamintransfer",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6757603/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Sibson et al. (1998), PNAS",
+        "fundstelle": "Einleitung, Methods und Tabelle 1, ¹³C-NMR und Modell des Glutamat-Glutamin-Zyklus in vivo",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC18211/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Hatazawa et al. (1988), Journal of Cerebral Blood Flow & Metabolism",
+        "fundstelle": "Materials and Methods und Tabelle 2, PET der kortikalen grauen Substanz bei gesunden Erwachsenen",
+        "url": "https://journals.sagepub.com/doi/pdf/10.1038/jcbfm.1988.79#page=3",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Astrup et al. (1981), Stroke",
+        "fundstelle": "Methods, Tabelle 2 und Discussion, Verbrauchsmessung über den Sinus sagittalis und Hemmung mit Lidocain und Ouabain",
+        "url": "https://www.ahajournals.org/doi/pdf/10.1161/01.STR.12.6.726",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Leino et al. (1997), Journal of Neuroscience Research",
+        "fundstelle": "Abstract, ultrastrukturelle Immuncytochemie in Vibratomschnitten des Rattengehirns",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9302083/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Gould et al. (1991), Biochemistry",
+        "fundstelle": "Tabelle I und Abb. 2, Gleichgewichtsaustausch von 3-O-Methyl-D-Glukose in Xenopus-Oozyten",
+        "url": "https://doi.org/10.1021/bi00235a004",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Conti und Melone (2006), Neurochemistry International",
+        "fundstelle": "Abb. 1 und immunzytochemische Lokalisation der System-A-Transporter in kortikalen Neuronen",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0197018606000386",
         "abrufdatum": "2026-12-25"
       }
     ],

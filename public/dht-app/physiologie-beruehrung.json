@@ -9,7 +9,51 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "Hautmechanorezeptoren zerlegen die Information über Dehnung, Textur und Vibration in Kanäle mit unterschiedlicher Empfindlichkeit.",
   "formel": "Schlupf ↑ → taktile Afferenz ↑ → Greifkraft ↑ → Schlupf ↓",
-  "einordnung": "Die Frequenzfenster sind Bereiche erhöhter Sensitivität, keine harten Grenzen der Berührungswahrnehmung. Die Greifantwort veranschaulicht die Rückkopplung mit der Motorik.",
+  "einordnung": "Bei gesunden Erwachsenen betrug die statische Zweipunktschwelle mit dem Disk-Criminator an der Zeigefingerkuppe im Median 3 mm und an zwei Stellen der Handfläche jeweils 8 mm. In einer eigenen Studie an gesunden jungen Erwachsenen ergab ein mechanischer Tastzirkel quer ab dem Dornfortsatz L3 am unteren Rücken 55,5 ± 12,7 mm (Mittelwert ± SD). Aus perkutanen Einzelfaserableitungen im menschlichen Medianus wurden rund 241 niedrigschwellige Mechanorezeptor-Afferenzen/cm² an der Fingerkuppe und 58/cm² an der Handfläche geschätzt. Den Dichteunterschied tragen vor allem rasch adaptierende Typ-I- und langsam adaptierende Typ-I-Afferenzen. An der distalen Kleinfingerbeere gesunder Erwachsener mit intakter Innervation lag die Berührungsschwelle mit Semmes-Weinstein-Monofilamenten im Median bei 1,6 mN (Interquartilsbereich 0,6–2,8 mN). Als Schwelle galt die kleinste Kraft, die in mindestens vier von fünf Reizungen erkannt wurde. In psychophysischen Versuchen an unbehaarter menschlicher Haut überlappten die Empfindlichkeitsbereiche der Vibrationskanäle. Beim menschlichen Präzisionsgriff lösten Schlupfsignale aus den Fingerkuppen nach 60–80 ms eine reflexartige Anpassung der Greifkraft aus.",
+  "einordnung_quellen": [
+    {
+      "werk": "Bowden & McNulty (2013), Age-related changes in cutaneous sensation in the healthy human hand",
+      "fundstelle": "Methods: Two-point stimulation. Results: Two-point discrimination, Medianwerte an den Messstellen a–c.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3705116/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Catley et al. (2013), Assessing tactile acuity in rheumatology and musculoskeletal medicine",
+      "fundstelle": "Methods: TPD assessment, Messung horizontal ab L3 zur dominanten Seite. Tabelle 1, Back: Mittelwert und Standardabweichung.",
+      "url": "https://www.researchgate.net/publication/236275913_Assessing_tactile_acuity_in_rheumatology_and_musculoskeletal_medicine-how_reliable_are_two-point_discrimination_tests_at_the_neck_hand_back_and_foot",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Johansson & Vallbo (1979), Tactile sensibility in the human hand",
+      "fundstelle": "Abstract, Punkte 1 und 4–6. Perkutane Einzelfaserableitung im Medianus, regionale Dichteschätzungen und Beitrag von RA- und SA-I-Einheiten.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1281571/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Nagi et al. (2015), The effects of preferential A- and C-fibre blocks and T-type calcium channel antagonist on detection of low-force monofilaments in healthy human participants",
+      "fundstelle": "Methods: Tactile detection testing. Results: Abschnitt zur lokalen Cav3.2-Blockade, Ausgangswerte der distalen Kleinfingerbeere bei intakter Innervation, Abb. 4.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4535530/pdf/#page=6",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Bolanowski et al. (1988), Four channels mediate the mechanical aspects of touch",
+      "fundstelle": "Abstract, psychophysische Maskierungsversuche und gemeinsamer Frequenzbereich der Vibrationswahrnehmung an unbehaarter Haut.",
+      "url": "https://pubs.aip.org/asa/jasa/article-abstract/84/5/1680/792083/Four-channels-mediate-the-mechanical-aspects-of",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Johansson & Westling (1987), Significance of cutaneous input for precise hand movements",
+      "fundstelle": "Abstract, Schlupfsignale digitaler Afferenzen und Latenz der reflexartigen Erhöhung der Sicherheitsreserve im Präzisionsgriff.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3477448/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "rueckwirkung": [
     "− Die erhöhte Greifkraft vermindert das Rutschen und damit den taktilen Fehlerreiz."
   ],
@@ -169,36 +213,48 @@
   ],
   "molekularkette": {
     "label": "Adaptation des Merkel-Zellstroms bei anhaltender Berührung",
-    "einordnung": "In isolierten epidermalen Merkel-Zellen der Maus öffnet Hauteindellung mechanosensitive Piezo2-Kationenkanäle. In Ganzzellableitungen betrugen der Spitzenstrom 370 ± 80 pA, der späte Strom 20 ± 6 pA und die Inaktivierungszeitkonstante 8,1 ± 1,7 ms (jeweils Mittelwert ± SEM). Der Beispielzeitpunkt ist das Ende des 47-ms-Fitfensters ab dem Stromgipfel bei anhaltender Eindellung. Im Haut-Nerven-Präparat der Maus feuerten Aβ-Afferenzen an Tastkuppeln auch ohne Merkel-Zellen auf Eindellung, ihre Dauerantwort war aber verkürzt. Selektive Aktivierung der Merkel-Zellen löste die Dauerphase aus. Der prozentuale Anteil der Merkel-Zelle und der Nervenendigung am afferenten Signal ist aus diesen Versuchen nicht bestimmbar. In HEK293T-Zellkultur ergab die Patch-Clamp-Messung am exprimierten Maus-Piezo2 unter Standard-Pipettenbedingungen eine Einzelkanalleitfähigkeit von 23,7 ± 0,6 pS. In perkutane Einzelableitungen aus Medianus und Ulnaris bei wachen Menschen gingen Leitungsgeschwindigkeiten von 26–91 m/s für rasch adaptierende Tastafferenzen der unbehaarten Haut und 34–61 m/s für Pacini-Afferenzen ein. Das sind Geschwindigkeiten der Weiterleitung. Die Zweipunktschwelle betrug bei gesunden jungen Erwachsenen an den volaren Fingerkuppen im Mittel 2,6 mm. In einer separaten Untersuchung gesunder Erwachsener lag sie am unteren Rücken bei 44 ± 10 mm (Mittelwert ± SD, vertikale und horizontale Testung). Diese Verhaltensmessungen erlauben keine quantitative Zuordnung zu einem einzelnen Zelltyp.",
+    "einordnung": "In dissoziierten epidermalen Merkel-Zellen der Maus erzeugt mechanische Eindellung einen Piezo2-abhängigen Einwärtsstrom. In Ganzzellableitungen betrugen Spitzenstrom 370 ± 80 pA, später Strom 20 ± 6 pA und Inaktivierungszeitkonstante 8,1 ± 1,7 ms (Mittelwert ± SEM). Der Beispielzeitpunkt von 47 ms nach dem Stromgipfel entspricht der in den Methoden angegebenen Länge des Fitfensters. Die Rechnung beschreibt den Strom einer Merkel-Zelle.\n\nIm ex vivo Haut-Nerven-Präparat der Maus bleiben Tastkuppelafferenzen ohne Merkel-Zellen mechanosensitiv. Ihre mittlere Entladungsrate fiel gegenüber den Kontrollen von 59 ± 25 auf 25 ± 8 Hz (Mittelwert ± SD), und die Dauerantwort war verkürzt. Selektive optogenetische Aktivierung der Merkel-Zellen genügte für eine anhaltende Entladung. Damit tragen Merkel-Zellen besonders die Dauerantwort, während die afferente Endigung den Reizbeginn selbst erfassen kann. Ranade et al. lokalisierten Piezo2 an kutanen Nervenendigungen und zeigten, dass nach Deletion die schnell inaktivierenden mechanischen Ströme in kultivierten Maus-DRG-Neuronen stark abnahmen. Eine prozentuale Aufteilung der SAI-Entladung auf Merkel-Zelle und Endigung lässt sich aus diesen Experimenten nicht bestimmen.\n\nIn Zellpatches humaner HEK293T-Zellen mit exprimiertem Maus-Piezo2 betrug die Einzelkanalleitfähigkeit unter Standard-Pipettenbedingungen 23,7 ± 0,6 pS. In Maus-Tastkuppeln war NaV1.6 an Hemiknoten der SAI-Afferenzen lokalisiert. Das Modell von Lesniak et al. setzt dort die Aktionspotentialauslösung an. Die Studie liefert keinen isoformspezifischen Anteil an der Auslösung. Der funktionelle Nachweis für NaV1.7 in kutanen C-Tastafferenzen der Maus gehört zu einem anderen Fasertyp und liefert keinen Anteil für die hier betrachtete Aβ-Afferenz. In perkutanen Einzelfaserableitungen aus Medianus und Ulnaris wacher Menschen betrug die mittlere Leitungsgeschwindigkeit langsam adaptierender Typ-I-Afferenzen der unbehaarten Haut 58,7 m/s. Das ist eine Messung der axonalen Weiterleitung.",
     "einordnung_quellen": [
       {
         "werk": "Maksimovic et al. (2014), Nature",
-        "fundstelle": "Abb. 1–3, Extended Data Table 1 und Methods: Electrophysiology",
+        "fundstelle": "Abb. 1–3, Extended Data Tables 1–2 und Methods: In vitro electrophysiology",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097312/",
         "abrufdatum": "2026-12-25"
       },
       {
+        "werk": "Woo et al. (2014), Nature",
+        "fundstelle": "Abb. 3–4, epidermaler Piezo2-Knockout und Haut-Nerven-Ableitungen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039622/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Ranade et al. (2014), Nature",
+        "fundstelle": "Abb. 1–3, Lokalisation in Hautendigungen, DRG-Ganzzellableitungen und Haut-Nerven-Präparat",
+        "url": "https://www.nature.com/articles/nature13980",
+        "abrufdatum": "2026-12-25"
+      },
+      {
         "werk": "Coste et al. (2015), Nature Communications",
-        "fundstelle": "Results: A Piezo2 mutant with altered conductance and ion selectivity, Supplementary Table 3",
+        "fundstelle": "Methods: Unitary conductance measurement und Supplementary Table 3",
         "url": "https://www.nature.com/articles/ncomms8223",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Knibestöl (1973), Journal of Physiology",
-        "fundstelle": "Abstract, perkutane Einzelableitung und Leitungsgeschwindigkeiten der RA- und PC-Afferenzen",
-        "url": "https://doi.org/10.1113/jphysiol.1973.sp010279",
+        "werk": "Lesniak et al. (2014), eLife",
+        "fundstelle": "Abb. 1 und Modell der Aktionspotentialauslösung an Hemiknoten",
+        "url": "https://elifesciences.org/articles/01488",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Nolan (1982), Physical Therapy",
-        "fundstelle": "Abstract, volare Fingerkuppen gesunder junger Erwachsener",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/7089059/",
+        "werk": "Middleton et al. (2022), Brain",
+        "fundstelle": "Abstract und Results, NaV1.7-abhängige Änderung der Erregbarkeit kutaner C-LTMRs",
+        "url": "https://academic.oup.com/brain/article/145/10/3637/6484507",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Luomajoki und Moseley (2011), British Journal of Sports Medicine",
-        "fundstelle": "Abstract, Zweipunktschwelle am unteren Rücken der gesunden Kontrollgruppe",
-        "url": "https://bjsm.bmj.com/content/45/5/437",
+        "werk": "Knibestöl (1975), Journal of Physiology",
+        "fundstelle": "Abstract, perkutane SA-I-Einzelafferenzableitungen in Medianus und Ulnaris",
+        "url": "https://physoc.onlinelibrary.wiley.com/doi/10.1113/jphysiol.1975.sp010835",
         "abrufdatum": "2026-12-25"
       }
     ],

@@ -3,6 +3,7 @@ import { appendStructureLinks } from './physiologie-fachansicht.js';
 import { mountPhysiologyAnimation } from './physiologie-animation.js';
 import { mountMolekulareRechenkette } from './molekulare-rechenketten.js';
 import * as THREE from 'three';
+import { sampleCardiacCycle } from './cardiac-cycle.js';
 import { cardiacFrame, phase, vitalClock } from './vitalmodell.js';
 import { dht_twin_lymph_wave } from './twin-math.js';
 import { breathAmount, renalAppearance, renalRibbons, thoraxMaterial, urinaryCycle } from './organbewegung.js';
@@ -30,7 +31,7 @@ const caption = {
 const clamp = x => Math.max(0, Math.min(1, x));
 const smooth = x => clamp(x) ** 2 * (3 - 2 * clamp(x));
 
-function compose(mode, layer, figure, scene, data, renalControls) {
+function compose(mode, layer, figure, scene, data, renalControls, femaleIDs) {
   const overlay = new THREE.Group();
   scene.add(overlay);
   const pulmonary = mode === 'pulmonary';
@@ -52,22 +53,25 @@ function compose(mode, layer, figure, scene, data, renalControls) {
     ? femaleDigestiveRules(layer, data.motion.digestion)
     : new Map(data.digest.structures.map(rule => [rule.file, rule]));
   const renalRules = new Map(data.urinary.structures.map(rule => [rule.file, rule.role]));
+  const targets = mode === 'combined' ? Object.values(roles).flat() : roles[mode];
   layer?.traverse(mesh => {
     if (!mesh.isMesh) return;
     const label = mesh.userData.label;
-    const targets = mode === 'combined' ? Object.values(roles).flat() : roles[mode];
     const rule = usesDigestion && digestiveRules.get(mesh.userData.id);
     const renalRole = renal && renalRules.get(mesh.userData.id);
     const record = {mesh, visible: mesh.visible, position: mesh.position.clone(), scale: mesh.scale.clone(), material: mesh.material, geometry: mesh.geometry};
     original.push(record);
+    const selected = rule || (femaleIDs ? femaleIDs.has(mesh.userData.id) : renalRole || targets?.includes(label));
     if (pulmonary) {
       mesh.material = thoraxMaterial(mesh, respiratory, data.breath.displacement);
-    } else if (mode === 'lymph' || rule || renalRole || targets?.includes(label)) {
+    } else if (mode === 'lymph' || selected) {
       mesh.material = mesh.material.clone();
       mesh.material.emissive.set(mode === 'lymph' ? 0x338a52 : 0x28635e);
       const bounds = new THREE.Box3().setFromObject(mesh);
       record.center = bounds.getCenter(new THREE.Vector3());
-      if (label === 'Herz') heartBox.union(bounds);
+      record.heart = femaleIDs ? mode === 'heart' : label === 'Herz';
+      record.breathing = femaleIDs ? mode === 'breathing' : roles.breathing.includes(label);
+      if (record.heart) heartBox.union(bounds);
       if (rule) {
         record.digestiveRole = rule.role;
         record.band = { value: -1 };
@@ -88,7 +92,8 @@ function compose(mode, layer, figure, scene, data, renalControls) {
     update(frame, mealTime) {
       const { seconds: time, heartRate: bpm, heartPhase, breathPhase: breath } = frame;
       const cardiac = cardiacFrame(data.cardiacRates, bpm, heartPhase);
-      const beat = cardiac.force;
+      if (femaleIDs && !selections.length) return '';
+      const femaleCycle = femaleIDs && mode === 'heart' ? sampleCardiacCycle(heartPhase, bpm) : null;
       const inspiration = data.vital.breathing.inspirationFraction;
       const inflation = breath < inspiration ? smooth(breath / inspiration) : 1 - smooth((breath - inspiration) / (1 - inspiration));
       respiratory.value = breathAmount(frame, inspiration);
@@ -115,13 +120,16 @@ function compose(mode, layer, figure, scene, data, renalControls) {
       for (const item of selections) {
         const {mesh, position, scale, center} = item;
         const label = mesh.userData.label;
-        if (label === 'Herz' && heartCenter) {
+        if (item.heart && heartCenter) {
+          const beat = femaleCycle
+            ? (['female:node:676', 'female:node:678'].includes(mesh.userData.id) ? femaleCycle.atrial : femaleCycle.ventricular)
+            : cardiac.force;
           const contraction = 1 - data.heart.display * beat;
           mesh.scale.copy(scale).multiplyScalar(contraction);
           const origin = mesh.parent.worldToLocal(heartCenter.clone());
           mesh.position.copy(position).sub(origin).multiplyScalar(contraction).add(origin);
           mesh.material.emissiveIntensity = .25 + .45 * beat;
-        } else if (roles.breathing.includes(label)) {
+        } else if (item.breathing) {
           const amplitude = data.breath.displacement;
           const depth = inflation * frame.depth;
           mesh.scale.set(scale.x * (1 + amplitude.lungLateralFraction * depth), scale.y, scale.z * (1 + amplitude.lungAPFraction * depth));
@@ -147,7 +155,7 @@ function compose(mode, layer, figure, scene, data, renalControls) {
           mesh.material.emissiveIntensity = .22 + .2 * inflation;
         }
       }
-      if (mode === 'heart') return cardiac.label;
+      if (mode === 'heart') return femaleCycle?.phaseName ?? cardiac.label;
       if (mode === 'breathing' || pulmonary) return breath < inspiration ? 'Einatmung' : 'Ausatmung';
       if (mode === 'digestion') return digestiveLabel || (meal < 0 ? 'Schlucken startet die Passage' : 'Durchlauf abgeschlossen');
       if (urinary) return 'Harnblase · ' + Math.round(urinary.volume) + ' / ' + urinary.capacity
@@ -267,7 +275,7 @@ export function mountPhysiology({scene, open, restore, openStructure}) {
         status.textContent = 'Dieser Ablauf ist für die ' + figure + ' Referenzfigur verfügbar.';
         return;
       }
-      animation = composition.animation ?? compose(mode, composition.layer, composition.figure, scene, data, renalControls);
+      animation = composition.animation ?? compose(mode, composition.layer, composition.figure, scene, data, renalControls, composition.femaleIDs);
       renalControls.panel.hidden = !animation.renal && mode !== 'hormone-examples';
       renalControls.empty.hidden = mode === 'hormone-examples';
       find('herz-auswahl').hidden = mode !== 'heart-detail';
@@ -305,7 +313,9 @@ export function mountPhysiology({scene, open, restore, openStructure}) {
       pause.hidden = animation.manual === true || mode === 'pulswelle';
       swallow.hidden = !['digestion', 'combined'].includes(mode);
       panel.hidden = find('physio-puls').hidden = find('physio-atem').hidden = animation.usesVitalControls === false;
-      status.textContent = animation.manual || animation.targets ? (animation.caption ?? caption[mode]) : 'In dieser Figur ohne passendes Netz.';
+      status.textContent = animation.manual || animation.targets ? (animation.caption ?? caption[mode]) : composition.figure === 'w'
+        ? 'Für diese Funktionsansicht ist kein gesichertes Netz im weiblichen Modell vorhanden.'
+        : 'In dieser Figur ohne passendes Netz.';
       status.dataset.targets = animation.targets;
       if (animation.spatialTargets) status.dataset.spatialTargets = animation.spatialTargets;
       animation.shown?.();

@@ -9,7 +9,44 @@
   "beziehungsart": "Schwellenantwort",
   "begruendung": "Nozizeptoren übersetzen potenziell gewebeschädigende Reize. Unterschiedliche Leitungsgeschwindigkeiten und zentrale Hemmung formen die Antwort.",
   "formel": "Laufzeit pro Faserstrecke = Strecke / Leitungsgeschwindigkeit",
-  "einordnung": "Die Leitungsklassen erklären die zeitliche Trennung zwischen frühem stechendem und späterem dumpfem Schmerz. Wahrnehmungslatenz umfasst zusätzlich Transduktion und zentrale Verarbeitung.",
+  "einordnung": "Beim Menschen vermittelten Aδ-Fasern nach kurzen CO₂-Laserpulsen auf behaarter Haut den frühen stechenden Schmerz, C-Fasern den späteren brennenden Schmerz. Bei bevorzugtem Druckblock myelinisierter Fasern blieb nur der brennende Schmerz. Aus den Latenzen CO₂-laser-evozierter Hirnpotenziale wurden für die periphere Leitung am Arm im Mittel 12,8 m/s für Aδ- und 1,5 m/s für C-Fasern geschätzt. Mikroneurographisch gemessene kutane C-Einzelfasern im menschlichen N. peroneus leiteten im Mittel mit 1,01 m/s bei mechanisch und thermisch ansprechbaren Einheiten und mit 0,81 m/s bei mechanisch unempfindlichen Einheiten.\n\nIn Querschnitten menschlicher Suralnerven lag der kleine Gipfel der Durchmesserverteilung myelinisierter Fasern bei etwa 2–3 µm, der mittlere Gipfel der unmyelinisierten Fasern bei 0,88 µm. Die Morphometrie unterscheidet nach Durchmesser und Myelinisierung. Spezifische Durchmesser funktionell identifizierter Aδ- und C-Nozizeptoren lassen sich daraus nicht ableiten.\n\nIn der quantitativen sensorischen Testung am Menschen lag die mittlere Hitzeschmerzschwelle bei ansteigender Temperatur (Grenzmethode) bei 42 °C an der Brust und 44,5 °C am Fußrücken. Bei der Stufenmethode fand dieselbe Studie keinen Unterschied zwischen den Körperstellen.",
+  "einordnung_quellen": [
+    {
+      "werk": "Bromm et al. (1983), Evoked cerebral potential correlates of C-fibre activity in man",
+      "fundstelle": "Abstract, getrennte Schmerzqualitäten vor und nach bevorzugtem Druckblock myelinisierter Fasern bei kutaner CO₂-Laserreizung.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6669318/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Obi et al. (2007), Conduction velocities of Adelta-fibers and C-fibers in human peripheral nerves and spinal cord after CO2 laser stimulation",
+      "fundstelle": "Abstract, Armwerte aus den Latenzen später und ultraspäter laserevozierter Potenziale.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17545835/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Weidner et al. (1999), Functional Attributes Discriminating Mechano-Insensitive and Mechano-Responsive C Nociceptors in Human Skin",
+      "fundstelle": "Abstract, Mikroneurographie kutaner Faszikeln des N. peroneus bei gesunden Menschen und Leitgeschwindigkeiten der C-Fasergruppen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10559426/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Ohnishi et al. (1984), Morphometric Analysis of Diameter and Density of Myelinated and Unmyelinated Fibers of Normal Human Sural Nerves",
+      "fundstelle": "Abb. 1 und Abstract, morphometrische Durchmesserhistogramme myelinisierter und unmyelinisierter Fasern in Suralnervenquerschnitten.",
+      "url": "https://www.jstage.jst.go.jp/article/juoeh/6/4/6_KJ00001657724/_pdf",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Quantitative somatosensory testing of warm and heat-pain thresholds: the effect of body region and testing method (2006)",
+      "fundstelle": "Abstract, Methods und Results, mittlere Hitzeschmerzschwellen an Brust und Fußrücken nach Grenz- bzw. Stufenmethode.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16428946/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "rueckwirkung": [
     "− Die absteigende Hemmung kann die auslösende nozizeptive Weiterleitung abschwächen."
   ],
@@ -317,7 +354,7 @@
   ],
   "molekularkette": {
     "label": "TRPV1-Aktivierung durch Capsaicin",
-    "einordnung": "Die Dosis-Wirkungs-Kurve aus Scientific Reports (2021, Abb. 1C) beschreibt den capsaicininduzierten Strom in HEK-293-LTV-Zellen mit exprimiertem menschlichem TRPV1. Das Rechenbeispiel verwendet den in Abb. 1A dokumentierten Reizpuls mit 0,5 µmol/L Capsaicin. Die Spülphase ohne Capsaicin liefert den Nullpunkt für den induzierten Stromanteil. Die obere Grenze ist das im Dosis-Wirkungs-Fit definierte Sättigungsmaximum. Die Spanne beschreibt den experimentellen Bezugsrahmen im Zellmodell. Bei der kutanen Reizung entsteht der entsprechende Transduktionsstrom an freien nozizeptiven Endigungen in Epidermis und Dermis. Humane Mikroneurographie belegt die Antwort capsaicinsensitiver C-Afferenzen. Die Zellkörper der primären Afferenzen liegen im Spinalganglion. In Rattenpräparaten vermitteln ihre zentralen Endigungen in Lamina I und II die synaptische Erregung im Hinterhorn. Substanz P wirkt dort an NK1-Rezeptoren eines Teils der Projektionsneurone, unter anderem in Lamina I. Lokale Interneurone in Lamina II vermitteln weitere Verarbeitung und leiten Erregung in tiefere Laminae weiter. Getrennte spinothalamische Projektionsneurone des oberflächlichen und tiefen Hinterhorns leiten Signale über die aufsteigende Bahn zum Thalamus. Nach Hautreizung mit Capsaicin wurden solche Neurone beim Makaken über den ventralen posterolateralen Thalamuskern identifiziert. Der Modellwert erfasst ausschließlich den capsaicininduzierten Strom in der HEK-Zelllinie. Die Anteile von epidermalen und dermalen Endigungen am entsprechenden Strom in vivo sowie die quantitativen Beiträge der Hinterhornzelltypen und der thalamischen Relais zur Schmerzantwort sind aus diesen Studien unbelegt. Der experimentelle Sättigungsrahmen liefert keinen menschlichen Referenzbereich.",
+    "einordnung": "Der Arbeitspunkt von 0,5 µmol/L Capsaicin ist der Reizpuls aus Abb. 1A der Patch-Clamp-Studie an HEK-293-LTV-Zellen mit exprimiertem menschlichem TRPV1. Der berechnete Anteil am Sättigungsstrom stammt vollständig aus diesem Zellmodell. Die agonistfreie Spülphase ist der Bezug für den capsaicininduzierten Nullstrom. Aus der normierten Dosis-Wirkungs-Kurve lässt sich kein Referenzbereich für menschliche Schmerzantworten ableiten.\n\nAn freien nozizeptiven Endigungen in Epidermis und Dermis setzt TRPV1 den Reiz in Depolarisation um. Humane Mikroneurographie zeigt capsaicinempfindliche kutane C-Afferenzen. Die Aufteilung des Transduktionsstroms zwischen beiden Hautschichten ist aus diesen Daten nicht bestimmbar. In HEK293-Zellen mit rekombinantem Ratten-TRPV1 lag die Wärmeschwelle bei extrazellulärem pH 7,4 um 43 °C. Ansäuerung senkte die Wärmeschwelle. Separat löste pH 5,5 im Patch-Clamp an HEK-293-LTV-Zellen mit menschlichem TRPV1 einen Strom aus.\n\nDie Zellkörper der primären Nozizeptoren liegen im Spinalganglion. In HEK293-Zellen mit humanem NaV1.7 erzeugte langsame unterschwellige Depolarisation einen Rampenstrom, der die Erregung bis zur Auslöseschwelle verstärken kann. In Xenopus-Oozyten mit Rattenkanälen und koexprimierter β₁-Untereinheit lag die halbmaximale Aktivierung bei −27,7 mV für NaV1.7 und −3,3 mV für NaV1.8. In isolierten kleinen Spinalganglienneuronen der Ratte trug der schnell aktivierende TTX-resistente Strom, der überwiegend NaV1.8 zugeschrieben wird, rund 58 % der einwärts gerichteten Ladung des Aktionspotenzialaufstrichs. Der TTX-sensitive Gesamtstrom trug rund 40 % bei, besonders nahe der Auslöseschwelle. Die Messung trennt seinen NaV1.7-Anteil nicht auf.\n\nIm Hinterhorn erreichen TRPV1-positive Afferenzen Lamina I und II. Capsaicin verstärkte in Ratten-Rückenmarksschnitten die glutamaterge Übertragung. In isoliertem dorsalem Rattenrückenmark setzte es zudem Substanz P und CGRP frei. In Lamina I trug die Mehrzahl der retrograd markierten spinothalamischen Projektionsneurone der Ratte den Substanz-P-Rezeptor NK1. In akuten Rattenschnitten überwog bei der Weiterleitung von Lamina II in tiefere Laminae der erregende Weg. Lamina V verstärkte über lokale Verschaltungen die Hemmung in Lamina III–IV. Isolierte μ-Opioidrezeptoren aus Rattenhirn koppelten in rekonstituierten Membranvesikeln an Gi und Go. Diese Kopplung beschreibt eine regulatorische Stufe. Die Beiträge der drei Transmitter, der Interneurone und der Opioidmodulation zur menschlichen Schmerzantwort sind aus diesen Präparaten nicht quantifizierbar.\n\nBei anästhesierten Makaken antworteten fast alle untersuchten spinothalamischen Projektionsneurone des oberflächlichen und tiefen Hinterhorns kräftig und anhaltend auf intradermales Capsaicin. Antidrome Stimulation aus dem Nucleus ventralis posterolateralis identifizierte ihre aufsteigende Verbindung zum Thalamus. Anteile des vorderen und seitlichen Trakts sowie der dortigen erregenden Relaisneurone an der Gesamtantwort wurden in dieser Messung nicht aufgeteilt.",
     "messwerte": [
       {
         "id": "capsaicin",
@@ -582,6 +619,54 @@
         "werk": "Comparison of responses of primate spinothalamic tract neurons to pruritic and algogenic stimuli",
         "fundstelle": "Abstract, Hautreizung und antidrome Identifikation aus dem VPL beim Makaken",
         "url": "https://pubmed.ncbi.nlm.nih.gov/14715718/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "A capsaicinoid-based soft drug, AG1529 (2021)",
+        "fundstelle": "Abb. 1A und 1C, unbehandelte Kontrolle, Abb. 2 und Patch-clamp recordings in cells",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7794549/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Tominaga et al. (1998), The Cloned Capsaicin Receptor Integrates Multiple Pain-Producing Stimuli",
+        "fundstelle": "Abb. 3D, Wärmeschwelle und Sensitivierung durch extrazelluläre Ansäuerung in HEK293-Zellen",
+        "url": "https://doi.org/10.1016/S0896-6273(00)80564-4",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Cummins et al. (1998), Slow Closed-State Inactivation",
+        "fundstelle": "Abstract und Results, Rampenströme des humanen hNE-Kanals in HEK293-Zellen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6793269/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Vijayaragavan et al. (2001), Gating Properties of Nav1.7 and Nav1.8 Peripheral Nerve Sodium Channels",
+        "fundstelle": "Materials and Methods, Rattenkonstrukte und Xenopus-Oozyten, Abb. 5A–B, V₀.₅ mit β₁",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6763856/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Blair und Bean (2002), Roles of Tetrodotoxin-Sensitive Na⁺ Current, TTX-Resistant Na⁺ Current, and Ca²⁺ Current in the Action Potentials of Nociceptive Sensory Neurons",
+        "fundstelle": "Abstract, Methods und Discussion, Aktionspotenzial-Clamp an Ratten-DRG und Ladung beim Aufstrich",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6758735/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "The Glutamatergic Nature of TRPV1-Expressing Neurons in the Spinal Dorsal Horn",
+        "fundstelle": "Results, Capsaicin und glutamaterge Miniaturströme im Ratten-Rückenmark",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2688444/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Spinal NMDA Receptors and Nociception-evoked Release of Primary Afferent Substance P",
+        "fundstelle": "Results, Effects of NMDA on SP and CGRP release in spinal cord slices, Abb. 5–6, Capsaicin-Kontrollgruppe",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2730522/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Reconstitution of rat brain mu opioid receptors with purified guanine nucleotide-binding regulatory proteins, Gi and Go",
+        "fundstelle": "Abstract, Agonisten-induzierter Nukleotidaustausch und GTPase-Aktivierung in rekonstituierten Vesikeln",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC282110/",
         "abrufdatum": "2026-12-25"
       }
     ],

@@ -178,36 +178,54 @@
   "katalogluecken": [],
   "molekularkette": {
     "label": "Kreatinphosphat-Resynthese nach Muskelarbeit",
-    "einordnung": "Das Modell beschreibt die anfängliche Wiederauffüllung des Kreatinphosphats (PCr) in der Unterarm-Fingerbeugemuskulatur erwachsener Männer. Tonson et al. bestimmten die PCr-Erholung in vivo per ³¹P-MR-Spektroskopie nach drei Minuten Fingerflexion. Der Ruhewert betrug 32,5 ± 4,5 mmol/L, das PCr-Defizit am Belastungsende 62,2 ± 13,2 % des Ruhewerts. Die modellierte Anfangsrate ist ein Produkt von Gruppenmitteln. Die Studie berichtet für die individuell bestimmten Anfangsraten 11,7 ± 4,1 mmol/(L·min) (Mittelwert ± SD). Daraus stammt der Studienbereich um den Mittelwert. Das Produkt der Gruppenmittel liegt darin. Die Streuung beschreibt die untersuchte Gruppe nach diesem Belastungsprotokoll. Das Spektroskopiesignal erlaubt keine Aufteilung der Resyntheserate auf einzelne Fingerbeuger, einzelne Skelettmuskelfasern oder Fasertypen. Der verlinkte Rectus femoris veranschaulicht Skelettmuskel. Für ihn wurde diese Rate nicht erhoben. Für die gemeinsam erfasste Fingerbeugemuskulatur des Unterarms fehlt ein passendes gemeinsames Katalogziel. In den kontrahierenden Skelettmuskelfasern puffert die Kreatinkinase den ATP-Verbrauch der Kontraktion. Pro abgebautem PCr entsteht ein ATP durch Phosphatübertragung auf ADP. Dieser Puffer verbraucht in der Reaktion keine Glukose. In der Erholung läuft der Nettofluss umgekehrt: ATP liefert das Phosphat zur PCr-Resynthese. Tonson et al. nutzten die Anfangsrate zur Abschätzung der oxidativen Kapazität. Die Anteile von mitochondrial und glykolytisch erzeugtem ATP an der gemessenen PCr-Resynthese wurden nicht separat bestimmt. Die ATP-Anteile während der Belastung ändern sich mit dem Protokoll. Beim maximalen 30-s-Protokoll im medialen Gastrocnemius des Menschen in vivo entfielen anfangs rund 80 % der ATP-Syntheserate auf den PCr-Abbau. Die laktatbildende Glykolyse erreichte innerhalb von 15 s ihr Maximum. Die oxidative ATP-Synthese erreichte innerhalb von 9 s bereits 85 ± 2 % ihrer maximalen Kapazität und stellte während des Versuchs 10–30 % des ATP-Flusses. Bei Männern im maximalen Fahrradsprint sank das PCr in Biopsien des Vastus lateralis schon innerhalb der ersten 6 s um 57 %. PCr-Abbau und anaerobe Glykolyse trugen in diesem Intervall etwa gleich viel bei (Gaitanos et al.). Die Wege überlappen zeitlich. Eine allgemeine Umschaltsekunde oder eine nach Wegen getrennte Leistung in W/kg für den modellierten Unterarm ist aus diesen Messungen nicht ableitbar. Bei den dreiminütigen Fingerflexionen der erwachsenen Männer wurden zu Beginn 53 ± 12 % des ATP-Umsatzes dem PCr-Abbau und 25 ± 8 % der oxidativen Phosphorylierung zugerechnet. Am Ende deckten beide anaeroben Quellen zusammen im Mittel rund die Hälfte des ATP-Umsatzes. Die laktatbildende Glykolyse stieg in der ersten Belastungshälfte an und nahm danach leicht ab. In vivo ergab die ³¹P-MR-Spektroskopie der Fingerbeuger erwachsener Männer für dieses Protokoll folgende Spitzenraten der ATP-Bereitstellung (Mittelwert ± SD): 8,4 ± 5,7 aus dem Netto-PCr-Abbau über Kreatinkinase, 12,4 ± 4,9 aus der anaeroben Glykolyse und 5,1 ± 2,6 aus oxidativer Phosphorylierung, jeweils in mmol ATP/(L·min) geteilt durch die mechanische Leistung pro Unterarmmuskelvolumen (W/dm³). Die aus der Erholung geschätzte theoretische oxidative Kapazität betrug 21,1 ± 12,2 mmol ATP/(L·min). In enzymatisch analysierten Faserpools aus Nadelbiopsien des Vastus lateralis erwachsener Männer enthielten ruhende Typ-I-Fasern 21,6 ± 0,8 mmol ATP/kg Trockenmasse und 66 ± 3 mmol PCr/kg Trockenmasse. Für Typ-II-Fasern waren es 23,6 ± 1,3 mmol ATP/kg und 80 ± 2 mmol PCr/kg Trockenmasse (Kontrollversuch, Mittelwert ± SEM). Typ-II-Fasern hatten in dieser Biopsiestudie den größeren PCr-Vorrat. Diese Konzentrationen geben keine fasertypspezifischen Anteile an der Erholungsrate der Fingerbeuger an.",
+    "einordnung": "Tonson et al. erfassten die Fingerbeuger im Unterarm erwachsener Männer in vivo mit ³¹P-MR-Spektroskopie. Der PCr-Arbeitspunkt in Ruhe stammt aus Tabelle 2 (32,5 ± 4,5 mmol/L, Mittelwert ± SD). Das Defizit nach drei Minuten Fingerflexion betrug 62,2 ± 13,2 % des Ruhewerts. Die modellierte Anfangsrate ist das Produkt der Gruppenmittel für Ruhekonzentration, verbrauchten Anteil und Erholungskonstante. Sie liegt innerhalb der in Tabelle 4 berichteten Streuung der individuell berechneten Anfangsraten (11,7 ± 4,1 mmol/(L·min), Mittelwert ± SD). Die Streuung gilt für dieses Belastungsprotokoll. Die Messung löst weder einzelne Fingerbeuger noch Fasertypen auf. Der verlinkte Rectus femoris veranschaulicht Skelettmuskel. Für ihn wurde diese Rate in der Studie nicht erhoben (Tonson et al., Methoden, Tabellen 2–4).\n\nIn der Skelettmuskelfaser dominiert die MM-Kreatinkinase unter den zytosolischen CK-Dimeren. Beim ATP-Puffern überträgt die Kreatinkinase pro abgebautem Phosphokreatin ein Phosphat auf ADP und bildet so ein ATP. Bei der Wiederauffüllung läuft der Nettofluss umgekehrt. Getrennte Anteile zytosolischer und mitochondrialer Kreatinkinase sowie oxidativ und glykolytisch erzeugten ATPs an der modellierten Erholungsrate sind mit dem Unterarmprotokoll nicht bestimmt (UniProtKB, Tonson et al.). Typ-II-Fasern hatten in enzymatisch analysierten Faserpools aus Vastus-lateralis-Nadelbiopsien erwachsener Männer in Ruhe den größeren PCr-Vorrat: 80 ± 2 gegenüber 66 ± 3 mmol/kg Trockenmasse bei Typ I (Kontrollversuch, Mittelwert ± SEM). Das ist ein Konzentrationsvergleich aus dem Oberschenkel. Die Anteile der Fasertypen an der PCr-Erholung im Unterarm bleiben offen (Tsintzas et al., Tabelle 2).\n\nBei Beginn der Fingerflexionen der erwachsenen Männer entfielen nach der ³¹P-MRS-Flussabschätzung 53 ± 12 % auf den PCr-Abbau und 25 ± 8 % auf die oxidative Phosphorylierung (Tonson et al., Abb. 3). Bei maximalfrequenten willkürlichen Kontraktionen im menschlichen medialen Gastrocnemius ergab lokalisierte ³¹P-MRS zu Beginn einen gesamten ATP-Umsatz von 217 mmol ATP/(L·min). Kreatinkinase deckte davon rund 80 %. Die aus den Spektren geschätzte glycogenolytische ATP-Bildung erreichte innerhalb von 15 s 207 ± 48 mmol ATP/(L·min). Die oxidative ATP-Bildung trug im Verlauf 10–30 % zum gesamten ATP-Fluss bei (Walter et al.). In Vastus-lateralis-Nadelbiopsien von Männern nach dem ersten maximalen 6-s-Radsprint war PCr um 57 % gefallen und Laktat auf 28,6 mmol/kg Trockenmasse gestiegen. PCr-Abbau und anaerobe Glykolyse lieferten in diesem Intervall ähnlich viel ATP. Die Laktatkonzentration in der Biopsie erfasst Akkumulation (Gaitanos et al.).\n\nAMPK reguliert den Muskelstoffwechsel unter Belastung. In menschlichen Skelettmuskelbiopsien stieg in den untersuchten intensiven Radbelastungen die per Immunpräzipitation und Kinaseassay ermittelte Aktivität des α2/β2/γ3-Komplexes. Die beiden γ1-Komplexe blieben je nach Protokoll unverändert oder verloren Aktivität. Daraus lässt sich kein Anteil der AMPK an der PCr-Erholungsrate der Fingerbeuger bestimmen (Birk und Wojtaszewski).\n\nMitochondrien bilden ATP durch oxidative Phosphorylierung. Bei ruhenden menschlichen Plantarflexoren wurde mittels kombinierter ³¹P-/¹H-MRS während einer Gefäßokklusion ein P/O von 1,95 ± 0,68 ermittelt, also ATP pro verbrauchtem Sauerstoffatom. Bei der Maus ergab die simultane Messung der ATP-Bildung per Enzymfluoreszenz und des Sauerstoffverbrauchs per Elektrode unter den Testbedingungen ein ATP/O von rund 2,09 in permeabilisierten Skelettmuskelfaserbündeln und 2,44 in isolierten Mitochondrien. Diese Quotienten beschreiben die Kopplung im jeweiligen Präparat. Einen mitochondrialen Anteil an der modellierten Unterarm-Erholungsrate bestimmen diese Versuche nicht (MRS-Studie zu Plantarflexoren, Abb. 3C, und Lark et al.).",
     "einordnung_quellen": [
       {
         "werk": "Tonson et al. (2010), Journal of Applied Physiology",
-        "fundstelle": "Methods, Tabellen 2–4 sowie Abb. 3 und Ergebnisse zur Energieversorgung und PCr-Erholung im menschlichen Unterarm",
+        "fundstelle": "Methods zur Fingerflexion und PCr recovery kinetics, Tabellen 2–4 sowie Abb. 3, Werte der erwachsenen Männer",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3006410/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "UniProtKB, P06732 (CKM_HUMAN)",
-        "fundstelle": "Function und Catalytic activity, reversible Phosphatübertragung zwischen Kreatin und Adeninnukleotiden",
+        "werk": "UniProtKB P06732 (KCRM_HUMAN)",
+        "fundstelle": "Function, Catalytic activity, Subunit und Subcellular location",
         "url": "https://rest.uniprot.org/uniprotkb/P06732.txt",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Walter et al. (1999), Journal of Physiology",
-        "fundstelle": "Abstract, Abb. 4 und Total ATP synthesis rates, lokalisierte ³¹P-MRS im menschlichen medialen Gastrocnemius",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2269548/",
-        "abrufdatum": "2026-12-25"
-      },
-      {
         "werk": "Tsintzas et al. (2001), Journal of Physiology",
-        "fundstelle": "Tabelle 2, Kontrollversuch in Ruhe, und Methods: Muscle sample collection and analysis",
+        "fundstelle": "Muscle sample collection and analysis, Tabelle 2, Kontrollversuch in Ruhe",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2278942/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Gaitanos et al. (1993), Human muscle metabolism during intermittent maximal exercise",
-        "fundstelle": "Abstract · Biopsien des Vastus lateralis vor und nach dem ersten maximalen 6-s-Radsprint bei Männern",
-        "url": "https://doi.org/10.1152/jappl.1993.75.2.712",
+        "werk": "Walter et al. (1999), Journal of Physiology",
+        "fundstelle": "Abstract und Total ATP synthesis rates, lokalisierte ³¹P-MRS im menschlichen medialen Gastrocnemius",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2269548/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Gaitanos et al. (1993), Journal of Applied Physiology",
+        "fundstelle": "Abstract, Vastus-lateralis-Biopsien vor und nach dem ersten maximalen Radsprint",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8226473/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Birk und Wojtaszewski (2006), Journal of Physiology",
+        "fundstelle": "Abstract, Methods zur Immunpräzipitation und Aktivitätsmessung, Ergebnisse zu den AMPK-Heterotrimeren",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1890393/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Mitochondrial efficiency in resting skeletal muscle in vivo (2025), Journal of Physiology",
+        "fundstelle": "Methods zur kombinierten MRS mit Gefäßokklusion und Abb. 3C, P/O in ruhenden menschlichen Plantarflexoren",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11908483/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Lark et al. (2016), American Journal of Physiology – Cell Physiology",
+        "fundstelle": "Abstract und Methods, simultane ATP- und Sauerstoffmessung an permeabilisierten Faserbündeln und isolierten Mitochondrien der Maus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5129772/",
         "abrufdatum": "2026-12-25"
       }
     ],

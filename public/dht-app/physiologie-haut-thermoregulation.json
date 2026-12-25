@@ -9,7 +9,44 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "Bei Wärmebelastung transportiert erhöhte Hautdurchblutung Wärme zur Oberfläche. Ekkrine Schweißdrüsen geben Wasser ab. Die Verdunstung entzieht der Oberfläche Wärme.",
   "formel": "Verdunstungsleistung = verdunstete Schweißmasse pro Zeit × spezifische Verdampfungsenthalpie",
-  "einordnung": "Wenn die Haut wärmer als die Umgebung ist, unterstützt die Durchblutung auch die trockene Wärmeabgabe. Feuchte Luft und Kleidung können die Verdunstung begrenzen. Abtropfender Schweiß trägt kaum zur Verdunstungskühlung von der Haut bei.",
+  "einordnung": "Beim Menschen wird die Durchblutung der gesamten Haut in thermoneutraler Ruhe auf rund 300 ml/min und bei starker passiver Erwärmung auf bis zu rund 7,5 l/min geschätzt. Die Größenordnung bei Hitze beruht auf Kreislaufbilanzen mit Farbstoffverdünnung und Messungen der Organdurchblutung.\n\nBei sportlicher Belastung lag die höchste beobachtete Ganzkörper-Schweißrate bei 5,73 l/h. Sie wurde aus der Änderung der Körpermasse vor und nach Belastung mit Korrektur für Aufnahme und Urin bestimmt. Die Teilkalorimetrie setzt 2,426 kJ je Gramm verdunsteten Schweißes als Verdampfungsenthalpie an. Hohe Luftfeuchte und wenig wasserdampfdurchlässige Kleidung können die Verdunstung begrenzen.\n\nFür einen erwachsenen Menschen mit 1,8 m² Hautoberfläche ergibt die Hochrechnung regionaler funktioneller Drüsenzählungen etwa 2,03 Millionen aktive ekkrine Schweißdrüsen.",
+  "einordnung_quellen": [
+    {
+      "werk": "Crandall et al. (2010), Insufficient cutaneous vasoconstriction leading up to and during syncopal symptoms in the heat stressed human",
+      "fundstelle": "Einleitung, erster Absatz · geschätzte Ganzkörper-Hautdurchblutung bei Normothermie und Hitzebelastung",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2957361/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Rowell et al. (1970), Redistribution of blood flow during sustained high skin temperature in resting man",
+      "fundstelle": "S. 415–419, Procedures, Results, Discussion · Indocyaningrün-Verdünnung für Herzzeitvolumen, Indocyaningrün- und PAH-Clearance für Organflüsse in passiv erwärmten ruhenden Männern",
+      "url": "https://journals.physiology.org/doi/pdf/10.1152/jappl.1970.28.4.415",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Baker et al. (2016), Normative data for regional sweat sodium concentration and whole-body sweating rate in athletes",
+      "fundstelle": "Abstract · höchste beobachtete Rate aus korrigierter Körpermassenbilanz bei Sportlerinnen und Sportlern in Training oder Wettkampf",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26070030/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Cramer und Jay (2019), Partitional calorimetry",
+      "fundstelle": "Abschnitt Estimating Evaporative Heat Loss, Gleichungen 15–19 und 21 sowie Limitations · Verdampfungsenthalpie, Luftfeuchte und Verdunstungswiderstand der Kleidung",
+      "url": "https://journals.physiology.org/doi/full/10.1152/japplphysiol.00191.2018",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Taylor und Machado-Moreira (2013), Regional variations in transepidermal water loss, eccrine sweat gland density, sweat secretion rates and electrolyte composition in resting and exercising humans",
+      "fundstelle": "S. 6–7, Eccrine sweat gland density und Tabelle 2 · regionale funktionelle Dichten, gewichtet nach Hautflächen des Referenzerwachsenen",
+      "url": "https://doi.org/10.1186/2046-7648-2-4",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Die Wärmeabgabe vermindert den auslösenden Temperaturanstieg."
   ],

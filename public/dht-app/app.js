@@ -11,7 +11,7 @@ import { mountFindings } from './befunde.js';
 import { mountFindingMarkers } from './befundmarker.js';
 import { mountStudy } from './studie.js';
 import { liverDisplay } from './leber-galle.js';
-import { femaleCircuit, femaleBreathing, mountFemaleCycle } from './weibliche-physiologie.js';
+import { femaleCircuit, mountFemaleCycle } from './weibliche-physiologie.js';
 import { loadNativeFlow, makeNativeFlow } from './native-gefaessfluss.js';
 import { lymphDisplay } from './lymph-flow.js';
 import { heartDisplay, tracerDisplay } from './funktionsansichten.js';
@@ -115,9 +115,6 @@ function layerUnavailableReason(figure, layer) {
   if (figure === 'w' && layer === 'heart-detail' && !femaleHeartDetailAvailable) {
     return 'Das weibliche 3D-Netz für Herzinnenraum und Klappen fehlt in dieser Fassung.';
   }
-  if (figure === 'w' && layer === 'female-breathing' && femaleBreathing.available === false) {
-    return 'Das weibliche 3D-Netz für die Atembewegung fehlt in dieser Fassung.';
-  }
   if (figure === 'w' && layer === 'liver') {
     return 'Für den weiblichen Gallenfluss fehlen die benötigten Gallengangnetze.';
   }
@@ -219,7 +216,11 @@ async function applyGewebetexturen(group, figure) {
     console.warn('Gewebetexturen nicht verfügbar:', error.message);
   }
 }
-const twinManifest = once(() => get(new URL('./twin-asset-manifest.json', import.meta.url), 'json'));
+const femaleFunctionSystems = {
+  heart: 'herz',
+  breathing: 'atmung',
+  digestion: 'verdauung',
+};
 const organCatalog = once(() => get(new URL('./organsysteme.json', import.meta.url), 'json'));
 const organSelect = $('#organsystem');
 const organControls = $('#organsysteme');
@@ -459,7 +460,7 @@ const detailLayer = once(async key => {
   const [figure, id] = key.split(':');
   const body = figure === 'm' ? 'male' : 'female';
   const url = id === 'heart-detail' ? new URL('organatlas/herz-' + body + '.glb', FEMALE_BASE)
-    : new URL(id === 'female-breathing' ? 'weiblich-respiratory.glb' : 'weiblich-hormon.glb', DATA);
+    : new URL('weiblich-hormon.glb', DATA);
   const group = figure === 'm' && id === 'heart-detail' ? new THREE.Group() : await glb(url);
   for (const mesh of meshesOf(group)) {
     const color = id === 'hormone' ? 0x4d527b : mesh.material.color;
@@ -1042,7 +1043,7 @@ async function show(manualAnatomy = false, lesson, visionLab = false) {
     const showHair = appearanceAvailable && (ebene === 'haut' || ebene === 'haare');
     const hair = !showHair ? null : ebene === 'haare' ? await maleHair('atlas')
       : profile ? await avatarHair(figur + ':' + (profile.hair === 'bald' ? 'crop' : profile.hair)) : variant ? await maleHair(variant.id) : null;
-    const detail = ['heart-detail', 'hormone', 'female-breathing'].includes(ebene);
+    const detail = ['heart-detail', 'hormone'].includes(ebene);
     const selectedOrgans = ebene === 'male-kidney' ? ['harnorgane']
       : ebene === 'liver-detail' ? ['leber-galle-pankreas']
       : organSystemLayer(ebene) ? organSystemIDs(ebene) : null;
@@ -1167,7 +1168,7 @@ function openAnatomyLab(id, opener) {
 }
 const cardiacPanel = heartPanel($('#herz-lehrmodell'));
 const labSelector = $('#physio-ablauf');
-const detailOptions = [['heart-detail', 'heart-detail'], ['breathing', 'female-breathing']].map(([mode, layer]) => {
+const detailOptions = [['heart-detail', 'heart-detail']].map(([mode, layer]) => {
   const option = labSelector.querySelector(`[value="${mode}"]`);
   return [option, option.textContent, layer];
 });
@@ -1199,7 +1200,7 @@ const physiology = mountPhysiology({
     const figure = state.figur;
     const views = data.views;
     const vascular = ['circulation', 'pulmonary', 'pulswelle', 'gefaessfluss'].includes(mode);
-    const unavailableReason = layerUnavailableReason(figure, mode === 'breathing' ? 'female-breathing' : mode);
+    const unavailableReason = layerUnavailableReason(figure, mode);
     if (unavailableReason) return { unavailable: unavailableReason, notify: () => showUnavailable(unavailableReason) };
     if ((figure === 'm' && mode === 'pulmonary') ||
         (mode === 'nerve-examples' && nerveExamples.available === false) ||
@@ -1328,7 +1329,6 @@ const physiology = mountPhysiology({
     }
     state.ebene = mode === 'heart-detail' || mode === 'hormone' ? mode : ['nerve','reflex'].includes(mode) ? 'nerven'
       : vascular ? 'gefaesse' : mode === 'lymph' ? 'lymph'
-      : mode === 'breathing' && figure === 'w' ? 'female-breathing'
       : mode === 'liver' ? 'liver-detail'
       : mode === 'kidney' ? (figure === 'm' ? 'male-kidney' : 'urinary') : 'organ';
     const layer = await show();
@@ -1341,13 +1341,27 @@ const physiology = mountPhysiology({
       camera.position.copy(controls.target).add(new THREE.Vector3(0, 0, distance * 1.15));
       controls.update();
     };
-    if (mode === 'kidney' && figure === 'w') {
+    if (figure === 'w' && mode === 'kidney') {
       const requested = request;
       const data = await loadAnatomy('weibliche-harnwege');
       if (requested !== request) return null;
-      const animation = femaleUrinaryDisplay(layer, data, {rate: $('#harn-rate'), empty: $('#harn-entleeren')});
-      fitDetail(animation.bounds);
-      return { animation };
+      const animation = femaleUrinaryDisplay(layer, data,
+        {rate: $('#harn-rate'), empty: $('#harn-entleeren')});
+      if (!animation.bounds.isEmpty()) fitDetail(animation.bounds);
+      return { animation, figure };
+    }
+    if (figure === 'w' && Object.hasOwn(femaleFunctionSystems, mode)) {
+      const requested = request;
+      const [catalog, register] = await Promise.all([organCatalog(), femaleRegister]);
+      if (requested !== request) return null;
+      const system = catalog.figures.w.systems.find(row => row.id === femaleFunctionSystems[mode]);
+      const femaleIDs = new Set((system?.ids ?? []).filter(id => register.get(id)?.quality === 'gesichert'));
+      const box = new THREE.Box3();
+      for (const mesh of meshesOf(layer)) {
+        if (mesh.visible && femaleIDs.has(mesh.userData.id)) box.union(new THREE.Box3().setFromObject(mesh));
+      }
+      if (!box.isEmpty()) fitDetail(box);
+      return { layer, figure, femaleIDs };
     }
     if (mode === 'heart-detail') {
       const selector = $('#herz-struktur');
@@ -1396,13 +1410,6 @@ const physiology = mountPhysiology({
       }
       return { animation, panel };
     }
-    if (figure === 'w' && mode === 'breathing') {
-      const config = (await twinManifest()).femaleRespiration;
-      if (state.figur !== figure || state.ebene !== 'female-breathing') return null;
-      const animation = femaleBreathing(layer, data.vital.breathing, config);
-      fitDetail(new THREE.Box3().setFromObject(layer));
-      return { animation };
-    }
     if (mode === 'lymph') {
       const panel = $('#lymph-bedienung');
       const animation = lymphDisplay(layer, figure, panel);
@@ -1417,8 +1424,7 @@ const physiology = mountPhysiology({
     }
     if (mode === 'digestion' || mode === 'kidney' && figure === 'm') {
       const files = mode === 'kidney' ? data.urinary.structures.map(row => row.file)
-        : figure === 'w' ? data.motion.digestion.femaleOrder.map(i => 'female:node:' + i)
-          : data.digest.structures.map(row => row.file);
+        : data.digest.structures.map(row => row.file);
       const included = new Set(files);
       const box = new THREE.Box3();
       for (const mesh of meshesOf(layer)) {

@@ -10,7 +10,30 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "Spinale Rückmeldung stabilisiert die Muskellänge. Absteigende Bahnen verändern Sollbewegung und Reflexbereitschaft.",
   "formel": "Muskellänge ↑ → Ia-Entladung ↑ → Aktivierung des Agonisten ↑ → Dehnung ↓",
-  "einordnung": "Der Patellarsehnenreflex dient als Beispiel für einen Eigenreflex. Die Skala beschreibt die klinische Antwortamplitude, die Synapsenzahl den direkten zentralen Reflexast.",
+  "einordnung": "Soleus-H-Reflex im Oberflächen-EMG: rechts Ø 28,16 ms. Thenar-H-Reflex: Ia 64 m/s, zentral ca. 0,8 ms. α-Motoraxone kurzer Zehenstrecker: 40–54 m/s (Burst-Einheiten).",
+  "einordnung_quellen": [
+    {
+      "werk": "Pandey et al. (2024), Soleus Muscle H-reflex: Reference Data of Adult Population From a Tertiary Care Center in India",
+      "fundstelle": "Methods, Oberflächenelektroden am Soleus und submaximale elektrische Reizung in der Kniekehle. Tabelle 3, rechte Seite, Mittelwert aller 784 gesunden Erwachsenen.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11128292/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Reflexes evoked in human thenar muscles during voluntary activity and their conduction pathways",
+      "fundstelle": "Abstract, frühe Antwort auf elektrische Medianusreizung bei willkürlich kontrahierter Thenarmuskulatur: mittlere afferente Leitungsgeschwindigkeit des als H-Reflex identifizierten Signals und geschätzte zentrale Verzögerung.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC493216/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Axonal conduction velocity and voluntary discharge properties of individual short toe extensor motor units in man",
+      "fundstelle": "Abstract, EMG einzelner motorischer Einheiten nach proximaler und distaler elektrischer Nervenreizung. Spanne für Einheiten, die bei Willküraktivierung nur hochfrequente Salven abgaben.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/650513/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "rueckwirkung": [
     "− Die Kontraktion vermindert die auslösende Muskeldehnung.",
     "− Sensorisch erfasste Abweichungen lösen Korrekturen aus, die den Bewegungsfehler reduzieren."

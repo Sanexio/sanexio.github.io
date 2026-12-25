@@ -9,7 +9,37 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "Muskelspindeln melden Muskellänge und Längenänderung. Golgi-Sehnenorgane erfassen Zugkraft im Muskel-Sehnen-Übergang. Das Rückenmark nutzt beide Signale zur Anpassung der Muskelaktivität.",
   "formel": "Dehnung → Ia-Afferenz → Rückenmark → Aktivierung des gedehnten Muskels",
-  "einordnung": "Beim Patellarsehnenreflex dehnt ein kurzer Schlag auf das Kniescheibenband die Streckmuskulatur. Der direkte erregende Weg aktiviert den gedehnten Muskel. Die Wirkung der Kraft-Rückmeldung über Ib-Afferenzen hängt von Aufgabe und spinaler Verschaltung ab.",
+  "einordnung": "Humanhistologie: 342 Spindeln im Temporalis, 114 im Masseter. Passive Bewegungstests: Knie 0,98°, Ellenbogen 0,8°. Mikroneurographie am ruhenden M. extensor carpi radialis brevis: aktive Ia 10,6, II 9,5 Impulse/s (Mediane).",
+  "einordnung_quellen": [
+    {
+      "werk": "Muscle spindle supply to the human jaw muscle",
+      "fundstelle": "Abstract, histologische Gesamtzählungen im menschlichen M. temporalis und M. masseter.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/144744/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Test-retest reliability of knee kinesthesia in healthy adults (2007)",
+      "fundstelle": "Methods, Kinesthesia test, und Tabelle 1, TE20 bei Test 1. Mittlerer Winkel bis zur Meldung der Bewegung bei passiver Kniestreckung ab 20° Beugung mit motorisch angetriebenem Schlitten bei 0,5°/s, Augen geschlossen.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1933427/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "The Sensibility to Passive Movement of the Human Elbow Joint (1952)",
+      "fundstelle": "Abstract, apparativ erzeugte passive Ellenbogenbewegungen bei 0,10–0,25°/s. Vorläufige Schwelle für 80 % richtige Bewegungserkennung bei vier Personen.",
+      "url": "https://journals.sagepub.com/doi/10.1080/17470215208416605",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Response of human muscle spindle afferents to sinusoidal stretching with a wide range of amplitudes (2000)",
+      "fundstelle": "Methods und erster Absatz der Results. Mikroneurographische Einzelableitungen aus dem M. extensor carpi radialis brevis bei 10° Handgelenkflexion aus der Horizontalen. Median der mittleren Entladungsraten von 15 aktiven primären und neun sekundären Afferenzen, zehn weitere primäre Einheiten waren stumm.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2270080/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "rueckwirkung": [
     "− Die Kontraktion wirkt der auslösenden Dehnung entgegen."
   ],
@@ -141,48 +171,78 @@
   ],
   "molekularkette": {
     "label": "Schnelle Inaktivierung des propriozeptiven Piezo2-Stroms",
-    "einordnung": "Das Modell berechnet den nach 5,6 ms verbleibenden Anteil des schnell adaptierenden mechanisch aktivierten Stroms am eigenen Spitzenwert. Im Glasstiftversuch an dissoziierten parvalbuminpositiven Spinalganglienneuronen der Maus zeigten 23 von 25 Zellen (92 %) diesen Stromtyp. Die 92 % sind ein Zellanteil. Die Messung am Zellkörper liefert keine Aufteilung des Stroms nach Rezeptorendigung und keinen menschlichen Referenzbereich. Piezo2 wurde in der Maus an sensorischen Endigungen von Muskelspindeln und Golgi-Sehnenorganen nachgewiesen. Die extrafusalen Muskelfasern erzeugen die mechanische Belastung, die Spindel misst die Dehnung ihrer intrafusalen Fasern. Primäre Ia-Afferenzen melden Länge und besonders Längenänderung, sekundäre II-Afferenzen vor allem gehaltene Länge. In Hinterbein-Muskel-Nerv-Präparaten adulter Katzen ordnete Hunt Spindelfasern oberhalb von 72 m/s der Gruppe Ia zu, ein II-Axon aus dem Soleus leitete mit 51 m/s. Statische γ-Motoneurone spannen intrafusale Fasern nach und können die Entladungen beider Endigungstypen zeitlich koppeln. Das reguliert die Spindelantwort bei Verkürzung. Ein prozentualer Beitrag zum Modellstrom ist dafür nicht bestimmt. Golgi-Sehnenorgane melden über Ib-Afferenzen Muskelzug. Im Tibialis-anterior-Präparat anästhesierter Katzen leiteten diese Afferenzen mit 80–100 m/s. Im hinteren Gelenknerv des Katzenknies leiteten die untersuchten Fasern mit 10–110 m/s. Die meisten langsam adaptierenden Einheiten dieser Stichprobe meldeten starke Beugung oder Streckung. Die Anteile von Ia, II, Ib und Gelenkafferenzen am berechneten Strom oder an der menschlichen Stellungswahrnehmung sind mit diesen Versuchen nicht bestimmt. Das Katalogziel Rectus femoris veranschaulicht den muskulären Kontext. Es trägt keinen separat gemessenen Anteil zum Ergebnis bei.",
+    "einordnung": "Der Modellwert gibt den nach 5,6 ms verbleibenden Anteil des schnellen mechanisch aktivierten Stroms am eigenen Spitzenwert an. Der Auswertungszeitpunkt entspricht der mittleren Inaktivierungszeitkonstante aus dem Ganzzell-Patch-Clamp mit stumpfem Glasstift an dissoziierten parvalbuminpositiven Spinalganglienneuronen der Maus. 23 von 25 Zellen zeigten den schnellen Stromtyp. Diese Häufigkeit bezieht sich auf Zellkörper mit diesem Stromtyp. Die Studie liefert dafür weder einen menschlichen Ruhewert noch eine Aufteilung der Stromamplitude nach Endigung (Woo et al., Abb. 1).\n\nPiezo2 vermittelt den dominierenden mechanisch aktivierten Kationenstrom in diesem Maus-Zellversuch. Die Immunfärbung lokalisierte Piezo2 an sensorischen Endigungen der Muskelspindeln und Golgi-Sehnenorgane. Im Muskel-Nerv-Präparat stieg bei Dehnung die Entladungsrate in 5 von 5 bzw. 9 von 10 Kontrollmuskeln, jedoch nur in je 1 von 8 Muskeln der beiden Linien mit bedingter Piezo2-Deletion. Hier wurden Muskeln mit Dehnungsantwort gezählt. Daraus lässt sich kein prozentualer Piezo2-Anteil am Strom einer einzelnen Spindel ableiten. Beim Menschen belegt der ausgeprägte Verlust der Stellungswahrnehmung bei funktionsmindernden PIEZO2-Varianten die Bedeutung des Kanals auf Verhaltensebene. Die menschliche Untersuchung erfasste Gelenkstellung und Bewegung, keine Spindelströme (Woo et al., Abb. 1–4, Chesler et al., Abb. 3).\n\nDie Dehnung intrafusaler Fasern verformt die sensorischen Endigungen. Ia-Afferenzen reagieren besonders dynamisch auf Längenänderungen, Gruppe-II-Afferenzen signalisieren vorwiegend gehaltene Länge. Statische γ-Motoneurone wirken über intrafusale Ketten- und Bag₂-Fasern auf die Entladung von Ia- und II-Endigungen. Bei elektrischer Stimulation einzelner γ-Axone im Katzenpräparat modulierten Kettenfasern den Entladungsrhythmus sekundärer Endigungen stärker als Bag₂-Fasern. Dynamische γ-Aktivität erhöht vor allem die dynamische Empfindlichkeit primärer Spindelafferenzen. Beim Menschen variierten dynamische und statische Antworten primärer Handgelenkstrecker-Spindelafferenzen bei Willkürkontraktion in Nervenfaserableitungen. Ein γ-Anteil an der modellierten Stromamplitude ist daraus nicht bestimmbar (Durbaba et al., Taylor et al., Kakuda und Nagaoka).\n\nDie Dehnungsentladung im isolierten Lumbricalis-Muskel-Nerv-Präparat der Ratte war amiloridempfindlich. ENaC-Untereinheiten waren immunhistochemisch nachweisbar. Die Pharmakologie isoliert jedoch keinen ENaC-Anteil am Rezeptorpotential. Bei der Maus veränderte Asic3-Deletion die dynamische Spindelantwort im Soleus-Muskel-Nerv-Präparat. In kultivierten Spinalganglienneuronen beeinträchtigte sie die Antwort auf indirekte Dehnung am Neuriten, während die Antwort auf direktes Eindrücken erhalten blieb. NaV1.6 wurde immunhistochemisch an primären Endigungen und Hemiknoten von Ratte, Maus und Katze gefunden. Die Lokalisation stützt eine Rolle bei der Verstärkung der Depolarisation und der Umsetzung in Aktionspotentiale. Die Anteile von ENaC, ASIC3 und NaV1.6 am Rezeptorpotential sind mit diesen Versuchen nicht bestimmt (Simon et al., Lin et al., Carrasco et al.).\n\nIm Rückenmark erregen Ia-Afferenzen α-Motoneurone des eigenen Muskels monosynaptisch. Bei der neonatalen Maus waren diese Verbindungen in intrazellulären Ableitungen stärker als die zu Motoneuronen funktionell unverwandter Muskeln. In isoliertem neonatalem Rattenrückenmark zeigten Hinterwurzelstimulation und Rezeptorblockade eine schnelle glutamaterge AMPA/Kainat-Komponente des monosynaptischen Potentials sowie eine NMDA-Komponente. Der Versuch trennt AMPA- und Kainatrezeptoren nicht quantitativ. Die spinale Synapse liegt nach der sensorischen Transduktion. Die α-Motoneurone treiben extrafusale Muskelfasern an, deren Kontraktion den mechanischen Zustand der Spindel beeinflusst. Das Rectus-femoris-Katalogziel veranschaulicht diesen Muskelkontext. Die Messung im Spinalganglion enthält keinen separat gemessenen Beitrag dieses Muskels oder der spinalen Synapse (Wang et al., Arvanian und Mendell, Woo et al.).\n\nIb-Afferenzen der Golgi-Sehnenorgane melden Muskelzug. Im Katzenpräparat des Tibialis anterior reagierten sie auf Zug im passiv gedehnten Muskel. Im hinteren Gelenknerv des Katzenknies reagierte die Mehrheit der langsam adaptierenden Einheiten der untersuchten Stichprobe erst bei starker Beugung oder Streckung. Die Anteile von Ia, II, Ib und Gelenkafferenzen an der menschlichen Stellungswahrnehmung sind mit diesen Befunden nicht bestimmt (Schäfer et al., Burgess und Clark).",
     "einordnung_quellen": [
       {
         "werk": "Woo et al. (2015), Nature Neuroscience",
-        "fundstelle": "Abb. 1b und Text zum Glasstiftversuch, Abb. 2 zur Lokalisation von Piezo2",
+        "fundstelle": "Abb. 1 und Ganzzellmessung mit Glasstift, Lokalisation in Spindeln und Sehnenorganen sowie Abb. 4, Muskel-Nerv-Ableitung bei Dehnung",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4661126/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Hunt (1954), Journal of General Physiology",
-        "fundstelle": "Methods, Abb. 5–6 und Ergebnisse zur Spindelantwort bei Verkürzung",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2147477/",
+        "werk": "Chesler et al. (2016), New England Journal of Medicine",
+        "fundstelle": "Results, Proprioception und Abb. 3, Verhaltensprüfung beim Menschen",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1602812",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Durbaba et al. (2003), Journal of Physiology",
+        "fundstelle": "Abstract und Results, Stimulation statischer γ-Axone und Ableitung sekundärer Spindelendigungen der Katze",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2343010/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Taylor et al. (2000), Journal of Physiology",
+        "fundstelle": "Einleitung und Ergebnisse, statische und dynamische γ-Aktivität bei der Katze",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2270228/",
         "abrufdatum": "2026-12-25"
       },
       {
         "werk": "Kakuda und Nagaoka (1998), Journal of Physiology",
-        "fundstelle": "Einleitung und Diskussion zur dynamischen und statischen Spindelantwort beim Menschen",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2231301/",
+        "fundstelle": "Abstract, Ableitung menschlicher Handgelenkstrecker-Spindelafferenzen bei Rampendehnung und Willkürkontraktion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9807009/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Gladden und Matsuzaki (2002), Journal of Physiology",
-        "fundstelle": "Versuchsaufbau und Ergebnisse zur Wirkung statischer γ-Motoneurone auf Ia- und II-Endigungen der Katze",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2290485/",
+        "werk": "Simon et al. (2010), Journal of Physiology",
+        "fundstelle": "Methods und Results, Amilorid im Lumbricalis-Muskel-Nerv-Präparat der Ratte und Immunfärbung",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2821557/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Schäfer, Berkelmann und Schuppan (1999), Brain Research",
-        "fundstelle": "Operation technique und Results, Zugantwort und Leitungsgeschwindigkeit der Golgi-Sehnenorgane",
-        "url": "https://www.sciencedirect.com/science/article/pii/S0006899399020661",
+        "werk": "Lin et al. (2016), Nature Communications",
+        "fundstelle": "Abstract, Abb. 2 sowie Muskel-Nerv-Ableitung und Dehnungsversuch an kultivierten DRG-Neuriten der Maus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4866049/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Carrasco et al. (2017), Journal of Neurophysiology",
+        "fundstelle": "Results und Discussion, NaV1.6-Immunlokalisation an primären Spindelendigungen und Hemiknoten",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5380777/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Wang et al. (2007), Journal of Neuroscience",
+        "fundstelle": "Abb. 4 und Results, monosynaptische EPSPs in Motoneuronen der postnatalen Maus nach Stimulation identifizierter Muskelnerven",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2562665/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Arvanian und Mendell (2001), Journal of Neurophysiology",
+        "fundstelle": "Abstract und Abb. 1A, Hinterwurzelstimulation und AMPA/Kainat- bzw. NMDA-Blockade in neonatalem Rattenrückenmark",
+        "url": "https://journals.physiology.org/doi/full/10.1152/jn.2001.86.1.123",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Schäfer et al. (1999), Brain Research",
+        "fundstelle": "Abstract, Golgi-Sehnenorgane im Tibialis anterior der Katze bei Rampendehnung und Halten",
+        "url": "https://doi.org/10.1016/S0006-8993(99)02066-1",
         "abrufdatum": "2026-12-25"
       },
       {
         "werk": "Burgess und Clark (1969), Journal of Physiology",
-        "fundstelle": "Abstract, Punkte 1–3, hinterer Gelenknerv des Katzenknies",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/5796466/",
-        "abrufdatum": "2026-12-25"
-      },
-      {
-        "werk": "FIPAT, Terminologia Anatomica 2 (2.07)",
-        "fundstelle": "Teil 5, gedruckte S. 270, Ganglion spinale, Eintrag 6167",
-        "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=27",
+        "fundstelle": "Abstract, langsam adaptierende Einheiten des hinteren Gelenknervs im Katzenknie",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1351447/",
         "abrufdatum": "2026-12-25"
       }
     ],
