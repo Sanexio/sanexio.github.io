@@ -28,8 +28,8 @@
     {
       "werk": "Hill (1938), The heat of shortening and the dynamic constants of muscle",
       "fundstelle": "S. 161, Gleichung 1 · Beziehung zwischen Last und konzentrischer Verkürzungsgeschwindigkeit am Sartorius",
-      "url": "https://math.nyu.edu/~peskin/eb_lecture_notes/Hill_AV_1938.pdf#page=26",
-      "abrufdatum": "2026-12-25",
+      "url": "https://doi.org/10.1098/rspb.1938.0050",
+      "abrufdatum": "2026-12-26",
       "spezies": "Frosch"
     },
     {
@@ -313,18 +313,54 @@
   ],
   "molekularkette": {
     "label": "Sarkomerlänge und isometrische Kraft einer menschlichen Typ-I-Faser",
-    "einordnung": "Chen et al. bestimmten am ruhenden menschlichen Vastus lateralis in vivo bei 50° Knieflexion eine mittlere Sarkomerlänge von 2,84 µm. Der Vastus lateralis liefert ausschließlich diese Länge für den Arbeitspunkt. Die Rechnung setzt sie in eine stückweise lineare Näherung ein, deren Steigungen Gollapudi und Lin an maximal aktivierten, chemisch permeabilisierten Typ-I-Einzelfasern aus dem lateralen Gastrocnemiuskopf eines Menschen bestimmt haben. Die mittlere Sarkomerlänge bei maximaler isometrischer Spannung von 2,7 µm dient als gemeinsamer Anker der Geraden. Das publizierte Toleranzintervall der optimalen Länge beschreibt die Streuung zwischen Fasern. Die Umrechnung von Spannung in Kraft setzt einen kreisförmigen Faserquerschnitt voraus.\n\nBeide Rechenergebnisse entfallen vollständig auf die aktive isometrische Kraft der Typ-I-Skelettmuskelfaser. Aktin-Myosin-Querbrücken in den Sarkomeren erzeugen diese Kraft. Die Filamentüberlappung beeinflusst ihre Längenabhängigkeit. Gollapudi und Lin fanden flachere Kurvenäste als im Standardmodell der gleitenden Filamente. Die Rechnung schätzt das Kraftpotenzial einer maximal aktivierten Einzelfaser bei der übertragenen Ruhelänge. Ein Anteil anderer Zelltypen oder eine Aufteilung der Kraft auf einzelne Sarkomere wurde im Versuch nicht bestimmt.\n\nIm Muskel kann das Endomysium Zug längs weitergeben und Kraft durch Scherung seitlich übertragen. Im mathematischen Modell von Sharafi und Blemker kann der seitliche Weg bei innerhalb eines Faszikels endenden Fasern überwiegen. Das Perimysium verbindet Fasern strukturell mit der Sehne, wie Passerieux et al. am bovinen Flexor carpi radialis zeigten. Im menschlichen Gastrocnemius setzt sich die Aponeurose distal in Richtung Achillessehne fort. Die Faszikel des lateralen Kopfs setzen laut menschlicher Kadaverpräparation an der lateralen Seite der mittleren Facette des Tuber calcanei an. Proximal liegt der femorale Ursprung am oder nahe dem suprakondylären Fortsatz des distalen Femurs (Chung et al.). Diese Befunde beschreiben mögliche Lastpfade. Die Anteile der längsgerichteten und lateralen Kraftübertragung sowie die Lastanteile von Endomysium, Perimysium, Aponeurose, Achillessehne und knöchernen Anheftungen im intakten menschlichen lateralen Gastrocnemiuskopf sind durch diese Studien nicht quantifiziert.",
+    "einordnung": "Chen et al. bestimmten am ruhenden menschlichen Vastus lateralis in vivo bei 50° Knieflexion eine mittlere Sarkomerlänge von 2,84 µm. Der Vastus lateralis liefert ausschließlich diese Länge für den Arbeitspunkt. Die Rechnung setzt sie in eine stückweise lineare Näherung ein, deren Steigungen Gollapudi und Lin an maximal aktivierten, chemisch permeabilisierten Typ-I-Einzelfasern aus dem lateralen Gastrocnemiuskopf eines Menschen bestimmt haben. Die mittlere Sarkomerlänge bei maximaler isometrischer Spannung von 2,7 µm dient als gemeinsamer Anker der Geraden. Das experimentelle Toleranzintervall der optimalen Länge betrug 2,37–2,95 µm für diese menschlichen Typ-I-Fasern. Gordon, Huxley und Julian fanden dagegen in isolierten, elektrisch tetanisierten Frosch-Skelettmuskelfasern ein isometrisches Plateau bei 2,05–2,2 µm. Die Umrechnung von Spannung in Kraft setzt einen kreisförmigen Faserquerschnitt voraus.\n\nBeide Rechenergebnisse entfallen vollständig auf die aktive isometrische Kraft der Typ-I-Skelettmuskelfaser. Aktin-Myosin-Querbrücken in den Sarkomeren erzeugen diese Kraft. Die Filamentüberlappung beeinflusst ihre Längenabhängigkeit. Gollapudi und Lin fanden flachere Kurvenäste als im Standardmodell der gleitenden Filamente. Die Rechnung schätzt das Kraftpotenzial einer maximal aktivierten Einzelfaser bei der übertragenen Ruhelänge. Ein Anteil anderer Zelltypen oder eine Aufteilung der Kraft auf einzelne Sarkomere wurde im Versuch nicht bestimmt.\n\nMolloy et al. maßen mit optischen Pinzetten an isoliertem Myosin-S1 und Aktin aus Kaninchenmuskulatur im Mittel 15 nm isotonische Verschiebung und 1,7 pN Kraft je Einzelinteraktion. Die Verschiebung gilt für diesen Versuchsaufbau. Im klassischen Aktomyosinzyklus hydrolysiert der Myosinkopf ein ATP pro vollständig durchlaufenem Querbrückenzyklus (Lymn und Taylor, Caremani et al.). Die menschliche Einzelfaserrechnung bestimmt daraus weder die Zahl gleichzeitig gebundener Köpfe noch den ATP-Umsatz.\n\nKalziumbindung an Troponin C und die Verschiebung von Tropomyosin erleichtern den Zugang der Myosinköpfe zu Aktin. Zeitaufgelöste Röntgenbeugung an permeabilisierten Kaninchen-Skelettmuskelfasern zeigte sowohl kalzium- als auch myosinabhängige Anteile der Tropomyosinbewegung. Diese Vorgänge regulieren die Aktivierung, ein eigener Kraftanteil ist im menschlichen Modell nicht bestimmbar. Titin liefert bei Dehnung passive Rückstellkraft. Prado et al. zeigten mittels Gelelektrophorese und passiver Dehnung an adulten Kaninchen-Skelettmuskeln, dass längere Titinisoformen mit geringerer titinbasierter Steifigkeit einhergingen. Extramyofibrilläres Kollagen trug ebenfalls zur passiven Steifigkeit bei. Die Rechnung umfasst nur die aktive Kraft und liefert keine Aufteilung der passiven Last auf Titin und Kollagen.\n\nIm Muskel kann das Endomysium Zug längs weitergeben und Kraft durch Scherung seitlich übertragen. Im mathematischen Modell von Sharafi und Blemker kann der seitliche Weg bei innerhalb eines Faszikels endenden Fasern überwiegen. Das Perimysium verbindet Fasern strukturell mit der Sehne, wie Passerieux et al. am bovinen Flexor carpi radialis zeigten. Im menschlichen Gastrocnemius setzt sich die Aponeurose distal in Richtung Achillessehne fort. Die Faszikel des lateralen Kopfs setzen laut menschlicher Kadaverpräparation an der lateralen Seite der mittleren Facette des Tuber calcanei an. Proximal liegt der femorale Ursprung am oder nahe dem suprakondylären Fortsatz des distalen Femurs (Chung et al.). Diese Befunde beschreiben mögliche Lastpfade. Die Anteile der längsgerichteten und lateralen Kraftübertragung sowie die Lastanteile von Endomysium, Perimysium, Aponeurose, Achillessehne und knöchernen Anheftungen im intakten menschlichen lateralen Gastrocnemiuskopf sind durch diese Studien nicht quantifiziert.",
     "einordnung_quellen": [
       {
         "werk": "Chen et al. · Changes in sarcomere lengths of the human vastus lateralis muscle with knee flexion measured using in vivo microendoscopy",
         "fundstelle": "Results, Abb. 4 und Discussion · ruhender menschlicher Vastus lateralis bei 50° Knieflexion",
-        "url": "https://stanford.edu/group/schnitzerlab/publications/Chen_JBiomech_2016.pdf",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5507365/",
         "abrufdatum": "2026-12-25"
       },
       {
         "werk": "Gollapudi und Lin, Journal of Biomechanics (2009)",
         "fundstelle": "Abstract, Methods und Results · aktive Steigungen, Toleranzintervall der optimalen Länge und Messwerte maximal aktivierter, chemisch permeabilisierter menschlicher Typ-I-Fasern",
         "url": "https://doi.org/10.1016/j.jbiomech.2009.06.013",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Gordon, Huxley und Julian (1966), Journal of Physiology · The variation in isometric tension with sarcomere length in vertebrate muscle fibres",
+        "fundstelle": "Abstract, Punkte 1–3 · Plateau der isometrischen Tetanusspannung isolierter Frosch-Einzelfasern",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1357553/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Molloy et al. (1995), Biophysical Journal · Single-molecule mechanics of heavy meromyosin and S1 interacting with rabbit or Drosophila actins using optical tweezers",
+        "fundstelle": "Abstract · mittlere isotonische Verschiebung und mittlere Einzelkraft von Kaninchen-S1 an Kaninchenaktin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7787095/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Lymn und Taylor (1971), Biochemistry · Mechanism of adenosine triphosphate hydrolysis by actomyosin",
+        "fundstelle": "Reaktionsschema des Aktomyosin-ATPase-Zyklus · ATP-Bindung, Hydrolyse und Produktfreisetzung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/4258719/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Caremani et al. (2015), Journal of Physiology · Force and number of myosin motors during muscle shortening and the coupling with the release of the ATP hydrolysis products",
+        "fundstelle": "Introduction · energetische Kopplung eines ATP an den Querbrückenzyklus im klassischen Schema",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4553055/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Iwamoto (2009), Biophysical Journal · Dynamics of Thin-Filament Activation in Rabbit Skeletal Muscle Fibers Examined by Time-Resolved X-Ray Diffraction",
+        "fundstelle": "Abstract und Introduction · Troponin C und kalzium- bzw. myosinabhängige Tropomyosinbewegung in permeabilisierten Kaninchenfasern",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2716644/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Prado et al. (2005), Journal of General Physiology · Isoform diversity of giant proteins in relation to passive and active contractile properties of rabbit skeletal muscles",
+        "fundstelle": "Abstract und Results · Titinisoformen im Gel und titinbasierte gegenüber extramyofibrillärer passiver Steifigkeit im Kaninchenpräparat",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16230467/",
         "abrufdatum": "2026-12-25"
       },
       {

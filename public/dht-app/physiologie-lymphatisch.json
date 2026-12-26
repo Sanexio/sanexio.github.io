@@ -167,7 +167,7 @@
   },
   "molekularkette": {
     "label": "CCL21-Gradient am initialen Lymphgefäß",
-    "einordnung": "Am initialen Lymphgefäß der Maus enthält das LYVE-1-positive Kapillarendothel CCL21-Depots. Heparansulfat bindet ausgeschiedenes CCL21 im angrenzenden dermalen Interstitium. Wird dieser Gradient experimentell aufgehoben, verlieren dendritische Zellen ihre gerichtete Wanderung zum Gefäß. Im immungefärbten Mausohr-Explantat ist das normierte CCL21-Signal an der Gefäßwand am stärksten und fällt nach außen ab. Schwarz ermittelte für den exponentiellen Fit eine Abfalllänge von 54,3 ± 2,8 µm. Der Regler wählt eine Position in diesem räumlichen Profil. In der Mausfußsohle fanden Tal et al. punktförmige CCL21-Ablagerungen nahe den VE-Cadherin-Knopfkontakten. In Mausohr-Explantaten nutzten dendritische Zellen Lücken in der Basalmembran als Eintrittsstellen. In vivo trägt endotheliales LYVE-1 zur Anheftung über Hyaluronan auf dendritischen Zellen bei. Im Maus-Hautmodell verzögerte der Verlust von LYVE-1 den Transport in die drainierenden Lymphknoten. Nach Injektion LPS-aktivierter, aus Knochenmark gewonnener dendritischer Zellen in die Mausfußsohle gelangten in den beobachteten Feldern innerhalb von 24 Stunden 95 % der Wildtypzellen und weniger als 5 % der CCR7-defizienten Zellen ins Lymphgefäßlumen. Dieser Vergleich quantifiziert den Gefäßeintritt unter den Versuchsbedingungen. Einen Anteil von CCR7 oder LYVE-1 am Fluoreszenzsignal, die Aufteilung zwischen Kapillarendothel und Matrix sowie einen Beitrag der nachgeschalteten Lymphknotenkapsel ermittelt das Abstandsprofil nicht. In humanen Hautbiopsien war CCL21 in kleinen subepidermalen Lymphgefäßen gesunder Haut schwach und nach irritativer oder allergischer Provokation stärker nachweisbar. Die Immunhistochemie liefert keinen humanen Referenzbereich für das murine Abstandsprofil.",
+    "einordnung": "Am initialen Lymphgefäß der Maus enthält das LYVE-1-positive Kapillarendothel CCL21-Depots. Heparansulfat bindet ausgeschiedenes CCL21 im angrenzenden dermalen Interstitium. Wird dieser Gradient experimentell aufgehoben, verlieren dendritische Zellen ihre gerichtete Wanderung zum Gefäß. Im immungefärbten Mausohr-Explantat ist das normierte CCL21-Signal an der Gefäßwand am stärksten und fällt nach außen ab. Schwarz ermittelte für den exponentiellen Fit eine Abfalllänge von 54,3 ± 2,8 µm. Der Regler wählt eine Position in diesem räumlichen Profil. In der Mausfußsohle fanden Tal et al. punktförmige CCL21-Ablagerungen nahe den VE-Cadherin-Knopfkontakten. In Mausohr-Explantaten nutzten dendritische Zellen Lücken in der Basalmembran als Eintrittsstellen. In vivo trägt endotheliales LYVE-1 zur Anheftung über Hyaluronan auf dendritischen Zellen bei. Im Maus-Hautmodell verzögerte der Verlust von LYVE-1 den Transport in die drainierenden Lymphknoten. Nach Injektion LPS-aktivierter, aus Knochenmark gewonnener dendritischer Zellen in die Mausfußsohle gelangten in den beobachteten Feldern innerhalb von 24 Stunden 95 % der Wildtypzellen und weniger als 5 % der CCR7-defizienten Zellen ins Lymphgefäßlumen. Dieser Vergleich quantifiziert den Gefäßeintritt unter den Versuchsbedingungen. Einen Anteil von CCR7 oder LYVE-1 am Fluoreszenzsignal, die Aufteilung zwischen Kapillarendothel und Matrix sowie einen Beitrag der nachgeschalteten Lymphknotenkapsel ermittelt das Abstandsprofil nicht. In humanen Hautbiopsien war CCL21 in kleinen subepidermalen Lymphgefäßen gesunder Haut schwach und nach irritativer oder allergischer Provokation stärker nachweisbar. Die Immunhistochemie liefert keinen humanen Referenzbereich für das murine Abstandsprofil. Im Mausembryo bestimmt PROX1 die lymphendotheliale Identität. VEGF-C treibt über VEGFR-3 die Aussprossung lymphendothelialer Vorläufer aus den embryonalen Venen an. In adulter Maushaut markieren Podoplanin und LYVE-1 das Lymphendothel. In Ganzpräparaten der Mäusetrachea verankern VE-Cadherin-Knopfkontakte die Flanken überlappender Endothellappen initialer Lymphgefäße und lassen ihre Spitzen frei. Im isolierten inguinal-axillären Lymphsammler der Maus ist Anoctamin 1 in glatten Muskelzellen wesentlich für den druckabhängigen Anstieg der Schrittmacherfrequenz. Diese Versuche zur Gefäßentwicklung, Eintrittsarchitektur und Pumpfunktion bestimmen keinen quantitativen Beitrag zum CCL21-Abstandsprofil.",
     "einordnung_quellen": [
       {
         "werk": "Schwarz, Quantitative Analysis of Haptotactic Cell Migration (2016)",
@@ -210,6 +210,36 @@
         "fundstelle": "Results, Abb. 1 und Tab. 2, CCL21-Immunhistochemie in unbehandelter menschlicher Haut und nach irritativer bzw. allergischer Provokation",
         "url": "https://link.springer.com/article/10.1186/1471-2172-5-7",
         "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Wigle et al., An essential role for Prox1 in the induction of the lymphatic endothelial cell phenotype (2002)",
+        "fundstelle": "Results, Prox1-defiziente Mausembryonen und lymphendotheliale Marker",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC125938/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Karkkainen et al., Vascular endothelial growth factor C is required for sprouting of the first lymphatic vessels from embryonic veins (2004)",
+        "fundstelle": "Abstract und Abb. 4, embryonale Maus, Auswanderung PROX1-positiver Vorläufer und VEGFR-3-spezifische Wiederherstellung der Aussprossung",
+        "url": "https://doi.org/10.1038/ni1013",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Hong et al., Prox1 is a master control gene in the program specifying lymphatic endothelial cell fate (2002)",
+        "fundstelle": "Results, Immunfärbungen adulter Maushaut, Koexpression von Podoplanin und LYVE-1",
+        "url": "https://doi.org/10.1002/dvdy.10163",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Baluk et al., Functionally specialized junctions between endothelial cells of lymphatic vessels (2007)",
+        "fundstelle": "Abstract und Results, Endothellappen und VE-Cadherin-Knopfkontakte in Ganzpräparaten der Mäusetrachea",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17846148/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Zawieja et al., Ano1 mediates pressure-sensitive contraction frequency changes in mouse lymphatic collecting vessels (2019)",
+        "fundstelle": "Abstract, isolierte inguinal-axilläre Lymphsammler der Maus mit glattmuskelspezifischer Ano1-Deletion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30862712/",
+        "abrufdatum": "2026-12-26"
       }
     ],
     "messwerte": [

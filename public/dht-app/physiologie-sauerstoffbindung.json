@@ -8,28 +8,49 @@
   "beziehungsart": "Kooperativität",
   "begruendung": "Die Bindungsstellen des HbA führen zu einer sigmoidalen Beziehung zwischen Sauerstoffpartialdruck und Sättigung. Der Bohr-Term verschiebt ihren Mittelpunkt.",
   "formel": "P₅₀(pH) = P₅₀,ref × 10^(b × (pHᵣₑ𝒻 − pH)) | S = 1 / (1 + (P₅₀(pH) / pO₂)^n)",
-  "einordnung": "Frisches menschliches Vollblut: P₅₀ 26,2 ± 0,7 mmHg bei pH 7,4, pCO₂ 40 mmHg und 37 °C. In der Hill-Näherung mit n ≈ 2,7 ist der Fit für 20–98 % Sättigung beschrieben. Für Plasma-pH setzt die Vollblutkorrektur Δlog₁₀(P₅₀)/ΔpH = −0,48 an. Bei hohem 2,3-BPG flachte die P₅₀-Zunahme im Vollblutversuch ab.",
+  "einordnung": "Im frischen Vollblut gesunder erwachsener Männer betrug der P₅₀ bei pH 7,40, pCO₂ 40 mmHg und 37 °C im Mittel 26,2 ± 0,7 mmHg (Standardabweichung). Winslow et al. fanden mit einer O₂-Elektrode bei schrittweiser Oxygenierung frischen Vollbluts gesunder Männer 28,3–29,0 mmHg bei pH 7,42, pCO₂ 40 mmHg und 37 °C.\n\nDie theoretische Hüfner-Zahl von vollständig bindungsfähigem menschlichem Hämoglobin beträgt 1,39 mL O₂/g Hb. Für Blutproben gesunder Männer bestimmten Dijkhuizen et al. im Mittel 1,368 ± 0,017 mL O₂/g Hb (Standardabweichung) anhand manometrischer, polarografischer und chemischer O₂-Gehaltsbestimmungen. Aus den Ruhe-Mittelwerten für Hb, Sättigung und pO₂ bei fünf gesunden jungen Männern ergeben sich rechnerisch rund 20,1 mL O₂/dL im arteriellen Blut und 14,1 mL O₂/dL im gemischtvenösen Blut aus der Pulmonalarterie. Physikalisch gelöst sind davon rund 0,32 mL/dL (1,6 %) beziehungsweise 0,12 mL/dL (0,9 %).\n\nDer P₅₀ des isolierten HbF hängt vom Präparat und Messmilieu ab. Gereinigtes, in E. coli exprimiertes menschliches HbF hatte bei 25 °C in HEPES-Puffer mit pH 7,0 einen P₅₀ von 6,4 ± 0,1 mmHg, gegenüber 4,9 ± 0,4 mmHg für rekombinantes HbA unter denselben Bedingungen (Standardfehler der Kurvenanpassung).",
   "einordnung_quellen": [
     {
-      "werk": "Cambier et al. (1996), Oxygen affinity and Bohr effect responses to 2,3-diphosphoglycerate in equine and human blood",
-      "fundstelle": "Abstract: ausschließlich Humanbefund im Frischblut bei Standardbedingungen; Plateau der P₅₀-Antwort bei experimentell erhöhter 2,3-BPG-Konzentration.",
+      "werk": "Di Bella et al. (1996), Oxygen affinity and Bohr effect responses to 2,3-diphosphoglycerate in equine and human blood",
+      "fundstelle": "Abstract · P₅₀ bei Standardbedingungen im frischen Vollblut von 24 gesunden Männern.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/8735521/",
-      "abrufdatum": "2026-12-25",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     },
     {
-      "werk": "Dash und Bassingthwaighte (2010), Blood HbO₂ and HbCO₂ Dissociation Curves",
-      "fundstelle": "Einleitung, S. 1684: Hill-Exponent und Gültigkeitsintervall des Fits für normales menschliches Blut.",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2862600/",
-      "abrufdatum": "2026-12-25",
+      "werk": "Winslow et al. (1977), Oxygen equilibrium curve of normal human blood and its evaluation by Adair’s equation",
+      "fundstelle": "Experimental Procedures und Tab. I, S. 2332–2333 · O₂-Elektrode, Oxygenierung mit H₂O₂ und P₅₀-Werte im frischen Vollblut.",
+      "url": "https://doi.org/10.1016/S0021-9258(17)40559-X",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     },
     {
-      "werk": "Okada et al. (1977), Evaluation of Severinghaus’ Equation and its Modification for 2,3-DPG",
-      "fundstelle": "Abstract und Korrekturgleichung: logarithmischer Plasma-pH-Term bei konstanten übrigen Korrekturvariablen im menschlichen Blut.",
-      "url": "https://doi.org/10.2170/jjphysiol.27.135",
-      "abrufdatum": "2026-12-25",
+      "werk": "Dijkhuizen et al. (1977), The oxygen binding capacity of human haemoglobin. Hüfner’s factor redetermined",
+      "fundstelle": "Abstract, S. 223 · theoretische Kapazität, Mittelwert und Standardabweichung sowie drei Verfahren zur Messung des O₂-Gehalts in 36 Blutproben.",
+      "url": "https://doi.org/10.1007/BF00582188",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Sun et al. (2000), Comparison of exercise cardiac output by the Fick principle using oxygen and carbon dioxide",
+      "fundstelle": "Tab. 2, Spalten Rest · Hb, SO₂ und pO₂ im Blut aus Brachial- und Pulmonalarterie als Eingabewerte der Gehaltsrechnung.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10988183/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Keeley und Mann (2019), Defining physiological normoxia for improved translation of cell physiology to animal models and humans",
+      "fundstelle": "Abschnitt III, Gl. 1 · O₂-Gehalt als Summe aus Hb-gebundenem und physikalisch gelöstem O₂, mit 1,34 mL O₂/g Hb und 0,023 mL O₂/dL Blut je kPa im Rechenbeispiel.",
+      "url": "https://doi.org/10.1152/physrev.00041.2017",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Simons et al. (2018), Comparison of the oxidative reactivity of recombinant fetal and adult human hemoglobin: implications for the design of hemoglobin-based oxygen carriers",
+      "fundstelle": "Methods, Protein expression and purification und p50 measurements, sowie Tab. 1 und Abb. S3 · gereinigtes, nicht PEGyliertes rHbF und rHbA.",
+      "url": "https://doi.org/10.1042/BSR20180370",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens), rekombinante Proteine aus Escherichia coli"
     }
   ],
   "rueckwirkung": [

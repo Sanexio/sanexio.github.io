@@ -10,7 +10,30 @@
   "kinetik": "mol11Calculations.frank-starling",
   "begruendung": "Bei festem endsystolischem Volumen und fester Frequenz wächst das Herzzeitvolumen linear mit der Füllung. Die Frank-Starling-Kennlinie in kinetik.js verwendet dieselbe affine Form für die Längenabhängigkeit der Kraft. Hier werden stattdessen Ventrikelvolumina bilanziert und Schlagvolumen und Frequenz kombiniert.",
   "formel": "ESV = ESV am Referenzdruck + 0,25 mL/mmHg × ΔMAP | SV = EDV − ESV | HZV = HF × SV / 1000",
-  "einordnung": "EDV dient als Maß für die Vorlast. Der arterielle Mitteldruck dient als Nachlastbezug. Der Regler verschiebt das ESV um 0,25 mL je mmHg Abweichung vom Referenzdruck, als frei gewählte Sensitivität für den Lehrvergleich bei konstanter Kontraktilität.",
+  "einordnung": "In gepoolten Herz-MRT-Daten gesunder Erwachsener betrug das mittlere linksventrikuläre Schlagvolumen in Ruhe 83 mL bei Frauen und 103 mL bei Männern. Die mittlere Ejektionsfraktion lag bei 66 % beziehungsweise 64 %. Der auf die Körperoberfläche bezogene Herzindex hatte Referenzgrenzen von 1,9–3,9 L/min/m² bei Frauen und 1,8–4,2 L/min/m² bei Männern. In der gesunden UK-Biobank-MRT-Stichprobe lag die mittlere Herzfrequenz je nach Altersgruppe bei 67, 69 oder 70 Schlägen/min. Bei gesunden Erwachsenen im Echtzeit-Herz-MRT stieg das mediane Herzzeitvolumen von 5,8 L/min in Ruhe auf 15 L/min am Ende des Fahrradergometertests bis zur Ausbelastung.",
+  "einordnung_quellen": [
+    {
+      "werk": "Kawel-Boehm et al. (2020), Reference ranges (“normal values”) for cardiovascular magnetic resonance (CMR) in adults and children: 2020 update",
+      "fundstelle": "Tabelle 2, Zeilen LVSV, LVEF und LVCI · gesunde erwachsene Frauen und Männer, bSSFP-Herz-MRT mit Papillarmuskeln der Myokardmasse zugerechnet.",
+      "url": "https://doi.org/10.1186/s12968-020-00683-3",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Petersen et al. (2017), Reference ranges for cardiac structure and function using cardiovascular magnetic resonance (CMR) in Caucasians from the UK Biobank population cohort",
+      "fundstelle": "Tabelle 1, Zeile Heart rate · gesunde Erwachsene in den Altersgruppen 45–54, 55–64 und 65–74 Jahre, Charakteristika der Herz-MRT-Kohorte.",
+      "url": "https://doi.org/10.1186/s12968-017-0327-9",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Le et al. (2017), Assessing exercise cardiac reserve using real-time cardiovascular magnetic resonance",
+      "fundstelle": "Tabellen 1 und 2, Zeile Cardiac output, und Methods, Study protocol · gesunde erwachsene Freiwillige, Ruhe und Ausbelastung am Liegeergometer, Echtzeit-Herz-MRT in einer kurzen Belastungspause.",
+      "url": "https://doi.org/10.1186/s12968-017-0322-1",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Sinkt der arterielle Druck, entlastet das die Barorezeptoren. Der erhöhte Sympathikustonus kann Frequenz und Kontraktilität steigern und dem Druckabfall entgegenwirken."
   ],
@@ -199,14 +222,14 @@
       {
         "werk": "Higginbotham et al. (1986), Circ Res 58, 281–291",
         "fundstelle": "Abstract, Ruhe und Ausbelastung auf dem aufrechten Fahrradergometer; Vorlast und Frequenz nach Laststufe",
-        "url": "https://scholars.duke.edu/publication/643746",
-        "abrufdatum": "2026-12-25"
+        "url": "https://doi.org/10.1161/01.RES.58.2.281",
+        "abrufdatum": "2026-12-26"
       },
       {
         "werk": "Frey, Tomaselli und Hoffler (1994), J Clin Pharmacol 34",
         "fundstelle": "Abstract, Messungen erwachsener Frauen und Männer im Liegen, Sitzen und Stehen",
-        "url": "https://ntrs.nasa.gov/citations/20050000356",
-        "abrufdatum": "2026-12-25"
+        "url": "https://doi.org/10.1002/j.1552-4604.1994.tb04979.x",
+        "abrufdatum": "2026-12-26"
       }
     ],
     "rechenweg": [

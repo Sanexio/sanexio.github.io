@@ -6,6 +6,37 @@
   "id": "zyklus",
   "form": "Zeitkurve und Regelkreis",
   "beziehungsart": "Hormonverlauf mit phasenabhängiger Rückkopplung",
+  "einordnung": "In der prospektiven BioCycle-Studie an gesunden, regelmäßig menstruierenden Frauen dauerte ein Zyklus im Median 28 Tage (beobachtete Spannweite 13–58 Tage). Die Follikelphase dauerte im Mittel 15,1 ± 3,9 Tage, die Lutealphase 13,9 ± 2,4 Tage (Mittelwert ± Standardabweichung). Die größere Streuung lag in der Follikelphase. In der WHO-Studie lag der LH-Gipfel im peripheren Plasma im geschätzten Median 16,5 Stunden vor der Ovulation (95-%-Konfidenzintervall des Medians 9,5–23,0 Stunden). Bei Frauen mit ovulatorischen Zyklen erreichten die Phasenmediane im Serum 817 pmol/L Östradiol um die Ovulation und 39,2 nmol/L Progesteron in der mittleren Lutealphase (Elecsys-Immunoassays). Bei täglichem transvaginalem Ultraschall zeigten 68 % der gesunden Frauen zwischen zwei Ovulationen zwei Follikelwellen und 32 % drei. Pro Welle wuchsen nach der Studiendefinition mindestens zwei Follikel auf mindestens 6 mm. Eine feste Gesamtzahl rekrutierter Follikel pro Zyklus lässt sich daraus nicht ableiten.",
+  "einordnung_quellen": [
+    {
+      "werk": "Mumford et al. (2012), The Utility of Menstrual Cycle Length as an Indicator of Cumulative Hormonal Exposure",
+      "fundstelle": "Methods, Cycle length, und Results, erster Absatz und Tabelle 1 · prospektive Zyklusbeobachtung bei gesunden Frauen mit Ovulationszuordnung anhand der Hormonverläufe.",
+      "url": "https://doi.org/10.1210/jc.2012-1350",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "WHO Task Force (1980), Temporal relationships between ovulation and defined changes in the concentration of plasma estradiol-17 beta, luteinizing hormone, follicle-stimulating hormone, and progesterone. I. Probit analysis",
+      "fundstelle": "Abstract · peripheres Plasma von Frauen in der periovulatorischen Phase, Probit-Schätzung des medianen Intervalls vom LH-Gipfel bis zur Ovulation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6775535/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Anckaert et al. (2021), Extensive monitoring of the natural menstrual cycle using the serum biomarkers estradiol, luteinizing hormone and progesterone",
+      "fundstelle": "Tabelle 1 und Abb. 1A und 1C · höchste Subphasenmediane im Serum ovulierender Frauen, gemessen mit Elecsys Estradiol III und Progesterone III.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8042396/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Baerwald et al. (2003), A new model for ovarian follicular development during the human menstrual cycle",
+      "fundstelle": "Abstract, Intervention und Results · täglicher transvaginaler Ultraschall bei gesunden Frauen mit regelmäßigen Zyklen, Wellenhäufigkeit und Größenkriterien je Welle zwischen zwei Ovulationen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12849812/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Ovarhormone hemmen in den meisten Phasen die Gonadotropinfreisetzung.",
     "+ Anhaltend hohes Östradiol verstärkt vor dem Eisprung die LH-Freisetzung."
@@ -563,8 +594,8 @@
       {
         "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
         "fundstelle": "S. 886, Tabelle 2, mittlere Lutealphase, Progesteron im Humanserum",
-        "url": "https://www.dianalabs.ch/Portals/2/Documents/Estradiol_Hormones_Dianalabs.pdf#page=4",
-        "abrufdatum": "2026-12-25"
+        "url": "https://doi.org/10.1515/CCLM.2006.160",
+        "abrufdatum": "2026-12-26"
       },
       {
         "werk": "Lin, Billiar und Little (1972), J Clin Endocrinol Metab 35, 879–886",
@@ -624,8 +655,8 @@
         "quelle": {
           "werk": "Stricker et al. (2006), Clin Chem Lab Med 44, 883–887",
           "fundstelle": "S. 886, Tab. 2, mittlere Lutealphase, Progesteron",
-          "url": "https://www.dianalabs.ch/Portals/2/Documents/Estradiol_Hormones_Dianalabs.pdf#page=4",
-          "abrufdatum": "2026-12-25"
+          "url": "https://doi.org/10.1515/CCLM.2006.160",
+          "abrufdatum": "2026-12-26"
         }
       },
       {

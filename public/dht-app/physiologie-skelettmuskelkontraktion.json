@@ -10,7 +10,37 @@
   "beziehungsart": "Sättigung",
   "begruendung": "Rekrutierung und Frequenzsummation erhöhen die Spannung bis zur Sättigung. Die verfügbare Kraft hängt von der Filamentüberlappung ab.",
   "formel": "Aktivierung ↑ → Ca²⁺ im Sarkoplasma ↑ → Querbrückenaktivität ↑ → Kraft ↑",
-  "einordnung": "Für das Längenexperiment ist die Aktivierung konstant. Für die Zuckung gilt ein einzelnes Motoneuron-Aktionspotenzial. Über Sehnen wird Kraft auf das Skelett übertragen.",
+  "einordnung": "In einer Ganzkörper-MRT-Querschnittsstudie an 468 Erwachsenen machte die Skelettmuskulatur im Mittel 30,6 % der Körpermasse bei Frauen und 38,4 % bei Männern aus. Gegen Ende des fünften Lebensjahrzehnts wurde eine geringere absolute Muskelmasse erkennbar. Die altersbezogenen Unterschiede entsprachen je Jahrzehnt im Mittel rund 1,1 kg bei Frauen und 1,9 kg bei Männern, vor allem in der unteren Körperhälfte. Die Werte beruhen auf dem Vergleich von Altersgruppen.\n\nHumane anatomische Präparate ergeben für den kleinen ersten dorsalen Zwischenknochenmuskel der Hand im Mittel etwa 340 Muskelfasern je Motoneuron, für den medialen Kopf des M. gastrocnemius etwa 1.934. Die Schätzungen teilen die Gesamtfaserzahl durch die geschätzte Zahl motorischer Axone.\n\nFür ganze menschliche Skelettmuskeln in vivo ergab eine systematische Auswertung eine spezifische Kraft von 26,8 N/cm² (nach Studienqualität gewichteter Median, Interquartilsabstand 20–43 N/cm²). Die Schätzung verwendet Kraft und Muskelquerschnitt und hängt von deren Ermittlung ab.\n\nBei willkürlicher isometrischer Ellenbogenbeugung am Menschen vergingen vom Beginn der Aktivität im Oberflächen-EMG über M. biceps brachii und M. brachioradialis bis zur messbaren Kraft im Mittel 53,9 ms. Im selben Dynamometerversuch betrug die Verzögerung bei exzentrischer Kontraktion 49,5 ms und bei konzentrischer 55,5 ms.",
+  "einordnung_quellen": [
+    {
+      "werk": "Janssen et al. (2000), Skeletal muscle mass and distribution in 468 men and women aged 18–88 yr",
+      "fundstelle": "Methods, Tabelle 1 und Conclusions · Ganzkörper-MRT, Muskelanteile und Querschnittsschätzung der altersbezogenen Massenunterschiede",
+      "url": "https://doi.org/10.1152/jappl.2000.89.1.81",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Floeter, Structure and function of muscle fibers and motor units, Disorders of Voluntary Muscle, 8. Auflage",
+      "fundstelle": "Kapitel 1, Tabelle 1.1 · von Feinstein et al. erhobene Faser- und Axonzahlen aus anatomischen Präparaten",
+      "url": "https://assets.cambridge.org/97805218/76292/excerpt/9780521876292_excerpt.pdf",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Specific tension of human muscle in vivo: a systematic review (2024)",
+      "fundstelle": "Tabelle 2, Abb. 8 und letzter Absatz der Discussion · gewichteter Median und Interquartilsabstand der spezifischen Kraft ganzer Muskeln in vivo",
+      "url": "https://doi.org/10.1152/japplphysiol.00296.2024",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Cavanagh und Komi (1979), Electromechanical delay in human skeletal muscle under concentric and eccentric contractions",
+      "fundstelle": "Abstract · Oberflächen-EMG der Ellenbogenbeuger und Dynamometer-Kraftmessung am rechten Unterarm",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/527577/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Die Kraftzunahme wirkt der auslösenden Dehnung entgegen."
   ],
@@ -339,8 +369,8 @@
       {
         "werk": "Nordez et al. (2009), Journal of Applied Physiology",
         "fundstelle": "Methods, Discussion und Abb. 4, Aponeurose und Sehne bei elektrischer Reizung des menschlichen Gastrocnemius medialis",
-        "url": "https://staps.univ-nantes.fr/medias/fichier/nordez_et_al_jap_2009_1266252141159.pdf?ID_FICHE=1284028&INLINE=FALSE#page=5",
-        "abrufdatum": "2026-12-25"
+        "url": "https://doi.org/10.1152/japplphysiol.00221.2009",
+        "abrufdatum": "2026-12-26"
       }
     ],
     "messwerte": [

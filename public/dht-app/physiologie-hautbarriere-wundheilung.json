@@ -10,7 +10,65 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Reepithelisierung schließt die Barriere. Dermale Matrix gewinnt über Wochen an mechanischer Festigkeit.",
   "formel": "Barriereverlust → Migration und Proliferation → Wundverschluss. Matrixumbau → Zugfestigkeit ↑",
-  "einordnung": "Die Hornschicht begrenzt Wasserverlust und Fremdstoffeintritt. Die Zeitwerte veranschaulichen die Heilung einer Schnittwunde und die langsame Reifung des Bindegewebes.",
+  "einordnung": "Bei akuten menschlichen Hautwunden überlappen die Heilungsphasen. Die Hämostase erfolgt innerhalb von Minuten bis Stunden, die Entzündung dauert mehrere Tage. Die Proliferation beginnt ungefähr an Tag 4–5 und kann mehrere Wochen dauern. Der Umbau beginnt etwa in Woche 3 und kann bis zu zwei Jahre andauern. Das sind Orientierungszeiten aus Übersichtsarbeiten.\n\nBei gesunden Erwachsenen war eine 3 mm breite Stanzwunde an der Gesäßhaut bis Tag 11 vollständig reepithelialisiert. Immunfluoreszenzmikroskopie an seriellen Gewebeschnitten zeigte Epithelzungen von beiden Wundrändern. Geer et al. leiteten daraus rund 0,14 mm pro Tag und Wundrand ab. Der Wert beschreibt den mittleren Vorschub in diesem Wundmodell.\n\nBei der Reifung menschlicher Hautwunden geht kollagen-III-reiches Granulationsgewebe in eine kollagen-I-dominierte Narbe über. Beide Kollagentypen wurden in menschlichen Oberarm-Stanzwunden immunhistochemisch erfasst. Für menschliche Operationsnarben nennt eine klinische Übersicht rund 50 % der Zugfestigkeit unverletzter Haut nach sechs Wochen und rund 80 % nach drei Monaten als Richtwerte. Eine Studie mit seriellen Zugversuchen am selben menschlichen Hautpräparat liegt diesen Angaben nicht zugrunde.\n\nBeim Menschen tragen Granulation und Reepithelialisierung wesentlich zum Verschluss offener Hautwunden bei. Im Mausmodell der ungeschienten Exzisionswunde trägt die Kontraktion wesentlich zur Verkleinerung der Wundfläche bei. Die Schienung hemmt diese Kontraktion. Eine allgemeingültige prozentuale Aufteilung zwischen Kontraktion und Reepithelialisierung ergibt sich daraus nicht.",
+  "einordnung_quellen": [
+    {
+      "werk": "Cutaneous Wound Healing: A Review about Innate Immune Response and Current Therapeutic Applications (2022)",
+      "fundstelle": "Abb. 1 und begleitender Text · Zeitfenster der Hämostase",
+      "url": "https://doi.org/10.1155/2022/5344085",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "The Spectrum of Scarring in Craniofacial Wound Repair (2019)",
+      "fundstelle": "Abschnitt zum normalen Heilungsverlauf, Abb. 1 · überlappende Entzündungs-, Proliferations- und Umbauphase",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6450464/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Cavani et al. (1993), Distinctive Integrin Expression in the Newly Forming Epidermis During Wound Healing in Humans",
+      "fundstelle": "Materials and Methods, Immunofluorescence Labeling on Tissue Sections, und Results, Healing Wounds · Stanzwunden der Gesäßhaut und vollständige Reepithelialisierung bis Tag 11",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022202X9390414D",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Geer et al. (2004), In Vivo Model of Wound Healing Based on Transplanted Tissue-Engineered Skin",
+      "fundstelle": "Discussion, S. 1015 · Schätzung aus den humanen Stanzwunden der Referenz 30",
+      "url": "https://doi.org/10.1089/ten.2004.10.1006",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Vergleichsdaten in der Diskussion)"
+    },
+    {
+      "werk": "Noninvasive device readouts validated by immunohistochemical analysis enable objective quantitative assessment of acute wound healing in human skin (2015)",
+      "fundstelle": "Methods und Discussion, Kollagenmessung · Vollhaut-Stanzwunden am Oberarm und Einordnung des Kollagen-III/I-Wechsels",
+      "url": "https://doi.org/10.1111/wrr.12344",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Update on Postsurgical Scar Management (2016)",
+      "fundstelle": "Abschnitt über die Phasen der Wundheilung · klinische Richtwerte zur Zugfestigkeit, ohne ausgewiesenes Einzelpräparat",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4961501/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (klinische Übersicht)"
+    },
+    {
+      "werk": "Ireton et al. (2013), The Role of Wound Healing and Its Everyday Application in Plastic Surgery: A Practical Perspective and Systematic Review",
+      "fundstelle": "Abschnitt zur Zugfestigkeit · Humanmessungen zu einzelnen Zeitpunkten und tierexperimentelle Zeitreihen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4174176/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch und Versuchstiere"
+    },
+    {
+      "werk": "Galiano et al. (2004), Quantitative and reproducible murine model of excisional wound healing",
+      "fundstelle": "Abstract · Exzisionswunden mit und ohne Schienung, Vergleich mit dem menschlichen Verschlussmechanismus",
+      "url": "https://doi.org/10.1111/j.1067-1927.2004.12404.x",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Maus (Experiment), Mensch (Vergleich)"
+    }
+  ],
   "rueckwirkung": [
     "− Der Wundverschluss verringert Exposition und lokale Schadenssignale."
   ],

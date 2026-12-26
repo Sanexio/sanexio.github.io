@@ -1,6 +1,7 @@
 import { cardiacFrame } from './vitalmodell.js';
 import { arterialPulseSpeed, restingCardiacOutput, restMap } from './physiologie-ruhewerte.js';
 import { physiologyChart } from './physiologie-diagramm.js';
+import { appendEinordnungQuellen } from './physiologie-einordnung-quellen.js';
 import {
   flowUniforms, mountPulse, physiologyElement, physiologySource, pulseExtrema,
   pulseShader, rangeLabel, updateFlowUniforms,
@@ -77,7 +78,12 @@ function mountFlow(panel, model) {
   const close = el('button', 'Ansicht schließen');
   close.type = 'button';
   close.dataset.physioClose = '';
-  panel.replaceChildren(title, source, list, law, label, ratio, chart.figure, modelRange,
+  panel.replaceChildren(title, source);
+  if (model.einordnung) {
+    panel.append(el('p', model.einordnung));
+    appendEinordnungQuellen(panel, model.einordnung_quellen);
+  }
+  panel.append(list, law, label, ratio, chart.figure, modelRange,
     el('p', model.beziehungsart), el('p', model.rueckwirkung.join(' ')),
     el('p', 'Die Rohrrechnung zeigt die Wirkung des Radius. Mittlerer Druck und Herzzeitvolumen beziehen sich auf den gesamten Körperkreislauf. Die Atlasnetze zeigen den anatomischen Verlauf.'), close);
 }
