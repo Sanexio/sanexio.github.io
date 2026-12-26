@@ -9,7 +9,7 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Darmmikroben fermentieren Ballaststoffe und resistente Stärke, die im Dünndarm der Verdauung entgehen. Dabei entstehen unter anderem Acetat, Propionat und Butyrat.",
   "formel": "Fermentierbares Substrat → Acetat, Propionat, Butyrat → Aufnahme und Verwertung durch den Wirt",
-  "einordnung": "In menschlichen Autopsieproben ergab die Gas-Flüssig-Chromatographie eine mittlere Gesamtkonzentration kurzkettiger Fettsäuren von 131 mmol/kg Darminhalt im Zäkum und 80 mmol/kg im absteigenden Kolon. Im Plasma aus postmortal gewonnenem Blut lagen die Gesamtmittelwerte bei 375 µmol/L in der Pfortader, 148 µmol/L in der Lebervene und 79 µmol/L in einer peripheren Vene.\n\nMcNeil schätzte anhand der Literatur zur Dickdarmfermentation und Verwertung ihrer Produkte einen Beitrag von 5–10 % zum menschlichen Gesamtenergiebedarf. Bei isolierten Kolonozyten aus menschlichen Operationsproben entfielen mit Butyrat als einzigem zugesetztem Substrat 73 % der Sauerstoffaufnahme im aufsteigenden und 75 % im absteigenden Kolon auf Butyrat. Der Anteil am Energiebedarf menschlicher Kolonozyten in vivo bleibt anhand dieser Messung offen.",
+  "einordnung": "In menschlichen Autopsieproben ergab die Gas-Flüssig-Chromatographie eine mittlere Gesamtkonzentration kurzkettiger Fettsäuren von 131 mmol/kg Darminhalt im Zäkum und 80 mmol/kg im absteigenden Kolon. In postmortal gewonnenen Blutproben lagen die Gesamtmittelwerte bei 375 µmol/L in der Pfortader, 148 µmol/L in der Lebervene und 79 µmol/L in einer peripheren Vene.\n\nMcNeil schätzte anhand der Literatur zur Dickdarmfermentation und Verwertung ihrer Produkte einen Beitrag von 5–10 % zum menschlichen Gesamtenergiebedarf. Bei isolierten Kolonozyten aus menschlichen Operationsproben entfielen mit Butyrat als einzigem zugesetztem Substrat 73 % der Sauerstoffaufnahme im aufsteigenden und 75 % im absteigenden Kolon auf Butyrat. Der Anteil am Energiebedarf menschlicher Kolonozyten in vivo bleibt anhand dieser Messung offen.\n\nFür einen Referenzmann von 70 kg schätzten Sender und Kollegen anhand der Bakteriendichte im Stuhl und des Kolonvolumens rund 38 Billionen Bakterienzellen im Kolon. Daraus ergab sich für den gesamten Körper ein Verhältnis von etwa 1,3 Bakterienzellen je menschlicher Zelle und eine bakterielle Gesamtmasse von etwa 0,2 kg.\n\nBei der metagenomischen Auswertung von Stuhlproben gesunder Menschen überwogen in der Stichprobe Bacteroidetes (73,13 %) und Firmicutes (22,2 %). Die mittleren relativen Häufigkeiten beschreiben die Probenzusammensetzung. Die Anteile der Phyla an der Bildung kurzkettiger Fettsäuren lassen sich daraus nicht bestimmen.\n\nIn einer Ernährungsstudie mit menschlichen Ileostomieträgern enthielt der Dünndarmausfluss bei ballaststoffarmer Weizenkost im Mittel rund 16 g Ballaststoffe pro Tag und bei ballaststoffreicher Roggenkost rund 44 g. Die Messung gibt einen Anhalt für das Substratangebot am Koloneingang unter den jeweiligen Ernährungsbedingungen.",
   "einordnung_quellen": [
     {
       "werk": "Cummings et al. (1987), Short chain fatty acids in human large intestine, portal, hepatic and venous blood",
@@ -29,6 +29,27 @@
       "werk": "Roediger (1980), Role of anaerobic bacteria in the metabolic welfare of the colonic mucosa in man",
       "fundstelle": "Summary und Methods, S. 793–794 · Sauerstoffaufnahme isolierter humaner Kolonozyten aus Operationsproben",
       "url": "https://doi.org/10.1136/gut.21.9.793",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Sender, Fuchs und Milo (2016), Revised Estimates for the Number of Human and Bacteria Cells in the Body",
+      "fundstelle": "Results · Kolonschätzung, Verhältnis B/H und Gesamtbakterienmasse des Referenzmanns",
+      "url": "https://doi.org/10.1371/journal.pbio.1002533",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Baseline human gut microbiota profile in healthy people and standard reporting template (2019)",
+      "fundstelle": "Methods und Results, S9 Table · Metagenomik von Stuhlproben und mittlere Phyla-Häufigkeiten",
+      "url": "https://doi.org/10.1371/journal.pone.0206484",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Isaksson et al. (2013), High-fiber rye diet increases ileal excretion of energy and macronutrients compared with low-fiber wheat diet independent of meal frequency in ileostomy subjects",
+      "fundstelle": "Tabelle 1 · Ballaststoffe im 24-h-Ileostomieeffluent unter Weizen- und Roggenkost",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3862981/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     }
@@ -235,7 +256,7 @@
   ],
   "molekularkette": {
     "label": "Kurzkettige Fettsäuren im Kolon: Aufnahme und Signalwirkung",
-    "einordnung": "Dickdarmbakterien fermentieren unverdaute Kohlenhydrate, darunter Ballaststoffe, zu kurzkettigen Fettsäuren. Beim Menschen lagen die Konzentrationen im Blinddarm und aufsteigenden Kolon höher als im absteigenden Kolon. In postmortal gewonnenen menschlichen Koloninhalten betrug das molare Verhältnis von Acetat, Propionat und Butyrat über die untersuchten Abschnitte 57:22:21. Im Zäkum lagen die Mittelwerte für Acetat, Propionat und Butyrat bei 69,1, 25,3 und 26,1 mmol/kg Darminhalt, im absteigenden Kolon bei 43,5, 14,2 und 14,7 mmol/kg. Das sind postmortale Lumenproben und massenbezogene Konzentrationen. Für eine Angabe in mmol/L wäre die Dichte des Darminhalts erforderlich. Produktionsanteile einzelner Bakterienarten oder Dickdarmabschnitte wurden dabei nicht gemessen. Aus einer Fermentationsbilanz für die tägliche Substratzufuhr beim Menschen wurden rund 200 mmol kurzkettige Fettsäuren pro Tag abgeschätzt. In einem Tracerversuch mit gesunden Erwachsenen ergaben sich nach 15 g Inulin über 12 Stunden geschätzte Mengen von 137 ± 75 mmol Acetat, 11 ± 9 mmol Propionat und 20 ± 17 mmol Butyrat (Mittelwert ± SD). Die Schätzung beruht auf Messungen im peripheren Plasma und Annahmen zur systemischen Verfügbarkeit.\n\nKolonozyten nehmen Butyrat unter anderem über MCT1 auf. Der Transport wurde an Membranvesikeln des menschlichen Kolonepithels und an humanen AA/C1-Zellen untersucht. Der Anteil von MCT1 an der gesamten Butyrataufnahme im lebenden Menschen ist daraus nicht bestimmbar. Butyrat ist ein wichtiger oxidativer Brennstoff. In isolierten menschlichen Kolonozyten entfielen bei gleichzeitigem Angebot von 10 mM Glukose 59 % der Sauerstoffaufnahme im aufsteigenden und 72 % im absteigenden Kolon auf Butyrat. Diese Zahlen gelten für die Zellpräparate aus menschlichen Operationsproben. Der Anteil am gesamten Energiebedarf der Kolonozyten im lebenden Menschen ist damit unbelegt.\n\nIn menschlichen Autopsieproben sank der relative Butyratanteil vom Lumen zum Pfortaderblut und der relative Propionatanteil beim Durchtritt durch die Leber. Das spricht für bevorzugte Aufnahme von Butyrat durch das Kolonepithel und von Propionat durch die Leber. Blutproben aus Arterie, Pfortader und Lebervene bei Erwachsenen während einer Bauchoperation zeigten, dass die Leber netto 5,6 µmol Propionat pro kg Körpergewicht und Stunde aufnahm. Bei gesunden Erwachsenen erreichten nach Freisetzung markierter Fettsäuren im Kolon 36 % des Acetats, 9 % des Propionats und 2 % des Butyrats den systemischen Kreislauf. Acetat erreichte die Peripherie damit anteilig am stärksten. Die Tracerdaten erlauben keine genaue Aufteilung des Verbleibs zwischen Darmwand, Mikrobiota und Leber. Rund 6 % des im Kolon freigesetzten Propionats fanden sich in Glukose wieder. Wie viel davon auf die Glukoneogenese der Hepatozyten und wie viel auf den Darm entfiel, ließ sich mangels Pfortaderproben nicht bestimmen.\n\nDer Arbeitspunkt von 1,64 µmol/L stammt aus der Messung von Propionat in menschlichem Lithium-Heparin-Plasma gesunder Spender. Die Rechnung überträgt ihn auf einen Bindungsassay in Membranen transfizierter humaner HEK293T-Zellen mit rekombinantem FFAR2 und Gαo1. Die Rechnung schätzt die Bindung des markierten Nukleotids im Assay. Die Spanne beschreibt berechnete Assay-Signale für den eingesetzten Plasma-Propionatbereich. Ein Referenzbereich für die Rezeptorantwort menschlicher Kolonozyten in vivo ist daraus nicht ableitbar. Wie viel FFAR2 und FFAR3 jeweils zur Propionatantwort von Kolonozyten beitragen, ist daraus nicht ableitbar.",
+    "einordnung": "Dickdarmbakterien fermentieren unverdaute Kohlenhydrate, darunter Ballaststoffe, zu kurzkettigen Fettsäuren. Beim Menschen lagen die Konzentrationen im Blinddarm und aufsteigenden Kolon höher als im absteigenden Kolon. In postmortal gewonnenen menschlichen Koloninhalten betrug das molare Verhältnis von Acetat, Propionat und Butyrat über die untersuchten Abschnitte 57:22:21. Im Zäkum lagen die Mittelwerte für Acetat, Propionat und Butyrat bei 69,1, 25,3 und 26,1 mmol/kg Darminhalt, im absteigenden Kolon bei 43,5, 14,2 und 14,7 mmol/kg. Das sind postmortale Lumenproben und massenbezogene Konzentrationen. Für eine Angabe in mmol/L wäre die Dichte des Darminhalts erforderlich. Produktionsanteile einzelner Bakterienarten oder Dickdarmabschnitte wurden dabei nicht gemessen. Louis et al. fanden Butyryl-CoA:Acetat-CoA-Transferase in allen 38 kultivierten Butyratbildnern aus menschlichem Stuhl, Butyratkinase nur in vier Isolaten. Die Transferase überwog damit in dieser Isolatserie. Welchen Anteil sie am Butyratfluss im menschlichen Kolon trägt, wurde dabei nicht gemessen. Aus einer Fermentationsbilanz für die tägliche Substratzufuhr beim Menschen wurden rund 200 mmol kurzkettige Fettsäuren pro Tag abgeschätzt. In einem Tracerversuch mit gesunden Erwachsenen ergaben sich nach 15 g Inulin über 12 Stunden geschätzte Mengen von 137 ± 75 mmol Acetat, 11 ± 9 mmol Propionat und 20 ± 17 mmol Butyrat (Mittelwert ± SD). Die Schätzung beruht auf Messungen im peripheren Plasma und Annahmen zur systemischen Verfügbarkeit.\n\nKolonozyten nehmen Butyrat unter anderem über MCT1 auf. Der Transport wurde an Membranvesikeln des menschlichen Kolonepithels und an humanen AA/C1-Zellen untersucht. Humanes SMCT1 aus Darmgewebe vermittelte in Xenopus-laevis-Oozyten einen natriumgekoppelten Transport kurzkettiger Fettsäuren einschließlich Butyrat (Miyauchi et al.). Die Aufteilung der Butyrataufnahme zwischen MCT1 und SMCT1 im lebenden Menschen ist unbelegt. Butyrat ist ein wichtiger oxidativer Brennstoff. In isolierten menschlichen Kolonozyten entfielen bei gleichzeitigem Angebot von 10 mM Glukose 59 % der Sauerstoffaufnahme im aufsteigenden und 72 % im absteigenden Kolon auf Butyrat. Diese Zahlen gelten für die Zellpräparate aus menschlichen Operationsproben. Der Anteil am gesamten Energiebedarf der Kolonozyten im lebenden Menschen ist damit unbelegt.\n\nIn isolierten Kolonozyten und Kolonepithel der Maus verbanden Byndloss et al. die PPAR-γ-abhängige Ausrichtung des Stoffwechsels auf mitochondriale β-Oxidation mit geringerem Sauerstoffangebot im Darmlumen. Ein Anteil dieser Regulation am Sauerstoffverbrauch des lebenden menschlichen Epithels ist daraus nicht bestimmbar. In der humanen Kolonkarzinomzelllinie HCT116 trug bei höherem Butyratangebot HDAC-Hemmung zur Histonacetylierung bei (Donohoe et al.). Im Kolonepithel der Maus war GPR109A für die Butyrat-induzierte IL-18-Antwort erforderlich (Singh et al.). Diese Endpunkte erlauben keine quantitative Aufteilung der epithelialen Butyratwirkung beim Menschen.\\n\\nIn primären Kolonkulturen der Maus exprimierten enteroendokrine L-Zellen Ffar2 und Ffar3. Beide Knockouts schwächten in den Versuchen von Tolhurst et al. die GLP-1-Antwort auf kurzkettige Fettsäuren. Die Agonistenversuche sprachen für einen überwiegenden Beitrag von FFAR2. In primären Kolonkryptenkulturen der Maus schwächte der Ffar2-Verlust auch die Propionat-induzierte Freisetzung von PYY (Psichas et al.). Die Anteile beider Rezeptoren an der GLP-1- und PYY-Freisetzung menschlicher L-Zellen sind durch diese Experimente nicht bestimmt.\\n\\nIn menschlichen Autopsieproben sank der relative Butyratanteil vom Lumen zum Pfortaderblut und der relative Propionatanteil beim Durchtritt durch die Leber. Das spricht für bevorzugte Aufnahme von Butyrat durch das Kolonepithel und von Propionat durch die Leber. Blutproben aus Arterie, Pfortader und Lebervene bei Erwachsenen während einer Bauchoperation zeigten, dass die Leber netto 5,6 µmol Propionat pro kg Körpergewicht und Stunde aufnahm. Bei gesunden Erwachsenen erreichten nach Freisetzung markierter Fettsäuren im Kolon 36 % des Acetats, 9 % des Propionats und 2 % des Butyrats den systemischen Kreislauf. Acetat erreichte die Peripherie damit anteilig am stärksten. Die Tracerdaten erlauben keine genaue Aufteilung des Verbleibs zwischen Darmwand, Mikrobiota und Leber. Rund 6 % des im Kolon freigesetzten Propionats fanden sich in Glukose wieder. Wie viel davon auf die Glukoneogenese der Hepatozyten und wie viel auf den Darm entfiel, ließ sich mangels Pfortaderproben nicht bestimmen.\n\nDer Arbeitspunkt von 1,64 µmol/L stammt aus der Messung von Propionat in menschlichem Lithium-Heparin-Plasma gesunder Spender. Die Rechnung überträgt ihn auf einen Bindungsassay in Membranen transfizierter humaner HEK293T-Zellen mit rekombinantem FFAR2 und Gαo1. Die Rechnung schätzt die Bindung des markierten Nukleotids im Assay. Die Spanne beschreibt berechnete Assay-Signale für den eingesetzten Plasma-Propionatbereich. Ein Referenzbereich für die Rezeptorantwort menschlicher Kolonozyten in vivo ist daraus nicht ableitbar. Wie viel FFAR2 und FFAR3 jeweils zur Propionatantwort von Kolonozyten beitragen, ist daraus nicht ableitbar.",
     "einordnung_quellen": [
       {
         "werk": "Cummings et al. (1987), Gut",
@@ -290,6 +311,48 @@
         "fundstelle": "Abstract, Methods und Results. Arterielles, portalvenöses und hepatisch-venöses Blut sowie Durchflussmessung während abdominaler Operationen.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/19523724/",
         "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Louis et al. (2004), Journal of Bacteriology",
+        "fundstelle": "Abstract und Results, Enzymaktivitäten in kultivierten Butyratbildnern aus menschlichem Stuhl",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC374397/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Miyauchi et al. (2004), Journal of Biological Chemistry",
+        "fundstelle": "Abstract, humanes intestinales SLC5A8 in Xenopus-laevis-Oozyten",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14966140/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Byndloss et al. (2017), Science",
+        "fundstelle": "Abstract und Abb. 3–4, β-Oxidation und hypoxisches Kolonepithel in Mausmodellen",
+        "url": "https://doi.org/10.1126/science.aam9949",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Donohoe et al. (2012), Molecular Cell",
+        "fundstelle": "Results, HDAC-Hemmung und Histonacetylierung in HCT116-Zellen in Abhängigkeit vom Butyratangebot",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23063526/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Singh et al. (2014), Immunity",
+        "fundstelle": "Abb. 2, Gpr109a-abhängige Induktion von Il18 im Kolonepithel der Maus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4305274/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Tolhurst et al. (2012), Diabetes",
+        "fundstelle": "Abb. 2–4 und Discussion, Expression, Agonistenantwort und Knockouts in murinen Kolonkulturen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3266401/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Psichas et al. (2015), International Journal of Obesity",
+        "fundstelle": "Abstract und Results, GLP-1 und PYY in primären Kolonkryptenkulturen von Wildtyp- und Ffar2-Knockout-Mäusen",
+        "url": "https://www.nature.com/articles/ijo2014153",
+        "abrufdatum": "2026-12-26"
       }
     ],
     "messwerte": [

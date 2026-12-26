@@ -248,8 +248,9 @@ export function mountPhysiology({scene, open, restore, openStructure}) {
   selector.addEventListener('change', async event => {
     const mode = selector.value;
     const activation = event.detail ?? { previousFocus: document.activeElement };
-    stop(!mode);
-    if (!mode) return;
+    const disabled = selector.selectedOptions[0]?.disabled;
+    stop(!mode || disabled);
+    if (!mode || disabled) return;
     selector.value = mode;
     const mine = generation;
     status.textContent = 'Ablauf wird geladen …';
@@ -313,7 +314,9 @@ export function mountPhysiology({scene, open, restore, openStructure}) {
       pause.hidden = animation.manual === true || mode === 'pulswelle';
       swallow.hidden = !['digestion', 'combined'].includes(mode);
       panel.hidden = find('physio-puls').hidden = find('physio-atem').hidden = animation.usesVitalControls === false;
-      status.textContent = animation.manual || animation.targets ? (animation.caption ?? caption[mode]) : composition.figure === 'w'
+      const statusCaption = animation.caption ?? caption[mode] ??
+        (fachmodell ?? rechenkette)?.titel ?? ablaufdaten?.ablauf.titel;
+      status.textContent = animation.manual || animation.targets ? statusCaption : composition.figure === 'w'
         ? 'Für diese Funktionsansicht ist kein gesichertes Netz im weiblichen Modell vorhanden.'
         : 'In dieser Figur ohne passendes Netz.';
       status.dataset.targets = animation.targets;

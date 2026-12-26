@@ -9,7 +9,37 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "Der Abstand der Kraftlinie zur Drehachse bestimmt die Drehwirkung des Kniescheibenbandes. Kräfte im Gelenk hängen von äußerer Last, Muskelzug und Bewegung ab.",
   "formel": "M = F · r⊥. Bei gegebenem Drehmoment steigt die benötigte Zugkraft, wenn der senkrechte Hebelarm kleiner wird.",
-  "einordnung": "Ein äußeres Beugemoment kann durch ein inneres Streckmoment ausgeglichen werden. Gleichzeitige Aktivität von Beugern und Streckern kann die Gelenkkraft erhöhen. Implantatmessungen beschreiben konkrete Alltagsaufgaben.",
+  "einordnung": "Bei fünf Personen mit instrumentierter Knieendoprothese betrug die mittlere tibiofemorale Spitzenkontaktkraft beim Gehen in der Ebene das 2,61-Fache des Körpergewichts, beim Treppaufgehen das 3,16-Fache und beim Treppabgehen das 3,46-Fache. Bei gesunden Erwachsenen von 20 bis 44 Jahren erreichten Frauen und Männer bei passiver Goniometrie im Mittel 141,9° bzw. 137,7° Beugung und 1,6° bzw. 1,0° Streckung über die Neutralstellung hinaus. Im Zugversuch an jüngeren menschlichen Leichenknien versagte der anatomisch ausgerichtete Femur-VKB-Tibia-Komplex im Mittel bei 2160 N. Im MRT gesunder Freiwilliger betrug die mittlere Dicke des Tibiagelenkknorpels bei Frauen 1,45 mm und bei Männern 1,71 mm.",
+  "einordnung_quellen": [
+    {
+      "werk": "Kutzner et al. (2010), Loading of the knee joint during activities of daily living measured in vivo in five subjects",
+      "fundstelle": "Abstract, mittlere resultierende Spitzenkräfte bei instrumentierter Endoprothese.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20537336/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "CDC, Normal Joint Range of Motion Study (Soucie et al.)",
+      "fundstelle": "Methodik und Tabelle 20–44 Jahre, Zeilen Knee flexion und Knee extension.",
+      "url": "https://archive.cdc.gov/www_cdc_gov/ncbddd/jointrom/index_1704899060.html",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Woo et al. (1991), Tensile properties of the human femur-anterior cruciate ligament-tibia complex",
+      "fundstelle": "Abstract, anatomisch orientierte jüngere Leichenpräparate im Zugversuch.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1867330/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Minimum joint space width and tibial cartilage morphology in the knees of healthy individuals (2008)",
+      "fundstelle": "Abstract, Design und Results, MRT-Dicke des Tibiagelenkknorpels nach Geschlecht.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18778479/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "messwerte": [
     {
       "id": "knie-hebelarm",
@@ -135,7 +165,7 @@
   "katalogluecken": [],
   "molekularkette": {
     "label": "Nichtidealer Donnan-Quelldruck im Gelenkknorpel des Knies",
-    "einordnung": "Das Gleichgewichtsmodell verwendet Parameter menschlicher Knorpelproben aus der Patellagleitrinne. Die Temperatur ist als Modellwert für Raumtemperatur angesetzt. Knorpelschichten, zeitabhängige Flüssigkeitsströmung und die Belastung des gesamten Kniegelenks gehen nicht in die Rechnung ein.\n\nPatellofemoraler Gelenkanteil (TA2:1884). Der berechnete osmotische Gleichgewichtsdruck bezieht sich vollständig auf die Knorpelmatrix (TA2:382) der femoralen Patellagleitfläche (TA2:1386). Gelenkchondrozyten (CL:1001607) erhalten die Matrix, deren fixe Ladungen in das Modell eingehen. Eine quantitative Zurechnung des Drucks zu einzelnen Chondrozyten oder Knorpelschichten ist unbelegt. Die patellare Gegenfläche (TA2:1393) und der subchondrale Knochen unter Patella, Femurkondylen (TA2:1380 und TA2:1383) und Tibiaplateau (TA2:1398) gehören zur mechanischen Lastbahn. Osteochondrale Explantate aus Knieendoprothesenoperationen zeigen orts- und tiefenabhängige Knorpeldehnung. Ein allgemeiner Anteil des subchondralen Knochens oder seiner Osteozyten (CL:0000137) am Resultat ist unbelegt.\n\nTibiofemoraler Kontakt. Im Versuch an menschlichen Kniepräparaten trug der Außenmeniskus (TA2:1885) den größten Teil der Last seines Kompartiments. Innenmeniskus (TA2:1888) und freiliegender Gelenkknorpel teilten sich die mediale Kompartimentlast ungefähr zur Hälfte. Fibrochondrozyten (CL:4072104) sind Matrixzellen des Meniskus. Die Lastaufteilung gilt für die getesteten Präparate. Die Aufteilung auf einzelne Meniskuszelltypen, die meniskofemoralen Bänder (TA2:1886 und TA2:1887) oder das Querband (TA2:1889) ist unbelegt.\n\nBandführung. In menschlichen Präparaten bei 90° Beugung und 5 mm Schubladenverschiebung lieferte das vordere Kreuzband (TA2:1890) im Mittel 85,1 % der Gegenkraft zur vorderen Schublade und das hintere Kreuzband (TA2:1891) 94,3 % zur hinteren Schublade. Innenband (TA2:1896) und Außenband (TA2:1895) werden bei Valgus beziehungsweise Varus beansprucht. Die Schubladenanteile beziehen sich auf die Gegenkraft im Versuch. Ein allgemeiner Anteil der Seitenbänder und der Bandfibroblasten (Bandzellen, CL:0000384) an der physiologischen Kniegelenkslast ist unbelegt.\n\nStreckapparat. Skelettmuskelfasern (CL:0008002) des Quadrizeps erzeugen Zug, der über Quadrizepssehne, Patella und Patellaband übertragen wird. Eine Aufteilung des Streckmoments auf einzelne Muskelfasern und der Gelenkkontaktkraft auf diese Zugstrukturen ist für das Beispiel unbelegt. Für Gelenkchondrozyten, Osteozyten, Meniskus- und Bandzellen und Skelettmuskelfasern fehlt in der Zellwahl ein direkt verlinkbares Profil. Der bestehende Link zum elastischen Knorpel zeigt den gemeinsamen Matrixbestandteil COL2A1.\n\nEin eigenes Katalogziel fehlt für Kniegelenk (TA2:1883), Patellofemoraler Gelenkanteil (TA2:1884), Gelenkknorpel (TA2:382), Gelenkfläche der Patella (TA2:1393), Lateraler Femurkondylus (TA2:1383), Tibiaplateau (TA2:1398), Mediale tibiale Gelenkfläche (TA2:1400), Laterale tibiale Gelenkfläche (TA2:1401), Außenmeniskus (TA2:1885), Innenmeniskus (TA2:1888), Vorderes meniskofemorales Band (TA2:1886), Hinteres meniskofemorales Band (TA2:1887), Querband des Knies (TA2:1889), Quadrizeps (TA2:2613).",
+    "einordnung": "Das Gleichgewichtsmodell verwendet Parameter menschlicher Knorpelproben aus der Patellagleitrinne. Die Temperatur ist als Modellwert für Raumtemperatur angesetzt. Knorpelschichten, zeitabhängige Flüssigkeitsströmung und die Belastung des gesamten Kniegelenks gehen nicht in die Rechnung ein.\n\nPatellofemoraler Gelenkanteil (TA2:1884). Der berechnete osmotische Gleichgewichtsdruck bezieht sich vollständig auf die Knorpelmatrix (TA2:382) der femoralen Patellagleitfläche (TA2:1386). Gelenkchondrozyten (CL:1001607) erhalten die Matrix, deren fixe Ladungen in das Modell eingehen. Eine quantitative Zurechnung des Drucks zu einzelnen Chondrozyten oder Knorpelschichten ist unbelegt. Die patellare Gegenfläche (TA2:1393) und der subchondrale Knochen unter Patella, Femurkondylen (TA2:1380 und TA2:1383) und Tibiaplateau (TA2:1398) gehören zur mechanischen Lastbahn. Osteochondrale Explantate aus Knieendoprothesenoperationen zeigen orts- und tiefenabhängige Knorpeldehnung. Ein allgemeiner Anteil des subchondralen Knochens oder seiner Osteozyten (CL:0000137) am Resultat ist unbelegt.\n\nTibiofemoraler Kontakt. Im Versuch an menschlichen Kniepräparaten trug der Außenmeniskus (TA2:1885) den größten Teil der Last seines Kompartiments. Innenmeniskus (TA2:1888) und freiliegender Gelenkknorpel teilten sich die mediale Kompartimentlast ungefähr zur Hälfte. Fibrochondrozyten (CL:4072104) sind Matrixzellen des Meniskus. Die Lastaufteilung gilt für die getesteten Präparate. Die Aufteilung auf einzelne Meniskuszelltypen, die meniskofemoralen Bänder (TA2:1886 und TA2:1887) oder das Querband (TA2:1889) ist unbelegt.\n\nBandführung. In menschlichen Präparaten bei 90° Beugung und 5 mm Schubladenverschiebung lieferte das vordere Kreuzband (TA2:1890) im Mittel 85,1 % der Gegenkraft zur vorderen Schublade und das hintere Kreuzband (TA2:1891) 94,3 % zur hinteren Schublade. Innenband (TA2:1896) und Außenband (TA2:1895) werden bei Valgus beziehungsweise Varus beansprucht. Die Schubladenanteile beziehen sich auf die Gegenkraft im Versuch. Ein allgemeiner Anteil der Seitenbänder und der Bandfibroblasten (Bandzellen, CL:0000384) an der physiologischen Kniegelenkslast ist unbelegt.\n\nStreckapparat. Skelettmuskelfasern (CL:0008002) des Quadrizeps erzeugen Zug, der über Quadrizepssehne, Patella und Patellaband übertragen wird. Eine Aufteilung des Streckmoments auf einzelne Muskelfasern und der Gelenkkontaktkraft auf diese Zugstrukturen ist für das Beispiel unbelegt. Für Gelenkchondrozyten, Osteozyten, Meniskus- und Bandzellen und Skelettmuskelfasern fehlt in der Zellwahl ein direkt verlinkbares Profil. Der bestehende Link zum elastischen Knorpel zeigt den gemeinsamen Matrixbestandteil COL2A1.\n\nEin eigenes Katalogziel fehlt für Kniegelenk (TA2:1883), Patellofemoraler Gelenkanteil (TA2:1884), Gelenkknorpel (TA2:382), Gelenkfläche der Patella (TA2:1393), Lateraler Femurkondylus (TA2:1383), Tibiaplateau (TA2:1398), Mediale tibiale Gelenkfläche (TA2:1400), Laterale tibiale Gelenkfläche (TA2:1401), Außenmeniskus (TA2:1885), Innenmeniskus (TA2:1888), Vorderes meniskofemorales Band (TA2:1886), Hinteres meniskofemorales Band (TA2:1887), Querband des Knies (TA2:1889), Quadrizeps (TA2:2613).\n\nIm Gelenkknorpel liefert Aggrecan mit seinen negativ geladenen Glykosaminoglykanen einen wesentlichen Teil der fixen Ladung, aus der das Modell den osmotischen Quelldruck berechnet. Das Fibrillennetz aus überwiegend Kollagen II nimmt den mit der Quellung entstehenden Zug auf. Die Aufteilung des berechneten Drucks auf einzelne Matrixmoleküle wurde für die menschlichen Patellagleitproben nicht gemessen.\n\nAn der Knorpeloberfläche senken PRG4 (Lubricin) und Hyaluronsäure den Reibungskoeffizienten. An frischen bovinen osteochondralen Präparaten wirkte jeder der beiden Bestandteile einzeln, die Kombination senkte die Reibung weiter. Synovialzellen und oberflächennahe Chondrozyten liefern PRG4. Beim Menschen verursachen krankheitsauslösende PRG4-Varianten das CACP-Syndrom mit Arthropathie und Synovialhyperplasie. Die jeweiligen Anteile von Hyaluronsäure und PRG4 an der Grenzschmierung im lebenden menschlichen Knie sind daraus nicht bestimmbar. Die Synovialflüssigkeit ist zudem ein Versorgungsweg für den gefäßlosen Gelenkknorpel. Bei adulten Kaninchen überwog dieser Weg gegenüber der Zufuhr aus dem subchondralen Knochenmark im Versuch mit gezielt abgeschirmten osteochondralen Zylindern aus der femoralen Trochlea. Ein menschlicher Prozentanteil ist damit nicht bestimmt.\n\nBei primären Gelenkchondrozyten aus Knie und Hüfte neugeborener Mäuse trugen PIEZO1 und TRPV4 zum Strom bei Auslenkung von Zell-Substrat-Kontakten bei. Im Membrandehnungsversuch vermittelte allein PIEZO1 den gemessenen Strom. Diese Zellversuche belegen reizabhängige Signalwege. Einen Anteil am statischen Quelldruck der menschlichen Probe liefern sie nicht.\n\nBeim Matrixabbau haben die Enzyme verschiedene Hauptsubstrate. In menschlichem Arthroseknorpel war MMP13 in Chondrozyten nachweisbar und spaltete im biochemischen Versuch Kollagen II. Bei Mäusen mit operativ ausgelöster Knieinstabilität verminderte der Ausfall von MMP13 die Knorpelerosion trotz Aggrecanverlust. Im murinen Instabilitätsmodell war ADAMTS5 die vorherrschende Aggrecanase. Wie viel jedes Enzym zum Matrixverlust im menschlichen Knie beiträgt, ist aus diesen Befunden nicht ableitbar.",
     "messwerte": [
       {
         "id": "salt",
@@ -452,6 +482,60 @@
         "fundstelle": "Abstract, humane Bandfibroblasten und ihre Matrixorganisation in vitro",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18085506/",
         "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "The ultrastructure of cartilage tissue and its swelling response in relation to matrix health (2021)",
+        "fundstelle": "Einleitung und Modellbeschreibung, fixe Ladung der Proteoglykane und Zugspannung im Kollagennetz.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8655166/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Schmidt et al. (2007), Boundary lubrication of articular cartilage: Role of synovial fluid constituents",
+        "fundstelle": "Abstract, Knorpel-gegen-Knorpel-Grenzreibung mit bovinen osteochondralen Präparaten, Hyaluronsäure und PRG4 allein und kombiniert.",
+        "url": "https://doi.org/10.1002/art.22446",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Rhee et al. (2005), The secreted glycoprotein lubricin protects cartilage surfaces and inhibits synovial cell overgrowth",
+        "fundstelle": "Einleitung und Expressionsbefunde, gefäßloser Knorpel sowie Lubricin in Synovialzellen und oberflächennahen Chondrozyten.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC548698/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Marcelino et al. (1999), CACP, encoding a secreted proteoglycan, is mutated in camptodactyly-arthropathy-coxa vara-pericarditis syndrome",
+        "fundstelle": "Abstract, humane Mutationsanalyse und Synovialhyperplasie bei CACP.",
+        "url": "https://doi.org/10.1038/15496",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Wang et al. (2013), Nutrition and degeneration of articular cartilage",
+        "fundstelle": "Methods und Results, getrennte Versorgungswege in osteochondralen Zylindern aus der distalen Femurtrochlea adulter Kaninchen.",
+        "url": "https://doi.org/10.1007/s00167-012-1977-7",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Servin-Vences et al. (2017), Direct measurement of TRPV4 and PIEZO1 activity reveals multiple mechanotransduction pathways in chondrocytes",
+        "fundstelle": "Abstract und Results, Patch-Clamp bei Membrandehnung und Auslenkung des Zell-Substrat-Kontakts in primären murinen Gelenkchondrozyten.",
+        "url": "https://elifesciences.org/articles/21074",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Mitchell et al. (1996), Cloning, expression, and type II collagenolytic activity of matrix metalloproteinase-13 from human osteoarthritic cartilage",
+        "fundstelle": "Abstract, MMP13 in humanen Arthrosechondrozyten und biochemische Spaltung von Typ-II-Kollagen.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8609233/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Little et al. (2009), Matrix metalloproteinase 13–deficient mice are resistant to osteoarthritic cartilage erosion but not chondrocyte hypertrophy or osteophyte development",
+        "fundstelle": "Abstract, histologische Knorpelerosion und Aggrecanverlust nach operativ induzierter Kniearthrose in Mäusen.",
+        "url": "https://doi.org/10.1002/art.25002",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Glasson et al. (2005), Deletion of active ADAMTS5 prevents cartilage degradation in a murine model of osteoarthritis",
+        "fundstelle": "Abstract, Deletion der katalytischen Domäne und Knorpelbefund bei operativ induzierter Gelenkinstabilität der Maus.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15800624/",
+        "abrufdatum": "2026-12-26"
       }
     ]
   }

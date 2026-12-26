@@ -17,7 +17,7 @@ import { lymphDisplay } from './lymph-flow.js';
 import { heartDisplay, tracerDisplay } from './funktionsansichten.js';
 import { heartPanel, loadHeartConfig, nativeHeartDisplay } from './herzinnenraum.js';
 import { mountPhysiology } from './physiologie.js';
-import { labs, labGeometry, mountLab, populateLabDirectory, populateLabMenu, relatedLabs } from './physiology-lab.js';
+import { labs, labAvailableFor, labGeometry, mountLab, populateLabDirectory, populateLabMenu, relatedLabs } from './physiology-lab.js';
 import { headAppearance, positionedHair, styleAvatarHair } from './kopfverformung.js';
 import { avatarBodyField, avatarPresets, avatarScale, parseProfile, profileIsFemale } from './avatar-profile.js';
 import { morphAvatarGeometry, restoreAvatarGeometry } from './appearance/avatar-morph.js';
@@ -981,9 +981,9 @@ async function show(manualAnatomy = false, lesson, visionLab = false) {
   nameBox.hidden = true;
   delete nameBox.dataset.structureId;
   showOrganLabs();
-  for (const option of document.querySelectorAll('[data-female-lab]')) {
-    option.hidden = figur !== 'w';
-    option.disabled = figur !== 'w';
+  for (const control of document.querySelectorAll('[data-female-lab], [data-male-lab]')) {
+    control.hidden = control.disabled = (figur !== 'w' && control.hasAttribute('data-female-lab')) ||
+      (figur !== 'm' && control.hasAttribute('data-male-lab'));
   }
   for (const [option, label, layer] of detailOptions) {
     option.textContent = layerUnavailableReason(figur, layer)
@@ -1174,6 +1174,11 @@ const detailOptions = [['heart-detail', 'heart-detail']].map(([mode, layer]) => 
 });
 populatePhysiologyTopics(labSelector);
 populateLabMenu(labSelector);
+for (const mode of ['zyklus', 'geburt', 'laktation']) {
+  labSelector.querySelector(`[value="${mode}"]`).dataset.femaleLab = 'true';
+}
+labSelector.querySelector('[value="spermatogenese"]').dataset.maleLab = 'true';
+$('#physio-zyklus-open').dataset.femaleLab = 'true';
 function openLab(id, pathID, opener) {
   const previousFocus = document.activeElement;
   const focusMayBeRemoved = previousFocus === organLab || $('#physio-lab-panel').contains(previousFocus);
@@ -1264,7 +1269,7 @@ const physiology = mountPhysiology({
     }
     if (mode.startsWith('lab-')) {
       const lab = labs.find(item => mode === 'lab-' + item.id);
-      if (!lab || (lab.requiresFemale && figure !== 'w')) return null;
+      if (!lab || !labAvailableFor(lab, figure)) return null;
       let targets = [];
       let context = [];
       let kidneyLayer;

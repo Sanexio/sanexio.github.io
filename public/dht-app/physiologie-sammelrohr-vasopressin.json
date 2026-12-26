@@ -17,27 +17,41 @@
   "beziehungsart": "Vorher-nachher-Vergleich",
   "begruendung": "Nach V₂-Stimulation steigen Harnosmolalität und Urin-AQP2. Bei gleicher Osmolausscheidung entspricht die höhere Harnosmolalität rechnerisch weniger ausgeschiedenem Wasser.",
   "formel": "ΔUₒₛₘ = Uₒₛₘ(nachher) − Uₒₛₘ(vorher) | AQP2-Quotient = AQP2(nachher) / AQP2(vorher) | Relatives Urinwasser = 100 × Uₒₛₘ(vorher) / Uₒₛₘ(nachher)",
-  "einordnung": "Bei gesunden Erwachsenen betrug die Harnosmolalität am Gipfel der Wasserdiurese unter anhaltender Wasserbelastung 40–85 mOsm/kg. Im Test auf maximale Harnkonzentrierung nach einmalig 4 µg Desmopressin subkutan lagen die altersbezogenen Mittelwerte bei 982 mOsm/kg mit 20 Jahren und 823 mOsm/kg mit 80 Jahren. Bei gesunden Probanden in Rückenlage betrug das Plasma-Vasopressin nach Wasserbelastung 1,4 ± 0,8 pg/ml und nach Flüssigkeitsentzug 5,4 ± 3,4 pg/ml (Mittelwert ± Standardabweichung). Die aus der Beziehung zur Plasmaosmolalität abgeleitete osmotische Freisetzungsschwelle lag bei etwa 280 mOsm/kg. Aus diesen Urin- und Plasmamessungen lässt sich der Anteil des Sammelrohrs an der Rückresorption des glomerulär filtrierten Wassers nicht beziffern.",
+  "einordnung": "Bei gesunden Erwachsenen betrug die Harnosmolalität am Gipfel der Wasserdiurese unter anhaltender Wasserbelastung 40–85 mOsm/kg. Im Konzentrationstest mit einmalig 4 µg Desmopressin subkutan lagen die altersbezogenen Mittelwerte bei 982 mOsm/kg mit 20 Jahren und 823 mOsm/kg mit 80 Jahren. Bei gesunden Erwachsenen lag die mediane Plasmaosmolalität vor der Wasser- oder Salzbelastung bei 290 mOsm/kg (beobachtete Spanne 284–302 mOsm/kg). Bei gesunden Probanden in Rückenlage betrug das Plasma-Vasopressin nach Wasserbelastung 1,4 ± 0,8 pg/ml und nach Flüssigkeitsentzug 5,4 ± 3,4 pg/ml (Mittelwert ± Standardabweichung). Die aus der Regression abgeleitete osmotische Freisetzungsschwelle lag bei etwa 280 mOsm/kg. In gepaarten Plasma- und Harnproben gesunder Probanden war der Harn bei Plasma-Vasopressin über 5 pg/ml meist maximal konzentriert (über 1100 mOsm/kg). Nach Absetzen einer Pitressin-Infusion betrug die Plasmahalbwertszeit bei drei gesunden Probanden 19 ± 5,6 Minuten (Mittelwert ± Standardabweichung). Eine physiologische Übersicht ordnet dem Sammelrohr eine vasopressinabhängig regulierte Rückresorption in der Größenordnung von 10–15 % des filtrierten Wassers zu. Die Angabe ist eine Literaturabschätzung. Die genannten humanen Urin- und Plasmaproben liefern keine direkte segmentale Bilanz.",
   "einordnung_quellen": [
     {
       "werk": "Kleeman, Epstein und White (1956), The effect of variations in solute excretion and glomerular filtration on water diuresis",
-      "fundstelle": "Methods und Results I.b, Tabelle I: Harnosmolalität am Gipfel der Wasserdiurese unter anhaltender Wasserbelastung.",
-      "url": "https://doi.org/10.1172/JCI103326",
-      "abrufdatum": "2026-12-25",
+      "fundstelle": "Methods und Results I.b, Tabelle I, Harnosmolalität am Gipfel der anhaltenden Wasserdiurese.",
+      "url": "https://www.jci.org/articles/view/103326",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     },
     {
-      "werk": "DDAVP test for renal concentration capacity. Age-related reference intervals (1988)",
-      "fundstelle": "Abstract: altersbezogene Mittelwerte der maximalen Harnosmolalität nach einmalig 4 µg Desmopressin subkutan bei gesunden Erwachsenen.",
+      "werk": "Tryding et al. (1988), DDAVP test for renal concentration capacity. Age-related reference intervals",
+      "fundstelle": "Abstract, altersbezogene mittlere maximale Harnosmolalität nach einmalig 4 µg Desmopressin subkutan.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/3206218/",
-      "abrufdatum": "2026-12-25",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Correlation of plasma copeptin and vasopressin concentrations in hypo-, iso-, and hyperosmolar states (2011)",
+      "fundstelle": "Abstract, Methods und Results, Ausgangsmedian und beobachtete Spanne der Plasmaosmolalität.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21289257/",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     },
     {
       "werk": "Robertson et al. (1973), Development and Clinical Application of a New Method for the Radioimmunoassay of Arginine Vasopressin in Human Plasma",
-      "fundstelle": "Abstract: Plasma-AVP bei gesunden Probanden in Rückenlage nach Wasserbelastung und Flüssigkeitsentzug. Abb. 7 und Discussion: aus der Regression abgeleitete osmotische Freisetzungsschwelle.",
-      "url": "https://jci.org/articles/view/107423",
-      "abrufdatum": "2026-12-25",
+      "fundstelle": "Abstract, AVP nach Wasserbelastung und Flüssigkeitsentzug. Results und Abb. 8, maximale Harnkonzentrierung. Results und Abb. 11, Halbwertszeit bei gesunden Probanden. Discussion und Abb. 7, osmotische Freisetzungsschwelle.",
+      "url": "https://doi.org/10.1172/JCI107423",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Physiology of Renal Sodium Transport",
+      "fundstelle": "Abstract, Abschnitt zum Sammelrohr, physiologische Größenordnung der regulierten Wasserresorption bezogen auf filtriertes Wasser.",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0002962915406792",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     }
   ],

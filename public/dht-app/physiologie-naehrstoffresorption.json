@@ -9,7 +9,44 @@
   "beziehungsart": "Sättigung",
   "begruendung": "Monosaccharide, Aminosäuren, kleine Peptide und Lipidspaltprodukte gelangen auf unterschiedlichen Wegen durch das Dünndarmepithel. Die Transportproteine sind nach Membranseite und Substrat organisiert.",
   "formel": "Glukose und Galaktose · SGLT1 → Enterozyt → GLUT2 → Pfortader",
-  "einordnung": "SGLT1 nutzt apikal den Natriumgradienten. Fruktose gelangt vorwiegend über GLUT5 hinein. Der übliche basolaterale Weg für Monosaccharide führt über GLUT2. Bei langkettigen Fettspaltprodukten erleichtern Gallensalzmizellen den Zugang zur Oberfläche.",
+  "einordnung": "In einer menschlichen Doppelkontrast-Enteroklyse-Serie maß das Jejunoileum im Mittel 2,8 m (2,30–3,70 m). Aus makroskopischen Maßen und licht- sowie elektronenmikroskopischer Morphometrie menschlicher Schleimhautbiopsien ergibt sich für den Dünndarm eine geschätzte Schleimhautfläche von rund 30 m². Eine physiologische Literaturbilanz für Erwachsene veranschlagt am Treitz-Band täglich etwa 9–10 L aus Zufuhr und Sekreten. Das Jejunum resorbiert davon rund 6 L und das Ileum rund 2,5 L. Im Dickdarm wird der größte Teil der dort ankommenden etwa 1–1,5 L rückresorbiert. Bei gesunden Erwachsenen mit gewohnter niederländischer Kost lagen die mittleren scheinbaren Resorptionsquoten aus Zufuhr und Stuhlverlust bei 87,3 % für Kohlenhydrate, 86,9 % für Protein und 92,5 % für Fett. In einer Untersuchung mit drahtloser Motilitätskapsel betrug die Dünndarm-Transitzeit bei gesunden Erwachsenen im Median 4,7 h (Interquartilsabstand 3,8–5,2 h).",
+  "einordnung_quellen": [
+    {
+      "werk": "Small bowel length measured by radiography (1984)",
+      "fundstelle": "Abstract, Doppelkontrastaufnahmen bei zehn Menschen mit Bauchschmerzen ohne nachgewiesene Läsionen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6500246/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Helander und Fändriks (2014), Surface area of the digestive tract – revisited",
+      "fundstelle": "Methods und Results, S. 685–687 und Abb. 5, Hochrechnung der Schleimhautfläche anhand menschlicher Biopsien und makroskopischer Maße.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24694282/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Rowe und Schiller (2020), Ileostomy diarrhea: Pathophysiology and management",
+      "fundstelle": "Abschnitt Normal intestinal fluid transport, erster Absatz, Tagesbilanz für Menschen mit intaktem Darm.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7155987/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Wierdsma et al. (2014), Bomb calorimetry, the gold standard for assessment of intestinal absorption capacity: normative values in healthy ambulant adults",
+      "fundstelle": "Abstract, Methods und Results, Ernährungsprotokoll und dreitägige Stuhlsammlung bei gesunden Erwachsenen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23647171/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Comparison of gastrointestinal landmarks using the gas-sensing capsule and wireless motility capsule (2022)",
+      "fundstelle": "Tabelle mit Transitzeiten, primäre Kohorte, Zeile Small bowel, Spalte Wireless motility capsule.",
+      "url": "https://doi.org/10.1111/apt.17216",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "messwerte": [
     {
       "id": "sglt1-kopplung",

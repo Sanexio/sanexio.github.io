@@ -164,8 +164,30 @@ const paths = [...legacyGroups.map(title => ({
   id: title, title, labIDs: labs.filter(lab => lab.group === title).map(lab => lab.id),
 })), ...learning.paths];
 const labsById = new Map(labs.map(lab => [lab.id, lab]));
-const availableFor = (lab, figure) => !lab.requiresFemale || figure === 'w';
-const pathSteps = (path, figure) => path.labIDs.map(id => labsById.get(id)).filter(lab => availableFor(lab, figure));
+const femaleLabIDs = new Set([
+  'fetal-circulation',
+  'pregnancy-maternal-circulation',
+  'pregnancy-renal-perfusion',
+  'cyclic-lh-pulses-reame-study',
+  'entwicklung-nabelschnur-durchfluss',
+]);
+const maleLabIDs = new Set([
+  'seminiferous-epithelium-timing',
+  'epididymal-fluid-balance',
+  'bladder-outlet-pressure-flow',
+  'testicular-axis-stationary-feedback',
+  'reproduktion-samenblase-ejakulat',
+  'reproduktion-ductus-deferens-transport',
+  'reproduktion-prostata-zitrat',
+]);
+const requiredFigure = lab => lab.requiresFemale || femaleLabIDs.has(lab.id) ? 'w'
+  : maleLabIDs.has(lab.id) ? 'm' : undefined;
+
+export function labAvailableFor(lab, figure) {
+  const required = requiredFigure(lab);
+  return !required || required === figure;
+}
+const pathSteps = (path, figure) => path.labIDs.map(id => labsById.get(id)).filter(lab => labAvailableFor(lab, figure));
 
 const format = (value, digits) => new Intl.NumberFormat('de-DE', {
   minimumFractionDigits: digits, maximumFractionDigits: digits,
@@ -188,10 +210,10 @@ const labTerms = new Map(labs.map(lab => [
 
 export function relatedLabs(structure, figure, linkedIDs = []) {
   const linked = [...new Set(linkedIDs)].map(id => labsById.get(id))
-    .filter(lab => lab && availableFor(lab, figure));
+    .filter(lab => lab && labAvailableFor(lab, figure));
   if (!structure) return linked;
   const name = ` ${labWords(structure).join(' ')} `;
-  return [...linked, ...labs.filter(lab => availableFor(lab, figure) && !linked.includes(lab) &&
+  return [...linked, ...labs.filter(lab => labAvailableFor(lab, figure) && !linked.includes(lab) &&
     labTerms.get(lab).some(words => name.includes(` ${words.join(' ')} `)))];
 }
 
@@ -201,7 +223,11 @@ export function populateLabMenu(selector) {
   for (const lab of labs) {
     const option = element('option', lab.title);
     option.value = 'lab-' + lab.id;
-    if (lab.requiresFemale) { option.dataset.femaleLab = 'true'; option.disabled = true; option.hidden = true; }
+    const required = requiredFigure(lab);
+    if (required) {
+      option.dataset[required === 'w' ? 'femaleLab' : 'maleLab'] = 'true';
+      option.disabled = option.hidden = true;
+    }
     group.append(option);
   }
   selector.append(group);
@@ -214,7 +240,7 @@ export function populateLabDirectory(directory, getFigure, openLab) {
   const status = directory.querySelector('[data-lab-search-status]');
   const levelFilter = directory.querySelector('[data-lab-level-filter]');
   const level = levelFilter.querySelector('select');
-  const available = lab => availableFor(lab, getFigure());
+  const available = lab => labAvailableFor(lab, getFigure());
   const button = (label, id, pathID) => {
     const node = element('button', label);
     node.type = 'button';
@@ -792,7 +818,7 @@ export function mountLab({ lab, panel, figure, targets, context, openLab, closeV
   const parent = lab.comparisonOf ?? lab.id;
   const related = labs.filter(candidate => candidate !== lab &&
     (candidate.id === parent || candidate.comparisonOf === parent || candidate.comparisonOf === lab.id ||
-      lab.relatedLabIDs?.includes(candidate.id)) && (!candidate.requiresFemale || figure === 'w'));
+      lab.relatedLabIDs?.includes(candidate.id)) && labAvailableFor(candidate, figure));
   const containing = paths.filter(path => path.labIDs.includes(lab.id));
   const path = containing.find(candidate => candidate.id === pathID) ?? containing[0];
   panel.append(title, caption);

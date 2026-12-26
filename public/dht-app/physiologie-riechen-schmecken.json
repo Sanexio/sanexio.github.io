@@ -249,7 +249,7 @@
   ],
   "molekularkette": {
     "label": "Riechen: cAMP-gesteuerter Zilienstrom",
-    "einordnung": "Die Rechnung erfasst den cAMP-aktivierten Kationenstrom der Riechrezeptorneurone im Zilienknopf des Riechepithels. Frings et al. setzten 3 µmol/L cAMP in einem exzidierten Inside-out-Patch der Ratte ein. Mit dem Fit bei −50 mV (Halbaktivierung bei 4 µmol/L) erreicht die Rechnung rund 37,3 % des CNG-Sättigungsstroms. Der Bereich bis 50 % beschreibt einen Abschnitt dieser Versuchskurve. Die Patchdaten liefern weder eine cAMP-Ruhekonzentration beim Menschen noch einen menschlichen Referenzbereich für den relativen Strom. In isolierten Frosch-Riechrezeptorneuronen löste der Ca²⁺-Einstrom über CNG-Kanäle einen verstärkenden Chloridstrom aus. Bei gesättigten oder nahezu gesättigten Duftantworten war die Spitze des Chloridstroms im Mittel 2,38-mal so groß wie die CNG-Stromspitze. Die Spitzen können zeitlich auseinanderliegen. Eine entsprechende Aufteilung für menschliche Riechrezeptorneurone ist mit diesen Daten nicht belegt. Die Axone menschlicher Riechrezeptorneurone ziehen durch die Lamina cribrosa zu den Glomeruli des Bulbus olfactorius. Beide Strukturen liegen hinter dem Ort der modellierten Strommessung. Eine Analyse des menschlichen Referenzgenoms fand 388 potenziell funktionsfähige Riechrezeptorgene. Die Studie bestimmt keinen Anteil einzelner Rezeptortypen am Zilienstrom. Geschmack entsteht in eigenen Rezeptorzellen der Geschmacksknospen und trägt zum modellierten CNG-Strom nichts bei. In Mauspräparaten vermitteln getrennte Zellgruppen Süß über T1R2/T1R3, Umami über T1R1/T1R3 und Bitter über T2R-Rezeptoren. Diese G-Protein-gekoppelten Rezeptoren nutzen PLCβ2 und TRPM5 zur Signalweitergabe. Für niedrige NaCl-Konzentrationen ist der Natriumkanal ENaC in einer eigenen Rezeptorzellgruppe der Maus entscheidend. In Typ-III-Geschmackszellen der Maus trägt der Protonenkanal OTOP1 maßgeblich zur Säureantwort bei. Die Mausversuche beziffern die Anteile dieser Zellgruppen an der menschlichen Geschmackswahrnehmung nicht. Bei erwachsenen Frauen lagen die mittleren Detektionsschwellen im Mundtest mit wässrigen Lösungen bei 10,9 mmol/L Saccharose (süß), 1,38 mmol/L Mononatriumglutamat (umami), 0,78 mmol/L Koffein (bitter), 4,97 mmol/L NaCl (salzig) und 0,70 mmol/L Citronensäure (sauer). Diese Schwellen gelten für die jeweiligen Testsubstanzen und das verwendete Messverfahren.",
+    "einordnung": "Die Rechnung erfasst den cAMP-aktivierten Kationenstrom der Riechrezeptorneurone im Zilienknopf des Riechepithels. Frings et al. setzten 3 µmol/L cAMP in einem exzidierten Inside-out-Patch der Ratte ein. Mit dem Fit bei −50 mV (Halbaktivierung bei 4 µmol/L) erreicht die Rechnung rund 37,3 % des CNG-Sättigungsstroms. Der Bereich bis 50 % beschreibt einen Abschnitt dieser Versuchskurve. Die Patchdaten liefern weder eine cAMP-Ruhekonzentration beim Menschen noch einen menschlichen Referenzbereich für den relativen Strom. In den Zilien koppelt Gₒₗf den aktivierten Duftrezeptor an Adenylatzyklase III (AC3). Das gebildete cAMP öffnet den CNG-Kanal. Bei Mäusen mit Gₒₗf-Knockout waren die elektrischen Duftantworten im Riechepithel stark vermindert. Beim AC3-Knockout entfielen die Elektroolfaktogramm-Antworten auf die getesteten Duftstoffe. Gₒₗf und AC3 wirken vor der in der Rechnung vorgegebenen cAMP-Konzentration. In nativen Ratten-Riechrezeptorneuronen und im Vergleich mit heterolog exprimierten Kanälen identifizierten Bönigk et al. CNGA2, CNGA4 und CNGB1b als Untereinheiten des CNG-Kanals. Einen Stromanteil je Untereinheit liefert die Messung am zusammengesetzten Kanal nicht. Billig et al. identifizierten ANO2 als Ca²⁺-aktivierten Chloridkanal in den Zilien von Maus-Riechrezeptorneuronen. Durch ANO2-Deletion entfiel dort der Ca²⁺-aktivierte Chloridstrom in isolierten Zellen. In Typ-II-Geschmackszellen koppelt die Depolarisation über den CALHM1/CALHM3-Kanal an die ATP-Freisetzung. Nach Calhm3-Deletion bei Mäusen blieb die reizinduzierte ATP-Freisetzung aus den Geschmacksknospen aus, während das vorgeschaltete Ca²⁺-Signal erhalten blieb. Die Versuche liefern keine Anteile der einzelnen Geschmackszellgruppen an der menschlichen ATP-Freisetzung. In isolierten Frosch-Riechrezeptorneuronen löste der Ca²⁺-Einstrom über CNG-Kanäle einen verstärkenden Chloridstrom aus. Bei gesättigten oder nahezu gesättigten Duftantworten war die Spitze des Chloridstroms im Mittel 2,38-mal so groß wie die CNG-Stromspitze. Die Spitzen können zeitlich auseinanderliegen. Eine entsprechende Aufteilung für menschliche Riechrezeptorneurone ist mit diesen Daten nicht belegt. Die Axone menschlicher Riechrezeptorneurone ziehen durch die Lamina cribrosa zu den Glomeruli des Bulbus olfactorius. Beide Strukturen liegen hinter dem Ort der modellierten Strommessung. Eine Analyse des menschlichen Referenzgenoms fand 388 potenziell funktionsfähige Riechrezeptorgene. Die Studie bestimmt keinen Anteil einzelner Rezeptortypen am Zilienstrom. Geschmack entsteht in eigenen Rezeptorzellen der Geschmacksknospen und trägt zum modellierten CNG-Strom nichts bei. In Mauspräparaten vermitteln getrennte Zellgruppen Süß über T1R2/T1R3, Umami über T1R1/T1R3 und Bitter über T2R-Rezeptoren. Diese G-Protein-gekoppelten Rezeptoren nutzen PLCβ2 und TRPM5 zur Signalweitergabe. Für niedrige NaCl-Konzentrationen ist der Natriumkanal ENaC in einer eigenen Rezeptorzellgruppe der Maus entscheidend. In Typ-III-Geschmackszellen der Maus trägt der Protonenkanal OTOP1 maßgeblich zur Säureantwort bei. Die Mausversuche beziffern die Anteile dieser Zellgruppen an der menschlichen Geschmackswahrnehmung nicht. Bei erwachsenen Frauen lagen die mittleren Detektionsschwellen im Mundtest mit wässrigen Lösungen bei 10,9 mmol/L Saccharose (süß), 1,38 mmol/L Mononatriumglutamat (umami), 0,78 mmol/L Koffein (bitter), 4,97 mmol/L NaCl (salzig) und 0,70 mmol/L Citronensäure (sauer). Diese Schwellen gelten für die jeweiligen Testsubstanzen und das verwendete Messverfahren.",
     "einordnung_quellen": [
       {
         "werk": "Frings, Lynch und Lindemann (1992), Properties of cyclic nucleotide-gated channels mediating olfactory transduction",
@@ -304,6 +304,36 @@
         "fundstelle": "Methoden und Tab. 3, Spalte Detection threshold: Mittelwerte für fünf Geschmacksstoffe im oralen Lösungstest",
         "url": "https://doi.org/10.1007/s12078-015-9183-x",
         "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Belluscio et al., Mice deficient in G(olf) are anosmic",
+        "fundstelle": "Abstract, elektrophysiologische Duftantworten in G(olf)-defizienten Mäusen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9459443/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Wong et al., Disruption of the type III adenylyl cyclase gene leads to peripheral and behavioral anosmia in transgenic mice",
+        "fundstelle": "Abstract, Elektroolfaktogramme aus dem Riechepithel von AC3-Knockout-Mäusen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11055432/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Bönigk et al., The Native Rat Olfactory Cyclic Nucleotide-Gated Channel Is Composed of Three Distinct Subunits",
+        "fundstelle": "Abstract und Einzelkanalvergleich nativer Rattenkanäle mit heterolog exprimierten Kombinationen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6782342/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Billig et al., Ca2+-activated Cl− currents are dispensable for olfaction",
+        "fundstelle": "Abstract und Abb. 5, ANO2-Deletion und Ca²⁺-aktivierter Chloridstrom in Maus-Riechrezeptorneuronen",
+        "url": "https://doi.org/10.1038/nn.2821",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Ma et al., CALHM3 Is Essential for Rapid Ion Channel-Mediated Purinergic Neurotransmission of GPCR-Mediated Tastes",
+        "fundstelle": "Abstract und Abb. 7, Ca²⁺-Antwort in Typ-II-Geschmackszellen und evozierte ATP-Freisetzung aus Geschmacksknospen von Calhm3-Knockout-Mäusen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29681531/",
+        "abrufdatum": "2026-12-26"
       }
     ],
     "messwerte": [

@@ -270,7 +270,7 @@
   ],
   "molekularkette": {
     "label": "CaSR, Parathormon und Phosphatregulation",
-    "einordnung": "Das gerechnete Signal stammt aus dem rekombinanten Zellassay. Der Zusammenhang mit PTH-Sekretion, renalem Phosphattransport und Kalziumbilanz wird qualitativ dargestellt. Der Arbeitspunkt ist der Median für ionisiertes Kalzium im Plasma der Kopenhagener Bevölkerungskohorte innerhalb ihres Referenzintervalls.\n\nNebenschilddrüsen (TA2:3870–3872). Hauptzellen (CL:0000446) koppeln die Kalziumerkennung an die PTH-Sekretion. Humane Untersuchungen hyperplastischer Nebenschilddrüsen belegen CaSR und PTH auch in Oxyphilzellen (CL:0002199). Deren Anteil an der PTH-Sekretion gesunder Erwachsener und die Aufteilung auf einzelne Drüsen sind unbelegt. Parafollikuläre C-Zellen (CL:0000570) der Schilddrüse (TA2:3863) bilden Calcitonin. Es hemmt die Osteoklastenresorption und spielt für die normale Kalziumhomöostase des Menschen eine geringere Rolle als PTH und Calcitriol.\n\nDarm. Enterozyten (CL:0019033) vermitteln die transzelluläre Aufnahme, parallel dazu läuft passiver parazellulärer Transport. Die vitamin-D-abhängige Aufnahme ist im Duodenum (TA2:2944) stärker als im Jejunum (TA2:2958) und dort stärker als im Ileum (TA2:2959). Humane Perfusionsmessungen erfassen Kalziumflüsse im Duodenojejunum und im Ileum. Bei adäquater Vitamin-D-Versorgung absorbieren Erwachsene laut Endotext etwa 30 % des Nahrungskalziums. Beim Nahrungsphosphat werden etwa 60–80 % aufgenommen, überwiegend diffusiv distal des Duodenums. PTH beeinflusst die Darmaufnahme vorwiegend indirekt über renales Calcitriol. Eine feste prozentuale Aufteilung der gesamten Aufnahme auf die Darmabschnitte ist durch diese Quellen unbelegt.\n\nNieren (TA2:3358). Den größten Teil der filtrierten Kalziumlast resorbieren proximaler Tubulus (gewunden FMA:17693, gerade FMA:17716) und der dicke aufsteigende Schenkel der Henle-Schleife (aufsteigender Schenkel FMA:17717) überwiegend parazellulär. Beteiligt sind proximale Tubulusepithelzellen (CL:0002306) sowie Epithelzellen des dicken aufsteigenden Schenkels (CL:1001106). Der distale gewundene Tubulus (FMA:17721) und das anschließende Verbindungsstück tragen die transzelluläre Feinregulation über ihre Epithelzellen (CL:1000849 und CL:1000768). Endotext beziffert die distale Kalziumrückresorption auf rund 10 % der filtrierten Last und die gesamte Rückresorption auf etwa 99 %. PTH fördert vor allem die distale Kalziumrückresorption, hemmt proximal die Phosphatrückresorption und stimuliert dort die Calcitriolbildung. Der proximale Tubulus trägt nach Endotext den Hauptanteil der Phosphatrückresorption. Die unmittelbaren renalen Effekte von Calcitriol sind schwächer als die von PTH. Eine getrennte quantitative Zuordnung zum Verbindungsstück und zu einzelnen Epitheltypen ist durch diese Quellen unbelegt.\n\nSkelett. Kortikalis (TA2:379) und Spongiosa (TA2:380) enthalten zusammen mit dem übrigen Skelett den mineralischen Speicher. Auf das Skelett entfallen nach Endotext etwa 99 % des Körperkalziums und 85 % des Körperphosphors. Osteoblasten (CL:0000062) mineralisieren Matrix, Osteoklasten (CL:0000092) setzen bei der Resorption Mineral frei. PTH fördert diese Mobilisierung indirekt über Zellen der Osteoblastenlinie. Osteozyten (CL:0000137), Osteoblasten und abgeflachte Knochenoberflächenzellen produzieren FGF23, das die renale Phosphatausscheidung steigert. Wachstumsfugen-Chondrozyten (CL:1000217) gehören zur Mineralisierung an der Wachstumsfuge (TA2:395) im wachsenden Skelett. Für die adulten Speicheranteile nach Knochenkompartiment und für die Einzelbeiträge dieser Zellen zur Mineralbilanz fehlt hier eine quantitative Aufteilung.\n\nAlle Prozentangaben beziehen sich auf Nahrungsaufnahme, glomerulär filtrierte Last oder den Körperbestand. Das berechnete CaSR-Signal stammt aus HEK293-Zellen mit rekombinantem Rezeptor. Eine prozentuale Aufteilung dieses Assay-Endpunkts auf menschliche Organe oder Zelltypen ist unbelegt.",
+    "einordnung": "Das gerechnete Signal stammt aus dem rekombinanten Zellassay. Der Zusammenhang mit PTH-Sekretion, renalem Phosphattransport und Kalziumbilanz wird qualitativ dargestellt. Der Arbeitspunkt ist der Median für ionisiertes Kalzium im Plasma der Kopenhagener Bevölkerungskohorte innerhalb ihres Referenzintervalls.\n\nNebenschilddrüsen (TA2:3870–3872). Hauptzellen (CL:0000446) koppeln die Kalziumerkennung über den CaSR an die PTH-Sekretion. Ein Anstieg des extrazellulären Kalziums hemmt die Freisetzung. Brown et al. klonierten den Rezeptor aus Rindernebenschilddrüsen und zeigten seine Funktion im rekombinanten System. Humanbefunde von Pollak et al. belegen den Beitrag des Rezeptors zur Regelung: Funktionsmindernde CASR-Varianten lagen bei familiärer hypokalziurischer Hyperkalzämie und schwerem neonatalem Hyperparathyreoidismus vor. Humane Untersuchungen hyperplastischer Nebenschilddrüsen belegen CaSR und PTH auch in Oxyphilzellen (CL:0002199). Deren Anteil an der PTH-Sekretion gesunder Erwachsener und die Aufteilung auf einzelne Drüsen sind unbelegt. Parafollikuläre C-Zellen (CL:0000570) der Schilddrüse (TA2:3863) bilden Calcitonin. Es hemmt die Osteoklastenresorption und spielt für die normale Kalziumhomöostase des Menschen eine geringere Rolle als PTH und Calcitriol.\n\nDarm. Enterozyten (CL:0019033) vermitteln die transzelluläre Aufnahme, parallel dazu läuft passiver parazellulärer Transport. Die vitamin-D-abhängige Aufnahme ist im Duodenum (TA2:2944) stärker als im Jejunum (TA2:2958) und dort stärker als im Ileum (TA2:2959). Humane Perfusionsmessungen erfassen Kalziumflüsse im Duodenojejunum und im Ileum. Bei adäquater Vitamin-D-Versorgung absorbieren Erwachsene laut Endotext etwa 30 % des Nahrungskalziums. Beim Nahrungsphosphat werden etwa 60–80 % aufgenommen, überwiegend diffusiv distal des Duodenums. Beim transzellulären Weg vermittelt TRPV6 den apikalen Kalziumeinstrom. Im Darmepithel der Maus erhöhte transgen exprimiertes humanes TRPV6 die Kalziumaufnahme (Cui et al.). Die Koexpression mit dem intestinalen Kalziumbindungsprotein Calbindin-D9k beschreibt den transzellulären Weg. Der Anteil von TRPV6 und Calbindin-D9k an der gesamten Aufnahme gesunder Menschen ist nicht quantifiziert. PTH beeinflusst die Darmaufnahme vorwiegend indirekt über renales Calcitriol. Eine feste prozentuale Aufteilung der gesamten Aufnahme auf die Darmabschnitte ist durch diese Quellen unbelegt.\n\nNieren (TA2:3358). Den größten Teil der filtrierten Kalziumlast resorbieren proximaler Tubulus (gewunden FMA:17693, gerade FMA:17716) und der dicke aufsteigende Schenkel der Henle-Schleife (aufsteigender Schenkel FMA:17717) überwiegend parazellulär. Beteiligt sind proximale Tubulusepithelzellen (CL:0002306) sowie Epithelzellen des dicken aufsteigenden Schenkels (CL:1001106). Der distale gewundene Tubulus (FMA:17721) und das anschließende Verbindungsstück tragen die transzelluläre Feinregulation über ihre Epithelzellen (CL:1000849 und CL:1000768). Endotext beziffert die distale Kalziumrückresorption auf rund 10 % der filtrierten Last und die gesamte Rückresorption auf etwa 99 %. PTH fördert vor allem die distale Kalziumrückresorption, hemmt proximal die Phosphatrückresorption und stimuliert dort die Calcitriolbildung. Der proximale Tubulus trägt nach Endotext den Hauptanteil der Phosphatrückresorption. TRPV5 vermittelt den apikalen Kalziumeinstrom im distalen Tubulus und Verbindungsstück. Beim Trpv5-Verlust war die distale Rückresorption in der Mikropunktion der Maus vermindert (Hoenderop et al.). Calbindin-D28k puffert dort das einströmende Kalzium und unterstützt den transzellulären Fluss, wie Kolokalisation im Maustubulus und Transportversuche in Zellkultur zeigen. NaPi-2a und NaPi-2c vermitteln den Phosphateinstrom am Bürstensaum proximaler Tubuluszellen. Beim Menschen belegt die erbliche hypophosphatämische Rachitis mit Hyperkalziurie bei SLC34A3-Varianten den Beitrag von NaPi-2c. Der relative Anteil beider Transporter am normalen Humanfluss bleibt offen. Rekombinantes FGF23 senkte nach intravenöser Gabe bei Mäusen die renale NaPi-2a-Expression und die Expression der Calcitriol-bildenden CYP27B1, während die Expression der abbauenden CYP24A1 zunahm (Shimada et al.). Urakawa et al. belegten in Zellversuchen, dass α-Klotho zusammen mit FGFR1c die FGF23-Antwort vermittelt. Die unmittelbaren renalen Effekte von Calcitriol sind schwächer als die von PTH. Eine getrennte quantitative Zuordnung zum Verbindungsstück und zu einzelnen Epitheltypen ist durch diese Quellen unbelegt.\n\nSkelett. Kortikalis (TA2:379) und Spongiosa (TA2:380) enthalten zusammen mit dem übrigen Skelett den mineralischen Speicher. Auf das Skelett entfallen nach Endotext etwa 99 % des Körperkalziums und 85 % des Körperphosphors. Osteoblasten (CL:0000062) mineralisieren Matrix, Osteoklasten (CL:0000092) setzen bei der Resorption Mineral frei. PTH fördert diese Mobilisierung indirekt über Zellen der Osteoblastenlinie. Osteozyten (CL:0000137), Osteoblasten und abgeflachte Knochenoberflächenzellen produzieren FGF23, das die renale Phosphatausscheidung steigert. Wachstumsfugen-Chondrozyten (CL:1000217) gehören zur Mineralisierung an der Wachstumsfuge (TA2:395) im wachsenden Skelett. PTH1R vermittelt das PTH-Signal in Nierentubulus und Osteoblastenlinie. Die Rezeptorfunktion wurde mit klonierten Rezeptoren aus einer Opossum-Nierenzelllinie und einer osteoblastenähnlichen Rattenzelllinie untersucht (Jüppner et al., Abou-Samra et al.). Humanbefunde verbinden FGF23-Varianten mit autosomal-dominanter und PHEX-Varianten mit X-chromosomaler hypophosphatämischer Rachitis. Diese Erkrankungen belegen die Bedeutung der Phosphatregulation und liefern keine Aufteilung des normalen Flusses nach Organ oder Zelltyp. Für die adulten Speicheranteile nach Knochenkompartiment und für die Einzelbeiträge dieser Zellen zur Mineralbilanz fehlt hier eine quantitative Aufteilung.\n\nAlle Prozentangaben beziehen sich auf Nahrungsaufnahme, glomerulär filtrierte Last oder den Körperbestand. Das berechnete CaSR-Signal stammt aus HEK293-Zellen mit rekombinantem Rezeptor. Eine prozentuale Aufteilung dieses Assay-Endpunkts auf menschliche Organe oder Zelltypen ist unbelegt.",
     "messwerte": [
       {
         "id": "externalCalcium",
@@ -681,6 +681,90 @@
         "fundstelle": "Abschnitt Renal calcium reabsorption, proximaler Tubulus, dicker aufsteigender Schenkel und distales Tubulussystem",
         "url": "https://journals.physiology.org/doi/10.1152/ajprenal.00273.2015",
         "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Brown et al. (1993), Nature",
+        "fundstelle": "Abstract, Klonierung aus Rindernebenschilddrüse und CaSR-Funktionsprüfung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8255296/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Pollak et al. (1993), Cell",
+        "fundstelle": "Abstract, betroffene Familien und Funktionsvergleich von Wildtyp und Variante",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7916660/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Cui et al. (2012), Journal of Bone and Mineral Research",
+        "fundstelle": "Abstract und Results, intestinale Expression von humanem TRPV6 und Kalziumaufnahme bei Mäusen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3430830/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Hoenderop und Bindels (2008), Physiology",
+        "fundstelle": "Abb. 1 und Abschnitt zur Kalziumhomöostase, intestinale Koexpression von TRPV6 und Calbindin-D9k",
+        "url": "https://doi.org/10.1152/physiol.00039.2007",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Hoenderop et al. (2003), Journal of Clinical Investigation",
+        "fundstelle": "Results, Mikropunktion bei Trpv5-defizienten Mäusen und Wildtypen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC297001/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Lambers et al. (2006), EMBO Journal",
+        "fundstelle": "Abb. 1 und funktionelle Transportversuche, TRPV5 und Calbindin-D28k",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1500989/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Segawa et al. (2009), Bone",
+        "fundstelle": "Abstract, Bürstensaum-Lokalisation beider Typ-II-Transporter und Unterschied zwischen Maus- und Humanbefunden",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19232403/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Bergwitz et al. (2006), American Journal of Human Genetics",
+        "fundstelle": "Abstract und Results, SLC34A3-Varianten bei Familien mit renalem Phosphatverlust",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1380228/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Shimada et al. (2004), Journal of Bone and Mineral Research",
+        "fundstelle": "Methods und Results, renale Expression von NaPi-2a, 1α-Hydroxylase und 24-Hydroxylase nach FGF23-Gabe bei Mäusen",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1359/JBMR.0301264",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Urakawa et al. (2006), Nature",
+        "fundstelle": "Abstract, Zellassays zur FGF23-Bindung und FGFR1c/α-Klotho",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17086194/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Jüppner et al. (1991), Science",
+        "fundstelle": "Abstract, Expressionsklonierung aus Opossum-Nierenzellen und Rezeptorantwort in COS-7-Zellen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1658941/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Abou-Samra et al. (1992), PNAS",
+        "fundstelle": "Abstract, Expressionsklonierung aus ROS 17/2.8-Rattenosteosarkomzellen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1313566/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "ADHR Consortium (2000), Nature Genetics",
+        "fundstelle": "Abstract und Abb. 1, FGF23-Varianten bei autosomal-dominanter hypophosphatämischer Rachitis",
+        "url": "https://www.nature.com/articles/ng1100_345",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "HYP Consortium (1995), Nature Genetics",
+        "fundstelle": "Abstract, PEX/PHEX-Varianten bei X-chromosomaler hypophosphatämischer Rachitis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7550339/",
+        "abrufdatum": "2026-12-26"
       }
     ]
   }

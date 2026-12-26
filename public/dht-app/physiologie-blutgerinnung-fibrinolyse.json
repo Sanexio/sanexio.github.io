@@ -312,7 +312,7 @@
   ],
   "molekularkette": {
     "label": "Fibrinbildung und initiale Plasminbildung durch t-PA",
-    "einordnung": "Die Gerinnung erzeugt quervernetztes Fibrin als Oberfläche für die Plasminbildung. Die Rechnung vergleicht den initialen Umsatz pro aktivem Zweiketten-t-PA in gereinigter Lösung und bei vollständiger Bindung von t-PA an den Fibrinfilm. PAI-1 begrenzt die Menge aktiven t-PA. Seine Bindung, Plasminhemmung und die Dauer bis zur Gerinnselauflösung werden hier nicht berechnet. Die Clauss-Konzentration ist ein Laborbezug für funktionelles Fibrinogen und bestimmt nicht die Menge des gebildeten Fibrins. Der Arbeitspunkt verwendet die typische Plasminogenkonzentration im menschlichen Plasma.\n\nGefäßlumen und Gefäßwand. Der Umsatz am Fibrinfilm beschreibt die lokale Plasminbildung an der Gerinnseloberfläche. Der Umsatz in Lösung beschreibt die Reaktion ohne Fibrinoberfläche. Hoylaerts et al. haben beide Bedingungen in gereinigten Systemen untersucht. Im menschlichen Gefäßbett liegt die Gerinnseloberfläche im Blut (TA2:3892) der Blutgefäße (TA2:3895). Die Tunica intima (TA2:3922) umfasst die endotheliale Grenzfläche. Ein direkt zugeordnetes Katalogziel fehlt für Blut, Blutgefäße als allgemeine Struktur und Tunica intima.\n\nGefäßendothel (CL:0002139). In Arteriolen (TA2:3900) und Venolen (TA2:3903) menschlicher Skelettmuskulatur wurden endotheliales t-PA und von-Willebrand-Faktor nachgewiesen. t-PA liefert den Aktivator für die Plasminbildung, von-Willebrand-Faktor vermittelt die Thrombozytenadhäsion. Endotheliales Thrombomodulin ermöglicht die Aktivierung von Protein C durch Thrombin. In vitro setzten humane Endothelzellen aus Lebersinusoiden (TA2:3902) unter hoher Thrombinstimulation mehr PAI-1 frei als humane pulmonale mikrovaskuläre Endothelzellen. Für Venolen und Sinusoide fehlt ein direktes Katalogziel. Die Anteile der einzelnen Gefäßbetten an der lokalen t-PA-Verfügbarkeit sind unbelegt.\n\nThrombozyten (CL:0000233). Aktivierte Thrombozyten binden Fibrin über αIIbβ3. Nach Freisetzung aus ihren α-Granula blieben im Versuch mit humanen Thrombozyten rund 40 % des thrombozytären PAI-1 in der zellassoziierten Fraktion. Der Anteil bezieht sich auf das thrombozytäre PAI-1 im Versuch. Gerinnseltests derselben Studie zeigen eine Hemmung der t-PA-vermittelten Lyse durch diese thrombozytäre Quelle.\n\nLeber (TA2:3023) und Hepatozyten (CL:0000182). Primäre humane Hepatozyten liefern Fibrinogen und Gerinnungsfaktoren. Der Wechsel zum Plasminogen-Phänotyp der Spenderleber nach Transplantation stützt die Leber als hauptsächliche Quelle des Plasma-Plasminogens. Hepatozyten stellen damit Substrate bereit, das Endothel stellt den Aktivator bereit und Thrombozyten beeinflussen die lokale Gerinnseloberfläche und die Hemmung der Lyse. Eine quantitative Aufteilung des Clauss-Werts oder der beiden berechneten t-PA-Umsätze auf diese Orte und Zelltypen ist unbelegt.",
+    "einordnung": "Die Gerinnung erzeugt quervernetztes Fibrin als Oberfläche für die Plasminbildung. Die Rechnung vergleicht den initialen Umsatz pro aktivem Zweiketten-t-PA in gereinigter Lösung und bei vollständiger Bindung von t-PA an den Fibrinfilm. PAI-1 begrenzt die Menge aktiven t-PA. Seine Bindung, Plasminhemmung und die Dauer bis zur Gerinnselauflösung werden hier nicht berechnet. Die Clauss-Konzentration ist ein Laborbezug für funktionelles Fibrinogen und bestimmt nicht die Menge des gebildeten Fibrins. Der Arbeitspunkt verwendet einen Glu-Plasminogen-Beispielwert innerhalb der methodenbezogenen Konzentrationsspanne für menschliches Plasma und Serum. Die Umsatzspannen übertragen diese Eingabespanne auf zwei gereinigte Reaktionssysteme. Sie liefern keine klinischen Referenzintervalle für die Fibrinolyse.\n\nGefäßlumen und Gefäßwand. Der Umsatz am Fibrinfilm beschreibt die lokale Plasminbildung an der Gerinnseloberfläche. Der Umsatz in Lösung beschreibt die Reaktion ohne Fibrinoberfläche. Hoylaerts et al. haben beide Bedingungen in gereinigten Systemen untersucht. Im menschlichen Gefäßbett liegt die Gerinnseloberfläche im Blut (TA2:3892) der Blutgefäße (TA2:3895). Die Tunica intima (TA2:3922) umfasst die endotheliale Grenzfläche. Ein direkt zugeordnetes Katalogziel fehlt für Blut, Blutgefäße als allgemeine Struktur und Tunica intima.\n\nGefäßendothel (CL:0002139). In Arteriolen (TA2:3900) und Venolen (TA2:3903) menschlicher Skelettmuskulatur wurden endotheliales t-PA und von-Willebrand-Faktor nachgewiesen. t-PA liefert den Aktivator für die Plasminbildung, von-Willebrand-Faktor vermittelt die Thrombozytenadhäsion. Endotheliales Thrombomodulin ermöglicht die Aktivierung von Protein C durch Thrombin. In vitro setzten humane Endothelzellen aus Lebersinusoiden (TA2:3902) unter hoher Thrombinstimulation mehr PAI-1 frei als humane pulmonale mikrovaskuläre Endothelzellen. Für Venolen und Sinusoide fehlt ein direktes Katalogziel. Die Anteile der einzelnen Gefäßbetten an der lokalen t-PA-Verfügbarkeit sind unbelegt.\n\nThrombozyten (CL:0000233). Aktivierte Thrombozyten binden Fibrin über αIIbβ3. Nach Freisetzung aus ihren α-Granula blieben im Versuch mit humanen Thrombozyten rund 40 % des thrombozytären PAI-1 in der zellassoziierten Fraktion. Der Anteil bezieht sich auf das thrombozytäre PAI-1 im Versuch. Gerinnseltests derselben Studie zeigen eine Hemmung der t-PA-vermittelten Lyse durch diese thrombozytäre Quelle.\n\nLeber (TA2:3023) und Hepatozyten (CL:0000182). Primäre humane Hepatozyten liefern Fibrinogen und Gerinnungsfaktoren. Der Wechsel zum Plasminogen-Phänotyp der Spenderleber nach Transplantation stützt die Leber als hauptsächliche Quelle des Plasma-Plasminogens. Hepatozyten stellen damit Substrate bereit, das Endothel stellt den Aktivator bereit und Thrombozyten beeinflussen die lokale Gerinnseloberfläche und die Hemmung der Lyse. Eine quantitative Aufteilung des Clauss-Werts oder der beiden berechneten t-PA-Umsätze auf diese Orte und Zelltypen ist unbelegt.\n\nGerinnungsoberfläche. Exponiertes Phosphatidylserin einer prokoagulatorischen Thrombozyten-Teilpopulation trägt die intrinsische Tenase (FIXa/FVIIIa, Bildung von FXa) und Prothrombinase (FXa/FVa, Bildung von Thrombin). Im Flussversuch mit menschlichem Blut begrenzte die intrinsische Tenase die Bildung von Thrombozyten-Fibrin-Thromben. Thrombin verstärkt die Gerinnung über Aktivierung von FV und FVIII in Plasma und über Aktivierung von FXI, die durch FVa gefördert werden kann. In einem rekonstituierten System verzögerte Tissue Factor Pathway Inhibitor (TFPI) die Gewebefaktor-abhängige Thrombinbildung, während Antithrombin die aktiven Proteasen abfing. Endothelgebundenes Thrombomodulin fördert die Aktivierung von Protein C. Aktiviertes Protein C hemmt die Verstärkung durch Inaktivierung von FVa und FVIIIa. Diese Beiträge liegen vor der modellierten Plasminbildung.\n\nGerinnsel. FXIIIa vernetzt Fibrin und bindet α₂-Antiplasmin kovalent an das Netz. In Gerinnseln aus menschlichem Plasma beruhte der durch FXIII vermittelte Schutz vor Lyse auf dieser Verankerung des Plasminhemmers. Am Fibrinfilm steigert die Bindung von Zweiketten-t-PA die Aktivierung von Glu-Plasminogen gegenüber der gereinigten Lösung (Hoylaerts et al.). PAI-1 hemmt t-PA, α₂-Antiplasmin hemmt das gebildete Plasmin, und durch Thrombin und Thrombomodulin aktiviertes TAFI entfernt C-terminale Lysinreste vom teilabgebauten Fibrin. Damit sinkt die Bindung von Plasminogen an Fibrin. Die Experimente belegen unterschiedliche Angriffspunkte. Die Aufteilung der Lysehemmung im lebenden Menschen ist aus diesen Präparaten unbelegt.",
     "rechenweg": [
       {
         "formel": "Exponierter Gewebefaktor bindet VIIa. Der TF–VIIa-Komplex aktiviert Faktor X zu Xa.",
@@ -653,6 +653,60 @@
         "fundstelle": "platelet CL:0000233, endothelial cell of vascular tree CL:0002139, hepatocyte CL:0000182",
         "url": "https://raw.githubusercontent.com/obophenotype/cell-ontology/master/cl.obo",
         "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Rate-limiting roles of the tenase complex of factors VIII and IX in platelet procoagulant activity and formation of platelet-fibrin thrombi under flow",
+        "fundstelle": "Abstract und Results, menschliches Blut unter Fluss und intrinsische Tenase",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4450620/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Segregation of Platelet Aggregatory and Procoagulant Microdomains in Thrombus Formation",
+        "fundstelle": "Results, humanes Blut unter Fluss, Phosphatidylserin-positive Thrombozyten und Anreicherung von Gerinnungsfaktoren",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2376762/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "In situ-generated thrombin is the only enzyme that effectively activates factor VIII and factor V in thromboplastin-activated plasma",
+        "fundstelle": "Abstract, Aktivierung von FV und FVIII im Thromboplastin-Plasmaversuch",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2502206/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Activated factor V is a cofactor for the activation of factor XI by thrombin in plasma",
+        "fundstelle": "Abstract und Results, Thrombin-abhängige FXI-Aktivierung mit FVa",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2889092/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Van ’t Veer und Mann (1997), Regulation of Tissue Factor Initiated Thrombin Generation",
+        "fundstelle": "Abstract, rekonstituiertes Gewebefaktor-System mit TFPI und Antithrombin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9020158/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Inhibitory mechanism of the protein C pathway on tissue factor-induced thrombin generation",
+        "fundstelle": "Abstract, Hemmung der Verstärkungsphase durch den Protein-C-Weg",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9065469/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Fraser et al. (2011), The antifibrinolytic function of factor XIII is exclusively expressed through α2-antiplasmin cross-linking",
+        "fundstelle": "Abstract und Results, Quervernetzung und Lyse in menschlichen Plasmagerinnseln",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3448560/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "A study of the mechanism of inhibition of fibrinolysis by activated thrombin-activable fibrinolysis inhibitor",
+        "fundstelle": "Abstract, TAFIa, Lysinreste und Plasminogenbindung an partiell abgebautes Fibrin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9765237/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "TAFIa, PAI-1 and alpha2-antiplasmin: complementary roles in regulating lysis of thrombi and plasma clots",
+        "fundstelle": "Abstract, Lyse menschlicher Plasmagerinnsel und Thromben unter Variation der Inhibitoren",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17388801/",
+        "abrufdatum": "2026-12-26"
       }
     ]
   },

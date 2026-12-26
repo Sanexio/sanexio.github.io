@@ -9,7 +9,51 @@
   "beziehungsart": "Schwellenantwort",
   "begruendung": "Eine dehnbare Blase speichert bei geringem Druckanstieg. Der koordinierte Wechsel zu Detrusorkontraktion und Öffnung des Auslasses ermöglicht Entleerung.",
   "formel": "Füllvolumen ↑ → Wanddehnung ↑ → Afferenz ↑. Freigabe → Detrusoraktivität ↑ und Auslasswiderstand ↓",
-  "einordnung": "Die Schwellen streuen mit Situation und Messmethode. Die Füllungsempfindung kann der willentlich ausgelösten Entleerung weit vorausgehen.",
+  "einordnung": "Im Miktionsprotokoll asymptomatischer, kontinenter Frauen lag das größte einzeln entleerte Volumen im Median bei 500 ml. Bei Erwachsenen ohne Miktionsbeschwerden stieg die im 24-Stunden-Protokoll erfasste mittlere Häufigkeit bei Männern von 6,0 im dritten Lebensjahrzehnt auf 8,5 bei über 70-Jährigen. In der Füllzystometrie gesunder junger Erwachsener waren erste Füllungsempfindung, erster Harndrang und starker Harndrang unterscheidbare Ereignisse. In einer urodynamischen Untersuchung gesunder Erwachsener meldeten mindestens zwei Personen den ersten Harndrang erst bei 300–400 ml. Bei freier Uroflowmetrie asymptomatischer Frauen betrug der maximale Harnfluss in der prä-, peri- und postmenopausalen Gruppe 25, 32 bzw. 23 ml/s. In der Druck-Fluss-Messung lagen die Detrusordrücke beim jeweiligen Spitzenfluss bei 29, 26 bzw. 24 cmH₂O. Bei gesunden japanischen Männern betrug der mittlere Spitzenfluss in der tragbaren Uroflowmetrie bei entleerten Volumina über 150 ml rund 24 ml/s im Alter von 20–49 Jahren und 21,8 ml/s mit 50–59 Jahren. In einer Metaanalyse nichtinvasiver Blasenfunktionsmessungen bei gesunden Frauen betrug der gepoolte mittlere Restharn 12 ml.",
+  "einordnung_quellen": [
+    {
+      "werk": "Parameters of bladder function in pre-, peri-, and postmenopausal continent women without detrusor overactivity (2007)",
+      "fundstelle": "Abstract, Results, Tagebuchmaximum, Uroflowmetrie und Detrusordruck bei Maximalfluss nach Menopausenstatus.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17285577/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "The 24-h frequency-volume chart in adults reporting no voiding complaints (2004)",
+      "fundstelle": "Abstract, Methods und Results, altersbezogene mittlere 24-Stunden-Frequenz bei Männern.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15180618/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "The normal pattern of perception of bladder filling during cystometry studied in 38 young healthy volunteers (1998)",
+      "fundstelle": "Abstract, Methods und Results, drei getrennte Empfindungsstufen bei sitzender Füllzystometrie.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9679902/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Urodynamic evaluation of voluntary detrusor response in healthy subjects (1985)",
+      "fundstelle": "Abstract, erster Harndrang bei einzelnen Probanden der urodynamischen Untersuchung.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3977568/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "A new nomogram of urinary flow rate and volume based on multiple measurements per healthy adult Japanese men using a portable uroflowmeter (2022)",
+      "fundstelle": "Abstract und Results, mittlerer Spitzenfluss bei Miktionsvolumina >150 ml nach Altersgruppe.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9414110/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Normative noninvasive bladder function measurements in healthy women (2020)",
+      "fundstelle": "Abstract, Methods und Results, gepoolter mittlerer Restharn aus nichtinvasiven Messungen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31917870/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "rueckwirkung": [
     "− Die Entleerung vermindert Wanddehnung und afferentes Füllungssignal."
   ],

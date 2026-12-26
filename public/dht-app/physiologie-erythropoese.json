@@ -9,7 +9,51 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Die Niere steigert bei geringerer Gewebesauerstoffversorgung die EPO-Freisetzung. Die Bildung neuer Zellen wirkt mit Verzögerung.",
   "formel": "Renale O₂-Verfügbarkeit ↓ → HIF-Stabilisierung ↑ → EPO ↑ → Erythropoese ↑",
-  "einordnung": "Die Retikulozytenzahl zeigt kurzfristige Änderungen der Neubildung. Milz und Leber tragen zum Abbau alter Erythrozyten bei. Eisen, Vitamin B₁₂ und Folat ermöglichen einen regulären Aufbau.",
+  "einordnung": "Bei Erwachsenen werden täglich rund 200 Milliarden Erythrozyten ersetzt. Dazu benötigt die Erythropoese täglich etwa 20–25 mg Eisen, überwiegend aus dem Recycling alter Erythrozyten. Bei Gesunden ergab der CO-Atemtest nach Levitt eine mittlere Erythrozytenlebensdauer von 126 ± 26 Tagen.\n\nIn Vollblut gesunder Erwachsener in Barcelona lagen die Hämoglobin-Referenzintervalle bei 137,4–164,7 g/L für Männer und 120,0–146,8 g/L für Frauen (Sysmex XN). Die Durchflusszytometrie mit BD Retic-Count ergab bei gesunden Erwachsenen für Retikulozyten im Blut ein zentrales 95-%-Intervall von 0,92–2,71 % bei Männern und 0,61–2,20 % bei Frauen.\n\nIn der Differenzierungskultur aus adulten menschlichen CD34⁺-Vorläufern wurde das Proerythroblasten- beziehungsweise basophile Stadium an Tag 7 und das Retikulozytenstadium an Tag 16 beobachtet. Der Abstand von 9 Tagen beschreibt den Ablauf dieser Kultur.",
+  "einordnung_quellen": [
+    {
+      "werk": "Ganz (2012), Macrophages and Systemic Iron Homeostasis",
+      "fundstelle": "Systemic Iron Homeostasis · täglicher Ersatz von Erythrozyten und Eisenfluss im Steady State",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741611/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Kautz und Nemeth (2014), Molecular liaisons between erythropoiesis and iron metabolism",
+      "fundstelle": "Iron supply to erythropoiesis · Bedarf und Recycling als Hauptquelle",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4110655/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Human erythrocyte lifespan measured by Levitt’s CO breath test with newly developed automatic instrument (2018)",
+      "fundstelle": "Abstract · CO-Atemtest und Ergebnis bei Gesunden",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29400658/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Arbiol-Roca et al. (2018), Reference intervals for a complete blood count on an automated haematology analyser Sysmex XN in healthy adults from the southern metropolitan area of Barcelona",
+      "fundstelle": "Methods und Tabelle 2 · Hämoglobin nach Geschlecht",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5949618/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "BD Biosciences, BD Retic-Count",
+      "fundstelle": "Expected Results, Tabelle 3 · zentrale 95-%-Intervalle der Retikulozyten im Blut",
+      "url": "https://www.bdbiosciences.com/content/dam/bdb/product_assets/product_pdf/flowcytometryproduct/pdf_0/23-1789.pdf",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "High Resolution Methylome Analysis Reveals Widespread Functional Hypomethylation during Adult Human Erythropoiesis (2013)",
+      "fundstelle": "Results, Abb. 1 · Differenzierungsstadien an Kulturtag 7 und 16",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3610956/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Bei besserer renaler Sauerstoffversorgung sinkt der EPO-Antrieb."
   ],

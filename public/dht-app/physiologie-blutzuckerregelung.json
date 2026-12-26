@@ -9,7 +9,58 @@
   "kinetik": "mol13Calculations.keratin-ortskurve; mol11Calculations.glukose-insulin-sigmoide",
   "begruendung": "Bei steigender Glukose steigt die Insulinsekretion sigmoid. Bei sinkender Glukose erscheinen Insulindrosselung und hormonelle Gegenregulation als Schwellenantworten.",
   "formel": "Relative Insulinsekretion = Gⁿ / (G₅₀ⁿ + Gⁿ), G in mmol/L | Gegenantwort aktiv bei Glukose ≤ Schwelle",
-  "einordnung": "Der Hill-Fit menschlicher Inseln zeigt ab etwa 90 mg/dL einen deutlicheren Anstieg. Bei sinkender Glukose folgt auf die Insulindrosselung die Gegenregulation. Adrenalin ist neben Glukagon eine rasche Gegenantwort und bei Glukagonausfall besonders wichtig. Wachstumshormon und Cortisol wirken langsamer. Die Schwellen zeigen den Sekretionsbeginn.",
+  "einordnung": "Bei nicht schwangeren Erwachsenen liegen die ADA-Grenzen für unauffällige Glukosewerte unter 100 mg/dL im venösen Plasma nach mindestens 8 Stunden ohne Kalorienzufuhr und unter 140 mg/dL zwei Stunden nach 75 g Glukose im oralen Glukosetoleranztest. Die jeweiligen Prädiabetesbereiche reichen von 100 bis 125 und von 140 bis 199 mg/dL. Die Diabetesgrenzen liegen bei mindestens 126 bzw. 200 mg/dL. Bei fehlender eindeutiger Hyperglykämie ist eine Bestätigung durch einen zweiten auffälligen Befund erforderlich. Labore messen Glukose üblicherweise enzymatisch mit Hexokinase oder Glukoseoxidase.\n\nNach der nächtlichen Nahrungspause erscheinen bei gesunden Erwachsenen rund 2 mg Glukose je kg Körpergewicht und Minute im Plasma. Ekberg et al. maßen postabsorptiv 11,5 ± 0,6 µmol/kg/min mit Glukosetracern und arteriovenösen Bilanzen. Die Leber dominierte. Für die Niere ergab die Auswertung der Kohlenstoff-13-Anreicherung 5 ± 2 % der Gesamtproduktion. Stumvoll et al. schätzten die renale Freisetzung mit einem Tritiumtracer und renaler Bilanzierung auf 27,8 ± 2,1 % des systemischen Glukosezustroms. Die beiden Humanstudien ergeben unterschiedliche Anteile für die Niere. Für das ruhende erwachsene Gehirn ergibt die Hochrechnung des Glukoseumsatzes auf die Masse des gesamten Gehirns rund 91 g pro Tag.\n\nDie optische 3D-Tomographie eines vollständigen menschlichen Spenderpankreas ohne Diabetes erfasste 2,21 Millionen insulinpositive Inseln. In einer separaten Studie mit konfokaler Immunfluoreszenz an Schnittpräparaten menschlicher Pankreata machten insulinpositive β-Zellen 55 % der gezählten Inselzellen aus.",
+  "einordnung_quellen": [
+    {
+      "werk": "American Diabetes Association, Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026",
+      "fundstelle": "Tabellen 2.1–2.2, Nüchterndefinition, 75-g-OGTT, diagnostische Grenzen und Bestätigung",
+      "url": "https://doi.org/10.2337/dc26-S002",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Sacks et al., Guidelines and Recommendations for Laboratory Analysis in the Diagnosis and Management of Diabetes Mellitus (2023)",
+      "fundstelle": "Glucose, Abschnitte Specimen und Analytical, venöses Plasma und enzymatische Methoden",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10516260/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Ekberg et al., Contributions by kidney and liver to glucose production in the postabsorptive state and after 60 h of fasting (1999)",
+      "fundstelle": "Abstract, postabsorptive Glukose-Erscheinungsrate (11,5 µmol/kg/min entsprechen rund 2 mg/kg/min) und renaler Anteil aus der Kohlenstoff-13-Anreicherung",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10334304/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Stumvoll et al., Uptake and release of glucose by the human kidney (1995)",
+      "fundstelle": "Methods und Results, Basalphase, Tabelle II und S. 2530, renale Freisetzung als Anteil des systemischen Glukosezustroms",
+      "url": "https://www.jci.org/articles/view/118314",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Dienel, Brain Glucose Metabolism: Integration of Energetics with Function (2019)",
+      "fundstelle": "Absatz zur Ganzhirn-Glukoseumsatzrate ruhender Erwachsener und Hochrechnung auf rund 91 g/Tag",
+      "url": "https://doi.org/10.1152/physrev.00062.2017",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Lehrstrand et al., Illuminating the complete ß-cell mass of the human pancreas (2024)",
+      "fundstelle": "Results und Discussion, optische Projektionstomographie des Gesamtorgans und Zahl der insulinpositiven Inseln",
+      "url": "https://doi.org/10.1038/s41467-024-47686-7",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Cabrera et al., The unique cytoarchitecture of human pancreatic islets has implications for islet cell function (2006)",
+      "fundstelle": "Results, Abb. 1C, Anteil insulinpositiver Zellen in menschlichen Pankreasschnitten",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1413730/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Sinkt die Glukose, drosseln β-Zellen die Insulinfreisetzung. Die verminderte Insulinwirkung begünstigt die Glukoseabgabe der Leber und bremst den weiteren Abfall.",
     "− Sinkt die Glukose weiter, setzen α-Zellen mehr Glukagon frei. Die Leber steigert ihre Glukoseabgabe durch Glykogenolyse und Glukoneogenese.",

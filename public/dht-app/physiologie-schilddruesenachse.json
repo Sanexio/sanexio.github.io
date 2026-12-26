@@ -10,7 +10,37 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "TRH und TSH treiben die Schilddrüsenhormonfreisetzung an. Schilddrüsenhormone dämpfen den zentralen Antrieb.",
   "formel": "TRH ↑ → TSH ↑ → T₄/T₃ ↑ → TRH/TSH ↓",
-  "einordnung": "Beispielbereiche gelten für nicht schwangere Erwachsene. Freies T₄ und TSH hängen von Messverfahren, TSH zusätzlich von Alter und Tageszeit ab.",
+  "einordnung": "In der Exeter-Referenzstichprobe gesunder Erwachsener ohne Anti-TPO-Antikörper lagen die Serum-Referenzintervalle bei 0,65–4,30 mIU/L für TSH, 12,0–19,4 pmol/L für freies T₄ und 3,9–6,3 pmol/L für freies T₃. Die Werte stammen aus Elektrochemilumineszenz-Immunoassays auf Roche Cobas e801. Die obere TSH-Grenze lag bei den über 60-Jährigen bei 5,34 mIU/L und bei den 18- bis 60-Jährigen bei 4,17 mIU/L.\n\nEine Tracerstudie an fünf gesunden Erwachsenen in Rio de Janeiro schätzte die tägliche Gesamtproduktion auf 94 µg T₄ und 23 µg T₃. Dazu wurden radioiodierte Hormone injiziert und die Konzentrationsverläufe im Blut nach chromatographischer Trennung der Tracer ausgewertet.\n\nTSH steigt abends an und erreicht seinen Höchstwert nachts. In einer Studie an 33 gesunden Menschen zeigten die seriellen Blutproben über 24 Stunden bei allen Teilnehmern ein rhythmisches TSH-Signal. Die Korrelation von freiem T₃ mit TSH war am stärksten, wenn die fT₃-Kurve um 0,5–2,5 Stunden hinter dem TSH-Verlauf lag.",
+  "einordnung_quellen": [
+    {
+      "werk": "Allen et al., Age-related reference intervals for thyroid function tests are beneficial in adults over 60 years (2026)",
+      "fundstelle": "Methods, Sample analysis, und Tabelle 1, Gesamtstichprobe und Altersgruppen",
+      "url": "https://doi.org/10.1177/00045632261426852",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Thyroxine (T4) and triiodothyronine (T3) metabolism in normal subjects from Rio de Janeiro, Brazil (1987)",
+      "fundstelle": "Abstract, Tracerprotokoll und tägliche Produktionsraten",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3330463/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Endotext, Physiology of the Hypothalamic-Pituitary-Thyroid Axis",
+      "fundstelle": "Abschnitt zur pulsatilen und zirkadianen TSH-Sekretion, nächtlicher Gipfel im Serum",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK278958/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Russell et al., Free triiodothyronine has a distinct circadian rhythm that is delayed but parallels thyrotropin levels (2008)",
+      "fundstelle": "Abstract, Design and Subjects und Results, 24-Stunden-Profile und Kreuzkorrelation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18364382/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Die erhöhte T₃-Wirkung hemmt TRH und TSH."
   ],

@@ -11,7 +11,51 @@
   "kinetik": "mol13Calculations.keratin-ortskurve",
   "begruendung": "Für den Durstbeginn wird dieselbe Schwellwertfunktion wie in mol13Calculations.keratin-ortskurve in kinetik.js genutzt. ADH steigt oberhalb seines eigenen Regressionsschnittpunkts linear.",
   "formel": "ADH-Schätzwert = Steigung × max(0, Osm − ADH-Schwelle) · Durstsignal ab Durstschwelle",
-  "einordnung": "Die Regression beschreibt den osmotischen ADH-Anteil. Am Schnittpunkt liefert das Modell null, während die basale Sekretion fortbesteht. Die Durstschwelle ist ein gepoolter Modellwert. Volumensignale und vorauseilende Rückmeldung beim Trinken sind hier ausgeklammert.",
+  "einordnung": "In einer internationalen Isotopenstudie lag das mittels Deuteriumverdünnung bestimmte Gesamtkörperwasser im Mittel bei 60,0 % des Körpergewichts von Geburt bis zum Alter von sechs Monaten und mit 60 Jahren bei 50,4 % bei Männern und 42,0 % bei Frauen. Im physiologischen Modell eines 70-kg-Erwachsenen entfallen etwa 65 % des Körperwassers auf den Intrazellulärraum und 35 % auf den Extrazellulärraum. In der Doubly-Labeled-Water-Datenbank lag der aus der Deuteriumausscheidung geschätzte Tagesumsatz bei etwa 4,3 L bei Männern von 20 bis 30 Jahren und 3,4 L bei Frauen von 25 bis 60 Jahren. Bei über 70-Jährigen waren es im Mittel 3,1 L bei Männern und 2,8 L bei Frauen. Der Laborreferenzbereich für menschliches Heparinplasma beträgt bei OHSU 275–295 mOsm/kg H₂O. Studien am Menschen ergeben für den Beginn des osmotischen Durstes eine gepoolte Plasmaosmolalität von 285,23 mOsm/kg (95-%-Konfidenzintervall 283,94–286,52 mOsm/kg). Bei gesunden Erwachsenen in Ruhe wurden bei 22 °C und 30 % relativer Luftfeuchte aus lokalen Messungen rund 0,38 L pro Tag insensibler Hautwasserverlust für 1,75 m² Körperoberfläche geschätzt. Für die Atemwege nennt eine Literaturauswertung bei überwiegend sitzenden Erwachsenen etwa 0,25–0,35 L pro Tag.",
+  "einordnung_quellen": [
+    {
+      "werk": "Yamada et al. (2022), Variation in human water turnover associated with environmental and lifestyle factors",
+      "fundstelle": "Abb. 1 und 2 sowie Ergebnistext zur Beziehung von Alter, Körperwasseranteil und Wasserumsatz. Deuteriumdaten aus der IAEA Doubly Labelled Water Database.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36423296/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Chumlea et al. (1999), Total body water data for white adults 18 to 64 years of age: The Fels Longitudinal Study",
+      "fundstelle": "Einleitung, erste Seite, physiologische Modellaufteilung des Körperwassers eines 70-kg-Menschen.",
+      "url": "https://www.kidney-international.org/article/S0085253815462829/pdf",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Oregon Health & Science University Lab Services, Osmolality, Plasma",
+      "fundstelle": "Specimen Requirements und Reference Range, Lithiumheparinplasma.",
+      "url": "https://www.ohsu.edu/lab-services/osmolality-plasma",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Hughes et al. (2018), The sensitivity of the human thirst response to changes in plasma osmolality: a systematic review",
+      "fundstelle": "Results, Abb. 3, gepoolte Durstschwelle ± 95-%-Konfidenzintervall aus experimentellen Humanstudien.",
+      "url": "https://doi.org/10.1186/s13741-017-0081-4",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Lamke, Nilsson und Reithner (1977), Insensible perspiration from the skin under standardized environmental conditions",
+      "fundstelle": "Abstract, Wasserdampfdruckgradient an der Haut gesunder Erwachsener und Hochrechnung des Tagesverlusts bei 22 °C und 30 % relativer Feuchte.",
+      "url": "https://doi.org/10.3109/00365517709092637",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Institute of Medicine (2005), Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate",
+      "fundstelle": "Kapitel Water, Abschnitt Water Losses, Respiratory Water Loss, Tagesverlust bei überwiegend sitzenden Menschen.",
+      "url": "https://www.nationalacademies.org/read/10925/chapter/6",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "rueckwirkung": [
     "− Höhere Plasmaosmolalität steigert ADH. Das Sammelrohr hält mehr Wasser zurück und dämpft damit den Osmolalitätsanstieg.",
     "− Oberhalb der Durstschwelle begünstigt Durst die Wasseraufnahme. Resorbiertes Wasser senkt die Plasmaosmolalität."

@@ -5,6 +5,44 @@
   "id": "pulswelle",
   "form": "Zeitkurve",
   "beziehungsart": "Arterieller Druck über den Herzzyklus",
+  "einordnung": "In der US-Referenzstichprobe ohne pulswirksame Erkrankungen oder Medikamente wurde der Radialispuls in Ruhe 30 Sekunden lang getastet und auf eine Minute hochgerechnet. Das 2,5.–97,5. Perzentil in Schlägen pro Minute betrug bei Männern und Frauen mit 20–39 Jahren 50–95 bzw. 55–99, mit 40–59 Jahren 49–95 bzw. 53–97, mit 60–79 Jahren 48–98 bzw. 54–96 und ab 80 Jahren 48–97 bzw. 53–98.\n\nFür die Karotis-Femoralis-Pulswellengeschwindigkeit ergab die europäische Normstichprobe folgende 10.–90. Perzentile in m/s nach Alter: unter 30 Jahren 5,3–7,1, 30–39 Jahre 5,2–8,0, 40–49 Jahre 5,9–8,6, 50–59 Jahre 6,3–10,0, 60–69 Jahre 7,9–13,1 und ab 70 Jahren 8,0–14,6. Die Zentren ermittelten die Verzögerung zwischen Karotis- und Femoraliswelle. Die Auswertung harmonisierte die Zeitmessung auf die Tangentenmethode am Wellenfuß und die Wegstrecke auf 80 % des direkten Oberflächenabstands. Die Laufzeit vom Herzen bis zur Radialis am Handgelenk lässt sich zwischen der im Seismokardiogramm bestimmten Aortenklappenöffnung und dem Fuß des optisch gemessenen Radialispulses erfassen.\n\nDer Pulsdruck ist der systolische minus der diastolische Druck. Bei gesunden normotensiven Erwachsenen war er mit höherem Alter sowohl am Oberarm als auch zentral größer. Die Studie maß brachial und leitete den zentralen Druck aus der tonometrisch erfassten Radialiswelle mittels Transferfunktion ab. In einer weiteren Auswertung gesunder Teilnehmer lag der brachiale systolische Druck im Mittel über dem geschätzten Aortendruck. Die Differenz nahm über die Altersgruppen ab und betrug bei über 80-Jährigen im Mittel noch 11 mmHg bei Männern und 8 mmHg bei Frauen.",
+  "einordnung_quellen": [
+    {
+      "werk": "Ostchega et al., Resting Pulse Rate Reference Data for Children, Adolescents, and Adults (2011)",
+      "fundstelle": "Methods, Examination Procedures und Tabellen 2–3, Altersgruppen ab 20 Jahren",
+      "url": "https://stacks.cdc.gov/view/cdc/12363",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Reference Values for Arterial Stiffness Collaboration, Determinants of pulse wave velocity in healthy people and in the presence of cardiovascular risk factors (2010)",
+      "fundstelle": "Methods, Pulse wave velocity measurement, und Tabelle 4, Normstichprobe",
+      "url": "https://doi.org/10.1093/eurheartj/ehq165",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Measuring multi-site pulse transit time with an AI-enabled mmWave radar (2026)",
+      "fundstelle": "Methods, Computing pulse transit time from reference sensors, SCG zum Radialispuls",
+      "url": "https://doi.org/10.1038/s41467-026-73453-x",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "McEniery et al., Normal Vascular Aging (2005)",
+      "fundstelle": "Methods, Erhebung des brachialen und zentralen Drucks, und Results, Altersbezug des Pulsdrucks",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16256881/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "McEniery et al., Central Pressure: Variability and Impact of Cardiovascular Risk Factors (2008)",
+      "fundstelle": "Methods, Pulse Wave Analysis, und Results, Interindividual Variability in PP Ratio, Abb. 1",
+      "url": "https://doi.org/10.1161/HYPERTENSIONAHA.107.105445",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Steigender Druck aktiviert Barorezeptoren in Karotissinus und Aortenbogen. Der Reflex senkt Herzfrequenz und sympathischen Gefäßtonus."
   ],
