@@ -10,7 +10,37 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "ACTH vermittelt die Cortisolantwort. Cortisol schließt die negative Rückkopplung.",
   "formel": "CRH/AVP ↑ → ACTH ↑ → Cortisol ↑ → CRH/ACTH ↓",
-  "einordnung": "Das Beispiel beschreibt die glucocorticoide Achse. Aldosteron folgt vorwiegend Angiotensin II und Kalium. Sympathische präganglionäre Fasern aktivieren das Nebennierenmark.",
+  "einordnung": "Bei zwölf gesunden Erwachsenen ergab die stabile Isotopenverdünnung mit Massenspektrometrie aus seriellen Blutproben im Mittel eine Cortisolproduktion von 9,9 mg pro Tag. Im physiologischen 24-Stunden-Serumprofil lag der Morgengipfel um 08:32 Uhr bei 15,5 µg/dL und der Tiefpunkt um 00:18 Uhr unter 2 µg/dL. Aus seriellen Serumproben gesunder Erwachsener wurden mittels Dekonvolution im Mittel 16,4 Cortisolpulse je 24 Stunden bei Männern und 18,5 bei Frauen geschätzt. Im menschlichen Plasma bindet Transcortin (CBG) etwa 80–90 % des zirkulierenden Cortisols, Albumin etwa 7–15 %.",
+  "einordnung_quellen": [
+    {
+      "werk": "Esteban et al. (1991), Daily Cortisol Production Rate in Man Determined by Stable Isotope Dilution/Mass Spectrometry",
+      "fundstelle": "Abstract, gesunde Kontrollgruppe: Blutproben über 24 Stunden und mittlere Produktionsrate in mg/Tag.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1986026/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Debono et al. (2009), Modified-Release Hydrocortisone to Provide Circadian Cortisol Profiles",
+      "fundstelle": "Abstract, Results: Konzentration und Zeitpunkt von Gipfel und Tiefpunkt im physiologischen Serumprofil.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19223520/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Roelfsema et al. (2017), Impact of age, sex and body mass index on cortisol secretion in 143 healthy adults",
+      "fundstelle": "Tab. 5, Pulse frequency: unadjustierte Gruppenmittel aus der Dekonvolution der Serumprofile.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5597974/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Le Rouzic und Rousseau (2025), Binding for life: corticosteroid binding globulin from vertebrate physiology to human diseases",
+      "fundstelle": "Abschnitt 4.1: Bindungsanteile des zirkulierenden Cortisols an Transcortin und Albumin im menschlichen Plasma.",
+      "url": "https://doi.org/10.3389/fendo.2025.1647096",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "rueckwirkung": [
     "− Cortisol hemmt die hypothalamische und hypophysäre Aktivierung."
   ],

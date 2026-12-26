@@ -9,7 +9,51 @@
   "beziehungsart": "Schwellenantwort",
   "begruendung": "Melanin aus Melanozyten wird an Keratinozyten abgegeben. Über dem Zellkern angeordnetes Pigment mindert UV-bedingte DNA-Schäden. UVB kann zugleich die Bildung von Prävitamin D₃ in der Epidermis anstoßen.",
   "formel": "7-Dehydrocholesterin → unter UVB Prävitamin D₃ → durch Wärme Vitamin D₃",
-  "einordnung": "Die Wellenlängenabhängigkeit wurde in Hautproben untersucht. Pigmentierung und wirksames Spektrum beeinflussen die UV-Reaktion. Vitamin D₃ wird nach dem Transport weiter umgewandelt. Das Laboroptimum gibt keine Expositionsdauer vor.",
+  "einordnung": "Im Sonnenspektrum treibt UVB von 290–315 nm die Bildung von Prävitamin D₃ an. Bei länger anhaltender simulierter Sonnenbestrahlung menschlicher Hautproben begrenzt die Bildung der Photoisomere Lumisterol₃ und Tachysterol₃ die weitere Anreicherung von Prävitamin D₃. Die Haut kann im Sommer die Hauptquelle der Vitamin-D-Versorgung sein. Ihr Anteil hängt von der UVB-Exposition und der Zufuhr ab. Bei erwachsenen Männern aus Gambia und dem Vereinigten Königreich betrug die mittlere Halbwertszeit von 25-Hydroxyvitamin D₃ im Plasma nach oraler Gabe eines markierten Tracers 15,1 Tage.\n\nIn einer kleinen Bestrahlungsstudie erreichte eine stark pigmentierte Versuchsperson nach sechsfacher UV-Dosis ähnliche Vitamin-D-Spiegel im Serum wie die hell pigmentierten Teilnehmenden nach der einfachen Dosis. In bestrahlten menschlichen Hautproben von 77- und 82-Jährigen entstand weniger als halb so viel Prävitamin D₃ wie in Proben von 8- und 18-Jährigen. In Versuchen mit menschlicher Haut oder isoliertem 7-Dehydrocholesterin entstand unter wolkenlosem Winterhimmel kein Prävitamin D₃, in Boston (42,2° N) von November bis Februar und in Edmonton (52° N) von Oktober bis März.",
+  "einordnung_quellen": [
+    {
+      "werk": "Webb, Kline und Holick (1988), Influence of season and latitude on the cutaneous synthesis of vitamin D3",
+      "fundstelle": "Abstract: solarer UVB-Bereich und saisonaler Vergleich an isoliertem 7-Dehydrocholesterin beziehungsweise menschlichen Hautproben.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2839537/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Holick et al. (1981), Regulation of cutaneous previtamin D3 photosynthesis in man",
+      "fundstelle": "Abstract: Plateau und Photoisomerisierung in menschlichen Hautproben unter simulierter Sonnenstrahlung.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6256855/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "EFSA NDA Panel (2016), Dietary reference values for vitamin D",
+      "fundstelle": "Abschnitte 2.3.1 und 2.3.2: Bedeutung der kutanen Synthese im Sommer und der alimentären Zufuhr bei geringer UVB-Exposition.",
+      "url": "https://doi.org/10.2903/j.efsa.2016.4547",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Jones et al. (2014), 25(OH)D2 Half-Life Is Shorter Than 25(OH)D3 Half-Life and Is Influenced by DBP Concentration and Genotype",
+      "fundstelle": "Abstract, Interventions und Results, sowie Abb. 1A: gepoolte Plasmahalbwertszeit von deuteriertem 25(OH)D₃.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4207933/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Clemens et al. (1982), Increased skin pigment reduces the capacity of skin to synthesise vitamin D3",
+      "fundstelle": "Abstract: Serumantwort nach einfacher UV-Dosis und Wiederholung mit sechsfacher Dosis bei einer stark pigmentierten Person.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6119494/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "MacLaughlin und Holick (1985), Aging decreases the capacity of human skin to produce vitamin D3",
+      "fundstelle": "Abstract: Vergleich bestrahlter chirurgisch gewonnener Hautproben der vier genannten Altersstufen.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC424123/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "messwerte": [
     {
       "id": "praevitamin-optimum",

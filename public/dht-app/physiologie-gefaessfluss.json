@@ -146,7 +146,7 @@
   ],
   "molekularkette": {
     "label": "Gefäßradius und systemischer Blutfluss",
-    "einordnung": "Der Arbeitspunkt verwendet Lehrwerte für den menschlichen Ruhekreislauf. Mittlerer arterieller und rechtsatrialer Druck liegen innerhalb der Edwards-Referenzintervalle, der Bezugswiderstand in der Mitte seines Intervalls. Der berechnete Gesamtfluss von 5,95 L/min liegt im Referenzbereich des menschlichen Herzzeitvolumens von 4 bis 8 L/min. Nach Hagen–Poiseuille wächst der Fluss bei gleichem Druckgefälle, gleicher Rohrlänge und Viskosität mit der vierten Potenz des Radius. Das gilt für stationäre laminare Strömung im starren zylindrischen Rohr. Bei kleiner Reynoldszahl dominiert die Viskosität, bei wachsender Reynoldszahl nimmt der Einfluss der Trägheit zu und turbulente Strömung wird wahrscheinlicher. Das Kreislaufmodell benutzt einen effektiven Radius für den gesamten Gefäßbaum. McDonald gibt als schematische Druckbilanz bis zu 60 % für die Arteriolen an, rund 2 % für große Leitungsarterien wie Aortenbogen und Truncus brachiocephalicus, rund 8 % für kleine Arterien sowie je etwa 15 % für Kapillaren und die venöse Seite. Für Venolen ist darin kein separater Anteil ausgewiesen. Diese Prozente sind Lehrbuchwerte ohne einheitliches Messpräparat. In direkten Mikrodruckmessungen am Mesenterium der Katze lag der größte Druckabfall an präkapillären Arteriolenverzweigungen. Glatte Gefäßmuskelzellen verändern das arterioläre Lumen direkt durch Kontraktion. Endothelzellen regulieren den Tonus über Stickstoffmonoxid. Bei Gesunden sank der basale Unterarmfluss in vivo unter lokaler Hemmung der NO-Synthase von 27 ± 4 auf 14 ± 2 mL/min. Für den systemischen Fluss liefert dieser lokale Versuch keinen Zellanteil. Eine quantitative Aufteilung des Modellergebnisses auf Gefäßabschnitte oder auf beide Zelltypen ist mit diesen Quellen nicht belegt.",
+    "einordnung": "Der Arbeitspunkt verwendet Lehrwerte für den menschlichen Ruhekreislauf. Mittlerer arterieller und rechtsatrialer Druck liegen innerhalb der Edwards-Referenzintervalle, der Bezugswiderstand in der Mitte seines Intervalls. Der berechnete Gesamtfluss von 5,95 L/min liegt im Referenzbereich des menschlichen Herzzeitvolumens von 4 bis 8 L/min. Nach Hagen–Poiseuille wächst der Fluss bei gleichem Druckgefälle, gleicher Rohrlänge und Viskosität mit der vierten Potenz des Radius. Das gilt für stationäre laminare Strömung im starren zylindrischen Rohr. Bei kleiner Reynoldszahl dominiert die Viskosität, bei wachsender Reynoldszahl nimmt der Einfluss der Trägheit zu und turbulente Strömung wird wahrscheinlicher. Das Kreislaufmodell benutzt einen effektiven Radius für den gesamten Gefäßbaum. McDonald gibt als schematische Druckbilanz bis zu 60 % für die Arteriolen an, rund 2 % für große Leitungsarterien wie Aortenbogen und Truncus brachiocephalicus, rund 8 % für kleine Arterien sowie je etwa 15 % für Kapillaren und die venöse Seite. Für Venolen ist darin kein separater Anteil ausgewiesen. Diese Prozente sind Lehrbuchwerte ohne einheitliches Messpräparat. In direkten Mikrodruckmessungen am Mesenterium der Katze lag der größte Druckabfall an präkapillären Arteriolenverzweigungen. Glatte Gefäßmuskelzellen verändern das arterioläre Lumen direkt durch Kontraktion. Endothelzellen regulieren den Tonus über Stickstoffmonoxid. Bei Gesunden sank der basale Unterarmfluss in vivo unter lokaler Hemmung der NO-Synthase von 27 ± 4 auf 14 ± 2 mL/min. Für den systemischen Fluss liefert dieser lokale Versuch keinen Zellanteil. Eine quantitative Aufteilung des Modellergebnisses auf Gefäßabschnitte oder auf beide Zelltypen ist mit diesen Quellen nicht belegt.\n\nIm Endothel koppelt PIEZO1 Scherstress über ATP-Freisetzung und P2Y₂ an die Aktivierung der endothelialen NO-Synthase. Nach endothelspezifischem PIEZO1-Verlust blieb die flussinduzierte Dilatation isolierter Mesenterialarterien der Maus aus (Wang et al.). In der glatten Gefäßmuskulatur bildet die lösliche Guanylatzyklase auf NO hin cGMP. Ihre muskelzellspezifische Ausschaltung schwächte die NO-abhängige Relaxation von Mäusegefäßen und erhöhte den Blutdruck (Groneberg et al.).\n\nBei der Kontraktion phosphoryliert die Myosin-Leichtketten-Kinase die regulatorische Myosin-Leichtkette. Rho-Kinase stützt den Tonus über Hemmung ihrer Phosphatase und damit über Calcium-Sensitivierung. In rekonstituierten Muskelfasern aus Hirnarterien der Ratte unterband die Hemmung der jeweiligen Kinase die untersuchte serotonininduzierte Kontraktion bzw. löste sie wieder. Endothelin-1 erhöhte in diesen Fasern die Myosin-Leichtketten-Phosphorylierung. An isolierten Mesenterialarterien und Aorten von Mäusen vermittelte der α₁-Adrenozeptor eine Kontraktion, wobei das Gewicht seiner Subtypen vom Gefäßabschnitt abhing.\n\nIn kultivierten glatten Muskelzellen menschlicher Lungenarterien hyperpolarisierte die pharmakologische Aktivierung von KATP die Membran um ungefähr 25–30 mV. Dieser Wert gehört zum Lungenarterienpräparat. In der glatten Muskulatur kleiner Mäusearterien entfielen nach BK-Kanalverlust die spontanen hyperpolarisierenden Kaliumströme und der Gefäßtonus nahm zu (Sausbier et al.). Eine quantitative Aufteilung des systemischen Ruheflusses nach PIEZO1, Guanylatzyklase, kontraktilen Signalwegen, KATP und BK ist durch diese Versuche nicht belegt.",
     "einordnung_quellen": [
       {
         "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
@@ -163,7 +163,7 @@
       {
         "werk": "McDonald’s Blood Flow in Arteries, 7. Auflage",
         "fundstelle": "S. 45, Nature of Flow of a Liquid, Druckbilanz (mit Verweis auf Abb. 1.6) und arteriolärer Muskeltonus",
-        "url": "https://api.pageplace.de/preview/DT0400.9781351253758_A44858242/preview-9781351253758_A44858242.pdf#page=78",
+        "url": "https://www.routledge.com/link/link/p/book/9780815368847",
         "abrufdatum": "2026-12-25"
       },
       {
@@ -195,6 +195,48 @@
         "fundstelle": "Abstract, Unterarmfluss bei Gesunden vor und unter intraarteriellem L-NMMA",
         "url": "https://pubmed.ncbi.nlm.nih.gov/7755477/",
         "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Wang et al. · Endothelial cation channel PIEZO1 controls blood pressure by mediating flow-induced ATP release",
+        "fundstelle": "Results, ATP-Freisetzung und flussinduzierte Dilatation isolierter Mesenterialarterien im endothelialen Maus-Knockout",
+        "url": "https://www.jci.org/articles/view/87343",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Groneberg et al. · Smooth Muscle–Specific Deletion of Nitric Oxide–Sensitive Guanylyl Cyclase Is Sufficient to Induce Hypertension in Mice",
+        "fundstelle": "Abstract und Results, NO-Relaxation von Gefäßen und Blutdruck im muskelspezifischen Maus-Knockout",
+        "url": "https://doi.org/10.1161/CIRCULATIONAHA.109.890962",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Contractile responses and myosin phosphorylation in reconstituted fibers of smooth muscle cells from the rat cerebral artery",
+        "fundstelle": "Abstract, Hemmexperimente mit ML-9 und Y-27632 sowie Myosinphosphorylierung unter Endothelin-1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12396026/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Takuwa et al. · Class II phosphoinositide 3-kinase α-isoform regulates Rho, myosin phosphatase and contraction in vascular smooth muscle",
+        "fundstelle": "Abstract und Results, Rho-Kinase, MYPT1 und Myosinphosphorylierung in glatten Gefäßmuskelpräparaten",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1383708/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "α1-Adrenoceptor subtypes in the mouse mesenteric artery and abdominal aorta",
+        "fundstelle": "Abstract und Results, Pharmakologie der Kontraktion isolierter Mäusearterien",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1573042/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "The Molecular Composition of KATP Channels in Human Pulmonary Artery Smooth Muscle Cells and Their Modulation by Growth",
+        "fundstelle": "Abstract, elektrophysiologische Messung in kultivierten menschlichen Lungenarterienmuskelzellen unter Levcromakalim",
+        "url": "https://doi.org/10.1165/ajrcmb.26.1.4622",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Sausbier et al. · Elevated blood pressure linked to primary hyperaldosteronism and impaired vasodilation in BK channel-deficient mice",
+        "fundstelle": "Abstract, Membranpotential und Kaliumströme in glatten Muskelzellen kleiner Arterien im Maus-Knockout",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15867178/",
+        "abrufdatum": "2026-12-26"
       }
     ],
     "messwerte": [

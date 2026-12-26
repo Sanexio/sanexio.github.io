@@ -10,7 +10,65 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Thrombozyten und Thrombin verstärken den lokalen Verschluss. Die Fibrinolyse baut vernetztes Fibrin anschließend ab.",
   "formel": "Fibrinogen → Fibrin → quervernetztes Fibrin → Spaltprodukte einschließlich D-Dimer",
-  "einordnung": "Die Prothrombinzeit bezieht sich auf ein Plasmaverfahren. Die Thrombozytenzahl beschreibt die verfügbare Zellzahl, die Prothrombinzeit die Bildung von Fibrin unter definiertem Testreiz. Der Arbeitspunkt verwendet die typische Plasminogenkonzentration im menschlichen Plasma.",
+  "einordnung": "Bei gesunden Erwachsenen betrug das Referenzintervall für funktionelles Fibrinogen im Citratplasma nach Clauss (Cobas t511) 2,07–4,31 g/L bei Frauen und 2,28–4,69 g/L bei Männern. In einer anderen Erwachsenenstichprobe ergaben Gerinnungszeitmessungen im Citratplasma am Destiny Plus 12,8–15,4 s für die Prothrombinzeit und 25,8–40,4 s für die aPTT. Italienische Referenzdaten ergeben für Thrombozyten im Blut erwachsener Männer 141–362 und bei Frauen 156–405 × 10⁹/L. Mit Indium-111 markierte Thrombozyten überlebten bei gesunden Freiwilligen im Mittel 8,44 Tage. Im Plasma gesunder Männer lag die Plasminogenkonzentration bei 20,8 ± 1,9 mg/dL. Nach Infusion eines Faktor-VII-Konzentrats bei angeborenem Mangel betrug die geschätzte Halbwertszeit im Zweikompartimentmodell 6,49 h. Bei Erwachsenen mit Hämophilie A hatte infundiertes Faktor-VIII-Konzentrat eine mittlere frühe Plasmahalbwertszeit von 5,1 h und eine späte von 13,3 h. Nach Injektion von markiertem humanem t-PA aus Zellkultur in gesunde Männer fiel die Plasmaradioaktivität anfangs mit einer Halbwertszeit von rund 3 min.",
+  "einordnung_quellen": [
+    {
+      "werk": "Comparison of Fibrinogen Concentrations Determined by the Clauss Method with Prothrombin-Derived Measurements on an Automated Coagulometer (2022)",
+      "fundstelle": "Methoden und Tab. 2, Clauss-Methode, Citratplasma, gesunde Erwachsene, 2,5.–97,5. Perzentil nach Geschlecht.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9452101/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Arslan et al. (2016), Determination of Age-Dependent Reference Ranges for Coagulation Tests Performed Using Destiny Plus",
+      "fundstelle": "Methoden und Tab. 2–3, Erwachsenen-Spalten für PT und aPTT.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4992153/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Biino et al. (2013), Age- and sex-related variations in platelet count in Italy",
+      "fundstelle": "Abstract: 2,5.–97,5. Perzentil nach Altersgruppe und Geschlecht.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23382888/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Hawker et al. (1980), Indium (111In)-labelled human platelets: optimal method",
+      "fundstelle": "Abstract, Punkt 4: Überlebenszeit nach Markierung bei gesunden Freiwilligen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7363565/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Metabolism of plasminogen in healthy subjects: effect of tranexamic acid (1972)",
+      "fundstelle": "Abstract: Plasminogenkonzentration bei zwölf gesunden Männern.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4554184/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Clinical study of recovery and half-life of vapor-heated factor VII concentrate (1994)",
+      "fundstelle": "Abstract, Methoden und Ergebnisse: Aktivitätsverlauf nach Infusion bei angeborenem FVII-Mangel, Zweikompartimentmodell.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7974706/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "The pharmacology of a new pasteurized antihemophilic factor concentrate derived from human blood plasma (1989)",
+      "fundstelle": "Abstract, Teil 1: frühe und späte Halbwertszeit bei sechs Erwachsenen mit Hämophilie A ohne Blutung.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2493694/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "In vivo metabolism of human tissue-type plasminogen activator (1984)",
+      "fundstelle": "Abstract: anfänglicher Abfall der Plasmaradioaktivität nach Injektion von ¹²⁵I-markiertem t-PA bei zwei gesunden Männern.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6431604/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "rueckwirkung": [
     "− Der Verschluss vermindert den Blutverlust. Intaktes Endothel und Gerinnungsinhibitoren begrenzen die Ausbreitung.",
     "− Der Fibrinabbau entzieht der lokalen Plasminbildung ihre Bindungsoberfläche."

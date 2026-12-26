@@ -212,7 +212,7 @@
   ],
   "molekularkette": {
     "label": "FSH-Signal in der Sertolizelle",
-    "einordnung": "Die Interpolation beschreibt intrazelluläres cAMP in primär kultivierten Sertolizellen der Ratte. Ohne Schaf-FSH-Zugabe betrug der Basalwert 142,4 ± 9,6 fmol/µg DNA (Mittelwert ± SD in einem repräsentativen Versuch). Ein Humanserumwert lässt sich auf diese Dosierung nicht übertragen. Im Keimepithel menschlicher Samenkanälchen vermehren sich Spermatogonien, primäre und sekundäre Spermatozyten vollziehen die beiden meiotischen Teilungen, und Spermatiden differenzieren zu Spermien. Heller und Clermont schätzten anhand markierter Keimzellen in menschlichen Hodenbiopsien die Gesamtdauer auf etwa 64 Tage. Sertolizellen bilden mit ihren Zellkontakten die Blut-Hoden-Schranke. In menschlichen Primärkulturen setzen sie Laktat und Inhibin frei. Peritubuläre Myoidzellen bilden die kontraktile Hülle der Kanälchen. Leydig-Zellen im Interstitium liefern unter LH-Einfluss Testosteron. FSH und Testosteron unterstützen die Keimzellreifung über Sertolizellen. Nach experimenteller Gonadotropinunterdrückung beim Mann förderte FSH die Spermienproduktion auch bei unterdrücktem LH. Die quantitative Aufteilung der menschlichen Keimzellbildung auf FSH, Testosteron und die beteiligten Zelltypen ist mit diesen Daten nicht belegt. Im Nebenhoden reifen die freigesetzten Spermien weiter.",
+    "einordnung": "Die Interpolation beschreibt intrazelluläres cAMP in primär kultivierten Sertolizellen der Ratte. Ohne Schaf-FSH-Zugabe betrug der Basalwert 142,4 ± 9,6 fmol/µg DNA (Mittelwert ± SD in einem repräsentativen Versuch). Ein Humanserumwert lässt sich auf diese Dosierung nicht übertragen. Im Keimepithel menschlicher Samenkanälchen vermehren sich Spermatogonien, primäre und sekundäre Spermatozyten vollziehen die beiden meiotischen Teilungen, und Spermatiden differenzieren zu Spermien. Heller und Clermont schätzten anhand markierter Keimzellen in menschlichen Hodenbiopsien die Gesamtdauer auf etwa 64 Tage. Sertolizellen bilden mit ihren Zellkontakten die Blut-Hoden-Schranke. In menschlichen Primärkulturen setzen sie Laktat und Inhibin frei. Peritubuläre Myoidzellen bilden die kontraktile Hülle der Kanälchen. Leydig-Zellen im Interstitium liefern unter LH-Einfluss Testosteron. FSH und Testosteron unterstützen die Keimzellreifung über Sertolizellen. Nach experimenteller Gonadotropinunterdrückung beim Mann förderte FSH die Spermienproduktion auch bei unterdrücktem LH. Die quantitative Aufteilung der menschlichen Keimzellbildung auf FSH, Testosteron und die beteiligten Zelltypen ist mit diesen Daten nicht belegt. Im Nebenhoden reifen die freigesetzten Spermien weiter.\n\nIn menschlichem Hodengewebe ist der FSH-Rezeptor auf Sertolizellen nachweisbar, während die Ausstattung mit Androgenrezeptoren entwicklungsabhängig ist (Boukari et al.). Der Androgenrezeptor der Sertolizellen ist im Mausmodell für den Abschluss der Meiose entscheidend: Sein zellspezifischer Verlust führt im Hoden zum Reifungsarrest (De Gendt et al.). In Samenkanälchen adulter Mäuse löst Retinsäure in kompetenten Keimzellen vorzeitig die meiotische Initiation aus. Die Stra8-Mutanten und Retinsäureversuche weisen die Rolle dieses Signalwegs beim Übergang zur Meiose aus (Endo et al.). Dieser Übergang ist in der cAMP-Kulturrechnung nicht abgebildet.\n\nClaudin-11 sitzt in menschlichen Hodenbiopsien an Sertoli-Sertoli-Kontakten und an Kontakten zu Spermatogonien. Im Immunblot von Hodenmembranfraktionen war Occludin bei Maus und Ratte deutlich nachweisbar, beim Menschen nur in Spuren (Stammler et al.). In der Spermiogenese ersetzt Protamin den Großteil der Histone, und in isolierten Spermien aus menschlichem Ejakulat bleibt eine kleinere nukleosomale Fraktion erhalten (Hammoud et al.). Inhibin B ist ein Rückkopplungssignal: FSH erhöhte beim Menschen nach Gabe von rekombinantem FSH das Serum-Inhibin-B, und in primären Mäusehypophysenkulturen unterdrückte Inhibin B die FSH-Synthese (Kinniburgh und Anderson sowie Li et al.). Für Schrankenproteine, Retinsäure, Chromatinumbau und Inhibin B ergibt sich aus diesen Experimenten kein quantitativer Anteil am gemessenen Sertoli-cAMP.",
     "einordnung_quellen": [
       {
         "werk": "Meroni et al. · Regulation of rat Sertoli cell function by FSH",
@@ -261,6 +261,48 @@
         "fundstelle": "Abstract · luminales Milieu und Spermienreifung im menschlichen Nebenhoden",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17287494/",
         "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Boukari et al. · Lack of androgen receptor expression in Sertoli cells accounts for the absence of anti-Müllerian hormone repression during early human testis development",
+        "fundstelle": "Results, FSHR- und AR-Immunhistochemie in menschlichem Hodengewebe",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2699416/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "De Gendt et al. · A Sertoli cell-selective knockout of the androgen receptor causes spermatogenic arrest in meiosis",
+        "fundstelle": "Abstract, Keimzellreifung in Hoden von SCARKO-Mäusen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14745012/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Endo et al. · Periodic retinoic acid–STRA8 signaling intersects with periodic germ-cell competencies to regulate spermatogenesis",
+        "fundstelle": "Results, Retinsäuregabe an adulte Männchen und Stra8-Mutanten der Maus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4426408/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Stammler et al. · Highly Conserved Testicular Localization of Claudin-11 in Normal and Impaired Spermatogenesis",
+        "fundstelle": "Results, Abb. 1A und 2A–C, Hodenmembranfraktionen und humane Hodenschnitte",
+        "url": "https://doi.org/10.1371/journal.pone.0160349",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Hammoud et al. · Distinctive chromatin in human sperm packages genes for embryo development",
+        "fundstelle": "Einleitung und Methods, protamin- und histongebundene Fraktionen menschlicher Spermien",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2858064/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Kinniburgh und Anderson · Is inhibin B a pharmacodynamic parameter for FSH in normal men?",
+        "fundstelle": "Abstract, Serum-Inhibin-B nach rekombinantem FSH bei fertilen Männern",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11375797/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Li et al. · Betaglycan (TGFBR3) Functions as an Inhibin A, but Not Inhibin B, Coreceptor in Pituitary Gonadotrope Cells in Mice",
+        "fundstelle": "Abstract und Results, Suppression der FSH-Synthese in kultivierten Mäusehypophysenzellen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6372943/",
+        "abrufdatum": "2026-12-26"
       }
     ],
     "messwerte": [

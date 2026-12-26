@@ -9,27 +9,34 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Kreatinphosphat puffert ATP sofort. Glykolyse und oxidative Phosphorylierung tragen parallel zur ATP-Bildung bei. Ihre relativen Beiträge ändern sich mit Intensität, Dauer und Erholung.",
   "formel": "Kreatinphosphat + ADP + H⁺ ⇌ Kreatin + ATP",
-  "einordnung": "Beim Menschen ergab ³¹P-MRS in ruhenden Plantarflexoren 0,85 mmol/(L·min) oxidative ATP-Bildung. Aus Vastus-lateralis-Biopsien beim ersten Maximalsprint wurden für 0–6 s 14,5 mmol ATP/(kg Trockenmasse·s) geschätzt (PCr 7,0, Glykolyse 6,2, oxidativ 1,32). Ruhebiopsien ergaben 88,2 mmol PCr bzw. 317 mmol Glykogen je kg Trockenmasse.",
+  "einordnung": "Ruhebiopsien aus dem Vastus lateralis von Männern ergaben im Mittel 26,4 mmol ATP, 84,2 mmol Phosphokreatin (PCr) und 333 mmol Glykogen je kg Muskeltrockenmasse. In enzymatisch analysierten Vastus-lateralis-Biopsien einer anderen Studie lag PCr nach zehn 6-s-Radsprints bei 46,9 % des Ruhewerts und nach sechs Minuten Erholung bei 85,3 %. Bei trainierten männlichen Radfahrern ergab die Atemgasanalyse für Fett- und Kohlenhydratoxidation bei 40 % der Maximalleistung rund 55 % und 46 % des gesamten Energieumsatzes, bei 55 % je etwa die Hälfte und bei 75 % 24 % und 76 %. In einem separaten Rampentest mit trainierten Radfahrern galt als erste Laktatschwelle die höchste Leistung, bei der das Blutlaktat noch auf dem Ausgangsniveau lag.",
   "einordnung_quellen": [
     {
-      "werk": "Mitochondrial efficiency in resting skeletal muscle in vivo (2025), Journal of Physiology",
-      "fundstelle": "S. 1509, Abb. 3A: oxidative ATP-Bildung per ³¹P-MRS in ruhenden Plantarflexoren gesunder Erwachsener (0,85 ± 0,24 mmol/L/min).",
-      "url": "https://doi.org/10.1113/JP287412",
-      "abrufdatum": "2026-12-25",
+      "werk": "Campbell-O’Sullivan et al. (2002), Low intensity exercise in humans accelerates mitochondrial ATP production and pulmonary oxygen kinetics during subsequent more intense exercise",
+      "fundstelle": "Methoden zur Muskelbiopsie und Tab. 1, Spalte Rest (1), Vastus lateralis von sieben Männern in Ruhe.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2290107/",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     },
     {
-      "werk": "Parolin et al. (1999), Regulation of skeletal muscle glycogen phosphorylase and PDH during maximal intermittent exercise",
-      "fundstelle": "Methoden (Vastus-lateralis-Nadelbiopsien bei Männern), Tab. 3 (PCr vor Sprint 1), Abb. 7 und Diskussion S. E896 (geschätzte ATP-Umsatzraten in den ersten 6 s).",
-      "url": "https://doi.org/10.1152/ajpendo.1999.277.5.E890",
-      "abrufdatum": "2026-12-25",
+      "werk": "The Recovery of Repeated-Sprint Exercise Is Associated with PCr Resynthesis, while Muscle pH and EMG Amplitude Remain Depressed (2012)",
+      "fundstelle": "Muscle sampling and analysis und Muscle metabolite and pH responses, Tab. 1: Vastus-lateralis-Biopsien unmittelbar nach dem zehnten Sprint und nach sechs Minuten Erholung.",
+      "url": "https://doi.org/10.1371/journal.pone.0051977",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     },
     {
-      "werk": "Effect of muscle glycogen on glucose, lactate and amino acid metabolism during exercise and recovery in human subjects",
-      "fundstelle": "Tab. 4, Rest/Normal: 317 ± 40 mmol Glykogen/kg Trockenmasse im Vastus lateralis des menschlichen Kontrollbeins.",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2269057/",
-      "abrufdatum": "2026-12-25",
+      "werk": "van Loon et al. (2001), The effects of increasing exercise intensity on muscle fuel utilisation in humans",
+      "fundstelle": "Methoden zur indirekten Kalorimetrie und Ergebnisse, Substrate utilisation, Tab. 2 und Abb. 4: Ganzkörper-Energieumsatz bei acht männlichen Radfahrern.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2278845/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Validity and Reliability of Ventilatory and Blood Lactate Thresholds in Well-Trained Cyclists (2016)",
+      "fundstelle": "Methoden, Bestimmung der Blutlaktatschwellen im Rampentest, und Abb. 2: LT aus der Blutlaktat-Leistungs-Kurve.",
+      "url": "https://doi.org/10.1371/journal.pone.0163389",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     }
   ],

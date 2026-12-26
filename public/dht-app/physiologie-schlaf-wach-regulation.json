@@ -9,7 +9,37 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Die zirkadiane Phase und der mit Wachzeit anwachsende Schlafdruck wirken zusammen.",
   "formel": "Wachzeit ↑ → Schlafdruck ↑. NREM-Schlaf → Schlafdruck ↓. Licht → Phasenverschiebung nach Tageszeit",
-  "einordnung": "Die Zykluslänge bezieht sich auf physiologischen Erwachsenenschlaf. Sie ist von der zirkadianen Periodendauer und von der gesamten Schlafdauer zu unterscheiden.",
+  "einordnung": "Bei 30 gesunden Erwachsenen betrug die Schlafdauer in der Labor-Polysomnografie im Mittel 413,7 Minuten. Von der Gesamtschlafzeit entfielen im Mittel 14,3 % auf N1, 52,4 % auf N2, 14,0 % auf N3 und 19,3 % auf REM. In einer größeren polysomnografischen Stichprobe gesunder Erwachsener nahm der Tiefschlafanteil (N3) mit dem Alter ab.\n\nIn einer separaten Laborstudie mit gesunden Teilnehmenden dauerte ein NREM-REM-Zyklus im Median 96 Minuten. Bei gesunden jungen Erwachsenen begann der im Speichel unter schwachem Licht gemessene Melatoninanstieg im Mittel rund zwei Stunden vor dem per Aktigrafie ermittelten Einschlafen bei festem Schlafplan.",
+  "einordnung_quellen": [
+    {
+      "werk": "Schneider et al. (2025), Multimodal assessment of sleep-wake perception in insomnia disorder",
+      "fundstelle": "Supplementary Table 1, Spalte Healthy controls und Block Polysomnography, Mittelwerte der Gesamtschlafzeit und der Anteile N1, N2, N3 und REM in der Basisnacht.",
+      "url": "https://doi.org/10.1038/s41598-025-00995-3",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Mitterling et al. (2015), Sleep and Respiration in 100 Healthy Caucasian Sleepers",
+      "fundstelle": "Results, General Sleep Data und Abb. 1C: altersbezogener Rückgang des N3-Anteils in der Labor-Video-Polysomnografie.",
+      "url": "https://doi.org/10.5665/sleep.4730",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Cajochen et al. (2024), Ultradian sleep cycles: Frequency, duration, and associations with individual and environmental factors",
+      "fundstelle": "Abstract, Results: Median von 6064 polysomnografisch erfassten NREM-REM-Zyklen gesunder Teilnehmender.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37914631/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Sletten et al. (2010), Timing of Sleep and Its Relationship with the Endogenous Melatonin Rhythm",
+      "fundstelle": "Methods, Laboratory protocol und Results, Tab. 1 und Abb. 2B: Melatoninanstieg im Speichel relativ zum aktigrafisch erfassten Einschlafen unter festem Schlafplan.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008942/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
   "rueckwirkung": [
     "− Schlaf senkt den zuvor aufgebauten homeostatischen Schlafdruck."
   ],
