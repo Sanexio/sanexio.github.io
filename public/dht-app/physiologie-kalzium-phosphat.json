@@ -11,19 +11,12 @@
   "kinetik": "mol13Calculations.keratin-ortskurve",
   "begruendung": "Die vereinfachte Richtungsantwort kippt am gewählten Kalzium-Arbeitspunkt. mol13Calculations.keratin-ortskurve in kinetik.js liefert die dazu verglichenen Zustände. Die endokrine PTH-Kennlinie verläuft in vivo stetig.",
   "formel": "PTH-Richtung = Signal unterhalb − Signal oberhalb · Calcitriol- und Phosphaturie-Antrieb unterhalb · Calcitonin-Gegenrichtung oberhalb",
-  "einordnung": "Für einen Erwachsenen mit rund 70 kg Körpergewicht wird der Gesamtkalziumbestand auf etwa 1.000 g geschätzt. Den größten Teil speichert das Skelett. Etwa 40 % des Kalziums im menschlichen Serum sind proteingebunden, überwiegend an Albumin. Endotext nennt für Gesamtserumkalzium 8,5–10,5 mg/dL und für Serumphosphat, als Phosphor angegeben, 2,5–4,5 mg/dL. Das Mayo-Referenzintervall für direkt gemessenes ionisiertes Kalzium im Serum von 24- bis 97-Jährigen beträgt 4,57–5,43 mg/dL.\n\nDie beispielhafte Tagesbilanz in Endotext beschreibt bei 1.000 mg Nahrungskalzium rund 200 mg intestinale Nettoaufnahme. Die Nieren filtrieren dabei rund 10 g Kalzium pro Tag und scheiden rund 200 mg im Urin aus. Der überwiegende Teil der filtrierten Last wird tubulär rückresorbiert.",
+  "einordnung": "Die Mayo-Referenzintervalle im menschlichen Serum betragen für Gesamtkalzium 8,6–10,0 mg/dL (18–59 Jahre) und 8,8–10,2 mg/dL (ab 60 Jahren), für ionisiertes Kalzium 4,57–5,43 mg/dL (24–97 Jahre) und für anorganisches Phosphat, als Phosphor angegeben, 2,5–4,5 mg/dL (ab 18 Jahren). Etwa 40 % des Serumkalziums sind proteingebunden, überwiegend an Albumin.\n\nIm menschlichen Serum beträgt das Mayo-Referenzintervall für intaktes PTH ab 18 Jahren 15–65 pg/mL. Biologisch aktive PTH-Formen haben eine Halbwertszeit von etwa 5 Minuten. Mayo gibt für Gesamt-25-OH-Vitamin-D 20–50 ng/mL als optimalen Bereich an. Für 1,25-Dihydroxyvitamin D gelten ab 16 Jahren 18–64 pg/mL bei Männern und 18–78 pg/mL bei Frauen.\n\nIm Bilanzbeispiel für einen Erwachsenen werden bei 1.000 mg Nahrungskalzium pro Tag netto rund 200 mg intestinal aufgenommen. Die Nieren filtrieren rund 10 g am Tag, wovon rund 200 mg im Urin ausgeschieden werden. Das Skelett speichert etwa 1 kg Kalzium.",
   "einordnung_quellen": [
     {
-      "werk": "Calcium Homeostasis and Disorders: An Integrated Clinical and Laboratory Approach",
+      "werk": "Zubair und Launico (2026), Calcium Homeostasis and Disorders: An Integrated Clinical and Laboratory Approach, StatPearls, Onlineausgabe 2026",
       "fundstelle": "Physiology · geschätzter Körperbestand, Skelettspeicher und proteingebundene Serumfraktion",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK557683/",
-      "abrufdatum": "2026-12-26",
-      "spezies": "Mensch"
-    },
-    {
-      "werk": "Endotext, Calcium and Phosphate Homeostasis",
-      "fundstelle": "Calcium Metabolism und Phosphorus Metabolism · Referenzintervalle im menschlichen Serum",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279023/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     },
@@ -35,9 +28,44 @@
       "spezies": "Mensch"
     },
     {
-      "werk": "Endotext, Approach to Hypercalcemia",
+      "werk": "Goltzman (2026), Approach to Hypercalcemia, Endotext, Onlineausgabe seit 2000",
       "fundstelle": "Calcium Homeostasis · Abb. 1 und begleitender Text zur typischen Tagesbilanz",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK279129/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Mayo Clinic Laboratories, Calcium, Total, Serum (CA)",
+      "fundstelle": "Reference Values · Altersgruppen 18–59 und ab 60 Jahren",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/601514",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Mayo Clinic Laboratories, Phosphorus (Inorganic), Serum (PHOS)",
+      "fundstelle": "Reference Values · Erwachsene beider Geschlechter",
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/8408",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Mayo Clinic Laboratories, Parathyroid Hormone, Serum (PTH2)",
+      "fundstelle": "Reference Values · Erwachsene und Clinical Information · Halbwertszeit biologisch aktiver Formen",
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/28379",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Mayo Clinic Laboratories, 25-Hydroxyvitamin D2 and D3, Serum (25HDN)",
+      "fundstelle": "Reference Values · Gesamt-25-OH-Vitamin-D, optimaler Bereich nach Laborinterpretation",
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/83670",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Mayo Clinic Laboratories, 1,25-Dihydroxyvitamin D, Serum (DHVD)",
+      "fundstelle": "Reference Values · geschlechtsspezifische Serumintervalle ab 16 Jahren",
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/8822",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     }
@@ -47,7 +75,7 @@
     "− Calcitriol hemmt die PTH-Bildung. Calcitonin dämpft bei Kalziumanstieg den stromabwärts gerichteten Knochenabbau."
   ],
   "rueckwirkung_quelle": {
-    "werk": "Endotext, Calcium and Phosphate Homeostasis",
+    "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
     "fundstelle": "Calcium Metabolism, Phosphorus Metabolism und Abbildung 1",
     "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279023/",
     "abrufdatum": "2026-12-24"
@@ -64,7 +92,7 @@
         "bezug": "Endotext-Mittelwert mit den daraus abgeleiteten Grenzen der angegebenen Streuung"
       },
       "quelle": {
-        "werk": "Endotext, Calcium and Phosphate Homeostasis",
+        "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Calcium Metabolism, Phosphorus Metabolism und Abbildung 1",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279023/",
         "abrufdatum": "2026-12-24"
@@ -81,7 +109,7 @@
         "bezug": "Endotext-Mittelwert, als Modellarbeitspunkt gesetzt"
       },
       "quelle": {
-        "werk": "Endotext, Calcium and Phosphate Homeostasis",
+        "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Calcium Metabolism, Phosphorus Metabolism und Abbildung 1",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279023/",
         "abrufdatum": "2026-12-24"
@@ -98,7 +126,7 @@
         "bezug": "Endotext-Referenzspanne, Start am unteren Eckpunkt"
       },
       "quelle": {
-        "werk": "Endotext, Calcium and Phosphate Homeostasis",
+        "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Calcium Metabolism, Phosphorus Metabolism und Abbildung 1",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279023/",
         "abrufdatum": "2026-12-24"
@@ -115,7 +143,7 @@
         "bezug": "Unterer Wert nach Tabelle 13"
       },
       "quelle": {
-        "werk": "Endotext, Calcium and Phosphate Homeostasis",
+        "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Calcium Metabolism, Phosphorus Metabolism und Abbildung 1",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279023/",
         "abrufdatum": "2026-12-24"
@@ -132,7 +160,7 @@
         "bezug": "Oberer Wert nach Tabelle 13"
       },
       "quelle": {
-        "werk": "Endotext, Calcium and Phosphate Homeostasis",
+        "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Calcium Metabolism, Phosphorus Metabolism und Abbildung 1",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279023/",
         "abrufdatum": "2026-12-24"
@@ -151,7 +179,7 @@
         "bezug": "Modellrichtung aus dem PTH-Signal, keine Konzentrationsmessung"
       },
       "quelle": {
-        "werk": "Endotext, Calcium and Phosphate Homeostasis",
+        "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Calcium Metabolism, Phosphorus Metabolism und Abbildung 1",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279023/",
         "abrufdatum": "2026-12-24"
@@ -168,7 +196,7 @@
         "bezug": "Modellrichtung aus dem PTH-Signal, keine Flussmessung"
       },
       "quelle": {
-        "werk": "Endotext, Calcium and Phosphate Homeostasis",
+        "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Calcium Metabolism, Phosphorus Metabolism und Abbildung 1",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279023/",
         "abrufdatum": "2026-12-24"
@@ -185,7 +213,7 @@
         "bezug": "Binäre Modellkodierung oberhalb des Arbeitspunkts"
       },
       "quelle": {
-        "werk": "Endotext, Calcium and Phosphate Homeostasis",
+        "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Calcium Metabolism, Phosphorus Metabolism und Abbildung 1",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279023/",
         "abrufdatum": "2026-12-24"
@@ -202,7 +230,7 @@
         "bezug": "Berechnete lineare Position zwischen den Referenzgrenzen"
       },
       "quelle": {
-        "werk": "Endotext, Calcium and Phosphate Homeostasis",
+        "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Calcium Metabolism, Phosphorus Metabolism und Abbildung 1",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279023/",
         "abrufdatum": "2026-12-24"
@@ -219,7 +247,7 @@
         "bezug": "Modellkodierung: −1 sinkender, 0 unveränderter, +1 steigender Sekretionsantrieb"
       },
       "quelle": {
-        "werk": "Endotext, Calcium and Phosphate Homeostasis",
+        "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Calcium Metabolism, Phosphorus Metabolism und Abbildung 1",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279023/",
         "abrufdatum": "2026-12-24"
@@ -278,7 +306,7 @@
         "einheit": "mmol/L",
         "beispiel": 1.21,
         "quelle": {
-          "werk": "Copenhagen General Population Study, Low Plasma Ionized Calcium Is Associated With Increased Mortality",
+          "werk": "Kobylecki et al. (2022), Low Plasma Ionized Calcium Is Associated With Increased Mortality: A Population-based Study of 106 768 Individuals, The Journal of Clinical Endocrinology & Metabolism",
           "fundstelle": "Results, Tabelle 1, Median innerhalb des Referenzintervalls",
           "url": "https://academic.oup.com/jcem/article/107/7/e3039/6547248",
           "abrufdatum": "2026-12-25"
@@ -296,7 +324,7 @@
         "einheit": "mmol/L",
         "beispiel": 3,
         "quelle": {
-          "werk": "Zhang et al., Role of Ca²⁺ and L-Phe in Regulating Functional Cooperativity of Disease-Associated “Toggle” Calcium-Sensing Receptor Mutations",
+          "werk": "Zhang et al. (2014), Role of Ca2+ and L-Phe in Regulating Functional Cooperativity of Disease-Associated “Toggle” Calcium-Sensing Receptor Mutations, PLoS ONE",
           "fundstelle": "Abb. 4 und Tab. 1, Wildtyp ohne zugesetztes L-Phe, intrazelluläre Ca²⁺-Antwort",
           "url": "https://doi.org/10.1371/journal.pone.0113622",
           "abrufdatum": "2026-12-25"
@@ -314,7 +342,7 @@
         "einheit": "1",
         "beispiel": 3.7,
         "quelle": {
-          "werk": "Zhang et al., Role of Ca²⁺ and L-Phe in Regulating Functional Cooperativity of Disease-Associated “Toggle” Calcium-Sensing Receptor Mutations",
+          "werk": "Zhang et al. (2014), Role of Ca2+ and L-Phe in Regulating Functional Cooperativity of Disease-Associated “Toggle” Calcium-Sensing Receptor Mutations, PLoS ONE",
           "fundstelle": "Abb. 4 und Tab. 1, Wildtyp ohne zugesetztes L-Phe, intrazelluläre Ca²⁺-Antwort",
           "url": "https://doi.org/10.1371/journal.pone.0113622",
           "abrufdatum": "2026-12-25"
@@ -334,7 +362,7 @@
         "einheit": "%",
         "beispiel": 3.3583171818623065,
         "quelle": {
-          "werk": "Zhang et al., Role of Ca²⁺ and L-Phe in Regulating Functional Cooperativity of Disease-Associated “Toggle” Calcium-Sensing Receptor Mutations",
+          "werk": "Zhang et al. (2014), Role of Ca2+ and L-Phe in Regulating Functional Cooperativity of Disease-Associated “Toggle” Calcium-Sensing Receptor Mutations, PLoS ONE",
           "fundstelle": "Abb. 4 und Tab. 1, Wildtyp ohne zugesetztes L-Phe, intrazelluläre Ca²⁺-Antwort",
           "url": "https://doi.org/10.1371/journal.pone.0113622",
           "abrufdatum": "2026-12-25"
@@ -351,7 +379,7 @@
       {
         "formel": "Ionisiertes Kalzium aktiviert CaSR an Nebenschilddrüsen-Hauptzellen. Sinkendes extrazelluläres Kalzium entlastet die Hemmung der PTH-Sekretion.",
         "quelle": {
-          "werk": "Brown et al. (1993)",
+          "werk": "Brown et al. (1993), Cloning and characterization of an extracellular Ca2+-sensing receptor from bovine parathyroid, Nature [bovines Nebenschilddrüsengewebe]",
           "fundstelle": "Nature 366, 575–580 · Kalziumsensor aus Rinder-Nebenschilddrüse",
           "url": "https://doi.org/10.1038/366575a0",
           "abrufdatum": "2026-12-25"
@@ -360,7 +388,7 @@
       {
         "formel": "PTH aktiviert PTH1R in der Niere. Im proximalen Tubulus wird NaPi-IIa (SLC34A1) aus der Bürstensaummembran entfernt. Dadurch sinkt die Phosphatrückresorption.",
         "quelle": {
-          "werk": "Bacic et al. (2006)",
+          "werk": "Bacic et al. (2006), The renal Na+/phosphate cotransporter NaPi-IIa is internalized via the receptor-mediated endocytic route in response to parathyroid hormone, Kidney international [Rattenstudie]",
           "fundstelle": "PMID 16514432 · PTH-induzierte Internalisierung von NaPi-IIa",
           "url": "https://pubmed.ncbi.nlm.nih.gov/16514432/",
           "abrufdatum": "2026-12-25"
@@ -369,7 +397,7 @@
       {
         "formel": "PTH stimuliert die renale 1α-Hydroxylase (CYP27B1). Das entstehende Calcitriol aktiviert VDR und steigert die intestinale Aufnahme von Kalzium und Phosphat. Calcitriol hemmt die PTH-Bildung.",
         "quelle": {
-          "werk": "Endotext, Calcium and Phosphate Homeostasis",
+          "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
           "fundstelle": "Calcium Metabolism und Phosphorus Metabolism · PTH und Calcitriol",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK279023/",
           "abrufdatum": "2026-12-25"
@@ -378,7 +406,7 @@
       {
         "formel": "Im Knochen gebildetes FGF23 wirkt endokrin über einen Rezeptorkomplex mit α-Klotho. α-Klotho ermöglicht die effiziente FGF23-Bindung an FGFR1c.",
         "quelle": {
-          "werk": "Urakawa et al. (2006)",
+          "werk": "Urakawa et al. (2006), Klotho converts canonical FGF receptor into a specific receptor for FGF23, Nature",
           "fundstelle": "PMID 17086194 · Klotho und FGFR1c",
           "url": "https://pubmed.ncbi.nlm.nih.gov/17086194/",
           "abrufdatum": "2026-12-25"
@@ -387,7 +415,7 @@
       {
         "formel": "FGF23 senkt die Menge an renalem NaPi-IIa und hemmt die Calcitriolbildung über eine Abnahme der 1α-Hydroxylase-Expression. Die Effekte wurden im Mausmodell experimentell getrennt von VDR-Signalen untersucht.",
         "quelle": {
-          "werk": "Shimada et al. (2005)",
+          "werk": "Shimada et al. (2005), Vitamin D receptor-independent FGF23 actions in regulating phosphate and vitamin D metabolism, American journal of physiology. Renal physiology [VDR-Knockout-Mäuse]",
           "fundstelle": "PMID 15998839 · FGF23, NaPi-IIa und renale 1α-Hydroxylase",
           "url": "https://pubmed.ncbi.nlm.nih.gov/15998839/",
           "abrufdatum": "2026-12-25"
@@ -405,7 +433,7 @@
       {
         "formel": "Die normierte intrazelluläre Kalziumantwort folgt dem Hill-Modell S = 100 / (1 + (EC₅₀ / [Ca²⁺]ₐᵤßₑₙ)^n).",
         "quelle": {
-          "werk": "Zhang et al., Role of Ca²⁺ and L-Phe in Regulating Functional Cooperativity of Disease-Associated “Toggle” Calcium-Sensing Receptor Mutations",
+          "werk": "Zhang et al. (2014), Role of Ca2+ and L-Phe in Regulating Functional Cooperativity of Disease-Associated “Toggle” Calcium-Sensing Receptor Mutations, PLoS ONE",
           "fundstelle": "Abb. 4 und Tab. 1, Wildtyp ohne zugesetztes L-Phe, intrazelluläre Ca²⁺-Antwort",
           "url": "https://doi.org/10.1371/journal.pone.0113622",
           "abrufdatum": "2026-12-25"
@@ -424,7 +452,7 @@
         "ta2": "TA2:2944",
         "ziel": "TA2:2944:M",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage (2019)",
           "fundstelle": "Teil 3, Caput V und VIII, Duodenum TA2:2944, Jejunum TA2:2958, Ileum TA2:2959 und Niere TA2:3358",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
           "abrufdatum": "2026-12-25"
@@ -435,7 +463,7 @@
         "ta2": "TA2:2958",
         "ziel": "TA2:2958:M",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage (2019)",
           "fundstelle": "Teil 3, Caput V und VIII, Duodenum TA2:2944, Jejunum TA2:2958, Ileum TA2:2959 und Niere TA2:3358",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
           "abrufdatum": "2026-12-25"
@@ -446,7 +474,7 @@
         "ta2": "TA2:2959",
         "ziel": "female:node:506",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage (2019)",
           "fundstelle": "Teil 3, Caput V und VIII, Duodenum TA2:2944, Jejunum TA2:2958, Ileum TA2:2959 und Niere TA2:3358",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
           "abrufdatum": "2026-12-25"
@@ -457,7 +485,7 @@
         "ta2": "TA2:1360",
         "ziel": "female:node:1028",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage (2019)",
           "fundstelle": "Teil 2, Nr. 379–380, 395 und 1360",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -468,7 +496,7 @@
         "ta2": "TA2:1360",
         "ziel": "female:node:998",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage (2019)",
           "fundstelle": "Teil 2, Nr. 379–380, 395 und 1360",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -479,7 +507,7 @@
         "ta2": "TA2:395",
         "ziel": "TA2:395:detail:female",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage (2019)",
           "fundstelle": "Teil 2, Nr. 379–380, 395 und 1360",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -498,7 +526,7 @@
         ],
         "rolle": "CaSR erfasst extrazelluläres ionisiertes Kalzium. Die Hauptzelle setzt PTH frei und reagiert über VDR auf Calcitriol.",
         "quelle": {
-          "werk": "Endotext, Calcium and Phosphate Homeostasis",
+          "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
           "fundstelle": "Calcium Metabolism und Phosphorus Metabolism · PTH und Calcitriol",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK279023/",
           "abrufdatum": "2026-12-25"
@@ -513,7 +541,7 @@
           "CTSK"
         ],
         "quelle": {
-          "werk": "Endotext, Calcium and Phosphate Homeostasis",
+          "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
           "fundstelle": "Tab. 2, 10, 14, 15 und 19 sowie PTH, Vitamin D, FGF23 und Calcitonin",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK279023/",
           "abrufdatum": "2026-12-25"
@@ -528,7 +556,7 @@
           "ALPL"
         ],
         "quelle": {
-          "werk": "Endotext, Calcium and Phosphate Homeostasis",
+          "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
           "fundstelle": "Tab. 2, 10, 14, 15 und 19 sowie PTH, Vitamin D, FGF23 und Calcitonin",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK279023/",
           "abrufdatum": "2026-12-25"
@@ -629,19 +657,19 @@
     ],
     "einordnung_quellen": [
       {
-        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage (2019)",
         "fundstelle": "Teil 3, Caput V und VIII, Duodenum TA2:2944, Jejunum TA2:2958, Ileum TA2:2959 und Niere TA2:3358",
         "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage (2019)",
         "fundstelle": "Teil 2, Nr. 379–380, 395 und 1360",
         "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage (2019)",
         "fundstelle": "Teil 4, Caput XI, Schilddrüse und Nebenschilddrüsen TA2:3863 und 3870–3872",
         "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=2",
         "abrufdatum": "2026-12-25"
@@ -659,109 +687,109 @@
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Endotext, Calcium and Phosphate Homeostasis",
+        "werk": "Shaker und Deftos (2023), Calcium and Phosphate Homeostasis, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Tab. 2, 10, 14, 15 und 19 sowie PTH, Vitamin D, FGF23 und Calcitonin",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK279023/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Wensel et al. (1969), Absorption of calcium measured by intubation and perfusion of the intact human small intestine",
+        "werk": "Wensel et al. (1969), Absorption of calcium measured by intubation and perfusion of the intact human small intestine, The Journal of Clinical Investigation",
         "fundstelle": "Abstract und Results, Kalziumfluss bei segmentaler Perfusion des menschlichen Duodenojejunums und Ileums",
         "url": "https://jci.org/articles/view/106143",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Ritter et al. (2012), Differential Gene Expression by Oxyphil and Chief Cells of Human Parathyroid Glands",
+        "werk": "Ritter et al. (2012), Differential Gene Expression by Oxyphil and Chief Cells of Human Parathyroid Glands, The Journal of Clinical Endocrinology and Metabolism",
         "fundstelle": "Abstract und Abb. 1, CaSR und PTH in humanen hyperplastischen Nebenschilddrüsen bei chronischer Nierenerkrankung",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3591682/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Moor und Bonny (2016), Ways of calcium reabsorption in the kidney",
+        "werk": "Moor und Bonny (2016), Ways of calcium reabsorption in the kidney, American Journal of Physiology-Renal Physiology",
         "fundstelle": "Abschnitt Renal calcium reabsorption, proximaler Tubulus, dicker aufsteigender Schenkel und distales Tubulussystem",
         "url": "https://journals.physiology.org/doi/10.1152/ajprenal.00273.2015",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Brown et al. (1993), Nature",
+        "werk": "Brown et al. (1993), Cloning and characterization of an extracellular Ca(2+)-sensing receptor from bovine parathyroid, Nature [bovines Nebenschilddrüsengewebe]",
         "fundstelle": "Abstract, Klonierung aus Rindernebenschilddrüse und CaSR-Funktionsprüfung",
         "url": "https://pubmed.ncbi.nlm.nih.gov/8255296/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Pollak et al. (1993), Cell",
+        "werk": "Pollak et al. (1993), Mutations in the human Ca(2+)-sensing receptor gene cause familial hypocalciuric hypercalcemia and neonatal severe hyperparathyroidism, Cell",
         "fundstelle": "Abstract, betroffene Familien und Funktionsvergleich von Wildtyp und Variante",
         "url": "https://pubmed.ncbi.nlm.nih.gov/7916660/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Cui et al. (2012), Journal of Bone and Mineral Research",
+        "werk": "Cui et al. (2012), Villin Promoter-Mediated Transgenic Expression of TRPV6 Increases Intestinal Calcium Absorption in Wild-type and VDR Knockout Mice, Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research",
         "fundstelle": "Abstract und Results, intestinale Expression von humanem TRPV6 und Kalziumaufnahme bei Mäusen",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3430830/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Hoenderop und Bindels (2008), Physiology",
+        "werk": "Hoenderop und Bindels (2008), Calciotropic and Magnesiotropic TRP Channels, Physiology",
         "fundstelle": "Abb. 1 und Abschnitt zur Kalziumhomöostase, intestinale Koexpression von TRPV6 und Calbindin-D9k",
         "url": "https://doi.org/10.1152/physiol.00039.2007",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Hoenderop et al. (2003), Journal of Clinical Investigation",
+        "werk": "Hoenderop et al. (2003), Renal Ca2+ wasting, hyperabsorption, and reduced bone thickness in mice lacking TRPV5, Journal of Clinical Investigation",
         "fundstelle": "Results, Mikropunktion bei Trpv5-defizienten Mäusen und Wildtypen",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC297001/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Lambers et al. (2006), EMBO Journal",
+        "werk": "Lambers et al. (2006), Calbindin-D28K dynamically controls TRPV5-mediated Ca2+ transport, The EMBO Journal",
         "fundstelle": "Abb. 1 und funktionelle Transportversuche, TRPV5 und Calbindin-D28k",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1500989/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Segawa et al. (2009), Bone",
+        "werk": "Segawa et al. (2009), The roles of Na/Pi-II transporters in phosphate metabolism, Bone",
         "fundstelle": "Abstract, Bürstensaum-Lokalisation beider Typ-II-Transporter und Unterschied zwischen Maus- und Humanbefunden",
         "url": "https://pubmed.ncbi.nlm.nih.gov/19232403/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Bergwitz et al. (2006), American Journal of Human Genetics",
+        "werk": "Bergwitz et al. (2006), SLC34A3 Mutations in Patients with Hereditary Hypophosphatemic Rickets with Hypercalciuria Predict a Key Role for the Sodium-Phosphate Cotransporter NaPi-IIc in Maintaining Phosphate Homeostasis, American Journal of Human Genetics",
         "fundstelle": "Abstract und Results, SLC34A3-Varianten bei Familien mit renalem Phosphatverlust",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1380228/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Shimada et al. (2004), Journal of Bone and Mineral Research",
+        "werk": "Shimada et al. (2004), FGF-23 Is a Potent Regulator of Vitamin D Metabolism and Phosphate Homeostasis, Journal of Bone and Mineral Research [Mäuse- und Rattenstudie]",
         "fundstelle": "Methods und Results, renale Expression von NaPi-2a, 1α-Hydroxylase und 24-Hydroxylase nach FGF23-Gabe bei Mäusen",
         "url": "https://onlinelibrary.wiley.com/doi/10.1359/JBMR.0301264",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Urakawa et al. (2006), Nature",
+        "werk": "Urakawa et al. (2006), Klotho converts canonical FGF receptor into a specific receptor for FGF23, Nature",
         "fundstelle": "Abstract, Zellassays zur FGF23-Bindung und FGFR1c/α-Klotho",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17086194/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Jüppner et al. (1991), Science",
+        "werk": "Jüppner et al. (1991), A G protein-linked receptor for parathyroid hormone and parathyroid hormone-related peptide, Science (New York, N.Y.)",
         "fundstelle": "Abstract, Expressionsklonierung aus Opossum-Nierenzellen und Rezeptorantwort in COS-7-Zellen",
         "url": "https://pubmed.ncbi.nlm.nih.gov/1658941/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Abou-Samra et al. (1992), PNAS",
+        "werk": "Abou-Samra et al. (1992), Expression cloning of a common receptor for parathyroid hormone and parathyroid hormone-related peptide from rat osteoblast-like cells: a single receptor stimulates intracellular accumulation of both cAMP and inositol trisphosphates and increases intracellular free calcium, Proceedings of the National Academy of Sciences of the United States of America [Rezeptorklonierung aus Ratten- und Opossumzellen, Expression in COS-Zellen]",
         "fundstelle": "Abstract, Expressionsklonierung aus ROS 17/2.8-Rattenosteosarkomzellen",
         "url": "https://pubmed.ncbi.nlm.nih.gov/1313566/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "ADHR Consortium (2000), Nature Genetics",
+        "werk": "White et al. (2000), Autosomal dominant hypophosphataemic rickets is associated with mutations in FGF23, Nature Genetics",
         "fundstelle": "Abstract und Abb. 1, FGF23-Varianten bei autosomal-dominanter hypophosphatämischer Rachitis",
         "url": "https://www.nature.com/articles/ng1100_345",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "HYP Consortium (1995), Nature Genetics",
+        "werk": "The HYP Consortium (1995), A gene (PEX) with homologies to endopeptidases is mutated in patients with X-linked hypophosphatemic rickets, Nature Genetics",
         "fundstelle": "Abstract, PEX/PHEX-Varianten bei X-chromosomaler hypophosphatämischer Rachitis",
         "url": "https://pubmed.ncbi.nlm.nih.gov/7550339/",
         "abrufdatum": "2026-12-26"

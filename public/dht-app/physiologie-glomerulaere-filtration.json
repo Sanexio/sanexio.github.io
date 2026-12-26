@@ -9,7 +9,7 @@
   "beziehungsart": "Proportionalität",
   "begruendung": "Bei festem Filtrationskoeffizienten steigt der Volumenstrom linear mit dem effektiven Filtrationsdruck.",
   "formel": "ΔP = P(Kapillare) − P(Bowman) − π(Plasma) | GFR = Kf × ΔP",
-  "einordnung": "Bei gesunden Männern von 19 bis 32 Jahren betrug die glomeruläre Filtrationsrate in Ruhe im Mittel 127 mL/min je 1,73 m² Körperoberfläche (Inulin-Clearance). Der effektive renale Plasmafluss lag bei 618 mL/min je 1,73 m² (PAH-Clearance), die darauf bezogene Filtrationsfraktion bei 20,9 %. In europäischen Kohorten gesunder Menschen zwischen 50 und 97 Jahren war die mittlere GFR aus Plasma-Iohexol-Clearance pro höherem Lebensjahrzehnt bei Männern um 7,2 und bei Frauen um 9,2 mL/min je 1,73 m² niedriger. Das sind Querschnittsunterschiede. In perfusionsfixierten rechten menschlichen Autopsienieren ergab die stereologische Glomeruluszählung im Mittel rund 785.000 Nephrone je Niere (210.332 bis 1.825.380, vom Neugeborenen bis zum Alter von 84 Jahren).",
+  "einordnung": "Bei gesunden Männern von 19 bis 32 Jahren betrug die glomeruläre Filtrationsrate in Ruhe im Mittel 127 mL/min je 1,73 m² Körperoberfläche (Inulin-Clearance). Der effektive renale Plasmafluss lag bei 618 mL/min je 1,73 m² (PAH-Clearance), die darauf bezogene Filtrationsfraktion bei 20,9 %. In europäischen Kohorten gesunder Menschen zwischen 50 und 97 Jahren war die mittlere GFR aus Plasma-Iohexol-Clearance pro höherem Lebensjahrzehnt bei Männern um 7,2 und bei Frauen um 9,2 mL/min je 1,73 m² niedriger. Das sind Querschnittsunterschiede. In perfusionsfixierten rechten menschlichen Autopsienieren ergab die stereologische Glomeruluszählung im Mittel rund 785.000 Nephrone je Niere (210.332 bis 1.825.380, vom Neugeborenen bis zum Alter von 84 Jahren).\n\nIn derselben Inulin- und PAH-Studie betrugen die Mittelwerte der Ruhe-GFR und des effektiven renalen Plasmaflusses bei gesunden Männern von 65 bis 76 Jahren 79 bzw. 361 mL/min je 1,73 m². Eine europäische Auswertung von Plasma-Iohexol-Clearances schätzte für gesunde Frauen und Männer im Alter von 50–54 Jahren 95 %-Referenzintervalle von 73,7–113,1 bzw. 73,1–113,0 mL/min je 1,73 m². Im Alter von 70–74 Jahren lagen sie bei 55,8–94,1 bzw. 59,2–98,0 mL/min je 1,73 m².\n\nAls Lehrbuchwerte für das tägliche Filtratvolumen beider Nieren nennt OpenStax rund 150 L bei Frauen und 180 L bei Männern.\n\nBei 1.388 lebenden Nierenspenderinnen und Nierenspendern ergab sich eine geschätzte mittlere Einzelnephron-GFR von 80 ± 40 nL/min (Mittelwert ± SD). Dafür wurde die Iothalamat-Clearance durch die aus kortikalem CT-Volumen und Glomerulusdichte der Spenderbiopsie geschätzte Gesamtzahl der Nephrone geteilt. Die geschätzte Zahl pro Niere betrug im Mittel 860.000 ± 370.000 (SD).",
   "einordnung_quellen": [
     {
       "werk": "Fuiano et al. (2001), Renal hemodynamic response to maximal vasodilating stimulus in healthy older subjects",
@@ -31,6 +31,34 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/12864872/",
       "abrufdatum": "2026-12-25",
       "spezies": "Mensch"
+    },
+    {
+      "werk": "Fuiano et al. (2001), Renal hemodynamic response to maximal vasodilating stimulus in healthy older subjects",
+      "fundstelle": "Abstract, Methods und Results, Basalwerte von Inulin- und PAH-Clearance der älteren Vergleichsgruppe.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11231360/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Eriksen et al. (2020), GFR in Healthy Aging: an Individual Participant Data Meta-Analysis of Iohexol Clearance in European Population-Based Cohorts",
+      "fundstelle": "Tabelle 4, modellierte Perzentile 2,5 und 97,5 für gesunde Frauen und Männer der Altersgruppen 50–54 und 70–74.",
+      "url": "https://doi.org/10.1681/ASN.2020020151",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "OpenStax, Anatomy and Physiology, 25.5 Physiology of Urine Formation",
+      "fundstelle": "Abschnitt Glomerular Filtration Rate, Tagesvolumen des Primärfiltrats nach Geschlecht.",
+      "url": "https://openstax.org/books/anatomy-and-physiology/pages/25-5-physiology-of-urine-formation",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Denic et al. (2017), Single-Nephron Glomerular Filtration Rate in Healthy Adults",
+      "fundstelle": "Abstract, Methods und Results, Iothalamat-GFR, CT-Rindenvolumen, Glomerulusdichte aus Spenderbiopsie und geschätzte Einzelnephron-GFR.",
+      "url": "https://doi.org/10.1056/NEJMoa1614329",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
     }
   ],
   "rueckwirkung": [

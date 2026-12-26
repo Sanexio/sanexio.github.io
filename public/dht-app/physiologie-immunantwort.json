@@ -10,7 +10,58 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Angeborene Effektoren reagieren früh. Adaptive Klone expandieren abhängig von Antigenerkennung und Hilfssignalen.",
   "formel": "Erregersignal ↑ → Rekrutierung und Effektoren ↑ → Erregerlast ↓",
-  "einordnung": "Zellzahlen beziehen sich auf das periphere Blut gesunder Erwachsener. Geweberekrutierung kann unabhängig von einer Zunahme der Blutzellzahl erfolgen. Der Arbeitspunkt entspricht der von Hansen in Beispiel 1 angegebenen Konzentration freien IL-6 im menschlichen Plasma.",
+  "einordnung": "Im peripheren Blut gesunder Erwachsener in Asmara lag das Referenzintervall für Leukozyten bei 3.400–9.000 Zellen/µL. In einer Schweizer Referenzkohorte gesunder Erwachsener ergab die Durchflusszytometrie 309–1.139 CD4-T-Zellen, 137–823 CD8-T-Zellen, 72–460 CD19-B-Zellen und 77–427 NK-Zellen je µL. Eine Gewebemodellierung schätzt für einen 73-kg-Referenzmann rund 760 Milliarden Lymphozyten. Sie liegen überwiegend in Lymphknoten und Milz. Etwa 5 % liegen im Verdauungstrakt, der zugleich etwa 70 % der Plasmazellen beherbergt. Für das menschliche Knochenmark ergab eine kinetische Untersuchung eine Neutrophilenproduktion von etwa 850 Millionen Zellen pro kg Körpergewicht und Tag.\n\nNach Immunisierung gesunder Erwachsener mit dem Modellantigen Bakteriophage φX174 war die frühe Primärantwort überwiegend IgM. Die neutralisierenden Antikörpertiter erreichten bei früh reagierenden Personen ihren Gipfel an Tag 6–9, bei spät reagierenden an Tag 14–24. Nach Zweitimmunisierung lag der Gipfel des Gesamttiters an Tag 6–13. Eine weitere Studie mit demselben Antigen zeigte bei der Zweitantwort den Wechsel zu IgG. In humanen Umsatzstudien bei normalen IgG-Serumkonzentrationen betrug die mittlere biologische Halbwertszeit von IgG1, IgG2 und IgG4 jeweils 21 Tage, für IgG3 7,1 Tage.",
+  "einordnung_quellen": [
+    {
+      "werk": "Siraj et al. (2018), Establishment of hematological reference intervals for healthy adults in Asmara, BMC Research Notes",
+      "fundstelle": "Tabelle mit populationsbezogenen Referenzintervallen, WBC kombiniert, 3,4–9,0 × 10⁹/L",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5778762/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Bisset et al. (2004), Reference values for peripheral blood lymphocyte phenotypes applicable to the healthy adult population in Switzerland, European journal of haematology",
+      "fundstelle": "Abstract, Results, absolute Referenzintervalle für CD4, CD8, CD19 und CD3-negative CD16/CD56-positive NK-Zellen",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14962239/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Sender et al. (2023), The total mass, number, and distribution of immune cells in the human body, Proceedings of the National Academy of Sciences",
+      "fundstelle": "Abstract, Tabelle 1, Abb. 3 und Diskussion, Modellschätzung aus Humangewebedaten",
+      "url": "https://doi.org/10.1073/pnas.2308511120",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Dancey et al. (1976), Neutrophil kinetics in man, Journal of Clinical Investigation",
+      "fundstelle": "Abstract, aus Knochenmarkproben und Zellkinetik berechnete tägliche Produktion je kg",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC333229/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Peacock et al. (1973), The immune response to φX174 in man. I. Primary and secondary antibody production in normal adults, Clinical and Experimental Immunology",
+      "fundstelle": "Abstract, Probanden und Tage der maximalen neutralisierenden Antikörpertiter nach Erst- und Zweitdosis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1553730/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Pyun et al. (1989), Human antibody responses to bacteriophage phi X 174: sequential induction of IgM and IgG subclass antibody, Clinical immunology and immunopathology",
+      "fundstelle": "Abstract, antigenspezifische Antikörperklassen in humanen Immunisierungsproben, frühe IgM-Antwort und Klassenwechsel nach Zweitdosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2522846/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Morell et al. (1970), Metabolic properties of IgG subclasses in man, Journal of Clinical Investigation",
+      "fundstelle": "Abstract, Umsatzstudien bei Personen mit normalen IgG-Serumkonzentrationen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC322522/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Mit sinkender Erreger- und Schadenslast nimmt der auslösende Reiz ab.",
     "− Neutralisation und erleichterte Elimination senken die Antigenlast und damit das Aktivierungssignal."
@@ -177,7 +228,7 @@
         "einheit": "pmol/L",
         "beispiel": 0.08,
         "quelle": {
-          "werk": "Hansen, Interleukin-6 signaling requires only few IL-6 molecules",
+          "werk": "Hansen (2020), Interleukin‐6 signaling requires only few IL‐6 molecules: Relation to physiological concentrations of extracellular IL‐6, Immunity, Inflammation and Disease",
           "fundstelle": "Results, Beispiel 1, gemessener Plasmawert",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7212196/",
           "abrufdatum": "2026-12-25"
@@ -195,7 +246,7 @@
         "einheit": "pmol/L",
         "beispiel": 14,
         "quelle": {
-          "werk": "Hansen, Interleukin-6 signaling requires only few IL-6 molecules",
+          "werk": "Hansen (2020), Interleukin‐6 signaling requires only few IL‐6 molecules: Relation to physiological concentrations of extracellular IL‐6, Immunity, Inflammation and Disease",
           "fundstelle": "Results, Abb. 1 links und Beispiel 1",
           "url": "https://doi.org/10.1002/iid3.292",
           "abrufdatum": "2026-12-25"
@@ -213,7 +264,7 @@
         "einheit": "pmol/L",
         "beispiel": 14.7,
         "quelle": {
-          "werk": "Hansen, Interleukin-6 signaling requires only few IL-6 molecules",
+          "werk": "Hansen (2020), Interleukin‐6 signaling requires only few IL‐6 molecules: Relation to physiological concentrations of extracellular IL‐6, Immunity, Inflammation and Disease",
           "fundstelle": "Results, Abb. 1 links und Beispiel 1",
           "url": "https://doi.org/10.1002/iid3.292",
           "abrufdatum": "2026-12-25"
@@ -233,7 +284,7 @@
         "einheit": "pmol/L",
         "beispiel": 0.08352272727272726,
         "quelle": {
-          "werk": "Hansen, Interleukin-6 signaling requires only few IL-6 molecules",
+          "werk": "Hansen (2020), Interleukin‐6 signaling requires only few IL‐6 molecules: Relation to physiological concentrations of extracellular IL‐6, Immunity, Inflammation and Disease",
           "fundstelle": "Results, Abb. 1 links und Beispiel 1",
           "url": "https://doi.org/10.1002/iid3.292",
           "abrufdatum": "2026-12-25"
@@ -331,7 +382,7 @@
       {
         "formel": "Bei einer Bindungsklasse im Gleichgewicht gilt B = Bmax × F / (Kd + F), mit freiem IL-6 F und zellgebundenem IL-6 B.",
         "quelle": {
-          "werk": "Hansen, Interleukin-6 signaling requires only few IL-6 molecules",
+          "werk": "Hansen (2020), Interleukin‐6 signaling requires only few IL‐6 molecules: Relation to physiological concentrations of extracellular IL‐6, Immunity, Inflammation and Disease",
           "fundstelle": "Results, Abb. 1 links und Beispiel 1",
           "url": "https://doi.org/10.1002/iid3.292",
           "abrufdatum": "2026-12-25"
@@ -359,7 +410,7 @@
         ],
         "rolle": "Kann exogene Antigene an CD8-T-Zellen kreuzpräsentieren.",
         "quelle": {
-          "werk": "Human CD141+ (BDCA-3)+ dendritic cells (DCs) represent a unique myeloid DC subset that cross-presents necrotic cell antigens",
+          "werk": "Jongbloed et al. (2010), Human CD141+ (BDCA-3)+ dendritic cells (DCs) represent a unique myeloid DC subset that cross-presents necrotic cell antigens, The Journal of experimental medicine",
           "fundstelle": "Abstract, Kreuzpräsentation durch primäre humane dendritische Blutzellen an CD8-T-Zellen in vitro",
           "url": "https://pubmed.ncbi.nlm.nih.gov/20479116/",
           "abrufdatum": "2026-12-25"
@@ -389,7 +440,7 @@
         ],
         "rolle": "Erkennt kreuzpräsentiertes Antigen im humanen cDC1-Versuch.",
         "quelle": {
-          "werk": "Human CD141+ (BDCA-3)+ dendritic cells (DCs) represent a unique myeloid DC subset that cross-presents necrotic cell antigens",
+          "werk": "Jongbloed et al. (2010), Human CD141+ (BDCA-3)+ dendritic cells (DCs) represent a unique myeloid DC subset that cross-presents necrotic cell antigens, The Journal of experimental medicine",
           "fundstelle": "Abstract, Kreuzpräsentation durch primäre humane dendritische Blutzellen an CD8-T-Zellen in vitro",
           "url": "https://pubmed.ncbi.nlm.nih.gov/20479116/",
           "abrufdatum": "2026-12-25"
@@ -419,7 +470,7 @@
         ],
         "rolle": "Veranschaulicht antikörpersezernierende Effektorzellen anhand der IgA-Sekretion humaner Dünndarmbiopsiekulturen.",
         "quelle": {
-          "werk": "Long-lived plasma cells from human small intestine biopsies secrete immunoglobulins for many weeks in vitro",
+          "werk": "Mesin et al. (2011), Long-lived plasma cells from human small intestine biopsies secrete immunoglobulins for many weeks in vitro, Journal of immunology (Baltimore, Md. : 1950)",
           "fundstelle": "Abstract, IgA-Sekretion in humanen Dünndarmbiopsiekulturen, Blockade von endogenem APRIL und IL-6",
           "url": "https://pubmed.ncbi.nlm.nih.gov/21841131/",
           "abrufdatum": "2026-12-25"
@@ -447,7 +498,7 @@
         "ta2": "TA2:5197",
         "ziel": "female:node:958",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 4",
           "fundstelle": "Caput XII, Splen 5159, Hilum splenis 5170, Pulpa alba splenis 5176, Nodus lymphoideus 5192, Cortex 5196 und Medulla 5197 des Lymphknotens, Nodi axillares 5236",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf",
           "abrufdatum": "2026-12-25"
@@ -458,7 +509,7 @@
         "ta2": "TA2:390",
         "ziel": "TA2:390:detail:female",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 2",
           "fundstelle": "Caput II, Medulla rubra ossis 390",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -469,7 +520,7 @@
         "ta2": "TA2:7046",
         "ziel": "TA2:7046:detail:female",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 5",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 5",
           "fundstelle": "Caput XVI, Epidermis 7046 und Dermis 7047",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf",
           "abrufdatum": "2026-12-25"
@@ -480,7 +531,7 @@
         "ta2": "TA2:7047",
         "ziel": "TA2:7047:detail:female",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 5",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 5",
           "fundstelle": "Caput XVI, Epidermis 7046 und Dermis 7047",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf",
           "abrufdatum": "2026-12-25"
@@ -491,7 +542,7 @@
         "ta2": "TA2:3023",
         "ziel": "TA2:3023:M",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 3",
           "fundstelle": "Caput V, Intestinum tenue 2933 und Hepar 3023",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
           "abrufdatum": "2026-12-25"
@@ -502,7 +553,7 @@
         "ta2": "TA2:5153",
         "ziel": "female:node:951",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 4",
           "fundstelle": "Caput XII, Thymus 5152, Lobus thymi 5153, Cortex thymi 5155, Medulla thymi 5156",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf",
           "abrufdatum": "2026-12-25"
@@ -513,7 +564,7 @@
         "ta2": "TA2:5153",
         "ziel": "female:node:952",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 4",
           "fundstelle": "Caput XII, Thymus 5152, Lobus thymi 5153, Cortex thymi 5155, Medulla thymi 5156",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf",
           "abrufdatum": "2026-12-25"
@@ -529,43 +580,43 @@
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
+        "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 4",
         "fundstelle": "Caput XII, Splen 5159, Hilum splenis 5170, Pulpa alba splenis 5176, Nodus lymphoideus 5192, Cortex 5196 und Medulla 5197 des Lymphknotens, Nodi axillares 5236",
         "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 5",
+        "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 5",
         "fundstelle": "Caput XVI, Epidermis 7046 und Dermis 7047",
         "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+        "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 2",
         "fundstelle": "Caput II, Medulla rubra ossis 390",
         "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 3",
+        "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 3",
         "fundstelle": "Caput V, Hepar 3023",
         "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
+        "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 4",
         "fundstelle": "Caput XI, Haema 3892",
         "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Human tissues contain CD141hi cross-presenting dendritic cells with functional homology to mouse CD103+ nonlymphoid dendritic cells",
+        "werk": "Haniffa et al. (2012), Human tissues contain CD141hi cross-presenting dendritic cells with functional homology to mouse CD103+ nonlymphoid dendritic cells, Immunity",
         "fundstelle": "Abstract, humane Dermis und hautdrainierende Lymphknoten, Kreuzpräsentation",
         "url": "https://pubmed.ncbi.nlm.nih.gov/22795876/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Human CD141+ (BDCA-3)+ dendritic cells (DCs) represent a unique myeloid DC subset that cross-presents necrotic cell antigens",
+        "werk": "Jongbloed et al. (2010), Human CD141+ (BDCA-3)+ dendritic cells (DCs) represent a unique myeloid DC subset that cross-presents necrotic cell antigens, The Journal of experimental medicine",
         "fundstelle": "Abstract, Kreuzpräsentation durch primäre humane dendritische Blutzellen an CD8-T-Zellen in vitro",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20479116/",
         "abrufdatum": "2026-12-25"
@@ -583,13 +634,13 @@
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Long-Lived Plasma Cells Are Contained within the CD19(-)CD38(hi)CD138(+) Subset in Human Bone Marrow",
+        "werk": "Halliley et al. (2015), Long-Lived Plasma Cells Are Contained within the CD19(-)CD38(hi)CD138(+) Subset in Human Bone Marrow, Immunity",
         "fundstelle": "Abstract, langlebige antigenspezifische Plasmazellen im humanen Knochenmark",
         "url": "https://pubmed.ncbi.nlm.nih.gov/26187412/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Long-lived plasma cells from human small intestine biopsies secrete immunoglobulins for many weeks in vitro",
+        "werk": "Mesin et al. (2011), Long-lived plasma cells from human small intestine biopsies secrete immunoglobulins for many weeks in vitro, Journal of immunology (Baltimore, Md. : 1950)",
         "fundstelle": "Abstract, IgA-Sekretion in humanen Dünndarmbiopsiekulturen, Blockade von endogenem APRIL und IL-6",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21841131/",
         "abrufdatum": "2026-12-25"
@@ -601,19 +652,19 @@
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "The microanatomy of B cell activation",
+        "werk": "Phan et al. (2009), The microanatomy of B cell activation, Current opinion in immunology",
         "fundstelle": "Abb. 1, Markstränge mit Plasmazellen in der Lymphknotenarchitektur",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3736860/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "The three-dimensional structure of human splenic white pulp compartments",
+        "werk": "Steiniger et al. (2003), The three-dimensional structure of human splenic white pulp compartments, The journal of histochemistry and cytochemistry : official journal of the Histochemistry Society",
         "fundstelle": "Abstract und Results, dreidimensionale Rekonstruktion menschlicher T-Zell-Zonen und B-Zell-Follikel",
         "url": "https://pubmed.ncbi.nlm.nih.gov/12704213/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "The epidermal immune microenvironment plays a dominant role in psoriasis development, as revealed by mass cytometry",
+        "werk": "Zhou et al. (2022), The epidermal immune microenvironment plays a dominant role in psoriasis development, as revealed by mass cytometry, Cellular and Molecular Immunology",
         "fundstelle": "Abstract, dendritische Zellen und T-Zell-Populationen in Epidermis und Dermis humaner Psoriasisläsionen",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9708662/",
         "abrufdatum": "2026-12-25"
@@ -625,25 +676,25 @@
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4",
+        "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 4",
         "fundstelle": "Caput XII, Thymus 5152, Lobus thymi 5153, Cortex thymi 5155, Medulla thymi 5156",
         "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Park et al., A cell atlas of human thymic development defines T cell repertoire formation",
+        "werk": "Park et al. (2020), A cell atlas of human thymic development defines T cell repertoire formation, Science (New York, N.Y.)",
         "fundstelle": "Einleitung und Abb. 1–2, humane Thymozyten, thymische Epithelzellen und dendritische Zellen",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7611066/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Weller et al., Human blood IgM memory B cells are circulating splenic marginal zone B cells harboring a prediversified immunoglobulin repertoire",
+        "werk": "Weller et al. (2004), Human blood IgM \"memory\" B cells are circulating splenic marginal zone B cells harboring a prediversified immunoglobulin repertoire, Blood",
         "fundstelle": "Abstract und Results, Milzproben und Antwort auf T-unabhängige Polysaccharidimpfung",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2590648/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "A feeder-free differentiation system identifies autonomously proliferating B cell precursors in human bone marrow",
+        "werk": "Kraus et al. (2014), A feeder-free differentiation system identifies autonomously proliferating B cell precursors in human bone marrow, Journal of immunology (Baltimore, Md. : 1950)",
         "fundstelle": "Abstract, Vergleich kultivierter früher B-Zellen mit proliferierenden Vorläufern im menschlichen Knochenmark",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24379121/",
         "abrufdatum": "2026-12-25"

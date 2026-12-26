@@ -9,7 +9,7 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Kreatinphosphat puffert ATP sofort. Glykolyse und oxidative Phosphorylierung tragen parallel zur ATP-Bildung bei. Ihre relativen Beiträge ändern sich mit Intensität, Dauer und Erholung.",
   "formel": "Kreatinphosphat + ADP + H⁺ ⇌ Kreatin + ATP",
-  "einordnung": "Ruhebiopsien aus dem Vastus lateralis von Männern ergaben im Mittel 26,4 mmol ATP, 84,2 mmol Phosphokreatin (PCr) und 333 mmol Glykogen je kg Muskeltrockenmasse. In enzymatisch analysierten Vastus-lateralis-Biopsien einer anderen Studie lag PCr nach zehn 6-s-Radsprints bei 46,9 % des Ruhewerts und nach sechs Minuten Erholung bei 85,3 %. Bei trainierten männlichen Radfahrern ergab die Atemgasanalyse für Fett- und Kohlenhydratoxidation bei 40 % der Maximalleistung rund 55 % und 46 % des gesamten Energieumsatzes, bei 55 % je etwa die Hälfte und bei 75 % 24 % und 76 %. In einem separaten Rampentest mit trainierten Radfahrern galt als erste Laktatschwelle die höchste Leistung, bei der das Blutlaktat noch auf dem Ausgangsniveau lag.",
+  "einordnung": "Ruhebiopsien aus dem Vastus lateralis von Männern ergaben im Mittel 26,4 mmol ATP, 84,2 mmol Phosphokreatin (PCr) und 333 mmol Glykogen je kg Muskeltrockenmasse. In enzymatisch analysierten Vastus-lateralis-Biopsien einer anderen Studie lag PCr nach zehn 6-s-Radsprints bei 46,9 % des Ruhewerts und nach sechs Minuten Erholung bei 85,3 %. Bei trainierten männlichen Radfahrern ergab die Atemgasanalyse für Fett- und Kohlenhydratoxidation bei 40 % der Maximalleistung rund 55 % und 46 % des gesamten Energieumsatzes, bei 55 % je etwa die Hälfte und bei 75 % 24 % und 76 %. In einem separaten Rampentest mit trainierten Radfahrern galt als erste Laktatschwelle die höchste Leistung, bei der das Blutlaktat noch auf dem Ausgangsniveau lag.\n\nBei menschlichen Quadrizepsmessungen mittels ³¹P-MR-Spektroskopie nach stufenweiser Belastung betrug die Zeitkonstante der PCr-Erholung 30 ± 4 s bei Ausdauertrainierten, 41 ± 9 s bei Untrainierten und 50 ± 17 s bei Sprinttrainierten. Nach erschöpfender Vorbelastung und unterschiedlicher Ernährung lagen die beobachteten Extremwerte in Quadrizeps-Nadelbiopsien gesunder Erwachsener bei 0,6 bzw. 4,7 g Glykogen je 100 g Muskel. Beim anschließenden Radfahren bis zur Erschöpfung korrelierte der Rückgang des Muskelglykogens mit dem Gesamtkohlenhydratverbrauch. Bei sechs Männern im modifizierten 30-s-Wingate-Radtest entfielen geschätzt 28 % des Energiebeitrags auf ATP und Phosphokreatin, 56 % auf Glykolyse und 16 % auf aeroben Stoffwechsel. Der ATP-PCr-Leistungsbeitrag war in den ersten 5 s am größten, der glykolytische zwischen 10 und 15 s und der aerobe in den letzten 5 s.",
   "einordnung_quellen": [
     {
       "werk": "Campbell-O’Sullivan et al. (2002), Low intensity exercise in humans accelerates mitochondrial ATP production and pulmonary oxygen kinetics during subsequent more intense exercise",
@@ -36,6 +36,27 @@
       "werk": "Validity and Reliability of Ventilatory and Blood Lactate Thresholds in Well-Trained Cyclists (2016)",
       "fundstelle": "Methoden, Bestimmung der Blutlaktatschwellen im Rampentest, und Abb. 2: LT aus der Blutlaktat-Leistungs-Kurve.",
       "url": "https://doi.org/10.1371/journal.pone.0163389",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Different metabolic responses during incremental exercise assessed by localized 31P MRS in sprint and endurance athletes and untrained individuals (2013)",
+      "fundstelle": "Abstract: Gruppenvergleich der Zeitkonstante aus unlokalisierter Quadrizeps-³¹P-MRS nach Belastung.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23378173/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Bergström et al. (1967), Diet, Muscle Glycogen and Physical Performance",
+      "fundstelle": "Abstract: Nadelbiopsien des Quadrizeps, Extremwerte nach Diät und Zusammenhang zwischen Glykogenabnahme und Kohlenhydratverbrauch.",
+      "url": "https://doi.org/10.1111/j.1748-1716.1967.tb03720.x",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Smith und Hill (1991), Contribution of energy systems during a Wingate power test",
+      "fundstelle": "Abstract: geschätzte Beiträge über 30 Sekunden und Zeitfenster der Spitzenleistung aus modifiziertem Fahrradergometertest mit Atemgasmessung.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1479034/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     }

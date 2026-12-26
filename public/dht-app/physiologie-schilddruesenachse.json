@@ -10,33 +10,61 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "TRH und TSH treiben die Schilddrüsenhormonfreisetzung an. Schilddrüsenhormone dämpfen den zentralen Antrieb.",
   "formel": "TRH ↑ → TSH ↑ → T₄/T₃ ↑ → TRH/TSH ↓",
-  "einordnung": "In der Exeter-Referenzstichprobe gesunder Erwachsener ohne Anti-TPO-Antikörper lagen die Serum-Referenzintervalle bei 0,65–4,30 mIU/L für TSH, 12,0–19,4 pmol/L für freies T₄ und 3,9–6,3 pmol/L für freies T₃. Die Werte stammen aus Elektrochemilumineszenz-Immunoassays auf Roche Cobas e801. Die obere TSH-Grenze lag bei den über 60-Jährigen bei 5,34 mIU/L und bei den 18- bis 60-Jährigen bei 4,17 mIU/L.\n\nEine Tracerstudie an fünf gesunden Erwachsenen in Rio de Janeiro schätzte die tägliche Gesamtproduktion auf 94 µg T₄ und 23 µg T₃. Dazu wurden radioiodierte Hormone injiziert und die Konzentrationsverläufe im Blut nach chromatographischer Trennung der Tracer ausgewertet.\n\nTSH steigt abends an und erreicht seinen Höchstwert nachts. In einer Studie an 33 gesunden Menschen zeigten die seriellen Blutproben über 24 Stunden bei allen Teilnehmern ein rhythmisches TSH-Signal. Die Korrelation von freiem T₃ mit TSH war am stärksten, wenn die fT₃-Kurve um 0,5–2,5 Stunden hinter dem TSH-Verlauf lag.",
+  "einordnung": "In der Exeter-Referenzstichprobe gesunder Erwachsener ohne Anti-TPO-Antikörper lagen die Serumintervalle bei 0,65–4,30 mIU/L für TSH, 12,0–19,4 pmol/L für freies T₄ und 3,9–6,3 pmol/L für freies T₃ (Roche Cobas e801). Die obere TSH-Grenze lag bei den über 60-Jährigen bei 5,34 mIU/L und bei den 18- bis 60-Jährigen bei 4,17 mIU/L. TSH steigt abends an und erreicht seinen Höchstwert nachts. In seriellen Blutproben von 33 Gesunden über 24 Stunden war die Korrelation von fT₃ mit TSH bei einer Verzögerung der fT₃-Kurve um 0,5–2,5 Stunden am stärksten.\n\nEine Radioiod-Tracerstudie mit Blutproben von fünf Gesunden in Rio de Janeiro schätzte die Gesamtproduktion auf 94 µg T₄ und 23 µg T₃ pro Tag. Eine weitere Studie ermittelte bei gesunden Kontrollpersonen anhand von Plasmatracern, dass 72 % des zirkulierenden T₃ aus peripherer Dejodierung von T₄ stammten. Die mittleren Halbwertszeiten bei Erwachsenen betragen in Serum-Tracerstudien etwa 7,0 Tage für T₄ und 0,8 Tage für T₃.\n\nIm menschlichen Serum verteilen sich die gebundenen Hormone nach Endotext auf TBG, Transthyretin und Albumin mit rund 75 %, 20 % und 5 % für T₄ beziehungsweise 75 %, unter 5 % und 20 % für T₃. Die empfohlene Jodzufuhr für Erwachsene außerhalb von Schwangerschaft und Stillzeit beträgt nach den US-Referenzwerten 150 µg pro Tag.",
   "einordnung_quellen": [
     {
-      "werk": "Allen et al., Age-related reference intervals for thyroid function tests are beneficial in adults over 60 years (2026)",
+      "werk": "Allen et al. (2026), Age-related reference intervals for thyroid function tests are beneficial in adults over 60 years, Annals of Clinical Biochemistry: International Journal of Laboratory Medicine",
       "fundstelle": "Methods, Sample analysis, und Tabelle 1, Gesamtstichprobe und Altersgruppen",
       "url": "https://doi.org/10.1177/00045632261426852",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     },
     {
-      "werk": "Thyroxine (T4) and triiodothyronine (T3) metabolism in normal subjects from Rio de Janeiro, Brazil (1987)",
+      "werk": "Cardoso und Rosenthal (1987), Thyroxine (T4) and triiodothyronine (T3) metabolism in normal subjects from Rio de Janeiro, Brazil, Brazilian journal of medical and biological research = Revista brasileira de pesquisas medicas e biologicas",
       "fundstelle": "Abstract, Tracerprotokoll und tägliche Produktionsraten",
       "url": "https://pubmed.ncbi.nlm.nih.gov/3330463/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     },
     {
-      "werk": "Endotext, Physiology of the Hypothalamic-Pituitary-Thyroid Axis",
+      "werk": "Mariotti und Beck-Peccoz (2021), Physiology of the Hypothalamic-Pituitary-Thyroid Axis, Endotext, Onlineausgabe seit 2000",
       "fundstelle": "Abschnitt zur pulsatilen und zirkadianen TSH-Sekretion, nächtlicher Gipfel im Serum",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK278958/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     },
     {
-      "werk": "Russell et al., Free triiodothyronine has a distinct circadian rhythm that is delayed but parallels thyrotropin levels (2008)",
+      "werk": "Russell et al. (2008), Free triiodothyronine has a distinct circadian rhythm that is delayed but parallels thyrotropin levels, The Journal of clinical endocrinology and metabolism",
       "fundstelle": "Abstract, Design and Subjects und Results, 24-Stunden-Profile und Kreuzkorrelation",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18364382/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Bianchi et al. (1983), Peripheral metabolism of thyroid hormones in man. I. Direct measurement of the conversion rate of thyroxine to 3,5,3'-triiodothyronine (T3) and determination of the peripheral and thyroidal production of T3, The Journal of clinical endocrinology and metabolism",
+      "fundstelle": "Abstract · 13 gesunde Kontrollpersonen, Plasmatracer und Anteil der peripheren Dejodierung",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6841556/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Franklyn und Shephard (2000), Evaluation of Thyroid Function in Health and Disease, Endotext, Onlineausgabe seit 2000",
+      "fundstelle": "Abschnitt zur Umsatzkinetik · mittlere Serum-Tracer-Halbwertszeiten bei Erwachsenen",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK285546/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Refetoff (2023), Thyroid Hormone Serum Transport Proteins, Endotext, Onlineausgabe seit 2000",
+      "fundstelle": "Tabelle 1 · relative Verteilung von T₄ und T₃ auf TBG, Transthyretin und Albumin im Serum",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK285566/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Institute of Medicine (2001), Dietary Reference Intakes, Kapitel Iodine, National Academies Press",
+      "fundstelle": "Summary und Adults · Recommended Dietary Allowance für erwachsene Männer und Frauen",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK222323/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     }
@@ -63,7 +91,7 @@
         "art": "Referenzintervall"
       },
       "quelle": {
-        "werk": "Wiersinga, Endotext: Adult Hypothyroidism",
+        "werk": "Wiersinga (2014), Adult Hypothyroidism, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Diagnosis, Serum-TSH bei Erwachsenen",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK285561/",
         "abrufdatum": "2026-12-25"
@@ -98,7 +126,7 @@
         "art": "Referenzintervall"
       },
       "quelle": {
-        "werk": "Institute of Medicine (2002), Medicare Coverage of Routine Screening for Thyroid Dysfunction",
+        "werk": "Stone und Wallace (Hrsg., 2003), Medicare Coverage of Routine Screening for Thyroid Dysfunction, Kapitel Pathophysiology and Diagnosis of Thyroid Disease, National Academies Press",
         "fundstelle": "Tabelle 2-1, Serumreferenzbereiche für Erwachsene",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK221541/",
         "abrufdatum": "2026-12-25"
@@ -180,7 +208,7 @@
         "einheit": "mU/mL",
         "beispiel": 0.00139,
         "quelle": {
-          "werk": "Surks und Hollowell · Age-Specific Distribution of Serum Thyrotropin and Antithyroid Antibodies in the US Population",
+          "werk": "Surks und Hollowell (2007), Age-Specific Distribution of Serum Thyrotropin and Antithyroid Antibodies in the U.S. Population: Implications for the Prevalence of Subclinical Hypothyroidism, The Journal of Clinical Endocrinology & Metabolism",
           "fundstelle": "Tab. 3B und Discussion · Median und 2,5.–97,5. Perzentil der NHANES-III-Referenzpopulation",
           "url": "https://academic.oup.com/jcem/article-pdf/92/12/4575/9051680/jcem4575.pdf#page=5",
           "abrufdatum": "2026-12-25"
@@ -198,7 +226,7 @@
         "einheit": "mU/mL",
         "beispiel": 0.06,
         "quelle": {
-          "werk": "Relationship between Thyrotropin Receptor Hinge Region Proteolytic Posttranslational Modification and Receptor Physiological Function",
+          "werk": "Hamidi et al. (2011), Relationship between Thyrotropin Receptor Hinge Region Proteolytic Posttranslational Modification and Receptor Physiological Function, Molecular Endocrinology",
           "fundstelle": "Abb. 1 und Tab. 1 · cAMP-Antwort des Wildtyp-TSHR",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3089032/",
           "abrufdatum": "2026-12-25"
@@ -218,7 +246,7 @@
         "einheit": "%",
         "beispiel": 2.2642124124450236,
         "quelle": {
-          "werk": "Relationship between Thyrotropin Receptor Hinge Region Proteolytic Posttranslational Modification and Receptor Physiological Function",
+          "werk": "Hamidi et al. (2011), Relationship between Thyrotropin Receptor Hinge Region Proteolytic Posttranslational Modification and Receptor Physiological Function, Molecular Endocrinology",
           "fundstelle": "Abb. 1 und Tab. 1 · cAMP-Antwort des Wildtyp-TSHR",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3089032/",
           "abrufdatum": "2026-12-25"
@@ -253,7 +281,7 @@
       {
         "formel": "cAMP-Antwort (%) = 100 × TSH / (EC₅₀ + TSH). Die Normierung setzt das Maximum auf 100 %.",
         "quelle": {
-          "werk": "Relationship between Thyrotropin Receptor Hinge Region Proteolytic Posttranslational Modification and Receptor Physiological Function",
+          "werk": "Hamidi et al. (2011), Relationship between Thyrotropin Receptor Hinge Region Proteolytic Posttranslational Modification and Receptor Physiological Function, Molecular Endocrinology",
           "fundstelle": "Abb. 1 und Tab. 1 · cAMP-Antwort des Wildtyp-TSHR",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3089032/",
           "abrufdatum": "2026-12-25"
@@ -285,7 +313,7 @@
         "ta2": "TA2:3863",
         "ziel": "TA2:3863:M",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage (2019)",
           "fundstelle": "Teil 4, Glandulae endocrinae, TA2:3863",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=2",
           "abrufdatum": "2026-12-25"
@@ -318,7 +346,7 @@
         "ta2": "TA2:3855",
         "ziel": "TA2:3855:M",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage (2019)",
           "fundstelle": "Teil 4, Glandulae endocrinae, TA2:3855",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=2",
           "abrufdatum": "2026-12-25"
@@ -361,7 +389,7 @@
         "label": "Pars distalis der Hypophyse",
         "ta2": "TA2:3857",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage (2019)",
           "fundstelle": "Teil 4, Glandulae endocrinae, TA2:3857",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=2",
           "abrufdatum": "2026-12-25"
@@ -445,145 +473,145 @@
     ],
     "einordnung_quellen": [
       {
-        "werk": "Elevated serum triiodothyronine and intellectual and motor disability with paroxysmal dyskinesia caused by a monocarboxylate transporter 8 gene mutation",
+        "werk": "Fuchs et al. (2009), Elevated serum triiodothyronine and intellectual and motor disability with paroxysmal dyskinesia caused by a monocarboxylate transporter 8 gene mutation, Developmental medicine and child neurology",
         "fundstelle": "Abstract, humane Genzuordnung MCT8/SLC16A2 und Sequenzierung bei Allan-Herndon-Dudley-Syndrom",
         "url": "https://pubmed.ncbi.nlm.nih.gov/19018842/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Faust et al., Autoantibody mimicry of hormone action at the thyrotropin receptor",
+        "werk": "Faust et al. (2022), Autoantibody mimicry of hormone action at the thyrotropin receptor, Nature",
         "fundstelle": "Abb. 1 und Results, Kryo-EM des rekombinanten humanen TSHR mit TSH und mini-Gs",
         "url": "https://doi.org/10.1038/s41586-022-05159-1",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Eskandari et al., Thyroid Na+/I- symporter. Mechanism, stoichiometry, and specificity",
+        "werk": "Eskandari et al. (1997), Thyroid Na+/I- symporter. Mechanism, stoichiometry, and specificity, The Journal of biological chemistry [Ratten-NIS in Xenopus-Oozyten]",
         "fundstelle": "Abstract, Elektrophysiologie und Traceraufnahme mit Ratten-NIS in Xenopus-laevis-Oozyten",
         "url": "https://pubmed.ncbi.nlm.nih.gov/9341168/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Novel Compound Heterozygous Pathogenic Mutations of SLC5A5 in a Chinese Patient With Congenital Hypothyroidism",
+        "werk": "Zhang et al. (2021), Novel Compound Heterozygous Pathogenic Mutations of SLC5A5 in a Chinese Patient With Congenital Hypothyroidism, Frontiers in endocrinology",
         "fundstelle": "Abstract, humane Genzuordnung und experimenteller Iodidtransport",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33815280/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Royaux et al., Pendrin is an apical porter of iodide in the thyroid and is regulated by thyroglobulin in FRTL-5 cells",
+        "werk": "Royaux et al. (2000), Pendrin, the protein encoded by the Pendred syndrome gene (PDS), is an apical porter of iodide in the thyroid and is regulated by thyroglobulin in FRTL-5 cells, Endocrinology [FRTL-5-Rattenschilddrüsenzellen]",
         "fundstelle": "Abstract, immunhistochemische Lokalisation im humanen Follikelepithel",
         "url": "https://pubmed.ncbi.nlm.nih.gov/10650967/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Pendrin is an iodide-specific apical porter responsible for iodide efflux from thyroid cells",
+        "werk": "Yoshida et al. (2002), Pendrin is an iodide-specific apical porter responsible for iodide efflux from thyroid cells, The Journal of clinical endocrinology and metabolism [Zellversuche mit FRTL-5 und humanem Pendrin]",
         "fundstelle": "Abstract, Iodidausstrom in transfizierten COS-7- und CHO-Zellen",
         "url": "https://pubmed.ncbi.nlm.nih.gov/12107249/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Moreno et al., Inactivating mutations in the gene for thyroid oxidase 2 (THOX2) and congenital hypothyroidism",
+        "werk": "Moreno et al. (2002), Inactivating mutations in the gene for thyroid oxidase 2 (THOX2) and congenital hypothyroidism, The New England journal of medicine",
         "fundstelle": "Abstract, DUOX2/THOX2 und Iodidorganifizierungsdefekt bei menschlichen Neugeborenen",
         "url": "https://pubmed.ncbi.nlm.nih.gov/12110737/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Coupling of iodotyrosine catalyzed by human thyroid peroxidase in vitro",
+        "werk": "Sugawara (1985), Coupling of iodotyrosine catalyzed by human thyroid peroxidase in vitro, The Journal of clinical endocrinology and metabolism",
         "fundstelle": "Abstract, Iodierung und Kopplung mit teilgereinigter menschlicher TPO aus Basedow-Schilddrüsengewebe",
         "url": "https://pubmed.ncbi.nlm.nih.gov/3838997/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Coscia et al., The structure of human thyroglobulin",
+        "werk": "Coscia et al. (2020), The structure of human thyroglobulin, Nature",
         "fundstelle": "Abstract, Kryo-EM, Mutagenese und funktioneller Assay mit humanem Thyreoglobulin aus HEK293T-Zellen",
         "url": "https://pubmed.ncbi.nlm.nih.gov/32025030/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Maia et al., Type 2 iodothyronine deiodinase is the major source of plasma T3 in euthyroid humans",
+        "werk": "Maia et al. (2005), Type 2 iodothyronine deiodinase is the major source of plasma T3 in euthyroid humans, The Journal of Clinical Investigation",
         "fundstelle": "Results, Abb. 1–3 und Hochrechnung mit Gewebeaktivitäten für humane Leber und Skelettmuskel",
         "url": "https://www.jci.org/articles/view/25083",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Type 3 deiodinase deficiency results in functional abnormalities at multiple levels of the thyroid axis",
+        "werk": "Hernandez et al. (2007), Type 3 deiodinase deficiency results in functional abnormalities at multiple levels of the thyroid axis, Endocrinology [D3-Knockout-Mäuse]",
         "fundstelle": "Abstract, T₃-Clearance im Dio3-Knockout-Mausmodell",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17823249/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Schwartz et al., Allan-Herndon-Dudley syndrome and the monocarboxylate transporter 8 (MCT8) gene",
+        "werk": "Schwartz et al. (2005), Allan-Herndon-Dudley syndrome and the monocarboxylate transporter 8 (MCT8) gene, American journal of human genetics",
         "fundstelle": "Abstract, MCT8-Varianten in menschlichen Familien und neuronaler T₃-Transport",
         "url": "https://pubmed.ncbi.nlm.nih.gov/15889350/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Sakurai et al., Generalized resistance to thyroid hormone associated with a mutation in the ligand-binding domain of the human thyroid hormone receptor beta",
+        "werk": "Sakurai et al. (1989), Generalized resistance to thyroid hormone associated with a mutation in the ligand-binding domain of the human thyroid hormone receptor beta, Proceedings of the National Academy of Sciences of the United States of America",
         "fundstelle": "Abstract, humaner THRB-Befund und T₃-Bindungsassay mit In-vitro-Translationsprodukt",
         "url": "https://pubmed.ncbi.nlm.nih.gov/2510172/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Endotext, Physiology of the Hypothalamic-Pituitary-Thyroid Axis",
+        "werk": "Fekete und Lechan (2026), Physiology of the Hypothalamic-Pituitary-Thyroid Axis, Endotext, PDF-Fassung vom 15. Dezember 2026",
         "fundstelle": "TRH-Synthese und Pfortaderfreisetzung, Abbildungen 9–10; Rückkopplung über Tanyzyten, überwiegend experimentelle Befunde",
         "url": "https://www.endotext.org/wp-content/uploads/pdfs/physiology-of-the-hypothalamic-pituitary-thyroid-axis.pdf#page=13",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Endotext, Thyroid Hormone Synthesis And Secretion",
+        "werk": "Rousset et al. (2015), Thyroid Hormone Synthesis and Secretion, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Einleitung, Abbildungen 2-2 und 2-4A, Follikelpolarität und Hormonspeicherung",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK285550/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Endotext, Metabolism of Thyroid Hormone",
+        "werk": "Peeters und Visser (2017), Metabolism of Thyroid Hormone, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Introduction, Anteil der peripheren Deiodierung bei gesunden Menschen mit ausreichender Jodzufuhr",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK285545/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Pilo et al., Thyroidal and peripheral production of 3,5,3′-triiodothyronine in humans by multicompartmental analysis",
+        "werk": "Pilo et al. (1990), Thyroidal and peripheral production of 3,5,3'-triiodothyronine in humans by multicompartmental analysis, American Journal of Physiology-Endocrinology and Metabolism",
         "fundstelle": "Abstract, getrennte Schätzungen für Schilddrüse und Peripherie bei gesunden Probanden",
         "url": "https://doi.org/10.1152/ajpendo.1990.258.4.E715",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "StatPearls, Physiology, Thyroid",
+        "werk": "Pirahanchi et al. (2023), Physiology, Thyroid, StatPearls, Onlineausgabe 2023",
         "fundstelle": "Cellular Level, Follikelzellen und parafollikuläre Calcitoninbildung",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK519566/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Relationship between Thyrotropin Receptor Hinge Region Proteolytic Posttranslational Modification and Receptor Physiological Function",
+        "werk": "Hamidi et al. (2011), Relationship between Thyrotropin Receptor Hinge Region Proteolytic Posttranslational Modification and Receptor Physiological Function, Molecular Endocrinology",
         "fundstelle": "Abb. 1 und Tab. 1 · cAMP-Antwort des Wildtyp-TSHR",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3089032/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Surks und Hollowell · Age-Specific Distribution of Serum Thyrotropin and Antithyroid Antibodies in the US Population",
+        "werk": "Surks und Hollowell (2007), Age-Specific Distribution of Serum Thyrotropin and Antithyroid Antibodies in the U.S. Population: Implications for the Prevalence of Subclinical Hypothyroidism, The Journal of Clinical Endocrinology & Metabolism",
         "fundstelle": "Tab. 3B und Discussion · Median und 2,5.–97,5. Perzentil der NHANES-III-Referenzpopulation",
         "url": "https://academic.oup.com/jcem/article-pdf/92/12/4575/9051680/jcem4575.pdf#page=5",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Endotext, Evaluation of Thyroid Function in Health and Disease",
+        "werk": "Franklyn und Shephard (2000), Evaluation of Thyroid Function in Health and Disease, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Thyroid Hormone Turnover. Serum-Abklingkurven radioiodmarkierter Hormone bei Erwachsenen.",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK285546/?report=printable",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Endotext, Thyroid Hormone Serum Transport Proteins",
+        "werk": "Refetoff (2023), Thyroid Hormone Serum Transport Proteins, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Tabelle 1, Verteilung der Schilddrüsenhormone auf Transportproteine im menschlichen Serum.",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK285566/?report=classic",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Endotext, Assay of Thyroid Hormone and Related Substances",
+        "werk": "Spencer (2025), Assay of Thyroid Hormone and Related Substances, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Free Thyroid Hormone Tests, freie Anteile bezogen auf das jeweilige Gesamthormon.",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK279113/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Endotext, Metabolism of Thyroid Hormone",
+        "werk": "Peeters und Visser (2017), Metabolism of Thyroid Hormone, Endotext, Onlineausgabe seit 2000",
         "fundstelle": "Abschnitte zu Typ-1- und Typ-2-Dejodase, Gewebeverteilung und lokale Aktivierung.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25905401/",
         "abrufdatum": "2026-12-25"

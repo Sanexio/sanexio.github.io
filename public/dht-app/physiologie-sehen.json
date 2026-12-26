@@ -354,8 +354,92 @@
   ],
   "molekularkette": {
     "label": "cGMP-abhängige Kanalöffnung im Zapfen",
-    "einordnung": "Holcman und Korenbrot (2004, Text zu Abb. 7) schätzen 4,3 µmol/L freies cGMP im Außensegment menschlicher Zapfen im Dunkeln aus einer angenommenen Kanalaktivität. Die Rechnung setzt diesen menschlichen Schätzwert in den Hill-Fit von Picones und Korenbrot (1994) für exzidierte Zapfenmembranen des Streifenbarschs bei −50 mV ein. Das Ergebnis ist ein einzelner Modellwert. Beide Quellen liefern für diese normierte Öffnung weder eine Messreihe am Dunkelpunkt noch eine physiologische Streubreite beim Menschen. Die berechnete relative Kanalöffnung entfällt vollständig auf die Membran des Zapfenaußensegments (TNA:3765) in der Photorezeptorenschicht (TNA:3730) der neuralen Netzhaut (TA2:6783). Die BodyParts3D-Netze zeigen links FMA58608 und rechts FMA58607, jeweils die gesamte Pars optica retinae (TA2:6781), von der die neurale und die pigmentierte Schicht Teile sind. Das L-Zapfen-Profil (TNA:3779) illustriert die vorgeschaltete Kaskade für langwelliges Licht. Der verwendete Fit weist keine getrennten Werte für L-, M- und S-Zapfen aus. M- (TNA:3780) und S-Zapfen (TNA:3781) erfassen andere Spektralbereiche. Stäbchen (CL:0000604) reagieren mit Rhodopsin in ihren Außensegmenten (TNA:3750) auf schwaches Licht und besitzen einen eigenen cGMP-gesteuerten Strom (Baylor und Schnapf, Primatenpräparate). Retinale Pigmentepithelzellen (CL:0002586) im Stratum pigmentosum (TA2:6782) regenerieren Chromophor für Stäbchen und Zapfen. RPE65-defiziente Mäuse belegen die Bedeutung dieses Wegs für Stäbchen, humane Befunde bei RPE65-Defizienz belegen seine Bedeutung für die fovealen Zapfen. Müllerglia (CL:0000636, TNA:3816) unterstützt in der neuralen Netzhaut die Chromophorregeneration der Zapfen. Wang und Kefalov belegten die Beteiligung der Müllerglia experimentell in der Maus sowie eine selektive Zapfenerholung in isolierter Primaten- und Humanretina ohne Pigmentepithel. Die Anteile der beiden Regenerationswege an der modellierten relativen Kanalöffnung sind unbelegt. Die vom Zapfen veränderte synaptische Ausgabe wird über ON- und OFF-Zapfenbipolarzellen (CL:0000749 und CL:0000750) an retinale Ganglienzellen (CL:0000740) weitergegeben. In Primatenpräparaten gelangt das Stäbchensignal unter den untersuchten Bedingungen vorwiegend über Stäbchenbipolarzellen (CL:0000751) und AII-Amakrinzellen (TNA:3803) in die ON- und OFF-Ausgangspfade. Ganglienzellen erzeugen Aktionspotentiale und leiten sie über ihre Axone im Sehnerv (TA2:6183) weiter. Die nachgeschalteten Zelltypen tragen keinen Anteil zur berechneten Kanalöffnung bei. Eine quantitative Aufteilung der nachgeschalteten Ganglienzellantwort auf die Zelltypen ist für dieses Modell unbelegt.",
+    "einordnung": "Holcman und Korenbrot (2004, Text zu Abb. 7) schätzen 4,3 µmol/L freies cGMP im Außensegment menschlicher Zapfen im Dunkeln aus einer angenommenen Kanalaktivität. Die Rechnung setzt diesen menschlichen Schätzwert in den Hill-Fit von Picones und Korenbrot (1994) für exzidierte Zapfenmembranen des Streifenbarschs bei −50 mV ein. Das Ergebnis ist ein einzelner Modellwert. Beide Quellen liefern für diese normierte Öffnung weder eine Messreihe am Dunkelpunkt noch eine physiologische Streubreite beim Menschen. Die berechnete relative Kanalöffnung entfällt vollständig auf die Membran des Zapfenaußensegments (TNA:3765) in der Photorezeptorenschicht (TNA:3730) der neuralen Netzhaut (TA2:6783). Die BodyParts3D-Netze zeigen links FMA58608 und rechts FMA58607, jeweils die gesamte Pars optica retinae (TA2:6781), von der die neurale und die pigmentierte Schicht Teile sind. Das L-Zapfen-Profil (TNA:3779) illustriert die vorgeschaltete Kaskade für langwelliges Licht. Der verwendete Fit weist keine getrennten Werte für L-, M- und S-Zapfen aus. M- (TNA:3780) und S-Zapfen (TNA:3781) erfassen andere Spektralbereiche. Stäbchen (CL:0000604) reagieren mit Rhodopsin in ihren Außensegmenten (TNA:3750) auf schwaches Licht und besitzen einen eigenen cGMP-gesteuerten Strom (Baylor und Schnapf, Primatenpräparate). Retinale Pigmentepithelzellen (CL:0002586) im Stratum pigmentosum (TA2:6782) regenerieren Chromophor für Stäbchen und Zapfen. RPE65-defiziente Mäuse belegen die Bedeutung dieses Wegs für Stäbchen, humane Befunde bei RPE65-Defizienz belegen seine Bedeutung für die fovealen Zapfen. Müllerglia (CL:0000636, TNA:3816) unterstützt in der neuralen Netzhaut die Chromophorregeneration der Zapfen. Wang und Kefalov belegten die Beteiligung der Müllerglia experimentell in der Maus sowie eine selektive Zapfenerholung in isolierter Primaten- und Humanretina ohne Pigmentepithel. Die Anteile der beiden Regenerationswege an der modellierten relativen Kanalöffnung sind unbelegt. Die vom Zapfen veränderte synaptische Ausgabe wird über ON- und OFF-Zapfenbipolarzellen (CL:0000749 und CL:0000750) an retinale Ganglienzellen (CL:0000740) weitergegeben. In Primatenpräparaten gelangt das Stäbchensignal unter den untersuchten Bedingungen vorwiegend über Stäbchenbipolarzellen (CL:0000751) und AII-Amakrinzellen (TNA:3803) in die ON- und OFF-Ausgangspfade. Ganglienzellen erzeugen Aktionspotentiale und leiten sie über ihre Axone im Sehnerv (TA2:6183) weiter. Die nachgeschalteten Zelltypen tragen keinen Anteil zur berechneten Kanalöffnung bei. Eine quantitative Aufteilung der nachgeschalteten Ganglienzellantwort auf die Zelltypen ist für dieses Modell unbelegt.\n\nRhodopsin startet in Stäbchen die Signalkaskade über Transducin. In rekonstituierten Stäbchenmembranen aktivierte GTP-beladenes Transducin die cGMP-Phosphodiesterase (Fung et al.). In menschlichen Zapfen bestimmt das jeweilige Opsin die spektrale Eingangsempfindlichkeit (OPN1SW, OPN1MW und OPN1LW für S-, M- und L-Zapfen, Nathans et al. und Neitz und Neitz). Die zapfenspezifische PDE6C ist für den Zapfensignalweg funktionell wesentlich, wie die Mausretina mit funktionsloser PDE6C zeigt (Tikidji-Hamburyan et al.). Die Rechnung setzt cGMP direkt ein. Sie schätzt daher weder den Beitrag der Opsine noch den von Transducin oder PDE6 zur Änderung der cGMP-Konzentration.\n\nDie cGMP-gesteuerte Öffnung gehört beim Zapfen zum CNG-Kanal. Kryo-EM unterscheidet CNGA3/CNGB3 im rekombinanten menschlichen Zapfenkanal von CNGA1/CNGB1 im nativen Kanal aus Rinderstäbchen. Der verwendete Streifenbarsch-Fit trennt die Beiträge einzelner Kanaluntereinheiten nicht. In isolierten Mausstäbchen koppeln GCAPs die cGMP-Neubildung durch Guanylatcyclase an sinkendes Calcium und begrenzen so die Lichtantwort (Mendez et al.). Rhodopsinkinase (GRK1) phosphoryliert aktiviertes Rhodopsin, Arrestin beendet dessen Signal. Die jeweiligen Maus-Knockouts verlängern den Stäbchen-Photostrom (Chen et al. und Xu et al.). Diese Rückkopplung und Abschaltung sind im statischen Zapfen-Fit nicht parametrisiert.\n\nIm Pigmentepithel ermöglicht die RPE65-Isomerase die Regeneration des 11-cis-Chromophors (Redmond et al., Maus, und Jacobson et al., Mensch). ABCA4 unterstützt bereits in den Photorezeptor-Außensegmenten das Entfernen retinalhaltiger Lipide aus den Diskmembranen (Quazi et al., rekonstituierter Transportassay). Der Anteil dieser Prozesse an der berechneten Dunkelöffnung ist nicht quantifizierbar. In ON-Bipolarzellen koppelt mGluR6 das Glutamatsignal an TRPM1. Ohne TRPM1 entfällt die simulierte Lichtantwort der Stäbchenbipolarzellen und verändert sich deutlich bei ON-Zapfenbipolarzellen (Morgans et al., Patch-Clamp an Mausretinaschnitten). Melanopsin (OPN4) vermittelt in einer Untergruppe von Ganglienzellen eine intrinsische Lichtantwort zusätzlich zum Eingang aus Stäbchen und Zapfen (Dacey et al., Makakenretina, humane Immunhistochemie zur Lokalisation). Diese innerretinalen Antworten gehen nicht in die gerechnete Öffnung des Zapfenkanals ein.",
     "einordnung_quellen": [
+      {
+        "werk": "Holcman und Korenbrot (2004), Longitudinal Diffusion in Retinal Rod and Cone Outer Segment Cytoplasm",
+        "fundstelle": "Text zu Abb. 7, modellierte humane Dunkelkonzentration",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1304104/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Picones und Korenbrot (1994), Analysis of fluctuations in the cGMP-dependent currents of cone photoreceptor outer segments",
+        "fundstelle": "Abstract, Voltage-Clamp exzidierter Zapfenmembranen des Streifenbarschs und Hill-Fit",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8161689/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Fung, Hurley und Stryer (1981), Flow of information in the light-triggered cyclic nucleotide cascade of vision",
+        "fundstelle": "Abstract und Results, Aktivierung der Phosphodiesterase durch Transducin in rekonstituierten Stäbchenmembranen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6264430/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Nathans et al. (1986), Molecular genetics of human color vision: the genes encoding blue, green, and red pigments",
+        "fundstelle": "Abstract, Sequenzierung der menschlichen Zapfenopsine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2937147/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Neitz und Neitz (2011), The genetics of normal and defective color vision",
+        "fundstelle": "Abschnitt zu den menschlichen Zapfenopsingenen und ihren Spektralbereichen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3075382/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Tikidji-Hamburyan et al. (2017), Rods progressively escape saturation to drive visual responses in daylight conditions",
+        "fundstelle": "Methods, genetically modified mouse lines, Pde6c-Mutante ohne funktionelle Zapfen-PDE",
+        "url": "https://www.nature.com/articles/s41467-017-01816-6",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "The structure of the native CNGA1/CNGB1 CNG channel from bovine retinal rods (2022)",
+        "fundstelle": "Abstract und Kryo-EM-Struktur des nativen Stäbchenkanals aus Rinderretina",
+        "url": "https://www.nature.com/articles/s41594-021-00700-8",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Structure of the human cone photoreceptor cyclic nucleotide-gated channel (2022)",
+        "fundstelle": "Abstract und Abb. 1, Kryo-EM-Struktur des menschlichen CNGA3/CNGB3-Kanals",
+        "url": "https://www.nature.com/articles/s41594-021-00699-y",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Mendez et al. (2001), Role of guanylate cyclase-activating proteins (GCAPs) in setting the flash sensitivity of rod photoreceptors",
+        "fundstelle": "Abstract und Results, Guanylatcyclase-Aktivität und Einzelzellantworten der GCAP-Knockout-Maus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC55558/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Chen et al. (1999), Abnormal photoresponses and light-induced apoptosis in rods lacking rhodopsin kinase",
+        "fundstelle": "Abstract, Lichtantworten und Rhodopsinphosphorylierung der Knockout-Maus",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10097103/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Xu et al. (1997), Prolonged photoresponses in transgenic mouse rods lacking arrestin",
+        "fundstelle": "Abstract, Photoströme einzelner Arrestin-defizienter Mausstäbchen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9333241/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Quazi et al. (2012), ABCA4 is an N-retinylidene-phosphatidylethanolamine and phosphatidylethanolamine importer",
+        "fundstelle": "Abstract und Results, Substrattransport mit rekonstituiertem ABCA4",
+        "url": "https://www.nature.com/articles/ncomms1927",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Morgans et al. (2009), TRPM1 is required for the depolarizing light response in retinal ON-bipolar cells",
+        "fundstelle": "Abstract und Patch-Clamp-Befunde an Mausretinaschnitten",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19861548/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Dacey et al. (2005), Melanopsin-expressing ganglion cells in primate retina signal colour and irradiance and project to the LGN",
+        "fundstelle": "Abb. 1–3, Melanopsin-Lokalisation und intrinsische Lichtantwort",
+        "url": "https://www.nature.com/articles/nature03387",
+        "abrufdatum": "2026-12-26"
+      },
       {
         "werk": "DBCLS, BodyParts3D, ISA-Quelltabelle",
         "fundstelle": "Zeilen FMA58608 (links) und FMA58607 (rechts), Optic part of retina",

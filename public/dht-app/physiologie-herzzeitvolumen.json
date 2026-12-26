@@ -10,7 +10,7 @@
   "kinetik": "mol11Calculations.frank-starling",
   "begruendung": "Bei festem endsystolischem Volumen und fester Frequenz wächst das Herzzeitvolumen linear mit der Füllung. Die Frank-Starling-Kennlinie in kinetik.js verwendet dieselbe affine Form für die Längenabhängigkeit der Kraft. Hier werden stattdessen Ventrikelvolumina bilanziert und Schlagvolumen und Frequenz kombiniert.",
   "formel": "ESV = ESV am Referenzdruck + 0,25 mL/mmHg × ΔMAP | SV = EDV − ESV | HZV = HF × SV / 1000",
-  "einordnung": "In gepoolten Herz-MRT-Daten gesunder Erwachsener betrug das mittlere linksventrikuläre Schlagvolumen in Ruhe 83 mL bei Frauen und 103 mL bei Männern. Die mittlere Ejektionsfraktion lag bei 66 % beziehungsweise 64 %. Der auf die Körperoberfläche bezogene Herzindex hatte Referenzgrenzen von 1,9–3,9 L/min/m² bei Frauen und 1,8–4,2 L/min/m² bei Männern. In der gesunden UK-Biobank-MRT-Stichprobe lag die mittlere Herzfrequenz je nach Altersgruppe bei 67, 69 oder 70 Schlägen/min. Bei gesunden Erwachsenen im Echtzeit-Herz-MRT stieg das mediane Herzzeitvolumen von 5,8 L/min in Ruhe auf 15 L/min am Ende des Fahrradergometertests bis zur Ausbelastung.",
+  "einordnung": "In gepoolten Herz-MRT-Daten gesunder Erwachsener betrug das mittlere linksventrikuläre Schlagvolumen in Ruhe 83 mL bei Frauen und 103 mL bei Männern. Die mittlere Ejektionsfraktion lag bei 66 % beziehungsweise 64 %. Der auf die Körperoberfläche bezogene Herzindex hatte Referenzgrenzen von 1,9–3,9 L/min/m² bei Frauen und 1,8–4,2 L/min/m² bei Männern. In der gesunden UK-Biobank-MRT-Stichprobe lag die mittlere Herzfrequenz je nach Altersgruppe bei 67, 69 oder 70 Schlägen/min. Bei gesunden Erwachsenen im Echtzeit-Herz-MRT stieg das mediane Herzzeitvolumen von 5,8 L/min in Ruhe auf 15 L/min am Ende des Fahrradergometertests bis zur Ausbelastung.\n\nIn einer unabhängigen Ruhe-MRT-Kohorte gesunder Erwachsener wurde der Herzindex aus dem Aortenfluss bestimmt. Er betrug im Alter von 20–29 Jahren 3,3 ± 0,4 L/min/m² und im Alter von 50–59 Jahren 3,0 ± 0,4 L/min/m² (Mittelwert ± SD). Über die gesamte Kohorte lag er im Querschnitt pro höherem Lebensjahrzehnt um 0,08 L/min/m² niedriger. In der MRT-Referenztabelle von Kawel-Boehm et al. lagen die Grenzen des absoluten Ruhe-Herzzeitvolumens bei 2,7–6,3 L/min für Frauen und 3,4–7,8 L/min für Männer.\n\nIn einer weiteren Kohorte gesunder Erwachsener betrug das mit Inertgas-Rückatmung gemessene Herzzeitvolumen bei maximaler Spiroergometrie 11,0 ± 2,0 L/min bei Frauen und 15,3 ± 3,3 L/min bei Männern (Mittelwert ± SD).\n\nDie ICRP-Referenzwerte für ruhende Erwachsene geben für Frauen bzw. Männer folgende Anteile am Herzzeitvolumen an: Nieren 17 bzw. 19 %, Skelettmuskulatur 12 bzw. 17 %, Gehirn jeweils 12 % und Koronargewebe 5 bzw. 4 %. Die Leber erhält insgesamt 27 bzw. 25,5 %, darin enthalten sind jeweils 6,5 % über die Leberarterie. Der portalvenöse Anteil ist bereits durch vorgeschaltete Organe geflossen.",
   "einordnung_quellen": [
     {
       "werk": "Kawel-Boehm et al. (2020), Reference ranges (“normal values”) for cardiovascular magnetic resonance (CMR) in adults and children: 2020 update",
@@ -32,6 +32,34 @@
       "url": "https://doi.org/10.1186/s12968-017-0322-1",
       "abrufdatum": "2026-12-25",
       "spezies": "Mensch"
+    },
+    {
+      "werk": "Carlsson et al. (2012), Cardiac output and cardiac index measured with cardiovascular magnetic resonance in healthy subjects, elite athletes and patients with congestive heart failure",
+      "fundstelle": "Abstract, Methods und Results, aortale Phasenkontrast-MRT, Altersgruppenmittel und jährlicher Querschnittskoeffizient, für das Jahrzehnt mit zehn multipliziert.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22839436/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Kawel-Boehm et al. (2020), Reference ranges (“normal values”) for cardiovascular magnetic resonance (CMR) in adults and children: 2020 update",
+      "fundstelle": "Tabelle 2, Zeile LVCO, Referenzgrenzen für erwachsene Frauen und Männer.",
+      "url": "https://doi.org/10.1186/s12968-020-00683-3",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Reference Values for Peak Exercise Cardiac Output in Healthy Individuals",
+      "fundstelle": "Abstract, Methods und Results, geschlechtsspezifische Spitzenwerte bei maximaler Spiroergometrie mit Inertgas-Rückatmung.",
+      "url": "https://journal.chestnet.org/article/S0012-3692%2817%2930020-X/fulltext",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "ICRP (2002), Basic Anatomical and Physiological Data for Use in Radiological Protection, Publication 89",
+      "fundstelle": "Abschnitt 7.7.2, Absatz 318 und Tabelle der regionalen Blutflüsse, Ruhe-Referenzwerte aus Literaturdaten für erwachsene Frauen und Männer.",
+      "url": "https://doi.org/10.1016/S0146-6453%2803%2900002-2",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
     }
   ],
   "rueckwirkung": [

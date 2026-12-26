@@ -10,7 +10,7 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "Spinale Rückmeldung stabilisiert die Muskellänge. Absteigende Bahnen verändern Sollbewegung und Reflexbereitschaft.",
   "formel": "Muskellänge ↑ → Ia-Entladung ↑ → Aktivierung des Agonisten ↑ → Dehnung ↓",
-  "einordnung": "Soleus-H-Reflex im Oberflächen-EMG: rechts Ø 28,16 ms. Thenar-H-Reflex: Ia 64 m/s, zentral ca. 0,8 ms. α-Motoraxone kurzer Zehenstrecker: 40–54 m/s (Burst-Einheiten).",
+  "einordnung": "Soleus-H-Reflex im Oberflächen-EMG: rechts Ø 28,16 ms. Thenar-H-Reflex: Ia 64 m/s, zentral ca. 0,8 ms. α-Motoraxone kurzer Zehenstrecker: 40–54 m/s (Burst-Einheiten).\n\nBeim mechanisch ausgelösten Achillessehnenreflex betrug die mittlere Soleus-Latenz im Oberflächen-EMG gesunder Personen 35,7 ms, über Ruhe und verschiedene Bahnungsmaneuver gemittelt.\n\nBei der elektrischen Nervenleitmessung an gesunden Erwachsenen lagen die unteren motorischen Referenzgrenzen bei 50 m/s für Medianus und Ulnaris sowie 40 m/s für Tibialis und Fibularis. In einer gesunden malaysischen Stichprobe betrug die sensible Medianus-Leitgeschwindigkeit 54,04 ± 7,02 m/s (Mittelwert ± SD). In einer separaten Referenzkohorte mit antidromer Oberflächenableitung leitete der dorsale Suralisast im Mittel rechts 46,7 und links 46,9 m/s.\n\nMit transkranieller Magnetstimulation und F-Wellen-Methode betrug die mediane zentrale motorische Leitungszeit bei gesunden Erwachsenen 4,4 ms zum M. pronator teres, 10,7 ms zum M. tibialis anterior und 12,3 ms zum M. abductor hallucis.\n\nNach elektrischer Medianusreizung wurde die Zahl der motorischen Einheiten der Thenargruppe je nach Auswertungsmethode auf 130–179 geschätzt. Aus EMG-Volumenleitung, Faserterritorium und Faserdichte wurden bei gesunden Probanden im Mittel 209 Muskelfasern je motorischer Einheit im M. biceps brachii, 329 im M. tibialis anterior und 239 im M. deltoideus geschätzt.",
   "einordnung_quellen": [
     {
       "werk": "Pandey et al. (2024), Soleus Muscle H-reflex: Reference Data of Adult Population From a Tertiary Care Center in India",
@@ -31,6 +31,55 @@
       "fundstelle": "Abstract, EMG einzelner motorischer Einheiten nach proximaler und distaler elektrischer Nervenreizung. Spanne für Einheiten, die bei Willküraktivierung nur hochfrequente Salven abgaben.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/650513/",
       "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Standardization of the Jendrassik maneuver in Achilles tendon tap reflex",
+      "fundstelle": "Methods und Results, Latenz der Soleus-Antwort nach Achillessehnenschlag über alle Versuchsbedingungen.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6133913/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Electrodiagnostic reference data for motor nerve conduction studies in Saudi Arabia",
+      "fundstelle": "Abstract, Results, untere Leitgeschwindigkeitsgrenzen der vier motorischen Nerven bei gesunden Erwachsenen.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8015621/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Nerve Conduction Study Among Healthy Malays",
+      "fundstelle": "Methods und Results, mittlere sensible Medianus-Leitgeschwindigkeit mit Standardabweichung bei gesunden Probanden.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3349480/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Normative reference values for the dorsal sural nerve derived from a large multicenter cohort",
+      "fundstelle": "Abstract, Methods und Results, beidseitige antidrome Messung mit Oberflächenelektroden bei gesunden Erwachsenen.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8473014/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Height-adjusted reference limits for central motor conduction time using transcranial magnetic stimulation in healthy adults",
+      "fundstelle": "Methods, F-Wellen-Methode, und Discussion, Medianwerte nach Zielmuskel.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814611/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Methods for estimating the number of motor units in human muscles",
+      "fundstelle": "Abstract, Schätzspanne für die Thenargruppe nach Korrektur für Signalauslöschung bei Summation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2252361/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Gath und Stålberg (1981), In situ measurement of the innervation ratio of motor units in human muscles",
+      "fundstelle": "Abstract, Volumenleitungsmessungen und daraus geschätzte mittlere Muskelfaserzahl je motorischer Einheit.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7262230/",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     }
   ],

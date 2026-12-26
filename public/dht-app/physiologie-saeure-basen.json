@@ -8,13 +8,48 @@
   "beziehungsart": "Verhältnis zweier Gegenspieler",
   "begruendung": "Der pH folgt dem Logarithmus des Verhältnisses von Bikarbonat zu gelöstem CO₂. Bei konstanten übrigen Größen wirken Zähler und Nenner entgegengesetzt.",
   "formel": "pH = pK′ + log₁₀([HCO₃⁻] / (α × PaCO₂))",
-  "einordnung": "Für menschliches arterielles Blut gelten als übliche Referenzbereiche pH 7,35–7,45, PaCO₂ 35–45 mmHg und Bikarbonat 22–26 mmol/L. Der apparente pK′ des Bikarbonatpuffers im Blutgasmodell beträgt 6,1.",
+  "einordnung": "Für menschliches arterielles Blut gelten als übliche Referenzbereiche pH 7,35–7,45, PaCO₂ 35–45 mmHg und Bikarbonat 22–26 mmol/L.\n\nFür Erwachsene wird die tägliche Produktion der flüchtigen Säurekomponente auf rund 15.000 mmol CO₂ geschätzt. Die endogene Bildung nichtflüchtiger Säuren beträgt netto rund 40 mmol pro Tag. Zusammen mit typischer westlicher Kost und intestinalem Alkaliverlust ergibt die physiologische Bilanz etwa 70 mmol nichtflüchtige Säurelast pro Tag. In einer kontrollierten Ernährungsstudie an gesunden Erwachsenen betrug die im Sammelurin gemessene renale Nettosäureausscheidung bei laktovegetarischer Kost 24,1 ± 10,7 und bei proteinreicher Kost 135,5 ± 16,4 mmol H⁺-Äquivalente pro Tag (Mittelwert ± Standardabweichung).\n\nFür menschliches Blut schätzt Gilberts Modell die chemischen Beiträge pro Liter Blutplasma und pH-Einheit auf 16,2 mmol H⁺-Äquivalente für die Erythrozytenphase, 5,0 für Plasmaproteine, 0,4 für Plasmaphosphat und 2,6 für Plasmabikarbonat. Die Tabelle weist die zusätzliche Pufferwirkung des CO₂-Gasaustauschs gesondert aus.",
   "einordnung_quellen": [
     {
       "werk": "Trevor Allison, Blood Gases Made Easy (IFCC TF-POCT, 2015)",
       "fundstelle": "Folie 11, Referenzbereiche und apparenter pK′ in der Henderson–Hasselbalch-Gleichung",
       "url": "https://cms.ifcc.org/media/406973/TREVOR_ALLISON_PoCT_2015_MX.pdf#page=11",
       "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Verma und Roach, The interpretation of arterial blood gases (2010)",
+      "fundstelle": "Box 1, Referenzintervalle für arterielle Blutgasproben",
+      "url": "https://doi.org/10.18773/austprescr.2010.059",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Determinants of blood pH in health and disease",
+      "fundstelle": "Abschnitt Carbon dioxide, physiologische Abschätzung der täglichen CO₂-Produktion beim Menschen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC137247/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Mathematical modeling of acid-base physiology",
+      "fundstelle": "Abschnitt zur Bilanz nichtflüchtiger Säuren, 40 mmol/Tag aus Metabolismus und 70 mmol/Tag nach Einrechnung von Ernährung und intestinalem Alkaliverlust",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666298/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Estimation of the renal net acid excretion by adults consuming diets containing variable amounts of protein (1994)",
+      "fundstelle": "Abstract, analytisch bestimmte Nettosäureausscheidung für laktovegetarische und proteinreiche Diät, Sammelurin der letzten 48 Stunden der jeweiligen Diätphase",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8198060/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Gilbert, Buffering of Blood Plasma (1960)",
+      "fundstelle": "Tabelle 1, Humanblutmodell und chemische Komponenten des Pufferwerts in mEq je Liter Plasma und pH-Einheit",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2604138/",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     }
   ],
@@ -185,7 +220,7 @@
   ],
   "molekularkette": {
     "label": "Bicarbonatpuffer und arterieller pH",
-    "einordnung": "Die Henderson–Hasselbalch-Gleichung berechnet den arteriellen pH aus dem Verhältnis von Plasma-Bikarbonat zu gelöstem CO₂. Der Regler variiert PaCO₂ bei festem Bikarbonat. Die Pufferbasen umfassen Bikarbonat und protonenbindende Formen der Nichtbikarbonatpuffer, vor allem Proteine und in kleinerem Umfang Phosphat. Ihre Konzentrationssumme und die Pufferkapazität sind verschiedene Größen. Im offenen System kann die Lunge das bei der Bikarbonatpufferung entstehende CO₂ abatmen. Bei der Titration menschlicher Blutproben im geschlossenen System dominiert dagegen Hämoglobin. Für menschliches Vollblut wird sein Anteil unter diesen Bedingungen auf etwa 65 % der Pufferkapazität geschätzt. Organische und anorganische Phosphate sind kleinere erythrozytäre Puffer. Ein fester Prozentanteil von Bikarbonat oder Phosphat am arteriellen pH ist nicht belegt. In systemischen Kapillaren beschleunigt die erythrozytäre Carboanhydrase einschließlich CA II die reversible CO₂-Hydratation. AE1 tauscht Bikarbonat gegen Chlorid, Hämoglobin bindet einen Teil der frei werdenden Protonen. In den Lungenkapillaren läuft der Austausch in Gegenrichtung und CO₂ gelangt durch Kapillarendothel, Interstitium und Alveolarepithel in die Alveolen beider Lungen. In morphometrisch untersuchten normalen menschlichen Lungenpräparaten bedeckten die dünnen Typ-I-Pneumozyten 93 % der Alveolaroberfläche. Das ist ein Flächenanteil. Getrennte Anteile von Endothel, Pneumozyten und einzelnen Lungenabschnitten am arteriellen pH sind nicht belegt. In beiden Nieren gewinnen die Epithelzellen des gewundenen und geraden proximalen Tubulus zusammen den größten Teil des filtrierten Bikarbonats zurück. Die nephronphysiologische Übersicht von Imenez Silva und Mohebbi nennt etwa 70–80 % proximal, 10–15 % im dicken aufsteigenden Henle-Schenkel, 4–6 % im distalen gewundenen Tubulus und den Rest im Sammelrohr. Das sind zusammengefasste Segmentabschätzungen ohne einheitliches menschliches Messpräparat. Eine weitere Aufteilung innerhalb des proximalen Tubulus ist damit nicht belegt. Im Sammelrohr sezernieren α-Schaltzellen Protonen und geben Bikarbonat ans Blut ab. β-Schaltzellen und Pendrin-positive Nicht-A/Nicht-B-Schaltzellen vermitteln Bikarbonatsekretion ins Lumen. Die Pendrin-Abhängigkeit wurde an isoliert perfundierten kortikalen Sammelrohren alkalibelasteter Mäuse untersucht. Separate quantitative Beiträge dieser Schaltzelltypen beim Menschen sind nicht belegt. Proximale Ammoniagenese und distale Ausscheidung von Ammonium und titrierbarer Säure ermöglichen die Neubildung von Bikarbonat. Phosphat bindet dabei Protonen im Tubuluslumen. Die respiratorische Antwort auf eine metabolische Azidose senkt PaCO₂ über erhöhte alveoläre Ventilation, klinisch mit voller Ausprägung nach etwa 12–24 Stunden. Bei gesunden erwachsenen Männern stieg die renale Ammoniumausscheidung nach oraler Ammoniumchloridbelastung über mehrere Tage. Auch die renale Anpassung an anhaltendes CO₂ ist langsamer: Für die Einstellung des neuen Gleichgewichts nach 3–5 Tagen stammen die kontrollierten Zeitverlaufsdaten von Hunden unter CO₂-Exposition. Die Kette enthält keine dynamische Kompensation und liefert keine Aufteilung des pH auf Lunge, Niere und Erythrozyten.",
+    "einordnung": "Die Henderson–Hasselbalch-Gleichung berechnet den arteriellen pH aus dem Verhältnis von Plasma-Bikarbonat zu gelöstem CO₂. Der Regler variiert PaCO₂ bei festem Bikarbonat. Die Pufferbasen umfassen Bikarbonat und protonenbindende Formen der Nichtbikarbonatpuffer, vor allem Proteine und in kleinerem Umfang Phosphat. Ihre Konzentrationssumme und die Pufferkapazität sind verschiedene Größen. Im offenen System kann die Lunge das bei der Bikarbonatpufferung entstehende CO₂ abatmen. Bei der Titration menschlicher Blutproben im geschlossenen System dominiert dagegen Hämoglobin. Für menschliches Vollblut wird sein Anteil unter diesen Bedingungen auf etwa 65 % der Pufferkapazität geschätzt. Organische und anorganische Phosphate sind kleinere erythrozytäre Puffer. Ein fester Prozentanteil von Bikarbonat oder Phosphat am arteriellen pH ist nicht belegt. In systemischen Kapillaren beschleunigt die erythrozytäre Carboanhydrase einschließlich CA II die reversible CO₂-Hydratation. AE1 tauscht Bikarbonat gegen Chlorid, Hämoglobin bindet einen Teil der frei werdenden Protonen. In den Lungenkapillaren läuft der Austausch in Gegenrichtung und CO₂ gelangt durch Kapillarendothel, Interstitium und Alveolarepithel in die Alveolen beider Lungen. In morphometrisch untersuchten normalen menschlichen Lungenpräparaten bedeckten die dünnen Typ-I-Pneumozyten 93 % der Alveolaroberfläche. Das ist ein Flächenanteil. Getrennte Anteile von Endothel, Pneumozyten und einzelnen Lungenabschnitten am arteriellen pH sind nicht belegt. In beiden Nieren gewinnen die Epithelzellen des gewundenen und geraden proximalen Tubulus zusammen den größten Teil des filtrierten Bikarbonats zurück. Die nephronphysiologische Übersicht von Imenez Silva und Mohebbi nennt etwa 70–80 % proximal, 10–15 % im dicken aufsteigenden Henle-Schenkel, 4–6 % im distalen gewundenen Tubulus und den Rest im Sammelrohr. Das sind zusammengefasste Segmentabschätzungen ohne einheitliches menschliches Messpräparat. Eine weitere Aufteilung innerhalb des proximalen Tubulus ist damit nicht belegt. Im Sammelrohr sezernieren α-Schaltzellen Protonen und geben Bikarbonat ans Blut ab. β-Schaltzellen und Pendrin-positive Nicht-A/Nicht-B-Schaltzellen vermitteln Bikarbonatsekretion ins Lumen. Die Pendrin-Abhängigkeit wurde an isoliert perfundierten kortikalen Sammelrohren alkalibelasteter Mäuse untersucht. Separate quantitative Beiträge dieser Schaltzelltypen beim Menschen sind nicht belegt. Proximale Ammoniagenese und distale Ausscheidung von Ammonium und titrierbarer Säure ermöglichen die Neubildung von Bikarbonat. Phosphat bindet dabei Protonen im Tubuluslumen. Die respiratorische Antwort auf eine metabolische Azidose senkt PaCO₂ über erhöhte alveoläre Ventilation, klinisch mit voller Ausprägung nach etwa 12–24 Stunden. Bei gesunden erwachsenen Männern stieg die renale Ammoniumausscheidung nach oraler Ammoniumchloridbelastung über mehrere Tage. Auch die renale Anpassung an anhaltendes CO₂ ist langsamer: Für die Einstellung des neuen Gleichgewichts nach 3–5 Tagen stammen die kontrollierten Zeitverlaufsdaten von Hunden unter CO₂-Exposition. Die Kette enthält keine dynamische Kompensation und liefert keine Aufteilung des pH auf Lunge, Niere und Erythrozyten.\n\nIm proximalen Tubulusepithel liefert apikaler NHE3 (SLC9A3) Protonen für die luminale Umwandlung von Bikarbonat durch CA IV. Zytosolische CA II bildet Bikarbonat zurück, das über basolaterales NBCe1 (SLC4A4) das Epithel verlässt. Diese aufeinanderfolgenden Schritte lassen sich anhand der Segmentbilanz nicht in einzelne Proteinanteile zerlegen (Do et al., Abb. 1). In A-Schaltzellen treibt die apikale V-ATPase die Protonensekretion, basolaterales AE1 (SLC4A1) gibt Bikarbonat ans Blut ab. In B-Schaltzellen transportiert apikales Pendrin (SLC26A4) Bikarbonat ins Lumen (Do et al., Abb. 1). Pathogene Varianten in ATP6V1B1 oder SLC4A1 können beim Menschen eine distale renale tubuläre Azidose verursachen (GeneReviews, molekulare Pathogenese). Die klinische Genetik belegt die Bedeutung der beiden Transportwege; ihre Anteile am normalen arteriellen pH bleiben unbestimmt.\n\nPhosphatabhängige Glutaminase leitet im proximalen Tubulus die Ammoniagenese aus Glutamin ein (Do et al., Abb. 2). Im Sammelrohr trägt RhCG zur NH₃-Sekretion bei. Bei isoliert mikroperfundierten Sammelrohren von Mäusen war die transepitheliale NH₃-Permeabilität nach vollständigem Rhcg-Verlust gegenüber Kontrollen um 80 % vermindert (Bourgeois et al.). Das quantifiziert den Einfluss auf die Permeabilität des Mauspräparats. Die Aufteilung der menschlichen Ammoniakausscheidung auf Sammelrohrzelltypen bleibt unbestimmt.\n\nDie Mausversuche trennen zwei Regelkreise für den CO₂-Abtransport. In zentralen chemosensitiven Neuronen des retrotrapezoiden Kerns wirken der Protonenrezeptor GPR4 und der pH-abhängige Kaliumkanal TASK-2 parallel. Ihr gemeinsamer Verlust hob die ventilatorische CO₂-Antwort nahezu auf (Kumar et al.). Im peripheren Glomus caroticum schwächte der Verlust von TASK-1 den afferenten Reizantwortanstieg bei Hypoxie oder Hyperkapnie. Der zusätzliche Verlust von TASK-3 verminderte diesen Anstieg nicht weiter (Trapp et al., Maus und isoliertes Karotiskörperpräparat). Die relativen Beiträge der zentralen und peripheren Chemorezeptoren zum menschlichen Beispiel-pH sind damit nicht bestimmt.",
     "einordnung_quellen": [
       {
         "werk": "Allison, Blood Gases Made Easy (2015)",
@@ -264,6 +299,36 @@
         "fundstelle": "Einleitung, kontrollierte Zeitverlaufsdaten an Hunden; Methoden der Humanstudie im stabilen Gleichgewicht",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6127438/pdf/#page=2",
         "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Do, Vasquez und Soleimani, Metabolic Alkalosis Pathogenesis, Diagnosis, and Treatment: Core Curriculum 2022",
+        "fundstelle": "Abb. 1–2 und Legenden: proximale Ammoniagenese, proximaler Tubulus, V-ATPase und AE1 in A-Schaltzellen, Pendrin in B-Schaltzellen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10947768/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "GeneReviews, Hereditary Distal Renal Tubular Acidosis",
+        "fundstelle": "Abschnitte Genetic counseling und Molecular Pathogenesis: humane ATP6V1B1- und SLC4A1-Varianten",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31600044/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Bourgeois et al., Haploinsufficiency of the ammonia transporter Rhcg predisposes to chronic acidosis (2013)",
+        "fundstelle": "Abstract, Mikroperfusion von Maus-Sammelrohren: NH₃-Permeabilität bei Rhcg-Verlust",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23281477/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Kumar et al., Regulation of breathing by CO₂ requires the proton-activated receptor GPR4 in retrotrapezoid nucleus neurons (2015)",
+        "fundstelle": "Abstract, Mausversuch: CO₂-Antwort nach Verlust von GPR4 und TASK-2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26068853/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Trapp et al., A role for TASK-1 (KCNK3) channels in the chemosensory control of breathing (2008)",
+        "fundstelle": "Abstract, Ventilation und afferente Entladung am Karotiskörperpräparat von Knockout-Mäusen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18753386/",
+        "abrufdatum": "2026-12-26"
       }
     ],
     "rechenweg": [

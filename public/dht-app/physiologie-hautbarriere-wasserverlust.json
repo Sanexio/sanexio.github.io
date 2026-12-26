@@ -9,7 +9,7 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "Die Hornschicht begrenzt den passiven Wasserfluss nach außen. Korneozyten liegen in einer Matrix aus geordneten Lipidlamellen mit Ceramiden, Cholesterin und freien Fettsäuren.",
   "formel": "Transepidermaler Wasserverlust (TEWL) = passiver Wasserfluss pro Hautfläche",
-  "einordnung": "Bei gesunden Erwachsenen ergab konfokale Raman-Spektroskopie in vivo eine mittlere scheinbare Hornschichtdicke von 16,8 µm an der Wange, 22,6 µm am volaren Unterarm, 29,3 µm am Handrücken und 173,0 µm an der Handfläche. In Safranin-gefärbten Kryoschnitten normaler menschlicher Haut zählte man im Mittel 9 Zelllagen im Gesicht, 10 am Hals, 12 an der Kopfhaut, 13 am Rumpf, 15 an den Extremitäten und 47 an Handflächen und Fußsohlen zusammen.\n\nKonfokale Raman-Profile gesunder menschlicher Haut in vivo zeigten am volaren Arm einen Anstieg des Wassergehalts von etwa 30 Gewichtsprozent an der Oberfläche auf etwa 65 Gewichtsprozent in rund 15 µm Tiefe. Am Daumenballen stieg der Wassergehalt im Übergang zur lebenden Epidermis in 80–120 µm Tiefe von etwa 40 auf 60 Gewichtsprozent.\n\nBei gesunden Erwachsenen schätzten Lamke et al. den unmerklichen Wasserverlust über die gesamte Haut aus lokalen Wasserdampfdruckgradienten. Für eine unbekleidete Person in Ruhe mit 1,75 m² Körperoberfläche ergab die Hochrechnung bei 30 % relativer Luftfeuchte im Mittel 381 ml/Tag bei 22 °C, 526 ml/Tag bei 27 °C und 695 ml/Tag bei 30 °C.",
+  "einordnung": "Bei gesunden Erwachsenen ergab konfokale Raman-Spektroskopie in vivo eine mittlere scheinbare Hornschichtdicke von 16,8 µm an der Wange, 22,6 µm am volaren Unterarm, 29,3 µm am Handrücken und 173,0 µm an der Handfläche. In Safranin-gefärbten Kryoschnitten normaler menschlicher Haut zählte man im Mittel 9 Zelllagen im Gesicht, 10 am Hals, 12 an der Kopfhaut, 13 am Rumpf, 15 an den Extremitäten und 47 an Handflächen und Fußsohlen zusammen.\n\nKonfokale Raman-Profile gesunder menschlicher Haut in vivo zeigten am volaren Arm einen Anstieg des Wassergehalts von etwa 30 Gewichtsprozent an der Oberfläche auf etwa 65 Gewichtsprozent in rund 15 µm Tiefe. Am Daumenballen stieg der Wassergehalt im Übergang zur lebenden Epidermis in 80–120 µm Tiefe von etwa 40 auf 60 Gewichtsprozent.\n\nBei gesunden Erwachsenen schätzten Lamke et al. den unmerklichen Wasserverlust über die gesamte Haut aus lokalen Wasserdampfdruckgradienten. Für eine unbekleidete Person in Ruhe mit 1,75 m² Körperoberfläche ergab die Hochrechnung bei 30 % relativer Luftfeuchte im Mittel 381 ml/Tag bei 22 °C, 526 ml/Tag bei 27 °C und 695 ml/Tag bei 30 °C.\n\nBei menschlichen Freiwilligen lag der mittlere Oberflächen-pH am volaren Unterarm nach 24 Stunden ohne Duschen und ohne Kosmetik unter 5. Für die gesamte normale menschliche Epidermis schätzten Weinstein et al. die mittlere Erneuerungszeit im kinetischen Modell auf 39 Tage. In die Schätzung gingen Markierungsdaten normaler menschlicher Haut und eine aus Literatur und menschlichen Hauttransplantaten auf Nacktmäusen abgeleitete Wachstumsfraktion ein.\n\nIn einer In-vivo-Messreihe an gesunden menschlichen Studierenden betrug der mittlere transepidermale Wasserverlust im Mai 4,06 g/(m²·h) an der Stirn und 3,76 g/(m²·h) am linken Handrücken. Beide Werte stammen aus demselben Messprotokoll.",
   "einordnung_quellen": [
     {
       "werk": "Egawa, Hirao und Takahashi (2007), In vivo estimation of stratum corneum thickness from water concentration profiles obtained with Raman spectroscopy",
@@ -38,6 +38,27 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/616059/",
       "abrufdatum": "2026-12-25",
       "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Lambers et al. (2006), Natural skin surface pH is on average below 5, which is beneficial for its resident flora",
+      "fundstelle": "Abstract und Abb. 1 · pH am volaren Unterarm in vivo vor und nach 24 Stunden ohne Duschen und Kosmetik.",
+      "url": "https://doi.org/10.1111/j.1467-2494.2006.00344.x",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Weinstein, McCullough und Ross (1984), Cell proliferation in normal epidermis",
+      "fundstelle": "Abstract · Markierungsindex, Wachstumsschätzung und kinetisches Modell der epidermalen Erneuerung.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6725985/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (normale Epidermis und menschliche Hautxenografts auf Nacktmäusen)"
+    },
+    {
+      "werk": "Quantitative evaluation of skin barrier function using water evaporation time related to transepidermal water loss (2022)",
+      "fundstelle": "Experiment 2, Tab. 2 · regionale TEWL-Mittelwerte im Mai, Stirn und linker Handrücken gesunder Studierender in vivo.",
+      "url": "https://doi.org/10.1111/srt.13242",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
     }
   ],
   "messwerte": [

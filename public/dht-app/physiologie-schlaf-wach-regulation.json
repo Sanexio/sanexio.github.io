@@ -9,7 +9,7 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Die zirkadiane Phase und der mit Wachzeit anwachsende Schlafdruck wirken zusammen.",
   "formel": "Wachzeit ↑ → Schlafdruck ↑. NREM-Schlaf → Schlafdruck ↓. Licht → Phasenverschiebung nach Tageszeit",
-  "einordnung": "Bei 30 gesunden Erwachsenen betrug die Schlafdauer in der Labor-Polysomnografie im Mittel 413,7 Minuten. Von der Gesamtschlafzeit entfielen im Mittel 14,3 % auf N1, 52,4 % auf N2, 14,0 % auf N3 und 19,3 % auf REM. In einer größeren polysomnografischen Stichprobe gesunder Erwachsener nahm der Tiefschlafanteil (N3) mit dem Alter ab.\n\nIn einer separaten Laborstudie mit gesunden Teilnehmenden dauerte ein NREM-REM-Zyklus im Median 96 Minuten. Bei gesunden jungen Erwachsenen begann der im Speichel unter schwachem Licht gemessene Melatoninanstieg im Mittel rund zwei Stunden vor dem per Aktigrafie ermittelten Einschlafen bei festem Schlafplan.",
+  "einordnung": "Bei 30 gesunden Erwachsenen betrug die Schlafdauer in der Labor-Polysomnografie im Mittel 413,7 Minuten. Von der Gesamtschlafzeit entfielen im Mittel 14,3 % auf N1, 52,4 % auf N2, 14,0 % auf N3 und 19,3 % auf REM. In einer größeren polysomnografischen Stichprobe gesunder Erwachsener nahm der Tiefschlafanteil (N3) mit dem Alter ab.\n\nIn einer separaten Laborstudie mit gesunden Teilnehmenden dauerte ein NREM-REM-Zyklus im Median 96 Minuten. Bei gesunden jungen Erwachsenen begann der im Speichel unter schwachem Licht gemessene Melatoninanstieg im Mittel rund zwei Stunden vor dem per Aktigrafie ermittelten Einschlafen bei festem Schlafplan.\n\nEine Metaanalyse objektiver Schlafmessungen bei Gesunden ergab für Erwachsene pro Altersdekade rund 10 Minuten weniger Gesamtschlaf und rund 2 Prozentpunkte weniger Tiefschlaf nach der damaligen Stadieneinteilung. Die Anteile der Stadien 1 und 2 nahmen mit dem Alter zu, der REM-Anteil nahm ab. Bei konstanten Laborbedingungen lag der Tiefpunkt der kontinuierlich gemessenen Körperkerntemperatur bei älteren Erwachsenen im Mittel zu einer früheren Uhrzeit als bei jungen Männern, relativ zur gewohnten Aufwachzeit jedoch später.",
   "einordnung_quellen": [
     {
       "werk": "Schneider et al. (2025), Multimodal assessment of sleep-wake perception in insomnia disorder",
@@ -36,6 +36,20 @@
       "werk": "Sletten et al. (2010), Timing of Sleep and Its Relationship with the Endogenous Melatonin Rhythm",
       "fundstelle": "Methods, Laboratory protocol und Results, Tab. 1 und Abb. 2B: Melatoninanstieg im Speichel relativ zum aktigrafisch erfassten Einschlafen unter festem Schlafplan.",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008942/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Ohayon et al. (2004), Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals",
+      "fundstelle": "Results, Age Trends for Adults, S. 1258 und Abb. 1: Gesamtschlafzeit und Anteile der Schlafstadien aus objektiven Schlafaufzeichnungen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15586779/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Duffy et al. (1998), Later endogenous circadian temperature nadir relative to an earlier wake time in older people",
+      "fundstelle": "Abstract und Results, Experiment 1: kontinuierliche Körperkerntemperatur unter konstanter Routine und relativer Zeitpunkt des Minimums.",
+      "url": "https://doi.org/10.1152/ajpregu.1998.275.5.R1478",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     }

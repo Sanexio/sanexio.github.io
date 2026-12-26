@@ -9,7 +9,7 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Die Niere steigert bei geringerer Gewebesauerstoffversorgung die EPO-Freisetzung. Die Bildung neuer Zellen wirkt mit Verzögerung.",
   "formel": "Renale O₂-Verfügbarkeit ↓ → HIF-Stabilisierung ↑ → EPO ↑ → Erythropoese ↑",
-  "einordnung": "Bei Erwachsenen werden täglich rund 200 Milliarden Erythrozyten ersetzt. Dazu benötigt die Erythropoese täglich etwa 20–25 mg Eisen, überwiegend aus dem Recycling alter Erythrozyten. Bei Gesunden ergab der CO-Atemtest nach Levitt eine mittlere Erythrozytenlebensdauer von 126 ± 26 Tagen.\n\nIn Vollblut gesunder Erwachsener in Barcelona lagen die Hämoglobin-Referenzintervalle bei 137,4–164,7 g/L für Männer und 120,0–146,8 g/L für Frauen (Sysmex XN). Die Durchflusszytometrie mit BD Retic-Count ergab bei gesunden Erwachsenen für Retikulozyten im Blut ein zentrales 95-%-Intervall von 0,92–2,71 % bei Männern und 0,61–2,20 % bei Frauen.\n\nIn der Differenzierungskultur aus adulten menschlichen CD34⁺-Vorläufern wurde das Proerythroblasten- beziehungsweise basophile Stadium an Tag 7 und das Retikulozytenstadium an Tag 16 beobachtet. Der Abstand von 9 Tagen beschreibt den Ablauf dieser Kultur.",
+  "einordnung": "Bei Erwachsenen werden täglich rund 200 Milliarden Erythrozyten ersetzt. Dazu benötigt die Erythropoese täglich etwa 20–25 mg Eisen, überwiegend aus dem Recycling alter Erythrozyten. Bei Gesunden ergab der CO-Atemtest nach Levitt eine mittlere Erythrozytenlebensdauer von 126 ± 26 Tagen.\n\nIn Vollblut gesunder Erwachsener in Barcelona lagen die Hämoglobin-Referenzintervalle bei 137,4–164,7 g/L für Männer und 120,0–146,8 g/L für Frauen (Sysmex XN). Die Durchflusszytometrie mit BD Retic-Count ergab bei gesunden Erwachsenen für Retikulozyten im Blut ein zentrales 95-%-Intervall von 0,92–2,71 % bei Männern und 0,61–2,20 % bei Frauen.\n\nIn der Differenzierungskultur aus adulten menschlichen CD34⁺-Vorläufern wurde das Proerythroblasten- beziehungsweise basophile Stadium an Tag 7 und das Retikulozytenstadium an Tag 16 beobachtet. Der Abstand von 9 Tagen ist aus der Differenz zwischen Kulturtag 16 und Kulturtag 7 abgeleitet (Yu et al., Abb. 1A).",
   "einordnung_quellen": [
     {
       "werk": "Ganz (2012), Macrophages and Systemic Iron Homeostasis",
@@ -47,8 +47,8 @@
       "spezies": "Mensch"
     },
     {
-      "werk": "High Resolution Methylome Analysis Reveals Widespread Functional Hypomethylation during Adult Human Erythropoiesis (2013)",
-      "fundstelle": "Results, Abb. 1 · Differenzierungsstadien an Kulturtag 7 und 16",
+      "werk": "Yu et al. (2013), High Resolution Methylome Analysis Reveals Widespread Functional Hypomethylation during Adult Human Erythropoiesis",
+      "fundstelle": "Results, Abb. 1A · Differenzierungsstadien an Kulturtag 7 und 16",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3610956/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
@@ -202,7 +202,7 @@
   ],
   "molekularkette": {
     "label": "Sauerstoffsensor, EPO-Signal und Eisenversorgung",
-    "einordnung": "Bei Erwachsenen überwiegt die Niere als EPO-Quelle. In transgenen Mäusen, die menschliches EPO exprimierten, lag die renale Expression in peritubulären Interstitialzellen und die hepatische Expression unter Anämie in Hepatozyten. In kultivierten CD133⁺-Zellen aus menschlichen Nieren verstärkten Hypoxie und PHD-Hemmung die EPO-Bildung über HIF-2α. Nach beidseitiger Nephrektomie blieb beim Menschen eine extrarenale EPO-Antwort nachweisbar. Eine prozentuale Aufteilung zwischen Niere und Leber bei gesunden Erwachsenen ist durch diese Befunde nicht belegt. Im roten Knochenmark entstehen aus frühen BFU-E die späteren, EPO-abhängigen CFU-E. Beim Menschen werden BFU-E- und CFU-E-Kolonien üblicherweise nach rund 14 bzw. 7 Tagen in Kultur ausgezählt. Diese Zeiten bezeichnen die Kolonieassays. Aus menschlichen Vorläufern kultivierte Proerythroblasten proliferierten über 4 Tage bis zu späten Erythroblastenstadien. In primärem menschlichem Knochenmark entfielen von den kernhaltigen Erythroblasten 3,6 % auf Proerythroblasten, 7,2 % auf frühe und 15,2 % auf späte basophile, 28 % auf polychromatische und 46 % auf orthochromatische Erythroblasten. Für den Retikulozyten nach der Entkernung gibt die Studie an isolierten menschlichen Markretikulozyten eine gesamte Reifungszeit von 48–72 Stunden an. Junge Retikulozyten tragen noch CD71 und verlieren es bei der Reifung. Die Beiträge einzelner Stadien zur Transferrinsättigung sind damit nicht quantifiziert. Bei Mäusen nach Blutverlust bilden Erythroblasten Erythroferron, das die Hepcidinbildung in Hepatozyten drosselt. Hepcidin begrenzt den Ferroportin-vermittelten Eisenexport, unter anderem aus Rotpulpa-Makrophagen der Milz, die Eisen aus alten Erythrozyten zurückgewinnen. Die relative Aufteilung dieses Recyclings zwischen Milz, Leber und Knochenmark ist für das menschliche Rechenbeispiel nicht belegt. Die Rechnung gibt den EPO-Serumwert in anderer Einheit und die Sättigung des Serumtransferrins aus. Beide Beispiele liegen innerhalb der jeweiligen Humanserum-Referenzintervalle von Labcorp und Mayo.",
+    "einordnung": "Bei Erwachsenen überwiegt die Niere als EPO-Quelle. In transgenen Mäusen, die menschliches EPO exprimierten, lag die renale Expression in peritubulären Interstitialzellen und die hepatische Expression unter Anämie in Hepatozyten. In kultivierten CD133⁺-Zellen aus menschlichen Nieren verstärkten Hypoxie und PHD-Hemmung die EPO-Bildung über HIF-2α. Nach beidseitiger Nephrektomie blieb beim Menschen eine extrarenale EPO-Antwort nachweisbar. Eine prozentuale Aufteilung zwischen Niere und Leber bei gesunden Erwachsenen ist durch diese Befunde nicht belegt. Im roten Knochenmark entstehen aus frühen BFU-E die späteren, EPO-abhängigen CFU-E. Beim Menschen werden BFU-E- und CFU-E-Kolonien üblicherweise nach rund 14 bzw. 7 Tagen in Kultur ausgezählt. Diese Zeiten bezeichnen die Kolonieassays. Aus menschlichen Vorläufern kultivierte Proerythroblasten proliferierten über 4 Tage bis zu späten Erythroblastenstadien. In primärem menschlichem Knochenmark entfielen von den kernhaltigen Erythroblasten 3,6 % auf Proerythroblasten, 7,2 % auf frühe und 15,2 % auf späte basophile, 28 % auf polychromatische und 46 % auf orthochromatische Erythroblasten. Für den Retikulozyten nach der Entkernung gibt die Studie an isolierten menschlichen Markretikulozyten eine gesamte Reifungszeit von 48–72 Stunden an. Junge Retikulozyten tragen noch CD71 und verlieren es bei der Reifung. Die Beiträge einzelner Stadien zur Transferrinsättigung sind damit nicht quantifiziert. Bei Mäusen nach Blutverlust bilden Erythroblasten Erythroferron, das die Hepcidinbildung in Hepatozyten drosselt. Hepcidin begrenzt den Ferroportin-vermittelten Eisenexport, unter anderem aus Rotpulpa-Makrophagen der Milz, die Eisen aus alten Erythrozyten zurückgewinnen. Die relative Aufteilung dieses Recyclings zwischen Milz, Leber und Knochenmark ist für das menschliche Rechenbeispiel nicht belegt. Die Rechnung gibt den EPO-Serumwert in anderer Einheit und die Sättigung des Serumtransferrins aus. Beide Beispiele liegen innerhalb der jeweiligen Humanserum-Referenzintervalle von Labcorp und Mayo.\n\nDie renale Sauerstoffantwort beruht auf der PHD2-abhängigen Kontrolle von HIF-2α. In einer menschlichen Familie ging eine aktivierende EPAS1-Variante mit Erythrozytose einher und verminderte im Funktionsassay die Hydroxylierung von HIF-2α. In weiteren menschlichen Fällen waren funktionsmindernde EGLN1-Varianten mit Erythrozytose assoziiert. In der Maus wurde die durch eine Phd2-Knock-in-Variante ausgelöste Erythrozytose durch Verminderung der Hif2a-Gendosis aufgehoben. Im Knochenmark signalisiert EPO an erythroide Vorläufer über EPOR und JAK2. Erworbene JAK2-V617F-Varianten bei menschlicher Polycythaemia vera zeigen die Bedeutung der Signalstärke. In Zellassays aktivierte die Variante das Signal konstitutiv, und nach Transplantation entsprechend transduzierten Knochenmarks entwickelten Empfängermäuse Erythrozytose. Bei menschlicher HIF2A-assoziierter kongenitaler Erythrozytose wurden erhöhtes Erythroferron und supprimiertes Hepcidin beobachtet. Die Anteile dieser Regulationswege am EPO- oder Transferrinsättigungsbeispiel sind nicht quantifiziert.\n\nIm Erythroblasten unterstützt GATA1 die Differenzierung. Eine humane GATA1-Variante ging mit familiärer Dyserythropoese einher und verhinderte im murinen G1E-Zellmodell die Wiederherstellung der Differenzierung. KLF1 fördert das adulte Globinprogramm und die Expression von BCL11A, das fetales Globin reprimiert. Das stützen Familienbefunde und Versuche mit primären menschlichen erythroiden Vorläufern. Transferrinrezeptor 1 vermittelt die endosomale Aufnahme transferringebundenen Eisens. Seine zentrale Rolle für die erythroide Entwicklung zeigt die schwere Störung nach Ausschalten des Rezeptors in Mäusen. In der erythroblastischen Insel stößt der späte Erythroblast den Kern aus, und der zentrale Makrophage übernimmt dessen Abbau. In Kultur stießen späte murine Erythroblasten aus der Milz von Mäusen nach Aderlass ihre Kerne aus. Murine fetale Lebermakrophagen phagozytierten die abgetrennten Kerne über ein Phosphatidylserin-Signal. Der Versuch quantifiziert keinen Beitrag von Inselmakrophagen zur menschlichen Transferrinsättigung.",
     "einordnung_quellen": [
       {
         "werk": "Bussolati et al., JASN (2013)",
@@ -275,6 +275,60 @@
         "fundstelle": "SAT · Reference Values im Profil SFEC, menschliches Serum",
         "url": "https://www.mayocliniclabs.com/test-catalog/Overview/2503",
         "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Percy et al. (2008), A Gain-of-Function Mutation in the HIF2A Gene in Familial Erythrocytosis",
+        "fundstelle": "Results, menschliche Familie und Funktionsassays zur verminderten Hydroxylierung von HIF-2α",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa073123",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Hubbi et al. (2020), Isolated Erythrocytosis Associated With 3 Novel Missense Mutations in the EGLN1 Gene",
+        "fundstelle": "Abstract, menschliche Fälle und kultivierte Zellen, verminderte PHD2-Stabilität und -Aktivität",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32755251/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "A knock-in mouse model of human PHD2 gene-associated erythrocytosis establishes a haploinsufficiency mechanism",
+        "fundstelle": "Abstract, murines Phd2-Knock-in und Korrektur der Erythrozytose bei reduzierter Hif2a-Dosis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24121508/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "James et al. (2005), A unique clonal JAK2 mutation leading to constitutive signalling causes polycythaemia vera",
+        "fundstelle": "Abstract und Abb. 3–4, menschliche Polycythaemia vera, EPO-Signal in Zellassays, Knochenmarktransplantation in Mäuse",
+        "url": "https://www.nature.com/articles/nature03546",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Kapralova et al. (2023), Elevated erythroferrone distinguishes erythrocytosis with inherited defects in oxygen-sensing pathway from primary familial and congenital polycythaemia",
+        "fundstelle": "Abstract, Erythroferron und Hepcidin bei menschlicher HIF2A- und VHL-assoziierter Erythrozytose",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37246471/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Nichols et al. (2000), Familial dyserythropoietic anaemia and thrombocytopenia due to an inherited mutation in GATA1",
+        "fundstelle": "Abstract, menschliche Familie und erythroider G1E-Zellassay",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10700180/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Borg et al. (2010), Haploinsufficiency for the erythroid transcription factor KLF1 causes hereditary persistence of fetal hemoglobin",
+        "fundstelle": "Abstract, menschliche Familie, Expressionsanalyse primärer erythroider Vorläufer und Funktionsassays zu BCL11A",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20676099/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Levy et al. (1999), Transferrin receptor is necessary for development of erythrocytes and the nervous system",
+        "fundstelle": "Abstract, rezeptorvermittelter Eisentransport und Transferrinrezeptor-Knockout in Mäusen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10192390/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Yoshida et al. (2005), Phosphatidylserine-dependent engulfment by macrophages of nuclei from erythroid precursor cells",
+        "fundstelle": "Abstract, erythroblastische Insel sowie murine Milzerythroblasten und fetale Lebermakrophagen in Kultur",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16193055/",
+        "abrufdatum": "2026-12-26"
       }
     ],
     "messwerte": [

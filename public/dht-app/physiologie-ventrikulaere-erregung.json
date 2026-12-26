@@ -17,11 +17,11 @@
   "beziehungsart": "Zeitdifferenz",
   "begruendung": "Die Differenz der lokalen APD₈₀-Werte beschreibt den Unterschied der Repolarisationsdauer zwischen innerer und äußerer Schicht im Präparat. Der Vergleichsabstand zieht die gemessene innere APD₈₀ vom gewählten Reizintervall ab.",
   "formel": "ΔAPD₈₀ = APD₈₀(innen) − APD₈₀(außen) | Vergleichsabstand = Reizintervall − Labor-APD₈₀(innen)",
-  "einordnung": "In digitalen 12-Kanal-EKGs aus der brasilianischen Primärversorgung lagen die Referenzperzentile (2.–98. Perzentil) bei 30–39-jährigen Erwachsenen für die QRS-Dauer bei 78–114 ms für Männer und 72–108 ms für Frauen. Für das nach Fridericia korrigierte QT-Intervall lagen sie bei 371–443 ms für Männer und 382–454 ms für Frauen.\n\nBei der Elektrodenkartierung isolierter, perfundierter menschlicher Herzen lag die jeweils späteste gemessene ventrikuläre Aktivierung in fünf Herzen 62–80 ms nach Beginn des linksventrikulären Hohlraumpotenzials. Bei Menschen mit normalem QRS unter offener Herzoperation erschien die erste epikardiale Erregungsfront am vorderen rechten Ventrikel 7–25 ms nach QRS-Beginn. Die letzten epikardialen Messstellen lagen in basalen Segmenten und wurden nach 63–96 ms erreicht.\n\nIn optisch kartierten linksventrikulären Keilpräparaten menschlicher Spenderherzen betrug die mittlere Aktionspotenzialdauer bei endokardialer Stimulation mit 1 Hz subendokardial 360 ms, subepikardial 317 ms. Die Aktivierung durch die Wand dauerte im Mittel 32 ms. Die Streuung der Repolarisationszeit zwischen diesen Wandlagen betrug im Mittel 15 ms bei einer Differenz der Aktionspotenzialdauern von 42 ms.",
+  "einordnung": "In digitalen 12-Kanal-EKGs aus der brasilianischen Primärversorgung lagen die Referenzperzentile (2.–98. Perzentil) bei 30–39-jährigen Erwachsenen für die QRS-Dauer bei 78–114 ms für Männer und 72–108 ms für Frauen. Das PQ-Intervall lag bei 112–204 ms für Männer und 106–194 ms für Frauen. Für das nach Fridericia korrigierte QT-Intervall lagen sie bei 371–443 ms für Männer und 382–454 ms für Frauen.\n\nBei der Elektrodenkartierung isolierter, perfundierter menschlicher Herzen lag die jeweils späteste gemessene ventrikuläre Aktivierung in fünf Herzen 62–80 ms nach Beginn des linksventrikulären Hohlraumpotenzials. Bei Menschen mit normalem QRS unter offener Herzoperation erschien die erste epikardiale Erregungsfront am vorderen rechten Ventrikel 7–25 ms nach QRS-Beginn. Die letzten epikardialen Messstellen lagen in basalen Segmenten und wurden nach 63–96 ms erreicht.\n\nIn optisch kartierten linksventrikulären Keilpräparaten menschlicher Spenderherzen betrug die mittlere Aktionspotenzialdauer bei endokardialer Stimulation mit 1 Hz subendokardial 360 ms, subepikardial 317 ms. Die Aktivierung durch die Wand dauerte im Mittel 32 ms. Die Streuung der Repolarisationszeit zwischen diesen Wandlagen betrug im Mittel 15 ms bei einer Differenz der Aktionspotenzialdauern von 42 ms.\n\nIn nichtinfarktierten Gewebeschnitten erkrankter menschlicher Explantatherzen maßen Dangman et al. bei einem Reizintervall von 800 ms maximale diastolische Potenziale von −77,6 ± 1,4 mV in Arbeitsfasern und −79,6 ± 2,0 mV in Purkinje-Fasern (Mittelwert ± Standardfehler).",
   "einordnung_quellen": [
     {
       "werk": "Palhares et al. (2017), Normal limits of the electrocardiogram derived from a large database of Brazilian primary care patients",
-      "fundstelle": "Methods · digitales 12-Kanal-EKG; Tab. 4 · 2. und 98. Perzentil, Altersgruppe 30–39, Overall QRS Duration und QTc Fridericia",
+      "fundstelle": "Methods · digitales 12-Kanal-EKG; Tab. 4 · 2. und 98. Perzentil, Altersgruppe 30–39, Overall PR Interval, Overall QRS Duration und QTc Fridericia",
       "url": "https://doi.org/10.1186/s12872-017-0572-8",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
@@ -44,6 +44,13 @@
       "werk": "Boukens et al. (2015), Transmural APD gradient synchronizes repolarization in the human left ventricular wall",
       "fundstelle": "Abstract, Results und Abb. 1F · optische Kartierung bei 1 Hz und Vergleich von Aktivierung, APD und Repolarisationszeit",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4571834/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Dangman et al. (1982), Electrophysiologic characteristics of human ventricular and Purkinje fibers",
+      "fundstelle": "Summary, Methods und Tabelle 1 · maximale diastolische Potenziale in nichtinfarktiertem Gewebe menschlicher Explantatherzen.",
+      "url": "https://doi.org/10.1161/01.CIR.65.2.362",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     }

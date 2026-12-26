@@ -10,7 +10,7 @@
   "beziehungsart": "Sättigung",
   "begruendung": "Rekrutierung und Frequenzsummation erhöhen die Spannung bis zur Sättigung. Die verfügbare Kraft hängt von der Filamentüberlappung ab.",
   "formel": "Aktivierung ↑ → Ca²⁺ im Sarkoplasma ↑ → Querbrückenaktivität ↑ → Kraft ↑",
-  "einordnung": "In einer Ganzkörper-MRT-Querschnittsstudie an 468 Erwachsenen machte die Skelettmuskulatur im Mittel 30,6 % der Körpermasse bei Frauen und 38,4 % bei Männern aus. Gegen Ende des fünften Lebensjahrzehnts wurde eine geringere absolute Muskelmasse erkennbar. Die altersbezogenen Unterschiede entsprachen je Jahrzehnt im Mittel rund 1,1 kg bei Frauen und 1,9 kg bei Männern, vor allem in der unteren Körperhälfte. Die Werte beruhen auf dem Vergleich von Altersgruppen.\n\nHumane anatomische Präparate ergeben für den kleinen ersten dorsalen Zwischenknochenmuskel der Hand im Mittel etwa 340 Muskelfasern je Motoneuron, für den medialen Kopf des M. gastrocnemius etwa 1.934. Die Schätzungen teilen die Gesamtfaserzahl durch die geschätzte Zahl motorischer Axone.\n\nFür ganze menschliche Skelettmuskeln in vivo ergab eine systematische Auswertung eine spezifische Kraft von 26,8 N/cm² (nach Studienqualität gewichteter Median, Interquartilsabstand 20–43 N/cm²). Die Schätzung verwendet Kraft und Muskelquerschnitt und hängt von deren Ermittlung ab.\n\nBei willkürlicher isometrischer Ellenbogenbeugung am Menschen vergingen vom Beginn der Aktivität im Oberflächen-EMG über M. biceps brachii und M. brachioradialis bis zur messbaren Kraft im Mittel 53,9 ms. Im selben Dynamometerversuch betrug die Verzögerung bei exzentrischer Kontraktion 49,5 ms und bei konzentrischer 55,5 ms.",
+  "einordnung": "In einer Ganzkörper-MRT-Querschnittsstudie an 468 Erwachsenen machte die Skelettmuskulatur im Mittel 30,6 % der Körpermasse bei Frauen und 38,4 % bei Männern aus. Gegen Ende des fünften Lebensjahrzehnts wurde eine geringere absolute Muskelmasse erkennbar. Die altersbezogenen Unterschiede entsprachen je Jahrzehnt im Mittel rund 1,1 kg bei Frauen und 1,9 kg bei Männern, vor allem in der unteren Körperhälfte. Die Werte beruhen auf dem Vergleich von Altersgruppen.\n\nUnter 551 untersuchten Einzelfasern aus Biopsien des M. vastus lateralis von Frauen entfielen gerundet 50 % auf reinen Myosin-Schwerketten-Typ I, 40 % auf IIA und 0,4 % auf IIX. Die übrigen Fasern waren Mischtypen. Die Anteile beziehen sich auf die untersuchten Fasern. Im ruhenden M. vastus lateralis von sechs gesunden Erwachsenen betrug die in vivo mikroendoskopisch gemessene Sarkomerlänge 2,84 ± 0,16 µm bei 50° und 3,17 ± 0,13 µm bei 110° Knieflexion (Mittelwert ± Standardabweichung).\n\nHumane anatomische Präparate ergeben für den kleinen ersten dorsalen Zwischenknochenmuskel der Hand im Mittel etwa 340 Muskelfasern je Motoneuron, für den medialen Kopf des M. gastrocnemius etwa 1.934. Die Schätzungen teilen die Gesamtfaserzahl durch die geschätzte Zahl motorischer Axone.\n\nFür ganze menschliche Skelettmuskeln in vivo ergab eine systematische Auswertung eine spezifische Kraft von 26,8 N/cm² (nach Studienqualität gewichteter Median, Interquartilsabstand 20–43 N/cm²). Die Schätzung verwendet Kraft und physiologischen Muskelquerschnitt und hängt von deren Ermittlung ab.\n\nBei willkürlicher isometrischer Ellenbogenbeugung am Menschen vergingen vom Beginn der Aktivität im Oberflächen-EMG über M. biceps brachii und M. brachioradialis bis zur messbaren Kraft im Mittel 53,9 ms. Im selben Dynamometerversuch betrug die Verzögerung bei exzentrischer Kontraktion 49,5 ms und bei konzentrischer 55,5 ms.\n\nBei willkürlicher Kraftsteigerung im ersten dorsalen Zwischenknochenmuskel der menschlichen Hand betrug die Zeit vom Zuckungsbeginn bis zum Kraftgipfel bei niedrigschwelligen, ermüdungsresistenten motorischen Einheiten 59–146 ms. Bei höher rekrutierten, rasch ermüdenden Einheiten betrug sie 33–57 ms.",
   "einordnung_quellen": [
     {
       "werk": "Janssen et al. (2000), Skeletal muscle mass and distribution in 468 men and women aged 18–88 yr",
@@ -37,6 +37,27 @@
       "werk": "Cavanagh und Komi (1979), Electromechanical delay in human skeletal muscle under concentric and eccentric contractions",
       "fundstelle": "Abstract · Oberflächen-EMG der Ellenbogenbeuger und Dynamometer-Kraftmessung am rechten Unterarm",
       "url": "https://pubmed.ncbi.nlm.nih.gov/527577/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Luden et al. (2008), Human vastus lateralis and soleus muscles display divergent cellular contractile properties",
+      "fundstelle": "Methods und Tabelle 1 · Biopsien von Frauen, Verteilung der Myosin-Schwerketten-Isoformen in 551 untersuchten Vastus-lateralis-Einzelfasern",
+      "url": "https://doi.org/10.1152/ajpregu.90564.2008",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Chen et al. (2016), Changes in sarcomere lengths of the human vastus lateralis muscle with knee flexion measured using in vivo microendoscopy",
+      "fundstelle": "Results und Abb. 4A · Sarkomerlängen des ruhenden Muskels bei zwei Kniewinkeln im selben Kollektiv",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27481293/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Stephens und Usherwood (1977), The mechanical properties of human motor units with special reference to their fatiguability and recruitment threshold",
+      "fundstelle": "Abstract · Zuckungsanstiegszeiten und Ermüdbarkeit nach Rekrutierungsschwelle im ersten dorsalen Zwischenknochenmuskel der Hand",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/851876/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     }

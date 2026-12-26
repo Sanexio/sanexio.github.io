@@ -6,15 +6,8 @@
   "id": "zyklus",
   "form": "Zeitkurve und Regelkreis",
   "beziehungsart": "Hormonverlauf mit phasenabhängiger Rückkopplung",
-  "einordnung": "In der prospektiven BioCycle-Studie an gesunden, regelmäßig menstruierenden Frauen dauerte ein Zyklus im Median 28 Tage (beobachtete Spannweite 13–58 Tage). Die Follikelphase dauerte im Mittel 15,1 ± 3,9 Tage, die Lutealphase 13,9 ± 2,4 Tage (Mittelwert ± Standardabweichung). Die größere Streuung lag in der Follikelphase. In der WHO-Studie lag der LH-Gipfel im peripheren Plasma im geschätzten Median 16,5 Stunden vor der Ovulation (95-%-Konfidenzintervall des Medians 9,5–23,0 Stunden). Bei Frauen mit ovulatorischen Zyklen erreichten die Phasenmediane im Serum 817 pmol/L Östradiol um die Ovulation und 39,2 nmol/L Progesteron in der mittleren Lutealphase (Elecsys-Immunoassays). Bei täglichem transvaginalem Ultraschall zeigten 68 % der gesunden Frauen zwischen zwei Ovulationen zwei Follikelwellen und 32 % drei. Pro Welle wuchsen nach der Studiendefinition mindestens zwei Follikel auf mindestens 6 mm. Eine feste Gesamtzahl rekrutierter Follikel pro Zyklus lässt sich daraus nicht ableiten.",
+  "einordnung": "Bei Frauen mit appgestützt erkannter Ovulation dauerten 612.613 Zyklen im Mittel 29,3 ± 5,2 Tage, die Follikelphase 16,9 ± 5,3 und die Lutealphase 12,4 ± 2,4 Tage (Mittelwert ± Standardabweichung). In der WHO-Studie lag der LH-Gipfel im peripheren Plasma im geschätzten Median 16,5 Stunden vor der Ovulation (95-%-Konfidenzintervall des Medians 9,5–23,0 Stunden).\n\nBei 20 normal zyklischen Frauen ergaben tägliche Serumproben im Abbott-ARCHITECT-Immunoassay folgende Phasenmediane. Die Werte stehen jeweils für Östradiol in pmol/L, Progesteron in nmol/L sowie LH und FSH in IU/L:\n• Frühe Follikelphase: 149,74 / 0,64 / 3,96 / 6,42.\n• Späte Follikelphase: 450,49 / 0,64 / 5,68 / 4,66.\n• Tag des LH-Gipfels: 671,06 / 2,54 / 41,19 / 12,82.\n• Frühe Lutealphase: 313,42 / 13,67 / 7,86 / 5,62.\n• Mittlere Lutealphase: 495,82 / 36,25 / 3,88 / 3,14.\n• Späte Lutealphase: 327,36 / 13,99 / 2,75 / 2,85.\n\nUnmittelbar vor der Ovulation betrug der Follikeldurchmesser im Ultraschall bei 29 spontanen Zyklen im Mittel 21,1 mm (17–25 mm). Eine Studie zur Alkalihämatin-Methode an gebrauchten Menstruationsprodukten beschreibt ihre Messungen als vereinbar mit dem in der Literatur berichteten mittleren Blutverlust von rund 30 mL pro Menstruation.",
   "einordnung_quellen": [
-    {
-      "werk": "Mumford et al. (2012), The Utility of Menstrual Cycle Length as an Indicator of Cumulative Hormonal Exposure",
-      "fundstelle": "Methods, Cycle length, und Results, erster Absatz und Tabelle 1 · prospektive Zyklusbeobachtung bei gesunden Frauen mit Ovulationszuordnung anhand der Hormonverläufe.",
-      "url": "https://doi.org/10.1210/jc.2012-1350",
-      "abrufdatum": "2026-12-25",
-      "spezies": "Mensch"
-    },
     {
       "werk": "WHO Task Force (1980), Temporal relationships between ovulation and defined changes in the concentration of plasma estradiol-17 beta, luteinizing hormone, follicle-stimulating hormone, and progesterone. I. Probit analysis",
       "fundstelle": "Abstract · peripheres Plasma von Frauen in der periovulatorischen Phase, Probit-Schätzung des medianen Intervalls vom LH-Gipfel bis zur Ovulation.",
@@ -23,17 +16,31 @@
       "spezies": "Mensch"
     },
     {
-      "werk": "Anckaert et al. (2021), Extensive monitoring of the natural menstrual cycle using the serum biomarkers estradiol, luteinizing hormone and progesterone",
-      "fundstelle": "Tabelle 1 und Abb. 1A und 1C · höchste Subphasenmediane im Serum ovulierender Frauen, gemessen mit Elecsys Estradiol III und Progesterone III.",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8042396/",
-      "abrufdatum": "2026-12-25",
+      "werk": "Bull et al. (2019), Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles",
+      "fundstelle": "Tabelle 2, All cycles · Mittelwerte und Standardabweichungen, Methods · appgestützte Ovulationsschätzung",
+      "url": "https://doi.org/10.1038/s41746-019-0152-7",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     },
     {
-      "werk": "Baerwald et al. (2003), A new model for ovarian follicular development during the human menstrual cycle",
-      "fundstelle": "Abstract, Intervention und Results · täglicher transvaginaler Ultraschall bei gesunden Frauen mit regelmäßigen Zyklen, Wellenhäufigkeit und Größenkriterien je Welle zwischen zwei Ovulationen.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/12849812/",
-      "abrufdatum": "2026-12-25",
+      "werk": "Stricker et al. (2006), Establishment of detailed reference values for luteinizing hormone, follicle stimulating hormone, estradiol, and progesterone during different phases of the menstrual cycle on the Abbott ARCHITECT analyzer",
+      "fundstelle": "Tabelle 2 · Phasenmediane aus täglichen Serumproben, Abbott ARCHITECT i2000SR",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16776638/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Preovulatory follicular size: a comparison of ultrasound and laparoscopic measurements",
+      "fundstelle": "Abstract · Durchmesser im Ultraschall unmittelbar vor der Ovulation in spontanen Zyklen",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6447078/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Quantitation of menstrual blood loss — Further evaluation of the alkaline hematin method",
+      "fundstelle": "Abstract · Alkalihämatinmessung an Menstruationsprodukten und Vergleich mit dem publizierten Mittelwert",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4650663/",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     }
   ],

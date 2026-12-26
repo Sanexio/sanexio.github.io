@@ -9,7 +9,7 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "Bei Wärmebelastung transportiert erhöhte Hautdurchblutung Wärme zur Oberfläche. Ekkrine Schweißdrüsen geben Wasser ab. Die Verdunstung entzieht der Oberfläche Wärme.",
   "formel": "Verdunstungsleistung = verdunstete Schweißmasse pro Zeit × spezifische Verdampfungsenthalpie",
-  "einordnung": "Beim Menschen wird die Durchblutung der gesamten Haut in thermoneutraler Ruhe auf rund 300 ml/min und bei starker passiver Erwärmung auf bis zu rund 7,5 l/min geschätzt. Die Größenordnung bei Hitze beruht auf Kreislaufbilanzen mit Farbstoffverdünnung und Messungen der Organdurchblutung.\n\nBei sportlicher Belastung lag die höchste beobachtete Ganzkörper-Schweißrate bei 5,73 l/h. Sie wurde aus der Änderung der Körpermasse vor und nach Belastung mit Korrektur für Aufnahme und Urin bestimmt. Die Teilkalorimetrie setzt 2,426 kJ je Gramm verdunsteten Schweißes als Verdampfungsenthalpie an. Hohe Luftfeuchte und wenig wasserdampfdurchlässige Kleidung können die Verdunstung begrenzen.\n\nFür einen erwachsenen Menschen mit 1,8 m² Hautoberfläche ergibt die Hochrechnung regionaler funktioneller Drüsenzählungen etwa 2,03 Millionen aktive ekkrine Schweißdrüsen.",
+  "einordnung": "Beim Menschen wird die Durchblutung der gesamten Haut in thermoneutraler Ruhe auf rund 300 ml/min und bei starker passiver Erwärmung auf bis zu rund 7,5 l/min geschätzt. Bei extremer Kälte kann die Hautdurchblutung nahezu zum Erliegen kommen. Die Größenordnung bei Hitze beruht auf Kreislaufbilanzen mit Farbstoffverdünnung und Messungen der Organdurchblutung.\n\nBei sportlicher Belastung lag die höchste in der untersuchten Stichprobe beobachtete Ganzkörper-Schweißrate bei 5,73 l/h. Sie wurde aus der Änderung der Körpermasse vor und nach Belastung mit Korrektur für Aufnahme und Urin bestimmt. Die Teilkalorimetrie setzt 2,426 kJ je Gramm verdunsteten Schweißes als Verdampfungsenthalpie an. Hohe Luftfeuchte und wenig wasserdampfdurchlässige Kleidung können die Verdunstung begrenzen.\n\nFür einen erwachsenen Menschen mit 1,8 m² Hautoberfläche ergibt die Hochrechnung regionaler funktioneller Drüsenzählungen etwa 2,03 Millionen aktive ekkrine Schweißdrüsen. In der Regionalrechnung entfallen auf die Handflächenseiten 518 Drüsen/cm² und rund 169.000 Drüsen, auf die Fußsohlen 497 Drüsen/cm² und rund 260.000 Drüsen, auf den Rücken 103 Drüsen/cm² und rund 231.000 Drüsen. Die Hochrechnung gewichtet die Dichten mit der Hautfläche der jeweiligen Region.\n\nBei 24 gesunden jungen Männern betrug die mittlere Hauttemperatur in der thermoneutralen Phase des Kühlversuchs von Boon et al. 33,3 ± 0,1 °C (Mittelwert ± Standardfehler). In einer separaten Dopplerstudie an ruhenden Menschen schätzten Lossius et al. die durch synchrones Öffnen und Schließen arteriovenöser Anastomosen bedingte Schwankungsbreite des Blutflusses beider Hände und Füße zusammen auf 5–10 % des Herzzeitvolumens. Ein dauerhafter Durchblutungsanteil getrennt nach Hand und Fuß ist damit nicht belegt.",
   "einordnung_quellen": [
     {
       "werk": "Crandall et al. (2010), Insufficient cutaneous vasoconstriction leading up to and during syncopal symptoms in the heat stressed human",
@@ -44,6 +44,27 @@
       "fundstelle": "S. 6–7, Eccrine sweat gland density und Tabelle 2 · regionale funktionelle Dichten, gewichtet nach Hautflächen des Referenzerwachsenen",
       "url": "https://doi.org/10.1186/2046-7648-2-4",
       "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Alvarez et al. (2006), Relative roles of local and reflex components in cutaneous vasoconstriction during skin cooling in humans",
+      "fundstelle": "Einleitung · Untergrenze der Hautdurchblutung bei extremer Kälte. Die eigenen Messungen des Werks vergleichen lokale und reflexbedingte Vasokonstriktion.",
+      "url": "https://doi.org/10.1152/japplphysiol.01265.2005",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Boon et al. (2014), Supraclavicular Skin Temperature as a Measure of ¹⁸F-FDG Uptake by BAT in Human Subjects",
+      "fundstelle": "Tabelle 2 · mittlere Hauttemperatur in der thermoneutralen Messphase bei 24 gesunden jungen Männern",
+      "url": "https://doi.org/10.1371/journal.pone.0098822",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Lossius, Eriksen und Walløe (1993), Fluctuations in blood flow to acral skin in humans: connection with heart rate and blood pressure variability",
+      "fundstelle": "Abstract, Punkt 2 · Doppler der zuführenden Arterien, gemeinsame Schätzung der Schwankungsbreite an Händen und Füßen in Ruhe",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1175233/",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     }
   ],

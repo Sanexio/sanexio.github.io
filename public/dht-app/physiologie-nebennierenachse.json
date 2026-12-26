@@ -10,33 +10,61 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "ACTH vermittelt die Cortisolantwort. Cortisol schließt die negative Rückkopplung.",
   "formel": "CRH/AVP ↑ → ACTH ↑ → Cortisol ↑ → CRH/ACTH ↓",
-  "einordnung": "Bei zwölf gesunden Erwachsenen ergab die stabile Isotopenverdünnung mit Massenspektrometrie aus seriellen Blutproben im Mittel eine Cortisolproduktion von 9,9 mg pro Tag. Im physiologischen 24-Stunden-Serumprofil lag der Morgengipfel um 08:32 Uhr bei 15,5 µg/dL und der Tiefpunkt um 00:18 Uhr unter 2 µg/dL. Aus seriellen Serumproben gesunder Erwachsener wurden mittels Dekonvolution im Mittel 16,4 Cortisolpulse je 24 Stunden bei Männern und 18,5 bei Frauen geschätzt. Im menschlichen Plasma bindet Transcortin (CBG) etwa 80–90 % des zirkulierenden Cortisols, Albumin etwa 7–15 %.",
+  "einordnung": "Bei zwölf gesunden Erwachsenen ergab die stabile Isotopenverdünnung mit Massenspektrometrie aus seriellen Blutproben im Mittel eine Cortisolproduktion von 9,9 mg pro Tag. Im physiologischen 24-Stunden-Serumprofil lag der Morgengipfel um 08:32 Uhr bei 15,5 µg/dL und der Tiefpunkt um 00:18 Uhr unter 2 µg/dL. Aus seriellen Serumproben gesunder Erwachsener wurden mittels Dekonvolution im Mittel 16,4 Cortisolpulse je 24 Stunden bei Männern und 18,5 bei Frauen geschätzt. Im menschlichen Plasma bindet Transcortin (CBG) etwa 80–90 % des zirkulierenden Cortisols, Albumin etwa 7–15 %.\n\nIn drei Humanstudien stieg das freie Cortisol im Speichel innerhalb der ersten 30 Minuten nach dem Aufwachen um 50–75 %. Mayo Clinic Laboratories gibt für ACTH im menschlichen EDTA-Plasma bei Entnahme zwischen 07:00 und 10:00 Uhr einen Referenzbereich von 7,2–63 pg/mL an. Nach 250 µg ACTH lagen bei gesunden Erwachsenen die studienspezifischen unteren Grenzwerte für Plasma-Cortisol mittels LC-MS/MS nach 30 und 60 Minuten bei 411 bzw. 470 nmol/L. Bei vier Männern betrug die Halbwertszeit der langsamen Phase nach intravenöser Gabe von 0,8 oder 2 mg Cortisol im Plasmamodell 66 ± 18 Minuten (Mittelwert ± SD).",
   "einordnung_quellen": [
     {
-      "werk": "Esteban et al. (1991), Daily Cortisol Production Rate in Man Determined by Stable Isotope Dilution/Mass Spectrometry",
+      "werk": "Esteban et al. (1991), Daily cortisol production rate in man determined by stable isotope dilution/mass spectrometry, The Journal of clinical endocrinology and metabolism",
       "fundstelle": "Abstract, gesunde Kontrollgruppe: Blutproben über 24 Stunden und mittlere Produktionsrate in mg/Tag.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/1986026/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     },
     {
-      "werk": "Debono et al. (2009), Modified-Release Hydrocortisone to Provide Circadian Cortisol Profiles",
+      "werk": "Debono et al. (2009), Modified-release hydrocortisone to provide circadian cortisol profiles, The Journal of clinical endocrinology and metabolism",
       "fundstelle": "Abstract, Results: Konzentration und Zeitpunkt von Gipfel und Tiefpunkt im physiologischen Serumprofil.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19223520/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     },
     {
-      "werk": "Roelfsema et al. (2017), Impact of age, sex and body mass index on cortisol secretion in 143 healthy adults",
+      "werk": "Roelfsema et al. (2017), Impact of age, sex and body mass index on cortisol secretion in 143 healthy adults, Endocrine Connections",
       "fundstelle": "Tab. 5, Pulse frequency: unadjustierte Gruppenmittel aus der Dekonvolution der Serumprofile.",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5597974/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     },
     {
-      "werk": "Le Rouzic und Rousseau (2025), Binding for life: corticosteroid binding globulin from vertebrate physiology to human diseases",
+      "werk": "Le Rouzic und Rousseau (2025), Binding for life: corticosteroid binding globulin from vertebrate physiology to human diseases, Frontiers in Endocrinology",
       "fundstelle": "Abschnitt 4.1: Bindungsanteile des zirkulierenden Cortisols an Transcortin und Albumin im menschlichen Plasma.",
       "url": "https://doi.org/10.3389/fendo.2025.1647096",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Pruessner et al. (1997), Free Cortisol Levels after Awakening: A Reliable Biological Marker for the Assessment of Adrenocortical Activity, Life Sciences",
+      "fundstelle": "Abstract: serielle Speichelproben ab dem Aufwachen und relativer Anstieg in den ersten 30 Minuten.",
+      "url": "https://doi.org/10.1016/S0024-3205(97)01008-4",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Mayo Clinic Laboratories, Adrenocorticotropic Hormone, Plasma (ACTH)",
+      "fundstelle": "Specimen Required und Reference Values: EDTA-Plasma und morgendliches Entnahmefenster.",
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/8411",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Okutan et al. (2024), Determination of cortisol cut-off limits and steroid dynamics in the ACTH stimulation test: a comparative analysis using Roche Elecsys Cortisol II immunoassay and LC-MS/MS, Endocrine",
+      "fundstelle": "Abstract, Methods und Results: ACTH-Dosis und untere LC-MS/MS-Grenzen im Plasma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38460071/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Kraan et al. (1997), Kinetics of intravenously dosed cortisol in four men. Consequences for calculation of the plasma cortisol production rate, The Journal of steroid biochemistry and molecular biology",
+      "fundstelle": "Abstract, Ergebnisse der Plasmaanalyse, Punkt (d): Halbwertszeit der langsamen Phase bei beiden Dosen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9449215/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     }
@@ -63,7 +91,7 @@
         "art": "Referenzintervall"
       },
       "quelle": {
-        "werk": "MedlinePlus Medical Encyclopedia: ACTH blood test, mit Henry’s Clinical Diagnosis and Management by Laboratory Methods",
+        "werk": "MedlinePlus Medical Encyclopedia (2025, Review), ACTH blood test; mit McPherson und Pincus (Hrsg., 2022), Henry’s Clinical Diagnosis and Management by Laboratory Methods, 24. Auflage",
         "fundstelle": "Normal Results, frühe Morgenprobe",
         "url": "https://medlineplus.gov/ency/article/003695.htm",
         "abrufdatum": "2026-12-25"
@@ -101,7 +129,7 @@
         "art": "Referenzintervall"
       },
       "quelle": {
-        "werk": "MedlinePlus Medical Encyclopedia: Cortisol blood test, mit Henry’s Clinical Diagnosis and Management by Laboratory Methods",
+        "werk": "MedlinePlus Medical Encyclopedia (2025, Review), Cortisol blood test; mit McPherson und Pincus (Hrsg., 2022), Henry’s Clinical Diagnosis and Management by Laboratory Methods, 24. Auflage",
         "fundstelle": "Normal Results, 8-Uhr-Probe",
         "url": "https://medlineplus.gov/ency/article/003693.htm",
         "abrufdatum": "2026-12-25"
@@ -192,7 +220,7 @@
         "einheit": "ng/L",
         "beispiel": 18,
         "quelle": {
-          "werk": "Veldhuis et al. · Tripartite Control of Dynamic ACTH-Cortisol Dose Responsiveness by Age, Body Mass Index, and Gender in 111 Healthy Adults",
+          "werk": "Veldhuis et al. (2011), Tripartite Control of Dynamic ACTH-Cortisol Dose Responsiveness by Age, Body Mass Index, and Gender in 111 Healthy Adults, The Journal of Clinical Endocrinology and Metabolism",
           "fundstelle": "Results · Median und Spannweite der individuellen ACTH-Nachtmittelwerte",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3167672/",
           "abrufdatum": "2026-12-25"
@@ -319,7 +347,7 @@
       {
         "formel": "Sekretionsrate = basal + efficacy / (1 + exp(−slope × (ACTH − EC₅₀))).",
         "quelle": {
-          "werk": "Roelfsema et al. · Diminished adrenal sensitivity and ACTH efficacy in obese premenopausal women",
+          "werk": "Roelfsema et al. (2012), Diminished adrenal sensitivity and ACTH efficacy in obese premenopausal women, European Journal of Endocrinology",
           "fundstelle": "Methods · Dose–response model, S. 636 · Logistische Teilfunktion für den Pulsanstieg",
           "url": "https://doi.org/10.1530/EJE-12-0592",
           "abrufdatum": "2026-12-25"
@@ -412,7 +440,7 @@
         "ta2": "TA2:3855",
         "ziel": "TA2:3855:M",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage",
           "fundstelle": "Teil 4, Glandulae endocrinae, TA2:3855",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=2",
           "abrufdatum": "2026-12-25"
@@ -423,7 +451,7 @@
         "ta2": "TA2:3881",
         "ziel": "TA2:3881:detail:female",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage",
           "fundstelle": "Teil 4, Glandulae endocrinae, TA2:3881",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=3",
           "abrufdatum": "2026-12-25"
@@ -434,7 +462,7 @@
         "ta2": "TA2:3874",
         "ziel": "TA2:3874:L",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage",
           "fundstelle": "Teil 4, Glandulae endocrinae, TA2:3874",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=3",
           "abrufdatum": "2026-12-25"
@@ -445,7 +473,7 @@
         "ta2": "TA2:3874",
         "ziel": "TA2:3874:R",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage",
           "fundstelle": "Teil 4, Glandulae endocrinae, TA2:3874",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=3",
           "abrufdatum": "2026-12-25"
@@ -488,7 +516,7 @@
         "label": "Pars distalis der Hypophyse",
         "ta2": "TA2:3857",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage",
           "fundstelle": "Teil 4, Glandulae endocrinae, TA2:3857",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=2",
           "abrufdatum": "2026-12-25"
@@ -562,7 +590,7 @@
     ],
     "einordnung_quellen": [
       {
-        "werk": "Endotext, AIDS and HPA Axis",
+        "werk": "Nicolaides, Kino und Chrousos (2020), AIDS and HPA Axis, Endotext, Onlinefassung vom 18. November 2020",
         "fundstelle": "S. 3–4, Abb. 1A und Organization of the HPA Axis, CRH, AVP, ACTH und beide Rückkopplungsebenen",
         "url": "https://www.endotext.org/wp-content/uploads/pdfs/aids-and-hpa-axis.pdf#page=4",
         "abrufdatum": "2026-12-25"
@@ -586,97 +614,97 @@
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Veldhuis et al., Tripartite Control of Dynamic ACTH-Cortisol Dose Responsiveness",
+        "werk": "Veldhuis et al. (2011), Tripartite Control of Dynamic ACTH-Cortisol Dose Responsiveness by Age, Body Mass Index, and Gender in 111 Healthy Adults, The Journal of Clinical Endocrinology and Metabolism",
         "fundstelle": "Results, Tab. 1, Mean ACTH concentration für die gesamte Kohorte",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3167672/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Roelfsema, Keenan und Veldhuis, Endogenous ACTH Concentration-Cortisol Secretion Dose Analysis",
+        "werk": "Roelfsema et al. (2011), Endogenous ACTH Concentration-Cortisol Secretion Dose Analysis Unmasks Decreased ACTH Potency in Cushing's Disease with Restoration after Successful Pituitary Adenomectomy, The Journal of Clinical Endocrinology & Metabolism",
         "fundstelle": "Methods, Dose-response analysis, und Tab. 3, gesunde Kontrollgruppe, Pulsanstieg",
         "url": "https://doi.org/10.1210/jc.2011-1878",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Debono et al., Modified-Release Hydrocortisone to Provide Circadian Cortisol Profiles",
+        "werk": "Debono et al. (2009), Modified-release hydrocortisone to provide circadian cortisol profiles, The Journal of clinical endocrinology and metabolism",
         "fundstelle": "Abstract, Results, Acrophase und Time of nadir der gesunden Referenzgruppe",
         "url": "https://pubmed.ncbi.nlm.nih.gov/19223520/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Keenan, Roelfsema und Veldhuis, Endogenous ACTH concentration-dependent drive of pulsatile cortisol secretion in the human",
+        "werk": "Keenan et al. (2004), Endogenous ACTH concentration-dependent drive of pulsatile cortisol secretion in the human, American journal of physiology. Endocrinology and metabolism",
         "fundstelle": "Abstract, Ergebnispunkt 3, geschätzte Halbwertszeiten im menschlichen Blut",
         "url": "https://pubmed.ncbi.nlm.nih.gov/15186998/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "A comparison of the clearance of ovine and human corticotrophin-releasing hormone (CRH) in man and sheep",
+        "werk": "Saphier et al. (1992), A comparison of the clearance of ovine and human corticotrophin-releasing hormone (CRH) in man and sheep: a possible role for CRH-binding protein, The Journal of endocrinology",
         "fundstelle": "Abstract, humanes CRH im menschlichen Plasma, Mittelwert und Standardfehler",
         "url": "https://pubmed.ncbi.nlm.nih.gov/1319455/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Timpl et al., Impaired stress response and reduced anxiety in mice lacking a functional corticotropin-releasing hormone receptor 1",
+        "werk": "Timpl et al. (1998), Impaired stress response and reduced anxiety in mice lacking a functional corticotropin-releasing hormone receptor 1, Nature genetics",
         "fundstelle": "Abstract, Expression in der Adenohypophyse und verminderte ACTH- und Corticosteronantwort im Mausmodell",
         "url": "https://pubmed.ncbi.nlm.nih.gov/9620773/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Benjannet et al., PC1 and PC2 are proprotein convertases capable of cleaving proopiomelanocortin at distinct pairs of basic residues",
+        "werk": "Benjannet et al. (1991), PC1 and PC2 are proprotein convertases capable of cleaving proopiomelanocortin at distinct pairs of basic residues, Proceedings of the National Academy of Sciences",
         "fundstelle": "Abstract, Prozessierung von Maus-POMC durch PC1 in Zelllinien einschließlich AtT-20",
         "url": "https://doi.org/10.1073/pnas.88.9.3564",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Sebag und Hinkle, Regions of melanocortin 2 receptor accessory protein necessary for dual topology and MC2 receptor trafficking and signaling",
+        "werk": "Sebag und Hinkle (2009), Regions of melanocortin 2 (MC2) receptor accessory protein necessary for dual topology and MC2 receptor trafficking and signaling, The Journal of biological chemistry",
         "fundstelle": "Abstract, Oberflächenexpression, ACTH-Bindung und cAMP-Antwort in CHO-Zellen",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18981183/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Metherell et al., Mutations in MRAP cause familial glucocorticoid deficiency type 2",
+        "werk": "Metherell et al. (2005), Mutations in MRAP, encoding a new interacting partner of the ACTH receptor, cause familial glucocorticoid deficiency type 2, Nature genetics",
         "fundstelle": "Abstract, Humangenetik der ACTH-Resistenz und Interaktion von MRAP mit MC2R",
         "url": "https://pubmed.ncbi.nlm.nih.gov/15654338/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Lin et al., Role of steroidogenic acute regulatory protein in adrenal and gonadal steroidogenesis",
+        "werk": "Lin et al. (1995), Role of steroidogenic acute regulatory protein in adrenal and gonadal steroidogenesis, Science (New York, N.Y.)",
         "fundstelle": "Abstract, funktionslose StAR-Varianten bei menschlicher lipoider Nebennierenhyperplasie",
         "url": "https://pubmed.ncbi.nlm.nih.gov/7892608/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Tee et al., Varied Clinical Presentations of Seven Patients With Mutations in CYP11A1",
+        "werk": "Tee et al. (2013), Varied Clinical Presentations of Seven Patients With Mutations in CYP11A1 Encoding the Cholesterol Side-Chain Cleavage Enzyme, P450scc, The Journal of Clinical Endocrinology and Metabolism",
         "fundstelle": "Einleitung und Ergebnisse, StAR-abhängige Cholesterinzufuhr, erster enzymatischer Schritt und menschliche CYP11A1-Funktionsdefekte",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3565115/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Identification of a Dynamic Mitochondrial Protein Complex Driving Cholesterol Import, Trafficking, and Metabolism to Steroid Hormones",
+        "werk": "Rone et al. (2012), Identification of a Dynamic Mitochondrial Protein Complex Driving Cholesterol Import, Trafficking, and Metabolism to Steroid Hormones, Molecular Endocrinology",
         "fundstelle": "Einleitung, geschwindigkeitsbestimmender Transport zur inneren Mitochondrienmembran und StAR-Regulation",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5416962/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Wang et al., Transcriptional regulation of human 11beta-hydroxylase (hCYP11B1)",
+        "werk": "Wang et al. (2000), Transcriptional regulation of human 11beta-hydroxylase (hCYP11B1), Endocrinology [humane NCI-H295R-Zelllinie]",
         "fundstelle": "Abstract, Reaktionsprodukt und Reporterexperimente in humanen NCI-H295R-Zellen",
         "url": "https://pubmed.ncbi.nlm.nih.gov/11014212/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Schmidt et al., Glucocorticoid receptor blockade disinhibits pituitary-adrenal activity during the stress hyporesponsive period of the mouse",
+        "werk": "Schmidt et al. (2005), Glucocorticoid receptor blockade disinhibits pituitary-adrenal activity during the stress hyporesponsive period of the mouse, Endocrinology",
         "fundstelle": "Abstract, Plasma-ACTH sowie POMC- und CRH-mRNA nach GR-Blockade in neonatalen Mäusen",
         "url": "https://pubmed.ncbi.nlm.nih.gov/15591147/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Mineralocorticoid receptors dampen glucocorticoid receptor sensitivity to stress via regulation of FKBP5",
+        "werk": "Hartmann et al. (2021), Mineralocorticoid receptors dampen glucocorticoid receptor sensitivity to stress via regulation of FKBP5, Cell reports [Mausversuche und Vergleich mit humanem Gewebe]",
         "fundstelle": "Abstract, hippocampale Primärneurone und zelltypspezifische Rezeptor-Deletionen im Mausmodell",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34077736/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Examination of genotype and phenotype relationships in 14 patients with apparent mineralocorticoid excess",
+        "werk": "Dave-Sharma et al. (1998), Examination of genotype and phenotype relationships in 14 patients with apparent mineralocorticoid excess, The Journal of clinical endocrinology and metabolism",
         "fundstelle": "Abstract, Cortisol-Inaktivierung durch 11β-HSD2, Humangenetik sowie Urinmetaboliten",
         "url": "https://pubmed.ncbi.nlm.nih.gov/9661590/",
         "abrufdatum": "2026-12-26"
