@@ -9,7 +9,7 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "Der Abstand der Kraftlinie zur Drehachse bestimmt die Drehwirkung des Kniescheibenbandes. Kräfte im Gelenk hängen von äußerer Last, Muskelzug und Bewegung ab.",
   "formel": "M = F · r⊥. Bei gegebenem Drehmoment steigt die benötigte Zugkraft, wenn der senkrechte Hebelarm kleiner wird.",
-  "einordnung": "Bei fünf Personen mit instrumentierter Knieendoprothese betrug die mittlere tibiofemorale Spitzenkontaktkraft beim Gehen in der Ebene das 2,61-Fache des Körpergewichts, beim Treppaufgehen das 3,16-Fache und beim Treppabgehen das 3,46-Fache. Bei gesunden Erwachsenen von 20 bis 44 Jahren erreichten Frauen und Männer bei passiver Goniometrie im Mittel 141,9° bzw. 137,7° Beugung und 1,6° bzw. 1,0° Streckung über die Neutralstellung hinaus. Im Zugversuch an jüngeren menschlichen Leichenknien versagte der anatomisch ausgerichtete Femur-VKB-Tibia-Komplex im Mittel bei 2160 N. Im MRT gesunder Freiwilliger betrug die mittlere Dicke des Tibiagelenkknorpels bei Frauen 1,45 mm und bei Männern 1,71 mm.",
+  "einordnung": "Bei fünf Personen mit instrumentierter Knieendoprothese betrug die mittlere tibiofemorale Spitzenkontaktkraft beim Gehen in der Ebene das 2,61-Fache des Körpergewichts, beim Treppaufgehen das 3,16-Fache und beim Treppabgehen das 3,46-Fache. Bei gesunden Erwachsenen von 20 bis 44 Jahren erreichten Frauen und Männer bei passiver Goniometrie im Mittel 141,9° bzw. 137,7° Beugung und 1,6° bzw. 1,0° Streckung über die Neutralstellung hinaus. Im Zugversuch an jüngeren menschlichen Leichenknien versagte der anatomisch ausgerichtete Femur-VKB-Tibia-Komplex im Mittel bei 2160 N. Im MRT gesunder Freiwilliger betrug die mittlere Dicke des Tibiagelenkknorpels bei Frauen 1,45 mm und bei Männern 1,71 mm.\n\nBei aufgetauten menschlichen Kniepräparaten in Streckstellung (0°) und unter 1000 N axialer Last betrug die tibiofemorale Kontaktfläche 1150 mm² mit Menisken und 520 mm² nach ihrer Entfernung. Der Spitzendruck stieg dabei von 3 auf 6 MPa. Auf die Menisken entfielen im Versuch 70 % der Kontaktfläche.",
   "einordnung_quellen": [
     {
       "werk": "Kutzner et al. (2010), Loading of the knee joint during activities of daily living measured in vivo in five subjects",
@@ -38,6 +38,13 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/18778479/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Fukubayashi und Kurosawa (1980), The Contact Area and Pressure Distribution Pattern of the Knee",
+      "fundstelle": "S. 871–873, Abstract, Materials und Methods, Kontaktflächen und lokale Druckspitzen im Kompressionsversuch",
+      "url": "https://doi.org/10.3109/17453678008990887",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
     }
   ],
   "messwerte": [

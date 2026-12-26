@@ -10,7 +10,51 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "Schallfrequenz bestimmt den Ort maximaler Auslenkung auf der Basilarmembran.",
   "formel": "L = 10 × log₁₀(I / I₀). Frequenz ↑ → bevorzugter Ort zur Schneckenbasis",
-  "einordnung": "Die Grenzen des Hörbereichs sind idealisierte Werte für gesundes junges Gehör. Hörschwellen hängen von Frequenz und Messbedingungen ab.",
+  "einordnung": "Beim Menschen deckt die Freifeld-Referenz für frontal dargebotene Reintöne 20–16 000 Hz und zusätzliche Prüffrequenzen bis 18 000 Hz ab. Die Hörschwelle beträgt 78,1 dB SPL bei 20 Hz, 2,4 dB SPL bei 1 000 Hz, −5,4 dB SPL bei 4 000 Hz und 40,2 dB SPL bei 16 000 Hz. In der monauralen Kopfhöreraudiometrie steigen die medianen Schwellen mit dem Alter besonders bei hohen Frequenzen. Pro menschlicher Cochlea gibt es etwa 3 500 innere und 11 000 äußere Haarzellen. In menschlichen Schläfenbeinen mit erhaltener Haarzellpopulation sank die geschätzte Zahl der Spiralganglienzellen im Altersvergleich von rund 33 700 im ersten auf rund 22 400 im zehnten Lebensjahrzehnt. Der Verlauf des Corti-Organs entlang der Basilarmembran maß in menschlichen Schläfenbeinen im Mittel 33,31 mm. Nach der Greenwood-Zuordnung liegt der Ort für etwa 500 Hz rund 24 mm von der Basis entfernt. In frischen menschlichen Schläfenbeinen erreichte der mittlere Druckgewinn vom Gehörgang zum Vestibulum 23,5 dB bei 1,2 kHz. Im Tierexperiment am narkotisierten Meerschweinchen lag das endocochleäre Potenzial bei etwa +80 mV gegenüber der Perilymphe.",
+  "einordnung_quellen": [
+    {
+      "werk": "ISO 389-7:2019, Reference threshold of hearing under free-field and diffuse-field listening conditions",
+      "fundstelle": "Abschnitt 1 und Tabelle 1, Spalte Freifeld mit frontalem Schalleinfall: binaurale Reinton-Hörschwellen otologisch gesunder junger Erwachsener",
+      "url": "https://www.iso.org/standard/77365.html",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "ISO 7029:2017, Statistical distribution of hearing thresholds related to age and gender",
+      "fundstelle": "Abschnitt 4.2, Tabelle 1: alters- und frequenzabhängige Medianabweichung bei monauraler Kopfhöreraudiometrie beim Menschen",
+      "url": "https://www.iso.org/standard/42916.html",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Ashmore (2008), Cochlear Outer Hair Cell Motility",
+      "fundstelle": "Abschnitt I, S. 174–175: anatomische Zellzahlen für die menschliche Cochlea",
+      "url": "https://doi.org/10.1152/physrev.00044.2006",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Makary et al. (2011), Age-Related Primary Cochlear Neuronal Degeneration in Human Temporal Bones",
+      "fundstelle": "Abstract und Results, Abb. 1: histologische Zählung in menschlichen Schläfenbeinen mit erhaltener Haarzellpopulation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3214241/",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Stakhovskaya et al. (2007), A Frequency-Position Function for the Human Cochlear Spiral Ganglion",
+      "fundstelle": "Discussion, Estimates of critical band distance in the human SG: menschliche Schläfenbeine, Corti-Organ-Länge und Greenwood-Zuordnung",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2432090/",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Aibara et al. (2001), Human middle-ear sound transfer function and cochlear input impedance",
+      "fundstelle": "Abstract: Druckgewinn vom Gehörgang zum Vestibulum in frischen menschlichen Schläfenbeinen",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0378595500002409",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Nin et al. (2008), The endocochlear potential depends on two K+ diffusion potentials and an electrical barrier in the stria vascularis of the inner ear",
+      "fundstelle": "Abstract, Results und Methods: Elektrodenmessungen in der Cochlea narkotisierter Meerschweinchen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2234216/",
+      "abrufdatum": "2026-12-26"
+    }
+  ],
   "rueckwirkung": [
     "− Die Dämpfung verringert unter geeigneten Reizbedingungen die Antwort auf den auslösenden Schall."
   ],

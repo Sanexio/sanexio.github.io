@@ -11,7 +11,7 @@
   "kinetik": "mol11Calculations.frank-starling",
   "begruendung": "Bei festem anatomischem Totraum wächst das alveoläre Frischgasvolumen affin mit dem Atemzugvolumen. mol11Calculations.frank-starling in kinetik.js rechnet dieselbe affine Kennlinie mit anderen Achsen. Compliance und Resistance werden zur passiven Zeitkonstante kombiniert.",
   "formel": "Vₐ = Vₜ − Vᴅ · τ = R × C · ΔP elastisch = Vₜ / C (Vₜ in Litern)",
-  "einordnung": "Bei gesunden Männern (mittleres Alter 31,4 Jahre) betrug die dynamische Lungencompliance im Mittel 210 mL/cmH₂O im Sitzen und 160 mL/cmH₂O in Rückenlage. Bei gesunden Erwachsenen (47–58 Jahre) betrug die Thoraxwand-Compliance bei Entspannungsmanövern zwischen 30 und 70 % der Vitalkapazität im Mittel 190 mL/cmH₂O im Sitzen bei Normalgravitation und 340 mL/cmH₂O in Rückenlage. Bei normalgewichtigen Erwachsenen (mittleres Alter 32,5 Jahre) lag der Ösophagusdruck als Näherung für den Pleuradruck in sitzender Ruheatmung im Mittel bei −3,3 cmH₂O am Ausatmungsende und erreichte bei der Einatmung −7,0 cmH₂O. Der im Sitzen plethysmographisch gemessene Atemwegswiderstand betrug bei gesunden Erwachsenen (mittleres Alter 37 Jahre) 1,40 ± 0,35 cmH₂O·s/L (Mittelwert ± Standardabweichung).",
+  "einordnung": "Bei gesunden Männern (mittleres Alter 31,4 Jahre) betrug die dynamische Lungencompliance im Mittel 210 mL/cmH₂O im Sitzen und 160 mL/cmH₂O in Rückenlage. Bei gesunden Erwachsenen (47–58 Jahre) betrug die statische Thoraxwand-Compliance bei Entspannungsmanövern zwischen 30 und 70 % der Vitalkapazität im Mittel 190 mL/cmH₂O im Sitzen bei Normalgravitation und 340 mL/cmH₂O in Rückenlage. Bei normalgewichtigen Erwachsenen (mittleres Alter 32,5 Jahre) lag der Ösophagusdruck als Näherung für den Pleuradruck in sitzender Ruheatmung im Mittel bei −3,3 cmH₂O am Ausatmungsende und erreichte bei der Einatmung −7,0 cmH₂O. Der im Sitzen plethysmographisch gemessene Atemwegswiderstand betrug bei gesunden Erwachsenen (mittleres Alter 37 Jahre) 1,40 ± 0,35 cmH₂O·s/L (Mittelwert ± Standardabweichung).\n\nBei 70 gesunden jungen Erwachsenen betrug die statische Lungencompliance im Sitzen bei unterbrochener Atmung über eine Volumenzunahme von 1,0–1,5 L ab Atemruhelage im Mittel 0,165 ± 0,049 L/cmH₂O (Standardabweichung, beobachtete Spanne 0,09–0,33 L/cmH₂O). Bei sieben gesunden Erwachsenen betrug die Atemarbeit unter unassistierter Spontanatmung im Sitzen über ein Mundstück im Mittel 0,35 ± 0,10 J/L Ventilation. Die GLI-Referenzgleichungen bestimmen Sollwerte und Referenzgrenzen statischer Lungenvolumina aus Alter, Körpergröße und Geschlecht. Sie umfassen unter anderem totale Lungenkapazität, funktionelle Residualkapazität und Residualvolumen und beruhen auf Messungen gesunder Menschen europäischer Abstammung im Alter von 5 bis 80 Jahren.",
   "einordnung_quellen": [
     {
       "werk": "Behrakis et al., Lung Mechanics in Sitting and Horizontal Body Positions (1983)",
@@ -39,6 +39,27 @@
       "fundstelle": "S. 1327, Methods, Subjects und Tab. 1, plethysmographischer Ausgangswert im Sitzen",
       "url": "https://publications.ersnet.org/content/erj/14/6/1326.full.pdf#page=2",
       "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Measurements of Pulmonary Compliance in Seventy Healthy Young Adults (1956)",
+      "fundstelle": "Abstract, Volumenstufen bei unterbrochener Atmung ab Atemruhelage, Streuung der Compliance",
+      "url": "https://doi.org/10.1152/jappl.1956.9.1.38",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Mancebo et al. (1995), Comparative effects of pressure support ventilation and intermittent positive pressure breathing (IPPB) in non-intubated healthy subjects",
+      "fundstelle": "S. 1902 und 1904–1905, Subjects and methods und Results zur spontanen Raumluftatmung, Abb. 5",
+      "url": "https://doi.org/10.1183/09031936.95.08111901",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Hall et al. (2021), Official ERS technical standard: Global Lung Function Initiative reference values for static lung volumes in individuals of European ancestry",
+      "fundstelle": "Abstract, Methods und Results, Referenzgleichungen und Referenzpopulation",
+      "url": "https://doi.org/10.1183/13993003.00289-2020",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     }
   ],
@@ -310,8 +331,62 @@
   ],
   "molekularkette": {
     "label": "Atemzugvolumen aus Compliance und Widerstand",
-    "einordnung": "Das passive Einkompartimentmodell beschreibt die Füllung beider Lungen nach einem idealisierten Drucksprung. Die Compliance bestimmt bei gegebenem Druck das Endvolumen, der effektive Atemwegswiderstand bestimmt zusammen mit ihr die Füllzeit. In den Alveolen senkt der von Typ-II-Pneumozyten gebildete Surfactantfilm die Oberflächenspannung. Das Bindegewebsgerüst trägt ebenfalls zur elastischen Stabilität bei. Ein Anteil der Typ-II-Zellen an der Modellcompliance ist nicht belegt. Bei spontaner Ruheatmung erzeugen Skelettmuskelfasern des Zwerchfells den Hauptantrieb. Parasternale innere Interkostalmuskeln und Skalenusmuskeln erweitern den Rippenkorb, dorsale obere äußere Interkostalmuskeln unterstützen die Rippenhebung. Bei spontan atmenden Menschen entfielen im Thoraxmodell mit Dehnungsmessstreifen 5–42 % des Atemzugvolumens auf die Rippenkorbbewegung. Der größere Rest entfiel auf das Abdomen-Zwerchfell-Kompartiment. Die Kraftanteile einzelner Muskeln sind daraus nicht bestimmbar. Rippen und Rippengelenke übertragen die Bewegung über Rippenknorpel und Sternum auf die Thoraxwand. Parietale und viszerale Pleura koppeln Thoraxwand und Lunge über den flüssigkeitsbenetzten Pleuraspalt. Mesothelzellen kleiden beide Blätter aus und wirken am Flüssigkeitsaustausch mit. Separate Volumenanteile von Thoraxstrukturen, Pleurablättern oder Mesothel sind nicht belegt. Luftröhre, Hauptbronchien und leitende Bronchiolen tragen zum Strömungswiderstand und zum anatomischen Totraum bei. Das Atemzugvolumen des Modells enthält keine Aufteilung in Totraum- und Alveolarventilation. Bei wachen Menschen in Ruheatmung lässt sich ein zentraler und peripherer Widerstandsanteil messen. Einzelsegmentanteile gibt die Kette nicht her. Glatte Atemwegsmuskelzellen regulieren über die Atemwegsweite den Widerstand, wie Versuche an Menschen und an isolierten menschlichen Bronchialringen unter cholinerger Stimulation zeigen. Ein Ruheanteil dieser Zellen am Modellwiderstand ist nicht belegt. In Messungen an Menschen im Drinker-Respirator überwog bei der Inspiration die elastische Arbeit (im Mittel 63 %), gefolgt von Arbeit gegen den Luftströmungswiderstand (29 %) und gegen den Gewebewiderstand (8 %). Die Kette berechnet Füllzeit und Volumen, keine Aufteilung der Atemarbeit.",
+    "einordnung": "Das passive Einkompartimentmodell beschreibt die Füllung beider Lungen nach einem idealisierten Drucksprung. Der Widerstands-Arbeitspunkt liegt im veröffentlichten Bereich für spontan atmende, nicht intubierte Menschen (Sundaram und Karthika). Das berechnete Atemzugvolumen lässt sich mit der spontanen Ruheatmung gesunder Männer vergleichen (Schlesinger), während Drucksprung und Einwirkdauer Lehrparameter sind. Die Compliance bestimmt bei gegebenem Druck das Endvolumen, der effektive Atemwegswiderstand bestimmt zusammen mit ihr die Füllzeit. In den Alveolen senkt der von Typ-II-Pneumozyten gebildete Surfactantfilm die Oberflächenspannung. Bei gesunden Erwachsenen stellte DPPC mehr als die Hälfte des gesamten Phosphatidylcholins in der bronchoalveolären Lavage, bestimmt mit Elektrospray-Massenspektrometrie (Dushianthan et al.). In bronchoalveolärer Lavage von Erwachsenen mit stabilem Asthma korrelierte sein molarer Anteil mit der Filmfunktion im Kapillarsurfaktometer (Wright et al.). Humanbefunde zu SFTPB zeigen schwere neonatale Ateminsuffizienz bei SP-B-Mangel, SFTPC-Varianten belegen einen Beitrag von SP-C zur Filmhomöostase bei familiärer interstitieller Lungenerkrankung. ABCA3 trägt in Typ-II-Pneumozyten zur Ausbildung der Lamellenkörper bei. Bei menschlichen Neugeborenen mit ABCA3-Varianten waren diese Speicherorganellen in der Lungen-Elektronenmikroskopie fehlgebildet (Shulenin et al.). Tracerversuche an adulten Ratten mit intratracheal eingebrachten Lamellenkörpern stützen die Rückführung von DPPC aus dem alveolären Pool. Mechanische Versuche an isolierten Rattenlungen verbinden Elastin mit der elastischen Rückstellkraft und Kollagen mit der strukturellen Belastbarkeit. Die Beiträge von Surfactant und Gewebefasern zur menschlichen Modellcompliance sind mit diesen Versuchen nicht in Anteile zerlegbar. Bei spontaner Ruheatmung erzeugen Skelettmuskelfasern des Zwerchfells den Hauptantrieb. Der muskuläre nikotinische Acetylcholinrezeptor vermittelt die neuromuskuläre Ansteuerung an der Endplatte, wie Rezeptormarkierungen an Zwerchfell-Kryoschnitten der Maus lokalisieren. Ein eigener Volumenanteil des Rezeptorschritts ist nicht belegt. Parasternale innere Interkostalmuskeln und Skalenusmuskeln erweitern den Rippenkorb, dorsale obere äußere Interkostalmuskeln unterstützen die Rippenhebung. Bei spontan atmenden Menschen entfielen im Thoraxmodell mit Dehnungsmessstreifen 5–42 % des Atemzugvolumens auf die Rippenkorbbewegung. Der größere Rest entfiel auf das Abdomen-Zwerchfell-Kompartiment. Die Kraftanteile einzelner Muskeln sind daraus nicht bestimmbar. Rippen und Rippengelenke übertragen die Bewegung über Rippenknorpel und Sternum auf die Thoraxwand. Parietale und viszerale Pleura koppeln Thoraxwand und Lunge über den flüssigkeitsbenetzten Pleuraspalt. Mesothelzellen kleiden beide Blätter aus und wirken am Flüssigkeitsaustausch mit. Separate Volumenanteile von Thoraxstrukturen, Pleurablättern oder Mesothel sind nicht belegt. Luftröhre, Hauptbronchien und leitende Bronchiolen tragen zum Strömungswiderstand und zum anatomischen Totraum bei. Das Atemzugvolumen des Modells enthält keine Aufteilung in Totraum- und Alveolarventilation. Bei wachen Menschen in Ruheatmung lässt sich ein zentraler und peripherer Widerstandsanteil messen. Einzelsegmentanteile gibt die Kette nicht her. Glatte Atemwegsmuskelzellen regulieren über die Atemwegsweite den Widerstand, wie Versuche an Menschen und an isolierten menschlichen Bronchialringen unter cholinerger Stimulation zeigen. Ein Ruheanteil dieser Zellen am Modellwiderstand ist nicht belegt. In Messungen an Menschen im Drinker-Respirator überwog bei der Inspiration die elastische Arbeit (im Mittel 63 %), gefolgt von Arbeit gegen den Luftströmungswiderstand (29 %) und gegen den Gewebewiderstand (8 %). Die Kette berechnet Füllzeit und Volumen, keine Aufteilung der Atemarbeit.",
     "einordnung_quellen": [
+      {
+        "werk": "Dushianthan et al. (2014), Phospholipid composition and kinetics in different endobronchial fractions from healthy volunteers",
+        "fundstelle": "Methods und Results, Tabelle 3: DPPC-Anteil am Phosphatidylcholin in bronchoalveolärer Lavage gesunder Erwachsener, Elektrospray-Massenspektrometrie",
+        "url": "https://doi.org/10.1186/1471-2466-14-10",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Schlesinger, Biological Disposition of Airborne Particles (1988)",
+        "fundstelle": "Abschnitt Tidal Volume, Vergleichsbereich bei gesunden Männern in Ruhe",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK218161/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Altered airway surfactant phospholipid composition and reduced lung function in asthma",
+        "fundstelle": "Abstract, DPPC in menschlicher bronchoalveolärer Lavage und Kapillarsurfaktometer",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11007560/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Nogee et al., A mutation in the surfactant protein B gene responsible for fatal neonatal respiratory disease in multiple kindreds",
+        "fundstelle": "Abstract, SP-B-Mangel und genetische Segregation bei menschlichen Neugeborenen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8163685/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Nogee et al., A mutation in the surfactant protein C gene associated with familial interstitial lung disease",
+        "fundstelle": "Abstract, SFTPC-Variante und interstitielle Lungenerkrankung in einer Familie",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11207353/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Shulenin et al., ABCA3 gene mutations in newborns with fatal surfactant deficiency",
+        "fundstelle": "Abstract, humane Genetik und Ultrastruktur von Lamellenkörpern in Lungengewebe",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15044640/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Turnover of cholesterol and dipalmitoyl phosphatidylcholine in surfactant of adult rat lung",
+        "fundstelle": "Abstract, Tracer in intratracheal eingebrachten Lamellenkörpern adulter Ratten und alveoläre Lavagefraktionen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8464347/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Determinants of mechanical properties of rat lung during postnatal development",
+        "fundstelle": "Abstract, Druck-Volumen-Kurven salzlösungsgefüllter Rattenlungen und Elastin- sowie Kollagenmessungen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7118627/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Immunohistochemical localization of neuronal nicotinic receptor subtypes at the pre- and postjunctional sites in mouse diaphragm muscle",
+        "fundstelle": "Abstract, Muskelrezeptor und Endplattenmarkierung mit α-Bungarotoxin in Maus-Zwerchfell-Kryoschnitten",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7501241/",
+        "abrufdatum": "2026-12-26"
+      },
       {
         "werk": "Sundaram und Karthika, Respiratory Mechanics: To Balance the Mechanical Breaths!! (2021)",
         "fundstelle": "Abschnitte Compliance, Resistance und Time Constant, passives Füllmodell",

@@ -9,7 +9,7 @@
   "beziehungsart": "Regelkennlinie",
   "begruendung": "Muskelspindeln melden Muskellänge und Längenänderung. Golgi-Sehnenorgane erfassen Zugkraft im Muskel-Sehnen-Übergang. Das Rückenmark nutzt beide Signale zur Anpassung der Muskelaktivität.",
   "formel": "Dehnung → Ia-Afferenz → Rückenmark → Aktivierung des gedehnten Muskels",
-  "einordnung": "Humanhistologie: 342 Spindeln im Temporalis, 114 im Masseter. Passive Bewegungstests: Knie 0,98°, Ellenbogen 0,8°. Mikroneurographie am ruhenden M. extensor carpi radialis brevis: aktive Ia 10,6, II 9,5 Impulse/s (Mediane).",
+  "einordnung": "Humanhistologie: 342 Spindeln im Temporalis, 114 im Masseter. Passive Bewegungstests: Knie 0,98°, Ellenbogen 0,8°. Mikroneurographie am ruhenden M. extensor carpi radialis brevis: aktive Ia 10,6, II 9,5 Impulse/s (Mediane).\n\nDie histologische Zusammenstellung von Banks führt für menschliche Muskelpräparate 408 Spindeln im M. soleus, 449 im M. vastus lateralis und 232 im M. rectus femoris auf. Diese Zählwerte beschreiben die Ausstattung der jeweiligen Muskeln.\n\nDie Bewegungsschwelle hängt vom Gelenk und von der Geschwindigkeit der passiven Bewegung ab. Bei der Kniestreckung entsprach der oben genannte Wert dem mittleren Meldewinkel bei 0,5°/s aus 20° Beugung. Am Fingergelenk waren bei 1,25°/s mehr als 6° erforderlich, wie Refshauge et al. im Vergleich mit den Humanversuchen von Hall und McCloskey berichten.\n\nIn Humanversuchen mit elektrischer Reizung des N. ischiadicus oberhalb der H-Reflexschwelle und unterhalb der M-Wellen-Schwelle leiteten die schnellsten Fasern der afferenten Salve mit 62–67 m/s. Aus dieser Mehrfaserableitung lässt sich keine isolierte Leitungsgeschwindigkeit der Ia-Spindelafferenzen bestimmen.\n\nIm Oberflächen-EMG gesunder Probanden begann die Quadrizepsantwort im Mittel 15,62 ms nach dem Schlag auf die Patellarsehne. In einem separaten Humanversuch mit passiver Dorsalflexion bei 100°/s betrug die Latenz der frühen Soleusantwort 42,6 ± 7,7 ms.\n\nBei der mikroneurographischen Einzelableitung aus dem entspannten menschlichen M. extensor carpi radialis brevis war das Handgelenk um 10° aus der Horizontalen gebeugt. Die mittleren Entladungsraten der aktiven primären Einheiten streuten von 3,4 bis 18,9 Impulsen/s, die der sekundären von 3,4 bis 14,9 Impulsen/s. Zehn der 25 primären Einheiten waren unter dieser Bedingung stumm.",
   "einordnung_quellen": [
     {
       "werk": "Muscle spindle supply to the human jaw muscle",
@@ -37,6 +37,41 @@
       "fundstelle": "Methods und erster Absatz der Results. Mikroneurographische Einzelableitungen aus dem M. extensor carpi radialis brevis bei 10° Handgelenkflexion aus der Horizontalen. Median der mittleren Entladungsraten von 15 aktiven primären und neun sekundären Afferenzen, zehn weitere primäre Einheiten waren stumm.",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2270080/",
       "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Banks (2006), An allometric analysis of the number of muscle spindles in mammalian skeletal muscles",
+      "fundstelle": "Tabelle der menschlichen Muskelpräparate nach relativem Spindelreichtum, Zeilen soleus, vastus lateralis und rectus femoris, Spalte tatsächliche Spindelzahl.",
+      "url": "https://doi.org/10.1111/j.1469-7580.2006.00558.x",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Refshauge et al. (1998), Movement detection at the human big toe",
+      "fundstelle": "Einleitung, Absatz zum Vergleich proximaler und distaler Gelenke. Zahlenangabe zum Finger bei 1,25°/s aus Hall und McCloskey (1983).",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2231274/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Burke, Gandevia und McKeon (1983), The afferent volleys responsible for spinal proprioceptive reflexes in man",
+      "fundstelle": "Abstract, Punkt 2: Geschwindigkeiten der Fasern in der Salve bei elektrischer Reizung.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6887033/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "The spinal reflex cannot be perceptually separated from voluntary movements",
+      "fundstelle": "Results, Abb. 1 und begleitender Ergebnisteil: Zeit vom Patellarsehnenschlag bis zum Beginn des Quadrizeps-EMG.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3903356/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Relationship between short latency stretch reflex and fascicle behavior in the soleus muscle in vivo",
+      "fundstelle": "Results, Absatz zu den EMG-Reflexlatenzen nach passiver Sprunggelenksdorsalflexion, Messstufe 100°/s.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9438523/",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     }
   ],

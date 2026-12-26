@@ -14,7 +14,7 @@
   "beziehungsart": "Verhältnis zweier Gegenspieler",
   "begruendung": "Die Kalziumspitze ergibt sich aus diastolischer Konzentration und systolischem Anstieg. Aus den inversen Abklingzeiten der elektrischen Antwort und des Koffeinversuchs lassen sich die Anteile der Rückführung abschätzen.",
   "formel": "[Ca²⁺](Spitze) = [Ca²⁺](diastolisch) + Δ[Ca²⁺] | Anteil(NCX) ≈ 100 × τ(elektrisch) / τ(Koffein) | Anteil(SERCA) ≈ 100 − Anteil(NCX)",
-  "einordnung": "Bei Herzinsuffizienz fiel in isolierten menschlichen Kammermyozyten der systolische Anstieg des freien zytosolischen Ca²⁺ gegenüber der nicht insuffizienten Vergleichsgruppe auf 398 ± 58 nmol/L, rund die Hälfte des Vergleichswerts. Die diastolische Konzentration von 147 ± 14 nmol/L und die Zeit bis zum Gipfel von 192 ± 19 ms unterschieden sich statistisch nicht von der Vergleichsgruppe. Die Abklingzeitkonstante verlängerte sich dagegen um 47 % auf 306 ± 27 ms. Gemessen wurde im Aktionspotenzial-Clamp mit Fluo-3 bei 1 Hz und 37 °C. Die Angaben sind Mittelwerte ± Standardfehler. Der geschätzte Anteil von SERCA2a an der Abklingrate sank auf 64 %, der des Na⁺/Ca²⁺-Austauschers (NCX) stieg auf 36 %. Die Verschiebung ging vor allem auf eine schwächere Rückaufnahme ins sarkoplasmatische Retikulum zurück. Für die Rate der Ca²⁺-Entfernung über NCX war der Gruppenunterschied statistisch nicht signifikant.",
+  "einordnung": "Bei Herzinsuffizienz fiel in isolierten menschlichen Kammermyozyten der systolische Anstieg des freien zytosolischen Ca²⁺ gegenüber der nicht insuffizienten Vergleichsgruppe auf 398 ± 58 nmol/L, rund die Hälfte des Vergleichswerts. Die diastolische Konzentration von 147 ± 14 nmol/L und die Zeit bis zum Gipfel von 192 ± 19 ms unterschieden sich statistisch nicht von der Vergleichsgruppe. Die Abklingzeitkonstante verlängerte sich dagegen um 47 % auf 306 ± 27 ms. Gemessen wurde im Aktionspotenzial-Clamp mit Fluo-3 bei 1 Hz und 37 °C. Die Angaben sind Mittelwerte ± Standardfehler. Der geschätzte Anteil von SERCA2a an der Abklingrate sank auf 64 %, der des Na⁺/Ca²⁺-Austauschers (NCX) stieg auf 36 %. Die Verschiebung ging vor allem auf eine schwächere Rückaufnahme ins sarkoplasmatische Retikulum zurück. Für die Rate der Ca²⁺-Entfernung über NCX war der Gruppenunterschied statistisch nicht signifikant.\n\nBeuckelmann et al. fanden mit Fura-2 in isolierten menschlichen linksventrikulären Myozyten aus Spenderherzen in Ruhe 95 ± 47 nmol/L freies Ca²⁺ und bei 5 mmol/L Na⁺ in der Pipette einen Gipfel von 746 ± 249 nmol/L. In Zellen aus Herzen mit terminaler Insuffizienz lagen die entsprechenden Werte bei 165 ± 61 und 367 ± 109 nmol/L. Die höhere Ruhekonzentration in dieser Versuchsreihe zeigt, dass der diastolische Befund von der Messreihe abhängt.\n\nPieske et al. untersuchten die SR-Beladung in isoliertem menschlichem Ventrikelmyokard anhand rascher Kühlkontrakturen. Nach 240 s Reizpause lag die Amplitude dieser Kontrakturen in nicht insuffizientem Gewebe im Mittel 69 % über dem Ausgangswert. In insuffizientem Gewebe sank sie bei langer Reizpause um 53 %. Die Kontraktur ist ein indirektes Maß für die freisetzbare SR-Beladung.\n\nVahl et al. untersuchten elektrisch stimulierte menschliche Ventrikeltrabekel mit Fura-2. Bei Verkürzung gegen die passive Ruhelast stieg das Ca²⁺-Zeitintegral in nicht insuffizienten rechtsventrikulären Trabekeln auf 124 ± 5 % und in linksventrikulären Trabekeln bei terminaler dilatativer Kardiomyopathie auf 172 ± 12 % der jeweiligen isometrischen Kontrolle. Die Messung erfasst den Einfluss der mechanischen Last auf den Verlauf des Transienten.",
   "einordnung_quellen": [
     {
       "werk": "Piacentino et al. (2003), Cellular Basis of Abnormal Calcium Transients of Failing Human Ventricular Myocytes",
@@ -22,6 +22,27 @@
       "url": "https://doi.org/10.1161/01.RES.0000062469.83985.9B",
       "abrufdatum": "2026-12-25",
       "spezies": "Mensch"
+    },
+    {
+      "werk": "Beuckelmann, Näbauer und Erdmann (1992), Intracellular calcium handling in isolated ventricular myocytes from patients with terminal heart failure",
+      "fundstelle": "Abstract, Methods and Results: linksventrikuläre Einzelzellen, Fura-2, Ruhe- und Spitzenkonzentrationen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1311223/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Pieske et al. (1999), Ca²⁺ Handling and Sarcoplasmic Reticulum Ca²⁺ Content in Isolated Failing and Nonfailing Human Myocardium",
+      "fundstelle": "Abstract, Reizpausenversuch bei 37 °C, Änderung der Amplitude rascher Kühlkontrakturen.",
+      "url": "https://doi.org/10.1161/01.RES.85.1.38",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Vahl et al. (1994), Intracellular calcium transient of working human myocardium of seven patients transplanted for congestive heart failure",
+      "fundstelle": "Results, Calcium Transients, Abb. 5: Ca²⁺-Zeitintegral bei minimaler Nachlast relativ zur jeweiligen isometrischen Kontrolle.",
+      "url": "https://doi.org/10.1161/01.RES.74.5.952",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
     }
   ],
   "rueckwirkung": [

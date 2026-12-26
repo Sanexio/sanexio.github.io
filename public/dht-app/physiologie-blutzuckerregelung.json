@@ -312,7 +312,7 @@
   "katalogluecken": [],
   "molekularkette": {
     "label": "Insulinabhängige Glukoseaufnahme im Clamp",
-    "einordnung": "Das Beispiel verwendet eine lineare Interpolation der Ganzkörper-Glukoseaufnahme zwischen der halbmaximalen und der 80-prozentigen Aufnahme bei gesunden jungen Erwachsenen im euglykämischen Insulinclamp. Thiebaud et al. geben die obere Insulinmarke nur näherungsweise an. Der Ergebnisbereich beschreibt das Interpolationsintervall dieses Versuchs. Im insulinisierten Zustand überwiegt die Aufnahme durch die Skelettmuskulatur. In einem separaten euglykämischen Clamp beim Menschen schätzten DeFronzo et al. den Muskelanteil auf 85 % der Ganzkörperverwertung, unter der Annahme, dass andere Muskeln wie die Beinmuskulatur reagieren. Weiße Adipozyten tragen über GLUT4 zur Aufnahme bei. Der Beitrag ist für subkutanes Bauchfett beim Menschen durch arterio-venöse Messungen belegt, sein Anteil am Modellwert ist nicht bestimmt. Insulin drosselt in Hepatozyten die Glukoseabgabe. Im Tracerversuch an Gesunden lag die halbmaximale Hemmung der endogenen Produktion bei 29 ± 2 µU/mL, die halbmaximale Steigerung der Verwertung bei 55 ± 7 µU/mL. Der hepatische Anteil an der im Modell berechneten Aufnahme ist nicht belegt. β-Zellen der Langerhans-Inseln liefern das blutzuckersenkende Insulin. Isolierte menschliche Spenderinseln antworten auf steigende Glukose mit einer raschen ersten und einer anhaltenden zweiten Sekretionsphase. Im Modellclamp wird Insulin infundiert. Ein Anteil der β-Zell-Sekretion an der errechneten Aufnahme lässt sich daraus nicht bestimmen. Bei fallender Glukose sinkt zunächst die endogene Insulinsekretion. In stufenweisen hypoglykämischen Clamps bei Gesunden stieg in arterialisiertem Venenplasma Adrenalin aus dem Nebennierenmark bei 69 ± 2 mg/dL, Glukagon aus den Insel-α-Zellen bei 68 ± 2 mg/dL, Wachstumshormon aus dem Hypophysenvorderlappen bei 66 ± 2 mg/dL und Cortisol aus der Nebennierenrinde bei 58 ± 3 mg/dL. Glukagon mobilisiert akut Glukose aus der Leber. Adrenalin wirkt ebenfalls akut und gewinnt bei Ausfall der Glukagonantwort entscheidend an Bedeutung. Wachstumshormon und Cortisol tragen über Stunden zur Gegenregulation bei. In Versuchen mit selektiver Hormonunterdrückung bei länger anhaltender Hypoglykämie verstärkte das Ausbleiben des Wachstumshormonanstiegs die Hypoglykämie um etwa 25 %. Ohne Cortisolanstieg war die hepatische Produktion etwa 22 % niedriger und die periphere Verwertung etwa 15 % höher. Diese Effekte stammen aus getrennten Humanversuchen und ergeben keine addierbaren Anteile am euglykämischen Modellwert.",
+    "einordnung": "Das Beispiel verwendet eine lineare Interpolation der Ganzkörper-Glukoseaufnahme zwischen der halbmaximalen und der 80-prozentigen Aufnahme bei gesunden jungen Erwachsenen im euglykämischen Insulinclamp. Der modellierte Insulin-Arbeitspunkt von 103 µU/mL entspricht einem gemessenen Infusionsplateau bei diesen Freiwilligen. Thiebaud et al. geben die obere Insulinmarke nur näherungsweise an. Der Ergebnisbereich beschreibt das Interpolationsintervall dieses Versuchs. Im insulinisierten Zustand überwiegt die Aufnahme durch die Skelettmuskulatur. In einem separaten euglykämischen Clamp beim Menschen schätzten DeFronzo et al. den Muskelanteil auf 85 % der Ganzkörperverwertung, unter der Annahme, dass andere Muskeln wie die Beinmuskulatur reagieren. Weiße Adipozyten tragen über GLUT4 zur Aufnahme bei. Der Beitrag ist für subkutanes Bauchfett beim Menschen durch arterio-venöse Messungen belegt, sein Anteil am Modellwert ist nicht bestimmt. In der Kryo-EM nimmt der insulinbesetzte menschliche Rezeptor, rekombinant aus HEK293F-Zellen, eine T-Form an (Uchikawa et al.). Im Vastus lateralis belegt der Humanclamp die Aktivierung von IRS-assoziierter PI3K und Akt (Kim et al.). In murinen 3T3-L1-Adipozyten hemmten nicht phosphorylierbare AS160-Mutanten die insulinabhängige GLUT4-Translokation (Sano et al.). Die Beiträge einzelner Signalstufen zur Ganzkörperaufnahme sind im Clamp nicht aufgeteilt. Insulin drosselt in Hepatozyten die Glukoseabgabe. Im Tracerversuch an Gesunden lag die halbmaximale Hemmung der endogenen Produktion bei 29 ± 2 µU/mL, die halbmaximale Steigerung der Verwertung bei 55 ± 7 µU/mL. Der hepatische Anteil an der im Modell berechneten Aufnahme ist nicht belegt. β-Zellen der Langerhans-Inseln liefern das blutzuckersenkende Insulin. Isolierte menschliche Spenderinseln antworten auf steigende Glukose mit einer raschen ersten und einer anhaltenden zweiten Sekretionsphase. In β-Zell-Präparationen aus nichtdiabetischen menschlichen Pankreata überwog GLUT1 gegenüber GLUT2, bei Ratten war es umgekehrt (De Vos et al.). Bei Menschen mit GCK-MODY verschob sich die Glukose-Sekretions-Kurve zu höheren Glukosewerten. Das stützt die Rolle der Glukokinase als Glukosesensor (Byrne et al.). Der ATP-sensitive Kaliumkanal koppelt den Glukosestoffwechsel an die β-Zell-Erregbarkeit. Aktivierende Varianten seiner Untereinheiten Kir6.2 (KCNJ11) und SUR1 (ABCC8) sind bei Menschen mit neonatalem Diabetes belegt (Babenko et al.). In perifundierten Inseln menschlicher Spender ohne Diabetes senkte die GLP-1-Rezeptorblockade die Insulinsekretion um etwa 25 %, vorwiegend bei hoher Glukose (Campbell et al.). Im Modellclamp wird Insulin infundiert. Ein Anteil der β-Zell-Sekretion an der errechneten Aufnahme lässt sich daraus nicht bestimmen. Bei fallender Glukose sinkt zunächst die endogene Insulinsekretion. In stufenweisen hypoglykämischen Clamps bei Gesunden stieg in arterialisiertem Venenplasma Adrenalin aus dem Nebennierenmark bei 69 ± 2 mg/dL, Glukagon aus den Insel-α-Zellen bei 68 ± 2 mg/dL, Wachstumshormon aus dem Hypophysenvorderlappen bei 66 ± 2 mg/dL und Cortisol aus der Nebennierenrinde bei 58 ± 3 mg/dL. Glukagon mobilisiert akut Glukose aus der Leber. Bei Mäusen mit hepatozytenspezifischer Deletion des Glukagonrezeptors blieb die glykämische Reaktion auf die akute Glukagongabe aus (Longuet et al.). In isolierten Rattenhepatozyten aktivierte Glukagon die Glykogenphosphorylase dosisabhängig (Hue et al.). Ein menschlicher Flussanteil für diese Signalstufe ist damit nicht bestimmt. Adrenalin wirkt ebenfalls akut und gewinnt bei Ausfall der Glukagonantwort entscheidend an Bedeutung. Wachstumshormon und Cortisol tragen über Stunden zur Gegenregulation bei. In Versuchen mit selektiver Hormonunterdrückung bei länger anhaltender Hypoglykämie verstärkte das Ausbleiben des Wachstumshormonanstiegs die Hypoglykämie um etwa 25 %. Ohne Cortisolanstieg war die hepatische Produktion etwa 22 % niedriger und die periphere Verwertung etwa 15 % höher. Diese Effekte stammen aus getrennten Humanversuchen und ergeben keine addierbaren Anteile am euglykämischen Modellwert.",
     "einordnung_quellen": [
       {
         "werk": "Thiebaud et al., Diabetes (1982)",
@@ -379,6 +379,60 @@
         "fundstelle": "Abstract · selektiv fehlender Cortisolanstieg im Hypophysen-Nebennieren-Pankreas-Clamp beim Menschen",
         "url": "https://pubmed.ncbi.nlm.nih.gov/2665516/",
         "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Byrne et al. (1994), Insulin secretory abnormalities in subjects with hyperglycemia due to glucokinase mutations",
+        "fundstelle": "Abstract, Vergleich der Glukose-Sekretions-Kurven bei Menschen mit GCK-Varianten und normoglykämischen Kontrollen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8132752/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "De Vos et al. (1995), Human and rat beta cells differ in glucose transporter but not in glucokinase gene expression",
+        "fundstelle": "Abstract, Transporterexpression in β-Zell-Präparationen aus nichtdiabetischen menschlichen Pankreata und Ratten",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7593639/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Babenko et al. (2006), Activating Mutations in the ABCC8 Gene in Neonatal Diabetes Mellitus",
+        "fundstelle": "Abstract und Einleitung, aktivierende SUR1-Varianten bei humanem neonatalem Diabetes und Einordnung der Kir6.2-Varianten",
+        "url": "https://doi.org/10.1056/NEJMoa055068",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Uchikawa et al. (2019), Activation mechanism of the insulin receptor revealed by cryo-EM structure of the fully liganded receptor–ligand complex",
+        "fundstelle": "Results, Abb. 1 und 3, T-förmiger Komplex, rekombinanter menschlicher Rezeptor aus HEK293F",
+        "url": "https://doi.org/10.7554/eLife.48630",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Kim et al. (1999), Normal insulin-dependent activation of Akt/protein kinase B, with diminished activation of phosphoinositide 3-kinase, in muscle in type 2 diabetes",
+        "fundstelle": "Methods und Results, IRS-assoziierte PI3K und Akt-Aktivität in Vastus-lateralis-Biopsien vor und nach Insulinclamp",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC408433/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Sano et al. (2003), Insulin-stimulated phosphorylation of a Rab GTPase-activating protein regulates GLUT4 translocation",
+        "fundstelle": "Abstract, GLUT4-Translokation nach Expression von AS160-Phosphorylierungsmutanten in 3T3-L1-Adipozyten der Maus",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12637568/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Longuet et al. (2013), Liver-Specific Disruption of the Murine Glucagon Receptor Produces α-Cell Hyperplasia",
+        "fundstelle": "Results und Supplementary Fig. 2, akute Glukagonbelastung nach hepatozytenspezifischer Gcgr-Deletion",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3609565/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Hue et al. (1977), Hormonal and ionic control of the glycogenolytic cascade in rat liver",
+        "fundstelle": "Abstract, dosisabhängige Aktivierung der Phosphorylase in isolierten Rattenhepatozyten nach Glukagon",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1164576/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Campbell et al. (2020), Human islets contain a subpopulation of glucagon-like peptide-1 secreting α cells that is increased in type 2 diabetes",
+        "fundstelle": "Results, Abb. 3A, Exendin-9 bei Perifusion humaner Spenderinseln ohne Diabetes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260680/",
+        "abrufdatum": "2026-12-26"
       }
     ],
     "rechenweg": [

@@ -1,4 +1,5 @@
 import { physiologyChart } from './physiologie-diagramm.js';
+import { appendEinordnungQuellen } from './physiologie-einordnung-quellen.js';
 import { interpolateTimeCurve } from './molekular/kinetik.js';
 import { openMolecular } from './molekular/ansicht.js';
 
@@ -157,8 +158,13 @@ export function mountPulse(panel, model) {
   const close = el('button', 'Ansicht schließen');
   close.type = 'button';
   close.dataset.physioClose = '';
-  panel.replaceChildren(title, el('p', model.form + ' · ' + model.beziehungsart),
-    limits, ranges, chartHost, time, el('p', model.rueckwirkung.join(' ')), path, cycleSource, close);
+  panel.replaceChildren(title, el('p', model.form + ' · ' + model.beziehungsart));
+  panel.append(limits, ranges, chartHost, time, el('p', model.rueckwirkung.join(' ')));
+  if (model.einordnung) {
+    panel.append(el('p', model.einordnung));
+    appendEinordnungQuellen(panel, model.einordnung_quellen);
+  }
+  panel.append(path, cycleSource, close);
   return {
     phase(nextCardiac, paused) {
       cardiac = nextCardiac;

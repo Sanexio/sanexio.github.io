@@ -10,7 +10,57 @@
   "beziehungsart": "Sättigung",
   "begruendung": "Photorezeptoren ändern ihr Membranpotenzial mit der Lichtintensität. Die Adaptation verschiebt den Arbeitsbereich.",
   "formel": "Licht ↑ → cGMP ↓ → Kationenleitfähigkeit ↓ → Glutamatfreisetzung der Photorezeptoren ↓",
-  "einordnung": "Stäbchen ermöglichen empfindliches Dämmerungssehen. S-, M- und L-Zapfen liefern überlappende spektrale Signale für das Farbsehen. Der Pupillenreflex ist in physiologie-gehirn separat abgebildet.",
+  "einordnung": "Menschliche Netzhaut-Flachpräparate enthielten im Mittel 92 Millionen Stäbchen und 4,6 Millionen Zapfen. Die höchste Zapfendichte in der Fovea betrug im Mittel 199 000 pro mm² und variierte zwischen 100 000 und 324 000 pro mm². Eine zweite Auswertung menschlicher Netzhaut-Flachpräparate ergab 0,7 bis 1,5 Millionen mutmaßliche Ganglienzellen je Netzhaut. Histologische Querschnitte menschlicher Sehnerven ergaben im Mittel rund 1,16 Millionen Fasern pro Nerv. Im Gullstrand-Modell des erwachsenen menschlichen Auges hat die Hornhaut 43,05 dpt und die Linse 19,11 dpt Brechkraft. Die objektiv gemessene Akkommodationsbreite nimmt mit dem Alter ab. In der gemeinsamen Auswertung mehrerer menschlicher Messreihen war der Rückgang zwischen 20 und 50 Jahren am stärksten. Beim Referenzvisus 1,0 (20/20) entspricht ein kritisches Zeichendetail einer Winkelminute. In klassischen psychophysischen Versuchen am Menschen nach starker Helladaptation war die Anpassung der Zapfen nach 3–4 Minuten abgeschlossen, die der Stäbchen dauerte mindestens 30 Minuten. Im Schwellenexperiment mit blaugrünen Lichtblitzen trafen 54–148 Photonen auf die menschliche Hornhaut. Nach Korrektur für optische Verluste schätzten die Autoren die Obergrenze für die von Stäbchen absorbierte Zahl auf 5–14 Photonen.",
+  "einordnung_quellen": [
+    {
+      "werk": "Curcio et al. (1990), Human photoreceptor topography",
+      "fundstelle": "Abstract: Zählungen in menschlichen Netzhaut-Flachpräparaten, Gesamtzahlen und maximale foveale Zapfendichte",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2324310/",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Curcio und Allen (1990), Topography of ganglion cells in human retina",
+      "fundstelle": "Abstract: Schätzungen anhand von sechs ungefärbten menschlichen Netzhaut-Flachpräparaten",
+      "url": "https://doi.org/10.1002/cne.903000103",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Jonas et al. (1990), Histomorphometry of the human optic nerve",
+      "fundstelle": "Abstract: Faserzählung an Semidünnschnitten von 22 menschlichen Sehnerven",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2335441/",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Optimizing Hand-held Spectral Domain Optical Coherence Tomography Imaging for Neonates, Infants, and Children",
+      "fundstelle": "Tabelle 2, Spalte Gullstrand Adult: rechnerisches Modell des erwachsenen menschlichen Auges",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2868489/",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Anderson et al. (2008), Minus-Lens–Stimulated Accommodative Amplitude Decreases Sigmoidally with Age",
+      "fundstelle": "Abstract und Abb. 6: objektive Messungen am lebenden Menschen mit Minuslinsen, Auswertung mit früheren Messreihen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2730890/",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Development and performance evaluation of a Bengali-adapted mHealth app for early detection of impaired visual acuity",
+      "fundstelle": "Abschnitt zur Optotypengröße und Abb. 3: Winkeldefinition des Referenzvisus beim Menschen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11664268/",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Hecht et al. (1937), The influence of light adaptation on subsequent dark adaptation of the eye",
+      "fundstelle": "Einleitung und Verlaufskurven der psychophysischen Dunkeladaptation am lebenden Menschen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2141534/",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Hecht, Shlaer und Pirenne (1942), Energy, quanta, and vision",
+      "fundstelle": "Abstract und Summary: menschliche Sehschwelle für blaugrüne Lichtblitze, gemessener Einfall und geschätzte Absorption",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2142545/",
+      "abrufdatum": "2026-12-26"
+    }
+  ],
   "rueckwirkung": [
     "− Calciumabhängige cGMP-Neubildung wirkt der anhaltenden Kanalschließung entgegen."
   ],
