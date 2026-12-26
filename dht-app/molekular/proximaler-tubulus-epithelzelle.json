@@ -1,0 +1,301 @@
+{
+  "id": "proximaler-tubulus-epithelzelle",
+  "titel": "Epithelzelle des frühen proximalen Tubulus",
+  "andockpunkte": [
+    {
+      "praeparat_id": "nierenkoerperchen-pas",
+      "lehrversuch_id": "renal-glucose-transport",
+      "bezug": "Die Zelle ergänzt den Lehrversuch zum renalen Glukosetransport um die gerichtete Rückresorption nach der glomerulären Filtration."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "proximaler-tubulus-epithelzelle",
+      "name": "Epithelzelle des frühen proximalen Tubulus",
+      "praeparat_id": "nierenkoerperchen-pas",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "SLC5A2"
+      ],
+      "funktion": "SGLT2 koppelt die Aufnahme von D-Glukose an den Einstrom von Na⁺. GLUT2 vermittelt erleichterten Glukosetransport entlang des Konzentrationsgefälles.",
+      "molekuel_ids": [
+        "slc5a2",
+        "slc2a2",
+        "aqp1",
+        "slc9a3",
+        "slc4a4"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "proximaler-tubulus-epithelzelle-1",
+      "typ": "Apikaler Bürstensaum",
+      "funktion": "SGLT2 koppelt die Aufnahme von D-Glukose an den Einstrom von Na⁺.",
+      "zelltyp_ids": [
+        "proximaler-tubulus-epithelzelle"
+      ],
+      "molekuel_ids": [
+        "slc5a2"
+      ]
+    },
+    {
+      "id": "proximaler-tubulus-epithelzelle-2",
+      "typ": "Basolaterale Membran",
+      "funktion": "GLUT2 vermittelt erleichterten Glukosetransport entlang des Konzentrationsgefälles.",
+      "zelltyp_ids": [
+        "proximaler-tubulus-epithelzelle"
+      ],
+      "molekuel_ids": [
+        "slc2a2"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "slc5a2",
+      "name": "SLC5A2",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "SGLT2 koppelt die Aufnahme von D-Glukose an den Einstrom von Na⁺.",
+      "hgnc_symbol": "SLC5A2",
+      "hgnc_id": "HGNC:11037",
+      "uniprot_id": "P31639",
+      "quellen": [
+        {
+          "werk": "Kanai et al. (1994)",
+          "fundstelle": "Ergebnisse zur natriumgekoppelten Glukoseaufnahme durch humanes SGLT2 und seiner Zuordnung zum proximalen Tubulus",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8282810/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P31639 · Sodium/glucose cotransporter 2 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P31639.json"
+        }
+      ]
+    },
+    {
+      "id": "slc2a2",
+      "name": "SLC2A2",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "GLUT2 vermittelt erleichterten Glukosetransport entlang des Konzentrationsgefälles.",
+      "hgnc_symbol": "SLC2A2",
+      "hgnc_id": "HGNC:11006",
+      "uniprot_id": "P11168",
+      "quellen": [
+        {
+          "werk": "Loss of function of renal Glut2 reverses hyperglycaemia and normalises body weight in mouse models of diabetes and obesity",
+          "fundstelle": "Abb. 1 zum Verlust der renalen GLUT2-Expression und vermindertem Glukosetransport, mit Einordnung des proximalen Tubulus",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9081162/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P11168 · Solute carrier family 2, facilitated glucose transporter member 2 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P11168.json"
+        }
+      ]
+    },
+    {
+      "id": "aqp1",
+      "name": "Aquaporin-1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "AQP1 ermöglicht den passiven transzellulären Wasserfluss aus dem proximalen Tubuluslumen in Richtung Interstitium entlang des osmotischen Gradienten. [Proximal tubule-like cells · AQP1. UniProtKB P29972, Function.]",
+      "hgnc_symbol": "AQP1",
+      "hgnc_id": "HGNC:633",
+      "uniprot_id": "P29972",
+      "id_hinweis": "AlphaFold DB: AF-P29972-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Schnermann et al. (1998)",
+          "fundstelle": "Ergebnisse zur reduzierten Wasserrückresorption im proximalen Tubulus AQP1-defizienter Mäuse",
+          "url": "https://doi.org/10.1073/pnas.95.16.9660"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P29972 · Aquaporin-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P29972.json"
+        }
+      ]
+    },
+    {
+      "id": "slc9a3",
+      "name": "NHE3",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "NHE3 tauscht am Bürstensaum der proximalen Tubuluszelle luminales Natrium gegen zelluläre Protonen aus und treibt so die Natrium- und Bicarbonatrückresorption an. [UniProtKB · Natrium-Protonen-Austausch; Proximal Nephron · proximaler Bürstensaum. UniProtKB P48764, Function.]",
+      "hgnc_symbol": "SLC9A3",
+      "hgnc_id": "HGNC:11073",
+      "uniprot_id": "P48764",
+      "id_hinweis": "AlphaFold DB: AF-P48764-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Proximal tubule specific knockout of the Na+/H+ exchanger NHE3: effects on bicarbonate absorption and ammonium excretion",
+          "fundstelle": "Perfundierte proximale Tubuli und verminderte Bicarbonat- und Flüssigkeitsrückresorption nach proximal-tubulärer NHE3-Deletion",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730089/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P48764 · Sodium/hydrogen exchanger 3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P48764.json"
+        }
+      ]
+    },
+    {
+      "id": "slc4a4",
+      "name": "NBCe1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "NBCe1 führt Natrium und Bicarbonat an der basolateralen Membran der proximalen Tubuluszelle ins Interstitium ab und ermöglicht damit die Rückgewinnung von filtriertem Bicarbonat. [Proximal tubule-like cells · SLC4A4. UniProtKB Q9Y6R1, Function.]",
+      "hgnc_symbol": "SLC4A4",
+      "hgnc_id": "HGNC:11030",
+      "uniprot_id": "Q9Y6R1",
+      "id_hinweis": "AlphaFold DB: AF-Q9Y6R1-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Expression of the B splice variant of NBCe1 (SLC4A4) in the mouse kidney",
+          "fundstelle": "Basolateraler Immunnachweis des Natrium-Bicarbonat-Cotransporters im proximalen Tubulus und Einordnung der Rückresorption über NBCe1-A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29631353/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9Y6R1 · Electrogenic sodium bicarbonate cotransporter 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y6R1.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zielt-1",
+      "name": "Tubuluslumen",
+      "rolle": "SGLT2 koppelt die Aufnahme von D-Glukose an den Einstrom von Na⁺."
+    },
+    {
+      "id": "zielt-2",
+      "name": "Interstitium",
+      "rolle": "GLUT2 vermittelt erleichterten Glukosetransport entlang des Konzentrationsgefälles."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "proximaler-tubulus-epithelzelle-weg",
+      "name": "Epithelzelle des frühen proximalen Tubulus und Organfunktion",
+      "quellen": [
+        {
+          "werk": "Hummel et al.",
+          "fundstelle": "Humanes SGLT2 im HEK293T-Expressionssystem, Glukoseaffinität bei 37 °C",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20980548/"
+        },
+        {
+          "werk": "Kanai et al.",
+          "fundstelle": "SGLT2 als Na⁺/Glukose-Cotransporter des frühen proximalen Tubulus",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8282810/"
+        },
+        {
+          "werk": "Rahmoune et al.",
+          "fundstelle": "SGLT2 und GLUT2 im humanen proximalen Tubuluszellmodell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16306358/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "SLC5A2 · Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P31639.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "SLC2A2 · Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P11168.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "slc5a2",
+          "nach": "zielt-1",
+          "wirkung": "SGLT2 koppelt die Aufnahme von D-Glukose an den Einstrom von Na⁺.",
+          "zellkontext": "Epithelzelle des frühen proximalen Tubulus"
+        },
+        {
+          "von": "slc2a2",
+          "nach": "zielt-2",
+          "wirkung": "GLUT2 vermittelt erleichterten Glukosetransport entlang des Konzentrationsgefälles.",
+          "zellkontext": "Epithelzelle des frühen proximalen Tubulus"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "proximaler-tubulus-epithelzelle-rechnung",
+      "molekuel_id": "slc5a2",
+      "modelltyp": "Michaelis-Menten",
+      "formel": "glukose / (affinitaet + glukose)",
+      "kontext": "Sättigung. Die Rechnung verwendet eine normierte Sättigung bei festem Na⁺ und entspricht weder dem Transportmaximum der ganzen Niere noch einer Plasmaglukose-Norm.",
+      "parameter": [
+        {
+          "name": "glukose",
+          "einheit": "mmol/l",
+          "normalwert": 5,
+          "bereich": {
+            "min": 0,
+            "max": 20,
+            "bedeutung": "Gewählte nichtnegative Lehrspanne um die gemessene apparente Affinität."
+          },
+          "quelle": {
+            "werk": "Hummel et al.",
+            "fundstelle": "Humanes SGLT2 im HEK293T-Expressionssystem, Glukoseaffinität bei 37 °C",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/20980548/"
+          }
+        },
+        {
+          "name": "affinitaet",
+          "einheit": "mmol/l",
+          "normalwert": 5,
+          "bereich": {
+            "min": 5,
+            "max": 5,
+            "bedeutung": "Apparenter Messwert des Expressionssystems, als feste Modellreferenz."
+          },
+          "quelle": {
+            "werk": "Hummel et al.",
+            "fundstelle": "Humanes SGLT2 im HEK293T-Expressionssystem, Glukoseaffinität bei 37 °C",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/20980548/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "glukose": "2.5"
+          },
+          "erwartet": 0.3333333333333333,
+          "einheit": "V/Vmax",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die Rechnung verwendet eine normierte Sättigung bei festem Na⁺ und entspricht weder dem Transportmaximum der ganzen Niere noch einer Plasmaglukose-Norm."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "glukose": "5"
+          },
+          "erwartet": 0.5,
+          "einheit": "V/Vmax",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die Rechnung verwendet eine normierte Sättigung bei festem Na⁺ und entspricht weder dem Transportmaximum der ganzen Niere noch einer Plasmaglukose-Norm."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "glukose": "20"
+          },
+          "erwartet": 0.8,
+          "einheit": "V/Vmax",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die Rechnung verwendet eine normierte Sättigung bei festem Na⁺ und entspricht weder dem Transportmaximum der ganzen Niere noch einer Plasmaglukose-Norm."
+        }
+      ]
+    }
+  ]
+}

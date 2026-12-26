@@ -1,0 +1,265 @@
+{
+  "id": "schlemmkanal-endothelzelle",
+  "titel": "Endothelzelle des Schlemm-Kanals",
+  "andockpunkte": [
+    {
+      "praeparat_id": "trabekelwerk-schlemm",
+      "lehrversuch_id": "sinnesorgane-ziliarkoerper-iop",
+      "bezug": "Die Zelle verknüpft den Kammerwasserabfluss im Goldmann-Lehrversuch mit dem spezialisierten Endothel des Schlemm-Kanals."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "schlemmkanal-endothelzelle",
+      "name": "Endothelzelle des Schlemm-Kanals",
+      "praeparat_id": "trabekelwerk-schlemm",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "FLT4"
+      ],
+      "funktion": "Das Endothel des Schlemm-Kanals kleidet die Abflussbahn aus und weist im Mausmodell vaskuläre und lymphatische Merkmale auf.",
+      "molekuel_ids": [
+        "kdr",
+        "flt4",
+        "tek",
+        "prox1",
+        "nos3"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "schlemmkanal-endothelzelle-kompartiment",
+      "typ": "Plasmamembran",
+      "funktion": "Das Endothel des Schlemm-Kanals kleidet die Abflussbahn aus und weist im Mausmodell vaskuläre und lymphatische Merkmale auf.",
+      "zelltyp_ids": [
+        "schlemmkanal-endothelzelle"
+      ],
+      "molekuel_ids": [
+        "kdr",
+        "flt4"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "kdr",
+      "name": "KDR",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Die Mausstudie belegt eine Rolle von VEGFR2 bei der Entstehung des Kanals.",
+      "hgnc_symbol": "KDR",
+      "hgnc_id": "HGNC:6307",
+      "uniprot_id": "P35968",
+      "quellen": [
+        {
+          "werk": "Kizhatil et al. (2014)",
+          "fundstelle": "Ergebnisse zur VEGFR2-Abhängigkeit der Schlemmkanalentwicklung im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4106723/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P35968 · Vascular endothelial growth factor receptor 2 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P35968.json"
+        }
+      ]
+    },
+    {
+      "id": "flt4",
+      "name": "VEGFR3",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Rezeptor für lymphangiogene VEGF-Signale. Im Mausmodell immunhistochemisch im Schlemm-Kanal nachgewiesen.",
+      "hgnc_symbol": "FLT4",
+      "hgnc_id": "HGNC:3767",
+      "uniprot_id": "P35916",
+      "quellen": [
+        {
+          "werk": "The Schlemm’s canal is a VEGF-C/VEGFR-3-responsive lymphatic-like vessel",
+          "fundstelle": "Immunnachweis von VEGFR-3 am Schlemmkanal der Maus und Experimente zur Ansprechbarkeit auf VEGF-C",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4153703/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P35916 · Vascular endothelial growth factor receptor 3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P35916.json"
+        }
+      ]
+    },
+    {
+      "id": "tek",
+      "name": "Tie2-Rezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Tie2 vermittelt Angiopoietin-Signale im Schlemmkanal-Endothel und unterstützt den Erhalt der Gefäßwand für den Kammerwasserabfluss. [Impaired angiopoietin/Tie2 signaling compromises Schlemm’s canal integrity and induces glaucoma. UniProtKB Q02763, Function.]",
+      "hgnc_symbol": "TEK",
+      "hgnc_id": "HGNC:11724",
+      "uniprot_id": "Q02763",
+      "id_hinweis": "AlphaFold DB: AF-Q02763-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Impaired angiopoietin/Tie2 signaling compromises Schlemm’s canal integrity and induces glaucoma",
+          "fundstelle": "Tie2- und Angiopoietin-Deletionen in adulten Mäusen mit Verlust der Kanalintegrität und Störung des Kammerwasserabflusses",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5617682/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q02763 · Angiopoietin-1 receptor · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q02763.json"
+        }
+      ]
+    },
+    {
+      "id": "prox1",
+      "name": "Transkriptionsfaktor PROX1",
+      "klasse": "Transkriptionsfaktor",
+      "entitaet": "protein",
+      "funktion": "PROX1 stabilisiert das teilweise lymphatische Expressionsprogramm und die Integrität der Schlemmkanal-Endothelzelle. [Impaired angiopoietin/Tie2 signaling compromises Schlemm’s canal integrity and induces glaucoma. UniProtKB Q92786, Function.]",
+      "hgnc_symbol": "PROX1",
+      "hgnc_id": "HGNC:9459",
+      "uniprot_id": "Q92786",
+      "id_hinweis": "AlphaFold DB: AF-Q92786-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "PROX1 loss in adult mouse Schlemm’s canal causes permanent ocular hypertension",
+          "fundstelle": "Abb. 1 zur Abnahme lymphatischer Marker nach PROX1-Absenkung in humanen Schlemmkanalzellen und Ergebnisse zum Prox1-Verlust im adulten Maus-Schlemmkanal",
+          "url": "https://insight.jci.org/articles/view/203711"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q92786 · Prospero homeobox protein 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92786.json"
+        }
+      ]
+    },
+    {
+      "id": "nos3",
+      "name": "Endotheliale Stickstoffmonoxid-Synthase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Die endotheliale NO-Synthase trägt in humanen Schlemmkanalzellen zur Bildung von Stickstoffmonoxid als Antwort auf Scherstress bei. [Shear Stress-Triggered Nitric Oxide Release From Schlemm’s Canal Cells. UniProtKB P29474, Function.]",
+      "hgnc_symbol": "NOS3",
+      "hgnc_id": "HGNC:7876",
+      "uniprot_id": "P29474",
+      "id_hinweis": "AlphaFold DB: AF-P29474-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Shear Stress-Triggered Nitric Oxide Release From Schlemm’s Canal Cells",
+          "fundstelle": "Messungen der NO-Freisetzung unter Scherstress in primären humanen Kanalendothelzellen und Diskussion der eNOS-Vermittlung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4266075/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P29474 · Nitric oxide synthase 3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P29474.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "signal",
+      "name": "VEGF",
+      "rolle": "VEGF aktiviert den Rezeptor KDR."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "schlemmkanal-endothelzelle-weg",
+      "name": "Endothelzelle des Schlemm-Kanals und Organfunktion",
+      "quellen": [
+        {
+          "werk": "Primärstudie",
+          "fundstelle": "Kizhatil et al. (2014), Results, PROX1-Expression und KDR-Abhängigkeit während der Entwicklung im Mausmodell.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4106723/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "KDR, Function und Sequenzmerkmale",
+          "url": "https://rest.uniprot.org/uniprotkb/P35968.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "FLT4, Function und Sequenzmerkmale",
+          "url": "https://rest.uniprot.org/uniprotkb/P35916.json"
+        },
+        {
+          "werk": "SS-OCT-Studie (2012)",
+          "fundstelle": "Abstract, Results: 272,83 ± 49,39 µm bei gesunden Vergleichsaugen.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23117803/"
+        },
+        {
+          "werk": "Aspelund et al. (2014)",
+          "fundstelle": "Results, Abb. 1: VEGFR3-Nachweis im Schlemm-Kanal der Maus.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4153703/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "signal",
+          "nach": "kdr",
+          "wirkung": "VEGF aktiviert den Rezeptor KDR.",
+          "zellkontext": "Endothelzelle des Schlemm-Kanals"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "schlemmkanal-endothelzelle-rechnung",
+      "molekuel_id": "kdr",
+      "modelltyp": "Kompartiment",
+      "formel": "durchmesser / 1000",
+      "kontext": "SS-OCT am menschlichen Kammerwinkel. Die Spanne entspricht Studienmittelwert ± publizierter Streuung für den langen Kanaldurchmesser gesunder Vergleichsaugen.",
+      "parameter": [
+        {
+          "name": "durchmesser",
+          "einheit": "µm",
+          "normalwert": 272.83,
+          "bereich": {
+            "min": 223.44,
+            "max": 322.22,
+            "bedeutung": "SS-OCT am menschlichen Kammerwinkel. Die Spanne entspricht Studienmittelwert ± publizierter Streuung für den langen Kanaldurchmesser gesunder Vergleichsaugen."
+          },
+          "quelle": {
+            "werk": "SS-OCT-Studie (2012)",
+            "fundstelle": "Abstract, Results: 272,83 ± 49,39 µm bei gesunden Vergleichsaugen.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23117803/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "durchmesser": "223.44"
+          },
+          "erwartet": 0.22344,
+          "einheit": "mm",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Umrechnung gemäß Modell und Einheit."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "durchmesser": "272.83"
+          },
+          "erwartet": 0.27283,
+          "einheit": "mm",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Umrechnung gemäß Modell und Einheit."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "durchmesser": "322.22"
+          },
+          "erwartet": 0.32222,
+          "einheit": "mm",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Umrechnung gemäß Modell und Einheit."
+        }
+      ]
+    }
+  ]
+}

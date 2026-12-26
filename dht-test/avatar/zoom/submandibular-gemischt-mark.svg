@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="490" viewBox="67 228 850 490">
+  <title>Seröser Halbmond am mukösen Endstück</title>
+  <desc>Ausschnitt mit einer DHT-Lehrkontur aus dem Präparat von Heihaheihaha, CC BY-SA 4.0.</desc>
+  <image width="960" height="902" href="submandibular-vor26.webp"/>
+  <defs>
+    <filter id="kontur-schatten">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="2.5" result="rand"/>
+      <feFlood flood-color="#483019" result="farbe"/>
+      <feComposite in="farbe" in2="rand" operator="in" result="dunkel"/>
+      <feMerge><feMergeNode in="dunkel"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g fill="none" stroke="#ffe04b" stroke-width="7" filter="url(#kontur-schatten)">
+    <circle cx="158" cy="446" r="44"/>
+  </g>
+  <g fill="#27192b" stroke="#fff9ee" stroke-width="5" paint-order="stroke" font-family="sans-serif" font-size="24" font-weight="700">
+    <text x="105" y="387">Seröser Halbmond</text>
+  </g>
+</svg>

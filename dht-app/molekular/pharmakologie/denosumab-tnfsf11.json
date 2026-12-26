@@ -1,0 +1,64 @@
+{
+  "wirkstoff": {
+    "name": "Denosumab",
+    "inn": "denosumab",
+    "chembl_id": "CHEMBL1237023",
+    "atc": "M05BX04",
+    "atc_quelle": "https://atcddd.fhi.no/atc_ddd_index/?code=M05BX04&showdescription=no"
+  },
+  "ziel": {
+    "uniprot_id": "O14788",
+    "gen": "TNFSF11",
+    "kandidat_ref": "DHTMOL4/ergebnis/kandidaten/knochenumbau/kandidat.json"
+  },
+  "mechanismus": "RANKL-neutralisierender Antikörper",
+  "bindungsort": "Extrazellulärer Bereich von RANKL mit Überlappung zur OPG-Bindungsregion.",
+  "mechanismus_quelle": {
+    "kennung": "Fachinformation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4196153/",
+    "fundstelle": "Results, Denosumab epitope and OPG binding site"
+  },
+  "effekt_signalweg": {
+    "id": "knochenumbau-signal",
+    "schritt_nr": 4,
+    "effekt": "Bindet RANKL und vermindert seine Verfügbarkeit für RANK."
+  },
+  "effekt_physiologie": "Die osteoklastäre Differenzierung und Knochenresorption nehmen ab.",
+  "beziehungsart": "Sättigung",
+  "zuordnung": "Die Bindungsbelegung nähert sich im vereinfachten Gleichgewicht einer Sättigung. Das Modell abstrahiert Antikörpervalenz und Ligandenverbrauch.",
+  "kinetik": {
+    "modell": "hill_hemmung",
+    "ic50_oder_ec50": {
+      "typ": "Kd",
+      "wert": 3.0,
+      "einheit": "pM",
+      "herkunft": "humanes RANKL, Gleichgewichtsbindung in Lösung"
+    },
+    "n": 1,
+    "n_quelle": "Fachtext, Abschnitt Normierung: n = 1 als Ein-Stellen-Lehrannahme, kein Messwert.",
+    "quelle": {
+      "kennung": "10.1359/jbmr.081112",
+      "url": "https://doi.org/10.1359/jbmr.081112",
+      "fundstelle": "Results, Bindungsaffinität zu humanem RANKL; nachgeführt in PMC4291103, Abschnitt zur RANKL-Denosumab-Interaktion"
+    },
+    "messgroesse": "Fraktionell belegtes RANKL im idealisierten Bindungsmodell.",
+    "grenze": "Kd verankert ausschließlich die Bindungsrechnung. Die Belegung ist ein Lehrproxy für Ligandensequestrierung und keine funktionelle IC50 der Knochenresorption."
+  },
+  "rechenbeispiele": [
+    {
+      "faktor": 0.1,
+      "konzentration": 0.3,
+      "einheit": "pM",
+      "anteil": 0.09090909090909091,
+      "quelle": "Normierung im Fachtext und Kennwert mit Quelle unter kinetik."
+    },
+    {
+      "faktor": 10,
+      "konzentration": 30.0,
+      "einheit": "pM",
+      "anteil": 0.9090909090909091,
+      "quelle": "Normierung im Fachtext und Kennwert mit Quelle unter kinetik."
+    }
+  ],
+  "warnhinweis_lehre": "Lehrmodell, keine Therapieempfehlung"
+}

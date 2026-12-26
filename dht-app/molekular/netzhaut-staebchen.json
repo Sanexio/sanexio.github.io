@@ -1,0 +1,466 @@
+{
+  "id": "netzhaut-staebchen",
+  "titel": "Netzhaut-Stäbchen",
+  "andockpunkte": [
+    {
+      "praeparat_id": "netzhaut-he",
+      "lehrversuch_id": "vision",
+      "bezug": "Der Sehen-Lehrversuch liefert den Organbezug. Die Spur erweitert ihn um Phototransduktion im Außensegment."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "stab",
+      "name": "Stäbchen",
+      "praeparat_id": "netzhaut-he",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "RHO",
+        "GNAT1"
+      ],
+      "funktion": "Wandelt Licht in eine elektrische Antwort um.",
+      "molekuel_ids": [
+        "RHO",
+        "GNAT1",
+        "PDE6A",
+        "PDE6B",
+        "CNGA1",
+        "CNGB1",
+        "SAG",
+        "GUCA1A",
+        "GUCY2D",
+        "cGMP"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "disks",
+      "typ": "Diskmembranen im Außensegment",
+      "funktion": "Lichtaktivierung und cGMP-Abbau an der zytosolischen Membranseite.",
+      "zelltyp_ids": [
+        "stab"
+      ],
+      "molekuel_ids": [
+        "RHO",
+        "GNAT1",
+        "PDE6A",
+        "PDE6B",
+        "SAG",
+        "GUCY2D"
+      ]
+    },
+    {
+      "id": "as-membran",
+      "typ": "Plasmamembran des Außensegments",
+      "funktion": "cGMP-gesteuerter Kationenstrom.",
+      "zelltyp_ids": [
+        "stab"
+      ],
+      "molekuel_ids": [
+        "CNGA1",
+        "CNGB1"
+      ]
+    },
+    {
+      "id": "as-zytosol",
+      "typ": "Zytosol des Außensegments",
+      "funktion": "Calciumabhängige Rückkopplung und cGMP-Signal.",
+      "zelltyp_ids": [
+        "stab"
+      ],
+      "molekuel_ids": [
+        "cGMP",
+        "GUCA1A"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "RHO",
+      "name": "Rhodopsin",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Photopigment in den Diskmembranen und Startpunkt der Lichtantwort.",
+      "uniprot_id": "P08100",
+      "hgnc_symbol": "RHO",
+      "hgnc_id": "HGNC:10012",
+      "quellen": [
+        {
+          "werk": "Light-Dependent Redistribution of Arrestin in Vertebrate Rods Is an Energy-Independent Process Governed by Protein-Protein Interactions",
+          "fundstelle": "Einleitung zur Lichtaktivierung in Stäbchen und Ergebnisse zur Bindung an Rhodopsin im Außensegment",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2752952/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P08100 · Rhodopsin · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P08100.json"
+        }
+      ]
+    },
+    {
+      "id": "GNAT1",
+      "name": "Transducin α",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "GTPase, deren aktive Form die Hemmung der PDE6 durch deren γ-Untereinheit aufhebt.",
+      "uniprot_id": "P11488",
+      "hgnc_symbol": "GNAT1",
+      "hgnc_id": "HGNC:4393",
+      "quellen": [
+        {
+          "werk": "Structure of the Visual Signaling Complex between Transducin and Phosphodiesterase 6",
+          "fundstelle": "Strukturvergleich des bovinen Stäbchenkomplexes mit GTP-gebundenem Transducin und verdrängtem inhibitorischen Ende von PDE6γ",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7597677/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P11488 · Guanine nucleotide-binding protein G(t) subunit alpha-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P11488.json"
+        }
+      ]
+    },
+    {
+      "id": "PDE6A",
+      "name": "PDE6α",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Katalytische Untereinheit der cGMP-hydrolysierenden Stäbchen-PDE6.",
+      "uniprot_id": "P16499",
+      "hgnc_symbol": "PDE6A",
+      "hgnc_id": "HGNC:8785",
+      "quellen": [
+        {
+          "werk": "Domain Organization and Conformational Plasticity of the G Protein Effector, PDE6",
+          "fundstelle": "Strukturanalyse des Stäbchen-Holoenzyms mit katalytischen α- und β-Untereinheiten",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4432299/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P16499 · Rod cGMP-specific 3',5'-cyclic phosphodiesterase subunit alpha · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P16499.json"
+        }
+      ]
+    },
+    {
+      "id": "PDE6B",
+      "name": "PDE6β",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Zweite katalytische Untereinheit der Stäbchen-PDE6.",
+      "uniprot_id": "P35913",
+      "hgnc_symbol": "PDE6B",
+      "hgnc_id": "HGNC:8786",
+      "quellen": [
+        {
+          "werk": "Domain Organization and Conformational Plasticity of the G Protein Effector, PDE6",
+          "fundstelle": "Strukturanalyse des Stäbchen-Holoenzyms mit katalytischen α- und β-Untereinheiten",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4432299/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P35913 · Rod cGMP-specific 3',5'-cyclic phosphodiesterase subunit beta · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P35913.json"
+        }
+      ]
+    },
+    {
+      "id": "CNGA1",
+      "name": "CNG α1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Porenbildende Untereinheit des durch cGMP gesteuerten Kationenkanals.",
+      "uniprot_id": "P29973",
+      "hgnc_symbol": "CNGA1",
+      "hgnc_id": "HGNC:2148",
+      "quellen": [
+        {
+          "werk": "Xue et al. (2022)",
+          "fundstelle": "Abb. 1B und Ergebnisse zu Untereinheiten, cGMP-Bindung und Kanalöffnung des humanen Stäbchenkanals",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8738139/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P29973 · Cyclic nucleotide-gated channel alpha-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P29973.json"
+        }
+      ]
+    },
+    {
+      "id": "CNGB1",
+      "name": "CNG β1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Moduliert als Teil des Stäbchenkanals dessen biophysikalische Eigenschaften.",
+      "uniprot_id": "Q14028",
+      "hgnc_symbol": "CNGB1",
+      "hgnc_id": "HGNC:2151",
+      "quellen": [
+        {
+          "werk": "Xue et al. (2022)",
+          "fundstelle": "Abb. 1B und Ergebnisse zu Untereinheiten, cGMP-Bindung und Kanalöffnung des humanen Stäbchenkanals",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8738139/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q14028 · Cyclic nucleotide-gated channel beta-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q14028.json"
+        }
+      ]
+    },
+    {
+      "id": "SAG",
+      "name": "Arrestin-1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Bindet aktiviertes und phosphoryliertes Rhodopsin und hemmt weitere Transducin-Aktivierung.",
+      "uniprot_id": "P10523",
+      "hgnc_symbol": "SAG",
+      "hgnc_id": "HGNC:10521",
+      "id_hinweis": "Die feste Schema-Klasse Strukturprotein dient hier als Sammelklasse für regulatorische Proteine.",
+      "quellen": [
+        {
+          "werk": "C-terminal threonines and serines play distinct roles in the desensitization of rhodopsin, a G protein-coupled receptor",
+          "fundstelle": "Abb. 3C–D zur Bindung an phosphoryliertes Rhodopsin und Arrestin-abhängigen Abschaltung der Stäbchenantwort im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4438306/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P10523 · S-arrestin · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P10523.json"
+        }
+      ]
+    },
+    {
+      "id": "GUCA1A",
+      "name": "GCAP1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Calciumsensor zur Regulation der retinalen Guanylatcyclase.",
+      "uniprot_id": "P43080",
+      "hgnc_symbol": "GUCA1A",
+      "hgnc_id": "HGNC:4678",
+      "id_hinweis": "Die feste Schema-Klasse Strukturprotein dient hier als Sammelklasse für regulatorische Proteine.",
+      "quellen": [
+        {
+          "werk": "GCAP1 rescues rod photoreceptor response in GCAP1/GCAP2 knockout mice",
+          "fundstelle": "Messungen der Calciumabhängigkeit der Guanylatcyclase und der Lichtantwort nach Wiederherstellung von GCAP1 in Mausstäbchen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC125366/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P43080 · Guanylyl cyclase-activating protein 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P43080.json"
+        }
+      ]
+    },
+    {
+      "id": "GUCY2D",
+      "name": "RetGC1",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Retinale Guanylatcyclase, bildet cGMP zur Erholung der Lichtantwort.",
+      "uniprot_id": "Q02846",
+      "hgnc_symbol": "GUCY2D",
+      "hgnc_id": "HGNC:4689",
+      "quellen": [
+        {
+          "werk": "GUCY2D Cone–Rod Dystrophy-6 Is a “Phototransduction Disease” Triggered by Abnormal Calcium Feedback on Retinal Membrane Guanylyl Cyclase 1",
+          "fundstelle": "Messungen der cGMP-Synthese und der Erholung der Stäbchenantwort im Mausmodell mit humaner RetGC1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5864148/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q02846 · Retinal guanylyl cyclase 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q02846.json"
+        }
+      ]
+    },
+    {
+      "id": "cGMP",
+      "name": "cGMP",
+      "klasse": "Second Messenger",
+      "entitaet": "kleinmolekuel",
+      "funktion": "Steuert den CNG-Kanal als intrazellulärer Ligand.",
+      "id_hinweis": "Cyclisches Guanosinmonophosphat ohne Protein-ID",
+      "quellen": [
+        {
+          "werk": "Xue et al. (2022)",
+          "fundstelle": "Abb. 1B und Ergebnisse zu Untereinheiten, cGMP-Bindung und Kanalöffnung des humanen Stäbchenkanals",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8738139/"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "licht",
+      "name": "Licht",
+      "rolle": "Aktiviert das Photopigment."
+    },
+    {
+      "id": "ca",
+      "name": "Intrazelluläres Calcium",
+      "rolle": "Sinkt nach Kanalverschluss durch fortgesetzten Export."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "netzhaut-staebchen-signal",
+      "name": "Netzhaut-Stäbchen",
+      "schritte": [
+        {
+          "von": "licht",
+          "nach": "RHO",
+          "wirkung": "Aktiviert Rhodopsin.",
+          "zellkontext": "Disk"
+        },
+        {
+          "von": "RHO",
+          "nach": "GNAT1",
+          "wirkung": "Fördert den GDP-GTP-Austausch.",
+          "zellkontext": "Disk"
+        },
+        {
+          "von": "GNAT1",
+          "nach": "PDE6A",
+          "wirkung": "Enthemmt den PDE6-Komplex.",
+          "zellkontext": "Disk"
+        },
+        {
+          "von": "GNAT1",
+          "nach": "PDE6B",
+          "wirkung": "Enthemmt den PDE6-Komplex.",
+          "zellkontext": "Disk"
+        },
+        {
+          "von": "PDE6A",
+          "nach": "cGMP",
+          "wirkung": "PDE6 hydrolysiert cGMP.",
+          "zellkontext": "Außensegment"
+        },
+        {
+          "von": "PDE6B",
+          "nach": "cGMP",
+          "wirkung": "PDE6 hydrolysiert cGMP.",
+          "zellkontext": "Außensegment"
+        },
+        {
+          "von": "cGMP",
+          "nach": "CNGA1",
+          "wirkung": "Sinkende Konzentration reduziert den CNG-Strom.",
+          "zellkontext": "Plasmamembran"
+        },
+        {
+          "von": "cGMP",
+          "nach": "CNGB1",
+          "wirkung": "Teil desselben cGMP-regulierten Kanals.",
+          "zellkontext": "Plasmamembran"
+        },
+        {
+          "von": "SAG",
+          "nach": "RHO",
+          "wirkung": "Begrenzt die Aktivität phosphorylierten Rhodopsins.",
+          "zellkontext": "Disk"
+        },
+        {
+          "von": "ca",
+          "nach": "GUCA1A",
+          "wirkung": "Fallendes Calcium begünstigt den aktivierenden GCAP1-Zustand.",
+          "zellkontext": "Außensegment"
+        },
+        {
+          "von": "GUCA1A",
+          "nach": "GUCY2D",
+          "wirkung": "Stimuliert die Cyclase bei niedrigem Calcium.",
+          "zellkontext": "Außensegment"
+        },
+        {
+          "von": "GUCY2D",
+          "nach": "cGMP",
+          "wirkung": "Stellt cGMP wieder her.",
+          "zellkontext": "Außensegment"
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "Yau und Hardie, Phototransduction Motifs and Variations, Cell",
+          "fundstelle": "Abschnitt Vertebrate Rods and Cones",
+          "url": "https://doi.org/10.1016/j.cell.2009.09.029"
+        },
+        {
+          "werk": "Xue et al., Neuron, Structural mechanisms of assembly, permeation, gating, and pharmacology of native human rod CNG channel",
+          "fundstelle": "Abb. 1B, cGMP-Dosis-Wirkungs-Fit des humanen CNGA1/B1-Heteromers",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8738139/"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "cng-hill",
+      "molekuel_id": "CNGA1",
+      "modelltyp": "Hill",
+      "formel": "I_rel = C**n / (Khalf**n + C**n)",
+      "kontext": "C ist freies cGMP in µmol/L und I_rel der Strom relativ zum maximalen Strom. Fit des rekombinanten humanen CNGA1/CNGB1-Heteromers aus HEK293-Zellen im Inside-out-Patch. n ist eine empirische Steigung.",
+      "parameter": [
+        {
+          "name": "Khalf",
+          "normalwert": 32.2,
+          "einheit": "µmol/L",
+          "bereich": {
+            "min": 30.1,
+            "max": 34.3,
+            "bedeutung": "Publizierter Referenzwert mit berichteter ±-Spanne"
+          },
+          "quelle": {
+            "werk": "Xue et al., Neuron, Structural mechanisms of assembly, permeation, gating, and pharmacology of native human rod CNG channel",
+            "fundstelle": "Abb. 1B, cGMP-Dosis-Wirkungs-Fit des humanen CNGA1/B1-Heteromers",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8738139/"
+          }
+        },
+        {
+          "name": "n",
+          "normalwert": 1.59,
+          "einheit": "1",
+          "bereich": {
+            "min": 1.49,
+            "max": 1.69,
+            "bedeutung": "Publizierter Referenzwert mit berichteter ±-Spanne"
+          },
+          "quelle": {
+            "werk": "Xue et al., Neuron, Structural mechanisms of assembly, permeation, gating, and pharmacology of native human rod CNG channel",
+            "fundstelle": "Abb. 1B, cGMP-Dosis-Wirkungs-Fit des humanen CNGA1/B1-Heteromers",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8738139/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "cng-hill-1",
+          "eingaben": {
+            "Khalf": "Khalf",
+            "n": "n",
+            "C": "Khalf"
+          },
+          "erwartet": 0.5,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Aus dem publizierten Parameter abgeleitete Rechenprobe."
+        },
+        {
+          "id": "cng-hill-2",
+          "eingaben": {
+            "Khalf": "Khalf",
+            "n": "n",
+            "C": "2 * Khalf"
+          },
+          "erwartet": 0.750654127,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Aus dem publizierten Parameter abgeleitete Rechenprobe."
+        }
+      ]
+    }
+  ]
+}

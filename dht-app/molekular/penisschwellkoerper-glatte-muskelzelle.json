@@ -1,0 +1,307 @@
+{
+  "id": "penisschwellkoerper-glatte-muskelzelle",
+  "titel": "Penisschwellkörper · Trabekuläre glatte Muskelzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "penisschwellkoerper-glatte-muskelzelle",
+      "name": "Trabekuläre glatte Muskelzelle",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "ACTA2",
+        "MYH11",
+        "PRKG1"
+      ],
+      "funktion": "Steuert den Widerstand der Trabekel. Die Relaxation ermöglicht die Füllung der kavernösen Räume.",
+      "molekuel_ids": [
+        "CACNA1C",
+        "GUCY1B1",
+        "PRKG1",
+        "PDE5A",
+        "rock2"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "sr",
+      "typ": "Sarkoplasmatisches Retikulum",
+      "funktion": "Nimmt Ca²⁺ auf und gibt es bei kontraktiler Stimulation wieder ab.",
+      "zelltyp_ids": [
+        "penisschwellkoerper-glatte-muskelzelle"
+      ],
+      "molekuel_ids": []
+    },
+    {
+      "id": "mitochondrien",
+      "typ": "Mitochondrien",
+      "funktion": "Stellen ATP für Ionentransport und den kontraktilen Apparat bereit.",
+      "zelltyp_ids": [
+        "penisschwellkoerper-glatte-muskelzelle"
+      ],
+      "molekuel_ids": []
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "CACNA1C",
+      "name": "L-Typ-Calciumkanal CaV1.2",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Fördert kontraktiles Ca²⁺-Signal bei Depolarisation.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "CACNA1C",
+      "hgnc_id": "HGNC:1390",
+      "uniprot_id": "Q13936",
+      "quellen": [
+        {
+          "werk": "Inhibition of sympathetic neuroeffector transmission in human corpus cavernosum",
+          "fundstelle": "Ergebnisse zur funktionellen Hemmung von L-Typ-Kalziumkanälen und PDE5 im humanen Schwellkörperpräparat",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22260245/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q13936 · Voltage-dependent L-type calcium channel subunit alpha-1C · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13936.json"
+        }
+      ]
+    },
+    {
+      "id": "GUCY1B1",
+      "name": "Lösliche Guanylatcyclase, β1-Untereinheit",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Bindet NO im Hämzentrum und bildet mit der α-Untereinheit cGMP aus GTP.",
+      "lokalisation": "Zytosol",
+      "hgnc_symbol": "GUCY1B1",
+      "hgnc_id": "HGNC:4687",
+      "uniprot_id": "Q02153",
+      "quellen": [
+        {
+          "werk": "Soluble guanylate cyclase and cGMP-dependent protein kinase I expression in the human corpus cavernosum",
+          "fundstelle": "Immunhistochemische Lokalisation der löslichen Guanylatcyclase und der cGMP-abhängigen Kinase I in humaner Schwellkörpermuskulatur",
+          "url": "https://www.nature.com/articles/3900524"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q02153 · Guanylate cyclase soluble subunit beta-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q02153.json"
+        }
+      ]
+    },
+    {
+      "id": "PRKG1",
+      "name": "cGMP-abhängige Proteinkinase I",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Vermittelt cGMP-Effekte, die Kontraktionssignale abschwächen.",
+      "lokalisation": "Zytosol",
+      "hgnc_symbol": "PRKG1",
+      "hgnc_id": "HGNC:9414",
+      "uniprot_id": "Q13976",
+      "quellen": [
+        {
+          "werk": "Soluble guanylate cyclase and cGMP-dependent protein kinase I expression in the human corpus cavernosum",
+          "fundstelle": "Immunhistochemische Lokalisation der löslichen Guanylatcyclase und der cGMP-abhängigen Kinase I in humaner Schwellkörpermuskulatur",
+          "url": "https://www.nature.com/articles/3900524"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q13976 · cGMP-dependent protein kinase 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13976.json"
+        }
+      ]
+    },
+    {
+      "id": "PDE5A",
+      "name": "cGMP-Phosphodiesterase 5",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Hydrolysiert cGMP zu GMP und begrenzt das Signal.",
+      "lokalisation": "Zytosol",
+      "hgnc_symbol": "PDE5A",
+      "hgnc_id": "HGNC:8784",
+      "uniprot_id": "O76074",
+      "quellen": [
+        {
+          "werk": "Inhibition of sympathetic neuroeffector transmission in human corpus cavernosum",
+          "fundstelle": "Ergebnisse zur funktionellen Hemmung von L-Typ-Kalziumkanälen und PDE5 im humanen Schwellkörperpräparat",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22260245/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O76074 · cGMP-specific 3',5'-cyclic phosphodiesterase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O76074.json"
+        }
+      ]
+    },
+    {
+      "id": "rock2",
+      "name": "Rho-assoziierte Kinase 2",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "ROCK2 kann den Tonus glatter Schwellkörpermuskulatur verstärken, indem die Kinase die Myosinphosphatase hemmt und dadurch die Kalziumempfindlichkeit der Kontraktion erhöht. [Additive effects of the Rho kinase inhibitor Y-27632 and vardenafil on relaxation of the corpus cavernosum tissue. UniProtKB O75116, Function.]",
+      "hgnc_symbol": "ROCK2",
+      "hgnc_id": "HGNC:10252",
+      "uniprot_id": "O75116",
+      "id_hinweis": "AlphaFold DB: AF-O75116-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Additive effects of the Rho kinase inhibitor Y-27632 and vardenafil on relaxation of the corpus cavernosum tissue of patients with erectile dysfunction and clinical phosphodiesterase type 5 inhibitor failure",
+          "fundstelle": "ROCK2-Expressionsmessungen in humanem Schwellkörper und Relaxationsversuche mit einem Rho-Kinase-Hemmer, der beide Isoformen erfasst",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27763717/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O75116 · Rho-associated protein kinase 2 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O75116.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "no",
+      "name": "Stickstoffmonoxid",
+      "rolle": "Diffundierendes Signal von Endothel und Nervenendigungen."
+    },
+    {
+      "id": "cgmp",
+      "name": "cGMP",
+      "rolle": "Second Messenger."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "NO-abhängige Relaxation",
+      "quellen": [
+        {
+          "werk": "Soluble guanylate cyclase and cGMP-dependent protein kinase I expression in the human corpus cavernosum",
+          "fundstelle": "Immunhistochemie im menschlichen Corpus cavernosum",
+          "url": "https://www.nature.com/articles/3900524"
+        },
+        {
+          "werk": "Inhibition of sympathetic neuroeffector transmission in human corpus cavernosum",
+          "fundstelle": "Humanes Organbad, L-Typ-Ca²⁺-Kanäle und PDE5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22260245/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CACNA1C (Q13936) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q13936/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "GUCY1B1 (Q02153) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q02153/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PRKG1 (Q13976) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q13976/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PDE5A (O76074) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/O76074/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "no",
+          "nach": "GUCY1B1",
+          "wirkung": "Aktiviert das Häm-haltige Guanylatcyclase-Heterodimer.",
+          "zellkontext": "Trabekuläre glatte Muskelzelle"
+        },
+        {
+          "von": "GUCY1B1",
+          "nach": "cgmp",
+          "wirkung": "Erhöht seine Bildung aus GTP.",
+          "zellkontext": "Trabekuläre glatte Muskelzelle"
+        },
+        {
+          "von": "cgmp",
+          "nach": "PRKG1",
+          "wirkung": "Aktiviert die relaxationsfördernde Kinase.",
+          "zellkontext": "Trabekuläre glatte Muskelzelle"
+        },
+        {
+          "von": "PDE5A",
+          "nach": "cgmp",
+          "wirkung": "Baut den Second Messenger zu GMP ab.",
+          "zellkontext": "Trabekuläre glatte Muskelzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Myocytus levis trabecularis corporis cavernosi penis",
+    "herkunftsgewebe": "Glatte Muskelzellen in den Trabekeln zwischen den blutgefüllten Lakunen der Corpora cavernosa.",
+    "stoffwechselwege": [
+      {
+        "name": "cGMP-Umsatz",
+        "beschreibung": "NO erhöht die Bildung von cGMP aus GTP. PDE5 hydrolysiert cGMP und verkürzt das Relaxationssignal.",
+        "quelle": {
+          "werk": "Inhibition of sympathetic neuroeffector transmission in human corpus cavernosum",
+          "fundstelle": "Humanes Organbad, L-Typ-Ca²⁺-Kanäle und PDE5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22260245/"
+        }
+      },
+      {
+        "name": "Calciumhomöostase und Energieumsatz",
+        "beschreibung": "Spannungsabhängiger Ca²⁺-Einstrom fördert Kontraktion. ATP-abhängige Pumpen entfernen Ca²⁺ aus dem Zytosol und unterstützen die Relaxation.",
+        "quelle": {
+          "werk": "Inhibition of sympathetic neuroeffector transmission in human corpus cavernosum",
+          "fundstelle": "Humanes Organbad, L-Typ-Ca²⁺-Kanäle und PDE5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22260245/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo liegt die Muskelzelle dieses Profils?",
+        "antwort": "In den Trabekeln der Corpora cavernosa zwischen den vaskulären Lakunen.",
+        "beleg": "https://www.nature.com/articles/3900524"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welcher Second Messenger vermittelt das NO-Signal?",
+        "antwort": "cGMP.",
+        "beleg": "https://www.nature.com/articles/3900524"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Welche Funktion erfüllt PDE5?",
+        "antwort": "Sie baut cGMP ab und begrenzt dadurch das Signal.",
+        "beleg": "https://www.uniprot.org/uniprotkb/O76074/entry"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Warum erleichtert Relaxation die Füllung des Schwellkörpers?",
+        "antwort": "Verringerter Muskeltonus lässt die kavernösen Räume expandieren und Blut aufnehmen.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/22260245/"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Was folgt aus der Abnahme der PDE5-Aktivität bei fortbestehender cGMP-Bildung?",
+        "antwort": "cGMP wird langsamer abgebaut, wodurch das Relaxationssignal stärker oder länger ausfallen kann.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/22260245/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Warum kann Ca²⁺-Einstrom der Relaxation entgegenwirken?",
+        "antwort": "Mehr zytosolisches Ca²⁺ fördert die Aktivierung des kontraktilen Apparats.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/22260245/"
+      }
+    ]
+  }
+}

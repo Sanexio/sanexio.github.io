@@ -1,0 +1,468 @@
+{
+  "id": "ovarialfollikel",
+  "titel": "Ovarialfollikel – Granulosa und Theka",
+  "andockpunkte": [
+    {
+      "praeparat_id": "ovarialfollikel-frueh-he",
+      "lehrversuch_id": "reproduktion-ovarialfollikel",
+      "bezug": "W88. Granulosa im Kontext des frühen Follikels"
+    },
+    {
+      "praeparat_id": "ovarium-graaf-follikel",
+      "lehrversuch_id": "ovarian-follicular-growth",
+      "bezug": "Das Präparat verortet Oozyte und Granulosa. Das Zellmodell ergänzt die Theca interna im Follikelkontext."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "granulosa",
+      "name": "Granulosazelle",
+      "praeparat_id": "ovarium-graaf-follikel",
+      "gewebe_bezug": "morphologie",
+      "marker": [
+        "FSHR",
+        "CYP19A1",
+        "INHA"
+      ],
+      "funktion": "Aromatisiert thekale Androgene unter FSH-Einfluss und trägt zur Inhibinsekretion bei.",
+      "molekuel_ids": [
+        "FSHR",
+        "LHCGR",
+        "CYP19A1",
+        "INHA"
+      ]
+    },
+    {
+      "id": "theka",
+      "name": "Theca-interna-Zelle",
+      "praeparat_id": "ovarium-graaf-follikel",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "CYP17A1",
+        "LHCGR"
+      ],
+      "funktion": "Bildet unter LH-Einfluss Androgenvorstufen für die Granulosa.",
+      "molekuel_ids": [
+        "LHCGR",
+        "STAR",
+        "CYP17A1",
+        "ESR1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "mitochondrium",
+      "typ": "Mitochondrium",
+      "funktion": "StAR unterstützt die Cholesterinbereitstellung für den Beginn der Steroidbiosynthese.",
+      "zelltyp_ids": [
+        "theka"
+      ],
+      "molekuel_ids": [
+        "STAR"
+      ]
+    },
+    {
+      "id": "er-theka",
+      "typ": "Glattes endoplasmatisches Retikulum",
+      "funktion": "Thekaler Androgen-Synthesezweig.",
+      "zelltyp_ids": [
+        "theka"
+      ],
+      "molekuel_ids": [
+        "CYP17A1"
+      ]
+    },
+    {
+      "id": "er-granulosa",
+      "typ": "Glattes endoplasmatisches Retikulum",
+      "funktion": "Aromatisierung thekaler Androgene.",
+      "zelltyp_ids": [
+        "granulosa"
+      ],
+      "molekuel_ids": [
+        "CYP19A1"
+      ]
+    },
+    {
+      "id": "kern",
+      "typ": "Zellkern",
+      "funktion": "Östrogenabhängige Transkriptionsantwort.",
+      "zelltyp_ids": [
+        "theka"
+      ],
+      "molekuel_ids": [
+        "ESR1"
+      ]
+    },
+    {
+      "id": "membran",
+      "typ": "Plasmamembran",
+      "funktion": "Empfängt Gonadotropine. Funktionelles LHCGR-Vorkommen in der Granulosa ist stadienabhängig.",
+      "zelltyp_ids": [
+        "theka",
+        "granulosa"
+      ],
+      "molekuel_ids": [
+        "FSHR",
+        "LHCGR"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "FSHR",
+      "name": "FSH-Rezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Vermittelt den FSH-Einfluss auf die Differenzierung und Aromataseexpression der Granulosa.",
+      "uniprot_id": "P23945",
+      "hgnc_symbol": "FSHR",
+      "hgnc_id": "HGNC:3969",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Directed differentiation of human iPSCs to functional ovarian granulosa-like cells via transcription factor overexpression",
+          "fundstelle": "Abb. 4A, FSH-abhängige Östradiolbildung aus Androstendion in humanen granulosazellähnlichen Zellen",
+          "url": "https://elifesciences.org/articles/83291"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P23945 · Follicle-stimulating hormone receptor · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P23945.json"
+        }
+      ]
+    },
+    {
+      "id": "LHCGR",
+      "name": "LH/Choriogonadotropin-Rezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Vermittelt LH-Wirkungen in der Theka und in reifer muraler Granulosa.",
+      "uniprot_id": "P22888",
+      "hgnc_symbol": "LHCGR",
+      "hgnc_id": "HGNC:6585",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Luteinizing hormone stimulates the expression of amphiregulin in human theca cells",
+          "fundstelle": "Ergebnisse zur Lokalisation von LHCGR und CYP17A1 in der humanen Theka und zur LH-Antwort isolierter Thekazellen",
+          "url": "https://doi.org/10.1186/s13048-022-01062-5"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P22888 · Lutropin-choriogonadotropic hormone receptor · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P22888.json"
+        }
+      ]
+    },
+    {
+      "id": "CYP19A1",
+      "name": "Aromatase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Wandelt Androstendion in Östron und Testosteron in Östradiol um.",
+      "uniprot_id": "P11511",
+      "hgnc_symbol": "CYP19A1",
+      "hgnc_id": "HGNC:2594",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Di Nardo et al. (2015)",
+          "fundstelle": "Einleitung zur Substratspezifität und Tab. 2 zur katalytischen Aktivität der humanen Aromatase",
+          "url": "https://doi.org/10.1074/jbc.M114.595108"
+        },
+        {
+          "werk": "Directed differentiation of human iPSCs to functional ovarian granulosa-like cells via transcription factor overexpression",
+          "fundstelle": "Abb. 4A, Umsetzung von Androstendion in Östradiol im Granulosazellmodell",
+          "url": "https://elifesciences.org/articles/83291"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P11511 · Aromatase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P11511.json"
+        }
+      ]
+    },
+    {
+      "id": "CYP17A1",
+      "name": "Steroid-17α-Hydroxylase/17,20-Lyase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Katalysiert Reaktionen zur Androgenbildung in der Theka.",
+      "uniprot_id": "P05093",
+      "hgnc_symbol": "CYP17A1",
+      "hgnc_id": "HGNC:2593",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Luteinizing hormone stimulates the expression of amphiregulin in human theca cells",
+          "fundstelle": "Ergebnisse zur Lokalisation von LHCGR und CYP17A1 in der humanen Theka und zur LH-Antwort isolierter Thekazellen",
+          "url": "https://doi.org/10.1186/s13048-022-01062-5"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P05093 · Steroid 17-alpha-hydroxylase/17,20 lyase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P05093.json"
+        }
+      ]
+    },
+    {
+      "id": "STAR",
+      "name": "Steroidogenic acute regulatory protein",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Unterstützt die Überführung von Cholesterin zur inneren Mitochondrienmembran.",
+      "uniprot_id": "P49675",
+      "hgnc_symbol": "STAR",
+      "hgnc_id": "HGNC:11359",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Human steroidogenic acute regulatory protein: functional activity in COS-1 cells, tissue-specific expression, and mapping of the structural gene",
+          "fundstelle": "Ergebnisse zur StAR-abhängigen mitochondrialen Pregnenolonbildung und zur cAMP-regulierten StAR-Expression in Granulosazellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC41790/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P49675 · Steroidogenic acute regulatory protein, mitochondrial · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P49675.json"
+        }
+      ]
+    },
+    {
+      "id": "ESR1",
+      "name": "Östrogenrezeptor α",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Vermittelt genomische Östrogenantworten. Lokale Rezeptorprofile variieren nach Zelltyp und Stadium.",
+      "uniprot_id": "P03372",
+      "hgnc_symbol": "ESR1",
+      "hgnc_id": "HGNC:3467",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Immunolocalisation of oestrogen receptor beta in human tissues",
+          "fundstelle": "Ergebnisse zum Vergleich von nukleärem ERα und ERβ nach Zelltyp im menschlichen Follikel",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10657006/"
+        },
+        {
+          "werk": "Immunohistochemical distribution of progesterone, androgen and oestrogen receptors in the human ovary during the menstrual cycle",
+          "fundstelle": "Ergebnisse zur Follikelstadium-abhängigen nukleären Östrogenrezeptorfärbung im humanen Ovar",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7836505/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P03372 · Estrogen receptor · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P03372.json"
+        }
+      ]
+    },
+    {
+      "id": "INHA",
+      "name": "Inhibin-α",
+      "klasse": "Hormon",
+      "entitaet": "prozessiertes_peptid",
+      "funktion": "α-Untereinheit der dimeren Inhibine, die die hypophysäre FSH-Abgabe dämpfen.",
+      "uniprot_id": "P05111",
+      "hgnc_symbol": "INHA",
+      "hgnc_id": "HGNC:6065",
+      "id_hinweis": "UniProt führt den Vorläufer. Funktionelles Inhibin enthält zusätzlich eine β-Untereinheit. · Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Cloning and sequence analysis of cDNA species coding for the two subunits of inhibin from bovine follicular fluid",
+          "fundstelle": "Ergebnisse zur α-Untereinheit von dimerem Inhibin aus Follikelflüssigkeit anhand boviner Granulosazell-mRNA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3458167/"
+        },
+        {
+          "werk": "Isolation of porcine follicular fluid inhibin of 32K daltons",
+          "fundstelle": "Ergebnisse zur Struktur des Inhibindimers und zur spezifischen FSH-Hemmung im Hypophysenzellassay",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4015638/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P05111 · Inhibin alpha chain · Vorläufer für Inhibin-α · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P05111.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "fsh",
+      "name": "FSH",
+      "rolle": "Hypophysäres Gonadotropin"
+    },
+    {
+      "id": "lh",
+      "name": "LH",
+      "rolle": "Hypophysäres Gonadotropin"
+    },
+    {
+      "id": "androstendion",
+      "name": "Androstendion",
+      "rolle": "Diffundierendes thekales Substrat der Aromatase"
+    },
+    {
+      "id": "oestron",
+      "name": "Östron",
+      "rolle": "Produkt der Aromatisierung von Androstendion"
+    },
+    {
+      "id": "oestrogene",
+      "name": "Östrogene",
+      "rolle": "Liganden für Östrogenrezeptoren einschließlich ESR1"
+    },
+    {
+      "id": "inhibin",
+      "name": "Dimeres Inhibin",
+      "rolle": "Endokrines Signal zur FSH-Rückkopplung"
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "zweizell",
+      "name": "Zwei Zelltypen und zwei Gonadotropine",
+      "quellen": [
+        {
+          "werk": "Hillier, Whitelaw und Smyth, Follicular oestrogen synthesis: the two-cell, two-gonadotrophin model revisited",
+          "fundstelle": "Abstract und Diskussion der funktionellen Kompartimente",
+          "url": "https://www.sciencedirect.com/science/article/pii/030372079490278X"
+        },
+        {
+          "werk": "Magoffin, Ovarian theca cells in follicular function",
+          "fundstelle": "Abschnitt zur Steroidogenese und StAR",
+          "url": "https://www.rbmojournal.com/article/S1472-6483%2810%2960392-6/pdf"
+        },
+        {
+          "werk": "Di Nardo et al. (2015), Evidence for an Elevated Aspartate pKa in the Active Site of Human Aromatase",
+          "fundstelle": "Tab. 2, Zeile pH 7,0, sowie Experimental Procedures: Kinetic Measurements",
+          "url": "https://doi.org/10.1074/jbc.M114.595108"
+        },
+        {
+          "werk": "Duffy et al., Ovulation: Parallels With Inflammatory Processes",
+          "fundstelle": "Abschnitt Ovarian steroid hormone signaling, Lokalisation der Östrogenrezeptoren",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6405411/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "lh",
+          "nach": "LHCGR",
+          "wirkung": "Stimuliert die Steroidogenese.",
+          "zellkontext": "Theca interna"
+        },
+        {
+          "von": "LHCGR",
+          "nach": "STAR",
+          "wirkung": "Fördert die mitochondriale Cholesterinbereitstellung über cAMP/PKA.",
+          "zellkontext": "Theca interna"
+        },
+        {
+          "von": "LHCGR",
+          "nach": "CYP17A1",
+          "wirkung": "Fördert den androgenbildenden Synthesezweig.",
+          "zellkontext": "Theca interna"
+        },
+        {
+          "von": "CYP17A1",
+          "nach": "androstendion",
+          "wirkung": "Trägt über steroidogene Zwischenstufen zur Bildung bei.",
+          "zellkontext": "Theca interna"
+        },
+        {
+          "von": "fsh",
+          "nach": "FSHR",
+          "wirkung": "Aktiviert den Rezeptor.",
+          "zellkontext": "Granulosa"
+        },
+        {
+          "von": "FSHR",
+          "nach": "CYP19A1",
+          "wirkung": "Fördert Aromataseexpression und -aktivität.",
+          "zellkontext": "Granulosa"
+        },
+        {
+          "von": "androstendion",
+          "nach": "CYP19A1",
+          "wirkung": "Gelangt aus der Theka zur Aromatase.",
+          "zellkontext": "Theka → Granulosa"
+        },
+        {
+          "von": "CYP19A1",
+          "nach": "oestron",
+          "wirkung": "Katalysiert die Aromatisierung von Androstendion.",
+          "zellkontext": "Granulosa"
+        },
+        {
+          "von": "oestrogene",
+          "nach": "ESR1",
+          "wirkung": "Aktivieren nukleäre Östrogenantworten.",
+          "zellkontext": "Rezeptorpositive Zielzelle, etwa Theca interna"
+        },
+        {
+          "von": "INHA",
+          "nach": "inhibin",
+          "wirkung": "Liefert die α-Untereinheit für den Dimeraufbau.",
+          "zellkontext": "Granulosa"
+        },
+        {
+          "von": "inhibin",
+          "nach": "fsh",
+          "wirkung": "Dämpft die FSH-Abgabe.",
+          "zellkontext": "Hypophyse"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "aromatase-mm",
+      "molekuel_id": "CYP19A1",
+      "modelltyp": "Michaelis-Menten",
+      "formel": "v_rel = S / (Km + S)",
+      "kontext": "S ist die Androstendionkonzentration in nM. v_rel ist die auf Vmax normierte Östronbildungsrate. Der apparente Km gilt für rekombinanten humanen Wildtyp mit Cytochrom-P450-Reduktase bei pH 7,0.",
+      "parameter": [
+        {
+          "name": "Km",
+          "einheit": "nM",
+          "normalwert": 266,
+          "quelle": {
+            "werk": "Di Nardo et al. (2015), Evidence for an Elevated Aspartate pKa in the Active Site of Human Aromatase",
+            "fundstelle": "Tab. 2, Zeile pH 7,0, sowie Experimental Procedures: Kinetic Measurements",
+            "url": "https://doi.org/10.1074/jbc.M114.595108"
+          },
+          "bereich": {
+            "min": 241,
+            "max": 291,
+            "bedeutung": "Publizierter Mittelwert ± 25 nM laut Tabelle 2"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "aromatase-mm-1",
+          "eingaben": {
+            "S": "Km",
+            "Km": "Km"
+          },
+          "erwartet": 0.5,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Substratkonzentration gleich publiziertem Km."
+        },
+        {
+          "id": "aromatase-mm-2",
+          "eingaben": {
+            "S": "2 * Km",
+            "Km": "Km"
+          },
+          "erwartet": 0.666666667,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Doppelte Km-Konzentration."
+        }
+      ]
+    }
+  ]
+}

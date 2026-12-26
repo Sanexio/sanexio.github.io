@@ -1,0 +1,306 @@
+{
+  "id": "thymus-kortikale-epithelzelle",
+  "titel": "Thymus · Kortikale Thymusepithelzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "thymus-kortikale-epithelzelle",
+      "name": "Kortikale Thymusepithelzelle",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "PSMB11",
+        "KRT8"
+      ],
+      "funktion": "Stellt Signale für die T-Zell-Entwicklung bereit und präsentiert Peptide für die positive Selektion im Kortex.",
+      "molekuel_ids": [
+        "DLL4",
+        "HLA-A",
+        "TAP1",
+        "PSMB11",
+        "ctsl"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "er",
+      "typ": "Endoplasmatisches Retikulum",
+      "funktion": "Nimmt Antigenpeptide über TAP auf und ermöglicht die Beladung von MHC Klasse I.",
+      "zelltyp_ids": [
+        "thymus-kortikale-epithelzelle"
+      ],
+      "molekuel_ids": [
+        "TAP1",
+        "HLA-A"
+      ]
+    },
+    {
+      "id": "golgi",
+      "typ": "Golgi-Apparat",
+      "funktion": "Verarbeitet und sortiert beladene MHC-Komplexe auf ihrem Weg zur Zelloberfläche.",
+      "zelltyp_ids": [
+        "thymus-kortikale-epithelzelle"
+      ],
+      "molekuel_ids": [
+        "HLA-A"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "DLL4",
+      "name": "Delta-like-Ligand 4",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Aktiviert Notch auf benachbarten Vorläuferzellen durch Zellkontakt.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "DLL4",
+      "hgnc_id": "HGNC:2910",
+      "uniprot_id": "Q9NR61",
+      "quellen": [
+        {
+          "werk": "Delta-like 4 is indispensable in thymic environment specific for T cell development",
+          "fundstelle": "Thymusepithel-spezifische Dll4-Deletion mit verminderter Notch1-Aktivierung thymischer Vorläuferzellen in Mäusen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2571926/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9NR61 · Delta-like protein 4 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NR61.json"
+        }
+      ]
+    },
+    {
+      "id": "HLA-A",
+      "name": "MHC-Klasse-I-Schwerkette HLA-A",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Präsentiert Peptide nach Beladung und Assoziation mit β₂-Mikroglobulin.",
+      "lokalisation": "Plasmamembran und ER-Membran",
+      "hgnc_symbol": "HLA-A",
+      "hgnc_id": "HGNC:4931",
+      "uniprot_id": "P04439",
+      "quellen": [
+        {
+          "werk": "Peptides presented by HLA class I molecules in the human thymus",
+          "fundstelle": "Massenspektrometrische Identifikation von Peptiden in humanen Thymus-HLA-I-Komplexen und Zuordnung zu HLA-Allotypen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24029068/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P04439 · HLA class I histocompatibility antigen, A alpha chain · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P04439.json"
+        }
+      ]
+    },
+    {
+      "id": "TAP1",
+      "name": "Antigenpeptid-Transporter TAP1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Transportiert zusammen mit TAP2 Peptide ATP-abhängig ins ER.",
+      "lokalisation": "ER-Membran",
+      "hgnc_symbol": "TAP1",
+      "hgnc_id": "HGNC:43",
+      "uniprot_id": "Q03518",
+      "quellen": [
+        {
+          "werk": "TAP1 mutant mice are deficient in antigen presentation, surface class I molecules, and CD4-8+ T cells",
+          "fundstelle": "TAP1-Verlustmodell mit gestörter MHC-I-Peptidpräsentation und fehlender thymischer CD8-Selektion, mit Einordnung des Peptidtransports ins ER",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1473153/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q03518 · Antigen peptide transporter 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q03518.json"
+        }
+      ]
+    },
+    {
+      "id": "PSMB11",
+      "name": "Thymoproteasom-Untereinheit β5t",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Beeinflusst das Spektrum der erzeugten Peptide für MHC Klasse I.",
+      "lokalisation": "Zytosolisches Thymoproteasom",
+      "hgnc_symbol": "PSMB11",
+      "hgnc_id": "HGNC:31963",
+      "uniprot_id": "A5LHX3",
+      "quellen": [
+        {
+          "werk": "Murata et al. (2007)",
+          "fundstelle": "Ergebnisse zur beta5t-Expression in kortikalen Thymusepithelzellen, veränderter Substratspezifität und CD8-Selektion im Mausmodell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17540904/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "A5LHX3 · Proteasome subunit beta type-11 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/A5LHX3.json"
+        }
+      ]
+    },
+    {
+      "id": "ctsl",
+      "name": "Cathepsin L",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Cathepsin L prägt in kortikalen Thymusepithelzellen das Repertoire der MHC-II-gebundenen Peptide, die der positiven Auswahl von CD4-T-Zellen dienen. [Cathepsin L-dependent positive selection shapes clonal composition and functional fitness of CD4⁺ T cells · Maus. UniProtKB P07711, Function.]",
+      "hgnc_symbol": "CTSL",
+      "hgnc_id": "HGNC:2537",
+      "uniprot_id": "P07711",
+      "id_hinweis": "AlphaFold DB: AF-P07711-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Cathepsin L-dependent positive selection shapes clonal composition and functional fitness of CD4+ T cells",
+          "fundstelle": "Cathepsin-L-abhängige Selektion von CD4-T-Zellklonen durch kortikale Thymusepithelzellen im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12208919/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P07711 · Procathepsin L · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P07711.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "peptide",
+      "name": "Zytosolische Peptide",
+      "rolle": "Produkte des proteasomalen Proteinabbaus."
+    },
+    {
+      "id": "tcr",
+      "name": "T-Zell-Rezeptor eines Thymozyten",
+      "rolle": "Prüft die Erkennung von Peptid-MHC."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Peptidbereitstellung für die positive Selektion",
+      "quellen": [
+        {
+          "werk": "Park et al. · A cell atlas of human thymic development defines T cell repertoire formation",
+          "fundstelle": "Humane cTEC und Single-Cell-Daten zur Thymozytenentwicklung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7611066/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "DLL4 (Q9NR61) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q9NR61/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "HLA-A (P04439) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P04439/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "TAP1 (Q03518) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q03518/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PSMB11 (A5LHX3) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/A5LHX3/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "PSMB11",
+          "nach": "peptide",
+          "wirkung": "Verändert das Repertoire der proteasomalen Spaltprodukte.",
+          "zellkontext": "Kortikale Thymusepithelzelle"
+        },
+        {
+          "von": "peptide",
+          "nach": "TAP1",
+          "wirkung": "Werden durch TAP1/TAP2 in das ER transportiert.",
+          "zellkontext": "Kortikale Thymusepithelzelle"
+        },
+        {
+          "von": "TAP1",
+          "nach": "HLA-A",
+          "wirkung": "Ermöglicht die Bereitstellung passender Liganden im ER.",
+          "zellkontext": "Kortikale Thymusepithelzelle"
+        },
+        {
+          "von": "HLA-A",
+          "nach": "tcr",
+          "wirkung": "Präsentiert einen Peptid-MHC-Komplex zur Prüfung der Erkennung.",
+          "zellkontext": "Kortikale Thymusepithelzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Cellula epithelialis corticalis thymi",
+    "herkunftsgewebe": "Epitheliales Stroma der Thymusrinde. Zellfortsätze bilden Kontaktflächen zu unreifen Thymozyten.",
+    "stoffwechselwege": [
+      {
+        "name": "Proteasomaler Peptidumsatz",
+        "beschreibung": "Das Thymoproteasom mit β5t zerlegt zelluläre Proteine in Peptide. Seine Zusammensetzung prägt das Peptidangebot für die Selektion von CD8-Vorläufern.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PSMB11 (A5LHX3) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/A5LHX3/entry"
+        }
+      },
+      {
+        "name": "ATP-abhängige Peptidtranslokation",
+        "beschreibung": "Der TAP-Komplex transportiert Peptide aus dem Zytosol in das ER. Dort können geeignete Peptide MHC-Klasse-I-Komplexe stabilisieren.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "TAP1 (Q03518) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q03518/entry"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo liegt die kortikale Thymusepithelzelle?",
+        "antwort": "Im epithelialen Stroma der Thymusrinde.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7611066/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Protein kennzeichnet das Thymoproteasom hier?",
+        "antwort": "Die katalytische Untereinheit β5t, kodiert von PSMB11.",
+        "beleg": "https://www.uniprot.org/uniprotkb/A5LHX3/entry"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Wozu braucht die Zelle TAP1 und TAP2?",
+        "antwort": "Der Komplex transportiert Peptide ins ER, wo MHC-Klasse-I-Moleküle beladen werden.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q03518/entry"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Welches Entwicklungsprogramm unterstützt kontaktabhängiges DLL4?",
+        "antwort": "Über Notch unterstützt der Ligand die T-Zell-Linienfestlegung unreifer Vorläufer.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q9NR61/entry"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Was wäre bei fehlender TAP-Funktion für den beschriebenen MHC-I-Weg zu erwarten?",
+        "antwort": "Weniger geeignete zytosolische Peptide erreichen das ER, wodurch die Beladung beeinträchtigt ist.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q03518/entry"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Kann ein Thymozyt ohne ausreichende Erkennung des körpereigenen Peptid-MHC in der Rinde positiv selektiert werden?",
+        "antwort": "Das nötige Überlebenssignal bleibt aus. Positive Selektion setzt eine passende Erkennung voraus.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7611066/"
+      }
+    ]
+  }
+}

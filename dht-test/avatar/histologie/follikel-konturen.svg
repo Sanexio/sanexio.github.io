@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3264" height="1840" viewBox="0 0 1100 620">
+  <defs>
+    <filter id="weissabgleich" color-interpolation-filters="sRGB">
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.045"/>
+        <feFuncG type="linear" slope="0.945"/>
+        <feFuncB type="identity"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <image href="follikel.jpg" width="1100" height="620" filter="url(#weissabgleich)"/>
+  <g fill="none" stroke="#304656" stroke-width="5">
+    <circle cx="283" cy="174" r="52"/>
+    <circle cx="749" cy="223" r="34"/>
+  </g>
+  <g font-family="system-ui,sans-serif" font-size="24" font-weight="650" fill="#24394c" stroke="white" stroke-width="4" paint-order="stroke">
+    <text x="231" y="106">Follikelepithel</text>
+    <text x="805" y="192">Kolloid</text>
+  </g>
+</svg>

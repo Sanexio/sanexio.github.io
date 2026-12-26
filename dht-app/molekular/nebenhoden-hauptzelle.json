@@ -1,0 +1,286 @@
+{
+  "id": "nebenhoden-hauptzelle",
+  "titel": "Hauptzelle des Nebenhodengangs",
+  "andockpunkte": [
+    {
+      "praeparat_id": "nebenhoden-gang",
+      "lehrversuch_id": "epididymal-fluid-balance",
+      "bezug": "Die Hauptzelle des Nebenhodengangs ergänzt die vorhandene Flüssigkeitsbilanz um einen zellulären Mechanismus zur Regulation des Lumens."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "nebenhoden-hauptzelle",
+      "name": "Hauptzelle des Nebenhodengangs",
+      "praeparat_id": "nebenhoden-gang",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "PANX1"
+      ],
+      "funktion": "Im Mausmodell modulieren PANX1 und CFTR mit purinergen Signalen die luminale ATP-Verfügbarkeit und den Ionentransport. Im menschlichen proximalen Nebenhoden variiert die CFTR-Verteilung mit der Region und dem Zelltyp.",
+      "molekuel_ids": [
+        "cftr",
+        "panx1",
+        "aqp9",
+        "adgrg2",
+        "ar"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "nebenhoden-hauptzelle-1",
+      "typ": "Apikale Plasmamembran",
+      "funktion": "Anionentransport über CFTR im Modell der murinen Hauptzelle.",
+      "zelltyp_ids": [
+        "nebenhoden-hauptzelle"
+      ],
+      "molekuel_ids": [
+        "cftr"
+      ]
+    },
+    {
+      "id": "nebenhoden-hauptzelle-2",
+      "typ": "Plasmamembran",
+      "funktion": "PANX1 beteiligt sich im Mausmodell an der ATP-Abgabe.",
+      "zelltyp_ids": [
+        "nebenhoden-hauptzelle"
+      ],
+      "molekuel_ids": [
+        "panx1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "cftr",
+      "name": "CFTR",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "CFTR leitet Chlorid und Bicarbonat und beeinflusst im Mausmodell die ATP-Abgabe.",
+      "hgnc_symbol": "CFTR",
+      "hgnc_id": "HGNC:1884",
+      "uniprot_id": "P13569",
+      "quellen": [
+        {
+          "werk": "Studie zur ATP-Freisetzung im Nebenhoden",
+          "fundstelle": "Ergebnisse zur Beteiligung von CFTR und Pannexin-1 an der ATP-Freisetzung in murinen DC2-Zellen und perfundiertem Nebenhoden",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40128095/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P13569 · Cystic fibrosis transmembrane conductance regulator · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P13569.json"
+        }
+      ]
+    },
+    {
+      "id": "panx1",
+      "name": "PANX1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Pannexin-1 trägt im Mausmodell zur ATP-Abgabe bei.",
+      "hgnc_symbol": "PANX1",
+      "hgnc_id": "HGNC:8599",
+      "uniprot_id": "Q96RD7",
+      "quellen": [
+        {
+          "werk": "Studie zur ATP-Freisetzung im Nebenhoden",
+          "fundstelle": "Ergebnisse zur Beteiligung von CFTR und Pannexin-1 an der ATP-Freisetzung in murinen DC2-Zellen und perfundiertem Nebenhoden",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40128095/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q96RD7 · Pannexin-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q96RD7.json"
+        }
+      ]
+    },
+    {
+      "id": "aqp9",
+      "name": "Aquaporin-9",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "AQP9 ermöglicht einer Teilpopulation der Hauptzellen des proximalen Nebenhodens den passiven Wasser- und Glycerolaustausch mit dem Ganglumen. [An atlas of human proximal epididymis · Hauptzellcluster 0. UniProtKB O43315, Function.]",
+      "hgnc_symbol": "AQP9",
+      "hgnc_id": "HGNC:643",
+      "uniprot_id": "O43315",
+      "id_hinweis": "AlphaFold DB: AF-O43315-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Segmental expression of the bradykinin type 2 receptor in rat efferent ducts and epididymis and its role in the regulation of aquaporin 9",
+          "fundstelle": "Apikale Kolokalisation und Messung der AQP9-abhängigen Glycerolpermeabilität in Nebenhodengängen der Ratte",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18829705/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O43315 · Aquaporin-9 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O43315.json"
+        }
+      ]
+    },
+    {
+      "id": "adgrg2",
+      "name": "Adhäsions-GPCR G2",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "ADGRG2 ist in einer humanen Hauptzellpopulation angereichert und trägt im proximalen ableitenden Samenwegsystem zur Regulation des Flüssigkeitsmilieus bei. [An atlas of human proximal epididymis · Hauptzellcluster 0; UniProtKB · Function. UniProtKB Q8IZP9, Function.]",
+      "hgnc_symbol": "ADGRG2",
+      "hgnc_id": "HGNC:4516",
+      "uniprot_id": "Q8IZP9",
+      "id_hinweis": "AlphaFold DB: AF-Q8IZP9-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "An atlas of human proximal epididymis reveals cell-specific functions and distinct roles for CFTR",
+          "fundstelle": "Anreicherung von ADGRG2 in humanen Hauptzellen des Clusters 0 und Einordnung der Flüssigkeitsregulation im proximalen Samenwegsystem",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7471510/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q8IZP9 · Adhesion G protein-coupled receptor G2 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8IZP9.json"
+        }
+      ]
+    },
+    {
+      "id": "ar",
+      "name": "Androgenrezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Der Androgenrezeptor übersetzt Testosteron- und Dihydrotestosteronsignale in das androgengesteuerte Genexpressionsprogramm der Nebenhodenhauptzelle. [An atlas of human proximal epididymis · Androgenantwort des humanen Epididymisepithels. UniProtKB P10275, Function.]",
+      "hgnc_symbol": "AR",
+      "hgnc_id": "HGNC:644",
+      "uniprot_id": "P10275",
+      "id_hinweis": "AlphaFold DB: AF-P10275-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "A novel transcriptional network for the androgen receptor in human epididymis epithelial cells",
+          "fundstelle": "RNA-Sequenzierung und AR-Chromatinbindung nach Stimulation mit einem Androgenagonisten in humanem Caput-Epididymisepithel",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30016502/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P10275 · Androgen receptor · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P10275.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "ziel-1",
+      "name": "Luminale Anionen",
+      "rolle": "CFTR trägt zum Anionentransport bei."
+    },
+    {
+      "id": "ziel-2",
+      "name": "Luminales ATP",
+      "rolle": "PANX1 beteiligt sich an der ATP-Freisetzung im Mausmodell."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "nebenhoden-hauptzelle-weg",
+      "name": "Hauptzelle des Nebenhodengangs und Organfunktion",
+      "quellen": [
+        {
+          "werk": "Primärstudie zur ATP-Freisetzung",
+          "fundstelle": "Ergebnisse an murinen DC2-Zellen und perfundiertem Nebenhoden",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40128095/"
+        },
+        {
+          "werk": "Humaner Atlas des proximalen Nebenhodens",
+          "fundstelle": "Regionale Verteilung von CFTR in humanen Epithelzelltypen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32855272/"
+        },
+        {
+          "werk": "DHT SAMMEL40 · epididymal-fluid-balance",
+          "fundstelle": "DHT-Lehrmodell mit konstanter Zellzahl und einstellbarem Volumenentzug",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4733224/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "CFTR, Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P13569.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "PANX1, Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q96RD7.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "cftr",
+          "nach": "ziel-1",
+          "wirkung": "CFTR trägt zum Anionentransport bei.",
+          "zellkontext": "Hauptzelle des Nebenhodengangs"
+        },
+        {
+          "von": "panx1",
+          "nach": "ziel-2",
+          "wirkung": "PANX1 beteiligt sich an der ATP-Freisetzung im Mausmodell.",
+          "zellkontext": "Hauptzelle des Nebenhodengangs"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "nebenhoden-hauptzelle-rechnung",
+      "molekuel_id": "cftr",
+      "modelltyp": "Kompartiment",
+      "formel": "100 / (100 - entzug)",
+      "kontext": "Bei unveränderter Zahl luminaler Zellen ergibt sich der Faktor aus Ausgangsvolumen geteilt durch Restvolumen. Der Volumenentzug ist eine Lehrannahme ohne Zuordnung zu einem einzelnen Kanal.",
+      "parameter": [
+        {
+          "name": "entzug",
+          "einheit": "%",
+          "normalwert": 25,
+          "bereich": {
+            "min": 0,
+            "max": 90,
+            "bedeutung": "DHT-Regler für den entfernten Anteil des Ausgangsvolumens."
+          },
+          "quelle": {
+            "werk": "DHT SAMMEL40 · epididymal-fluid-balance",
+            "fundstelle": "DHT-Lehrmodell mit konstanter Zellzahl und einstellbarem Volumenentzug",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4733224/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "entzug": "0"
+          },
+          "erwartet": 1,
+          "einheit": "dimensionsloser Konzentrationsfaktor",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Rechenfall des angegebenen Modells."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "entzug": "25"
+          },
+          "erwartet": 1.3333333333333333,
+          "einheit": "dimensionsloser Konzentrationsfaktor",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Rechenfall des angegebenen Modells."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "entzug": "75"
+          },
+          "erwartet": 4,
+          "einheit": "dimensionsloser Konzentrationsfaktor",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Rechenfall des angegebenen Modells."
+        }
+      ]
+    }
+  ]
+}

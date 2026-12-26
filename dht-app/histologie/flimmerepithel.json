@@ -1,0 +1,75 @@
+{
+  "id": "flimmerepithel",
+  "titel": "Mehrreihiges Flimmerepithel",
+  "grundgewebe": "epithel",
+  "bauplan": [
+    "In Luftröhre und großen Bronchien stehen Basalzellen, zilientragende Zylinderzellen und sekretorische Becherzellen dicht auf einer gemeinsamen Basallamina. Die Kerne liegen auf verschiedenen Höhen, und nur ein Teil der Zellen erreicht das Lumen.",
+    "Die Basallamina trennt den zellreichen Epithelsaum von der bindegewebigen Lamina propria. Auf der luminalen Seite schlagen die Zilien koordiniert in der Flüssigkeitsschicht unter dem von sekretorischen Zellen gebildeten Schleim."
+  ],
+  "organe": [
+    {
+      "id": "FMA7394",
+      "name": "Luftröhre"
+    },
+    {
+      "id": "FMA7396",
+      "name": "Linker Hauptbronchus"
+    }
+  ],
+  "zellen": [
+    {
+      "kandidat": "trachea-flimmerzelle.json",
+      "id": "trachea-flimmerzelle",
+      "name": "Tracheale Flimmerzelle"
+    },
+    {
+      "kandidat": "tracheale-becherzelle.json",
+      "id": "tracheale-becherzelle",
+      "name": "Becherzelle der Trachea"
+    }
+  ],
+  "praeparate": [
+    {
+      "id": "trachea-flimmerepithel",
+      "sha256": "3af0d1287c9c317d0beddefc445a632047030c78b9a851c23f3c4229872e7d09"
+    }
+  ],
+  "kennzahlen": [
+    {
+      "name": "Zilienlänge",
+      "einheit": "µm",
+      "wert": 7.1,
+      "bereich": {
+        "min": 6.6,
+        "max": 7.6,
+        "typ": "Publizierter Mittelwert ± 0,5 µm"
+      },
+      "quelle": {
+        "werk": "Roth et al. (2025), Structure and Function Relationships of Mucociliary Clearance in Human and Rat Airways",
+        "fundstelle": "Ergebnisse zu Abb. 5b und Supplementtabelle 4, menschliches Ex-vivo-Referenzgewebe",
+        "url": "https://doi.org/10.1038/s41467-025-57667-z",
+        "abruf": "2026-12-24"
+      }
+    },
+    {
+      "name": "Charakteristische Größe zilienfreier Lücken",
+      "einheit": "µm",
+      "wert": 27.8,
+      "bereich": {
+        "min": 21,
+        "max": 34.6,
+        "typ": "Publizierter Mittelwert ± 6,8 µm"
+      },
+      "quelle": {
+        "werk": "Roth et al. (2025), Structure and Function Relationships of Mucociliary Clearance in Human and Rat Airways",
+        "fundstelle": "Ergebnisse zu Abb. 5b und Supplementtabelle 4, menschliches Ex-vivo-Referenzgewebe",
+        "url": "https://doi.org/10.1038/s41467-025-57667-z",
+        "abruf": "2026-12-24"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Zilienlänge und Größe zilienfreier Lücken sind getrennt erhobene Strukturmerkmale. Die Publikation verwendet beide als Eingangsgrößen des Strömungsmodells und bestimmt keine Abhängigkeit der einen Kennzahl von der anderen."
+  }
+}

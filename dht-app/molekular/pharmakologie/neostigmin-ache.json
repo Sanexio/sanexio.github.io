@@ -1,0 +1,64 @@
+{
+  "wirkstoff": {
+    "name": "Neostigmin",
+    "inn": "neostigmine",
+    "chembl_id": "CHEMBL278020",
+    "atc": "N07AA01",
+    "atc_quelle": "https://atcddd.fhi.no/atc_ddd_index/?code=N07AA01&showdescription=no"
+  },
+  "ziel": {
+    "uniprot_id": "P22303",
+    "gen": "ACHE",
+    "kandidat_ref": "DHTMOL2/ergebnis/kandidaten/motorische-endplatte/kandidat.json"
+  },
+  "mechanismus": "Carbamat-Inhibitor",
+  "bindungsort": "Katalytisches Zentrum der AChE, vorübergehende Carbamylierung des aktiven Serins.",
+  "mechanismus_quelle": {
+    "kennung": "10.1042/bj1050171",
+    "url": "https://doi.org/10.1042/bj1050171",
+    "fundstelle": "S. 171–184, Carbamathemmung und Erholung"
+  },
+  "effekt_signalweg": {
+    "id": "endplatte",
+    "schritt_nr": 2,
+    "effekt": "Bremst die Hydrolyse von Acetylcholin im synaptischen Spalt."
+  },
+  "effekt_physiologie": "Acetylcholin bleibt länger verfügbar und kann das Endplattensignal verlängern.",
+  "beziehungsart": "Zeitkurve",
+  "zuordnung": "Carbamylierung und Decarbamylierung beeinflussen den Aktivitätsverlauf.",
+  "kinetik": {
+    "modell": "hill_hemmung",
+    "ic50_oder_ec50": {
+      "typ": "IC50",
+      "wert": 2400.0,
+      "einheit": "nM",
+      "herkunft": "Spezies und Präparat im Assay nicht angegeben"
+    },
+    "n": 1,
+    "n_quelle": "Fachtext, Abschnitt Normierung: n = 1 als Ein-Stellen-Lehrannahme, kein Messwert.",
+    "quelle": {
+      "kennung": "CHEMBL3367639",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/assay/CHEMBL3367639.json",
+      "fundstelle": "Aktivität 15044953, Ellman-Assay mit Vorinkubation, AChE unbekannter Herkunft"
+    },
+    "messgroesse": "Hemmung der AChE-Aktivität unter dem angegebenen Assayprotokoll.",
+    "grenze": "ChEMBL führt das Assay-Organismusfeld als Homo sapiens, bezeichnet die Enzymherkunft im Assaytext jedoch als unbekannt. Die Spezies des Messpräparats bleibt offen. Die normierte Kurve zeigt einen Konzentrationsschnitt und liefert keine Zeitkonstanten."
+  },
+  "rechenbeispiele": [
+    {
+      "faktor": 0.1,
+      "konzentration": 240.0,
+      "einheit": "nM",
+      "anteil": 0.09090909090909091,
+      "quelle": "Normierung im Fachtext und Kennwert mit Quelle unter kinetik."
+    },
+    {
+      "faktor": 10,
+      "konzentration": 24000.0,
+      "einheit": "nM",
+      "anteil": 0.9090909090909091,
+      "quelle": "Normierung im Fachtext und Kennwert mit Quelle unter kinetik."
+    }
+  ],
+  "warnhinweis_lehre": "Lehrmodell, keine Therapieempfehlung"
+}

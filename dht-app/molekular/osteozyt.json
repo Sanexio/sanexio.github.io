@@ -1,0 +1,294 @@
+{
+  "id": "osteozyt",
+  "titel": "Osteozyt",
+  "andockpunkte": [
+    {
+      "praeparat_id": "osteon",
+      "lehrversuch_id": "mineral-metabolism",
+      "bezug": "Das Osteon zeigt die Lage der Lakunen in der Kortikalis. Der Mineralstoff-Lehrversuch liefert den Kontext für den Phosphathaushalt."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "osteozyt",
+      "name": "Osteozyt",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "SOST",
+        "DMP1"
+      ],
+      "funktion": "Der reife Osteozyt ist die häufigste Zelle des Knochens. Sein Zellkörper liegt in einer Lakune, seine Fortsätze ziehen durch Kanalikuli. Osteozyten koppeln mechanische Belastung an lokale Knochenbildung und beeinflussen über FGF23 die renale Phosphatausscheidung.",
+      "molekuel_ids": [
+        "sost",
+        "dmp1",
+        "phex",
+        "fgf23"
+      ],
+      "praeparat_id": "osteon"
+    }
+  ],
+  "organellen": [
+    {
+      "id": "zellfortsaetze",
+      "typ": "Zellfortsätze in Knochenkanälchen",
+      "funktion": "Fortsätze durchziehen die Kanalikuli der mineralisierten Matrix. Der perizelluläre Raum ermöglicht Stofftransport zwischen Lakunen.",
+      "zelltyp_ids": [
+        "osteozyt"
+      ],
+      "molekuel_ids": []
+    },
+    {
+      "id": "perizellulaere-matrix",
+      "typ": "Perizelluläre Matrix",
+      "funktion": "DMP1 trägt zur Reifung der Osteozyten und zur regulären Mineralisierung des Knochens bei.",
+      "zelltyp_ids": [
+        "osteozyt"
+      ],
+      "molekuel_ids": [
+        "dmp1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "sost",
+      "name": "Sklerostin",
+      "klasse": "Hormon",
+      "entitaet": "protein",
+      "funktion": "Lokal abgegebenes Signalprotein, das über Bindung an LRP5 und LRP6 kanonische Wnt-Signale hemmt und die Knochenbildung bremst.",
+      "hgnc_symbol": "SOST",
+      "hgnc_id": "HGNC:13771",
+      "uniprot_id": "Q9BQB4",
+      "id_hinweis": "Die Schema-Klasse Hormon umfasst hier den lokal wirkenden Signalliganden.",
+      "quellen": [
+        {
+          "werk": "Li et al. (2005)",
+          "fundstelle": "Ergebnisse zur Bindung von osteozytärem Sklerostin an LRP5/6 und zur Hemmung der kanonischen Wnt-Signale im Zellassay",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15778503/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9BQB4 · Sclerostin · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9BQB4.json"
+        }
+      ]
+    },
+    {
+      "id": "dmp1",
+      "name": "Dentin-Matrixprotein 1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Matrixphosphoprotein. Sein Verlust führt im Mausmodell zu gestörter Osteozytenreifung, mangelhafter Mineralisierung und erhöhter Fgf23-Expression.",
+      "hgnc_symbol": "DMP1",
+      "hgnc_id": "HGNC:2932",
+      "uniprot_id": "Q13316",
+      "quellen": [
+        {
+          "werk": "Feng et al. (2006)",
+          "fundstelle": "Ergebnisse zu Osteozytenreifung, Mineralisierung und Fgf23-Expression im Dmp1-defizienten Mausmodell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17033621/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q13316 · Dentin matrix acidic phosphoprotein 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13316.json"
+        }
+      ]
+    },
+    {
+      "id": "phex",
+      "name": "Phosphatregulierende Endopeptidase PHEX",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Der Verlust von PHEX in der Osteoblastenlinie erhöht im Mausmodell die FGF23-Produktion im Knochen und die renale Phosphatausscheidung.",
+      "hgnc_symbol": "PHEX",
+      "hgnc_id": "HGNC:8918",
+      "uniprot_id": "P78562",
+      "quellen": [
+        {
+          "werk": "Yuan et al. (2008)",
+          "fundstelle": "Ergebnisse zu Knochen-FGF23 und Phosphatausscheidung bei Phex-Inaktivierung in der Osteoblastenlinie der Maus",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18172553/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P78562 · Phosphate-regulating neutral endopeptidase PHEX · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P78562.json"
+        }
+      ]
+    },
+    {
+      "id": "fgf23",
+      "name": "Fibroblasten-Wachstumsfaktor 23",
+      "klasse": "Hormon",
+      "entitaet": "protein",
+      "funktion": "Das sezernierte Phosphathormon vermindert die renale Phosphatrückresorption.",
+      "hgnc_symbol": "FGF23",
+      "hgnc_id": "HGNC:3680",
+      "uniprot_id": "Q9GZV9",
+      "quellen": [
+        {
+          "werk": "Shimada et al. (2004)",
+          "fundstelle": "Ergebnisse zur renalen Phosphatantwort nach Gabe von FGF23 im Tiermodell",
+          "url": "https://doi.org/10.1359/JBMR.0301264"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9GZV9 · Fibroblast growth factor 23 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9GZV9.json"
+        }
+      ]
+    },
+    {
+      "id": "lrp5",
+      "name": "Wnt-Korezeptor LRP5",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Bindet Sklerostin. Die Bindung hemmt die kanonische Wnt-Antwort in Zellassays.",
+      "hgnc_symbol": "LRP5",
+      "hgnc_id": "HGNC:6697",
+      "uniprot_id": "O75197",
+      "quellen": [
+        {
+          "werk": "Li et al. (2005)",
+          "fundstelle": "Ergebnisse zur Bindung von osteozytärem Sklerostin an LRP5/6 und zur Hemmung der kanonischen Wnt-Signale im Zellassay",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15778503/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O75197 · Low-density lipoprotein receptor-related protein 5 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O75197.json"
+        }
+      ]
+    },
+    {
+      "id": "lrp6",
+      "name": "Wnt-Korezeptor LRP6",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Bindet Sklerostin und vermittelt dessen Hemmung kanonischer Wnt-Signale.",
+      "hgnc_symbol": "LRP6",
+      "hgnc_id": "HGNC:6698",
+      "uniprot_id": "O75581",
+      "quellen": [
+        {
+          "werk": "Li et al. (2005)",
+          "fundstelle": "Ergebnisse zur Bindung von osteozytärem Sklerostin an LRP5/6 und zur Hemmung der kanonischen Wnt-Signale im Zellassay",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15778503/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O75581 · Low-density lipoprotein receptor-related protein 6 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O75581.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "knochenbelastung",
+      "name": "Mechanische Knochenbelastung",
+      "rolle": "Erzeugt lokale Dehnung in der Kortikalis."
+    },
+    {
+      "id": "phosphatrueckresorption",
+      "name": "Renale Phosphatrückresorption",
+      "rolle": "NaPi-IIa vermittelt Phosphattransport im proximalen Tubulus."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "mechanosensorik-wnt",
+      "name": "Mechanische Belastung und Sklerostin-Wnt-Achse",
+      "quellen": [
+        {
+          "werk": "Robling et al. (2008)",
+          "fundstelle": "Abstract und Ergebnisse zur regionalen Sost-Abnahme nach Ulnabelastung in der Maus",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18089564/"
+        },
+        {
+          "werk": "Li et al. (2005)",
+          "fundstelle": "Abstract, Bindung von Sklerostin an LRP5/6 und Wnt-Reporterassays",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15778503/"
+        },
+        {
+          "werk": "van Bezooijen et al. (2004)",
+          "fundstelle": "Results, humane Knochenfärbung und Hemmung der osteoblastären Matrixmineralisation im Maus-Zellmodell",
+          "url": "https://doi.org/10.1084/jem.20031454"
+        },
+        {
+          "werk": "Poole et al. (2005)",
+          "fundstelle": "Abstract, SOST-Färbung reifer Osteozyten und ihrer Fortsätze in menschlichem kortikalem und trabekulärem Knochen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16123173/"
+        },
+        {
+          "werk": "Wang et al. (2005)",
+          "fundstelle": "Abb. 1–2, Fluoreszenzerholung zwischen Lakunen in intakter Mauskortikalis",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1187997/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "knochenbelastung",
+          "nach": "sost",
+          "wirkung": "senkt regional die Expression von Sost und die Zahl sklerostinpositiver Zellen",
+          "zellkontext": "Belastete Mauskortikalis"
+        },
+        {
+          "von": "sost",
+          "nach": "lrp5",
+          "wirkung": "bindet den Korezeptor und hemmt die kanonische Wnt-Antwort",
+          "zellkontext": "Osteoblastärer Zielkontext"
+        },
+        {
+          "von": "sost",
+          "nach": "lrp6",
+          "wirkung": "bindet den Korezeptor und hemmt die kanonische Wnt-Antwort",
+          "zellkontext": "Osteoblastärer Zielkontext"
+        }
+      ]
+    },
+    {
+      "id": "knochen-niere-phosphat",
+      "name": "FGF23 zwischen Knochen und Niere",
+      "quellen": [
+        {
+          "werk": "Feng et al. (2006)",
+          "fundstelle": "Abstract und Ergebnisse, Dmp1-Nullmaus und humane DMP1-Varianten mit erhöhtem FGF23",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17033621/"
+        },
+        {
+          "werk": "Yuan et al. (2008)",
+          "fundstelle": "Abstract, konditioneller Phex-Verlust in Osteoblasten und Osteozyten, Serum-FGF23 und renaler Phosphattransport",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18172553/"
+        },
+        {
+          "werk": "Shimada et al. (2004)",
+          "fundstelle": "Results, renales NaPi-IIa und fraktionelle Phosphatausscheidung nach Gabe von FGF23 an Mäuse",
+          "url": "https://doi.org/10.1359/JBMR.0301264"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "dmp1",
+          "nach": "fgf23",
+          "wirkung": "sein Verlust erhöht die Fgf23-Expression in Osteozyten",
+          "zellkontext": "Dmp1-Nullmaus"
+        },
+        {
+          "von": "phex",
+          "nach": "fgf23",
+          "wirkung": "sein Verlust erhöht FGF23 aus dem Knochen",
+          "zellkontext": "Konditioneller Maus-Knockout in der Osteoblastenlinie"
+        },
+        {
+          "von": "fgf23",
+          "nach": "phosphatrueckresorption",
+          "wirkung": "senkt den NaPi-IIa-Proteinbestand und steigert die Phosphatausscheidung",
+          "zellkontext": "Proximaler Nierentubulus der Maus"
+        }
+      ]
+    }
+  ],
+  "kinetik": []
+}

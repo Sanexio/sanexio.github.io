@@ -1,0 +1,451 @@
+{
+  "organsysteme": [
+    "haut"
+  ],
+  "id": "haut-thermoregulation",
+  "gewebe": "epithel",
+  "label": "Hautdurchblutung, Schweiß und Verdunstungskühlung",
+  "form": "Regelkreis",
+  "beziehungsart": "Regelkennlinie",
+  "begruendung": "Bei Wärmebelastung transportiert erhöhte Hautdurchblutung Wärme zur Oberfläche. Ekkrine Schweißdrüsen geben Wasser ab. Die Verdunstung entzieht der Oberfläche Wärme.",
+  "formel": "Verdunstungsleistung = verdunstete Schweißmasse pro Zeit × spezifische Verdampfungsenthalpie",
+  "einordnung": "Beim Menschen wird die Durchblutung der gesamten Haut in thermoneutraler Ruhe auf rund 300 ml/min und bei starker passiver Erwärmung auf bis zu rund 7,5 l/min geschätzt. Bei extremer Kälte kann die Hautdurchblutung nahezu zum Erliegen kommen. Die Größenordnung bei Hitze beruht auf Kreislaufbilanzen mit Farbstoffverdünnung und Messungen der Organdurchblutung.\n\nBei sportlicher Belastung lag die höchste in der untersuchten Stichprobe beobachtete Ganzkörper-Schweißrate bei 5,73 l/h. Sie wurde aus der Änderung der Körpermasse vor und nach Belastung mit Korrektur für Aufnahme und Urin bestimmt. Die Teilkalorimetrie setzt 2,426 kJ je Gramm verdunsteten Schweißes als Verdampfungsenthalpie an. Hohe Luftfeuchte und wenig wasserdampfdurchlässige Kleidung können die Verdunstung begrenzen.\n\nFür einen erwachsenen Menschen mit 1,8 m² Hautoberfläche ergibt die Hochrechnung regionaler funktioneller Drüsenzählungen etwa 2,03 Millionen aktive ekkrine Schweißdrüsen. In der Regionalrechnung entfallen auf die Handflächenseiten 518 Drüsen/cm² und rund 169.000 Drüsen, auf die Fußsohlen 497 Drüsen/cm² und rund 260.000 Drüsen, auf den Rücken 103 Drüsen/cm² und rund 231.000 Drüsen. Die Hochrechnung gewichtet die Dichten mit der Hautfläche der jeweiligen Region.\n\nBei 24 gesunden jungen Männern betrug die mittlere Hauttemperatur in der thermoneutralen Phase des Kühlversuchs von Boon et al. 33,3 ± 0,1 °C (Mittelwert ± Standardfehler). In einer separaten Dopplerstudie an ruhenden Menschen schätzten Lossius et al. die durch synchrones Öffnen und Schließen arteriovenöser Anastomosen bedingte Schwankungsbreite des Blutflusses beider Hände und Füße zusammen auf 5–10 % des Herzzeitvolumens. Ein dauerhafter Durchblutungsanteil getrennt nach Hand und Fuß ist damit nicht belegt.",
+  "einordnung_quellen": [
+    {
+      "werk": "Crandall et al. (2010), Insufficient cutaneous vasoconstriction leading up to and during syncopal symptoms in the heat stressed human",
+      "fundstelle": "Einleitung, erster Absatz · geschätzte Ganzkörper-Hautdurchblutung bei Normothermie und Hitzebelastung",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2957361/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Rowell et al. (1970), Redistribution of blood flow during sustained high skin temperature in resting man",
+      "fundstelle": "S. 415–419, Procedures, Results, Discussion · Indocyaningrün-Verdünnung für Herzzeitvolumen, Indocyaningrün- und PAH-Clearance für Organflüsse in passiv erwärmten ruhenden Männern",
+      "url": "https://journals.physiology.org/doi/pdf/10.1152/jappl.1970.28.4.415",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Baker et al. (2016), Normative data for regional sweat sodium concentration and whole-body sweating rate in athletes",
+      "fundstelle": "Abstract · höchste beobachtete Rate aus korrigierter Körpermassenbilanz bei Sportlerinnen und Sportlern in Training oder Wettkampf",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26070030/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Cramer und Jay (2019), Partitional calorimetry",
+      "fundstelle": "Abschnitt Estimating Evaporative Heat Loss, Gleichungen 15–19 und 21 sowie Limitations · Verdampfungsenthalpie, Luftfeuchte und Verdunstungswiderstand der Kleidung",
+      "url": "https://journals.physiology.org/doi/full/10.1152/japplphysiol.00191.2018",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Taylor und Machado-Moreira (2013), Regional variations in transepidermal water loss, eccrine sweat gland density, sweat secretion rates and electrolyte composition in resting and exercising humans",
+      "fundstelle": "S. 6–7, Eccrine sweat gland density und Tabelle 2 · regionale funktionelle Dichten, gewichtet nach Hautflächen des Referenzerwachsenen",
+      "url": "https://doi.org/10.1186/2046-7648-2-4",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Alvarez et al. (2006), Relative roles of local and reflex components in cutaneous vasoconstriction during skin cooling in humans",
+      "fundstelle": "Einleitung · Untergrenze der Hautdurchblutung bei extremer Kälte. Die eigenen Messungen des Werks vergleichen lokale und reflexbedingte Vasokonstriktion.",
+      "url": "https://doi.org/10.1152/japplphysiol.01265.2005",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Boon et al. (2014), Supraclavicular Skin Temperature as a Measure of ¹⁸F-FDG Uptake by BAT in Human Subjects",
+      "fundstelle": "Tabelle 2 · mittlere Hauttemperatur in der thermoneutralen Messphase bei 24 gesunden jungen Männern",
+      "url": "https://doi.org/10.1371/journal.pone.0098822",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Lossius, Eriksen und Walløe (1993), Fluctuations in blood flow to acral skin in humans: connection with heart rate and blood pressure variability",
+      "fundstelle": "Abstract, Punkt 2 · Doppler der zuführenden Arterien, gemeinsame Schätzung der Schwankungsbreite an Händen und Füßen in Ruhe",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1175233/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    }
+  ],
+  "rueckwirkung": [
+    "− Die Wärmeabgabe vermindert den auslösenden Temperaturanstieg."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Notley et al. (2016), Morphological dependency of cutaneous blood flow and sweating during compensable heat stress",
+    "fundstelle": "Methoden, Teilkalorimetrie und latente Verdampfungsenthalpie von Schweiß",
+    "url": "https://doi.org/10.1152/japplphysiol.00151.2016",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "verdampfungsenthalpie",
+      "label": "Spezifische Verdampfungsenthalpie von Schweiß",
+      "einheit": "J/g",
+      "normalwert": 2426,
+      "bereich": {
+        "min": 2426,
+        "max": 2426,
+        "bezug": "Kalorimetrischer Umrechnungswert pro Gramm tatsächlich verdunsteten Schweißes.",
+        "art": "Modellwert"
+      },
+      "quelle": {
+        "werk": "Notley et al. (2016), Morphological dependency of cutaneous blood flow and sweating during compensable heat stress",
+        "fundstelle": "Methoden, Teilkalorimetrie und latente Verdampfungsenthalpie von Schweiß",
+        "url": "https://doi.org/10.1152/japplphysiol.00151.2016",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Der Umrechnungswert wird im Modell festgehalten."
+      },
+      "strukturen": [
+        {
+          "name": "Ekkrine Schweißdrüsen"
+        }
+      ]
+    },
+    {
+      "id": "durchblutungsplateau",
+      "label": "Hautdurchblutung im Plateau unter lokaler Erwärmung",
+      "einheit": "% des experimentellen Maximums",
+      "normalwert": 87,
+      "bereich": {
+        "min": 83,
+        "max": 91,
+        "bezug": "Mittelwert und Band von einem Standardfehler im Kontrollversuch. Räumlich lokale Messung, bezogen auf ein pharmakologisch bestimmtes Maximum.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Minson, Berry und Joyner (2001), Nitric oxide and neurally mediated regulation of skin blood flow during local heating",
+        "fundstelle": "Abstract, Plateau ohne Hemmung der NO-Synthese, relativ zum experimentellen Maximum",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11568143/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Lokale Erwärmung erhöht die Durchblutung der untersuchten Hautstelle."
+      },
+      "strukturen": [
+        {
+          "name": "Dermis"
+        },
+        {
+          "name": "Hautgefäße"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "kuehlleistung",
+      "label": "Kühlleistung bei vollständiger Verdunstung von 1 kg/h",
+      "einheit": "W",
+      "normalwert": 674,
+      "bereich": {
+        "min": 674,
+        "max": 674,
+        "bezug": "Rechenbeispiel. Aus 1000 g/h × 2426 J/g ÷ 3600 s/h folgen gerundet 674 W. Die reale Kühlung sinkt proportional zum verdunsteten Anteil.",
+        "art": "Modellwert"
+      },
+      "quelle": {
+        "werk": "Notley et al. (2016), Morphological dependency of cutaneous blood flow and sweating during compensable heat stress",
+        "fundstelle": "Methoden, Teilkalorimetrie und latente Verdampfungsenthalpie von Schweiß",
+        "url": "https://doi.org/10.1152/japplphysiol.00151.2016",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Mehr verdunsteter Schweiß pro Zeit erhöht die Kühlleistung."
+      },
+      "strukturen": [
+        {
+          "name": "Ekkrine Schweißdrüsen"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "waermeabgabe",
+      "label": "Schwitzen bei Wärmebelastung",
+      "reiz": "Die thermische Belastung steigt.",
+      "rezeptor": "Die Thermoregulation verarbeitet Temperaturinformation aus Körper und Haut.",
+      "signalweg": "Die Hautdurchblutung steigt und ekkrine Schweißdrüsen erhöhen die Sekretion.",
+      "antwort": "Verdunstung und, je nach Umgebung, trockene Wärmeabgabe nehmen zu.",
+      "rueckkopplung": "− Die Wärmeabgabe vermindert den auslösenden Temperaturanstieg.",
+      "quelle": {
+        "werk": "Notley et al. (2016), Morphological dependency of cutaneous blood flow and sweating during compensable heat stress",
+        "fundstelle": "Methoden, Teilkalorimetrie und latente Verdampfungsenthalpie von Schweiß",
+        "url": "https://doi.org/10.1152/japplphysiol.00151.2016",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Dermis"
+        },
+        {
+          "name": "Ekkrine Schweißdrüsen"
+        },
+        {
+          "name": "Hautgefäße"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Dermis": [
+      "TA2:7047:detail:male",
+      "TA2:7047:detail:female"
+    ],
+    "Ekkrine Schweißdrüsen": [
+      "TA2:7080:detail:male",
+      "TA2:7080:detail:female"
+    ]
+  },
+  "katalogluecken": [
+    "Hautgefäße"
+  ],
+  "molekularkette": {
+    "label": "Cholinerge Aktivierung der ekkrinen Schweißsekretion",
+    "einordnung": "Das Modell interpoliert die lokale ekkrine Schweißrate an der dorsalen Unterarmhaut gesunder Erwachsener in der Mikrodialysestudie von Lee und Mack. Der Arbeitspunkt ist die Kochsalzperfusion vor Methacholinzugabe. Die Rate am Kontrollmessort betrug 0,175 ± 0,029 mg/(min·cm²) (Mittelwert ± Standardfehler, acht Personen). Im Vorversuch sprach bei der höchsten Dosis ungefähr die Hälfte der Drüsen unter der Messkapsel an. Die Rechnung erfasst die gemeinsame Sekretionsantwort pro Hautfläche. In menschlichen ekkrinen Drüsenpräparaten liegt der Wasserkanal AQP5 unter anderem an den basolateralen Membranen heller Sekretzellen. Deren Anteil am gemessenen Gesamtfluss wurde nicht bestimmt. Die Zusammenstellung funktioneller Drüsenzählungen beim Menschen ergibt 104 aktive Drüsen/cm² am Unterarm und 532/cm² auf der Beugeseite der Finger. Die Dichte allein gibt weder die lokale Sekretionsrate noch die verdunstete Menge an.\n\nBei passiver Ganzkörpererwärmung unterdrückte Atropin die lokale Schweißantwort der menschlichen Unterarmhaut. Botulinumtoxin hob sowohl die Schweißantwort als auch die aktive Vasodilatation am behandelten Messort auf. Der muskarinische Weg dominiert damit die thermische Schweißsekretion. Buck et al. lokalisierten M3 (CHRM3) immunhistochemisch im Sekretknäuel menschlicher Hautschnitte. Das Kalziumsignal nach cholinerger Stimulation wurde an isolierten Drüsen von Menschen und Ratten getrennt gemessen. Aus diesen Versuchen lässt sich der Anteil von M3 an der modellierten Schweißrate nicht beziffern.\n\nIm Sekretknäuel stellt der basolaterale Na-K-2Cl-Kotransporter NKCC1 Chlorid für die Primärsekretion bereit. Seine Lokalisation wurde an menschlichen Drüsen sowie separat an Ratten- und Mausdrüsen untersucht. In isolierten menschlichen Sekretknäueln wurde CFTR-Leitfähigkeit in β-S-Zellen nach β-adrenerger Stimulation gemessen. Bei Mukoviszidose fehlte diese Leitfähigkeit, während die cholinerge elektrische Antwort der β-S-Zellen erhalten blieb. Im Ausführungsgang nehmen Epithelzellen Natrium über apikales ENaC zurück. In permeabilisierten menschlichen Gangpräparaten unterstützte die Chloridleitfähigkeit von CFTR diese Natriumaufnahme. Die Befunde quantifizieren weder die Beiträge der Sekretzelltypen zur Unterarmrate noch den Anteil des rückresorbierten Natriums am Arbeitspunkt.\n\nBei Ganzkörperkühlung sank die Gefäßleitfähigkeit der menschlichen Unterarmhaut über einen noradrenergen Anteil an α-Rezeptoren und einen verbleibenden sympathischen Anteil. Dieser Rest war im Laser-Doppler-Versuch nach Rezeptorblockade messbar und fiel bei Blockade der sympathischen Transmitterfreisetzung weg. Bei Ganzkörpererwärmung trug Stickstoffmonoxid zur aktiven Vasodilatation bei. In menschlicher Unterarmhaut senkte die lokale Hemmung der NO-Synthase die laser-dopplergestützt bestimmte Gefäßleitfähigkeit, und exogenes NO stellte die volle Antwort nicht wieder her. Die Gefäßversuche quantifizieren keinen Beitrag dieser Signalwege zur modellierten lokalen Schweißrate.\n\nArteriovenöse Anastomosen der Akren regulieren die Wärmezufuhr des Blutes zur Haut. In Dopplermessungen an menschlichen Fingerarterien deutete lokale Abkühlung auf einen abrupten Verschluss dieser Kurzschlüsse hin. Bei starker passiver Ganzkörpererwärmung sind die hohen Hautdurchblutungswerte Hochrechnungen aus dem Kreislaufversuch und beziehen sich auf die gesamte Haut. Der Anteil der akralen Kurzschlüsse an der gesamten Wärmeabgabe wurde in diesen Versuchen nicht bestimmt. Unterhautfett bremst die Wärmeleitung. Bei jungen Erwachsenen im kältesten Wasser, in dem sie ihre Körpertemperatur stabil halten konnten, erklärte es über die Hälfte der inneren Isolation am Rumpf und weniger als ein Drittel an den muskulären Extremitätenabschnitten. Das sind Anteile am Wärmewiderstand.\n\nDie Wärmeabgabe an die Umgebung hängt von den Bedingungen ab. In direkter Kalorimetrie an zwei unbekleideten Männern entfielen bei 23 °C Umgebungstemperatur rund 70 % auf Strahlung und 17 % auf Verdunstung. Bei 35 °C entfiel die gesamte Netto-Wärmeabgabe auf Verdunstung. Diese Messung erfasste Haut und Atemluft gemeinsam. Der alleinige Anteil verdunsteten ekkrinen Schweißes lässt sich daraus und aus der lokalen Unterarmrate nicht bestimmen.",
+    "einordnung_quellen": [
+      {
+        "werk": "Lee und Mack (2006), Journal of Applied Physiology",
+        "fundstelle": "Abstract, Methods und Data and statistical analysis: Kochsalz-Ausgangsmessung, Standardfehler und Drüsenrekrutierung im Vorversuch",
+        "url": "https://journals.physiology.org/doi/abs/10.1152/japplphysiol.00122.2005",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Inoue et al. (2013), Journal of Dermatological Science",
+        "fundstelle": "Abstract und Abb. 4: AQP5-Lokalisation an hellen Zellen in humanen ekkrinen Drüsen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23473857/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Taylor und Machado-Moreira (2013), Extreme Physiology & Medicine",
+        "fundstelle": "Tabelle 2 und Abschnitt Eccrine sweat gland density: funktionelle Dichten nach Hautareal",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3710196/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Bergersen, Eriksen und Walløe (1997), American Journal of Physiology",
+        "fundstelle": "Abstract: bilaterale Fingerarterien-Dopplermessung bei lokaler Abkühlung",
+        "url": "https://doi.org/10.1152/ajpregu.1997.273.3.R880",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Rowell et al. (1970), Journal of Applied Physiology",
+        "fundstelle": "Abstract und Discussion: Kreislaufumverteilung und Schätzung der Hautdurchblutung bei passiver Ganzkörpererwärmung",
+        "url": "https://doi.org/10.1152/jappl.1970.28.4.415",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Hayward und Keatinge (1981), Journal of Physiology",
+        "fundstelle": "Abstract, Punkt 4: regionale Wärmestrommessungen und Anteil des Unterhautfetts an der inneren Isolation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1244044/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Hardy und DuBois (1937), Proceedings of the National Academy of Sciences",
+        "fundstelle": "Experimental und Abb. 3: direkte Kalorimetrie und temperaturabhängige Anteile der Wärmeabgabe",
+        "url": "https://doi.org/10.1073/pnas.23.12.624",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Kellogg et al. (1995), Circulation Research",
+        "fundstelle": "Abstract und Results: Atropin- und Botulinumtoxinversuche an menschlicher Unterarmhaut bei Ganzkörpererwärmung",
+        "url": "https://doi.org/10.1161/01.RES.77.6.1222",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Buck et al. (2025), PLOS ONE",
+        "fundstelle": "Results und Abb. 3: Kalziumsignale isolierter menschlicher und Rattendrüsen. Abschnitt zu kryokonservierten Drüsen: CHRM3-Immunfärbung im menschlichen Sekretknäuel.",
+        "url": "https://doi.org/10.1371/journal.pone.0323255",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Nejsum et al. (2005), American Journal of Physiology – Cell Physiology",
+        "fundstelle": "Abstract, Results und Discussion: basolaterale Immunlokalisation von NKCC1 im Sekretknäuel bei Mensch, Ratte und Maus, Funktion beim Chlorideinstrom",
+        "url": "https://doi.org/10.1152/ajpcell.00228.2004",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Reddy und Quinton (1997), American Journal of Physiology – Cell Physiology",
+        "fundstelle": "Abstract: elektrophysiologische Trennung der β-adrenergen CFTR-Leitfähigkeit und cholinergen Antwort in humanen β-S-Zellen",
+        "url": "https://doi.org/10.1152/ajpcell.1997.273.2.C426",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Reddy und Quinton (2006), American Journal of Physiology – Cell Physiology",
+        "fundstelle": "Abstract: ENaC- und CFTR-Leitfähigkeit in nativem, basolateral permeabilisiertem humanem Ausführungsgang",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16463140/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Stephens et al. (2001), American Journal of Physiology – Heart and Circulatory Physiology",
+        "fundstelle": "Abstract und Results: Laser-Doppler-Messung, Rezeptorblockade und Bretylium bei Ganzkörperkühlung",
+        "url": "https://doi.org/10.1152/ajpheart.2001.280.4.H1496",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Wilkins et al. (2003), Journal of Physiology",
+        "fundstelle": "Abstract und Results: Gefäßleitfähigkeit bei Ganzkörpererwärmung, lokale NO-Synthase-Hemmung und NO-Substitution",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12651918/",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "methacholine",
+        "label": "Methacholin im Perfusat",
+        "einheit": "mmol/L",
+        "beispiel": 0,
+        "quelle": {
+          "werk": "Lee und Mack, Role of nitric oxide in methacholine-induced sweating and vasodilation in human skin",
+          "fundstelle": "Methods, Kochsalzperfusion vor Dosierung und Methacholin-Dosisstufen; Results, Ausgangs-Schweißrate",
+          "url": "https://doi.org/10.1152/japplphysiol.00122.2005",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0,
+          "max": 243,
+          "bezug": "Lokale Mikrodialyse am Unterarm gesunder Erwachsener; Kochsalzperfusion vor Stimulation bis zur höchsten Methacholin-Dosis im Versuchsarm ohne NOS-Hemmer.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "ec50",
+        "label": "Halbmaximal wirksame Konzentration",
+        "einheit": "mmol/L",
+        "beispiel": 0.42,
+        "quelle": {
+          "werk": "Lee und Mack, Role of nitric oxide in methacholine-induced sweating and vasodilation in human skin",
+          "fundstelle": "Methods, Dosisstufen; Abstract, unbeeinflusster Methacholin-Arm",
+          "url": "https://doi.org/10.1152/japplphysiol.00122.2005",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.42,
+          "max": 0.42,
+          "bezug": "Lokale Mikrodialyse am Unterarm gesunder Erwachsener; Versuchsarm mit Methacholin allein; Mittelwert des EC₅₀.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "rest",
+        "label": "Schweißrate vor Stimulation",
+        "einheit": "mg/(min·cm²)",
+        "beispiel": 0.175,
+        "quelle": {
+          "werk": "Lee und Mack, Role of nitric oxide in methacholine-induced sweating and vasodilation in human skin",
+          "fundstelle": "Methods, Dosisstufen; Abstract, unbeeinflusster Methacholin-Arm",
+          "url": "https://doi.org/10.1152/japplphysiol.00122.2005",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.175,
+          "max": 0.175,
+          "bezug": "Lokale Mikrodialyse am Unterarm gesunder Erwachsener; Versuchsarm mit Methacholin allein; mittlere Ausgangsrate.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "peak",
+        "label": "Maximale Schweißrate",
+        "einheit": "mg/(min·cm²)",
+        "beispiel": 0.46,
+        "quelle": {
+          "werk": "Lee und Mack, Role of nitric oxide in methacholine-induced sweating and vasodilation in human skin",
+          "fundstelle": "Methods, Dosisstufen; Abstract, unbeeinflusster Methacholin-Arm",
+          "url": "https://doi.org/10.1152/japplphysiol.00122.2005",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.46,
+          "max": 0.46,
+          "bezug": "Lokale Mikrodialyse am Unterarm gesunder Erwachsener; Versuchsarm mit Methacholin allein; mittlere Spitzenrate.",
+          "art": "studie"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "sweatRate",
+        "label": "Lokale Schweißrate",
+        "einheit": "mg/(min·cm²)",
+        "beispiel": 0.175,
+        "quelle": {
+          "werk": "Lee und Mack, Role of nitric oxide in methacholine-induced sweating and vasodilation in human skin",
+          "fundstelle": "Results, lokale Schweißrate während Kochsalzperfusion; Methods, Standardfehler und Stichprobengröße",
+          "url": "https://doi.org/10.1152/japplphysiol.00122.2005",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 0.09297561338236046,
+          "max": 0.2570243866176395,
+          "bezug": "Probandenstreuung der lokalen Unterarm-Schweißrate bei Kochsalzperfusion am Messort des Methacholin-Arms: Mittelwert ± eine Standardabweichung, berechnet aus dem publizierten Standardfehler bei acht Teilnehmenden.",
+          "art": "studie"
+        }
+      }
+    ],
+    "regler": "methacholine",
+    "rechenweg": [
+      {
+        "formel": "Sympathisch-cholinerges Acetylcholin aktiviert muskarinische Rezeptoren der ekkrinen Drüse, darunter M3 (CHRM3, UniProt P20309). Der Rezeptor koppelt über G-Proteine an die Phosphoinositid-Signalkaskade.",
+        "quelle": {
+          "werk": "UniProtKB, CHRM3 (P20309)",
+          "fundstelle": "Function, muskarinischer Rezeptor und G-Protein-Signal",
+          "url": "https://www.uniprot.org/uniprotkb/P20309/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Der muskarinische Agonist Methacholin dient im Experiment als Ersatzreiz und löst in sekretorischen Zellen einen intrazellulären Kalziumanstieg aus.",
+        "quelle": {
+          "werk": "Human and rat ex vivo sweat glands for the observation of acetylcholine induced intracellular calcium signalling",
+          "fundstelle": "Results, cholinerge Stimulation humaner ekkriner Drüsen",
+          "url": "https://doi.org/10.1371/journal.pone.0323255",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "AQP5 (UniProt P55064) sitzt an Membranen des sekretorischen Knäuels und vermittelt Wasserpassage. An der Hautoberfläche ermöglicht der sezernierte Schweiß Verdunstungskühlung.",
+        "quelle": {
+          "werk": "Immunolocalization and translocation of aquaporin-5 water channel in sweat glands",
+          "fundstelle": "Results, humane ekkrine Drüsen und sekretorische Zellen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23473857/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Die lokale Sekretionsantwort wird als S = S₀ + (Smax − S₀) × [Methacholin] / (EC₅₀ + [Methacholin]) angenähert. Der Hill-Exponent ist im Lehrmodell auf 1 festgelegt.",
+        "quelle": {
+          "werk": "Lee und Mack, Role of nitric oxide in methacholine-induced sweating and vasodilation in human skin",
+          "fundstelle": "Methods, Dosisstufen; Abstract, unbeeinflusster Methacholin-Arm",
+          "url": "https://doi.org/10.1152/japplphysiol.00122.2005",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "ekkrine-schweissdruesen-helle-sekretzelle",
+        "zelltyp": "ekkrine-schweissdruesen-helle-sekretzelle",
+        "label": "Helle Sekretzelle",
+        "rolle": "Muskarinisches Signal und Wassertransport im sekretorischen Knäuel.",
+        "molekuele": [
+          "chrm3",
+          "AQP5"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Ekkrine Schweißdrüsen",
+        "ta2": "TA2:7080",
+        "ziel": "TA2:7080:detail:male"
+      }
+    ]
+  }
+}

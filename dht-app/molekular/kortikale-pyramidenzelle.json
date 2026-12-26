@@ -1,0 +1,250 @@
+{
+  "id": "kortikale-pyramidenzelle",
+  "titel": "Großhirnrinde · Pyramidenzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "kortikale-pyramidenzelle",
+      "name": "Kortikale Pyramidenzelle",
+      "praeparat_id": "grosshirnrinde-neurone-maus",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "SLC17A7"
+      ],
+      "funktion": "Integriert synaptische Eingänge und überträgt Signale über glutamaterge Axonendigungen.",
+      "molekuel_ids": [
+        "SLC17A7",
+        "grin1",
+        "gria2",
+        "scn8a",
+        "ank3"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Membran synaptischer Vesikel",
+      "funktion": "Nutzt den elektrochemischen Protonengradienten zur Aufnahme von Glutamat in synaptische Vesikel.",
+      "zelltyp_ids": [
+        "kortikale-pyramidenzelle"
+      ],
+      "molekuel_ids": [
+        "SLC17A7"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "SLC17A7",
+      "name": "Vesikulärer Glutamattransporter 1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Nutzt den elektrochemischen Protonengradienten zur Aufnahme von Glutamat in synaptische Vesikel.",
+      "lokalisation": "Membran synaptischer Vesikel",
+      "hgnc_symbol": "SLC17A7",
+      "hgnc_id": "HGNC:16704",
+      "uniprot_id": "Q9P2U7",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "VGLU1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9P2U7.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q9P2U7"
+    },
+    {
+      "id": "grin1",
+      "name": "GluN1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Postsynaptische Membran",
+      "funktion": "GluN1 ist die obligate Untereinheit der NMDA-Rezeptoren an erregenden Synapsen auf den Dendriten kortikaler Pyramidenzellen.",
+      "hgnc_symbol": "GRIN1",
+      "hgnc_id": "HGNC:4584",
+      "uniprot_id": "Q05586",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "NMDZ1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q05586.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q05586"
+    },
+    {
+      "id": "gria2",
+      "name": "GluA2",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Postsynaptische Membran",
+      "funktion": "Editiertes GluA2 begrenzt den Calciumdurchtritt durch GluA2-haltige AMPA-Rezeptoren an erregenden Synapsen der Pyramidenzelle.",
+      "hgnc_symbol": "GRIA2",
+      "hgnc_id": "HGNC:4572",
+      "uniprot_id": "P42262",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "GRIA2_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P42262.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P42262"
+    },
+    {
+      "id": "scn8a",
+      "name": "NaV1.6",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Axoninitialsegment",
+      "funktion": "NaV1.6 trägt im distalen Axoninitialsegment kortikaler Pyramidenzellen zur Auslösung von Aktionspotenzialen bei.",
+      "hgnc_symbol": "SCN8A",
+      "hgnc_id": "HGNC:10596",
+      "uniprot_id": "Q9UQD0",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SCN8A_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9UQD0.json"
+        },
+        {
+          "werk": "Tian et al. (2014)",
+          "fundstelle": "Färbung des Axoninitialsegments menschlicher kortikaler Pyramidenzellen",
+          "url": "https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2014.00297/full"
+        },
+        {
+          "werk": "Hu et al. (2009)",
+          "fundstelle": "Distales Axoninitialsegment und Aktionspotenzial-Schwelle im Rattenkortex",
+          "url": "https://www.nature.com/articles/nn.2359"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q9UQD0"
+    },
+    {
+      "id": "ank3",
+      "name": "Ankyrin-G",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Axoninitialsegment",
+      "funktion": "Ankyrin-G hält spannungsabhängige Natriumkanäle im Axoninitialsegment der Pyramidenzelle konzentriert.",
+      "hgnc_symbol": "ANK3",
+      "hgnc_id": "HGNC:494",
+      "uniprot_id": "Q12955",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ANK3_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q12955.json"
+        },
+        {
+          "werk": "Tian et al. (2014)",
+          "fundstelle": "Färbung des Axoninitialsegments menschlicher kortikaler Pyramidenzellen",
+          "url": "https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2014.00297/full"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Glutamatfreisetzung",
+      "rolle": "Die Vesikelfüllung stellt Glutamat für die Freisetzung an erregenden Synapsen bereit."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Vesikuläre glutamaterge Übertragung",
+      "quellen": [
+        {
+          "werk": "Hodge et al. (2019)",
+          "fundstelle": "Humane Großhirnrinde, Abb. 1 und erweiterte Abb. 8–9",
+          "url": "https://doi.org/10.1038/s41586-019-1506-7"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9P2U7 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9P2U7.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "SLC17A7",
+          "nach": "zellantwort",
+          "wirkung": "Die Vesikelfüllung stellt Glutamat für die Freisetzung an erregenden Synapsen bereit.",
+          "zellkontext": "Kortikale Pyramidenzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Neuron pyramidale corticis cerebri",
+    "herkunftsgewebe": "Erregendes Projektionsneuron der Großhirnrinde mit apikaler und basaler Dendritendomäne.",
+    "stoffwechselwege": [
+      {
+        "name": "Transmitterbeladung",
+        "beschreibung": "VGLUT1 konzentriert Glutamat in der präsynaptischen Vesikelfracht.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9P2U7 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9P2U7.json"
+        }
+      },
+      {
+        "name": "Informationsverarbeitung",
+        "beschreibung": "Akzente der Schichtzuordnung gehen mit Unterschieden im Expressionsprofil kortikaler exzitatorischer Neurone einher.",
+        "quelle": {
+          "werk": "Hodge et al. (2019)",
+          "fundstelle": "Humane Großhirnrinde, Abb. 1 und erweiterte Abb. 8–9",
+          "url": "https://doi.org/10.1038/s41586-019-1506-7"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo liegt die beschriebene Pyramidenzelle?",
+        "antwort": "In der Großhirnrinde.",
+        "beleg": "https://doi.org/10.1038/s41586-019-1506-7"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welcher vesikuläre Transporter wird durch SLC17A7 kodiert?",
+        "antwort": "VGLUT1.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q9P2U7.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Wofür braucht die Zelle VGLUT1 an ihrem Axonende?",
+        "antwort": "Um synaptische Vesikel mit Glutamat zu füllen.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q9P2U7.json"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Welche Dendritendomänen prägen den typischen Bau?",
+        "antwort": "Ein apikaler Dendrit und basale Dendriten.",
+        "beleg": "https://doi.org/10.1038/s41586-019-1506-7"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Wie wirkt sich ein Verlust des Vesikel-Protonengradienten auf die Beladung aus?",
+        "antwort": "Der Antrieb für die vesikuläre Glutamataufnahme nimmt ab.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q9P2U7.json"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was lässt sich aus einem SLC17A7-positiven Zellkern im Kortex ableiten?",
+        "antwort": "Der Transkriptbefund stützt die Zuordnung zu glutamatergen Neuronen. Die genaue Schicht und der Morphotyp brauchen zusätzliche Befunde.",
+        "beleg": "https://doi.org/10.1038/s41586-019-1506-7"
+      }
+    ]
+  }
+}

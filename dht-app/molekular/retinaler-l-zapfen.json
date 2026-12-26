@@ -1,0 +1,286 @@
+{
+  "id": "retinaler-l-zapfen",
+  "titel": "L-Zapfen der Netzhaut",
+  "andockpunkte": [
+    {
+      "praeparat_id": "netzhaut-he",
+      "lehrversuch_id": "vision",
+      "bezug": "Der L-Zapfen ergänzt den Lehrversuch zu Optik und Pupillenreflex um den molekularen Lichtempfang in der Netzhaut."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "retinaler-l-zapfen",
+      "name": "L-Zapfen der Netzhaut",
+      "praeparat_id": "netzhaut-he",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "OPN1LW"
+      ],
+      "funktion": "Das L-Opsin bildet mit Retinal ein langwellenempfindliches Sehpigment. Die α-Untereinheit des Zapfen-Transducins koppelt aktiviertes Pigment an die nachgelagerte Phosphodiesterase.",
+      "molekuel_ids": [
+        "opn1lw",
+        "gnat2",
+        "pde6c",
+        "cnga3",
+        "cngb3"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "retinaler-l-zapfen-1",
+      "typ": "Außensegmentmembran",
+      "funktion": "Das L-Opsin bildet mit Retinal ein langwellenempfindliches Sehpigment.",
+      "zelltyp_ids": [
+        "retinaler-l-zapfen"
+      ],
+      "molekuel_ids": [
+        "opn1lw"
+      ]
+    },
+    {
+      "id": "retinaler-l-zapfen-2",
+      "typ": "Außensegment",
+      "funktion": "Die α-Untereinheit des Zapfen-Transducins koppelt aktiviertes Pigment an die nachgelagerte Phosphodiesterase.",
+      "zelltyp_ids": [
+        "retinaler-l-zapfen"
+      ],
+      "molekuel_ids": [
+        "gnat2"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "opn1lw",
+      "name": "OPN1LW",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Das L-Opsin bildet mit Retinal ein langwellenempfindliches Sehpigment.",
+      "hgnc_symbol": "OPN1LW",
+      "hgnc_id": "HGNC:9936",
+      "uniprot_id": "P04000",
+      "quellen": [
+        {
+          "werk": "Schnapf et al. (1987)",
+          "fundstelle": "Ergebnisse zur spektralen Empfindlichkeit einzelner humaner L-Zapfen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3808045/"
+        },
+        {
+          "werk": "Dartnall et al. (1983)",
+          "fundstelle": "Mikrospektrophotometrie langwellenempfindlicher Sehpigmente in menschlichen Zapfen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6140680/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P04000 · Long-wave-sensitive opsin 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P04000.json"
+        }
+      ]
+    },
+    {
+      "id": "gnat2",
+      "name": "GNAT2",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Die α-Untereinheit des Zapfen-Transducins koppelt aktiviertes Pigment an die nachgelagerte Phosphodiesterase.",
+      "hgnc_symbol": "GNAT2",
+      "hgnc_id": "HGNC:4394",
+      "uniprot_id": "P19087",
+      "quellen": [
+        {
+          "werk": "Loss of cone function without degeneration in a novel Gnat2 knock-out mouse",
+          "fundstelle": "Einleitung zur frühen Signalweitergabe des Zapfen-Transducins und selektiver Ausfall der Zapfenlichtantwort im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5987249/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P19087 · Guanine nucleotide-binding protein G(t) subunit alpha-2 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P19087.json"
+        }
+      ]
+    },
+    {
+      "id": "pde6c",
+      "name": "Zapfen-cGMP-Phosphodiesterase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "PDE6C hydrolysiert nach Aktivierung durch Zapfen-Transducin cGMP im Außensegment des L-Zapfens, sodass cGMP-abhängige Kanäle schließen. [Molecular Physiology of Membrane Guanylyl Cyclase Receptors · Phototransduktion der Zapfen. UniProtKB P51160, Function.]",
+      "hgnc_symbol": "PDE6C",
+      "hgnc_id": "HGNC:8787",
+      "uniprot_id": "P51160",
+      "id_hinweis": "AlphaFold DB: AF-P51160-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Structural basis of phosphodiesterase 6 inhibition by the C-terminal region of the γ-subunit",
+          "fundstelle": "Einleitung zur zapfenspezifischen PDE6C und zur Aufhebung der γ-Hemmung durch aktiviertes Transducin, Strukturanalyse der Hemmung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2782096/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P51160 · Cone cGMP-specific 3',5'-cyclic phosphodiesterase subunit alpha' · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P51160.json"
+        }
+      ]
+    },
+    {
+      "id": "cnga3",
+      "name": "Zapfen-CNG-Kanal α3",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "CNGA3 bildet im L-Zapfen die Hauptuntereinheit des durch cGMP geöffneten Kationenkanals, der den Dunkelstrom trägt. [Molecular Physiology of Membrane Guanylyl Cyclase Receptors · Phototransduktion der Zapfen. UniProtKB Q16281, Function.]",
+      "hgnc_symbol": "CNGA3",
+      "hgnc_id": "HGNC:2150",
+      "uniprot_id": "Q16281",
+      "id_hinweis": "AlphaFold DB: AF-Q16281-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Structure of the human cone photoreceptor cyclic nucleotide-gated channel",
+          "fundstelle": "Kryo-EM und Funktionsversuche am humanen cGMP-abhängigen Zapfenkanal mit drei A3-Kanaluntereinheiten und einer B3-Untereinheit",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8776609/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q16281 · Cyclic nucleotide-gated channel alpha-3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q16281.json"
+        }
+      ]
+    },
+    {
+      "id": "cngb3",
+      "name": "Zapfen-CNG-Kanal β3",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "CNGB3 reguliert im L-Zapfen zusammen mit CNGA3 die Eigenschaften des cGMP-abhängigen Kationenkanals, der bei Belichtung schließt. [Molecular Physiology of Membrane Guanylyl Cyclase Receptors · Phototransduktion der Zapfen. UniProtKB Q9NQW8, Function.]",
+      "hgnc_symbol": "CNGB3",
+      "hgnc_id": "HGNC:2153",
+      "uniprot_id": "Q9NQW8",
+      "id_hinweis": "AlphaFold DB: AF-Q9NQW8-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "The B3 Subunit of the Cone Cyclic Nucleotide-gated Channel Regulates the Light Responses of Cones and Contributes to the Channel Structural Flexibility",
+          "fundstelle": "Messung von Zapfenlichtantworten und der Adaptation in CNGB3-defizienten Mausnetzhäuten",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4861441/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9NQW8 · Cyclic nucleotide-gated channel beta-3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NQW8.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zielt-1",
+      "name": "Photon",
+      "rolle": "Das L-Opsin bildet mit Retinal ein langwellenempfindliches Sehpigment."
+    },
+    {
+      "id": "zielt-2",
+      "name": "cGMP-Signalweg",
+      "rolle": "Die α-Untereinheit des Zapfen-Transducins koppelt aktiviertes Pigment an die nachgelagerte Phosphodiesterase."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "retinaler-l-zapfen-weg",
+      "name": "L-Zapfen der Netzhaut und Organfunktion",
+      "quellen": [
+        {
+          "werk": "Schnapf et al.",
+          "fundstelle": "Humaner L-Zapfen und Zeit bis zum Maximum nach schwachem Lichtblitz",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3808045/"
+        },
+        {
+          "werk": "Dartnall et al.",
+          "fundstelle": "Humane Mikrospektrophotometrie der Sehpigmente, Variation der L-Klasse",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6140680/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "OPN1LW · Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P04000.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "GNAT2 · Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P19087.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "opn1lw",
+          "nach": "zielt-1",
+          "wirkung": "Das L-Opsin bildet mit Retinal ein langwellenempfindliches Sehpigment.",
+          "zellkontext": "L-Zapfen der Netzhaut"
+        },
+        {
+          "von": "gnat2",
+          "nach": "zielt-2",
+          "wirkung": "Die α-Untereinheit des Zapfen-Transducins koppelt aktiviertes Pigment an die nachgelagerte Phosphodiesterase.",
+          "zellkontext": "L-Zapfen der Netzhaut"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "retinaler-l-zapfen-rechnung",
+      "molekuel_id": "opn1lw",
+      "modelltyp": "Kompartiment",
+      "formel": "latenz / 1000",
+      "kontext": "Zeitkurve (Zeit bis zum Antwortmaximum). Die Umrechnung nutzt den in der Studie berichteten Zeitbereich für Zapfenantworten auf einen schwachen Lichtblitz. Er ist kein populationsweiter Human-Normbereich und liefert keine vollständige Zeitkurve.",
+      "parameter": [
+        {
+          "name": "latenz",
+          "einheit": "ms",
+          "normalwert": 75,
+          "bereich": {
+            "min": 50,
+            "max": 100,
+            "bedeutung": "Berichtetes Messintervall für humane Zapfen nach schwachem Blitz; 75 ms als rechnerischer Mittelpunkt."
+          },
+          "quelle": {
+            "werk": "Schnapf et al.",
+            "fundstelle": "Humaner L-Zapfen und Zeit bis zum Maximum nach schwachem Lichtblitz",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/3808045/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "latenz": "50"
+          },
+          "erwartet": 0.05,
+          "einheit": "s",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die Umrechnung nutzt den in der Studie berichteten Zeitbereich für Zapfenantworten auf einen schwachen Lichtblitz. Er ist kein populationsweiter Human-Normbereich und liefert keine vollständige Zeitkurve."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "latenz": "75"
+          },
+          "erwartet": 0.075,
+          "einheit": "s",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die Umrechnung nutzt den in der Studie berichteten Zeitbereich für Zapfenantworten auf einen schwachen Lichtblitz. Er ist kein populationsweiter Human-Normbereich und liefert keine vollständige Zeitkurve."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "latenz": "100"
+          },
+          "erwartet": 0.1,
+          "einheit": "s",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die Umrechnung nutzt den in der Studie berichteten Zeitbereich für Zapfenantworten auf einen schwachen Lichtblitz. Er ist kein populationsweiter Human-Normbereich und liefert keine vollständige Zeitkurve."
+        }
+      ]
+    }
+  ]
+}

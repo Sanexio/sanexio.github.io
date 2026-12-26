@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "title": "Rechtes Mittelohr im Mikro-CT",
+  "caption": "Weibliches Referenzpräparat. Die Original-Schnitte zeigen markierte Strukturen. Die Grenzen der drei Knochen und die Lage in der DHT-Figur bleiben offen.",
+  "credit": "Farrell et al.",
+  "sourceURL": "https://doi.org/10.6084/m9.figshare.22211893.v1",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Aus dem Originalvolumen neu geschnitten, kontrastiert und mit den Bildmarken aus Abbildung 9 beschriftet.",
+  "ctSHA256": "c875f25f24638fab0ad2fe52a0975a6f1b2445311e0299e7b857d59eb0c265ac",
+  "slices": [
+    {
+      "id": "axialschnitt",
+      "title": "Axialschnitt",
+      "file": "axialschnitt.png",
+      "byteCount": 122164,
+      "sha256": "4d04d8c379776bee34efcaddea7cba3c2f50449342dd08e15c639686ef44ca89",
+      "landmarks": [
+        "Hammer",
+        "Promontorium",
+        "Nische des runden Fensters"
+      ]
+    },
+    {
+      "id": "koronarschnitt",
+      "title": "Koronarschnitt",
+      "file": "koronarschnitt.png",
+      "byteCount": 128445,
+      "sha256": "1749dfc674d88720524566b908856ea7fffd7a8b381024b450123ae431f0abbf",
+      "landmarks": [
+        "Amboss",
+        "Amboss-Steigbügel-Gelenk",
+        "Steigbügel",
+        "Promontorium"
+      ]
+    },
+    {
+      "id": "sagittalschnitt",
+      "title": "Sagittalschnitt",
+      "file": "sagittalschnitt.png",
+      "byteCount": 128662,
+      "sha256": "55da44a8fd059ef591d3a91635bea89ff1e9abbad2e52fe007edbb483736c936",
+      "landmarks": [
+        "Hammer",
+        "Amboss"
+      ]
+    }
+  ]
+}

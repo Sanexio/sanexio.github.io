@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="555" viewBox="0 0 1380 555" role="img" aria-label="Gelbkörper vom Rind mit drei Lehrkonturen">
+  <defs>
+    <filter id="luteum" color-interpolation-filters="sRGB">
+      <feColorMatrix values="1.35 0 0 0 -.164706 0 1.35 0 0 -.223529 0 0 1.35 0 -.156863 0 0 0 1 0"/>
+    </filter>
+  </defs>
+  <image href="corpus-luteum-rind-he-detail.png" width="1380" height="555" filter="url(#luteum)"/>
+  <g stroke="#f0ba77" stroke-width="9">
+    <circle cx="377" cy="254" r="77" fill="none"/>
+    <circle cx="965" cy="81" r="50" fill="none"/>
+    <circle cx="608" cy="125" r="49" fill="none"/>
+  </g>
+  <g font-family="system-ui,sans-serif" font-size="32" font-weight="650" fill="#303030" stroke="white" stroke-width="5" paint-order="stroke">
+    <text x="167" y="376">Granulosa-Luteinzelle</text>
+    <text x="1018" y="173">Theka-Luteinzelle</text>
+    <text x="514" y="221">Kapillare</text>
+  </g>
+</svg>

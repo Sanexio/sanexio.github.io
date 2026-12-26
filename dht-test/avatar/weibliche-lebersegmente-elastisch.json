@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "baseSHA256": "472567a56896b9b7890508da6501fbf858e56aaa30745365f7a71ade782b529c",
+  "entries": [
+    {
+      "id": "female:liver:iv",
+      "title": "Lebersegment IV",
+      "names": [
+        "Lebersegment IV",
+        "Segmentum mediale sinistrum hepatis (4)",
+        "Couinaud"
+      ],
+      "aliases": [],
+      "layer": "organ",
+      "geometry": [
+        "originalanatomie/lebersegmente-elastisch/164.glb"
+      ],
+      "license": "CC BY 4.0",
+      "attribution": "NIH/HuBMAP Human Reference Atlas, an Figur angepasst (elastisch) · Kristen Browne, Heidi Schlehlein · v1.2",
+      "registered": true,
+      "attestedLatin": "Segmentum mediale sinistrum hepatis (4)"
+    },
+    {
+      "id": "female:liver:vi",
+      "title": "Lebersegment VI",
+      "names": [
+        "Lebersegment VI",
+        "Segmentum anterius laterale dextrum hepatis (6)",
+        "Couinaud"
+      ],
+      "aliases": [],
+      "layer": "organ",
+      "geometry": [
+        "originalanatomie/lebersegmente-elastisch/166.glb"
+      ],
+      "license": "CC BY 4.0",
+      "attribution": "NIH/HuBMAP Human Reference Atlas, an Figur angepasst (elastisch) · Kristen Browne, Heidi Schlehlein · v1.2",
+      "registered": true,
+      "attestedLatin": "Segmentum anterius laterale dextrum hepatis (6)"
+    },
+    {
+      "id": "female:liver:vii",
+      "title": "Lebersegment VII",
+      "names": [
+        "Lebersegment VII",
+        "Segmentum posterius laterale dextrum hepatis (7)",
+        "Couinaud"
+      ],
+      "aliases": [],
+      "layer": "organ",
+      "geometry": [
+        "originalanatomie/lebersegmente-elastisch/167.glb"
+      ],
+      "license": "CC BY 4.0",
+      "attribution": "NIH/HuBMAP Human Reference Atlas, an Figur angepasst (elastisch) · Kristen Browne, Heidi Schlehlein · v1.2",
+      "registered": true,
+      "attestedLatin": "Segmentum posterius laterale dextrum hepatis (7)"
+    },
+    {
+      "id": "female:liver:iva",
+      "title": "Lebersegment IVa",
+      "names": [
+        "Lebersegment IVa",
+        "Segmentum IVa hepatis",
+        "Couinaud"
+      ],
+      "aliases": [],
+      "layer": "organ",
+      "geometry": [
+        "originalanatomie/lebersegmente-elastisch/169.glb"
+      ],
+      "license": "CC BY 4.0",
+      "attribution": "NIH/HuBMAP Human Reference Atlas, an Figur angepasst (elastisch) · Kristen Browne, Heidi Schlehlein · v1.2",
+      "registered": true,
+      "attestedLatin": "Segmentum IVa hepatis"
+    }
+  ],
+  "packages": [
+    {
+      "file": "female-liver-iv-elastisch.glb",
+      "bytes": 200576,
+      "sha256": "4d609fee7df455ffac770319cf73783a1cd7d9e682dd5093f120722226a86916",
+      "ids": [
+        "female:liver:iv"
+      ]
+    },
+    {
+      "file": "female-liver-vi-elastisch.glb",
+      "bytes": 45584,
+      "sha256": "07866576119a529c05565ed9acda776db176b2d0ed526c37bc0530c497c7fa4c",
+      "ids": [
+        "female:liver:vi"
+      ]
+    },
+    {
+      "file": "female-liver-vii-elastisch.glb",
+      "bytes": 58080,
+      "sha256": "19e45811817a5a61d7c73ef569096ad3f67a1663af9903967fd88b7fa73f36da",
+      "ids": [
+        "female:liver:vii"
+      ]
+    },
+    {
+      "file": "female-liver-iva-elastisch.glb",
+      "bytes": 172716,
+      "sha256": "5022b554c27a2c8b84ea951989532c1e6e00c738aadc785f8f3303998b983bc6",
+      "ids": [
+        "female:liver:iva"
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "zeile": 164,
+      "id": "female:liver:iv",
+      "original": {
+        "datei": "QUELLEN-ANATOMIE-m5/rohdaten/NIH-HRA/liver-female-v1.2-3d-vh-f-liver.glb",
+        "sha256": "2ab712216dc8af026f87c43b0ad783273fffdf080bb312bcb4c34724f53e5fa6",
+        "lizenz": "CC BY 4.0",
+        "lizenzbeleg": "https://lod.humanatlas.io/ref-organ/liver-female/v1.2/metadata.json",
+        "urheber": "Kristen Browne, Heidi Schlehlein",
+        "version": "v1.2",
+        "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb"
+      },
+      "herkunft": "NIH/HuBMAP Human Reference Atlas, an Figur angepasst (elastisch) · Kristen Browne, Heidi Schlehlein · v1.2",
+      "sichtdarstellung": "schematisch",
+      "quellobjekte": [
+        "VH_F_left_superomedial_segment",
+        "VH_F_left_superomedial_segment1",
+        "VH_F_left_inferomedial_segment"
+      ],
+      "anpassungSHA256": "9b4ef71b136699b18b800643fdc0d86ea5f51a81a5b12c2c60109ce6513632f6",
+      "p95MM": 5.6506431361024575e-05,
+      "maxMM": 5.966856470755701e-05,
+      "positionSHA256": "f33946cf7d9597694f870bc913dd32819adfcda302fc9a1868ee1bba75702b8b",
+      "indexSHA256": "96d95ab7b8fc710c120eb7550dfef9d88ebba0465c6760b67d6706f5df658007"
+    },
+    {
+      "zeile": 166,
+      "id": "female:liver:vi",
+      "original": {
+        "datei": "QUELLEN-ANATOMIE-m5/rohdaten/NIH-HRA/liver-female-v1.2-3d-vh-f-liver.glb",
+        "sha256": "2ab712216dc8af026f87c43b0ad783273fffdf080bb312bcb4c34724f53e5fa6",
+        "lizenz": "CC BY 4.0",
+        "lizenzbeleg": "https://lod.humanatlas.io/ref-organ/liver-female/v1.2/metadata.json",
+        "urheber": "Kristen Browne, Heidi Schlehlein",
+        "version": "v1.2",
+        "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb"
+      },
+      "herkunft": "NIH/HuBMAP Human Reference Atlas, an Figur angepasst (elastisch) · Kristen Browne, Heidi Schlehlein · v1.2",
+      "sichtdarstellung": "schematisch",
+      "quellobjekte": [
+        "VH_F_right_posteroinferior_segment"
+      ],
+      "anpassungSHA256": "5585b668253ce4f9f54bc68f304f8896318c62211e5161870328038647f372c9",
+      "p95MM": 5.623399015227393e-05,
+      "maxMM": 5.955238870074377e-05,
+      "positionSHA256": "ca529bbf04a97c25833418fe397099af49aa1ee18a02c2cf14c3e0e1bf5d29ae",
+      "indexSHA256": "86d37675c9cd5484f2f6d316ac711a06f1492e793884fdd7020abf6b36a661c3"
+    },
+    {
+      "zeile": 167,
+      "id": "female:liver:vii",
+      "original": {
+        "datei": "QUELLEN-ANATOMIE-m5/rohdaten/NIH-HRA/liver-female-v1.2-3d-vh-f-liver.glb",
+        "sha256": "2ab712216dc8af026f87c43b0ad783273fffdf080bb312bcb4c34724f53e5fa6",
+        "lizenz": "CC BY 4.0",
+        "lizenzbeleg": "https://lod.humanatlas.io/ref-organ/liver-female/v1.2/metadata.json",
+        "urheber": "Kristen Browne, Heidi Schlehlein",
+        "version": "v1.2",
+        "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb"
+      },
+      "herkunft": "NIH/HuBMAP Human Reference Atlas, an Figur angepasst (elastisch) · Kristen Browne, Heidi Schlehlein · v1.2",
+      "sichtdarstellung": "schematisch",
+      "quellobjekte": [
+        "VH_F_right_posterosuperior_segment"
+      ],
+      "anpassungSHA256": "6396ae2f54904b5a6f49e469a4d20ac4ef9c6639d80bc356a8c40a933b451294",
+      "p95MM": 5.714006987281834e-05,
+      "maxMM": 5.959524424137451e-05,
+      "positionSHA256": "9e0bb9e6724dafeaa425a1fa7c058883090849b06db65adb41d3832598ecf13f",
+      "indexSHA256": "93a2c311f8434d10c712cc47bf9a726e85e44ab72eecfc1b3eb10bcd5749ab25"
+    },
+    {
+      "zeile": 169,
+      "id": "female:liver:iva",
+      "original": {
+        "datei": "QUELLEN-ANATOMIE-m5/rohdaten/NIH-HRA/liver-female-v1.2-3d-vh-f-liver.glb",
+        "sha256": "2ab712216dc8af026f87c43b0ad783273fffdf080bb312bcb4c34724f53e5fa6",
+        "lizenz": "CC BY 4.0",
+        "lizenzbeleg": "https://lod.humanatlas.io/ref-organ/liver-female/v1.2/metadata.json",
+        "urheber": "Kristen Browne, Heidi Schlehlein",
+        "version": "v1.2",
+        "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb"
+      },
+      "herkunft": "NIH/HuBMAP Human Reference Atlas, an Figur angepasst (elastisch) · Kristen Browne, Heidi Schlehlein · v1.2",
+      "sichtdarstellung": "schematisch",
+      "quellobjekte": [
+        "VH_F_left_superomedial_segment",
+        "VH_F_left_superomedial_segment1"
+      ],
+      "anpassungSHA256": "5e26c03041bb1371ac1b9503e096e5e93cca4f97b55d11cdf447ac7dbfa74891",
+      "p95MM": 5.669852462034629e-05,
+      "maxMM": 5.966856470755701e-05,
+      "positionSHA256": "d9c00782c17bcc9fde5ae3e3e39a6aadb23a1b50812c8ea4cb67e7c6624ce065",
+      "indexSHA256": "cd9972d35f25dea9f49fd52dca01e08b7c84270c49e2f0ee2dc19a41c48274b6"
+    }
+  ]
+}

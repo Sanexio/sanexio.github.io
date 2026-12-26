@@ -1,0 +1,100 @@
+import {MirroredRepeatWrapping, SRGBColorSpace, TextureLoader} from 'three';
+
+const projectedMaterials = new WeakSet();
+
+export function cloneGewebematerial(material) {
+  const copy = material.clone();
+  if (projectedMaterials.has(material)) {
+    copy.onBeforeCompile = material.onBeforeCompile;
+    copy.customProgramCacheKey = material.customProgramCacheKey;
+    projectedMaterials.add(copy);
+  }
+  return copy;
+}
+
+function projectMaterial(base, texture) {
+  const material = base.clone();
+  const previous = base.onBeforeCompile;
+  const cacheKey = base.customProgramCacheKey();
+  material.onBeforeCompile = (shader, renderer) => {
+    previous.call(material, shader, renderer);
+    shader.uniforms.gewebeMap = {value: texture};
+    shader.vertexShader = 'varying vec3 gewebeP;\nvarying vec3 gewebeN;\n'
+      + shader.vertexShader.replace('#include <begin_vertex>',
+        '#include <begin_vertex>\ngewebeP = position * 28.0;\ngewebeN = normal;');
+    // Die Anatomienetze verwenden Meter. Die drei lokalen Projektionen
+    // mischen sich an Rundungen, ohne UVs oder Geometrie zu verändern.
+    shader.fragmentShader = 'varying vec3 gewebeP;\nvarying vec3 gewebeN;\nuniform sampler2D gewebeMap;\n'
+      + shader.fragmentShader.replace('#include <map_fragment>', '#include <map_fragment>\n' + [
+        'vec3 gewebeW = pow(abs(normalize(gewebeN)), vec3(4.0));',
+        'gewebeW /= max(dot(gewebeW, vec3(1.0)), 0.0001);',
+        'vec3 gewebe = texture2D(gewebeMap, gewebeP.yz).rgb * gewebeW.x',
+        '            + texture2D(gewebeMap, gewebeP.xz).rgb * gewebeW.y',
+        '            + texture2D(gewebeMap, gewebeP.xy).rgb * gewebeW.z;',
+        'diffuseColor.rgb *= mix(vec3(1.0), gewebe, 0.42);',
+      ].join('\n'));
+  };
+  material.customProgramCacheKey = () => cacheKey + ':gewebetextur/1';
+  projectedMaterials.add(material);
+  return material;
+}
+
+export function createGewebetexturen(catalog, register) {
+  if (register.version !== 1 || !register.zuordnung || !register.gewebeklassen
+      || !register.ta2_je_struktur || !register.zuordnung_nach_katalog_id) {
+    throw new Error('Unbekanntes Format der Gewebetexturen.');
+  }
+  const index = {};
+  for (const figure of ['male', 'female']) {
+    const direct = new Map(), aliases = new Map();
+    for (const entry of catalog[figure]) {
+      const ta2 = register.ta2_je_struktur[entry.id];
+      const record = ta2 ? register.zuordnung[ta2] : register.zuordnung_nach_katalog_id[entry.id];
+      const texture = record && /^[a-z0-9][a-z0-9-]*$/.test(record.textur)
+        && register.gewebeklassen[record.gewebe]?.textur === record.textur ? record.textur : null;
+      direct.set(entry.id, texture);
+      for (const id of entry.web) {
+        if (!aliases.has(id)) aliases.set(id, new Set());
+        aliases.get(id).add(texture);
+      }
+    }
+    index[figure] = {direct, aliases};
+  }
+  const loader = new TextureLoader();
+  const images = new Map();
+  const variants = new WeakMap();
+  const load = name => {
+    if (!images.has(name)) {
+      const url = new URL('./texturen/' + name + '.jpg', import.meta.url);
+      images.set(name, loader.loadAsync(url.href).then(texture => {
+        texture.wrapS = texture.wrapT = MirroredRepeatWrapping;
+        texture.colorSpace = SRGBColorSpace;
+        return texture;
+      }).catch(() => {
+        console.warn('Gewebetextur konnte nicht geladen werden:', name);
+        return null;
+      }));
+    }
+    return images.get(name);
+  };
+  return async (meshes, figure) => {
+    const {direct, aliases} = index[figure];
+    await Promise.all(meshes.map(async mesh => {
+      const base = mesh.material;
+      if (mesh.userData.garment || !base?.isMeshStandardMaterial || base.map
+          || !mesh.geometry.attributes.normal || projectedMaterials.has(base)) return;
+      const id = mesh.userData.id;
+      const candidates = aliases.get(id);
+      const name = direct.has(id) ? direct.get(id)
+        : candidates?.size === 1 ? candidates.values().next().value : null;
+      if (!name) return;
+      const texture = await load(name);
+      if (!texture) return;
+      if (!variants.has(base)) variants.set(base, new Map());
+      const byTexture = variants.get(base);
+      if (!byTexture.has(name)) byTexture.set(name, projectMaterial(base, texture));
+      mesh.material = byTexture.get(name);
+      mesh.userData.gewebetextur = name;
+    }));
+  };
+}

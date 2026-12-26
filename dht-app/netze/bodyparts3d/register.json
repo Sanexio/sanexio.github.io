@@ -1,0 +1,3160 @@
+{
+  "schema": "dht-bodyparts3d-app/1",
+  "reference": "adult-male",
+  "groups": {
+    "bodyparts3d-urinary": {
+      "colors": {
+        "ureters": "#dcae77",
+        "kidneys": "#a45051",
+        "bladder": "#b67058",
+        "urethra": "#7752ad"
+      },
+      "parts": [
+        {
+          "fma": "FMA15572",
+          "en": "Left ureter",
+          "de": "Harnleiter links",
+          "la": "Ureter",
+          "ta2": "TA2:3394",
+          "color": "ureters",
+          "files": [
+            "isa-FJ3144.glb"
+          ]
+        },
+        {
+          "fma": "FMA15571",
+          "en": "Right ureter",
+          "de": "Harnleiter rechts",
+          "la": "Ureter",
+          "ta2": "TA2:3394",
+          "color": "ureters",
+          "files": [
+            "isa-FJ3146.glb"
+          ]
+        },
+        {
+          "fma": "FMA7205",
+          "en": "Left kidney",
+          "de": "Niere links",
+          "la": "Ren",
+          "ta2": "TA2:3358",
+          "color": "kidneys",
+          "files": [
+            "isa-FJ3145.glb"
+          ]
+        },
+        {
+          "fma": "FMA7204",
+          "en": "Right kidney",
+          "de": "Niere rechts",
+          "la": "Ren",
+          "ta2": "TA2:3358",
+          "color": "kidneys",
+          "files": [
+            "isa-FJ3147.glb"
+          ]
+        },
+        {
+          "fma": "FMA15900",
+          "en": "Urinary bladder",
+          "de": "Harnblase",
+          "la": "Vesica urinaria",
+          "ta2": "TA2:3401",
+          "color": "bladder",
+          "files": [
+            "isa-FJ3149.glb"
+          ]
+        },
+        {
+          "fma": "FMA19667",
+          "en": "Urethra",
+          "de": "Harnröhre",
+          "la": "Urethra",
+          "ta2": "TA2:3425",
+          "color": "urethra",
+          "files": [
+            "isa-FJ3148.glb"
+          ]
+        }
+      ]
+    },
+    "bodyparts3d-digestive": {
+      "colors": {
+        "ileum": "#cd8670",
+        "appendix": "#976349",
+        "junction": "#a87737",
+        "rectum": "#9e565d"
+      },
+      "parts": [
+        {
+          "fma": "FMA14964",
+          "en": "Proximal part of ileum",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "ileum",
+          "files": [
+            "isa-FJ2574.glb",
+            "isa-FJ2575.glb",
+            "isa-FJ2585.glb",
+            "isa-FJ2596.glb",
+            "isa-FJ2600.glb",
+            "isa-FJ2601.glb",
+            "isa-FJ2602.glb",
+            "isa-FJ2603.glb",
+            "isa-FJ2604.glb",
+            "isa-FJ2605.glb"
+          ]
+        },
+        {
+          "fma": "FMA14965",
+          "en": "Middle part of ileum",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "ileum",
+          "files": [
+            "isa-FJ2576.glb",
+            "isa-FJ2577.glb",
+            "isa-FJ2578.glb",
+            "isa-FJ2579.glb",
+            "isa-FJ2580.glb",
+            "isa-FJ2581.glb",
+            "isa-FJ2582.glb",
+            "isa-FJ2583.glb",
+            "isa-FJ2584.glb",
+            "isa-FJ2586.glb"
+          ]
+        },
+        {
+          "fma": "FMA14966",
+          "en": "Distal part of ileum",
+          "de": "Endabschnitt des Ileums",
+          "la": "Pars terminalis ilei",
+          "ta2": "TA2:2961",
+          "color": "ileum",
+          "files": [
+            "isa-FJ2587.glb",
+            "isa-FJ2588.glb",
+            "isa-FJ2589.glb",
+            "isa-FJ2590.glb",
+            "isa-FJ2591.glb",
+            "isa-FJ2592.glb",
+            "isa-FJ2593.glb",
+            "isa-FJ2594.glb",
+            "isa-FJ2595.glb",
+            "isa-FJ2597.glb",
+            "isa-FJ2598.glb"
+          ]
+        },
+        {
+          "fma": "FMA14542",
+          "en": "Appendix",
+          "de": "Wurmfortsatz",
+          "la": "Appendix vermiformis",
+          "ta2": "TA2:2976",
+          "color": "appendix",
+          "files": [
+            "isa-FJ2565.glb"
+          ]
+        },
+        {
+          "fma": "FMA11338",
+          "en": "Ileocecal junction",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "junction",
+          "files": [
+            "isa-FJ2599.glb"
+          ]
+        },
+        {
+          "fma": "FMA14544",
+          "en": "Rectum",
+          "de": "Rektum",
+          "la": "Rectum",
+          "ta2": "TA2:2998",
+          "color": "rectum",
+          "files": [
+            "isa-FJ2571.glb"
+          ]
+        }
+      ]
+    },
+    "bodyparts3d-larynx": {
+      "colors": {
+        "cartilage": "#7dacc8",
+        "connective": "#eee0ba",
+        "muscle": "#b76959"
+      },
+      "parts": [
+        {
+          "fma": "FMA9615",
+          "en": "Cricoid cartilage",
+          "de": "Ringknorpel",
+          "la": "Cartilago cricoidea",
+          "ta2": "TA2:978",
+          "color": "cartilage",
+          "files": [
+            "isa-FJ2769.glb"
+          ]
+        },
+        {
+          "fma": "FMA55130",
+          "en": "Epiglottis",
+          "de": "Kehldeckel",
+          "la": "Epiglottis",
+          "ta2": "TA2:3190",
+          "color": "cartilage",
+          "files": [
+            "isa-FJ2770.glb"
+          ]
+        },
+        {
+          "fma": "FMA55118",
+          "en": "Left cuneiform cartilage",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "cartilage",
+          "files": [
+            "isa-FJ2773.glb"
+          ]
+        },
+        {
+          "fma": "FMA55114",
+          "en": "Left arytenoid cartilage",
+          "de": "Stellknorpel links",
+          "la": "Cartilago arytenoidea",
+          "ta2": "TA2:983",
+          "color": "cartilage",
+          "files": [
+            "isa-FJ2775.glb"
+          ]
+        },
+        {
+          "fma": "FMA55116",
+          "en": "Left corniculate cartilage",
+          "de": "Hörnchenknorpel links",
+          "la": "Cartilago corniculata",
+          "ta2": "TA2:997",
+          "color": "cartilage",
+          "files": [
+            "isa-FJ2776.glb"
+          ]
+        },
+        {
+          "fma": "FMA55113",
+          "en": "Right arytenoid cartilage",
+          "de": "Stellknorpel rechts",
+          "la": "Cartilago arytenoidea",
+          "ta2": "TA2:983",
+          "color": "cartilage",
+          "files": [
+            "isa-FJ2792.glb"
+          ]
+        },
+        {
+          "fma": "FMA55115",
+          "en": "Right corniculate cartilage",
+          "de": "Hörnchenknorpel rechts",
+          "la": "Cartilago corniculata",
+          "ta2": "TA2:997",
+          "color": "cartilage",
+          "files": [
+            "isa-FJ2793.glb"
+          ]
+        },
+        {
+          "fma": "FMA55117",
+          "en": "Right cuneiform cartilage",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "cartilage",
+          "files": [
+            "isa-FJ2795.glb"
+          ]
+        },
+        {
+          "fma": "FMA55099",
+          "en": "Thyroid cartilage",
+          "de": "Schildknorpel",
+          "la": "Cartilago thyroidea",
+          "ta2": "TA2:967",
+          "color": "cartilage",
+          "files": [
+            "isa-FJ2808.glb"
+          ]
+        },
+        {
+          "fma": "FMA55227",
+          "en": "Hyo-epiglottic ligament",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "connective",
+          "files": [
+            "isa-FJ2771.glb"
+          ]
+        },
+        {
+          "fma": "FMA55252",
+          "en": "Left conus elasticus",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "connective",
+          "files": [
+            "isa-FJ2777.glb"
+          ]
+        },
+        {
+          "fma": "FMA55141",
+          "en": "Left lateral thyrohyoid ligament",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "connective",
+          "files": [
+            "isa-FJ2779.glb"
+          ]
+        },
+        {
+          "fma": "FMA55134",
+          "en": "Left thyrohyoid membrane",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "connective",
+          "files": [
+            "isa-FJ2786.glb"
+          ]
+        },
+        {
+          "fma": "FMA55246",
+          "en": "Left vocal ligament",
+          "de": "Stimmband",
+          "la": "Ligamentum vocale",
+          "ta2": "TA2:1661",
+          "color": "connective",
+          "files": [
+            "isa-FJ2787.glb"
+          ]
+        },
+        {
+          "fma": "FMA55237",
+          "en": "Median cricothyroid ligament",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "connective",
+          "files": [
+            "isa-FJ2789.glb"
+          ]
+        },
+        {
+          "fma": "FMA55138",
+          "en": "Median thyrohyoid ligament",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "connective",
+          "files": [
+            "isa-FJ2790.glb"
+          ]
+        },
+        {
+          "fma": "FMA55251",
+          "en": "Right conus elasticus",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "connective",
+          "files": [
+            "isa-FJ2794.glb"
+          ]
+        },
+        {
+          "fma": "FMA55140",
+          "en": "Right lateral thyrohyoid ligament",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "connective",
+          "files": [
+            "isa-FJ2797.glb"
+          ]
+        },
+        {
+          "fma": "FMA55133",
+          "en": "Right thyrohyoid membrane",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "connective",
+          "files": [
+            "isa-FJ2804.glb"
+          ]
+        },
+        {
+          "fma": "FMA55245",
+          "en": "Right vocal ligament",
+          "de": "Stimmband",
+          "la": "Ligamentum vocale",
+          "ta2": "TA2:1661",
+          "color": "connective",
+          "files": [
+            "isa-FJ2805.glb"
+          ]
+        },
+        {
+          "fma": "FMA55230",
+          "en": "Thyro-epiglottic ligament",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "connective",
+          "files": [
+            "isa-FJ2807.glb"
+          ]
+        },
+        {
+          "fma": "FMA46605",
+          "en": "Left aryepiglotticus",
+          "de": "Kehldeckelanteil des schrägen Stellknorpelmuskels links",
+          "la": "Pars aryepiglottica musculi arytenoidei obliqui",
+          "ta2": "TA2:2204",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2774.glb"
+          ]
+        },
+        {
+          "fma": "FMA46581",
+          "en": "Left lateral crico-arytenoid",
+          "de": "Seitlicher Ringknorpel-Stellknorpel-Muskel",
+          "la": "Musculus cricoarytenoideus lateralis",
+          "ta2": "TA2:2198",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2778.glb"
+          ]
+        },
+        {
+          "fma": "FMA46585",
+          "en": "Left oblique arytenoid",
+          "de": "Schräger Stellknorpelmuskel",
+          "la": "Musculus arytenoideus obliquus",
+          "ta2": "TA2:2203",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2780.glb"
+          ]
+        },
+        {
+          "fma": "FMA46614",
+          "en": "Oblique part of left cricothyroid",
+          "de": "Schräger Anteil des Ringknorpel-Schildknorpel-Muskels links",
+          "la": "Pars obliqua musculi cricothyroidei",
+          "ta2": "TA2:2195",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2781.glb"
+          ]
+        },
+        {
+          "fma": "FMA46578",
+          "en": "Left posterior crico-arytenoid",
+          "de": "Hinterer Ringknorpel-Stellknorpel-Muskel",
+          "la": "Musculus cricoarytenoideus posterior",
+          "ta2": "TA2:2196",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2782.glb"
+          ]
+        },
+        {
+          "fma": "FMA46612",
+          "en": "Straight part of left cricothyroid",
+          "de": "Gerader Anteil des Ringknorpel-Schildknorpel-Muskels links",
+          "la": "Pars recta musculi cricothyroidei",
+          "ta2": "TA2:2194",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2783.glb"
+          ]
+        },
+        {
+          "fma": "FMA46590",
+          "en": "Left thyro-arytenoid",
+          "de": "Schildknorpel-Stellknorpel-Muskel links",
+          "la": "Musculus thyroarytenoideus",
+          "ta2": "TA2:2199",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2784.glb",
+            "isa-FJ2785.glb"
+          ]
+        },
+        {
+          "fma": "FMA46593",
+          "en": "Left vocalis",
+          "de": "Stimmmuskel",
+          "la": "Musculus vocalis",
+          "ta2": "TA2:2202",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2788.glb"
+          ]
+        },
+        {
+          "fma": "FMA46604",
+          "en": "Right aryepiglotticus",
+          "de": "Kehldeckelanteil des schrägen Stellknorpelmuskels rechts",
+          "la": "Pars aryepiglottica musculi arytenoidei obliqui",
+          "ta2": "TA2:2204",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2791.glb"
+          ]
+        },
+        {
+          "fma": "FMA46580",
+          "en": "Right lateral crico-arytenoid",
+          "de": "Seitlicher Ringknorpel-Stellknorpel-Muskel",
+          "la": "Musculus cricoarytenoideus lateralis",
+          "ta2": "TA2:2198",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2796.glb"
+          ]
+        },
+        {
+          "fma": "FMA46584",
+          "en": "Right oblique arytenoid",
+          "de": "Schräger Stellknorpelmuskel",
+          "la": "Musculus arytenoideus obliquus",
+          "ta2": "TA2:2203",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2798.glb"
+          ]
+        },
+        {
+          "fma": "FMA46613",
+          "en": "Oblique part of right cricothyroid",
+          "de": "Schräger Anteil des Ringknorpel-Schildknorpel-Muskels rechts",
+          "la": "Pars obliqua musculi cricothyroidei",
+          "ta2": "TA2:2195",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2799.glb"
+          ]
+        },
+        {
+          "fma": "FMA46577",
+          "en": "Right posterior crico-arytenoid",
+          "de": "Hinterer Ringknorpel-Stellknorpel-Muskel",
+          "la": "Musculus cricoarytenoideus posterior",
+          "ta2": "TA2:2196",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2800.glb"
+          ]
+        },
+        {
+          "fma": "FMA46611",
+          "en": "Straight part of right cricothyroid",
+          "de": "Gerader Anteil des Ringknorpel-Schildknorpel-Muskels rechts",
+          "la": "Pars recta musculi cricothyroidei",
+          "ta2": "TA2:2194",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2801.glb"
+          ]
+        },
+        {
+          "fma": "FMA46589",
+          "en": "Right thyro-arytenoid",
+          "de": "Schildknorpel-Stellknorpel-Muskel rechts",
+          "la": "Musculus thyroarytenoideus",
+          "ta2": "TA2:2199",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2802.glb",
+            "isa-FJ2803.glb"
+          ]
+        },
+        {
+          "fma": "FMA46592",
+          "en": "Right vocalis",
+          "de": "Stimmmuskel",
+          "la": "Musculus vocalis",
+          "ta2": "TA2:2202",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2806.glb"
+          ]
+        },
+        {
+          "fma": "FMA46582",
+          "en": "Transverse arytenoid",
+          "de": "Querer Stellknorpelmuskel",
+          "la": "Musculus arytenoideus transversus",
+          "ta2": "TA2:2205",
+          "color": "muscle",
+          "files": [
+            "isa-FJ2809.glb"
+          ]
+        }
+      ]
+    },
+    "bodyparts3d-heart": {
+      "colors": {
+        "kammern": "#b85062",
+        "klappen": "#ead3ae",
+        "arterien": "#c44c51",
+        "venen": "#5773ae"
+      },
+      "parts": [
+        {
+          "fma": "FMA87217",
+          "en": "Descending thoracic aorta",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ1931.glb"
+          ]
+        },
+        {
+          "fma": "FMA3789",
+          "en": "Abdominal aorta",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ1932.glb"
+          ]
+        },
+        {
+          "fma": "FMA7247",
+          "en": "Left anterior cusp of pulmonary valve",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "isa-FJ2417.glb"
+          ]
+        },
+        {
+          "fma": "FMA7265",
+          "en": "Anterolateral head of lateral papillary muscle of left ventricle",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "isa-FJ2418.glb"
+          ]
+        },
+        {
+          "fma": "FMA7260",
+          "en": "Anterior papillary muscle of right ventricle",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "isa-FJ2419.glb"
+          ]
+        },
+        {
+          "fma": "FMA7242",
+          "en": "Anterior leaflet of mitral valve",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "isa-FJ2420.glb"
+          ]
+        },
+        {
+          "fma": "FMA7238",
+          "en": "Anterior leaflet of tricuspid valve",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "isa-FJ2421.glb"
+          ]
+        },
+        {
+          "fma": "FMA9466",
+          "en": "Cavity of left ventricle",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "isa-FJ2422.glb"
+          ]
+        },
+        {
+          "fma": "FMA9291",
+          "en": "Cavity of right ventricle",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "isa-FJ2423.glb"
+          ]
+        },
+        {
+          "fma": "FMA11359",
+          "en": "Cavity of right atrium",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "isa-FJ2424.glb"
+          ]
+        },
+        {
+          "fma": "FMA9465",
+          "en": "Cavity of left atrium",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "isa-FJ2425.glb"
+          ]
+        },
+        {
+          "fma": "FMA7254",
+          "en": "Left posterior cusp of aortic valve",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "isa-FJ2426.glb"
+          ]
+        },
+        {
+          "fma": "FMA7250",
+          "en": "Posterior cusp of pulmonary valve",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "isa-FJ2427.glb"
+          ]
+        },
+        {
+          "fma": "FMA13884",
+          "en": "Wall of ventricle",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "isa-FJ2428.glb"
+          ]
+        },
+        {
+          "fma": "FMA7264",
+          "en": "Lateral papillary muscle of left ventricle",
+          "de": "Seitlicher Papillarmuskel der linken Herzkammer",
+          "la": "Musculus papillaris lateralis ventriculi sinistri",
+          "ta2": "TA2:4067",
+          "color": "kammern",
+          "files": [
+            "isa-FJ2429.glb"
+          ]
+        },
+        {
+          "fma": "FMA7261",
+          "en": "Posterior papillary muscle of right ventricle",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "isa-FJ2430.glb"
+          ]
+        },
+        {
+          "fma": "FMA7252",
+          "en": "Right posterior cusp of aortic valve",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "isa-FJ2431.glb"
+          ]
+        },
+        {
+          "fma": "FMA7243",
+          "en": "Posterior leaflet of mitral valve",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "isa-FJ2432.glb"
+          ]
+        },
+        {
+          "fma": "FMA7239",
+          "en": "Posterior leaflet of tricuspid valve",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "isa-FJ2433.glb"
+          ]
+        },
+        {
+          "fma": "FMA7249",
+          "en": "Right anterior cusp of pulmonary valve",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "isa-FJ2434.glb"
+          ]
+        },
+        {
+          "fma": "FMA7253",
+          "en": "Anterior cusp of aortic valve",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "isa-FJ2435.glb"
+          ]
+        },
+        {
+          "fma": "FMA7240",
+          "en": "Septal leaflet of tricuspid valve",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "isa-FJ2436.glb"
+          ]
+        },
+        {
+          "fma": "FMA7262",
+          "en": "Septal papillary muscle of right ventricle",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "isa-FJ2437.glb"
+          ]
+        },
+        {
+          "fma": "FMA9531",
+          "en": "Wall of left atrium",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "isa-FJ2438.glb"
+          ]
+        },
+        {
+          "fma": "FMA9457",
+          "en": "Wall of right atrium",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "isa-FJ2439.glb"
+          ]
+        },
+        {
+          "fma": "FMA74912",
+          "en": "Trunk of anterior interventricular branch of left coronary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2631.glb"
+          ]
+        },
+        {
+          "fma": "FMA3872",
+          "en": "First right anterior branch of anterior interventricular branch of left coronary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2632.glb",
+            "isa-FJ2645.glb"
+          ]
+        },
+        {
+          "fma": "FMA3860",
+          "en": "Diagonal branch of anterior descending branch of left coronary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2633.glb",
+            "isa-FJ2634.glb",
+            "isa-FJ2635.glb",
+            "isa-FJ2636.glb",
+            "isa-FJ2637.glb",
+            "isa-FJ2638.glb",
+            "isa-FJ2639.glb",
+            "isa-FJ2640.glb",
+            "isa-FJ2642.glb",
+            "isa-FJ2648.glb"
+          ]
+        },
+        {
+          "fma": "FMA3876",
+          "en": "Third right anterior branch of anterior interventricular branch of left coronary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2641.glb",
+            "isa-FJ2647.glb"
+          ]
+        },
+        {
+          "fma": "FMA3868",
+          "en": "Conus branch of anterior interventricular branch of left coronary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2643.glb",
+            "isa-FJ2644.glb"
+          ]
+        },
+        {
+          "fma": "FMA3874",
+          "en": "Second right anterior branch of anterior interventricular branch of left coronary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2646.glb"
+          ]
+        },
+        {
+          "fma": "FMA3895",
+          "en": "Circumflex branch of left coronary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2649.glb",
+            "isa-FJ2650.glb",
+            "isa-FJ2651.glb",
+            "isa-FJ2652.glb",
+            "isa-FJ2653.glb",
+            "isa-FJ2654.glb"
+          ]
+        },
+        {
+          "fma": "FMA4706",
+          "en": "Coronary sinus",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "venen",
+          "files": [
+            "isa-FJ2655.glb"
+          ]
+        },
+        {
+          "fma": "FMA4707",
+          "en": "Great cardiac vein",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "venen",
+          "files": [
+            "isa-FJ2656.glb"
+          ]
+        },
+        {
+          "fma": "FMA66403",
+          "en": "Anterior interventricular vein",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "venen",
+          "files": [
+            "isa-FJ2657.glb",
+            "isa-FJ2658.glb",
+            "isa-FJ2659.glb",
+            "isa-FJ2660.glb",
+            "isa-FJ2661.glb",
+            "isa-FJ2662.glb",
+            "isa-FJ2663.glb",
+            "isa-FJ2664.glb",
+            "isa-FJ2665.glb"
+          ]
+        },
+        {
+          "fma": "FMA3818",
+          "en": "Marginal branch of right coronary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2667.glb",
+            "isa-FJ2668.glb",
+            "isa-FJ2672.glb",
+            "isa-FJ2674.glb",
+            "isa-FJ2675.glb"
+          ]
+        },
+        {
+          "fma": "FMA3807",
+          "en": "Right conus artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2670.glb",
+            "isa-FJ2676.glb"
+          ]
+        },
+        {
+          "fma": "FMA3815",
+          "en": "First anterior ventricular branch of right coronary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2671.glb",
+            "isa-FJ2673.glb",
+            "isa-FJ2677.glb"
+          ]
+        },
+        {
+          "fma": "FMA4713",
+          "en": "Middle cardiac vein",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "venen",
+          "files": [
+            "isa-FJ2678.glb",
+            "isa-FJ2679.glb",
+            "isa-FJ2680.glb",
+            "isa-FJ2681.glb",
+            "isa-FJ2682.glb",
+            "isa-FJ2683.glb",
+            "isa-FJ2684.glb",
+            "isa-FJ2685.glb",
+            "isa-FJ2686.glb",
+            "isa-FJ2687.glb",
+            "isa-FJ2688.glb",
+            "isa-FJ2689.glb",
+            "isa-FJ2690.glb",
+            "isa-FJ2691.glb"
+          ]
+        },
+        {
+          "fma": "FMA3840",
+          "en": "Posterior interventricular branch of right coronary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2692.glb",
+            "isa-FJ2693.glb",
+            "isa-FJ2694.glb",
+            "isa-FJ2695.glb",
+            "isa-FJ2696.glb",
+            "isa-FJ2697.glb",
+            "isa-FJ2698.glb",
+            "isa-FJ2699.glb",
+            "isa-FJ2700.glb"
+          ]
+        },
+        {
+          "fma": "FMA4712",
+          "en": "Posterior vein of left ventricle",
+          "de": "Untere Vene der linken Herzkammer",
+          "la": "Vena inferior ventriculi sinistri",
+          "ta2": "TA2:4162",
+          "color": "venen",
+          "files": [
+            "isa-FJ2701.glb",
+            "isa-FJ2702.glb",
+            "isa-FJ2706.glb",
+            "isa-FJ2707.glb",
+            "isa-FJ2708.glb",
+            "isa-FJ2709.glb",
+            "isa-FJ2710.glb",
+            "isa-FJ2711.glb",
+            "isa-FJ2712.glb",
+            "isa-FJ2713.glb"
+          ]
+        },
+        {
+          "fma": "FMA4708",
+          "en": "Left marginal vein",
+          "de": "Linke Randvene des Herzens",
+          "la": "Vena marginalis sinistra cordis",
+          "ta2": "TA2:4161",
+          "color": "venen",
+          "files": [
+            "isa-FJ2703.glb",
+            "isa-FJ2704.glb",
+            "isa-FJ2705.glb"
+          ]
+        },
+        {
+          "fma": "FMA3837",
+          "en": "First posterior ventricular branch of right coronary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2714.glb",
+            "isa-FJ2715.glb",
+            "isa-FJ2716.glb",
+            "isa-FJ2717.glb",
+            "isa-FJ2718.glb",
+            "isa-FJ2719.glb",
+            "isa-FJ2720.glb",
+            "isa-FJ2721.glb",
+            "isa-FJ2722.glb"
+          ]
+        },
+        {
+          "fma": "FMA3802",
+          "en": "Trunk of right coronary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2723.glb"
+          ]
+        },
+        {
+          "fma": "FMA4714",
+          "en": "Small cardiac vein",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "venen",
+          "files": [
+            "isa-FJ2724.glb",
+            "isa-FJ2731.glb"
+          ]
+        },
+        {
+          "fma": "FMA76767",
+          "en": "Anterior cardiac vein",
+          "de": "Vordere Herzvene",
+          "la": "Vena anterior cordis",
+          "ta2": "TA2:4168",
+          "color": "venen",
+          "files": [
+            "isa-FJ2725.glb",
+            "isa-FJ2730.glb"
+          ]
+        },
+        {
+          "fma": "FMA4716",
+          "en": "Right marginal vein",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "venen",
+          "files": [
+            "isa-FJ2727.glb",
+            "isa-FJ2728.glb",
+            "isa-FJ2729.glb"
+          ]
+        },
+        {
+          "fma": "FMA3892",
+          "en": "Septal branch of anterior interventricular artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2732.glb",
+            "isa-FJ2733.glb",
+            "isa-FJ2734.glb"
+          ]
+        },
+        {
+          "fma": "FMA3847",
+          "en": "First septal branch of right posterior interventricular artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2735.glb"
+          ]
+        },
+        {
+          "fma": "FMA3848",
+          "en": "Second septal branch of right posterior interventricular artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2736.glb"
+          ]
+        },
+        {
+          "fma": "FMA3855",
+          "en": "Trunk of left coronary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2737.glb"
+          ]
+        },
+        {
+          "fma": "FMA50873",
+          "en": "Left pulmonary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2924.glb"
+          ]
+        },
+        {
+          "fma": "FMA49916",
+          "en": "Left superior pulmonary vein",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "venen",
+          "files": [
+            "isa-FJ2925.glb",
+            "isa-FJ2933.glb"
+          ]
+        },
+        {
+          "fma": "FMA49913",
+          "en": "Left inferior pulmonary vein",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "venen",
+          "files": [
+            "isa-FJ2944.glb",
+            "isa-FJ2950.glb",
+            "isa-FJ2955.glb"
+          ]
+        },
+        {
+          "fma": "FMA8612",
+          "en": "Pulmonary trunk",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ2966.glb"
+          ]
+        },
+        {
+          "fma": "FMA50872",
+          "en": "Right pulmonary artery",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ3019.glb"
+          ]
+        },
+        {
+          "fma": "FMA49914",
+          "en": "Right superior pulmonary vein",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "venen",
+          "files": [
+            "isa-FJ3020.glb"
+          ]
+        },
+        {
+          "fma": "FMA49911",
+          "en": "Right inferior pulmonary vein",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "venen",
+          "files": [
+            "isa-FJ3040.glb"
+          ]
+        },
+        {
+          "fma": "FMA3768",
+          "en": "Arch of aorta",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ3411.glb"
+          ]
+        },
+        {
+          "fma": "FMA3736",
+          "en": "Ascending aorta",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ3413.glb"
+          ]
+        },
+        {
+          "fma": "FMA3784",
+          "en": "Descending aorta",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "arterien",
+          "files": [
+            "isa-FJ3427.glb"
+          ]
+        },
+        {
+          "fma": "FMA10951",
+          "en": "Inferior vena cava",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "venen",
+          "files": [
+            "isa-FJ3441.glb",
+            "isa-FJ3659.glb"
+          ]
+        },
+        {
+          "fma": "FMA4720",
+          "en": "Superior vena cava",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "venen",
+          "files": [
+            "isa-FJ3645.glb"
+          ]
+        }
+      ]
+    },
+    "bodyparts3d-neuro": {
+      "colors": {
+        "nerven": "#b87a67"
+      },
+      "parts": [
+        {
+          "fma": "FMA58608",
+          "en": "Optic part of left retina",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "nerven",
+          "files": [
+            "isa-FJ1316.glb"
+          ]
+        },
+        {
+          "fma": "FMA58607",
+          "en": "Optic part of right retina",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "nerven",
+          "files": [
+            "isa-FJ1367.glb"
+          ]
+        },
+        {
+          "fma": "FMA72833",
+          "en": "Left amygdala",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "nerven",
+          "files": [
+            "isa-FJ1753.glb"
+          ]
+        },
+        {
+          "fma": "FMA72714",
+          "en": "Left hippocampus",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "nerven",
+          "files": [
+            "isa-FJ1759.glb"
+          ]
+        },
+        {
+          "fma": "FMA258716",
+          "en": "Left thalamus",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "nerven",
+          "files": [
+            "isa-FJ1782.glb"
+          ]
+        },
+        {
+          "fma": "FMA72713",
+          "en": "Right hippocampus",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "nerven",
+          "files": [
+            "isa-FJ1807.glb"
+          ]
+        },
+        {
+          "fma": "FMA258714",
+          "en": "Right thalamus",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "nerven",
+          "files": [
+            "isa-FJ1827.glb"
+          ]
+        },
+        {
+          "fma": "FMA72832",
+          "en": "Right amygdala",
+          "de": null,
+          "la": null,
+          "ta2": null,
+          "color": "nerven",
+          "files": [
+            "isa-FJ1829.glb"
+          ]
+        }
+      ]
+    }
+  },
+  "assets": {
+    "isa-FJ3144.glb": {
+      "sourceId": "isa/FJ3144",
+      "fma": "FMA15572",
+      "sha256": "f9ea64d42f8b19f01f4ec60561a9d55e69363970512752491eff2fcecbc2c85d",
+      "bytes": 40920,
+      "triangles": 2062
+    },
+    "isa-FJ3146.glb": {
+      "sourceId": "isa/FJ3146",
+      "fma": "FMA15571",
+      "sha256": "8dcb076886ba37c250d58215fcb3c105f9d965d93e939d4a38424d94ad367439",
+      "bytes": 40264,
+      "triangles": 1924
+    },
+    "isa-FJ3145.glb": {
+      "sourceId": "isa/FJ3145",
+      "fma": "FMA7205",
+      "sha256": "996e52bb05b01099f6e4e1c76346b417c0c360ccddb2639d6a5c09834f8372d9",
+      "bytes": 55364,
+      "triangles": 2982
+    },
+    "isa-FJ3147.glb": {
+      "sourceId": "isa/FJ3147",
+      "fma": "FMA7204",
+      "sha256": "f45151ce241f99f5de3787e6ffc9616610161f18e7d72f932133be5d41780d10",
+      "bytes": 43320,
+      "triangles": 2310
+    },
+    "isa-FJ3149.glb": {
+      "sourceId": "isa/FJ3149",
+      "fma": "FMA15900",
+      "sha256": "0dd7d5ac43f021b6c6686a149cb79292df3fb368986408e22a83e01a7e4509f8",
+      "bytes": 5952,
+      "triangles": 226
+    },
+    "isa-FJ3148.glb": {
+      "sourceId": "isa/FJ3148",
+      "fma": "FMA19667",
+      "sha256": "fb07983d4b8cffd1c3b53fabc3ca958bfffaf0f8b84cf05e2302114d37dcd61b",
+      "bytes": 12768,
+      "triangles": 440
+    },
+    "isa-FJ2574.glb": {
+      "sourceId": "isa/FJ2574",
+      "fma": "FMA14964",
+      "sha256": "f97af5f2790d58681ba2e85ec2aabb0d3e0725aaf3ce2cfec38e8ebf0c44525d",
+      "bytes": 8572,
+      "triangles": 380
+    },
+    "isa-FJ2575.glb": {
+      "sourceId": "isa/FJ2575",
+      "fma": "FMA14964",
+      "sha256": "29b472a856c8532f486c04376fae32ba372a1a3e9c46b557f3e52fa2d2a347fc",
+      "bytes": 6668,
+      "triangles": 276
+    },
+    "isa-FJ2576.glb": {
+      "sourceId": "isa/FJ2576",
+      "fma": "FMA14965",
+      "sha256": "d93bc0ebfff9758ab8e10947833c6801bae8a5e5a550fa6220ecdabdf0a81a60",
+      "bytes": 4840,
+      "triangles": 172
+    },
+    "isa-FJ2577.glb": {
+      "sourceId": "isa/FJ2577",
+      "fma": "FMA14965",
+      "sha256": "0c7a104cbaa7066809b0e43756c1f95f35538501295f034db37d88bc3ed9bc18",
+      "bytes": 7616,
+      "triangles": 314
+    },
+    "isa-FJ2578.glb": {
+      "sourceId": "isa/FJ2578",
+      "fma": "FMA14965",
+      "sha256": "de199e8e255318d640cf4e0ad0d6d596d28b295b31c4f1e26debc734967a453a",
+      "bytes": 7172,
+      "triangles": 292
+    },
+    "isa-FJ2579.glb": {
+      "sourceId": "isa/FJ2579",
+      "fma": "FMA14965",
+      "sha256": "f100f7b439458e8f8e0d4f6d5bbf86aef11b4fffd486d936feea2a351d8ad47d",
+      "bytes": 6836,
+      "triangles": 280
+    },
+    "isa-FJ2580.glb": {
+      "sourceId": "isa/FJ2580",
+      "fma": "FMA14965",
+      "sha256": "e5e31c89c1900c910865c8006beb8dc5d0eac9c73418a6654894165814873ed1",
+      "bytes": 7848,
+      "triangles": 344
+    },
+    "isa-FJ2581.glb": {
+      "sourceId": "isa/FJ2581",
+      "fma": "FMA14965",
+      "sha256": "56b21b2d8d9125af51e31831685748cc8e24627692e9d255d3987680f07c1155",
+      "bytes": 5576,
+      "triangles": 198
+    },
+    "isa-FJ2582.glb": {
+      "sourceId": "isa/FJ2582",
+      "fma": "FMA14965",
+      "sha256": "d80b33b3a2568db3e91221c6f74702a782a6b64592184e283d2c5ee93040a83b",
+      "bytes": 5564,
+      "triangles": 212
+    },
+    "isa-FJ2583.glb": {
+      "sourceId": "isa/FJ2583",
+      "fma": "FMA14965",
+      "sha256": "9fb7ceedae3b10cc3aa3e2a8301a4b5c70d52a751207521c04ff0527efe56ec2",
+      "bytes": 5192,
+      "triangles": 198
+    },
+    "isa-FJ2584.glb": {
+      "sourceId": "isa/FJ2584",
+      "fma": "FMA14965",
+      "sha256": "f8a7840ea5fef51300e8094678eb59e306a294645d3c32c7a84db3d21c1975d5",
+      "bytes": 5712,
+      "triangles": 228
+    },
+    "isa-FJ2585.glb": {
+      "sourceId": "isa/FJ2585",
+      "fma": "FMA14964",
+      "sha256": "0b5527e67c75281d1cf454c3e0c878a7287142c0e7f3b047c9b82eb5a9107224",
+      "bytes": 7080,
+      "triangles": 288
+    },
+    "isa-FJ2586.glb": {
+      "sourceId": "isa/FJ2586",
+      "fma": "FMA14965",
+      "sha256": "6b46d051477c33d470704e561265763eb7c9ceabb4927a5a1f29404d4337f667",
+      "bytes": 6572,
+      "triangles": 264
+    },
+    "isa-FJ2587.glb": {
+      "sourceId": "isa/FJ2587",
+      "fma": "FMA14966",
+      "sha256": "e9c2e30d73142cab61936d43f12fbb27309beb09aaead739f55e09f898d3463d",
+      "bytes": 5732,
+      "triangles": 228
+    },
+    "isa-FJ2588.glb": {
+      "sourceId": "isa/FJ2588",
+      "fma": "FMA14966",
+      "sha256": "446c70f43c59e0217752ba25fe60ccb11fd7767b6c79b3ad67913f4140fe1e69",
+      "bytes": 6560,
+      "triangles": 266
+    },
+    "isa-FJ2589.glb": {
+      "sourceId": "isa/FJ2589",
+      "fma": "FMA14966",
+      "sha256": "04676f3e6b870e654d7d482a390bdbdfbdc4db413df975eb0f5050fa2f49ea59",
+      "bytes": 7544,
+      "triangles": 326
+    },
+    "isa-FJ2590.glb": {
+      "sourceId": "isa/FJ2590",
+      "fma": "FMA14966",
+      "sha256": "0488aa18cd31357620ecafa80bb8fc73b9f9e2979626002910de67ad4e6be75d",
+      "bytes": 4988,
+      "triangles": 184
+    },
+    "isa-FJ2591.glb": {
+      "sourceId": "isa/FJ2591",
+      "fma": "FMA14966",
+      "sha256": "4b84cedc7f37f85ef43fe7035e7d20a3e7f22d056a445191c78fa7e64ae485c6",
+      "bytes": 5744,
+      "triangles": 226
+    },
+    "isa-FJ2592.glb": {
+      "sourceId": "isa/FJ2592",
+      "fma": "FMA14966",
+      "sha256": "da32dc7a839b2bcbc3c689f6bdca2091790512b0d17f190feb330d8d4e0ccf06",
+      "bytes": 6068,
+      "triangles": 236
+    },
+    "isa-FJ2593.glb": {
+      "sourceId": "isa/FJ2593",
+      "fma": "FMA14966",
+      "sha256": "5eb6c2c2bb8de0fec8b0bedc49a370bbbe619164a5d5f6f6666677fc8808c327",
+      "bytes": 6344,
+      "triangles": 262
+    },
+    "isa-FJ2594.glb": {
+      "sourceId": "isa/FJ2594",
+      "fma": "FMA14966",
+      "sha256": "6a8b1db9357b9325e65b64e2667c9adac278f22be88977df02538e87f48c1472",
+      "bytes": 5588,
+      "triangles": 220
+    },
+    "isa-FJ2595.glb": {
+      "sourceId": "isa/FJ2595",
+      "fma": "FMA14966",
+      "sha256": "87cf62ad5a13ee25e51f68b5850bf0c67adab3411144550892abecc5f9445221",
+      "bytes": 6440,
+      "triangles": 258
+    },
+    "isa-FJ2596.glb": {
+      "sourceId": "isa/FJ2596",
+      "fma": "FMA14964",
+      "sha256": "863695c23cf94bada72a727ef9c326027532955edb171a88cfd7b41749fbf7be",
+      "bytes": 6156,
+      "triangles": 226
+    },
+    "isa-FJ2597.glb": {
+      "sourceId": "isa/FJ2597",
+      "fma": "FMA14966",
+      "sha256": "45f08083da476e2a05bb1fa3e3e36f87a2ffcbe484f56df46a858c1b8d109fd9",
+      "bytes": 5316,
+      "triangles": 202
+    },
+    "isa-FJ2598.glb": {
+      "sourceId": "isa/FJ2598",
+      "fma": "FMA14966",
+      "sha256": "b35a8e6a633535512f1273d17793b29085bd42ab6877124d7f5d1d5430cb5e78",
+      "bytes": 6128,
+      "triangles": 246
+    },
+    "isa-FJ2600.glb": {
+      "sourceId": "isa/FJ2600",
+      "fma": "FMA14964",
+      "sha256": "bd5f520d66b4aa36786cf80337d406dac9f39ed8e0633f79a83873957907b81e",
+      "bytes": 6360,
+      "triangles": 256
+    },
+    "isa-FJ2601.glb": {
+      "sourceId": "isa/FJ2601",
+      "fma": "FMA14964",
+      "sha256": "a2d24a409f9fe405586a0d1eea362ea07c15095bc355052b1f630a05dbdba330",
+      "bytes": 5808,
+      "triangles": 208
+    },
+    "isa-FJ2602.glb": {
+      "sourceId": "isa/FJ2602",
+      "fma": "FMA14964",
+      "sha256": "e4d3f2ce13bbb07937a3da9166690de4b7667b7389c1e1e44ccf3780ecf8f036",
+      "bytes": 6516,
+      "triangles": 270
+    },
+    "isa-FJ2603.glb": {
+      "sourceId": "isa/FJ2603",
+      "fma": "FMA14964",
+      "sha256": "f28d33877bb9b35fa9e39a698c5619991a1d475a2b75c390a6f39ebf9cc1a178",
+      "bytes": 7020,
+      "triangles": 294
+    },
+    "isa-FJ2604.glb": {
+      "sourceId": "isa/FJ2604",
+      "fma": "FMA14964",
+      "sha256": "87911602e84c17d4b6c2dee7c28eaa7eea8a5fbc683332925c1e78e1aa555a81",
+      "bytes": 5484,
+      "triangles": 198
+    },
+    "isa-FJ2605.glb": {
+      "sourceId": "isa/FJ2605",
+      "fma": "FMA14964",
+      "sha256": "ca71d1547cf3086a27fc6758e6a79a0892edfe3309d42d8483082783ba6f97aa",
+      "bytes": 7796,
+      "triangles": 332
+    },
+    "isa-FJ2565.glb": {
+      "sourceId": "isa/FJ2565",
+      "fma": "FMA14542",
+      "sha256": "6a70ee13e939bbd8ef8bd4517e38fc09566db8e2c8221513804ba5242d745f2b",
+      "bytes": 10044,
+      "triangles": 442
+    },
+    "isa-FJ2599.glb": {
+      "sourceId": "isa/FJ2599",
+      "fma": "FMA11338",
+      "sha256": "1c1dcfc585dedb00fcf570d83f60346b7f2361330c87136e780376b6cb7237ff",
+      "bytes": 7024,
+      "triangles": 288
+    },
+    "isa-FJ2571.glb": {
+      "sourceId": "isa/FJ2571",
+      "fma": "FMA14544",
+      "sha256": "1cd9a6966f236c6358ac84e3f043bc560d67cd76780296be278003fe7120fce4",
+      "bytes": 41152,
+      "triangles": 2118
+    },
+    "isa-FJ2769.glb": {
+      "sourceId": "isa/FJ2769",
+      "fma": "FMA9615",
+      "sha256": "2aaf310dbb4f13803e004f1801e62da80d7f25605893dd0787c5b6e35c576345",
+      "bytes": 34256,
+      "triangles": 1702
+    },
+    "isa-FJ2770.glb": {
+      "sourceId": "isa/FJ2770",
+      "fma": "FMA55130",
+      "sha256": "5859454864b2a1ab0e6d2cf216be325d00b740ca1fcb27f6f44a43409ffcd974",
+      "bytes": 94968,
+      "triangles": 3602
+    },
+    "isa-FJ2773.glb": {
+      "sourceId": "isa/FJ2773",
+      "fma": "FMA55118",
+      "sha256": "b26385d66e904a279ea13e5a3b34476a9b2c733ac78dada0fd7ae27f1b5e12d9",
+      "bytes": 4792,
+      "triangles": 174
+    },
+    "isa-FJ2775.glb": {
+      "sourceId": "isa/FJ2775",
+      "fma": "FMA55114",
+      "sha256": "4e67e6a3a5d79bd647835b88bfd1d85d38955d7648477cdb7640daa9f1bbd1af",
+      "bytes": 11600,
+      "triangles": 536
+    },
+    "isa-FJ2776.glb": {
+      "sourceId": "isa/FJ2776",
+      "fma": "FMA55116",
+      "sha256": "2e349095bf670d48eaee728b5b443667479c63a0e98acd7b416b7f085590cba6",
+      "bytes": 5024,
+      "triangles": 136
+    },
+    "isa-FJ2792.glb": {
+      "sourceId": "isa/FJ2792",
+      "fma": "FMA55113",
+      "sha256": "01fadca1afae8597a6d17eefabae2715d2f9eafa24f43c5b1c412f14e360e2a2",
+      "bytes": 11576,
+      "triangles": 540
+    },
+    "isa-FJ2793.glb": {
+      "sourceId": "isa/FJ2793",
+      "fma": "FMA55115",
+      "sha256": "585f056d8c9caa87d3d32ad1b18a3317d60ae4bf4d65a53d31937f0abfcf0fd6",
+      "bytes": 5196,
+      "triangles": 172
+    },
+    "isa-FJ2795.glb": {
+      "sourceId": "isa/FJ2795",
+      "fma": "FMA55117",
+      "sha256": "32d557b93b8d72ff8fc6c919c83f555f3d1c1ba1608607b4713979a57bdab5a4",
+      "bytes": 4700,
+      "triangles": 170
+    },
+    "isa-FJ2808.glb": {
+      "sourceId": "isa/FJ2808",
+      "fma": "FMA55099",
+      "sha256": "a794e3f99c08f5ef5c3e3c6c20e9bdcd504697bee4e92a9e223b0fb84df19db3",
+      "bytes": 49860,
+      "triangles": 2610
+    },
+    "isa-FJ2771.glb": {
+      "sourceId": "isa/FJ2771",
+      "fma": "FMA55227",
+      "sha256": "e2c7350d2360f41f9876c302d9dbe3cc99e8d347e81b31b747e4a5fbd21e4420",
+      "bytes": 54708,
+      "triangles": 2112
+    },
+    "isa-FJ2777.glb": {
+      "sourceId": "isa/FJ2777",
+      "fma": "FMA55252",
+      "sha256": "ddd142977c602796b05434ffc5cd43796ee2623e462257335ee08fcd84e16d41",
+      "bytes": 95996,
+      "triangles": 4306
+    },
+    "isa-FJ2779.glb": {
+      "sourceId": "isa/FJ2779",
+      "fma": "FMA55141",
+      "sha256": "0271594387fb36e629f29a37af66dbd6dccb652cfeb317c5f02042f7c3f738b2",
+      "bytes": 20828,
+      "triangles": 964
+    },
+    "isa-FJ2786.glb": {
+      "sourceId": "isa/FJ2786",
+      "fma": "FMA55134",
+      "sha256": "9e73d2d7abdb7d5312d39bb61ca4198c92488628b11c8e2799bc4e7cd52f63c6",
+      "bytes": 99352,
+      "triangles": 4884
+    },
+    "isa-FJ2787.glb": {
+      "sourceId": "isa/FJ2787",
+      "fma": "FMA55246",
+      "sha256": "48f53870c68cdc164c716696728987d96b1c7bb0daa21444758902fe29b23fcd",
+      "bytes": 72520,
+      "triangles": 1858
+    },
+    "isa-FJ2789.glb": {
+      "sourceId": "isa/FJ2789",
+      "fma": "FMA55237",
+      "sha256": "67cd42e91899c5d88b33deca809600ce39bd3fed92ec7411de0f259f8fb64bcb",
+      "bytes": 56592,
+      "triangles": 2052
+    },
+    "isa-FJ2790.glb": {
+      "sourceId": "isa/FJ2790",
+      "fma": "FMA55138",
+      "sha256": "8b002ad7a61cf1ab17eb94dc91ad05c3b0a3e5b7bd1087ada5b26724400fb5ac",
+      "bytes": 62924,
+      "triangles": 2856
+    },
+    "isa-FJ2794.glb": {
+      "sourceId": "isa/FJ2794",
+      "fma": "FMA55251",
+      "sha256": "02d89842426544db559fee1e92fbad741c4d3e77a4c23fa20c647ffbdb87a50e",
+      "bytes": 130344,
+      "triangles": 4366
+    },
+    "isa-FJ2797.glb": {
+      "sourceId": "isa/FJ2797",
+      "fma": "FMA55140",
+      "sha256": "c8691f4ba3a997189a28cae25626cecbc0e62ef725cb010b44746ebc04c3e360",
+      "bytes": 20728,
+      "triangles": 974
+    },
+    "isa-FJ2804.glb": {
+      "sourceId": "isa/FJ2804",
+      "fma": "FMA55133",
+      "sha256": "7364f5a4f226b8ef4175dc5525a110bbb1ac0568b8fce7e9ed8180e9ed26cf1f",
+      "bytes": 98852,
+      "triangles": 4884
+    },
+    "isa-FJ2805.glb": {
+      "sourceId": "isa/FJ2805",
+      "fma": "FMA55245",
+      "sha256": "017b19ec0d912ce0e8bd26bc1b8d25af6caced090af4c6241f07a59d6b6f3d03",
+      "bytes": 45920,
+      "triangles": 1644
+    },
+    "isa-FJ2807.glb": {
+      "sourceId": "isa/FJ2807",
+      "fma": "FMA55230",
+      "sha256": "4a60f59fa1eebb8a1c4aa0c5b4d97c16904e146aad95a0630f78d9f2ec1f37f2",
+      "bytes": 33776,
+      "triangles": 1042
+    },
+    "isa-FJ2774.glb": {
+      "sourceId": "isa/FJ2774",
+      "fma": "FMA46605",
+      "sha256": "0c96571930d34467341944f3f03145dce60aaafb0ccdc53dda444200755c8306",
+      "bytes": 167924,
+      "triangles": 4510
+    },
+    "isa-FJ2778.glb": {
+      "sourceId": "isa/FJ2778",
+      "fma": "FMA46581",
+      "sha256": "6660c0b07f8508f3dfc469796d12e06d1bd71ef1dfc1a54eb4a72bd96fffadf2",
+      "bytes": 124284,
+      "triangles": 6214
+    },
+    "isa-FJ2780.glb": {
+      "sourceId": "isa/FJ2780",
+      "fma": "FMA46585",
+      "sha256": "0c9db953ef79c440fb8f40613c9502655f265eaa32df2c91926862cabcc76f42",
+      "bytes": 141804,
+      "triangles": 6304
+    },
+    "isa-FJ2781.glb": {
+      "sourceId": "isa/FJ2781",
+      "fma": "FMA46614",
+      "sha256": "b51fe0a038bff9a4950ff7d5b2ba446ea6826ef46a0cb2c9612b7742e7bfd363",
+      "bytes": 120804,
+      "triangles": 5580
+    },
+    "isa-FJ2782.glb": {
+      "sourceId": "isa/FJ2782",
+      "fma": "FMA46578",
+      "sha256": "1b621ef0a458962c2eb1ba6466e1499976fb2f40062691da6ee6666168e003cf",
+      "bytes": 93304,
+      "triangles": 4842
+    },
+    "isa-FJ2783.glb": {
+      "sourceId": "isa/FJ2783",
+      "fma": "FMA46612",
+      "sha256": "818c5f09aff9d0ffee66b9b4c44a6778b909acb0fe7949ef690a89f07217cc64",
+      "bytes": 78648,
+      "triangles": 3270
+    },
+    "isa-FJ2784.glb": {
+      "sourceId": "isa/FJ2784",
+      "fma": "FMA46590",
+      "sha256": "ab703154cb6d724afc2e92c3491be9dce3e8217d5d4849fe6f6ae8887262c650",
+      "bytes": 124232,
+      "triangles": 6092
+    },
+    "isa-FJ2785.glb": {
+      "sourceId": "isa/FJ2785",
+      "fma": "FMA46590",
+      "sha256": "8f17263234a1207b1927c1c9d9af7f94288b7f2feb3fc8b654ca4c210dcc4b1d",
+      "bytes": 200568,
+      "triangles": 9290
+    },
+    "isa-FJ2788.glb": {
+      "sourceId": "isa/FJ2788",
+      "fma": "FMA46593",
+      "sha256": "e6ee4c2f484a1994b0f36850c6558e839debdb0e6731aa2b206750ff843cc01e",
+      "bytes": 24752,
+      "triangles": 1152
+    },
+    "isa-FJ2791.glb": {
+      "sourceId": "isa/FJ2791",
+      "fma": "FMA46604",
+      "sha256": "ba00d7f6d63fb2e48314b85d54dd3f86c048862e95ac0ab893b6107d2afff949",
+      "bytes": 146496,
+      "triangles": 4366
+    },
+    "isa-FJ2796.glb": {
+      "sourceId": "isa/FJ2796",
+      "fma": "FMA46580",
+      "sha256": "a2aaf0f7d7cb4b31de226db640ff755dd92a0e5e6a30e6cc7c3975a1fb159f2d",
+      "bytes": 122800,
+      "triangles": 6198
+    },
+    "isa-FJ2798.glb": {
+      "sourceId": "isa/FJ2798",
+      "fma": "FMA46584",
+      "sha256": "0f27f6bf27eb72d43f4bc0f029872ca34c06a8f14e318f0ed4d36e44ed2198f6",
+      "bytes": 136888,
+      "triangles": 6084
+    },
+    "isa-FJ2799.glb": {
+      "sourceId": "isa/FJ2799",
+      "fma": "FMA46613",
+      "sha256": "7895fbb072ea6571a3525f1a34b14984d2e1681eb8355eb6d55b97e326db0f9f",
+      "bytes": 117408,
+      "triangles": 5566
+    },
+    "isa-FJ2800.glb": {
+      "sourceId": "isa/FJ2800",
+      "fma": "FMA46577",
+      "sha256": "bca019d3039cc4abe159d3aabd5ea89826b9f8c89be8ba21cf33977025f85ed5",
+      "bytes": 92072,
+      "triangles": 4812
+    },
+    "isa-FJ2801.glb": {
+      "sourceId": "isa/FJ2801",
+      "fma": "FMA46611",
+      "sha256": "f3a2b9c76ed67d045c88b546eca291a35fd3297a24aff053a94610c3f4eaede9",
+      "bytes": 75108,
+      "triangles": 3232
+    },
+    "isa-FJ2802.glb": {
+      "sourceId": "isa/FJ2802",
+      "fma": "FMA46589",
+      "sha256": "3ab961787c19ee242dacfffeae690519a27c79dcc0e51ab226bc1ee9d8fedcc0",
+      "bytes": 124380,
+      "triangles": 6092
+    },
+    "isa-FJ2803.glb": {
+      "sourceId": "isa/FJ2803",
+      "fma": "FMA46589",
+      "sha256": "05add34314a65364feb993b169f564715ee39cc0034085d99a67f3024368da3c",
+      "bytes": 229108,
+      "triangles": 10650
+    },
+    "isa-FJ2806.glb": {
+      "sourceId": "isa/FJ2806",
+      "fma": "FMA46592",
+      "sha256": "b61f79718a22074ec90075c6221c2fe97fa6e8cff002ce45878faf21fcdc5f77",
+      "bytes": 24180,
+      "triangles": 1148
+    },
+    "isa-FJ2809.glb": {
+      "sourceId": "isa/FJ2809",
+      "fma": "FMA46582",
+      "sha256": "9d5f3a0fde64f5d9a1702cd1db3f1d6b4092be6324393577089d51c5bbc7fbd6",
+      "bytes": 157908,
+      "triangles": 6580
+    },
+    "isa-FJ1931.glb": {
+      "sourceId": "isa/FJ1931",
+      "fma": "FMA87217",
+      "sha256": "cadf79892db8a218254066185e3f235823e8ab9950b98519099275d42191dbc1",
+      "bytes": 44812,
+      "triangles": 2290
+    },
+    "isa-FJ1932.glb": {
+      "sourceId": "isa/FJ1932",
+      "fma": "FMA3789",
+      "sha256": "54fd7b703cdfdf56260a37536f608bce2b6410a89bdc9f074e44fe04585e09cd",
+      "bytes": 44600,
+      "triangles": 2270
+    },
+    "isa-FJ2417.glb": {
+      "sourceId": "isa/FJ2417",
+      "fma": "FMA7247",
+      "sha256": "f35835ed68f830d99ea724bfa6a87d5f6cf396519fa010f85afb227113691264",
+      "bytes": 26212,
+      "triangles": 1272
+    },
+    "isa-FJ2418.glb": {
+      "sourceId": "isa/FJ2418",
+      "fma": "FMA7265",
+      "sha256": "27a949be534188f87692d9bbd0f70687631ba416b25434f91dadaba2e5ba7961",
+      "bytes": 19308,
+      "triangles": 816
+    },
+    "isa-FJ2419.glb": {
+      "sourceId": "isa/FJ2419",
+      "fma": "FMA7260",
+      "sha256": "1227c0f3f2163f4f7045ca4b4f40e2ec3563e2c4806fe061b1d53a3417fd9a23",
+      "bytes": 20820,
+      "triangles": 882
+    },
+    "isa-FJ2420.glb": {
+      "sourceId": "isa/FJ2420",
+      "fma": "FMA7242",
+      "sha256": "8af95f196ce2ff28073794e2217e730a3d521f63bc0943b84388091c33c666b2",
+      "bytes": 144188,
+      "triangles": 7558
+    },
+    "isa-FJ2421.glb": {
+      "sourceId": "isa/FJ2421",
+      "fma": "FMA7238",
+      "sha256": "51ff4e9d67a3b37db223b905c6d01e7341db6fd417213880f737fcf57c1dbb2b",
+      "bytes": 153328,
+      "triangles": 8160
+    },
+    "isa-FJ2422.glb": {
+      "sourceId": "isa/FJ2422",
+      "fma": "FMA9466",
+      "sha256": "bb148363b8806ebd49a3bc8bdb7aa4bb181906c2c2af49198ca6b40e750c81ad",
+      "bytes": 33000,
+      "triangles": 1722
+    },
+    "isa-FJ2423.glb": {
+      "sourceId": "isa/FJ2423",
+      "fma": "FMA9291",
+      "sha256": "13b62250dc9f765ec57c86e9da0cf4c9b0434a83fb0551c4cfd1831c6d8a6543",
+      "bytes": 36432,
+      "triangles": 1918
+    },
+    "isa-FJ2424.glb": {
+      "sourceId": "isa/FJ2424",
+      "fma": "FMA11359",
+      "sha256": "d2ca314e908995586a22abd5e54ef7b6e73f488f91eb15159d409f2236ceb123",
+      "bytes": 43668,
+      "triangles": 2244
+    },
+    "isa-FJ2425.glb": {
+      "sourceId": "isa/FJ2425",
+      "fma": "FMA9465",
+      "sha256": "23290148b632bdd406120a65fef0e4c85c66db9fdc3a85781a0bc38ca4730e6a",
+      "bytes": 22032,
+      "triangles": 1064
+    },
+    "isa-FJ2426.glb": {
+      "sourceId": "isa/FJ2426",
+      "fma": "FMA7254",
+      "sha256": "a0b8c8ce041099f9c600793d8d2960fc46e0b8d58625b0b6e26a626f0bb1eeef",
+      "bytes": 19696,
+      "triangles": 914
+    },
+    "isa-FJ2427.glb": {
+      "sourceId": "isa/FJ2427",
+      "fma": "FMA7250",
+      "sha256": "d7143acb8e7680ab20d2a94a0a8dc12fd3af8aa792bcf49ec2a3cd5effa05a7e",
+      "bytes": 21308,
+      "triangles": 996
+    },
+    "isa-FJ2428.glb": {
+      "sourceId": "isa/FJ2428",
+      "fma": "FMA13884",
+      "sha256": "22fdd37864639fe9f7c34c68f98a2544e5c712a5db61373f203a6dab7fe45365",
+      "bytes": 731492,
+      "triangles": 37442
+    },
+    "isa-FJ2429.glb": {
+      "sourceId": "isa/FJ2429",
+      "fma": "FMA7264",
+      "sha256": "d96edf7f7bd53b4d28d7910e39601ffa5162f8f5722db221ea7b458046d252ef",
+      "bytes": 17968,
+      "triangles": 780
+    },
+    "isa-FJ2430.glb": {
+      "sourceId": "isa/FJ2430",
+      "fma": "FMA7261",
+      "sha256": "df2b8920299d28936375779a188407b2eb5fea45414dbda706a440f6cde1c7a5",
+      "bytes": 17376,
+      "triangles": 692
+    },
+    "isa-FJ2431.glb": {
+      "sourceId": "isa/FJ2431",
+      "fma": "FMA7252",
+      "sha256": "6c13e8d3eb2cc599880dbbe20fe9b7b6f1fdb53be8d7609890a0b34b993e5553",
+      "bytes": 8644,
+      "triangles": 316
+    },
+    "isa-FJ2432.glb": {
+      "sourceId": "isa/FJ2432",
+      "fma": "FMA7243",
+      "sha256": "a8df9ce03185fe8c0f12b1fb9eaff52933fe4d94b3f8981080e07992be632080",
+      "bytes": 85952,
+      "triangles": 3820
+    },
+    "isa-FJ2433.glb": {
+      "sourceId": "isa/FJ2433",
+      "fma": "FMA7239",
+      "sha256": "c11da7c60bb7860115ec60f6b54d0eb446c5585a831c4dd1f76272fccff7706f",
+      "bytes": 96652,
+      "triangles": 4926
+    },
+    "isa-FJ2434.glb": {
+      "sourceId": "isa/FJ2434",
+      "fma": "FMA7249",
+      "sha256": "d31473448c8b0a2341916a8c692687ee6ea044f8765f87bfc5cebb779f20e987",
+      "bytes": 28268,
+      "triangles": 1370
+    },
+    "isa-FJ2435.glb": {
+      "sourceId": "isa/FJ2435",
+      "fma": "FMA7253",
+      "sha256": "fe7fd9c33948a318976c68842e1279b82653232de97730d43ba035e8c621b09b",
+      "bytes": 19288,
+      "triangles": 920
+    },
+    "isa-FJ2436.glb": {
+      "sourceId": "isa/FJ2436",
+      "fma": "FMA7240",
+      "sha256": "a7ea7b9c681b30c2f82f31757f22ca4b78f50548d558acd05050d0e026e400e6",
+      "bytes": 90932,
+      "triangles": 4526
+    },
+    "isa-FJ2437.glb": {
+      "sourceId": "isa/FJ2437",
+      "fma": "FMA7262",
+      "sha256": "5ddf3d5a203c457997432fc2ea301241e7d7a710a3a224b3f1a75523d064dddc",
+      "bytes": 19600,
+      "triangles": 844
+    },
+    "isa-FJ2438.glb": {
+      "sourceId": "isa/FJ2438",
+      "fma": "FMA9531",
+      "sha256": "6f9eaa5ef72eae48422b467a8500ca80598726aa2f76956338653b6aff83b960",
+      "bytes": 149644,
+      "triangles": 7544
+    },
+    "isa-FJ2439.glb": {
+      "sourceId": "isa/FJ2439",
+      "fma": "FMA9457",
+      "sha256": "22c6b3c75dc696c6c04e69adbc0ed3f230338572e5cb9102e1ceaa747f41727d",
+      "bytes": 345564,
+      "triangles": 17784
+    },
+    "isa-FJ2631.glb": {
+      "sourceId": "isa/FJ2631",
+      "fma": "FMA74912",
+      "sha256": "d289ad55d05da10f598d2b33b368f4fe67366c5dd12be2b1d5df9fd45f5e51e3",
+      "bytes": 57024,
+      "triangles": 3032
+    },
+    "isa-FJ2632.glb": {
+      "sourceId": "isa/FJ2632",
+      "fma": "FMA3872",
+      "sha256": "d7cebd15db19f7203402199ed7be483bfedc1a923cc4dbe12162e4a99dc04612",
+      "bytes": 4516,
+      "triangles": 108
+    },
+    "isa-FJ2633.glb": {
+      "sourceId": "isa/FJ2633",
+      "fma": "FMA3860",
+      "sha256": "556e64685180f6a3ad69037bf745d3f6e27c41328ae463032c68527d07592565",
+      "bytes": 12240,
+      "triangles": 492
+    },
+    "isa-FJ2634.glb": {
+      "sourceId": "isa/FJ2634",
+      "fma": "FMA3860",
+      "sha256": "307803506b0c55df5ec8f36c5223bbfec64de0c7d2684322016538171eb35581",
+      "bytes": 6620,
+      "triangles": 196
+    },
+    "isa-FJ2635.glb": {
+      "sourceId": "isa/FJ2635",
+      "fma": "FMA3860",
+      "sha256": "15d26dd6cad1df772bd7fd7e507e1deca72e26325ffd026aaa38863fd6468dca",
+      "bytes": 18128,
+      "triangles": 766
+    },
+    "isa-FJ2636.glb": {
+      "sourceId": "isa/FJ2636",
+      "fma": "FMA3860",
+      "sha256": "7fa878043a3de091843e085121f3036956b8b86216ef93c8f18f0f9aff6d33ff",
+      "bytes": 10940,
+      "triangles": 420
+    },
+    "isa-FJ2637.glb": {
+      "sourceId": "isa/FJ2637",
+      "fma": "FMA3860",
+      "sha256": "d0c8b361aada7dd2204c1f8411d15101e7947f6c4d30e86d00cd98b03916460c",
+      "bytes": 6064,
+      "triangles": 160
+    },
+    "isa-FJ2638.glb": {
+      "sourceId": "isa/FJ2638",
+      "fma": "FMA3860",
+      "sha256": "01699007123c1057eb1c19e579635ac21877f6dea3410efed5dd247e18321ad6",
+      "bytes": 9296,
+      "triangles": 290
+    },
+    "isa-FJ2639.glb": {
+      "sourceId": "isa/FJ2639",
+      "fma": "FMA3860",
+      "sha256": "9b2f0fe407f9ae5e2ca0d70b478c3bc08275debefdfd2a79cc40c0d577a226fe",
+      "bytes": 5476,
+      "triangles": 150
+    },
+    "isa-FJ2640.glb": {
+      "sourceId": "isa/FJ2640",
+      "fma": "FMA3860",
+      "sha256": "0664607aebe701aa22fcf8cd0b494ccc57ce1b6f412bf49e5ad6518abd420d29",
+      "bytes": 8444,
+      "triangles": 260
+    },
+    "isa-FJ2641.glb": {
+      "sourceId": "isa/FJ2641",
+      "fma": "FMA3876",
+      "sha256": "317beb96c4ee4ed2a74fb8a08fcefa6857891c921bb2db48e3032d6c1b5d13e7",
+      "bytes": 12068,
+      "triangles": 442
+    },
+    "isa-FJ2642.glb": {
+      "sourceId": "isa/FJ2642",
+      "fma": "FMA3860",
+      "sha256": "6c3a4969b46a1e9b2173c0e0c966bb77c498ccba9eee1515431f45568835887e",
+      "bytes": 20040,
+      "triangles": 964
+    },
+    "isa-FJ2643.glb": {
+      "sourceId": "isa/FJ2643",
+      "fma": "FMA3868",
+      "sha256": "03d695fcfd7a31ca04aebb8063a1c86977c003f0c985212da170bf08e9969bb2",
+      "bytes": 10984,
+      "triangles": 478
+    },
+    "isa-FJ2644.glb": {
+      "sourceId": "isa/FJ2644",
+      "fma": "FMA3868",
+      "sha256": "f7ea622c7a744ff1ad51fc38288143e2da73e7912bef51cc2e9180f1487e981b",
+      "bytes": 8124,
+      "triangles": 306
+    },
+    "isa-FJ2645.glb": {
+      "sourceId": "isa/FJ2645",
+      "fma": "FMA3872",
+      "sha256": "b93da81bca00c13596a4f4038446f6222d5a9b434e6291f552cd15ab22b7fca6",
+      "bytes": 8972,
+      "triangles": 318
+    },
+    "isa-FJ2646.glb": {
+      "sourceId": "isa/FJ2646",
+      "fma": "FMA3874",
+      "sha256": "92a54375439367d613563172b5f99845e5631a2daa26d2fb79532756ae1e1168",
+      "bytes": 11400,
+      "triangles": 470
+    },
+    "isa-FJ2647.glb": {
+      "sourceId": "isa/FJ2647",
+      "fma": "FMA3876",
+      "sha256": "576fc8ce167c2f2ceffdd2a303366e564b58c6a367ebd9a72a32802e6a8642e8",
+      "bytes": 8708,
+      "triangles": 306
+    },
+    "isa-FJ2648.glb": {
+      "sourceId": "isa/FJ2648",
+      "fma": "FMA3860",
+      "sha256": "06ccfdaa73f9aeaefec9f520b4ac19c7565b1f2ab925f503df85a53d54912601",
+      "bytes": 8240,
+      "triangles": 286
+    },
+    "isa-FJ2649.glb": {
+      "sourceId": "isa/FJ2649",
+      "fma": "FMA3895",
+      "sha256": "4d4d70d7b17d63beccff20c15f7828545e6ce26046d1745fcf2927829df0bc45",
+      "bytes": 26488,
+      "triangles": 1380
+    },
+    "isa-FJ2650.glb": {
+      "sourceId": "isa/FJ2650",
+      "fma": "FMA3895",
+      "sha256": "24d4b6a80ea3baeb6d6fc787c888607454b200a420200ccc53e1aa2916d18e26",
+      "bytes": 11556,
+      "triangles": 396
+    },
+    "isa-FJ2651.glb": {
+      "sourceId": "isa/FJ2651",
+      "fma": "FMA3895",
+      "sha256": "5672903037fb1c5c590d998c653662f953bc4bc986aca9775be3e62cd03dba29",
+      "bytes": 14136,
+      "triangles": 510
+    },
+    "isa-FJ2652.glb": {
+      "sourceId": "isa/FJ2652",
+      "fma": "FMA3895",
+      "sha256": "fb92438297e4d5cce0cdceb4149a46049f62933c28cbe6d3550c2ff357a0c5bf",
+      "bytes": 9204,
+      "triangles": 308
+    },
+    "isa-FJ2653.glb": {
+      "sourceId": "isa/FJ2653",
+      "fma": "FMA3895",
+      "sha256": "64001450070a548d739ba3a8cf91737842c424b5795a8540b1703ede2e60d2b9",
+      "bytes": 8672,
+      "triangles": 252
+    },
+    "isa-FJ2654.glb": {
+      "sourceId": "isa/FJ2654",
+      "fma": "FMA3895",
+      "sha256": "f0f7374ee32dcbc252a3e3c11e1360da8b466b66be9b9ea3c258dd6e1383be13",
+      "bytes": 6228,
+      "triangles": 172
+    },
+    "isa-FJ2655.glb": {
+      "sourceId": "isa/FJ2655",
+      "fma": "FMA4706",
+      "sha256": "e407cd2ce91d89b8bb776b8de6990b166f9a37c59ba28046fa17072e0adacab3",
+      "bytes": 13236,
+      "triangles": 624
+    },
+    "isa-FJ2656.glb": {
+      "sourceId": "isa/FJ2656",
+      "fma": "FMA4707",
+      "sha256": "326044fa2545fa291a0fe27dedfcdb689bc65049e70dfa42ed57ff5e0c3bd6ea",
+      "bytes": 16928,
+      "triangles": 826
+    },
+    "isa-FJ2657.glb": {
+      "sourceId": "isa/FJ2657",
+      "fma": "FMA66403",
+      "sha256": "60606d53fd042cf613b13ef7bdb18f6209d12131761dabaa36f9376777678d89",
+      "bytes": 9280,
+      "triangles": 336
+    },
+    "isa-FJ2658.glb": {
+      "sourceId": "isa/FJ2658",
+      "fma": "FMA66403",
+      "sha256": "cf459085efc78926ab80b9d11eabe79d5f29c27fa83a3907128158b281b4e14c",
+      "bytes": 10504,
+      "triangles": 416
+    },
+    "isa-FJ2659.glb": {
+      "sourceId": "isa/FJ2659",
+      "fma": "FMA66403",
+      "sha256": "c8e72e7e1c4df0b7a840d53b2330e90eabe68900c9ff2ceeb609e976c477ced3",
+      "bytes": 14488,
+      "triangles": 556
+    },
+    "isa-FJ2660.glb": {
+      "sourceId": "isa/FJ2660",
+      "fma": "FMA66403",
+      "sha256": "bb532fa876325a030a00e38779887a52c47e72b2df04fbf6c9566c996eb5c661",
+      "bytes": 7332,
+      "triangles": 232
+    },
+    "isa-FJ2661.glb": {
+      "sourceId": "isa/FJ2661",
+      "fma": "FMA66403",
+      "sha256": "1cb68c6598a6601ab45997c339eb01f0903aa75bba12028ca61a9f4b947c99ad",
+      "bytes": 10540,
+      "triangles": 430
+    },
+    "isa-FJ2662.glb": {
+      "sourceId": "isa/FJ2662",
+      "fma": "FMA66403",
+      "sha256": "8597de747c1e2553ac654643cc157b15e05ea719b5bf9c4b6bd7d3b2dcb2a3ff",
+      "bytes": 6024,
+      "triangles": 238
+    },
+    "isa-FJ2663.glb": {
+      "sourceId": "isa/FJ2663",
+      "fma": "FMA66403",
+      "sha256": "64d876f988ada384656cd28e5af30f9294445c3b6b57173f3433ae2afd4cc522",
+      "bytes": 7564,
+      "triangles": 266
+    },
+    "isa-FJ2664.glb": {
+      "sourceId": "isa/FJ2664",
+      "fma": "FMA66403",
+      "sha256": "84057915346ef5b43eb5fbe9172b2465a74554d267823e8dc9e957d1c7a1d995",
+      "bytes": 6124,
+      "triangles": 210
+    },
+    "isa-FJ2665.glb": {
+      "sourceId": "isa/FJ2665",
+      "fma": "FMA66403",
+      "sha256": "5bd696d4f5152dfa2cb85df5bfbdccf97abd8d9a7d5f5258efb3a26b55d81205",
+      "bytes": 15548,
+      "triangles": 624
+    },
+    "isa-FJ2667.glb": {
+      "sourceId": "isa/FJ2667",
+      "fma": "FMA3818",
+      "sha256": "1526037e701ff84de25f542ac29cb74581de52d2160ffdc14239270645ffa67d",
+      "bytes": 10164,
+      "triangles": 360
+    },
+    "isa-FJ2668.glb": {
+      "sourceId": "isa/FJ2668",
+      "fma": "FMA3818",
+      "sha256": "7227ae42c047d3e9addb16347fb4eb60e6577ad9a90a519d753373812193f60d",
+      "bytes": 7116,
+      "triangles": 216
+    },
+    "isa-FJ2670.glb": {
+      "sourceId": "isa/FJ2670",
+      "fma": "FMA3807",
+      "sha256": "c1607853c9e83ed023c473d9ca548f25f81d0208772b2bb70f67333e7b4fb395",
+      "bytes": 10920,
+      "triangles": 442
+    },
+    "isa-FJ2671.glb": {
+      "sourceId": "isa/FJ2671",
+      "fma": "FMA3815",
+      "sha256": "edf4259b8e25b81ba3dfbedb334eb5cd6423620a4b351162f5c0e1998953eb62",
+      "bytes": 12016,
+      "triangles": 478
+    },
+    "isa-FJ2672.glb": {
+      "sourceId": "isa/FJ2672",
+      "fma": "FMA3818",
+      "sha256": "2bbe0170a656a96ab820474751a53ad62bee16d9460e62345e11e0c8fd2b4f12",
+      "bytes": 16776,
+      "triangles": 742
+    },
+    "isa-FJ2673.glb": {
+      "sourceId": "isa/FJ2673",
+      "fma": "FMA3815",
+      "sha256": "6665da5ab0a5bef0ebd43008150d1b0cdb11abf6fee82475530eca93fd27494e",
+      "bytes": 9492,
+      "triangles": 338
+    },
+    "isa-FJ2674.glb": {
+      "sourceId": "isa/FJ2674",
+      "fma": "FMA3818",
+      "sha256": "9b8f281e590343f268487f46a0c40f6ef73dadfb6c24f4a8748da32b64ffc15b",
+      "bytes": 7764,
+      "triangles": 284
+    },
+    "isa-FJ2675.glb": {
+      "sourceId": "isa/FJ2675",
+      "fma": "FMA3818",
+      "sha256": "4a567c199cec5228fe4792b4388f9305e57338ed981f93bfce0e31e972734440",
+      "bytes": 6352,
+      "triangles": 200
+    },
+    "isa-FJ2676.glb": {
+      "sourceId": "isa/FJ2676",
+      "fma": "FMA3807",
+      "sha256": "d113386681ea78b7c2c1bb316ae1d6f4eacda108550f7b880bef99f2e28c94c7",
+      "bytes": 8964,
+      "triangles": 304
+    },
+    "isa-FJ2677.glb": {
+      "sourceId": "isa/FJ2677",
+      "fma": "FMA3815",
+      "sha256": "ed6027d4be620d98429fb19b4c29b2512a6fd5f81fa25b570adb54a8590411d6",
+      "bytes": 7896,
+      "triangles": 252
+    },
+    "isa-FJ2678.glb": {
+      "sourceId": "isa/FJ2678",
+      "fma": "FMA4713",
+      "sha256": "e45a93d2ff3e21824e21be3ef4cdaccec000197e102bb1f0ade7d780f4b621dd",
+      "bytes": 16976,
+      "triangles": 770
+    },
+    "isa-FJ2679.glb": {
+      "sourceId": "isa/FJ2679",
+      "fma": "FMA4713",
+      "sha256": "d4b96f9ade1fd2e2ad52285c8df45c7a2a25a38719f81fbb5d8d451040d8651e",
+      "bytes": 7480,
+      "triangles": 252
+    },
+    "isa-FJ2680.glb": {
+      "sourceId": "isa/FJ2680",
+      "fma": "FMA4713",
+      "sha256": "7e1c4e747c32cdfd4f910fe920028779f497e47e0dd1f1c5cd3261c5ff6eb2c0",
+      "bytes": 11752,
+      "triangles": 376
+    },
+    "isa-FJ2681.glb": {
+      "sourceId": "isa/FJ2681",
+      "fma": "FMA4713",
+      "sha256": "3a4752e81fd4f154ee4a15ee07dbeec9d94a1d811f2e3e6a4980957bcc731e7c",
+      "bytes": 7816,
+      "triangles": 204
+    },
+    "isa-FJ2682.glb": {
+      "sourceId": "isa/FJ2682",
+      "fma": "FMA4713",
+      "sha256": "fac2aac58262baf0a935b48e418d413f1e5cfc776d7213e12f553bfd840b64e3",
+      "bytes": 12472,
+      "triangles": 360
+    },
+    "isa-FJ2683.glb": {
+      "sourceId": "isa/FJ2683",
+      "fma": "FMA4713",
+      "sha256": "d5c05c5d35510bffefba00b91a83d17a981839b7f98ec399449d7bf5771c343f",
+      "bytes": 6832,
+      "triangles": 168
+    },
+    "isa-FJ2684.glb": {
+      "sourceId": "isa/FJ2684",
+      "fma": "FMA4713",
+      "sha256": "253391d558a87929f1754b95e672d6705668d126c0edfae706e5bfdcd581a62f",
+      "bytes": 7744,
+      "triangles": 264
+    },
+    "isa-FJ2685.glb": {
+      "sourceId": "isa/FJ2685",
+      "fma": "FMA4713",
+      "sha256": "dbbadf581b768a74eb82791c8813770bcc5d1996d1c0b61eb6d93ac191faccc4",
+      "bytes": 7068,
+      "triangles": 236
+    },
+    "isa-FJ2686.glb": {
+      "sourceId": "isa/FJ2686",
+      "fma": "FMA4713",
+      "sha256": "0c6e59681936aeb998bd14f803a89a422da9d144acd423a4081ce50ae2afb6ad",
+      "bytes": 8512,
+      "triangles": 280
+    },
+    "isa-FJ2687.glb": {
+      "sourceId": "isa/FJ2687",
+      "fma": "FMA4713",
+      "sha256": "33c0e7de210221f5f57695672ddfc33499f5e3354c56ad422bd235d4963858c9",
+      "bytes": 17096,
+      "triangles": 618
+    },
+    "isa-FJ2688.glb": {
+      "sourceId": "isa/FJ2688",
+      "fma": "FMA4713",
+      "sha256": "354823e9664842a7c7c6f799b6bd65f0d162d20073733d493ff9ee5ee6364ac7",
+      "bytes": 10900,
+      "triangles": 306
+    },
+    "isa-FJ2689.glb": {
+      "sourceId": "isa/FJ2689",
+      "fma": "FMA4713",
+      "sha256": "fbbe096cfdc46319ac6bc623e7b5e9ec24ef7dc62e0abe096110adf1f702e8d1",
+      "bytes": 7328,
+      "triangles": 274
+    },
+    "isa-FJ2690.glb": {
+      "sourceId": "isa/FJ2690",
+      "fma": "FMA4713",
+      "sha256": "2e743d484513e74fe696fd71f3113d3dce187d439df257ff11cece0c8e45e7f0",
+      "bytes": 9304,
+      "triangles": 364
+    },
+    "isa-FJ2691.glb": {
+      "sourceId": "isa/FJ2691",
+      "fma": "FMA4713",
+      "sha256": "e6ef07f1d92ab1417319beb6b1829b4867aab3c93a585840862abc18699985a2",
+      "bytes": 5488,
+      "triangles": 156
+    },
+    "isa-FJ2692.glb": {
+      "sourceId": "isa/FJ2692",
+      "fma": "FMA3840",
+      "sha256": "165d540bb26543c28086077cc7968f77a1ba35a765915f6f19856e075350f7f2",
+      "bytes": 21804,
+      "triangles": 930
+    },
+    "isa-FJ2693.glb": {
+      "sourceId": "isa/FJ2693",
+      "fma": "FMA3840",
+      "sha256": "eedcb3b4fda9420579396d40520908f803867b25bdbe515b3c742886e5012e21",
+      "bytes": 17752,
+      "triangles": 766
+    },
+    "isa-FJ2694.glb": {
+      "sourceId": "isa/FJ2694",
+      "fma": "FMA3840",
+      "sha256": "51f1e4e421471b907ad884a89db3d3a0b8ff6e2880b2727652c764c1cb91f41c",
+      "bytes": 11496,
+      "triangles": 424
+    },
+    "isa-FJ2695.glb": {
+      "sourceId": "isa/FJ2695",
+      "fma": "FMA3840",
+      "sha256": "5e03e40b7870710de2e27d0bdcb9598b2472babbb013057e00a6b5577da86b99",
+      "bytes": 6960,
+      "triangles": 236
+    },
+    "isa-FJ2696.glb": {
+      "sourceId": "isa/FJ2696",
+      "fma": "FMA3840",
+      "sha256": "de240a2fe642458b9df00d6e5ad2ae297306fb2eaf9facd94714617fb9f198fa",
+      "bytes": 10512,
+      "triangles": 336
+    },
+    "isa-FJ2697.glb": {
+      "sourceId": "isa/FJ2697",
+      "fma": "FMA3840",
+      "sha256": "e23db05dd2c5c77cae25afc6723cbe76dedc1cd894299c70680960d69eccd122",
+      "bytes": 7460,
+      "triangles": 220
+    },
+    "isa-FJ2698.glb": {
+      "sourceId": "isa/FJ2698",
+      "fma": "FMA3840",
+      "sha256": "f42736acda38cf39d2f8d31fcc6a21c57409fd748fbc53634bc8dc7a1446075f",
+      "bytes": 7512,
+      "triangles": 200
+    },
+    "isa-FJ2699.glb": {
+      "sourceId": "isa/FJ2699",
+      "fma": "FMA3840",
+      "sha256": "e786113011f8c0d6ddb6265527c33432d6e274b806f1ce2b623ac9a841181c7c",
+      "bytes": 5408,
+      "triangles": 126
+    },
+    "isa-FJ2700.glb": {
+      "sourceId": "isa/FJ2700",
+      "fma": "FMA3840",
+      "sha256": "e1ca34d37dc572800550424cbdca3d0be4ad5d6244f74146a8d0bae40e728fe2",
+      "bytes": 8040,
+      "triangles": 280
+    },
+    "isa-FJ2701.glb": {
+      "sourceId": "isa/FJ2701",
+      "fma": "FMA4712",
+      "sha256": "0723aa64d7db0f0137c7db2f29d21aebc50b10fa09764a1f7c8bf5acf839cec4",
+      "bytes": 18512,
+      "triangles": 834
+    },
+    "isa-FJ2702.glb": {
+      "sourceId": "isa/FJ2702",
+      "fma": "FMA4712",
+      "sha256": "90d47e6bce9fb19ff14a075a71b0f2e6c2a01dd3aa3939947b8351607c1b4862",
+      "bytes": 8596,
+      "triangles": 254
+    },
+    "isa-FJ2703.glb": {
+      "sourceId": "isa/FJ2703",
+      "fma": "FMA4708",
+      "sha256": "c8c333bcff466c9bbd4508fb4b53bc230e02662be202ce4905770ca541bcf5d9",
+      "bytes": 20440,
+      "triangles": 960
+    },
+    "isa-FJ2704.glb": {
+      "sourceId": "isa/FJ2704",
+      "fma": "FMA4708",
+      "sha256": "80813341cdadf811233d2022fb2029693168c382c976705ef229b6669ac5e702",
+      "bytes": 7912,
+      "triangles": 280
+    },
+    "isa-FJ2705.glb": {
+      "sourceId": "isa/FJ2705",
+      "fma": "FMA4708",
+      "sha256": "dcd804d4a8c7ac6993a8affd4af84bfc9e98e750f9896a2ae408a7c43c020f66",
+      "bytes": 7420,
+      "triangles": 238
+    },
+    "isa-FJ2706.glb": {
+      "sourceId": "isa/FJ2706",
+      "fma": "FMA4712",
+      "sha256": "31a69043b11a87f50106203e8ae8e3cb6846173728e86173d050a97abd404b98",
+      "bytes": 11876,
+      "triangles": 356
+    },
+    "isa-FJ2707.glb": {
+      "sourceId": "isa/FJ2707",
+      "fma": "FMA4712",
+      "sha256": "61ce0925ccc912056481f9fabe6c3e3d6299fb432c16c2a883769e218743abfd",
+      "bytes": 13676,
+      "triangles": 508
+    },
+    "isa-FJ2708.glb": {
+      "sourceId": "isa/FJ2708",
+      "fma": "FMA4712",
+      "sha256": "55932206b9387d2501a0c7291baf90659bc151a4b28e851bab782c04d0d6959e",
+      "bytes": 13544,
+      "triangles": 446
+    },
+    "isa-FJ2709.glb": {
+      "sourceId": "isa/FJ2709",
+      "fma": "FMA4712",
+      "sha256": "fa863ba50ad0ca72b6e6ddc66d545d678a5986450d999723a51a062586127558",
+      "bytes": 12836,
+      "triangles": 468
+    },
+    "isa-FJ2710.glb": {
+      "sourceId": "isa/FJ2710",
+      "fma": "FMA4712",
+      "sha256": "442eddb48c5a5f5cef7b941b2decc3b519101961b956e868c1d10791c7ab52c9",
+      "bytes": 7120,
+      "triangles": 224
+    },
+    "isa-FJ2711.glb": {
+      "sourceId": "isa/FJ2711",
+      "fma": "FMA4712",
+      "sha256": "7539f1e11e10daef5c573de76ce4c197cedd317db72112f9ab38256924e20c70",
+      "bytes": 6812,
+      "triangles": 184
+    },
+    "isa-FJ2712.glb": {
+      "sourceId": "isa/FJ2712",
+      "fma": "FMA4712",
+      "sha256": "97eaecdd9ba8838f5d3f35d2b7d59a4cb20ddc0fbfe22e48fe30333414af953b",
+      "bytes": 5188,
+      "triangles": 126
+    },
+    "isa-FJ2713.glb": {
+      "sourceId": "isa/FJ2713",
+      "fma": "FMA4712",
+      "sha256": "825b0f4e6f41a2f1df542821b428e9cfbf7b8b368b23eb1d6e3b838a8b6a6b83",
+      "bytes": 10876,
+      "triangles": 310
+    },
+    "isa-FJ2714.glb": {
+      "sourceId": "isa/FJ2714",
+      "fma": "FMA3837",
+      "sha256": "470116773cf24db7900dd3080537005846b9d3b980aac483d167ae5a98025c1c",
+      "bytes": 17968,
+      "triangles": 794
+    },
+    "isa-FJ2715.glb": {
+      "sourceId": "isa/FJ2715",
+      "fma": "FMA3837",
+      "sha256": "6e282533efb5b481c691083564b99e8f19ae4606e8a4ed755c4a5a48c4525f95",
+      "bytes": 7380,
+      "triangles": 218
+    },
+    "isa-FJ2716.glb": {
+      "sourceId": "isa/FJ2716",
+      "fma": "FMA3837",
+      "sha256": "a2f176f9c3a4e54af1a7bf74c62d182b96ade0f12b69cf7b21d3e0af428e98a5",
+      "bytes": 7532,
+      "triangles": 232
+    },
+    "isa-FJ2717.glb": {
+      "sourceId": "isa/FJ2717",
+      "fma": "FMA3837",
+      "sha256": "9298d4010cf626b8a595e680a4146f588b992378b632ca8bc66afd4ecb8172ba",
+      "bytes": 9888,
+      "triangles": 340
+    },
+    "isa-FJ2718.glb": {
+      "sourceId": "isa/FJ2718",
+      "fma": "FMA3837",
+      "sha256": "714f4926d25bdeb037fbd5f06418bae484a629c350f54c1410cee93d9fa82c21",
+      "bytes": 6084,
+      "triangles": 186
+    },
+    "isa-FJ2719.glb": {
+      "sourceId": "isa/FJ2719",
+      "fma": "FMA3837",
+      "sha256": "6594ff8cf66a0f6c6d2749184fff44fdcaf9150c03e50bb9fdcb0b04fe7908d2",
+      "bytes": 11088,
+      "triangles": 380
+    },
+    "isa-FJ2720.glb": {
+      "sourceId": "isa/FJ2720",
+      "fma": "FMA3837",
+      "sha256": "52b5f95e17e3d902000c6d5de4f09a903d0c2dab3fe0fc50fe1c9e55e6101373",
+      "bytes": 9144,
+      "triangles": 320
+    },
+    "isa-FJ2721.glb": {
+      "sourceId": "isa/FJ2721",
+      "fma": "FMA3837",
+      "sha256": "0d203d49b14eb00bcc5c9535d0b62de7b5a6c416daa55736097fadd7b44854eb",
+      "bytes": 7920,
+      "triangles": 256
+    },
+    "isa-FJ2722.glb": {
+      "sourceId": "isa/FJ2722",
+      "fma": "FMA3837",
+      "sha256": "37cfb08130f15c17fd0a1242a5cc2904a1dff3bf04d44ff41b1a58868e5fcc6a",
+      "bytes": 9404,
+      "triangles": 320
+    },
+    "isa-FJ2723.glb": {
+      "sourceId": "isa/FJ2723",
+      "fma": "FMA3802",
+      "sha256": "686e2ca2430c61cd58b8045cba464b893c5036cb1191b57aecbc817bb10f5e8c",
+      "bytes": 82716,
+      "triangles": 4502
+    },
+    "isa-FJ2724.glb": {
+      "sourceId": "isa/FJ2724",
+      "fma": "FMA4714",
+      "sha256": "175e9955989b23eb8249d809626fa576cf5367c17aa97ef015d47a9c24a2c5e8",
+      "bytes": 12032,
+      "triangles": 570
+    },
+    "isa-FJ2725.glb": {
+      "sourceId": "isa/FJ2725",
+      "fma": "FMA76767",
+      "sha256": "500998271be0943e8f87586ee7bf6843ace6ca18c6f133ea82966141e7335a8f",
+      "bytes": 11184,
+      "triangles": 452
+    },
+    "isa-FJ2727.glb": {
+      "sourceId": "isa/FJ2727",
+      "fma": "FMA4716",
+      "sha256": "b0cd3db181ebc20deb6db1bba88392f755705b312307766a9a7c479b4b1dd01d",
+      "bytes": 22424,
+      "triangles": 970
+    },
+    "isa-FJ2728.glb": {
+      "sourceId": "isa/FJ2728",
+      "fma": "FMA4716",
+      "sha256": "fa9113ebe0b0195482d5fc283c402e4cd446dbe5a2571cfe7b82e8841c4ee745",
+      "bytes": 7808,
+      "triangles": 282
+    },
+    "isa-FJ2729.glb": {
+      "sourceId": "isa/FJ2729",
+      "fma": "FMA4716",
+      "sha256": "6ecad37ce64333c8ed7fa1814032ba1212cb86d6ea11f87b7c456603f4324fc3",
+      "bytes": 6628,
+      "triangles": 222
+    },
+    "isa-FJ2730.glb": {
+      "sourceId": "isa/FJ2730",
+      "fma": "FMA76767",
+      "sha256": "a5c338a80d0e6becb689cb073c513edae59a71832328cf9106bb4a11522bb17c",
+      "bytes": 7832,
+      "triangles": 278
+    },
+    "isa-FJ2731.glb": {
+      "sourceId": "isa/FJ2731",
+      "fma": "FMA4714",
+      "sha256": "52e338a7d8bd382e6a3f772b6b3acbfd5c119da702b49f4ac55864f8e3b50325",
+      "bytes": 17804,
+      "triangles": 892
+    },
+    "isa-FJ2732.glb": {
+      "sourceId": "isa/FJ2732",
+      "fma": "FMA3892",
+      "sha256": "3037ea7c0dac3df8db80b4b4878a991bd180c5734723a48bb7abba8d44bd1447",
+      "bytes": 14680,
+      "triangles": 478
+    },
+    "isa-FJ2733.glb": {
+      "sourceId": "isa/FJ2733",
+      "fma": "FMA3892",
+      "sha256": "af0acdadd565dbf8296fe0ec3b8add12f980614a7442c7c604e5a5c9e8c0912c",
+      "bytes": 10468,
+      "triangles": 332
+    },
+    "isa-FJ2734.glb": {
+      "sourceId": "isa/FJ2734",
+      "fma": "FMA3892",
+      "sha256": "e336876d48c48e9ce4102c31664da4fd9d2f59a56c86260327122d5deab98d54",
+      "bytes": 9712,
+      "triangles": 334
+    },
+    "isa-FJ2735.glb": {
+      "sourceId": "isa/FJ2735",
+      "fma": "FMA3847",
+      "sha256": "e25e286f8f3e874f8714c61752245a375f6df892187a25bfa17b813eb462345b",
+      "bytes": 10448,
+      "triangles": 328
+    },
+    "isa-FJ2736.glb": {
+      "sourceId": "isa/FJ2736",
+      "fma": "FMA3848",
+      "sha256": "e8c244322b80e8ba89538e2afc8b9929ab1c538a1cc958f1e017e2488224364b",
+      "bytes": 10448,
+      "triangles": 324
+    },
+    "isa-FJ2737.glb": {
+      "sourceId": "isa/FJ2737",
+      "fma": "FMA3855",
+      "sha256": "44079389de498ea5f18632fb445bb2e5de4b8f4ff1538721444b571bf5e586e1",
+      "bytes": 5700,
+      "triangles": 204
+    },
+    "isa-FJ2924.glb": {
+      "sourceId": "isa/FJ2924",
+      "fma": "FMA50873",
+      "sha256": "b973c2efa4cf882d351d8914f0db68a1380bbd95df41e148320872acc477597a",
+      "bytes": 99716,
+      "triangles": 5450
+    },
+    "isa-FJ2925.glb": {
+      "sourceId": "isa/FJ2925",
+      "fma": "FMA49916",
+      "sha256": "5376840b1876b34f1eeeaaa0a956b35622bac08f9ac2136761968e4318c9f566",
+      "bytes": 9072,
+      "triangles": 414
+    },
+    "isa-FJ2933.glb": {
+      "sourceId": "isa/FJ2933",
+      "fma": "FMA49916",
+      "sha256": "dc0f324e573abfb2babfc8143a530b7f4d8b3f7fe5f92ec4b583c1802a10ae54",
+      "bytes": 10136,
+      "triangles": 472
+    },
+    "isa-FJ2944.glb": {
+      "sourceId": "isa/FJ2944",
+      "fma": "FMA49913",
+      "sha256": "f64a9db9147213d7ce408680272123f21959761f04605dd4bb884197ff0e9532",
+      "bytes": 7200,
+      "triangles": 310
+    },
+    "isa-FJ2950.glb": {
+      "sourceId": "isa/FJ2950",
+      "fma": "FMA49913",
+      "sha256": "715489e64ce143b37a660564983fcef00c66113a39d02b2d1b9a73120537ba1c",
+      "bytes": 7488,
+      "triangles": 326
+    },
+    "isa-FJ2955.glb": {
+      "sourceId": "isa/FJ2955",
+      "fma": "FMA49913",
+      "sha256": "3f868bdfbf1db95434ef275edc87e2d24c4a709988b87fc21a1ab68f75fd26e2",
+      "bytes": 11628,
+      "triangles": 556
+    },
+    "isa-FJ2966.glb": {
+      "sourceId": "isa/FJ2966",
+      "fma": "FMA8612",
+      "sha256": "45892924c64bd1a448bc567ba11c9a45afaeeaa350e26002b10679725ea2b688",
+      "bytes": 30268,
+      "triangles": 1302
+    },
+    "isa-FJ3019.glb": {
+      "sourceId": "isa/FJ3019",
+      "fma": "FMA50872",
+      "sha256": "0413f1831b785332e3ef6577ab50f22930f40412b1d02f39c5e91d5bd77d8111",
+      "bytes": 13812,
+      "triangles": 678
+    },
+    "isa-FJ3020.glb": {
+      "sourceId": "isa/FJ3020",
+      "fma": "FMA49914",
+      "sha256": "fa6e3e22ced02a82e630b076677b8ff852ad7b733b6dd93c970c276e48746ee7",
+      "bytes": 7624,
+      "triangles": 324
+    },
+    "isa-FJ3040.glb": {
+      "sourceId": "isa/FJ3040",
+      "fma": "FMA49911",
+      "sha256": "8b9d7c284d61679ee5bb1fefc902f0c80d17f29b69a999237c04375c3612d21e",
+      "bytes": 5464,
+      "triangles": 196
+    },
+    "isa-FJ3411.glb": {
+      "sourceId": "isa/FJ3411",
+      "fma": "FMA3768",
+      "sha256": "f6c1b60a1d9e82c706625d9174324f1644cf709840c2918117ed3e7ca269a594",
+      "bytes": 14708,
+      "triangles": 670
+    },
+    "isa-FJ3413.glb": {
+      "sourceId": "isa/FJ3413",
+      "fma": "FMA3736",
+      "sha256": "438f181aaa94d5b50b99eb73caf97119a33e256e9476972dbe44ad514b459620",
+      "bytes": 9420,
+      "triangles": 396
+    },
+    "isa-FJ3427.glb": {
+      "sourceId": "isa/FJ3427",
+      "fma": "FMA3784",
+      "sha256": "6970a0a6b29cc0802d038f4b522895d93916c3bb1e8d7887b16518741c473ced",
+      "bytes": 85356,
+      "triangles": 4562
+    },
+    "isa-FJ3441.glb": {
+      "sourceId": "isa/FJ3441",
+      "fma": "FMA10951",
+      "sha256": "2c053d21d59008579b7e9933f16eee73252b0436cf87256916179fd14e0d1c1c",
+      "bytes": 29048,
+      "triangles": 1410
+    },
+    "isa-FJ3645.glb": {
+      "sourceId": "isa/FJ3645",
+      "fma": "FMA4720",
+      "sha256": "7b2d83a43a10061f7f2994e75e962f189baa4f65bbed6b54c04ace5d30c9fe0d",
+      "bytes": 12776,
+      "triangles": 598
+    },
+    "isa-FJ3659.glb": {
+      "sourceId": "isa/FJ3659",
+      "fma": "FMA10951",
+      "sha256": "c7fd3c5f3bca6e795419272f159550b1f4d4fa4aa8994c0fde9401eafc121dc0",
+      "bytes": 34816,
+      "triangles": 1670
+    },
+    "isa-FJ1316.glb": {
+      "sourceId": "isa/FJ1316",
+      "fma": "FMA58608",
+      "sha256": "7b6fba93a2ba854a2b10e360d36fd2ef546bfd8acab8ddebc8ebefb219c26fe3",
+      "bytes": 423348,
+      "triangles": 23410
+    },
+    "isa-FJ1367.glb": {
+      "sourceId": "isa/FJ1367",
+      "fma": "FMA58607",
+      "sha256": "675203c0899d30e54b60d3c3984d27eb4472264ec2e40b2e5ed9d6a0ba3c4a52",
+      "bytes": 423640,
+      "triangles": 23394
+    },
+    "isa-FJ1753.glb": {
+      "sourceId": "isa/FJ1753",
+      "fma": "FMA72833",
+      "sha256": "2fb76fed69eac8285c495fae0aa0591f792470ebb6be6638b3f6043ee73e00c0",
+      "bytes": 8684,
+      "triangles": 382
+    },
+    "isa-FJ1759.glb": {
+      "sourceId": "isa/FJ1759",
+      "fma": "FMA72714",
+      "sha256": "6d4ff34bc99bca9c7a998d9d9c6a4b3c24f4947460732ff51b5497b9f4e56786",
+      "bytes": 19240,
+      "triangles": 980
+    },
+    "isa-FJ1782.glb": {
+      "sourceId": "isa/FJ1782",
+      "fma": "FMA258716",
+      "sha256": "3964238ea0a8970f52ca0ab494261e0fa187400f0d1bb7cb6b94376efd7206cc",
+      "bytes": 32236,
+      "triangles": 1702
+    },
+    "isa-FJ1807.glb": {
+      "sourceId": "isa/FJ1807",
+      "fma": "FMA72713",
+      "sha256": "3307022c102f25995ec73c5935c41d37a250802cadb7152c8234e6e69174c21a",
+      "bytes": 20036,
+      "triangles": 1020
+    },
+    "isa-FJ1827.glb": {
+      "sourceId": "isa/FJ1827",
+      "fma": "FMA258714",
+      "sha256": "94644bcd5aa25f23abc1e82077b36edd6c12274d32d6ba8d9a392742969ec2d4",
+      "bytes": 15244,
+      "triangles": 758
+    },
+    "isa-FJ1829.glb": {
+      "sourceId": "isa/FJ1829",
+      "fma": "FMA72832",
+      "sha256": "a4a0f1c6cd2584b759037de82b9e382cfb1af6fc52e796867c4ae4d97bfa0165",
+      "bytes": 8696,
+      "triangles": 384
+    }
+  },
+  "missing": [
+    {
+      "id": "caecum",
+      "scope": "bodyparts3d-digestive",
+      "label": "Caecum",
+      "reason": "Kein eigenes Netz für den Blinddarm. Appendix und Ileozäkalübergang sind vorhanden."
+    },
+    {
+      "id": "renal-cortex",
+      "scope": "bodyparts3d-urinary",
+      "label": "Nierenrinde",
+      "reason": "Die Quelle führt ganze Nieren ohne abgegrenzte Rinde."
+    },
+    {
+      "id": "anal-canal",
+      "scope": "bodyparts3d-digestive",
+      "label": "Analkanal",
+      "reason": "Kein eigenes Kanalnetz. Treffer am äußeren Analschließmuskel belegen nur den Muskel."
+    },
+    {
+      "id": "female-urethra",
+      "scope": "female",
+      "label": "Weibliche Harnröhre",
+      "reason": "Die identischen Urethra-Geometrien beider Pakete stammen aus derselben männlichen Referenz."
+    },
+    {
+      "id": "female-external-genitalia",
+      "scope": "female",
+      "label": "Äußere weibliche Genitalien",
+      "reason": "Die lokale BodyParts3D-README beschreibt einen erwachsenen Mann. Im Quellregister fehlen weibliche Genitalstrukturen."
+    }
+  ]
+}

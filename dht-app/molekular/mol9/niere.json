@@ -1,0 +1,369 @@
+{
+  "id": "niere",
+  "titel": "Niere · Podozyt und Tubuluszellen",
+  "andockpunkte": [
+    {
+      "praeparat_id": "nierenmark-mikroskopie",
+      "lehrversuch_id": "harnsystem-nierenmark-sammelrohr",
+      "bezug": "Historischer Nierenmark-Anker in c99cb53. Bild wegen sichtbarem Zeiger ausgeschlossen."
+    },
+    {
+      "praeparat_id": "nierenmark-he",
+      "lehrversuch_id": "harnsystem-nierenmark-sammelrohr",
+      "bezug": "W86: Sammelrohr, dünne Henle-Schleife und Vasa recta",
+      "struktur_id": "sammelrohr"
+    },
+    {
+      "praeparat_id": "nierenkoerperchen-pas",
+      "lehrversuch_id": "harnsystem-nierenmark-sammelrohr",
+      "bezug": "Rindenkontext für die Filtrationsbarriere"
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "podozyt",
+      "name": "Glomerulärer Podozyt",
+      "praeparat_id": "nierenkoerperchen-pas",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "NPHS1",
+        "NPHS2"
+      ],
+      "molekuel_ids": [
+        "NPHS1",
+        "NPHS2"
+      ],
+      "funktion": "Stabilisiert die Schlitzmembran an den Fußfortsätzen."
+    },
+    {
+      "id": "sammelrohr",
+      "name": "Sammelrohr-Hauptzelle",
+      "praeparat_id": "nierenmark-he",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "AQP2",
+        "AVPR2",
+        "SCNN1A",
+        "SCNN1B",
+        "SCNN1G"
+      ],
+      "molekuel_ids": [
+        "AQP2",
+        "AVPR2",
+        "SCNN1A",
+        "SCNN1B",
+        "SCNN1G"
+      ],
+      "funktion": "Reguliert Wasser- und Natriumrückresorption."
+    },
+    {
+      "id": "tal",
+      "name": "Epithel des dicken aufsteigenden Schenkels",
+      "praeparat_id": "nierenmark-he",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "SLC12A1"
+      ],
+      "molekuel_ids": [
+        "SLC12A1"
+      ],
+      "funktion": "Baut durch Salztransport den Gradient mit auf."
+    }
+  ],
+  "organellen": [
+    {
+      "id": "schlitz",
+      "typ": "Fußfortsatzmembran",
+      "funktion": "Trägt Schlitzmembrankomplexe.",
+      "zelltyp_ids": [
+        "podozyt"
+      ],
+      "molekuel_ids": [
+        "NPHS1",
+        "NPHS2"
+      ]
+    },
+    {
+      "id": "vesikel",
+      "typ": "AQP2-Recyclingendosom",
+      "funktion": "Reservoir für regulierten Membraneinbau.",
+      "zelltyp_ids": [
+        "sammelrohr"
+      ],
+      "molekuel_ids": [
+        "AQP2"
+      ]
+    },
+    {
+      "id": "apikal",
+      "typ": "Apikale Hauptzellmembran",
+      "funktion": "Selektiver Wasser- und Natriumeintritt.",
+      "zelltyp_ids": [
+        "sammelrohr"
+      ],
+      "molekuel_ids": [
+        "AQP2",
+        "SCNN1A",
+        "SCNN1B",
+        "SCNN1G"
+      ]
+    },
+    {
+      "id": "basal",
+      "typ": "Basolaterale Hauptzellmembran",
+      "funktion": "Empfängt AVP aus dem Interstitium.",
+      "zelltyp_ids": [
+        "sammelrohr"
+      ],
+      "molekuel_ids": [
+        "AVPR2"
+      ]
+    },
+    {
+      "id": "tal-apikal",
+      "typ": "Apikale TAL-Membran",
+      "funktion": "Nimmt Natrium, Kalium und Chlorid auf.",
+      "zelltyp_ids": [
+        "tal"
+      ],
+      "molekuel_ids": [
+        "SLC12A1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "NPHS1",
+      "name": "Nephrin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Organisiert die transzelluläre Schlitzmembran.",
+      "uniprot_id": "O60500",
+      "hgnc_symbol": "NPHS1",
+      "hgnc_id": "HGNC:7908"
+    },
+    {
+      "id": "NPHS2",
+      "name": "Podocin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Stabilisiert den Nephrin-Komplex an der Fußfortsatzmembran.",
+      "uniprot_id": "Q9NP85",
+      "hgnc_symbol": "NPHS2",
+      "hgnc_id": "HGNC:13394"
+    },
+    {
+      "id": "AQP2",
+      "name": "Aquaporin-2",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Selektiver passiver Wasserkanal ohne Ionenleitung.",
+      "uniprot_id": "P41181",
+      "hgnc_symbol": "AQP2",
+      "hgnc_id": "HGNC:634"
+    },
+    {
+      "id": "AVPR2",
+      "name": "Vasopressinrezeptor V2",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Basolateraler Gs-gekoppelter AVP-Rezeptor.",
+      "uniprot_id": "P30518",
+      "hgnc_symbol": "AVPR2",
+      "hgnc_id": "HGNC:897"
+    },
+    {
+      "id": "SLC12A1",
+      "name": "NKCC2",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Apikaler Natrium-Kalium-Chlorid-Kotransporter im dicken aufsteigenden Schenkel.",
+      "uniprot_id": "Q13621",
+      "hgnc_symbol": "SLC12A1",
+      "hgnc_id": "HGNC:10910"
+    },
+    {
+      "id": "SCNN1A",
+      "name": "ENaC α",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Alpha-Untereinheit des epithelialen Natriumkanals.",
+      "uniprot_id": "P37088",
+      "hgnc_symbol": "SCNN1A",
+      "hgnc_id": "HGNC:10599"
+    },
+    {
+      "id": "SCNN1B",
+      "name": "ENaC β",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Beta-Untereinheit des epithelialen Natriumkanals.",
+      "uniprot_id": "P51168",
+      "hgnc_symbol": "SCNN1B",
+      "hgnc_id": "HGNC:10600"
+    },
+    {
+      "id": "SCNN1G",
+      "name": "ENaC γ",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Gamma-Untereinheit des epithelialen Natriumkanals.",
+      "uniprot_id": "P51170",
+      "hgnc_symbol": "SCNN1G",
+      "hgnc_id": "HGNC:10602"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "avp",
+      "name": "Vasopressin / ADH",
+      "rolle": "V2-Ligand"
+    },
+    {
+      "id": "camp-pka",
+      "name": "cAMP und PKA",
+      "rolle": "Verknüpfen Rezeptoraktivierung mit AQP2-Verkehr"
+    },
+    {
+      "id": "albumin",
+      "name": "Albumin",
+      "rolle": "Plasmaprotein, das überwiegend zurückgehalten wird"
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "avp-aqp2",
+      "name": "AVP-gesteuertes Membranrecycling",
+      "quellen": [
+        {
+          "werk": "Nielsen et al., Vasopressin increases water permeability of kidney collecting duct",
+          "fundstelle": "S. 1013–1017, Tabelle 1 Gruppe C und Reversibilität der AQP-CD-Translokation",
+          "url": "https://doi.org/10.1073/pnas.92.4.1013"
+        },
+        {
+          "werk": "Agre et al., Aquaporin water channels – from atomic structure to clinical medicine",
+          "fundstelle": "Abschnitt Aquaporins in the kidney, fünfmal höhere Wasserpermeabilität nach AVP",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2290382/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "avp",
+          "nach": "AVPR2",
+          "wirkung": "Aktiviert den basolateralen Rezeptor.",
+          "zellkontext": "sammelrohr"
+        },
+        {
+          "von": "AVPR2",
+          "nach": "camp-pka",
+          "wirkung": "Gs erhöht cAMP.",
+          "zellkontext": "sammelrohr"
+        },
+        {
+          "von": "camp-pka",
+          "nach": "AQP2",
+          "wirkung": "Verschiebt den Nettoverkehr zur apikalen Membran.",
+          "zellkontext": "sammelrohr"
+        }
+      ]
+    },
+    {
+      "id": "schlitzbarriere",
+      "name": "Stabilisierung der Schlitzmembran",
+      "quellen": [
+        {
+          "werk": "Holthöfer et al., Nephrin Localizes at the Podocyte Filtration Slit Area",
+          "fundstelle": "Results und Discussion, S. 1681–1687",
+          "url": "https://doi.org/10.1016/S0002-9440(10)65483-1"
+        },
+        {
+          "werk": "Schwarz et al., Podocin, a raft-associated component of the glomerular slit diaphragm",
+          "fundstelle": "Results und Discussion",
+          "url": "https://doi.org/10.1172/JCI12867"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "NPHS2",
+          "nach": "NPHS1",
+          "wirkung": "Stabilisiert Nephrin im Membrankomplex.",
+          "zellkontext": "podozyt"
+        },
+        {
+          "von": "NPHS1",
+          "nach": "albumin",
+          "wirkung": "Die intakte Schlitzarchitektur trägt zur Größen- und Formselektivität bei.",
+          "zellkontext": "podozyt"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "aqp2-pf",
+      "molekuel_id": "AQP2",
+      "modelltyp": "Kompartiment",
+      "formel": "(Pf_AVP - Pf_washout) / (Pf_AVP - Pf_basal)",
+      "kontext": "Reversibler Permeabilitätsverlauf im isoliert perfundierten Ratten-Sammelrohr, Nielsen et al., Tabelle 1, Gruppe C. Ausgang, nach 40 min mit 100 pmol/L AVP und 40 min nach Auswaschung. Der Quotient ist der Anteil des stimulierten Permeabilitätsanstiegs, der beim Auswaschen zurückgeht. Die Phasenmittelwerte liefern keine Zeitkonstante.",
+      "parameter": [
+        {
+          "name": "Pf_basal",
+          "einheit": "µm/s",
+          "normalwert": 163,
+          "bereich": {
+            "min": 105,
+            "max": 221,
+            "bedeutung": "Mittelwert ± Standardfehler, Gruppe C"
+          },
+          "quelle": {
+            "werk": "Nielsen et al., Vasopressin increases water permeability of kidney collecting duct",
+            "fundstelle": "S. 1013–1017, Tabelle 1 Gruppe C und Reversibilität der AQP-CD-Translokation",
+            "url": "https://doi.org/10.1073/pnas.92.4.1013"
+          }
+        },
+        {
+          "name": "Pf_AVP",
+          "einheit": "µm/s",
+          "normalwert": 646,
+          "bereich": {
+            "min": 569,
+            "max": 723,
+            "bedeutung": "Mittelwert ± Standardfehler, Gruppe C"
+          },
+          "quelle": {
+            "werk": "Nielsen et al., Vasopressin increases water permeability of kidney collecting duct",
+            "fundstelle": "S. 1013–1017, Tabelle 1 Gruppe C und Reversibilität der AQP-CD-Translokation",
+            "url": "https://doi.org/10.1073/pnas.92.4.1013"
+          }
+        },
+        {
+          "name": "Pf_washout",
+          "einheit": "µm/s",
+          "normalwert": 204,
+          "bereich": {
+            "min": 136,
+            "max": 272,
+            "bedeutung": "Mittelwert ± Standardfehler, Gruppe C"
+          },
+          "quelle": {
+            "werk": "Nielsen et al., Vasopressin increases water permeability of kidney collecting duct",
+            "fundstelle": "S. 1013–1017, Tabelle 1 Gruppe C und Reversibilität der AQP-CD-Translokation",
+            "url": "https://doi.org/10.1073/pnas.92.4.1013"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "rueckgang-nach-auswaschung",
+          "eingaben": {
+            "Pf_AVP": "646"
+          },
+          "erwartet": 0.9151138716356108,
+          "einheit": "1",
+          "abs_toleranz": 1e-08,
+          "beschreibung": "Rückgang nach Auswaschung bezogen auf den AVP-bedingten Anstieg, jeweils aus den Gruppenmitteln."
+        }
+      ]
+    }
+  ]
+}

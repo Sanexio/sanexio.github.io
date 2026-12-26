@@ -1,0 +1,570 @@
+{
+  "animationsdatei": "sinne.json",
+  "organsysteme": [
+    "sinne"
+  ],
+  "id": "hoeren",
+  "gewebe": "nerven",
+  "label": "Hören",
+  "form": "Ortskurve",
+  "beziehungsart": "Regelkennlinie",
+  "begruendung": "Schallfrequenz bestimmt den Ort maximaler Auslenkung auf der Basilarmembran.",
+  "formel": "L = 10 × log₁₀(I / I₀). Frequenz ↑ → bevorzugter Ort zur Schneckenbasis",
+  "einordnung": "Beim Menschen deckt die Freifeld-Referenz für frontal dargebotene Reintöne 20–16 000 Hz und zusätzliche Prüffrequenzen bis 18 000 Hz ab. Die Hörschwelle beträgt 78,1 dB SPL bei 20 Hz, 2,4 dB SPL bei 1 000 Hz, −5,4 dB SPL bei 4 000 Hz und 40,2 dB SPL bei 16 000 Hz. In der monauralen Kopfhöreraudiometrie steigen die medianen Schwellen mit dem Alter besonders bei hohen Frequenzen. Pro menschlicher Cochlea gibt es etwa 3 500 innere und 11 000 äußere Haarzellen. In menschlichen Schläfenbeinen mit erhaltener Haarzellpopulation sank die geschätzte Zahl der Spiralganglienzellen im Altersvergleich von rund 33 700 im ersten auf rund 22 400 im zehnten Lebensjahrzehnt. Der Verlauf des Corti-Organs entlang der Basilarmembran maß in menschlichen Schläfenbeinen im Mittel 33,31 mm. Nach der Greenwood-Zuordnung liegt der Ort für etwa 500 Hz rund 24 mm von der Basis entfernt. In frischen menschlichen Schläfenbeinen erreichte der mittlere Druckgewinn vom Gehörgang zum Vestibulum 23,5 dB bei 1,2 kHz. Im Tierexperiment am narkotisierten Meerschweinchen lag das endocochleäre Potenzial bei etwa +80 mV gegenüber der Perilymphe.",
+  "einordnung_quellen": [
+    {
+      "werk": "ISO 389-7:2019, Reference threshold of hearing under free-field and diffuse-field listening conditions",
+      "fundstelle": "Abschnitt 1 und Tabelle 1, Spalte Freifeld mit frontalem Schalleinfall: binaurale Reinton-Hörschwellen otologisch gesunder junger Erwachsener",
+      "url": "https://www.iso.org/standard/77365.html",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "ISO 7029:2017, Statistical distribution of hearing thresholds related to age and gender",
+      "fundstelle": "Abschnitt 4.2, Tabelle 1: alters- und frequenzabhängige Medianabweichung bei monauraler Kopfhöreraudiometrie beim Menschen",
+      "url": "https://www.iso.org/standard/42916.html",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Ashmore (2008), Cochlear Outer Hair Cell Motility",
+      "fundstelle": "Abschnitt I, S. 174–175: anatomische Zellzahlen für die menschliche Cochlea",
+      "url": "https://doi.org/10.1152/physrev.00044.2006",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Makary et al. (2011), Age-Related Primary Cochlear Neuronal Degeneration in Human Temporal Bones",
+      "fundstelle": "Abstract und Results, Abb. 1: histologische Zählung in menschlichen Schläfenbeinen mit erhaltener Haarzellpopulation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3214241/",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Stakhovskaya et al. (2007), A Frequency-Position Function for the Human Cochlear Spiral Ganglion",
+      "fundstelle": "Discussion, Estimates of critical band distance in the human SG: menschliche Schläfenbeine, Corti-Organ-Länge und Greenwood-Zuordnung",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2432090/",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Aibara et al. (2001), Human middle-ear sound transfer function and cochlear input impedance",
+      "fundstelle": "Abstract: Druckgewinn vom Gehörgang zum Vestibulum in frischen menschlichen Schläfenbeinen",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0378595500002409",
+      "abrufdatum": "2026-12-26"
+    },
+    {
+      "werk": "Nin et al. (2008), The endocochlear potential depends on two K+ diffusion potentials and an electrical barrier in the stria vascularis of the inner ear",
+      "fundstelle": "Abstract, Results und Methods: Elektrodenmessungen in der Cochlea narkotisierter Meerschweinchen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2234216/",
+      "abrufdatum": "2026-12-26"
+    }
+  ],
+  "rueckwirkung": [
+    "− Die Dämpfung verringert unter geeigneten Reizbedingungen die Antwort auf den auslösenden Schall."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Guinan (2006), Olivocochlear efferents: anatomy, physiology, function, and measurement of efferent effects in humans",
+    "fundstelle": "Abstract, medialer olivokochleärer Einfluss auf äußere Haarzellen",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17086072/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "hoerbereich",
+      "label": "Hörbarer Frequenzbereich",
+      "einheit": "Hz",
+      "normalwert": 1000,
+      "bereich": {
+        "min": 20,
+        "max": 20000,
+        "bezug": "Idealisiertes Hörband. Der Anzeigewert ist ein Beispielton. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Physiologische Spanne"
+      },
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 14.1, Audition, Equilibrium, Vision, Gustation und Olfaction",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Ein höherer Ton verschiebt das Erregungsmaximum zur Basis der Cochlea."
+      },
+      "strukturen": [
+        {
+          "name": "Trommelfell"
+        },
+        {
+          "name": "Gehörknöchelchen"
+        },
+        {
+          "name": "Cochlea"
+        },
+        {
+          "name": "Corti-Organ"
+        },
+        {
+          "name": "Hörnerv"
+        },
+        {
+          "name": "Basilarmembran"
+        }
+      ]
+    },
+    {
+      "id": "schallintensitaet-referenz",
+      "label": "Bezugsintensität in Luft",
+      "einheit": "W/m²",
+      "normalwert": 1e-12,
+      "bereich": {
+        "min": 1e-12,
+        "max": 1e-12,
+        "bezug": "Physikalischer Bezugswert I₀ ungefähr im Bereich der Hörschwelle bei 1 kHz.",
+        "art": "Lehrbuchrichtwert"
+      },
+      "quelle": {
+        "werk": "Urone und Hinrichs (2022), OpenStax College Physics 2e",
+        "fundstelle": "§ 17.3, Sound Intensity and Sound Level",
+        "url": "https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Der Bezugswert bleibt fest. Die gemessene Schallintensität variiert mit dem Reiz."
+      },
+      "strukturen": [
+        {
+          "name": "Trommelfell"
+        },
+        {
+          "name": "Gehörknöchelchen"
+        },
+        {
+          "name": "Cochlea"
+        },
+        {
+          "name": "Corti-Organ"
+        },
+        {
+          "name": "Hörnerv"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "schallpegel-referenz",
+      "label": "Intensitätspegel bei Bezugsintensität",
+      "einheit": "dB",
+      "normalwert": 0,
+      "bereich": {
+        "min": 0,
+        "max": 0,
+        "bezug": "Rechenwert für I = I₀. Der Pegel variiert logarithmisch mit der Intensität.",
+        "art": "Modellwert"
+      },
+      "quelle": {
+        "werk": "Urone und Hinrichs (2022), OpenStax College Physics 2e",
+        "fundstelle": "§ 17.3, Sound Intensity and Sound Level",
+        "url": "https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Bei fester Bezugsintensität erhöht ein größeres I den Schallintensitätspegel."
+      },
+      "strukturen": [
+        {
+          "name": "Trommelfell"
+        },
+        {
+          "name": "Gehörknöchelchen"
+        },
+        {
+          "name": "Cochlea"
+        },
+        {
+          "name": "Corti-Organ"
+        },
+        {
+          "name": "Hörnerv"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "schalltransduktion",
+      "label": "Schalltransduktion",
+      "reiz": "Schall versetzt Trommelfell und Gehörknöchelchen in Bewegung.",
+      "rezeptor": "Stereozilien innerer Haarzellen werden durch die Wanderwelle in der Cochlea ausgelenkt.",
+      "signalweg": "Mechanosensitive Kanäle → Depolarisation → Transmitterfreisetzung → Hörnerv → Hirnstamm → auditorischer Kortex.",
+      "antwort": "Ort und zeitliches Entladungsmuster kodieren Tonfrequenz, Entladungsrate und Rekrutierung tragen zur Pegelkodierung bei.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 14.1, Audition, Equilibrium, Vision, Gustation und Olfaction",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Trommelfell"
+        },
+        {
+          "name": "Gehörknöchelchen"
+        },
+        {
+          "name": "Cochlea"
+        },
+        {
+          "name": "Corti-Organ"
+        },
+        {
+          "name": "Hörnerv"
+        },
+        {
+          "name": "Auditorischer Kortex"
+        }
+      ]
+    },
+    {
+      "id": "olivokochleaer",
+      "label": "Olivokochleäre Verstärkungsregelung",
+      "reiz": "Schall aktiviert cochleäre Afferenzen.",
+      "rezeptor": "Innere Haarzellen treiben den afferenten Hörweg an.",
+      "signalweg": "Hirnstamm → medialer olivokochleärer Trakt → äußere Haarzellen.",
+      "antwort": "Die cochleäre Verstärkung durch äußere Haarzellen wird gedämpft.",
+      "rueckkopplung": "− Die Dämpfung verringert unter geeigneten Reizbedingungen die Antwort auf den auslösenden Schall.",
+      "quelle": {
+        "werk": "Guinan (2006), Olivocochlear efferents: anatomy, physiology, function, and measurement of efferent effects in humans",
+        "fundstelle": "Abstract, medialer olivokochleärer Einfluss auf äußere Haarzellen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17086072/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Trommelfell"
+        },
+        {
+          "name": "Gehörknöchelchen"
+        },
+        {
+          "name": "Cochlea"
+        },
+        {
+          "name": "Corti-Organ"
+        },
+        {
+          "name": "Hörnerv"
+        },
+        {
+          "name": "Äußere Haarzellen"
+        },
+        {
+          "name": "Oberer Olivenkomplex"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Basilarmembran": [
+      "TA2:7032:detail:male",
+      "TA2:7032:detail:female"
+    ],
+    "Cochlea": [
+      "TA2:6964:detail:male",
+      "TA2:6964:detail:female"
+    ],
+    "Corti-Organ": [
+      "TA2:7035:detail:male",
+      "TA2:7035:detail:female"
+    ],
+    "Gehörknöchelchen": [
+      "georest:19742863899ff4f5",
+      "georest:e46b0a42e10f7723",
+      "georest:10f2c1a15abafeb5",
+      "georest:50540cb01ab348ba",
+      "georest:c229f1b12e464989",
+      "georest:37ff1b0324d2f084"
+    ],
+    "Hammer": [
+      "georest:10f2c1a15abafeb5",
+      "georest:50540cb01ab348ba"
+    ],
+    "Amboss": [
+      "georest:19742863899ff4f5",
+      "georest:e46b0a42e10f7723"
+    ],
+    "Steigbügel": [
+      "georest:c229f1b12e464989",
+      "georest:37ff1b0324d2f084"
+    ],
+    "Hörnerv": [
+      "za-2058900598899098",
+      "za-61ce044ecba8acdb"
+    ],
+    "Oberer Olivenkomplex": [
+      "TA2:5937:detail:male",
+      "TA2:5937:detail:female"
+    ],
+    "Trommelfell": [
+      "geoorg-38a7e485a4567224",
+      "geoorg-8c74c1ef8e823495"
+    ]
+  },
+  "katalogluecken": [
+    "Auditorischer Kortex",
+    "Äußere Haarzellen"
+  ],
+  "molekularkette": {
+    "label": "Einzelkanalstrom in der inneren Haarzelle",
+    "einordnung": "Die Parameter stammen aus isolierten inneren Haarzellen junger Mäuse mit Tmc1 und ohne funktionsfähiges Tmc2. Das Modell setzt einen offenen Kanal voraus. Schallpegel, Öffnungswahrscheinlichkeit, Tonfrequenz und Hörnervenentladung werden nicht berechnet. Der Beispiel-Leitwert ergibt sich aus der Mitte der berichteten Einzelkanalstrom-Spanne und der Triebspannung des Mauspräparats. Der berechnete Strom ist vollständig dem offenen Transduktionskanal im Stereozilienbündel einer inneren Haarzelle im Corti-Organ (TA2:7035, innere Haarzelle TNA:4331) zugeordnet. Das Trommelfell (TA2:6870) nimmt den Luftschall auf. Hammer (TA2:881), Amboss (TA2:888) und Steigbügel (TA2:895) übertragen die Schwingung und passen die Impedanz an. Die Steigbügelfußplatte (TA2:900) koppelt am ovalen Fenster (TA2:6897) in die Perilymphe der Scala vestibuli (TA2:6968) ein. Die Scala tympani (TA2:6970) endet am runden Fenster (TA2:6904), dessen Membran (TA2:6905) der Flüssigkeitsbewegung nachgibt. Die Basilarmembran (TA2:7032) der Cochlea (TA2:6964) setzt die Druckdifferenz in eine ortsabhängige Bewegung um, mit hohen Frequenzen an der Basis und tiefen zur Spitze hin. Die Tektorialmembran (TA2:7034) koppelt die Bewegung an die Haarbündel. Aibara et al. bestimmten die frequenzabhängige Druckverstärkung der gesamten Mittelohrstrecke in frischen menschlichen Schläfenbeinen. Einzelanteile von Trommelfell und Knöchelchen am Druckgewinn sind damit unbelegt. Äußere Haarzellen (TNA:4332) wandeln die Bündelauslenkung ebenfalls in ein Rezeptorpotential um und verstärken die lokale mechanische Bewegung durch Prestin-vermittelte Elektromotilität (Stauffer und Holt, Dallos et al., Legan et al., Maus). Die Stria vascularis (TA2:7028) baut das endocochleäre Potential im Ductus cochlearis (TA2:7022) auf und erhält die kaliumreiche Endolymphe. Intermediärzellen (TNA:4279) erzeugen das positive intrastriale Potential, Basalzellen (TNA:4281) tragen zur elektrischen Barriere bei, und Marginalzellen (TNA:4278) sezernieren Kalium in die Endolymphe und tragen über ihr apikales Diffusionspotential zum endocochleären Potential bei (Nin et al., Meerschweinchen). Die innere Haarzelle überträgt das Signal glutamatergisch an bipolare Neurone (TNA:4340) des Spiralganglions (TA2:6319), die Aktionspotentiale erzeugen und über ihre Axone im Hörnerv (TA2:6318) weiterleiten (Seal et al., Maus). Eine quantitative Aufteilung der Hörantwort auf diese Strukturen und Zelltypen ist für dieses Einzelkanalmodell unbelegt. Das verknüpfte vestibuläre Zellprofil dient dem Vergleich der Transduktionsproteine.\n\nAm Haarbündel bilden Cadherin 23 am oberen und Protocadherin 15 am unteren Ende den kraftübertragenden Tip-Link (Kazmierczak et al., Innenohrpräparate und rekombinante Proteine). Myosin VIIa sitzt mit Sans am oberen Ansatz. Die Lokalisierung in Ratten-Haarzellen und die Mausmutanten stützen eine Rolle bei der Ruhespannung (Grati und Kachar). Pan et al. zeigten in Maus-Haarzellen, dass TMC1 die Pore auskleidet und TMC2 in getrennten Präparaten Leitfähigkeit und Calciumpermeabilität des Transduktionskanals mitbestimmt. TMC2 ist im gerechneten Präparat ausgeschaltet. Für Tip-Link und Myosin VIIa geht kein eigener Stromterm in die Rechnung ein.\n\nIn äußeren Haarzellen liefert Prestin (SLC26A5) die mechanische Rückverstärkung, wie die Maus mit verminderter Prestin-Motilität zeigt (Dallos et al.). KCNQ4 trägt dort den dominierenden basolateralen Kaliumstrom bei Ruhepotential (Kharkovets et al., Patch-Clamp an Maus-Haarzellen). KCNQ1/KCNE1 vermittelt dagegen den apikalen Kaliumaustritt aus Marginalzellen in die Endolymphe (Wangemann, Abschnitt zur Kaliumsekretion). Die Aufteilung des Kaliumrückflusses auf Wege zwischen Haarzellen und Stria ist aus diesen Befunden für das Modell nicht quantifizierbar.\n\nAn der Bandsynapse innerer Haarzellen dominiert CaV1.3 den präsynaptischen Calciumeinstrom (Brandt et al., Patch-Clamp an Maus-Haarzellen). Otoferlin ist für die späte Phase der Vesikelexozytose wesentlich (Roux et al., Maus-Haarzellen ohne Otoferlin). Diese Befunde erklären die synaptische Weitergabe, liefern aber keine Anteile am apikalen Einzelkanalstrom. Beim Menschen war GJB2 (Connexin 26) das häufigste ursächliche Gen unter den molekular geklärten Fällen der diagnostischen Schwerhörigkeitskohorte von Sloan-Heggen et al. Die Rangfolge beschreibt diese Kohorte und ist kein physiologischer Stromanteil.",
+    "einordnung_quellen": [
+      {
+        "werk": "Pan et al. (2013), TMC1 and TMC2 Are Components of the Mechanotransduction Channel in Hair Cells of the Mammalian Inner Ear",
+        "fundstelle": "Abb. 4–5 und Results, Einzelkanalstrom und ionische Selektivität in Maus-Haarzellen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3827726/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Pan et al. (2018), TMC1 Forms the Pore of Mechanosensory Transduction Channels in Vertebrate Inner Ear Hair Cells",
+        "fundstelle": "Summary und Results, Cysteinmutagenese und funktionelle Expression in Tmc1/Tmc2-defizienten Maus-Haarzellen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30138589/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Kazmierczak et al. (2007), Cadherin 23 and protocadherin 15 interact to form tip-link filaments in sensory hair cells",
+        "fundstelle": "Abstract, Lokalisation und Proteininteraktion",
+        "url": "https://www.nature.com/articles/nature06091",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Grati und Kachar (2011), Myosin VIIa and sans localization at stereocilia upper tip-link density implicates these Usher syndrome proteins in mechanotransduction",
+        "fundstelle": "Results und Materials and Methods, Immunolokalisation und Mausmutanten",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3136276/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Kharkovets et al. (2006), Mice with altered KCNQ4 K+ channels implicate sensory outer hair cells in human progressive deafness",
+        "fundstelle": "Results, native Kaliumströme und Membranpotential der äußeren Haarzelle",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16437162/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Wangemann (2006), Supporting sensory transduction: cochlear fluid homeostasis and the endocochlear potential",
+        "fundstelle": "Abschnitt zur Kaliumsekretion, Kcnq1/Kcne1 an der apikalen Membran der Marginalzelle",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1995626/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Brandt et al. (2003), CaV1.3 Channels Are Essential for Development and Presynaptic Activity of Cochlear Inner Hair Cells",
+        "fundstelle": "Abstract, Patch-Clamp und Exozytose in CaV1.3-Knockout-Haarzellen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14645476/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Roux et al. (2006), Otoferlin, Defective in a Human Deafness Form, Is Essential for Exocytosis at the Auditory Ribbon Synapse",
+        "fundstelle": "Abstract, Exozytose in inneren Haarzellen der Otoferlin-Knockout-Maus",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17055430/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Sloan-Heggen et al. (2016), Comprehensive genetic testing in the clinical evaluation of 1119 patients with hearing loss",
+        "fundstelle": "Results, molekulare Diagnosen und Rangfolge der Gene",
+        "url": "https://link.springer.com/article/10.1007/s00439-016-1648-8",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+        "fundstelle": "PDF-S. 17–18, Malleus, Incus, Stapes, Basis stapedis",
+        "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=17",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 5",
+        "fundstelle": "PDF-S. 33 und 53–56, Nervus cochlearis, Membrana tympanica, rundes und ovales Fenster, Cochlea und Skalen",
+        "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=53",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 14.1, Audition, Abb. 14.5–14.7",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Aibara et al. (2001), Human middle-ear sound transfer function and cochlear input impedance",
+        "fundstelle": "Abstract, Druckübertragungsfunktion vom Gehörgang zum Vorhof der Cochlea an menschlichen Schläfenbeinen",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378595500002409",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 5",
+        "fundstelle": "PDF-S. 57, Ductus cochlearis (7022), Stria vascularis (7028), Lamina basilaris (7032), Membrana tectoria (7034), Organum spirale (7035)",
+        "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=57",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 5",
+        "fundstelle": "PDF-S. 33, Ganglion cochleare (6319)",
+        "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=33",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "FIPAT, Terminologia Neuroanatomica, Kap. 3",
+        "fundstelle": "S. 138–140, Striazelltypen (4278, 4279, 4281), Haarzellen (4331, 4332) und bipolares Spiralganglionneuron (4340)",
+        "url": "https://fipat.library.dal.ca/wp-content/uploads/2017/02/FIPAT-TNA-Ch3.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Stauffer und Holt (2007), Sensory Transduction and Adaptation in Inner and Outer Hair Cells of the Mouse Auditory System",
+        "fundstelle": "Abstract und Tabelle 1, Transduktion in beiden Haarzelltypen der Maus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2647849/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Dallos et al. (2008), Prestin-based outer hair cell motility is necessary for mammalian cochlear amplification",
+        "fundstelle": "Abstract und Results, Prestin-Knock-in-Maus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2435065/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Legan et al. (2000), A Targeted Deletion in α-Tectorin Reveals that the Tectorial Membrane Is Required for the Gain and Timing of Cochlear Feedback",
+        "fundstelle": "Abstract, Basilarmembranbewegung und mechanische Rückkopplung in der Maus",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0896627300001021",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Legan et al. (2005), A deafness mutation isolates a second role for the tectorial membrane in hearing",
+        "fundstelle": "Abstract, Ankopplung der inneren Haarzellen an die Basilarmembranbewegung in der Maus",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15995703/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Nin et al. (2008), The endocochlear potential depends on two K⁺ diffusion potentials and an electrical barrier in the stria vascularis of the inner ear",
+        "fundstelle": "Abstract und Abb. 1C und 5, intrastrialer Raum und Kalium-Diffusionspotentiale im Meerschweinchen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2234216/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Seal et al. (2008), Sensorineural Deafness and Seizures in Mice Lacking Vesicular Glutamate Transporter 3",
+        "fundstelle": "Abstract und Results, glutamaterge Übertragung von inneren Haarzellen an Spiralganglionneurone der Maus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2293283/",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "conductance",
+        "label": "Einzelkanalleitwert",
+        "einheit": "pS",
+        "beispiel": 130.95238095238096,
+        "bereich": {
+          "min": 119.04761904761905,
+          "max": 142.85714285714286,
+          "art": "abgeleitet",
+          "bezug": "Aus dem typischen Strombetrag von 10 bis 12 pA in Tmc1-positiven, Tmc2-defizienten inneren Haarzellen der Maus bei −84 mV Triebspannung."
+        },
+        "quelle": {
+          "werk": "Pan et al., Neuron (2013)",
+          "fundstelle": "Abb. 4C und Text zu Einzelkanalströmen, Abb. 5A und S3 zur Triebspannung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3827726/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "drive",
+        "label": "Elektrische Triebspannung",
+        "einheit": "mV",
+        "beispiel": -84,
+        "bereich": {
+          "min": -84,
+          "max": -84,
+          "art": "studie",
+          "bezug": "Haltepotential minus Umkehrpotential bei 50 µmol/L extrazellulärem Calcium im Mauspräparat."
+        },
+        "quelle": {
+          "werk": "Pan et al., Neuron (2013)",
+          "fundstelle": "Abb. 4C und Text zu Einzelkanalströmen, Abb. 5A und S3 zur Triebspannung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3827726/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "current",
+        "label": "Einwärtsstrom des offenen Einzelkanals",
+        "einheit": "pA",
+        "beispiel": -11,
+        "bereich": {
+          "min": -12,
+          "max": -10,
+          "art": "studie",
+          "bezug": "Experimentelle Spanne der Einzelkanalstrom-Amplituden in Tmc1-positiven, Tmc2-defizienten inneren Haarzellen junger Mäuse (Pan et al., Abb. 4C und zugehöriger Ergebnisteil). Das Rechenbeispiel liegt in der Mitte der berichteten Spanne."
+        },
+        "quelle": {
+          "werk": "Pan et al., Neuron (2013)",
+          "fundstelle": "Abb. 4C und Text zu Einzelkanalströmen, Abb. 5A und S3 zur Triebspannung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3827726/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "I = g · ΔV / 1000, mit g in pS, ΔV in mV und I in pA.",
+        "quelle": {
+          "werk": "Pan et al., Neuron (2013)",
+          "fundstelle": "Abb. 4C und Text zu Einzelkanalströmen, Abb. 5A und S3 zur Triebspannung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3827726/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Auslenkung der Stereozilien spannt die Tip-Links aus CDH23 (Q9H251) und PCDH15 (Q96QU1). Dadurch öffnet der mechanosensitive Kanal mit TMC1 (Q8TDI8). Bei negativer Triebspannung depolarisiert der Kationeneinstrom die Haarzelle.",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "TMC1 Q8TDI8, Function und Subunit",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8TDI8.json",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "vestibulaere-haarzelle",
+        "zelltyp": "vestibulaere-haarzelle",
+        "label": "Vestibuläre Haarzelle (Vergleichsprofil)",
+        "rolle": "Das Profil zeigt die gemeinsamen Tip-Link- und Kanalproteine. Die Rechenparameter stammen aus cochleären Haarzellen.",
+        "molekuele": [
+          "cdh23",
+          "pcdh15",
+          "tmc1"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Corti-Organ",
+        "ta2": "TA2:7035",
+        "ziel": "TA2:7035:detail:male",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 5",
+          "fundstelle": "PDF-S. 57, Ductus cochlearis (7022), Stria vascularis (7028), Lamina basilaris (7032), Membrana tectoria (7034), Organum spirale (7035)",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=57",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Basilarmembran",
+        "ta2": "TA2:7032",
+        "ziel": "TA2:7032:detail:male",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 5",
+          "fundstelle": "PDF-S. 57, Ductus cochlearis (7022), Stria vascularis (7028), Lamina basilaris (7032), Membrana tectoria (7034), Organum spirale (7035)",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=57",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "regler": "conductance"
+  }
+}

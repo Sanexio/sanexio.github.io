@@ -1,0 +1,242 @@
+{
+  "id": "eosinophiler-granulozyt",
+  "titel": "Blut · Eosinophiler Granulozyt",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "eosinophiler-granulozyt",
+      "name": "Eosinophiler Granulozyt",
+      "praeparat_id": "blutausstrich-thrombozyten",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "EPX",
+        "SIGLEC8"
+      ],
+      "funktion": "Setzt bei Aktivierung Granulaproteine frei und beteiligt sich unter anderem an Typ-2-Entzündungen.",
+      "molekuel_ids": [
+        "EPX",
+        "prg2",
+        "rnase3",
+        "rnase2",
+        "il5ra"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Spezifische Granula",
+      "funktion": "Katalysiert als Hämperoxidase die Oxidation geeigneter Anionen unter Verbrauch von Wasserstoffperoxid.",
+      "zelltyp_ids": [
+        "eosinophiler-granulozyt"
+      ],
+      "molekuel_ids": [
+        "EPX"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "EPX",
+      "name": "Eosinophile Peroxidase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Katalysiert als Hämperoxidase die Oxidation geeigneter Anionen unter Verbrauch von Wasserstoffperoxid.",
+      "lokalisation": "Spezifische Granula",
+      "hgnc_symbol": "EPX",
+      "hgnc_id": "HGNC:3423",
+      "uniprot_id": "P11678",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PERE_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P11678.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P11678"
+    },
+    {
+      "id": "prg2",
+      "name": "Major basic protein 1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Kristalloider Granulakern",
+      "funktion": "Eosinophile lagern PRG2 als stark basisches Protein im Granulakern und setzen es bei Degranulation mit membranschädigender Wirkung frei.",
+      "hgnc_symbol": "PRG2",
+      "hgnc_id": "HGNC:9362",
+      "uniprot_id": "P13727",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PRG2_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P13727.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P13727"
+    },
+    {
+      "id": "rnase3",
+      "name": "Eosinophiles kationisches Protein",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "lokalisation": "Spezifische Granula",
+      "funktion": "Eosinophile speichern RNASE3 in ihren Granula und können das nach Freisetzung zytotoxisch wirkende Protein abgeben.",
+      "hgnc_symbol": "RNASE3",
+      "hgnc_id": "HGNC:10046",
+      "uniprot_id": "P12724",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ECP_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P12724.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P12724"
+    },
+    {
+      "id": "rnase2",
+      "name": "Eosinophil-derived neurotoxin",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "lokalisation": "Spezifische Granula",
+      "funktion": "Eosinophile können RNASE2 aus Granula freisetzen, dessen Ribonukleaseaktivität extrazelluläre RNA abbaut.",
+      "hgnc_symbol": "RNASE2",
+      "hgnc_id": "HGNC:10045",
+      "uniprot_id": "P10153",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "RNAS2_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P10153.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P10153"
+    },
+    {
+      "id": "il5ra",
+      "name": "IL-5-Rezeptor α",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "IL5RA bindet IL-5 und ermöglicht zusammen mit der gemeinsamen β-Kette Überlebenssignale in Eosinophilen.",
+      "hgnc_symbol": "IL5RA",
+      "hgnc_id": "HGNC:6017",
+      "uniprot_id": "Q01344",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "IL5RA_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q01344.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q01344"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Lokale Oxidation",
+      "rolle": "Bei Aktivierung freigesetzte Peroxidase kann die lokale Redoxchemie beeinflussen."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Granuläre Peroxidaseaktivität",
+      "quellen": [
+        {
+          "werk": "Human differentiated eosinophils release IL-13 in response to IL-33 stimulation",
+          "fundstelle": "Abb. 1C: EPX in differenzierten humanen Eosinophilen",
+          "url": "https://doi.org/10.3389/fimmu.2022.946643"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P11678 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P11678.json"
+        },
+        {
+          "werk": "ASH Image Bank",
+          "fundstelle": "Mikroskopischer Referenzbefund eines normalen Eosinophilen",
+          "url": "https://imagebank.hematology.org/atlas/60934"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "EPX",
+          "nach": "zellantwort",
+          "wirkung": "Bei Aktivierung freigesetzte Peroxidase kann die lokale Redoxchemie beeinflussen.",
+          "zellkontext": "Eosinophiler Granulozyt"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Granulocytus eosinophilicus",
+    "herkunftsgewebe": "Granulozyt in Blut und Gewebe mit gewöhnlich zweilappigem Kern und groben eosinophilen Granula. Für Blutzellen besteht kein eigenes Gewebeprofil.",
+    "stoffwechselwege": [
+      {
+        "name": "Granuläre Speicherung",
+        "beschreibung": "Eosinophile Peroxidase ist Bestandteil der spezifischen Granula reifer Eosinophiler.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P11678 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P11678.json"
+        }
+      },
+      {
+        "name": "Peroxidasezyklus",
+        "beschreibung": "Das Hämzentrum der Peroxidase nutzt Wasserstoffperoxid als Oxidationsmittel.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P11678 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P11678.json"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wie ist der Kern eines typischen Eosinophilen geformt?",
+        "antwort": "Meist zweilappig.",
+        "beleg": "https://imagebank.hematology.org/atlas/60934"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Enzym kodiert EPX?",
+        "antwort": "Eosinophile Peroxidase.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P11678.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Warum erscheinen die spezifischen Granula im Ausstrich eosinophil gefärbt?",
+        "antwort": "Sie sind reich an basischen Proteinen, die den sauren Farbstoff Eosin binden.",
+        "beleg": "https://imagebank.hematology.org/atlas/60934"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Welche Rolle hat Wasserstoffperoxid im Peroxidasezyklus?",
+        "antwort": "Es liefert die Oxidationsäquivalente.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P11678.json"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Welcher Befund stützt bei einem zweilappigen Leukozyten die Zuordnung zum Eosinophilen?",
+        "antwort": "Grobe rötliche Granula und spezifische Marker wie EPX.",
+        "beleg": "https://doi.org/10.3389/fimmu.2022.946643"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Wie lässt sich EPX im Gewebe außerhalb intakter Eosinophiler erklären?",
+        "antwort": "Aktivierte Eosinophile können Granulaproteine freisetzen.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P11678.json"
+      }
+    ]
+  }
+}

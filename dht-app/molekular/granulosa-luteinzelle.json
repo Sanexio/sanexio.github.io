@@ -1,0 +1,294 @@
+{
+  "id": "granulosa-luteinzelle",
+  "titel": "Granulosa-Luteinzelle des Gelbkörpers",
+  "andockpunkte": [
+    {
+      "praeparat_id": "corpus-luteum",
+      "lehrversuch_id": "menstrual-cycle",
+      "bezug": "Sie ergänzt den Menstruationszyklus-Lehrversuch um die Steroidbiosynthese im Gelbkörper nach der Ovulation."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "granulosa-luteinzelle",
+      "name": "Granulosa-Luteinzelle des Gelbkörpers",
+      "praeparat_id": "corpus-luteum",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "STAR"
+      ],
+      "funktion": "StAR fördert den Cholesterintransfer, der dem Enzym der inneren Mitochondrienmembran Substrat bereitstellt. CYP11A1 katalysiert die Seitenkettenspaltung von Cholesterin zu Pregnenolon als Vorstufe der Progesteronsynthese.",
+      "molekuel_ids": [
+        "star",
+        "cyp11a1",
+        "lhcgr",
+        "hsd3b2",
+        "cyp19a1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "granulosa-luteinzelle-1",
+      "typ": "Mitochondrium",
+      "funktion": "StAR fördert den Cholesterintransfer, der dem Enzym der inneren Mitochondrienmembran Substrat bereitstellt.",
+      "zelltyp_ids": [
+        "granulosa-luteinzelle"
+      ],
+      "molekuel_ids": [
+        "star"
+      ]
+    },
+    {
+      "id": "granulosa-luteinzelle-2",
+      "typ": "Innere Mitochondrienmembran",
+      "funktion": "CYP11A1 katalysiert die Seitenkettenspaltung von Cholesterin zu Pregnenolon als Vorstufe der Progesteronsynthese.",
+      "zelltyp_ids": [
+        "granulosa-luteinzelle"
+      ],
+      "molekuel_ids": [
+        "cyp11a1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "star",
+      "name": "STAR",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "StAR fördert den Cholesterintransfer, der dem Enzym der inneren Mitochondrienmembran Substrat bereitstellt.",
+      "hgnc_symbol": "STAR",
+      "hgnc_id": "HGNC:11359",
+      "uniprot_id": "P49675",
+      "quellen": [
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "STAR · Funktion und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P49675.json"
+        },
+        {
+          "werk": "Cheng et al.",
+          "fundstelle": "Abb. 1 · primäre humane Granulosa-Luteinzellen und KGN-Modell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598000/"
+        }
+      ]
+    },
+    {
+      "id": "cyp11a1",
+      "name": "CYP11A1",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "CYP11A1 katalysiert die Seitenkettenspaltung von Cholesterin zu Pregnenolon als Vorstufe der Progesteronsynthese.",
+      "hgnc_symbol": "CYP11A1",
+      "hgnc_id": "HGNC:2590",
+      "uniprot_id": "P05108",
+      "quellen": [
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "CYP11A1 · Funktion und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P05108.json"
+        },
+        {
+          "werk": "Cheng et al.",
+          "fundstelle": "Abb. 1 · primäre humane Granulosa-Luteinzellen und KGN-Modell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598000/"
+        }
+      ]
+    },
+    {
+      "id": "lhcgr",
+      "name": "LH/CG-Rezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Der LH/CG-Rezeptor übersetzt LH- und hCG-Signale der Granulosa-Luteinzelle in eine gesteigerte Steroidogenese, die zur Progesteronversorgung des Gelbkörpers beiträgt.",
+      "hgnc_symbol": "LHCGR",
+      "hgnc_id": "HGNC:6585",
+      "uniprot_id": "P22888",
+      "quellen": [
+        {
+          "werk": "Sp1 Regulates Steroidogenic Genes and LHCGR Expression in Primary Human Luteinized Granulosa Cells",
+          "fundstelle": "hCG-Antwort primärer humaner luteinisierter Granulosazellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6511456/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "LSHR_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P22888.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P22888",
+      "id_hinweis": "AlphaFold DB: AF-P22888-F1 (Strukturvorhersage)"
+    },
+    {
+      "id": "hsd3b2",
+      "name": "3β-Hydroxysteroid-Dehydrogenase Typ 2",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "HSD3B2 wandelt in der Granulosa-Luteinzelle Pregnenolon in Progesteron um und setzt damit die von StAR und CYP11A1 vorbereitete Synthesekette fort.",
+      "hgnc_symbol": "HSD3B2",
+      "hgnc_id": "HGNC:5218",
+      "uniprot_id": "P26439",
+      "quellen": [
+        {
+          "werk": "Sp1 Regulates Steroidogenic Genes and LHCGR Expression in Primary Human Luteinized Granulosa Cells",
+          "fundstelle": "hCG-abhängige HSD3B2-Expression in primären humanen Zellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6511456/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "3BHS2_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P26439.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P26439",
+      "id_hinweis": "AlphaFold DB: AF-P26439-F1 (Strukturvorhersage)"
+    },
+    {
+      "id": "cyp19a1",
+      "name": "Aromatase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Aromatase setzt in der Granulosa-Luteinzelle verfügbare Androgene zu Östrogenen um und ergänzt dadurch die Progesteronbildung um einen zweiten Steroidsekretionsweg.",
+      "hgnc_symbol": "CYP19A1",
+      "hgnc_id": "HGNC:2594",
+      "uniprot_id": "P11511",
+      "quellen": [
+        {
+          "werk": "Sp1 Regulates Steroidogenic Genes and LHCGR Expression in Primary Human Luteinized Granulosa Cells",
+          "fundstelle": "hCG-abhängige CYP19A1-Expression in primären humanen Zellen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6511456/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CP19A_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P11511.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P11511",
+      "id_hinweis": "AlphaFold DB: AF-P11511-F1 (Strukturvorhersage)"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "ziel-1",
+      "name": "Cholesterinbereitstellung",
+      "rolle": "StAR fördert den Cholesterintransfer, der dem Enzym der inneren Mitochondrienmembran Substrat bereitstellt."
+    },
+    {
+      "id": "ziel-2",
+      "name": "Pregnenolon",
+      "rolle": "CYP11A1 katalysiert die Seitenkettenspaltung von Cholesterin zu Pregnenolon als Vorstufe der Progesteronsynthese."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "granulosa-luteinzelle-weg",
+      "name": "Granulosa-Luteinzelle des Gelbkörpers und Organfunktion",
+      "quellen": [
+        {
+          "werk": "Cheng et al.",
+          "fundstelle": "Abb. 1 · primäre humane Granulosa-Luteinzellen und KGN-Modell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598000/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "STAR · Funktion und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P49675.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "CYP11A1 · Funktion und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P05108.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "star",
+          "nach": "ziel-1",
+          "wirkung": "StAR fördert den Cholesterintransfer, der dem Enzym der inneren Mitochondrienmembran Substrat bereitstellt.",
+          "zellkontext": "Granulosa-Luteinzelle des Gelbkörpers"
+        },
+        {
+          "von": "cyp11a1",
+          "nach": "ziel-2",
+          "wirkung": "CYP11A1 katalysiert die Seitenkettenspaltung von Cholesterin zu Pregnenolon als Vorstufe der Progesteronsynthese.",
+          "zellkontext": "Granulosa-Luteinzelle des Gelbkörpers"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "granulosa-luteinzelle-rechnung",
+      "molekuel_id": "star",
+      "modelltyp": "Kompartiment",
+      "formel": "dosis * faktor",
+      "kontext": "Die publizierten HB-EGF-Stufen 1, 5 und 10 ng/mL nach 24 h betreffen das KGN-Zellmodell. Die Umrechnung verwendet 1 ng/mL = 1 µg/L. Der primäre humane Zellversuch bestätigt die StAR-Induktion separat.",
+      "parameter": [
+        {
+          "name": "dosis",
+          "einheit": "ng/mL",
+          "normalwert": 1,
+          "bereich": {
+            "min": 1,
+            "max": 10,
+            "bedeutung": "Rechenfenster der drei belegten beziehungsweise deklarierten Fälle."
+          },
+          "quelle": {
+            "werk": "Cheng et al.",
+            "fundstelle": "Abb. 1A–E · HB-EGF-Dosierung und StAR-Expression",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598000/"
+          }
+        },
+        {
+          "name": "faktor",
+          "einheit": "µg/L je ng/mL",
+          "normalwert": 1,
+          "bereich": {
+            "min": 1,
+            "max": 1,
+            "bedeutung": "Referenzposition oder fester Umrechnungswert."
+          },
+          "quelle": {
+            "werk": "Cheng et al.",
+            "fundstelle": "Abb. 1A–E · HB-EGF-Dosierung und StAR-Expression",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598000/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "dosis": "1"
+          },
+          "erwartet": 1,
+          "einheit": "µg/L",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die publizierten HB-EGF-Stufen 1, 5 und 10 ng/mL nach 24 h betreffen das KGN-Zellmodell. Die Umrechnung verwendet 1 ng/mL = 1 µg/L. Der primäre humane Zellversuch bestätigt die StAR-Induktion separat."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "dosis": "5"
+          },
+          "erwartet": 5,
+          "einheit": "µg/L",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die publizierten HB-EGF-Stufen 1, 5 und 10 ng/mL nach 24 h betreffen das KGN-Zellmodell. Die Umrechnung verwendet 1 ng/mL = 1 µg/L. Der primäre humane Zellversuch bestätigt die StAR-Induktion separat."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "dosis": "10"
+          },
+          "erwartet": 10,
+          "einheit": "µg/L",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die publizierten HB-EGF-Stufen 1, 5 und 10 ng/mL nach 24 h betreffen das KGN-Zellmodell. Die Umrechnung verwendet 1 ng/mL = 1 µg/L. Der primäre humane Zellversuch bestätigt die StAR-Induktion separat."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,661 @@
+{
+  "organsysteme": [
+    "blut_immunsystem"
+  ],
+  "id": "erythropoese",
+  "gewebe": "binde",
+  "label": "Erythropoese und Erythrozytenumsatz",
+  "form": "Regelkreis",
+  "beziehungsart": "Zeitkurve",
+  "begruendung": "Die Niere steigert bei geringerer Gewebesauerstoffversorgung die EPO-Freisetzung. Die Bildung neuer Zellen wirkt mit Verzögerung.",
+  "formel": "Renale O₂-Verfügbarkeit ↓ → HIF-Stabilisierung ↑ → EPO ↑ → Erythropoese ↑",
+  "einordnung": "Bei Erwachsenen werden täglich rund 200 Milliarden Erythrozyten ersetzt. Dazu benötigt die Erythropoese täglich etwa 20–25 mg Eisen, überwiegend aus dem Recycling alter Erythrozyten. Bei Gesunden ergab der CO-Atemtest nach Levitt eine mittlere Erythrozytenlebensdauer von 126 ± 26 Tagen.\n\nIn Vollblut gesunder Erwachsener in Barcelona lagen die Hämoglobin-Referenzintervalle bei 137,4–164,7 g/L für Männer und 120,0–146,8 g/L für Frauen (Sysmex XN). Die Durchflusszytometrie mit BD Retic-Count ergab bei gesunden Erwachsenen für Retikulozyten im Blut ein zentrales 95-%-Intervall von 0,92–2,71 % bei Männern und 0,61–2,20 % bei Frauen.\n\nIn der Differenzierungskultur aus adulten menschlichen CD34⁺-Vorläufern wurde das Proerythroblasten- beziehungsweise basophile Stadium an Tag 7 und das Retikulozytenstadium an Tag 16 beobachtet. Der Abstand von 9 Tagen ist aus der Differenz zwischen Kulturtag 16 und Kulturtag 7 abgeleitet (Yu et al., Abb. 1A).",
+  "einordnung_quellen": [
+    {
+      "werk": "Ganz (2012), Macrophages and Systemic Iron Homeostasis",
+      "fundstelle": "Systemic Iron Homeostasis · täglicher Ersatz von Erythrozyten und Eisenfluss im Steady State",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741611/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Kautz und Nemeth (2014), Molecular liaisons between erythropoiesis and iron metabolism",
+      "fundstelle": "Iron supply to erythropoiesis · Bedarf und Recycling als Hauptquelle",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4110655/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Human erythrocyte lifespan measured by Levitt’s CO breath test with newly developed automatic instrument (2018)",
+      "fundstelle": "Abstract · CO-Atemtest und Ergebnis bei Gesunden",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29400658/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Arbiol-Roca et al. (2018), Reference intervals for a complete blood count on an automated haematology analyser Sysmex XN in healthy adults from the southern metropolitan area of Barcelona",
+      "fundstelle": "Methods und Tabelle 2 · Hämoglobin nach Geschlecht",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5949618/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "BD Biosciences, BD Retic-Count",
+      "fundstelle": "Expected Results, Tabelle 3 · zentrale 95-%-Intervalle der Retikulozyten im Blut",
+      "url": "https://www.bdbiosciences.com/content/dam/bdb/product_assets/product_pdf/flowcytometryproduct/pdf_0/23-1789.pdf",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Yu et al. (2013), High Resolution Methylome Analysis Reveals Widespread Functional Hypomethylation during Adult Human Erythropoiesis",
+      "fundstelle": "Results, Abb. 1A · Differenzierungsstadien an Kulturtag 7 und 16",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3610956/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    }
+  ],
+  "rueckwirkung": [
+    "− Bei besserer renaler Sauerstoffversorgung sinkt der EPO-Antrieb."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+    "fundstelle": "§ 18.3, Lifecycle of Erythrocytes und Erythropoiesis",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "zelllebensdauer",
+      "label": "Typische Lebensdauer zirkulierender Erythrozyten",
+      "einheit": "d",
+      "normalwert": 120,
+      "bereich": {
+        "min": 120,
+        "max": 120,
+        "bezug": "Gerundeter oberer Lehrbuchrichtwert zur Lebensdauer im normalen Kreislauf.",
+        "art": "Lehrbuchrichtwert"
+      },
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 18.3, Lifecycle of Erythrocytes und Erythropoiesis",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Der EPO-Regelkreis verändert in erster Linie die Neubildungsrate. Der Lehrbezug hält die Lebensdauer als Zeitkonstante fest."
+      },
+      "strukturen": [
+        {
+          "name": "Niere",
+          "fma_id": "FMA7203",
+          "ta2_id": "TA2:3358"
+        },
+        {
+          "name": "Rotes Knochenmark"
+        },
+        {
+          "name": "Milz"
+        },
+        {
+          "name": "Leber"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "retikulozyten",
+      "label": "Retikulozytenanteil im Blut",
+      "einheit": "%",
+      "normalwert": 1.5,
+      "bereich": {
+        "min": 1,
+        "max": 2,
+        "bezug": "Prozentualer Anteil an den Erythrozyten im peripheren Blut. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Referenzintervall"
+      },
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 18.3, Lifecycle of Erythrocytes und Erythropoiesis",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Mit zunehmender EPO-abhängiger Neubildung steigt der Anteil verzögert."
+      },
+      "strukturen": [
+        {
+          "name": "Niere",
+          "fma_id": "FMA7203",
+          "ta2_id": "TA2:3358"
+        },
+        {
+          "name": "Rotes Knochenmark"
+        },
+        {
+          "name": "Milz"
+        },
+        {
+          "name": "Leber"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "o2-rueckkopplung",
+      "label": "EPO-Rückkopplung",
+      "reiz": "Renales Gewebe erhält weniger Sauerstoff.",
+      "rezeptor": "EPO-bildende interstitielle Nierenzellen reagieren über HIF auf Sauerstoffverfügbarkeit.",
+      "signalweg": "HIF-Stabilisierung steigert EPO. EPO unterstützt Überleben und Reifung erythroider Vorstufen im Knochenmark.",
+      "antwort": "Retikulozyten und nachfolgend die Sauerstofftransportkapazität nehmen zu.",
+      "rueckkopplung": "− Bei besserer renaler Sauerstoffversorgung sinkt der EPO-Antrieb.",
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 18.3, Lifecycle of Erythrocytes und Erythropoiesis",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Niere",
+          "fma_id": "FMA7203",
+          "ta2_id": "TA2:3358"
+        },
+        {
+          "name": "Rotes Knochenmark"
+        },
+        {
+          "name": "Milz"
+        },
+        {
+          "name": "Leber"
+        },
+        {
+          "name": "EPO-bildende interstitielle Nierenzellen"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Leber": [
+      "TA2:3023:M"
+    ],
+    "Milz": [
+      "org1:organ:spleen"
+    ],
+    "Niere": [
+      "geoorg-10936d4af092f3e9",
+      "geoorg-b78c776637b5b1e5",
+      "org1:organ:kidney-left",
+      "org1:organ:kidney-right"
+    ],
+    "Rotes Knochenmark": [
+      "TA2:390:detail:male",
+      "TA2:390:detail:female"
+    ]
+  },
+  "katalogluecken": [
+    "EPO-bildende interstitielle Nierenzellen"
+  ],
+  "molekularkette": {
+    "label": "Sauerstoffsensor, EPO-Signal und Eisenversorgung",
+    "einordnung": "Bei Erwachsenen überwiegt die Niere als EPO-Quelle. In transgenen Mäusen, die menschliches EPO exprimierten, lag die renale Expression in peritubulären Interstitialzellen und die hepatische Expression unter Anämie in Hepatozyten. In kultivierten CD133⁺-Zellen aus menschlichen Nieren verstärkten Hypoxie und PHD-Hemmung die EPO-Bildung über HIF-2α. Nach beidseitiger Nephrektomie blieb beim Menschen eine extrarenale EPO-Antwort nachweisbar. Eine prozentuale Aufteilung zwischen Niere und Leber bei gesunden Erwachsenen ist durch diese Befunde nicht belegt. Im roten Knochenmark entstehen aus frühen BFU-E die späteren, EPO-abhängigen CFU-E. Beim Menschen werden BFU-E- und CFU-E-Kolonien üblicherweise nach rund 14 bzw. 7 Tagen in Kultur ausgezählt. Diese Zeiten bezeichnen die Kolonieassays. Aus menschlichen Vorläufern kultivierte Proerythroblasten proliferierten über 4 Tage bis zu späten Erythroblastenstadien. In primärem menschlichem Knochenmark entfielen von den kernhaltigen Erythroblasten 3,6 % auf Proerythroblasten, 7,2 % auf frühe und 15,2 % auf späte basophile, 28 % auf polychromatische und 46 % auf orthochromatische Erythroblasten. Für den Retikulozyten nach der Entkernung gibt die Studie an isolierten menschlichen Markretikulozyten eine gesamte Reifungszeit von 48–72 Stunden an. Junge Retikulozyten tragen noch CD71 und verlieren es bei der Reifung. Die Beiträge einzelner Stadien zur Transferrinsättigung sind damit nicht quantifiziert. Bei Mäusen nach Blutverlust bilden Erythroblasten Erythroferron, das die Hepcidinbildung in Hepatozyten drosselt. Hepcidin begrenzt den Ferroportin-vermittelten Eisenexport, unter anderem aus Rotpulpa-Makrophagen der Milz, die Eisen aus alten Erythrozyten zurückgewinnen. Die relative Aufteilung dieses Recyclings zwischen Milz, Leber und Knochenmark ist für das menschliche Rechenbeispiel nicht belegt. Die Rechnung gibt den EPO-Serumwert in anderer Einheit und die Sättigung des Serumtransferrins aus. Beide Beispiele liegen innerhalb der jeweiligen Humanserum-Referenzintervalle von Labcorp und Mayo.\n\nDie renale Sauerstoffantwort beruht auf der PHD2-abhängigen Kontrolle von HIF-2α. In einer menschlichen Familie ging eine aktivierende EPAS1-Variante mit Erythrozytose einher und verminderte im Funktionsassay die Hydroxylierung von HIF-2α. In weiteren menschlichen Fällen waren funktionsmindernde EGLN1-Varianten mit Erythrozytose assoziiert. In der Maus wurde die durch eine Phd2-Knock-in-Variante ausgelöste Erythrozytose durch Verminderung der Hif2a-Gendosis aufgehoben. Im Knochenmark signalisiert EPO an erythroide Vorläufer über EPOR und JAK2. Erworbene JAK2-V617F-Varianten bei menschlicher Polycythaemia vera zeigen die Bedeutung der Signalstärke. In Zellassays aktivierte die Variante das Signal konstitutiv, und nach Transplantation entsprechend transduzierten Knochenmarks entwickelten Empfängermäuse Erythrozytose. Bei menschlicher HIF2A-assoziierter kongenitaler Erythrozytose wurden erhöhtes Erythroferron und supprimiertes Hepcidin beobachtet. Die Anteile dieser Regulationswege am EPO- oder Transferrinsättigungsbeispiel sind nicht quantifiziert.\n\nIm Erythroblasten unterstützt GATA1 die Differenzierung. Eine humane GATA1-Variante ging mit familiärer Dyserythropoese einher und verhinderte im murinen G1E-Zellmodell die Wiederherstellung der Differenzierung. KLF1 fördert das adulte Globinprogramm und die Expression von BCL11A, das fetales Globin reprimiert. Das stützen Familienbefunde und Versuche mit primären menschlichen erythroiden Vorläufern. Transferrinrezeptor 1 vermittelt die endosomale Aufnahme transferringebundenen Eisens. Seine zentrale Rolle für die erythroide Entwicklung zeigt die schwere Störung nach Ausschalten des Rezeptors in Mäusen. In der erythroblastischen Insel stößt der späte Erythroblast den Kern aus, und der zentrale Makrophage übernimmt dessen Abbau. In Kultur stießen späte murine Erythroblasten aus der Milz von Mäusen nach Aderlass ihre Kerne aus. Murine fetale Lebermakrophagen phagozytierten die abgetrennten Kerne über ein Phosphatidylserin-Signal. Der Versuch quantifiziert keinen Beitrag von Inselmakrophagen zur menschlichen Transferrinsättigung.",
+    "einordnung_quellen": [
+      {
+        "werk": "Bussolati et al., JASN (2013)",
+        "fundstelle": "Abstract und Results · Hypoxie und PHD2-Hemmung in primär kultivierten humanen renalen CD133⁺-Zellen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3736703/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Koury et al., Kidney International (1993)",
+        "fundstelle": "Abstract · In-situ-Hybridisierung in Niere und Leber transgener Mäuse mit menschlichem EPO",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8353306/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Kapitsinou et al., Blood (2010)",
+        "fundstelle": "Einleitung und Abstract · renale Hauptquelle und hepatische HIF-2-Antwort im Mausmodell",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2974609/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Erythropoiesis in anephric man, The Lancet (1968)",
+        "fundstelle": "Abstract · EPO-Bioassays in Plasma nach bilateraler Nephrektomie beim Menschen",
+        "url": "https://www.sciencedirect.com/science/article/pii/S014067366890901X",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Palis, Frontiers in Hematology (2024)",
+        "fundstelle": "Abschnitt zu erythroiden Progenitoren · Auszählzeiten in humanen BFU-E- und CFU-E-Kolonieassays",
+        "url": "https://www.frontiersin.org/journals/hematology/articles/10.3389/frhem.2024.1496916/full",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Purification of human erythroid colony-forming units and demonstration of specific binding of erythropoietin, JCI",
+        "fundstelle": "Abstract · aus humanen Blut-BFU-E gewonnene CFU-E und EPO-Abhängigkeit in Plasmagerinnselkultur",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC442245/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Hu et al., Blood (2013)",
+        "fundstelle": "Results, Abb. 4C und 5D · Proliferation sortierter kultivierter Erythroblasten und Stadienverteilung in primärem menschlichem Knochenmark",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3630836/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Comprehensive phenotypic and proteomic analyses of human reticulocyte maturation, Blood Red Cells & Iron",
+        "fundstelle": "Einleitung und Methodik · Reifungsdauer nach Entkernung und CD71 bei aus gesundem menschlichem Knochenmark isolierten Retikulozyten",
+        "url": "https://ashpublications.org/bloodrci/article/1/2/100012/546280",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Kautz et al., Nature Genetics (2014)",
+        "fundstelle": "Abstract und Results · Aderlass bei Mäusen und Hepcidinantwort primärer Maushepatozyten",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4104984/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Iron transport proteins: Gateways of cellular and systemic iron homeostasis, JBC (2017)",
+        "fundstelle": "Abschnitt zum Eisenrecycling · Makrophagen von Milz, Leber und Knochenmark, Ferroportin und Hepcidin",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5546014/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Labcorp, Erythropoietin (EPO)",
+        "fundstelle": "140277 · Specimen und Reference Range, menschliches Serum",
+        "url": "https://www.labcorp.com/tests/140277/erythropoietin-epo",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Mayo Clinic Laboratories, Percent Saturation",
+        "fundstelle": "SAT · Reference Values im Profil SFEC, menschliches Serum",
+        "url": "https://www.mayocliniclabs.com/test-catalog/Overview/2503",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Percy et al. (2008), A Gain-of-Function Mutation in the HIF2A Gene in Familial Erythrocytosis",
+        "fundstelle": "Results, menschliche Familie und Funktionsassays zur verminderten Hydroxylierung von HIF-2α",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa073123",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Hubbi et al. (2020), Isolated Erythrocytosis Associated With 3 Novel Missense Mutations in the EGLN1 Gene",
+        "fundstelle": "Abstract, menschliche Fälle und kultivierte Zellen, verminderte PHD2-Stabilität und -Aktivität",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32755251/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "A knock-in mouse model of human PHD2 gene-associated erythrocytosis establishes a haploinsufficiency mechanism",
+        "fundstelle": "Abstract, murines Phd2-Knock-in und Korrektur der Erythrozytose bei reduzierter Hif2a-Dosis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24121508/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "James et al. (2005), A unique clonal JAK2 mutation leading to constitutive signalling causes polycythaemia vera",
+        "fundstelle": "Abstract und Abb. 3–4, menschliche Polycythaemia vera, EPO-Signal in Zellassays, Knochenmarktransplantation in Mäuse",
+        "url": "https://www.nature.com/articles/nature03546",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Kapralova et al. (2023), Elevated erythroferrone distinguishes erythrocytosis with inherited defects in oxygen-sensing pathway from primary familial and congenital polycythaemia",
+        "fundstelle": "Abstract, Erythroferron und Hepcidin bei menschlicher HIF2A- und VHL-assoziierter Erythrozytose",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37246471/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Nichols et al. (2000), Familial dyserythropoietic anaemia and thrombocytopenia due to an inherited mutation in GATA1",
+        "fundstelle": "Abstract, menschliche Familie und erythroider G1E-Zellassay",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10700180/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Borg et al. (2010), Haploinsufficiency for the erythroid transcription factor KLF1 causes hereditary persistence of fetal hemoglobin",
+        "fundstelle": "Abstract, menschliche Familie, Expressionsanalyse primärer erythroider Vorläufer und Funktionsassays zu BCL11A",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20676099/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Levy et al. (1999), Transferrin receptor is necessary for development of erythrocytes and the nervous system",
+        "fundstelle": "Abstract, rezeptorvermittelter Eisentransport und Transferrinrezeptor-Knockout in Mäusen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10192390/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Yoshida et al. (2005), Phosphatidylserine-dependent engulfment by macrophages of nuclei from erythroid precursor cells",
+        "fundstelle": "Abstract, erythroblastische Insel sowie murine Milzerythroblasten und fetale Lebermakrophagen in Kultur",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16193055/",
+        "abrufdatum": "2026-12-26"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "epoSerum",
+        "label": "Erythropoetin im Serum",
+        "einheit": "mIU/mL",
+        "beispiel": 10,
+        "bereich": {
+          "min": 2.6,
+          "max": 18.5,
+          "art": "norm",
+          "bezug": "Methodenbezogenes Serum-Referenzintervall von Labcorp."
+        },
+        "quelle": {
+          "werk": "Labcorp, Erythropoietin (EPO)",
+          "fundstelle": "140277 · Reference Range",
+          "url": "https://www.labcorp.com/tests/140277/erythropoietin-epo",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "serumIron",
+        "label": "Serumeisen",
+        "einheit": "µg/dL",
+        "beispiel": 90,
+        "bereich": {
+          "min": 50,
+          "max": 150,
+          "art": "norm",
+          "bezug": "Mayo SFEC, Referenzintervall für Männer. Variation bei festem TIBC."
+        },
+        "quelle": {
+          "werk": "Mayo Clinic Laboratories, Iron and Total Iron-Binding Capacity, Serum",
+          "fundstelle": "SFEC · Reference Values",
+          "url": "https://hematology.testcatalog.org/show/SFEC",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "tibc",
+        "label": "Totale Eisenbindungskapazität",
+        "einheit": "µg/dL",
+        "beispiel": 300,
+        "bereich": {
+          "min": 250,
+          "max": 400,
+          "art": "norm",
+          "bezug": "Mayo SFEC, Referenzintervall im Serum. Das Beispiel hält TIBC beim Verstellen des Eisens konstant."
+        },
+        "quelle": {
+          "werk": "Mayo Clinic Laboratories, Iron and Total Iron-Binding Capacity, Serum",
+          "fundstelle": "SFEC · Reference Values",
+          "url": "https://hematology.testcatalog.org/show/SFEC",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "epoIU",
+        "label": "Erythropoetin im Serum",
+        "einheit": "IU/L",
+        "beispiel": 10,
+        "bereich": {
+          "min": 2.6,
+          "max": 18.5,
+          "art": "norm",
+          "bezug": "Labcorp-Intervall nach Einheitenumrechnung desselben EPO-Messwerts."
+        },
+        "quelle": {
+          "werk": "Labcorp, Erythropoietin (EPO)",
+          "fundstelle": "140277 · Reference Range",
+          "url": "https://www.labcorp.com/tests/140277/erythropoietin-epo",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "saturation",
+        "label": "Transferrinsättigung",
+        "einheit": "%",
+        "beispiel": 30,
+        "bereich": {
+          "min": 14,
+          "max": 50,
+          "art": "norm",
+          "bezug": "Mayo SFEC, eigenständiges Serum-Referenzintervall. Kombinationen der Eingabewerte können außerhalb liegen."
+        },
+        "quelle": {
+          "werk": "Mayo Clinic Laboratories, Percent Saturation",
+          "fundstelle": "SAT · Method Description und Reference Values",
+          "url": "https://www.mayocliniclabs.com/test-catalog/Overview/2503",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "PHD2 (EGLN1) hydroxyliert HIF-α bei verfügbarer O₂-Versorgung. Die Hydroxylierung ermöglicht VHL-vermittelten Abbau. Hypoxie stabilisiert HIF-α. Die renale EPO-Induktion läuft vorwiegend über HIF-2α (EPAS1). HIF-1α ist ebenfalls sauerstoffabhängig reguliert und erfüllt eigene Funktionen.",
+        "quelle": {
+          "werk": "Franke et al. (2013)",
+          "fundstelle": "PMID 23264599 · konditioneller PHD2-Verlust und HIF-Isoformen im Mausmodell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23264599/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "EPO bindet EPOR an erythroiden Vorläufern. Die zugehörige Kinase JAK2 wird aktiviert. Phosphorylierte STAT5A und STAT5B regulieren die Transkription und unterstützen das Überleben der Vorläufer.",
+        "quelle": {
+          "werk": "Oda et al. (1998)",
+          "fundstelle": "PMID 9657743 · EPO-induzierte Phosphorylierung in menschlichen erythroiden Vorläufern",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9657743/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Bei gesteigerter Erythropoese setzen Erythroblasten Erythroferron frei. Es dämpft die Hepcidinbildung in der Leber. Der Mechanismus wurde bei Stress-Erythropoese im Mausmodell untersucht.",
+        "quelle": {
+          "werk": "Kautz et al. (2014)",
+          "fundstelle": "PMID 24880340 · Erythroferron bei Stress-Erythropoese",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24880340/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Hepcidin bindet Ferroportin und fördert dessen Internalisierung und Abbau. Sinkendes Hepcidin begünstigt daher den Eisenexport, unter anderem aus Makrophagen.",
+        "quelle": {
+          "werk": "Nemeth et al. (2004)",
+          "fundstelle": "PMID 15514116 · Bindung von Hepcidin und Internalisierung von Ferroportin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15514116/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Erythroide Vorläufer gewinnen Eisen durch rezeptorvermittelte Endozytose von eisenbeladenem Transferrin über Transferrinrezeptor 1.",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "TFRC · P02786 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/P02786/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "EPO in IU/L = EPO in mIU/mL. Der Faktor 1000 bei der Volumenumrechnung kürzt sich mit dem Präfix milli.",
+        "quelle": {
+          "werk": "Labcorp, Erythropoietin (EPO)",
+          "fundstelle": "140277 · Reference Range",
+          "url": "https://www.labcorp.com/tests/140277/erythropoietin-epo",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Transferrinsättigung in Prozent = 100 × Serumeisen ÷ totale Eisenbindungskapazität bei gleicher Einheit.",
+        "quelle": {
+          "werk": "Mayo Clinic Laboratories, Percent Saturation",
+          "fundstelle": "SAT · Method Description und Reference Values",
+          "url": "https://www.mayocliniclabs.com/test-catalog/Overview/2503",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "regler": "serumIron",
+    "strukturverweise": [
+      {
+        "label": "Rotes Knochenmark (erythroide Reifung)",
+        "ta2": "TA2:390",
+        "ziel": "TA2:390:detail:male"
+      },
+      {
+        "label": "Leber (Hepcidinbildung)",
+        "ta2": "TA2:3023",
+        "ziel": "TA2:3023:M"
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "retikulozyt",
+        "zelltyp": "retikulozyt",
+        "label": "Retikulozyt",
+        "molekuele": [
+          "tfrc"
+        ],
+        "rolle": "Der junge Erythrozyt trägt noch Transferrinrezeptor 1. Das EPO-Signal wirkt bereits an früheren erythroiden Vorläufern.",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "TFRC · P02786 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/P02786/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "paket": "milz-rotpulpa-makrophage",
+        "zelltyp": "milz-rotpulpa-makrophage",
+        "label": "Rotpulpa-Makrophage",
+        "molekuele": [
+          "SLC40A1"
+        ],
+        "rolle": "Ferroportin exportiert recyceltes Eisen. Hepcidin begrenzt diese Freisetzung.",
+        "quelle": {
+          "werk": "Nemeth et al. (2004)",
+          "fundstelle": "PMID 15514116 · Bindung von Hepcidin und Internalisierung von Ferroportin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15514116/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "molekuelquellen": [
+      {
+        "gen": "EPO",
+        "uniprot": "P01588",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "EPO · P01588 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/P01588/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "gen": "EPOR",
+        "uniprot": "P19235",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "EPOR · P19235 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/P19235/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "gen": "JAK2",
+        "uniprot": "O60674",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "JAK2 · O60674 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/O60674/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "gen": "STAT5A",
+        "uniprot": "P42229",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "STAT5A · P42229 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/P42229/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "gen": "STAT5B",
+        "uniprot": "P51692",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "STAT5B · P51692 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/P51692/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "gen": "HIF1A",
+        "uniprot": "Q16665",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "HIF1A · Q16665 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/Q16665/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "gen": "EPAS1",
+        "uniprot": "Q99814",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "EPAS1 · Q99814 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/Q99814/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "gen": "EGLN1",
+        "uniprot": "Q9GZT9",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "EGLN1 · Q9GZT9 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/Q9GZT9/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "gen": "HAMP",
+        "uniprot": "P81172",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "HAMP · P81172 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/P81172/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "gen": "TFRC",
+        "uniprot": "P02786",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "TFRC · P02786 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/P02786/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "gen": "ERFE",
+        "uniprot": "Q4G0M1",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "ERFE · Q4G0M1 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/Q4G0M1/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "gen": "SLC40A1",
+        "uniprot": "Q9NP59",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "SLC40A1 · Q9NP59 · Homo sapiens",
+          "url": "https://www.uniprot.org/uniprotkb/Q9NP59/entry",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ]
+  }
+}

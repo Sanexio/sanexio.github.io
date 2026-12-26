@@ -1,0 +1,298 @@
+{
+  "id": "gallenblase-resorptionszelle",
+  "titel": "Gallenblase · Resorptive Epithelzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "gallenblase-resorptionszelle",
+      "name": "Resorptive Epithelzelle",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "SLC9A3",
+        "AQP1"
+      ],
+      "funktion": "Entzieht der gespeicherten Galle Wasser und Elektrolyte und erhöht dadurch die Konzentration zurückbleibender Inhaltsstoffe.",
+      "molekuel_ids": [
+        "SLC9A3",
+        "ATP1A1",
+        "AQP1",
+        "cftr",
+        "abcb1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "mitochondrien",
+      "typ": "Mitochondrien",
+      "funktion": "Liefern ATP für den aufrechterhaltenden Ionentransport.",
+      "zelltyp_ids": [
+        "gallenblase-resorptionszelle"
+      ],
+      "molekuel_ids": []
+    },
+    {
+      "id": "endosomen",
+      "typ": "Subapikale Endosomen",
+      "funktion": "Beteiligen sich am intrazellulären Umlauf von NHE3 zwischen Membran und Zelle.",
+      "zelltyp_ids": [
+        "gallenblase-resorptionszelle"
+      ],
+      "molekuel_ids": [
+        "SLC9A3"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "SLC9A3",
+      "name": "Na⁺/H⁺-Austauscher NHE3",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Nimmt Na⁺ im Austausch gegen H⁺ aus dem Lumen auf.",
+      "lokalisation": "Apikale Plasmamembran",
+      "hgnc_symbol": "SLC9A3",
+      "hgnc_id": "HGNC:11073",
+      "uniprot_id": "P48764",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SL9A3_HUMAN · humane Proteinreferenz (Sodium/hydrogen exchanger 3)",
+          "url": "https://rest.uniprot.org/uniprotkb/P48764.json"
+        },
+        {
+          "werk": "Expression and subcellular localization of NHE3 in the human gallbladder epithelium",
+          "fundstelle": "NHE3 in der apikalen Membran des menschlichen Gallenblasenepithels",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4314048/"
+        },
+        {
+          "werk": "Na+-H+ exchange at the apical membrane of Necturus gallbladder",
+          "fundstelle": "Physiologische Messungen zur Na⁺-abhängigen luminalen Ansäuerung im Vergleichsmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2228679/"
+        }
+      ]
+    },
+    {
+      "id": "ATP1A1",
+      "name": "Na⁺/K⁺-ATPase, α1-Untereinheit",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Hält durch ATP-Verbrauch den Na⁺-Gradienten aufrecht.",
+      "lokalisation": "Basolaterale Plasmamembran",
+      "hgnc_symbol": "ATP1A1",
+      "hgnc_id": "HGNC:799",
+      "uniprot_id": "P05023",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AT1A1_HUMAN · humane Proteinreferenz (Sodium/potassium-transporting ATPase subunit alpha-1)",
+          "url": "https://rest.uniprot.org/uniprotkb/P05023.json"
+        },
+        {
+          "werk": "Coupled NaCl entry into Necturus gallbladder epithelial cells",
+          "fundstelle": "Serosale Ouabain-Hemmung und Beitrag der basolateralen Na⁺/K⁺-ATPase zur aktiven Natriumausschleusung im Vergleichsmodell",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7114245/"
+        }
+      ]
+    },
+    {
+      "id": "AQP1",
+      "name": "Aquaporin-1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Ermöglicht passiven Wasserfluss entlang eines osmotischen Gradienten.",
+      "lokalisation": "Apikale und basolaterale Plasmamembran im Gallenblasenhals",
+      "hgnc_symbol": "AQP1",
+      "hgnc_id": "HGNC:633",
+      "uniprot_id": "P29972",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AQP1_HUMAN · humane Proteinreferenz (Aquaporin-1)",
+          "url": "https://rest.uniprot.org/uniprotkb/P29972.json"
+        },
+        {
+          "werk": "Very high aquaporin-1 facilitated water permeability in mouse gallbladder",
+          "fundstelle": "Osmotisch getriebener Wasserfluss und AQP1-Knockout im Gallenblasenepithel der Maus",
+          "url": "https://doi.org/10.1152/ajpgi.90680.2008"
+        }
+      ]
+    },
+    {
+      "id": "cftr",
+      "name": "CFTR-Chloridkanal",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Apikale Plasmamembran",
+      "funktion": "Das Gallenblasenepithel kann nach cAMP-Signalen wie Sekretin über CFTR Chlorid luminal abgeben und damit die Flüssigkeitssekretion unterstützen.",
+      "hgnc_symbol": "CFTR",
+      "hgnc_id": "HGNC:1884",
+      "uniprot_id": "P13569",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CFTR_HUMAN · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P13569.json"
+        },
+        {
+          "werk": "Expression of cystic fibrosis transmembrane conductance regulator in human gallbladder epithelial cells",
+          "fundstelle": "CFTR-Nachweis und cAMP-abhängiger Chlorid-Efflux in humanen Epithelzellen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8558844/"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P13569"
+    },
+    {
+      "id": "abcb1",
+      "name": "P-Glykoprotein (MDR1)",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "lokalisation": "Apikale Plasmamembran",
+      "funktion": "ABCB1 befördert in Gallenblasenepithelzellen organische Substrate ATP-abhängig zurück ins Lumen und begrenzt so ihre intrazelluläre Anreicherung.",
+      "hgnc_symbol": "ABCB1",
+      "hgnc_id": "HGNC:40",
+      "uniprot_id": "P08183",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MDR1_HUMAN · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P08183.json"
+        },
+        {
+          "werk": "Sepe et al. (2020)",
+          "fundstelle": "Rhodamin-123-Efflux als MDR1-Funktionsnachweis im humanen Gallenblasenorganoid",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7512552/"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P08183"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "gradient",
+      "name": "Einwärts gerichteter Na⁺-Gradient",
+      "rolle": "Triebkraft des Austauschs."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Gekoppelte Natriumaufnahme",
+      "quellen": [
+        {
+          "werk": "Silviani et al. · NHE-3 isoform of the Na⁺/H⁺ exchanger in human gallbladder",
+          "fundstelle": "In-situ-Nachweis im absorptiven humanen Epithel",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9210615/"
+        },
+        {
+          "werk": "Expression and subcellular localization of NHE3 in the human gallbladder epithelium",
+          "fundstelle": "Einleitung, Ergebnisse und Abbildungen zur Polarität und Resorption",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4314048/"
+        },
+        {
+          "werk": "Aquaporins in the hepatobiliary system",
+          "fundstelle": "AQP1 im Epithel des menschlichen Gallenblasenhalses",
+          "url": "https://doi.org/10.1002/hep.20996"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SLC9A3 (P48764) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P48764/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ATP1A1 (P05023) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P05023/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AQP1 (P29972) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P29972/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "ATP1A1",
+          "nach": "gradient",
+          "wirkung": "Erhält durch Na⁺-Export die Triebkraft.",
+          "zellkontext": "Resorptive Epithelzelle"
+        },
+        {
+          "von": "gradient",
+          "nach": "SLC9A3",
+          "wirkung": "Ermöglicht Na⁺-Aufnahme im Austausch gegen H⁺.",
+          "zellkontext": "Resorptive Epithelzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Cellula epithelialis absorptiva vesicae biliaris",
+    "herkunftsgewebe": "Einschichtig hochprismatisches Oberflächenepithel der Gallenblasenschleimhaut.",
+    "stoffwechselwege": [
+      {
+        "name": "Natriumresorption und Wasserfluss",
+        "beschreibung": "Der Na⁺/H⁺-Austausch beteiligt sich an der NaCl-Resorption. Der dabei entstehende osmotische Antrieb verschiebt Wasser aus der Galle.",
+        "quelle": {
+          "werk": "Silviani et al. · NHE-3 isoform of the Na⁺/H⁺ exchanger in human gallbladder",
+          "fundstelle": "In-situ-Nachweis im absorptiven humanen Epithel",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9210615/"
+        }
+      },
+      {
+        "name": "ATP-Umsatz für den Ionengradienten",
+        "beschreibung": "Die Na⁺/K⁺-ATPase hydrolysiert ATP und hält intrazelluläres Na⁺ niedrig. Damit kann NHE3 sekundär aktiv arbeiten.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ATP1A1 (P05023) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P05023/entry"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo liegt die resorptive Zelle?",
+        "antwort": "Im einschichtigen Oberflächenepithel der Gallenblasenschleimhaut.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4314048/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welcher Austauscher nimmt Na⁺ aus der Galle auf?",
+        "antwort": "Der apikale Na⁺/H⁺-Austauscher NHE3.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/9210615/"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Verbraucht Aquaporin-1 für den Wassertransport ATP?",
+        "antwort": "Als Kanal erhöht es die Permeabilität. Der osmotische Gradient bestimmt den Nettofluss.",
+        "beleg": "https://doi.org/10.1002/hep.20996"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Warum hängt NHE3 indirekt von ATP ab?",
+        "antwort": "ATP treibt die Na⁺/K⁺-ATPase an. Ihr Na⁺-Export erhält den Gradienten für NHE3.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P05023/entry"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Was geschieht mit der Galle, wenn Wasser entzogen wird und Gallensäuren im Lumen bleiben?",
+        "antwort": "Die Konzentration der zurückbleibenden Gallensäuren steigt.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4314048/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was wäre bei einem stark abgeflachten Na⁺-Gradienten zu erwarten?",
+        "antwort": "Der über NHE3 vermittelte Na⁺-Einstrom wird weniger begünstigt.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P48764/entry"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1532" viewBox="0 0 2048 1532" role="img" aria-label="Drüsenschlauch mit zweireihigem Epithel und fibromuskuläres Stroma">
+  <image href="prostata-druesen-he.png" width="2048" height="1532"/>
+  <defs>
+    <g id="prostata-lehrkonturen" fill="none">
+      <circle id="druesenschlauch" cx="1115" cy="505" r="150"/>
+      <circle id="stroma" cx="1560" cy="901" r="196"/>
+    </g>
+  </defs>
+  <use href="#prostata-lehrkonturen" stroke="#f6e2ca" stroke-width="30"/>
+  <use href="#prostata-lehrkonturen" stroke="#2d5455" stroke-width="24"/>
+  <use href="#druesenschlauch" fill="none" stroke="#2c5456" stroke-width="12.2"/>
+  <use href="#stroma" fill="none" stroke="#2c5456" stroke-width="13"/>
+  <g font-family="system-ui,sans-serif" font-size="60" font-weight="650" fill="#192b3a" stroke="white" stroke-width="11" paint-order="stroke">
+    <text><tspan x="345" y="475">Drüsenschlauch</tspan><tspan x="345" y="595">Zweireihiges Epithel</tspan></text>
+    <text x="1160" y="1176">Fibromuskuläres Stroma</text>
+  </g>
+</svg>

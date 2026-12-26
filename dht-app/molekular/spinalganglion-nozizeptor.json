@@ -1,0 +1,256 @@
+{
+  "id": "spinalganglion-nozizeptor",
+  "titel": "Spinalganglion · Nozizeptor",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "spinalganglion-nozizeptor",
+      "name": "Nozizeptives Spinalganglienneuron",
+      "praeparat_id": "spinalganglion-thorakal",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "SCN10A"
+      ],
+      "funktion": "Überträgt Reize, die Gewebe schädigen oder zu schädigen drohen, in das Rückenmark.",
+      "molekuel_ids": [
+        "SCN10A",
+        "scn9a",
+        "scn11a",
+        "trpv1",
+        "p2rx3"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Axonmembran",
+      "funktion": "Leitet bei Depolarisation einen tetrodotoxinresistenten Natriumstrom in vielen sensorischen Neuronen.",
+      "zelltyp_ids": [
+        "spinalganglion-nozizeptor"
+      ],
+      "molekuel_ids": [
+        "SCN10A"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "SCN10A",
+      "name": "Spannungsabhängiger Natriumkanal Naᵥ1.8",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Leitet bei Depolarisation einen tetrodotoxinresistenten Natriumstrom in vielen sensorischen Neuronen.",
+      "lokalisation": "Axonmembran",
+      "hgnc_symbol": "SCN10A",
+      "hgnc_id": "HGNC:10582",
+      "uniprot_id": "Q9Y5Y9",
+      "quellen": [
+        {
+          "werk": "Sodium Channel Nav1.8 Underlies TTX-Resistant Axonal Action Potential Conduction in Somatosensory C-Fibers of Distal Cutaneous Nerves",
+          "fundstelle": "Elektrophysiologische Trennung von TTX-sensitiven und TTX-resistenten Komponenten, mit Verlust der resistenten Komponente nach Nav1.8-Deletion im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5444201/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9Y5Y9 · Sodium channel protein type 10 subunit alpha · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y5Y9.json"
+        }
+      ]
+    },
+    {
+      "id": "scn9a",
+      "name": "NaV1.7",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "NaV1.7 verstärkt in Nozizeptoren unterschwellige Depolarisationen und trägt zur Auslösung des ersten Aktionspotenzials bei. [Spatial transcriptomics of dorsal root ganglia identifies molecular signatures of human nociceptors. UniProtKB Q15858, Function.]",
+      "hgnc_symbol": "SCN9A",
+      "hgnc_id": "HGNC:10597",
+      "uniprot_id": "Q15858",
+      "id_hinweis": "AlphaFold DB: AF-Q15858-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Subtype-Selective Small Molecule Inhibitors Reveal a Fundamental Role for Nav1.7 in Nociceptor Electrogenesis, Axonal Conduction and Presynaptic Release",
+          "fundstelle": "Abb. 3 zur erhöhten Auslöseschwelle von Aktionspotenzialen in sensorischen Ganglienzellen nach selektiver NaV1.7-Hemmung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4822888/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q15858 · Sodium channel protein type 9 subunit alpha · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q15858.json"
+        }
+      ]
+    },
+    {
+      "id": "scn11a",
+      "name": "NaV1.9",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "NaV1.9 liefert in einer Teilpopulation humaner Nozizeptoren einen anhaltenden Natriumeinstrom, der die Erregbarkeit im unterschwelligen Bereich beeinflusst. [Single-nucleus transcriptomic analysis of human dorsal root ganglion neurons · H9; UniProtKB · Function. UniProtKB Q9UI33, Function.]",
+      "hgnc_symbol": "SCN11A",
+      "hgnc_id": "HGNC:10583",
+      "uniprot_id": "Q9UI33",
+      "id_hinweis": "AlphaFold DB: AF-Q9UI33-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Persistent (NaV1.9) sodium currents in human dorsal root ganglion neurons",
+          "fundstelle": "Patch-Clamp-Messungen langsamer, persistenter NaV1.9-Ströme in humanen Hinterwurzelganglienneuronen und Diskussion der unterschwelligen Erregbarkeit",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723807/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9UI33 · Sodium channel protein type 11 subunit alpha · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9UI33.json"
+        }
+      ]
+    },
+    {
+      "id": "trpv1",
+      "name": "TRPV1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "TRPV1 öffnet in hitzeempfindlichen Nozizeptoren einen Kationenkanal und wandelt starke Erwärmung in eine Depolarisation um. [Spatial transcriptomics of dorsal root ganglia identifies molecular signatures of human nociceptors. UniProtKB Q8NER1, Function.]",
+      "hgnc_symbol": "TRPV1",
+      "hgnc_id": "HGNC:12716",
+      "uniprot_id": "Q8NER1",
+      "id_hinweis": "AlphaFold DB: AF-Q8NER1-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Caterina et al. (1997)",
+          "fundstelle": "Ergebnisse zum hitzeaktivierten Kationenstrom des aus sensorischen Ganglien klonierten Capsaicinrezeptors",
+          "url": "https://doi.org/10.1038/39807"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q8NER1 · Transient receptor potential cation channel subfamily V member 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8NER1.json"
+        }
+      ]
+    },
+    {
+      "id": "p2rx3",
+      "name": "P2X3-Rezeptor",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "P2X3 wandelt extrazelluläres ATP im Umfeld bestimmter Nozizeptoren in einen depolarisierenden Kationenstrom um. [Spatial transcriptomics of dorsal root ganglia identifies molecular signatures of human nociceptors. UniProtKB P56373, Function.]",
+      "hgnc_symbol": "P2RX3",
+      "hgnc_id": "HGNC:8534",
+      "uniprot_id": "P56373",
+      "id_hinweis": "AlphaFold DB: AF-P56373-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Neuropathic Nav1.3-mediated sensitization to P2X activation is regulated by protein kinase C",
+          "fundstelle": "Patch-Clamp-Messungen von P2X3-vermittelten Kationenströmen in nozizeptiven Hinterwurzelganglienneuronen nach purinerger Stimulation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3050763/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P56373 · P2X purinoceptor 3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P56373.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Depolarisation",
+      "rolle": "Der Natriumeinstrom trägt in entsprechend ausgestatteten Nozizeptoren zum Aufstrich und zur Fortleitung von Aktionspotenzialen bei."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Spannungsabhängige Erregungsleitung",
+      "quellen": [
+        {
+          "werk": "Tavares-Ferreira et al. (2022)",
+          "fundstelle": "Humane Spinalganglien, Expression von Ionenkanälen in Nozizeptoren",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9272153/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9Y5Y9 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y5Y9.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "SCN10A",
+          "nach": "zellantwort",
+          "wirkung": "Der Natriumeinstrom trägt in entsprechend ausgestatteten Nozizeptoren zum Aufstrich und zur Fortleitung von Aktionspotenzialen bei.",
+          "zellkontext": "Nozizeptives Spinalganglienneuron"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Neuron nociceptivum ganglii spinalis",
+    "herkunftsgewebe": "Primär afferentes pseudounipolares Neuron des Spinalganglions mit peripheren und zentralen Axonästen.",
+    "stoffwechselwege": [
+      {
+        "name": "Natriumtransport",
+        "beschreibung": "Depolarisation öffnet Naᵥ1.8 und ermöglicht Natriumeinstrom entlang seines elektrochemischen Gradienten.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9Y5Y9 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y5Y9.json"
+        }
+      },
+      {
+        "name": "Sensorische Subtypen",
+        "beschreibung": "Humane Nozizeptorgruppen unterscheiden sich in Rezeptor- und Ionenkanalexpression.",
+        "quelle": {
+          "werk": "Tavares-Ferreira et al. (2022)",
+          "fundstelle": "Humane Spinalganglien, Expression von Ionenkanälen in Nozizeptoren",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9272153/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo liegt das Soma des hier betrachteten Nozizeptors?",
+        "antwort": "Im Spinalganglion.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9272153/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welchen Kanal kodiert SCN10A?",
+        "antwort": "Naᵥ1.8.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q9Y5Y9.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Was bedeutet pseudounipolar?",
+        "antwort": "Ein Somafortsatz teilt sich in einen peripheren und einen zentralen Ast.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9272153/"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Welche Stromkomponente unterstützt Naᵥ1.8?",
+        "antwort": "Einen spannungsabhängigen Natriumeinstrom.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q9Y5Y9.json"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Welche Aussage erlaubt SCN10A-Expression über die Reizmodalität?",
+        "antwort": "Sie stützt ein sensorisches Profil. Für eine bestimmte Modalität braucht man weitere Merkmale und funktionelle Daten.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9272153/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was ist bei einem Naᵥ1.8-Strom unter Tetrodotoxin zu erwarten?",
+        "antwort": "Er ist gegenüber Konzentrationen resistent, die tetrodotoxinempfindliche Natriumkanäle hemmen.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q9Y5Y9.json"
+      }
+    ]
+  }
+}

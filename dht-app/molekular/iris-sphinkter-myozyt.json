@@ -1,0 +1,315 @@
+{
+  "id": "iris-sphinkter-myozyt",
+  "titel": "Regenbogenhaut · Glatte Iris-Sphinkterzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "iris-sphinkter-myozyt",
+      "name": "Glatte Iris-Sphinkterzelle",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "ACTA2",
+        "MYH11",
+        "CHRM3"
+      ],
+      "funktion": "Verengt die Pupille bei cholinerger parasympathischer Stimulation.",
+      "molekuel_ids": [
+        "CHRM3",
+        "ITPR1",
+        "MYH11",
+        "ATP2A2",
+        "ednra"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "sr",
+      "typ": "Sarkoplasmatisches Retikulum",
+      "funktion": "Speichert Ca²⁺ für das Kontraktionssignal.",
+      "zelltyp_ids": [
+        "iris-sphinkter-myozyt"
+      ],
+      "molekuel_ids": [
+        "ITPR1",
+        "ATP2A2"
+      ]
+    },
+    {
+      "id": "mitochondrien",
+      "typ": "Mitochondrien",
+      "funktion": "Liefern ATP für Muskelkontraktion und Ionenpumpen.",
+      "zelltyp_ids": [
+        "iris-sphinkter-myozyt"
+      ],
+      "molekuel_ids": []
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "CHRM3",
+      "name": "Muskarinischer Acetylcholinrezeptor M3",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Aktiviert Gq und die Phospholipase-C-Signalkette des Sphinkters.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "CHRM3",
+      "hgnc_id": "HGNC:1952",
+      "uniprot_id": "P20309",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ACM3_HUMAN · humane Proteinreferenz (Muscarinic acetylcholine receptor M3)",
+          "url": "https://rest.uniprot.org/uniprotkb/P20309.json"
+        },
+        {
+          "werk": "Muscarinic receptor subtypes in human iris-ciliary body measured by immunoprecipitation",
+          "fundstelle": "Überwiegendes M₃-Subtyp-Signal in humanen Irissphinkter-Präparaten",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9191607/"
+        },
+        {
+          "werk": "Correlative studies on the effect of carbachol in sphincter smooth muscle of rabbit iris",
+          "fundstelle": "Muskarinisch ausgelöste PLC-Aktivität, IP₃-Anstieg und Kontraktion im Kaninchen-Irissphinkter",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3021957/"
+        }
+      ]
+    },
+    {
+      "id": "ITPR1",
+      "name": "IP₃-Rezeptor 1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Vermittelt Ca²⁺-Freisetzung bei IP₃-Bindung. Referenz des allgemeinen glatten Muskelwegs.",
+      "lokalisation": "Membran des sarkoplasmatischen Retikulums",
+      "hgnc_symbol": "ITPR1",
+      "hgnc_id": "HGNC:6180",
+      "uniprot_id": "Q14643",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ITPR1_HUMAN · humane Proteinreferenz (Inositol 1,4,5-trisphosphate-gated calcium channel ITPR1)",
+          "url": "https://rest.uniprot.org/uniprotkb/Q14643.json"
+        },
+        {
+          "werk": "Synergistic Signaling by Light and Acetylcholine in Mouse Iris Sphincter Muscle",
+          "fundstelle": "Muriner Irissphinkter: IP₃R1-abhängige Ca²⁺-Mobilisierung bei cholinerger Stimulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28578927/"
+        }
+      ]
+    },
+    {
+      "id": "MYH11",
+      "name": "Glattmuskel-Myosin, schwere Kette",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Setzt ATP in Querbrückenbewegung um.",
+      "lokalisation": "Kontraktiler Apparat",
+      "hgnc_symbol": "MYH11",
+      "hgnc_id": "HGNC:7569",
+      "uniprot_id": "P35749",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MYH11_HUMAN · humane Proteinreferenz (Myosin-11)",
+          "url": "https://rest.uniprot.org/uniprotkb/P35749.json"
+        },
+        {
+          "werk": "Cell atlas of the human ocular anterior segment",
+          "fundstelle": "Abschnitt zu Irismyozyten: MYH11 und ATP2A2 in humanen Irissphinkter- und Dilatatormyozyten",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9303934/"
+        },
+        {
+          "werk": "Correlative studies on the effect of carbachol in sphincter smooth muscle of rabbit iris",
+          "fundstelle": "Regulatorische Myosin-Leichtkettenphosphorylierung korreliert mit der Kontraktion des Kaninchen-Irissphinkters",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3021957/"
+        }
+      ]
+    },
+    {
+      "id": "ATP2A2",
+      "name": "SERCA2",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Transportiert Ca²⁺ bei ATP-Umsatz zurück ins Retikulum und unterstützt die Rückkehr zum ruhenden Muskeltonus.",
+      "lokalisation": "Membran des sarkoplasmatischen Retikulums",
+      "hgnc_symbol": "ATP2A2",
+      "hgnc_id": "HGNC:812",
+      "uniprot_id": "P16615",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AT2A2_HUMAN · humane Proteinreferenz (Sarcoplasmic/endoplasmic reticulum calcium ATPase 2)",
+          "url": "https://rest.uniprot.org/uniprotkb/P16615.json"
+        },
+        {
+          "werk": "Cell atlas of the human ocular anterior segment",
+          "fundstelle": "Abschnitt zu Irismyozyten: MYH11 und ATP2A2 in humanen Irissphinkter- und Dilatatormyozyten",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9303934/"
+        },
+        {
+          "werk": "SERCA Pump Optimizes Ca2+ Release by a Mechanism Independent of Store Filling in Smooth Muscle Cells",
+          "fundstelle": "SERCA-Hemmung und Ca²⁺-Transport im glatten Muskel als mechanistische Vergleichsmessung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1303092/"
+        }
+      ]
+    },
+    {
+      "id": "ednra",
+      "name": "Endothelinrezeptor Typ A",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "Der ETA-Rezeptor koppelt in Iris-Sphinktermyozyten Endothelin-1 an IP₃-Bildung und Kontraktion, experimentell gezeigt am Kaninchen.",
+      "hgnc_symbol": "EDNRA",
+      "hgnc_id": "HGNC:3179",
+      "uniprot_id": "P25101",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "EDNRA_HUMAN · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P25101.json"
+        },
+        {
+          "werk": "Characterization of iris sphincter smooth muscle endothelin receptor subtypes",
+          "fundstelle": "Rezeptorbindung, IP₃-Produktion und Kontraktion des Kaninchen-Irissphinkters",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8138949/"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P25101"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "ach",
+      "name": "Acetylcholin",
+      "rolle": "Parasympathischer Transmitter des Sphinkters."
+    },
+    {
+      "id": "calcium",
+      "name": "Zytosolisches Ca²⁺",
+      "rolle": "Signal für die Aktivierung der kontraktilen Maschinerie."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Muskarinische Auslösung der Miosis",
+      "quellen": [
+        {
+          "werk": "Muscarinic receptor subtypes in human iris-ciliary body measured by immunoprecipitation",
+          "fundstelle": "Immunopräzipitation humaner Sphinkterpräparate, überwiegender M3-Rezeptor",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9191607/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CHRM3 (P20309) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P20309/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ITPR1 (Q14643) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q14643/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MYH11 (P35749) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P35749/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ATP2A2 (P16615) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P16615/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "ach",
+          "nach": "CHRM3",
+          "wirkung": "Aktiviert den Rezeptor am Sphinkter.",
+          "zellkontext": "Glatte Iris-Sphinkterzelle"
+        },
+        {
+          "von": "CHRM3",
+          "nach": "ITPR1",
+          "wirkung": "Begünstigt über Gq und Phospholipase C die Bildung des Liganden IP₃.",
+          "zellkontext": "Glatte Iris-Sphinkterzelle"
+        },
+        {
+          "von": "ITPR1",
+          "nach": "calcium",
+          "wirkung": "Lässt Ca²⁺ aus dem Speicher ins Zytosol austreten.",
+          "zellkontext": "Glatte Iris-Sphinkterzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Myocytus levis musculi sphincteris pupillae",
+    "herkunftsgewebe": "Glatte Ringmuskulatur am Pupillarrand im hinteren Irisstroma.",
+    "stoffwechselwege": [
+      {
+        "name": "PIP₂-Spaltung",
+        "beschreibung": "Der muskarinische Gq-Signalweg fördert die Spaltung von PIP₂ in IP₃ und Diacylglycerol.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CHRM3 (P20309) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P20309/entry"
+        }
+      },
+      {
+        "name": "ATP-Umsatz bei der Kontraktion",
+        "beschreibung": "Ca²⁺-Calmodulin-abhängige Leichtkettenphosphorylierung ermöglicht die Kraftentfaltung des glattmuskulären Myosins.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "MYH11 (P35749) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P35749/entry"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo liegt der Sphinkter der Iris?",
+        "antwort": "Als Ring nahe dem Pupillarrand.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/9191607/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welcher Rezeptor ist im menschlichen Iris-Sphinkter der häufigste muskarinische Subtyp?",
+        "antwort": "M3.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/9191607/"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Wie wird das Rezeptorsignal in Ca²⁺-Freisetzung übersetzt?",
+        "antwort": "Gq aktiviert Phospholipase C. Das gebildete IP₃ öffnet Kanäle im intrazellulären Ca²⁺-Speicher.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P20309/entry"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Welche Arbeit verrichtet das Myosin in der Iris-Muskelzelle?",
+        "antwort": "Es erzeugt ATP-abhängig Kraft gegenüber Aktinfilamenten.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P35749/entry"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Was bewirkt die Kontraktion des ringförmig angeordneten Sphinkters?",
+        "antwort": "Der Pupillendurchmesser nimmt ab.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/9191607/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was ist bei blockiertem M3-Rezeptor für die cholinerge Verengung zu erwarten?",
+        "antwort": "Der über M3 vermittelte Anteil der Sphinkterkontraktion wird abgeschwächt.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P20309/entry"
+      }
+    ]
+  }
+}

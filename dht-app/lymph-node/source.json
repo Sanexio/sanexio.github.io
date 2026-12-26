@@ -1,0 +1,49 @@
+{
+  "title": "Mesenterialer Lymphknoten",
+  "version": "v1.4",
+  "source": "https://cdn.humanatlas.io/digital-objects/ref-organ/lymph-node-male/v1.4/assets/3d-nih-m-lymph-node.glb",
+  "sourceMetadata": "https://lod.humanatlas.io/ref-organ/lymph-node-male/v1.4/metadata.json",
+  "doi": "https://doi.org/10.48539/HBM532.TNXR.875",
+  "authors": [
+    "Li Yao",
+    "Kristen Browne",
+    "Heidi Schlehlein"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "sha256": "b3b21442de6efc5f6db7d905e80af333df4d07f10d121c16c4475313730ca6f8",
+  "coordinates": "Originalkoordinaten des Präparats. Lage in der Körperfigur offen.",
+  "parts": [
+    {
+      "zeile": 277,
+      "name": "Lymphknotenkapsel",
+      "latein": "Capsula nodi lymphoidei",
+      "node": "Yao_capsule_of_lymph_node",
+      "ontology": "UBERON:0002194",
+      "triangles": 9442
+    },
+    {
+      "zeile": 278,
+      "name": "Lymphknotenmark",
+      "latein": "Medulla nodi lymphoidei",
+      "node": "Yao_medulla_of_lymph_node",
+      "ontology": "UBERON:0002007",
+      "triangles": 88388
+    },
+    {
+      "zeile": 279,
+      "name": "Zuführendes Lymphgefäß",
+      "latein": "Vas lymphaticum afferens",
+      "node": "Yao_afferent_lymphatic_vessel",
+      "ontology": "UBERON:0010396",
+      "triangles": 4526
+    },
+    {
+      "zeile": 280,
+      "name": "Abführendes Lymphgefäß",
+      "latein": "Vas lymphaticum efferens",
+      "node": "Yao_efferent_lymph_node",
+      "ontology": "UBERON:0010397",
+      "triangles": 4154
+    }
+  ]
+}

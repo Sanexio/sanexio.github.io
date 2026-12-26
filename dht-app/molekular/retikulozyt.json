@@ -1,0 +1,311 @@
+{
+  "id": "retikulozyt",
+  "titel": "Retikulozyt",
+  "andockpunkte": [
+    {
+      "praeparat_id": "retikulozyten-supravital",
+      "lehrversuch_id": "reticulocyte-production-index",
+      "bezug": "Der Retikulozyt gibt dem vorhandenen Produktionsindex-Lehrversuch einen Zellbezug zur erythroiden Reifung."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "retikulozyt",
+      "name": "Retikulozyt",
+      "praeparat_id": "retikulozyten-supravital",
+      "gewebe_bezug": "morphologie",
+      "marker": [
+        "TFRC"
+      ],
+      "funktion": "Der kernlose erythroide Vorläufer des reifen Erythrozyten kann noch RNA und abzubauende Organellen enthalten. Mausversuche zeigen eine Beteiligung von NIX an der Entfernung von Mitochondrien.",
+      "molekuel_ids": [
+        "tfrc",
+        "bnip3l",
+        "hbb",
+        "slc4a1",
+        "spta1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "retikulozyt-1",
+      "typ": "Plasmamembran",
+      "funktion": "Transferrinbindung und -aufnahme.",
+      "zelltyp_ids": [
+        "retikulozyt"
+      ],
+      "molekuel_ids": [
+        "tfrc"
+      ]
+    },
+    {
+      "id": "retikulozyt-2",
+      "typ": "Äußere Mitochondrienmembran",
+      "funktion": "Mitophagie während der Reifung.",
+      "zelltyp_ids": [
+        "retikulozyt"
+      ],
+      "molekuel_ids": [
+        "bnip3l"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "tfrc",
+      "name": "TFRC",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "CD71 vermittelt Transferrinaufnahme und dient als Marker unreifer erythroider Zellen.",
+      "hgnc_symbol": "TFRC",
+      "hgnc_id": "HGNC:11763",
+      "uniprot_id": "P02786",
+      "quellen": [
+        {
+          "werk": "The kinetics of transferrin endocytosis and iron uptake from transferrin in rabbit reticulocytes",
+          "fundstelle": "Rezeptorvermittelte Internalisierung von Transferrin und Eisenaufnahme durch Kaninchenretikulozyten",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6135697/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P02786 · Transferrin receptor protein 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02786.json"
+        }
+      ]
+    },
+    {
+      "id": "bnip3l",
+      "name": "BNIP3L",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "NIX fördert im Mausmodell die Entfernung von Mitochondrien während der Retikulozytenreifung.",
+      "hgnc_symbol": "BNIP3L",
+      "hgnc_id": "HGNC:1085",
+      "uniprot_id": "O60238",
+      "quellen": [
+        {
+          "werk": "Sandoval et al. (2008)",
+          "fundstelle": "Ergebnisse zur ausbleibenden mitochondrialen Clearance in Nix-defizienten Mausretikulozyten",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2570948/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O60238 · BCL2/adenovirus E1B 19 kDa protein-interacting protein 3-like · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O60238.json"
+        }
+      ]
+    },
+    {
+      "id": "hbb",
+      "name": "Hämoglobin-β-Kette",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Die β-Kette des Hämoglobins bildet im Retikulozyten zusammen mit α-Ketten das sauerstoffbindende Hämoglobin A. [Comprehensive phenotypic and proteomic analyses of human reticulocyte maturation. UniProtKB P68871, Function.]",
+      "hgnc_symbol": "HBB",
+      "hgnc_id": "HGNC:4827",
+      "uniprot_id": "P68871",
+      "id_hinweis": "AlphaFold DB: AF-P68871-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Isolation and translation of hemoglobin messenger RNA from thalassemia, sickle cell anemia, and normal human reticulocytes",
+          "fundstelle": "Isolation von mRNA aus humanen Retikulozyten und Nachweis der Bildung normaler α- und β-Globinketten im Translationsversuch",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5096528/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P68871 · Hemoglobin subunit beta · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P68871.json"
+        }
+      ]
+    },
+    {
+      "id": "slc4a1",
+      "name": "Anionenaustauscher 1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Band 3 vermittelt bereits im Retikulozyten Chlorid-Bicarbonat-Austausch und bleibt während des Umbaus der Erythrozytenmembran erhalten. [Quantitative mass spectrometry of human reticulocytes · Band 3; UniProtKB · Transport. UniProtKB P02730, Function.]",
+      "hgnc_symbol": "SLC4A1",
+      "hgnc_id": "HGNC:11027",
+      "uniprot_id": "P02730",
+      "id_hinweis": "AlphaFold DB: AF-P02730-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Comprehensive Phenotypic and Proteomic Analyses of Human Reticulocyte Maturation",
+          "fundstelle": "Abb. 5B zur hohen Band-3-Konzentration in naszierenden humanen Retikulozyten und ihrer weitgehenden Erhaltung bei der Reifung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12646609/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P02730 · Band 3 anion transport protein · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02730.json"
+        }
+      ]
+    },
+    {
+      "id": "spta1",
+      "name": "Erythrozytäres α-Spektrin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "α-Spektrin stellt im Retikulozyten einen Teil des Membranskeletts, das beim Formwechsel zum bikonkaven Erythrozyten reorganisiert wird. [Comprehensive phenotypic and proteomic analyses of human reticulocyte maturation. UniProtKB P02549, Function.]",
+      "hgnc_symbol": "SPTA1",
+      "hgnc_id": "HGNC:11272",
+      "uniprot_id": "P02549",
+      "id_hinweis": "AlphaFold DB: AF-P02549-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Comprehensive Phenotypic and Proteomic Analyses of Human Reticulocyte Maturation",
+          "fundstelle": "Abb. 5A zum Umbau von Membranskelettproteinen einschließlich Spektrin bei der humanen Retikulozytenreifung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12646609/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P02549 · Spectrin alpha chain, erythrocytic 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02549.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "ziel-1",
+      "name": "Transferrin",
+      "rolle": "CD71 bindet Transferrin zur Eisenaufnahme."
+    },
+    {
+      "id": "ziel-2",
+      "name": "Mitochondrium",
+      "rolle": "NIX unterstützt die Entfernung verbliebener Mitochondrien im Mausmodell."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "retikulozyt-weg",
+      "name": "Retikulozyt und Organfunktion",
+      "quellen": [
+        {
+          "werk": "Sandoval et al.",
+          "fundstelle": "Ergebnisse, CD71-positive Retikulozyten und mitochondriale Entfernung im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2570948/"
+        },
+        {
+          "werk": "DHT SAMMEL40 · reticulocyte-production-index",
+          "fundstelle": "DHT-Regler und Formel; Primärstudie zu verlängerter Reifung als fachlicher Hintergrund",
+          "url": "https://www.jci.org/articles/view/106001"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "TFRC, Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02786.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "BNIP3L, Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O60238.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "tfrc",
+          "nach": "ziel-1",
+          "wirkung": "CD71 bindet Transferrin zur Eisenaufnahme.",
+          "zellkontext": "Retikulozyt"
+        },
+        {
+          "von": "bnip3l",
+          "nach": "ziel-2",
+          "wirkung": "NIX unterstützt die Entfernung verbliebener Mitochondrien im Mausmodell.",
+          "zellkontext": "Retikulozyt"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "retikulozyt-rechnung",
+      "molekuel_id": "tfrc",
+      "modelltyp": "Kompartiment",
+      "formel": "anteil * haematokrit / 45 / reifefaktor",
+      "kontext": "Das DHT-Lehrmodell korrigiert auf 45 % Referenzhämatokrit und dividiert durch einen angenommenen Reifefaktor. Reglerbereiche sind Lehrannahmen.",
+      "parameter": [
+        {
+          "name": "anteil",
+          "einheit": "%",
+          "normalwert": 6,
+          "bereich": {
+            "min": 0.5,
+            "max": 12,
+            "bedeutung": "Regler für den gemessenen Anteil."
+          },
+          "quelle": {
+            "werk": "DHT SAMMEL40 · reticulocyte-production-index",
+            "fundstelle": "DHT-Regler und Formel; Primärstudie zu verlängerter Reifung als fachlicher Hintergrund",
+            "url": "https://www.jci.org/articles/view/106001"
+          }
+        },
+        {
+          "name": "haematokrit",
+          "einheit": "%",
+          "normalwert": 30,
+          "bereich": {
+            "min": 15,
+            "max": 50,
+            "bedeutung": "Regler für den Hämatokrit."
+          },
+          "quelle": {
+            "werk": "DHT SAMMEL40 · reticulocyte-production-index",
+            "fundstelle": "DHT-Regler und Formel; Primärstudie zu verlängerter Reifung als fachlicher Hintergrund",
+            "url": "https://www.jci.org/articles/view/106001"
+          }
+        },
+        {
+          "name": "reifefaktor",
+          "einheit": "dimensionslos",
+          "normalwert": 2,
+          "bereich": {
+            "min": 1,
+            "max": 2.5,
+            "bedeutung": "Regler zur Modellierung der Verweildauer."
+          },
+          "quelle": {
+            "werk": "DHT SAMMEL40 · reticulocyte-production-index",
+            "fundstelle": "DHT-Regler und Formel; Primärstudie zu verlängerter Reifung als fachlicher Hintergrund",
+            "url": "https://www.jci.org/articles/view/106001"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "anteil": "6"
+          },
+          "erwartet": 2,
+          "einheit": "dimensionsloser Index",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Rechenfall des angegebenen Modells."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "haematokrit": "45"
+          },
+          "erwartet": 3,
+          "einheit": "dimensionsloser Index",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Rechenfall des angegebenen Modells."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "reifefaktor": "1"
+          },
+          "erwartet": 4,
+          "einheit": "dimensionsloser Index",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Rechenfall des angegebenen Modells."
+        }
+      ]
+    }
+  ]
+}

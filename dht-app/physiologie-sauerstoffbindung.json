@@ -1,0 +1,530 @@
+{
+  "organsysteme": [
+    "atmung"
+  ],
+  "id": "sauerstoffbindung",
+  "label": "Sauerstoffbindung und Bohr-Effekt",
+  "form": "Kombination",
+  "beziehungsart": "Kooperativität",
+  "begruendung": "Die Bindungsstellen des HbA führen zu einer sigmoidalen Beziehung zwischen Sauerstoffpartialdruck und Sättigung. Der Bohr-Term verschiebt ihren Mittelpunkt.",
+  "formel": "P₅₀(pH) = P₅₀,ref × 10^(b × (pHᵣₑ𝒻 − pH)) | S = 1 / (1 + (P₅₀(pH) / pO₂)^n)",
+  "einordnung": "Im frischen Vollblut gesunder erwachsener Männer betrug der P₅₀ bei pH 7,40, pCO₂ 40 mmHg und 37 °C im Mittel 26,2 ± 0,7 mmHg (Standardabweichung). Winslow et al. fanden mit einer O₂-Elektrode bei schrittweiser Oxygenierung frischen Vollbluts gesunder Männer 28,3–29,0 mmHg bei pH 7,42, pCO₂ 40 mmHg und 37 °C.\n\nDie theoretische Hüfner-Zahl von vollständig bindungsfähigem menschlichem Hämoglobin beträgt 1,39 mL O₂/g Hb. Für Blutproben gesunder Männer bestimmten Dijkhuizen et al. im Mittel 1,368 ± 0,017 mL O₂/g Hb (Standardabweichung) anhand manometrischer, polarografischer und chemischer O₂-Gehaltsbestimmungen. Aus den Ruhe-Mittelwerten für Hb, Sättigung und pO₂ bei fünf gesunden jungen Männern ergeben sich rechnerisch rund 20,1 mL O₂/dL im arteriellen Blut und 14,1 mL O₂/dL im gemischtvenösen Blut aus der Pulmonalarterie. Physikalisch gelöst sind davon rund 0,32 mL/dL (1,6 %) beziehungsweise 0,12 mL/dL (0,9 %).\n\nDer P₅₀ des isolierten HbF hängt vom Präparat und Messmilieu ab. Gereinigtes, in E. coli exprimiertes menschliches HbF hatte bei 25 °C in HEPES-Puffer mit pH 7,0 einen P₅₀ von 6,4 ± 0,1 mmHg, gegenüber 4,9 ± 0,4 mmHg für rekombinantes HbA unter denselben Bedingungen (Standardfehler der Kurvenanpassung).",
+  "einordnung_quellen": [
+    {
+      "werk": "Di Bella et al. (1996), Oxygen affinity and Bohr effect responses to 2,3-diphosphoglycerate in equine and human blood",
+      "fundstelle": "Abstract · P₅₀ bei Standardbedingungen im frischen Vollblut von 24 gesunden Männern.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8735521/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Winslow et al. (1977), Oxygen equilibrium curve of normal human blood and its evaluation by Adair’s equation",
+      "fundstelle": "Experimental Procedures und Tab. I, S. 2332–2333 · O₂-Elektrode, Oxygenierung mit H₂O₂ und P₅₀-Werte im frischen Vollblut.",
+      "url": "https://doi.org/10.1016/S0021-9258(17)40559-X",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Dijkhuizen et al. (1977), The oxygen binding capacity of human haemoglobin. Hüfner’s factor redetermined",
+      "fundstelle": "Abstract, S. 223 · theoretische Kapazität, Mittelwert und Standardabweichung sowie drei Verfahren zur Messung des O₂-Gehalts in 36 Blutproben.",
+      "url": "https://doi.org/10.1007/BF00582188",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Sun et al. (2000), Comparison of exercise cardiac output by the Fick principle using oxygen and carbon dioxide",
+      "fundstelle": "Tab. 2, Spalten Rest · Hb, SO₂ und pO₂ im Blut aus Brachial- und Pulmonalarterie als Eingabewerte der Gehaltsrechnung.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10988183/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Keeley und Mann (2019), Defining physiological normoxia for improved translation of cell physiology to animal models and humans",
+      "fundstelle": "Abschnitt III, Gl. 1 · O₂-Gehalt als Summe aus Hb-gebundenem und physikalisch gelöstem O₂, mit 1,34 mL O₂/g Hb und 0,023 mL O₂/dL Blut je kPa im Rechenbeispiel.",
+      "url": "https://doi.org/10.1152/physrev.00041.2017",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Simons et al. (2018), Comparison of the oxidative reactivity of recombinant fetal and adult human hemoglobin: implications for the design of hemoglobin-based oxygen carriers",
+      "fundstelle": "Methods, Protein expression and purification und p50 measurements, sowie Tab. 1 und Abb. S3 · gereinigtes, nicht PEGyliertes rHbF und rHbA.",
+      "url": "https://doi.org/10.1042/BSR20180370",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens), rekombinante Proteine aus Escherichia coli"
+    }
+  ],
+  "rueckwirkung": [
+    "− Im Gewebe fördert ein pH-Abfall die Sauerstoffabgabe. Die zusätzlich verfügbare Sauerstoffmenge kann bei O₂-Mangel die Abhängigkeit von anaerobem Stoffwechsel vermindern."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Pittman (2011), Regulation of Tissue Oxygenation",
+    "fundstelle": "Kap. 4, Oxygen Transport, Hill-Gleichung",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+    "abrufdatum": "2026-12-24"
+  },
+  "messwerte": [
+    {
+      "id": "pH",
+      "label": "pH des Plasmas",
+      "einheit": "1",
+      "normalwert": 7.4,
+      "bereich": {
+        "min": 7.2,
+        "max": 7.6,
+        "bezug": "Lehrintervall für Azidose und Alkalose"
+      },
+      "quelle": {
+        "werk": "Okada et al. (1977), Japanese Journal of Physiology",
+        "fundstelle": "S. 137, Tab. 1 und log-P₅₀-Term, S. 139 Rechenbeispiel",
+        "url": "https://doi.org/10.2170/jjphysiol.27.135",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "P",
+      "label": "Sauerstoffpartialdruck",
+      "einheit": "mmHg",
+      "normalwert": 95,
+      "bereich": {
+        "min": 0,
+        "max": 120,
+        "bezug": "Lehrintervall vom unbeladenen Hämoglobin bis zum Sättigungsplateau"
+      },
+      "quelle": {
+        "werk": "Okada et al. (1977), Japanese Journal of Physiology",
+        "fundstelle": "S. 137, Tab. 1 und log-P₅₀-Term, S. 139 Rechenbeispiel",
+        "url": "https://doi.org/10.2170/jjphysiol.27.135",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "P50",
+      "label": "Standard-P₅₀",
+      "einheit": "mmHg",
+      "normalwert": 27.1,
+      "bereich": {
+        "min": 27.1,
+        "max": 27.1,
+        "bezug": "Fixierter Modellbezug"
+      },
+      "quelle": {
+        "werk": "Okada et al. (1977), Japanese Journal of Physiology",
+        "fundstelle": "S. 137, Tab. 1 und log-P₅₀-Term, S. 139 Rechenbeispiel",
+        "url": "https://doi.org/10.2170/jjphysiol.27.135",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "pHref",
+      "label": "Standard-pH",
+      "einheit": "1",
+      "normalwert": 7.4,
+      "bereich": {
+        "min": 7.4,
+        "max": 7.4,
+        "bezug": "Fixierter Modellbezug"
+      },
+      "quelle": {
+        "werk": "Okada et al. (1977), Japanese Journal of Physiology",
+        "fundstelle": "S. 137, Tab. 1 und log-P₅₀-Term, S. 139 Rechenbeispiel",
+        "url": "https://doi.org/10.2170/jjphysiol.27.135",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "b",
+      "label": "Bohr-Koeffizient",
+      "einheit": "pro pH-Einheit",
+      "normalwert": 0.48,
+      "bereich": {
+        "min": 0.48,
+        "max": 0.48,
+        "bezug": "Fixierter Modellbezug"
+      },
+      "quelle": {
+        "werk": "Okada et al. (1977), Japanese Journal of Physiology",
+        "fundstelle": "S. 137, Tab. 1 und log-P₅₀-Term, S. 139 Rechenbeispiel",
+        "url": "https://doi.org/10.2170/jjphysiol.27.135",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "n",
+      "label": "Hill-Exponent",
+      "einheit": "1",
+      "normalwert": 2.7,
+      "bereich": {
+        "min": 2.7,
+        "max": 2.7,
+        "bezug": "Fixierter Modellbezug"
+      },
+      "quelle": {
+        "werk": "Pittman (2011), Regulation of Tissue Oxygenation",
+        "fundstelle": "Kap. 4, Oxygen Transport, Hill-Gleichung",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "midpoint",
+      "label": "Verschobenes P₅₀",
+      "einheit": "mmHg",
+      "normalwert": 27.1,
+      "bereich": {
+        "min": 21.725475517806103,
+        "max": 33.80409323598376,
+        "bezug": "Modellspanne über den pH-Regler"
+      },
+      "quelle": {
+        "werk": "Okada et al. (1977), Japanese Journal of Physiology",
+        "fundstelle": "S. 137, Tab. 1 und log-P₅₀-Term, S. 139 Rechenbeispiel",
+        "url": "https://doi.org/10.2170/jjphysiol.27.135",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "saturation",
+      "label": "HbA-Sättigung",
+      "einheit": "%",
+      "normalwert": 96.72871217874285,
+      "bereich": {
+        "min": 0,
+        "max": 99.01882720232518,
+        "bezug": "Berechnete Eckwerte im Lehrintervall"
+      },
+      "quelle": {
+        "werk": "Pittman (2011), Regulation of Tissue Oxygenation",
+        "fundstelle": "Kap. 4, Oxygen Transport, Hill-Gleichung",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "chart": {
+    "min": 0,
+    "max": 100
+  },
+  "strukturverweise": {
+    "Lunge": [
+      "org1:organ:lung-left",
+      "org1:organ:lung-right",
+      "TA2:3284:R",
+      "TA2:3289:R",
+      "TA2:3293:R",
+      "TA2:3300:L",
+      "TA2:3308:L"
+    ],
+    "Lungensegmente der weiblichen Figur": [
+      "female:node:854",
+      "female:node:855",
+      "female:node:856",
+      "female:node:857",
+      "female:node:858",
+      "female:node:860",
+      "female:node:861",
+      "female:node:862",
+      "female:node:863",
+      "female:node:864",
+      "female:node:869",
+      "female:node:870",
+      "female:node:871",
+      "female:node:872",
+      "female:node:873",
+      "female:node:876",
+      "female:node:877",
+      "female:node:880",
+      "female:node:881",
+      "female:node:882"
+    ]
+  },
+  "katalogluecken": [
+    "Alveolen",
+    "Erythrozyten"
+  ],
+  "molekularkette": {
+    "label": "HbA-Bindungsmodell mit arteriellen Referenzwerten",
+    "einordnung": "Im rechten Lungenoberlappen diffundiert Sauerstoff wie in den übrigen Lappen aus den Alveolen in das Kapillarblut. Bailey et al. bestimmten die lappenbezogenen Ventilations- und Perfusionssignale in unauffälligen menschlichen V/Q-SPECT/CT-Aufnahmen mit Streu- und Schwächungskorrektur. Der Anteil des rechten Oberlappens an der arteriellen HbA-Sättigung ist damit nicht belegt und wird in der Rechnung nicht separat bestimmt. Im reifen menschlichen Erythrozyten bindet adulttypisches HbA den modellierten Sauerstoff. Seine vier Hämgruppen binden kooperativ, daher ist die Kurve sigmoid. Der empirische Hill-Exponent von etwa 2,7 beschreibt die Kurvensteilheit. Der Standard-P₅₀ im humanen Blutmodell von Dash und Bassingthwaighte beträgt 26,8 mmHg. Bei diesem Druck ist die Hälfte der O₂-Bindungsstellen besetzt. Im Hemox Analyzer lagen die P₅₀-Werte im Vollblut gesunder Menschen bei 23–28,5 mmHg. Der gewählte PaO₂ von 95 mmHg ist ein Modellwert und liegt im Referenzbereich für menschliches arterielles Blut auf Meereshöhe, deutlich oberhalb des P₅₀. Die berechnete Sättigung von rund 96,73 % liegt innerhalb des Laborvergleichsbereichs von 95–100 %. Im humanen Blutmodell von Dash und Bassingthwaighte verschieben jeweils für sich betrachtet ein höherer CO₂-Partialdruck, mehr erythrozytäres 2,3-BPG, eine höhere Temperatur und ein niedrigerer intrazellulärer pH die Kurve nach rechts. Nahe den Standardbedingungen steigt P₅₀ laut den linearen Termen der publizierten Kurvenanpassung um etwa 0,048 mmHg je 1 mmHg mehr CO₂ bei festem pH, 0,80 mmHg je 1 mmol/L mehr erythrozytäres 2,3-BPG, 1,49 mmHg je 1 °C Erwärmung und 2,13 mmHg je 0,1 Einheiten Abfall des Erythrozyten-pH. Die DHT-Rechnung variiert den arteriellen pH über ihren eigenen Bohr-Term und hält CO₂, 2,3-BPG und Temperatur fest. Eine prozentuale Aufteilung der berechneten Sättigung auf diese Einflüsse ist aus den Quellen nicht ableitbar. Bei zunehmender Oxygenierung verschiebt sich das Gleichgewicht vom T- zum höheraffinen R-Zustand. Kristallographie an menschlichem Hämoglobin zeigt auch einen teiloxygenierten T-Zustand. 2,3-BPG bindet in der zentralen Höhle von menschlichem Desoxy-Hb und stabilisiert die niedrigaffine Form. Im menschlichen Erythrozyten katalysiert die Bisphosphoglycerat-Mutase die Bildung von 2,3-BPG. In Blutproben von Menschen mit partieller BPGM-Defizienz gingen niedrigere 2,3-BPG-Werte mit höherer Hb-O₂-Affinität einher. In der NMR-Analyse an menschlichem HbA in gepufferter Lösung war βHis146 bei pH 7,4 der größte einzelne histidylbedingte Beitrag zum alkalischen Bohr-Effekt (63 % des Effekts unter diesen Messbedingungen). Die Beiträge von βHis97 und βHis116 waren moderat positiv, von βHis2 und βHis77 moderat negativ. CO₂ bildet außerdem Carbamate an den N-Termini der α- und β-Ketten. In ¹³C-NMR-Messungen an menschlichem HbA in Lösung verringerte die Ligierung die Carbamatbildung an den β-Ketten stärker als an den α-Ketten. Die Messungen ergeben keine Einzelanteile an der arteriellen Sättigung der Beispielrechnung.\n\nIn O₂-Gleichgewichtsmessungen an gereinigtem menschlichem Hämoglobin war der durch zugesetztes 2,3-BPG ausgelöste Affinitätsverlust bei HbF kleiner als bei HbA. Das erklärt den relativen Affinitätsvorteil von HbF bei vorhandenem 2,3-BPG. Die HbA-Rechnung gilt für adultes Hämoglobin. Im frischen menschlichen Nabelschnurblut mit HbF und HbA stieg der P₅₀ laut Regression von 17,8 auf 22,5 mmHg über die untersuchten 24 bis 42 Schwangerschaftswochen. Ein größerer HbA-Anteil ging mit einem höheren P₅₀ einher. Diese Werte betreffen das Nabelschnurblut als Gemisch.",
+    "einordnung_quellen": [
+      {
+        "werk": "Bailey et al., V/Q SPECT–Normal Values for Lobar Function and Comparison With CT Volumes (2019)",
+        "fundstelle": "Verlagsvorschau, Methoden · CT-Segmentierung und SPECT-Auswertung mit Streu- und Schwächungskorrektur",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0001299818300746",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Pittman, Regulation of Tissue Oxygenation (2011)",
+        "fundstelle": "Kap. 4, Oxygen Transport, Hämoglobin, Oxygenierung in der Lunge und Hill-Gleichung",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Dash und Bassingthwaighte, Blood HbO₂ and HbCO₂ dissociation curves at varied O₂, CO₂, pH, 2,3-DPG and temperature levels (2010)",
+        "fundstelle": "Einleitung und Gleichung 11, Standard-P₅₀, Kooperativität und lokale Steigungen der Einzelterme",
+        "url": "https://doi.org/10.1007/s10439-010-9948-y",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Guarnone, Centenara und Barosi (1995), Performance characteristics of Hemox-Analyzer for assessment of the hemoglobin dissociation curve",
+        "fundstelle": "Ergebnisse, Tabelle 2, Zeile Normal subjects.",
+        "url": "https://haematologica.org/article/download/709/4330",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Cleveland Clinic, Arterial Blood Gas",
+        "fundstelle": "Results and Follow-Up, Normalwerte für arterielle Blutgase",
+        "url": "https://my.clevelandclinic.org/health/diagnostics/22409-arterial-blood-gas-abg",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Okada, Tyuma und Sugimoto (1977)",
+        "fundstelle": "S. 137, Tab. 1 und log-P₅₀-Term, S. 139, Vergleichsrechnung",
+        "url": "https://doi.org/10.2170/jjphysiol.27.135",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Bourhis et al., V/Q SPECT for the Assessment of Regional Lung Function (2020)",
+        "fundstelle": "Tabelle 1, Spalte RUL, Zeilen Perfusion (AC) und Ventilation (AC); mittlere Karten aus menschlichen V/Q-SPECT/CT-Aufnahmen.",
+        "url": "https://doi.org/10.3389/fmed.2020.00143",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Bard und Teasdale, Red cell oxygen affinity, hemoglobin type, 2,3-diphosphoglycerate, and pH as a function of fetal development (1979)",
+        "fundstelle": "Abstract, gestationsabhängige P₅₀-Regression in frischem menschlichem Nabelschnurblut und Zusammenhang mit HbA.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40181/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Brzozowski et al. (1984), Bonding of molecular oxygen to T state human haemoglobin",
+        "fundstelle": "Abstract, Röntgenstruktur eines teiloxygenierten menschlichen Hb-Tetramers im T-Zustand und Vergleich der Quartärzustände.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6690986/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Arnone (1972), X-ray Diffraction Study of Binding of 2,3-Diphosphoglycerate to Human Deoxyhaemoglobin",
+        "fundstelle": "S. 146–149, Röntgenbeugung am menschlichen Desoxy-Hb–BPG-Komplex und Stabilisierung der Desoxyform.",
+        "url": "https://doi.org/10.1038/237146a0",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Fang et al. (1999), Assessment of roles of surface histidyl residues in the molecular basis of the Bohr effect",
+        "fundstelle": "Abstract, NMR-Titration und Einzelbeiträge der Histidinreste in menschlichem HbA in D₂O/HEPES mit Chlorid bei 29 °C.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10529219/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Carbon 13 resonances of 13CO2 carbamino adducts of alpha and beta chains in human adult hemoglobin",
+        "fundstelle": "Abstract, Zuordnung der N-terminalen ¹³C-Carbamatresonanzen sowie Vergleich zwischen Desoxy- und ligiertem menschlichem HbA.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1395/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Activation of human erythrocyte 2,3-bisphosphoglycerate phosphatase at physiological concentrations of substrate",
+        "fundstelle": "Abstract, erythrozytäres Synthase-Phosphatase-Enzym und Reaktionen des 2,3-BPG-Nebenwegs.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3021059/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Heterozygosity for bisphosphoglycerate mutase deficiency expressing clinically as congenital erythrocytosis",
+        "fundstelle": "Abstract, Funktionsmessungen bei partieller BPGM-Defizienz in menschlichen Blutproben.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36177683/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Bunn und Briehl (1970), The interaction of 2,3-diphosphoglycerate with various human hemoglobins",
+        "fundstelle": "Abstract, O₂-Gleichgewicht an chromatographisch gereinigtem menschlichem HbF und HbA mit und ohne 2,3-BPG.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/5422014/",
+        "abrufdatum": "2026-12-26"
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "P₅₀(pH) = P₅₀,ref × 10^[b × (pHᵣₑ𝒻 − pH)]",
+        "quelle": {
+          "werk": "Okada, Tyuma und Sugimoto (1977)",
+          "fundstelle": "S. 137, Tab. 1 und log-P₅₀-Term, S. 139, Vergleichsrechnung",
+          "url": "https://doi.org/10.2170/jjphysiol.27.135",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "SaO₂ = 100 / [1 + (P₅₀(pH) / PaO₂)ⁿ]",
+        "quelle": {
+          "werk": "Pittman, Regulation of Tissue Oxygenation (2011)",
+          "fundstelle": "Kap. 4, Oxygen Transport, Hill-Gleichung und Exponent",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "P",
+        "label": "Arterieller Sauerstoffpartialdruck",
+        "einheit": "mmHg",
+        "beispiel": 95,
+        "bereich": {
+          "min": 75,
+          "max": 100,
+          "art": "norm",
+          "bezug": "Arterielles Blut bei gesunden Erwachsenen. 95 mmHg ist der Vergleichswert des DHT-Hill-Modells."
+        },
+        "quelle": {
+          "werk": "Cleveland Clinic, Arterial Blood Gas",
+          "fundstelle": "Results and Follow-Up, Normalwerte für arterielle Blutgase",
+          "url": "https://my.clevelandclinic.org/health/diagnostics/22409-arterial-blood-gas-abg",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "pH",
+        "label": "Arterieller pH",
+        "einheit": "1",
+        "beispiel": 7.4,
+        "bereich": {
+          "min": 7.35,
+          "max": 7.45,
+          "art": "norm",
+          "bezug": "Arterielles Blut in Ruhe."
+        },
+        "quelle": {
+          "werk": "Cleveland Clinic, Arterial Blood Gas",
+          "fundstelle": "Results and Follow-Up, Normalwerte für arterielle Blutgase",
+          "url": "https://my.clevelandclinic.org/health/diagnostics/22409-arterial-blood-gas-abg",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "P50",
+        "label": "P₅₀,ref",
+        "einheit": "mmHg",
+        "beispiel": 27.1,
+        "bereich": {
+          "min": 27.1,
+          "max": 27.1,
+          "art": "modell",
+          "bezug": "Fixierter Mittelpunkt bei Referenz-pH."
+        },
+        "quelle": {
+          "werk": "Okada, Tyuma und Sugimoto (1977)",
+          "fundstelle": "S. 137, Tab. 1 und log-P₅₀-Term, S. 139, Vergleichsrechnung",
+          "url": "https://doi.org/10.2170/jjphysiol.27.135",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "pHref",
+        "label": "Referenz-pH",
+        "einheit": "1",
+        "beispiel": 7.4,
+        "bereich": {
+          "min": 7.4,
+          "max": 7.4,
+          "art": "modell",
+          "bezug": "Referenzbedingung der Bohr-Korrektur."
+        },
+        "quelle": {
+          "werk": "Okada, Tyuma und Sugimoto (1977)",
+          "fundstelle": "S. 137, Tab. 1 und log-P₅₀-Term, S. 139, Vergleichsrechnung",
+          "url": "https://doi.org/10.2170/jjphysiol.27.135",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "b",
+        "label": "Bohr-Koeffizient",
+        "einheit": "pro pH-Einheit",
+        "beispiel": 0.48,
+        "bereich": {
+          "min": 0.48,
+          "max": 0.48,
+          "art": "modell",
+          "bezug": "pH-Term aus der publizierten Gleichung."
+        },
+        "quelle": {
+          "werk": "Okada, Tyuma und Sugimoto (1977)",
+          "fundstelle": "S. 137, Tab. 1 und log-P₅₀-Term, S. 139, Vergleichsrechnung",
+          "url": "https://doi.org/10.2170/jjphysiol.27.135",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "n",
+        "label": "Hill-Exponent",
+        "einheit": "1",
+        "beispiel": 2.7,
+        "bereich": {
+          "min": 2.7,
+          "max": 2.7,
+          "art": "modell",
+          "bezug": "Empirische Hill-Näherung."
+        },
+        "quelle": {
+          "werk": "Pittman, Regulation of Tissue Oxygenation (2011)",
+          "fundstelle": "Kap. 4, Oxygen Transport, Hill-Gleichung und Exponent",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "midpoint",
+        "label": "P₅₀ beim Beispiel-pH",
+        "einheit": "mmHg",
+        "beispiel": 27.1,
+        "bereich": {
+          "min": 23,
+          "max": 28.5,
+          "art": "studie",
+          "bezug": "Beobachtetes Minimum und Maximum bei 28 gesunden Menschen, gemessen in Vollblut mit dem Hemox Analyzer."
+        },
+        "quelle": {
+          "werk": "Guarnone, Centenara und Barosi (1995), Performance characteristics of Hemox-Analyzer for assessment of the hemoglobin dissociation curve",
+          "fundstelle": "Ergebnisse, Tabelle 2, Zeile Normal subjects.",
+          "url": "https://haematologica.org/article/download/709/4330",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "saturation",
+        "label": "Arterielle HbA-Sättigung",
+        "einheit": "%",
+        "beispiel": 96.72871217874285,
+        "bereich": {
+          "min": 95,
+          "max": 100,
+          "art": "norm",
+          "bezug": "Klinischer Vergleichsbereich für SaO₂. Modellbeispiel aus Hill-Gleichung."
+        },
+        "quelle": {
+          "werk": "Cleveland Clinic, Arterial Blood Gas",
+          "fundstelle": "Results and Follow-Up, Normalwerte für arterielle Blutgase",
+          "url": "https://my.clevelandclinic.org/health/diagnostics/22409-arterial-blood-gas-abg",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "erythrozyt",
+        "zelltyp": "erythrozyt",
+        "label": "Reifer Erythrozyt",
+        "molekuele": [
+          "HBA1",
+          "HBB"
+        ],
+        "rolle": "Die Globinketten bilden HbA. Die Sauerstoffbindung am Häm bestimmt die Sättigung."
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Oberlappen der rechten Lunge",
+        "ta2": "TA2:3284",
+        "ziel": "TA2:3284:R"
+      }
+    ],
+    "regler": "P"
+  }
+}

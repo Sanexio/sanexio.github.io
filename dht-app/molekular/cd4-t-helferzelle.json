@@ -1,0 +1,237 @@
+{
+  "id": "cd4-t-helferzelle",
+  "titel": "Immunsystem · CD4⁺-T-Helferzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "cd4-t-helferzelle",
+      "name": "Konventionelle CD4⁺-T-Helferzelle",
+      "praeparat_id": "lymphknoten-normal",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "CD3",
+        "CD4"
+      ],
+      "funktion": "Erkennt Peptide auf MHC-II-Molekülen und steuert nach geeigneter Aktivierung andere Immunzellen über Kontaktsignale und Zytokine.",
+      "molekuel_ids": [
+        "CD4",
+        "cd3e",
+        "lck",
+        "zap70",
+        "cd28"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Zellmembran und immunologische Synapse",
+      "funktion": "Bindet MHC-Klasse II und unterstützt über die assoziierte Kinase Lck die Signalübertragung des T-Zell-Rezeptors.",
+      "zelltyp_ids": [
+        "cd4-t-helferzelle"
+      ],
+      "molekuel_ids": [
+        "CD4"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "CD4",
+      "name": "T-Zell-Korezeptor CD4",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Bindet MHC-Klasse II und unterstützt über die assoziierte Kinase Lck die Signalübertragung des T-Zell-Rezeptors.",
+      "lokalisation": "Zellmembran und immunologische Synapse",
+      "hgnc_symbol": "CD4",
+      "hgnc_id": "HGNC:1678",
+      "uniprot_id": "P01730",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CD4_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01730.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P01730"
+    },
+    {
+      "id": "cd3e",
+      "name": "CD3ε",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "Die CD3ε-Kette vermittelt in der CD4-T-Helferzelle einen Teil des intrazellulären Signals nach Antigenerkennung durch den T-Zell-Rezeptor.",
+      "hgnc_symbol": "CD3E",
+      "hgnc_id": "HGNC:1674",
+      "uniprot_id": "P07766",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CD3E_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P07766.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P07766"
+    },
+    {
+      "id": "lck",
+      "name": "Lck",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "lokalisation": "Innenseite der Plasmamembran",
+      "funktion": "CD4-assoziiertes Lck phosphoryliert in der T-Helferzelle ITAM-Motive des T-Zell-Rezeptorkomplexes.",
+      "hgnc_symbol": "LCK",
+      "hgnc_id": "HGNC:6524",
+      "uniprot_id": "P06239",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "LCK_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P06239.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P06239"
+    },
+    {
+      "id": "zap70",
+      "name": "ZAP-70",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "lokalisation": "Zytoplasma",
+      "funktion": "ZAP-70 bindet in der T-Helferzelle an phosphorylierte CD3-Zeta-Motive und phosphoryliert Signaladapter wie LAT.",
+      "hgnc_symbol": "ZAP70",
+      "hgnc_id": "HGNC:12858",
+      "uniprot_id": "P43403",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ZAP70_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P43403.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P43403"
+    },
+    {
+      "id": "cd28",
+      "name": "CD28",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "CD28 erfasst CD80 oder CD86 auf antigenpräsentierenden Zellen und kostimuliert die Aktivierung der T-Helferzelle.",
+      "hgnc_symbol": "CD28",
+      "hgnc_id": "HGNC:1653",
+      "uniprot_id": "P10747",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CD28_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P10747.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P10747"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "TCR-Signalverstärkung",
+      "rolle": "CD4 bringt Lck in die Nähe des Antigenrezeptorkomplexes, wenn TCR und CD4 denselben Peptid-MHC-II-Komplex kontaktieren."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Antigenspezifische Helferzellaktivierung",
+      "quellen": [
+        {
+          "werk": "Domínguez Conde et al. (2022)",
+          "fundstelle": "Humaner Immunatlas: T-Zell-, NK-, Plasma- und myeloische Populationen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P01730 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01730.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "CD4",
+          "nach": "zellantwort",
+          "wirkung": "CD4 bringt Lck in die Nähe des Antigenrezeptorkomplexes, wenn TCR und CD4 denselben Peptid-MHC-II-Komplex kontaktieren.",
+          "zellkontext": "Konventionelle CD4⁺-T-Helferzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Lymphocytus T auxiliaris CD4 positivus",
+    "herkunftsgewebe": "Reife konventionelle T-Zelle des CD4-positiven Helferkompartiments, zirkulierend und in lymphatischen Organen. Es gibt kein passendes Gewebeprofil im Bestand.",
+    "stoffwechselwege": [
+      {
+        "name": "Korezeptorerkennung",
+        "beschreibung": "CD4 bindet eine vom Peptidkontakt getrennte Region von MHC-Klasse II.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P01730 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01730.json"
+        }
+      },
+      {
+        "name": "Helferzellantwort",
+        "beschreibung": "CD4-positive T-Zellen umfassen spezialisierte Helferpopulationen, unter anderem follikuläre Helferzellen für die B-Zell-Antwort.",
+        "quelle": {
+          "werk": "Domínguez Conde et al. (2022)",
+          "fundstelle": "Humaner Immunatlas: T-Zell-, NK-, Plasma- und myeloische Populationen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Welche MHC-Klasse ist Partner von CD4?",
+        "antwort": "MHC-Klasse II.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P01730.json"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welche Kinase ist mit dem zytoplasmatischen Bereich von CD4 assoziiert?",
+        "antwort": "Lck.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P01730.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Welches Molekül bestimmt die Peptidspezifität der Erkennung?",
+        "antwort": "Der T-Zell-Rezeptor.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P01730.json"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wie unterstützt eine follikuläre Helferzelle B-Zellen?",
+        "antwort": "Durch Kontaktsignale und Zytokine im Rahmen der follikulären Antwort.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Beweist CD4-Expression alleine die Zugehörigkeit zu konventionellen Helferzellen?",
+        "antwort": "Mit CD4 überlappen mehrere Immunzellgruppen. T-Zell- und Subtypmarker sowie die Funktion präzisieren die Zuordnung.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was fällt aus, wenn CD4 an MHC-II bindet, aber keine Lck mehr koppelt?",
+        "antwort": "Der CD4-vermittelte Beitrag zur lokalen Signalverstärkung am TCR-Komplex.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P01730.json"
+      }
+    ]
+  }
+}

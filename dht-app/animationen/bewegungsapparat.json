@@ -1,0 +1,90 @@
+{
+  "organsystem": "bewegungsapparat",
+  "ablaeufe": {
+    "skelettmuskelkontraktion": {
+      "titel": "Calcium, Querbrücken und Gleitfilamente",
+      "bild": "sarkomer",
+      "phasen": [
+        {
+          "name": "Ruhe",
+          "text": "Tropomyosin verdeckt Myosin-Bindungsstellen am Aktin. Calcium liegt vorwiegend im sarkoplasmatischen Retikulum."
+        },
+        {
+          "name": "Calciumfreisetzung",
+          "text": "Das Aktionspotential im T-Tubulus aktiviert Cav1.1. Die Kopplung an RyR1 öffnet den Freisetzungskanal im sarkoplasmatischen Retikulum. Ca²⁺ bindet an Troponin C und Tropomyosin gibt Bindungsstellen frei."
+        },
+        {
+          "name": "Querbrücke bindet",
+          "text": "Der vorgespannte Myosinkopf trägt ADP und anorganisches Phosphat und bindet nun an Aktin."
+        },
+        {
+          "name": "Kraftschlag",
+          "text": "Myosin zieht das Aktin zur Sarkomermitte. Phosphat und ADP werden abgegeben. Die Z-Scheiben nähern sich, während die Filamentlängen und die A-Bande gleich bleiben."
+        },
+        {
+          "name": "ATP löst die Bindung",
+          "text": "Neu gebundenes ATP trennt Myosin von Aktin. Die Hydrolyse spannt den Kopf erneut vor. Bei erhöhtem Ca²⁺ kann er wieder binden."
+        },
+        {
+          "name": "Relaxation",
+          "text": "SERCA transportiert Ca²⁺ zurück ins Retikulum. Tropomyosin deckt die Bindungsstellen ab. Die Querbrückenzyklen enden."
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "OpenStax Anatomy and Physiology 2e",
+          "fundstelle": "§ 10.3, Abb. 10.8–10.11 · Erregungs-Kontraktions-Kopplung und Filamentgleiten",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+        },
+        {
+          "werk": "Calcium-release channels: structure and function of IP₃ receptors and ryanodine receptors",
+          "fundstelle": "Skeletal muscle excitation-contraction coupling · Cav1.1 und RyR1",
+          "url": "https://doi.org/10.1152/physrev.00033.2020"
+        }
+      ],
+      "einordnung": "Ein einzelner Querbrückenzyklus steht für viele asynchrone Myosinköpfe. Das Diagramm zeigt die relative Verschiebung der Filamente."
+    },
+    "knochenumbau": {
+      "titel": "Knochenumbau in einer lokalen Umbaueinheit",
+      "bild": "knochen",
+      "phasen": [
+        {
+          "name": "Aktivierung",
+          "text": "Osteoklastenvorläufer reifen an einer lokal freigelegten Knochenoberfläche."
+        },
+        {
+          "name": "Resorption",
+          "text": "Osteoklasten säuern die abgedichtete Zone an. Mineral löst sich, die organische Matrix wird abgebaut. Eine Resorptionslakune entsteht.",
+          "zeitfenster": "Dauer etwa 2–4 Wochen"
+        },
+        {
+          "name": "Umkehr",
+          "text": "Mononukleäre Zellen bereiten den Boden der Lakune vor. Osteoblastenvorläufer werden rekrutiert."
+        },
+        {
+          "name": "Formation und Mineralisation",
+          "text": "Osteoblasten füllen die Lakune mit Osteoid. Dahinter reift und mineralisiert die neu gebildete Matrix.",
+          "zeitfenster": "Bildung und Füllung etwa 4–6 Monate"
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "Bart Clarke, Normal Bone Anatomy and Physiology",
+          "fundstelle": "Bone Remodeling · 2–4 Wochen Resorption",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3152283/"
+        },
+        {
+          "werk": "Drugs Used to Treat Osteoporosis",
+          "fundstelle": "Bone Remodeling · 4–6 Monate Formation und Füllung der Resorptionslakune",
+          "url": "https://doi.org/10.1359/JBMR.041114"
+        },
+        {
+          "werk": "U.S. Surgeon General, Bone Health and Osteoporosis",
+          "fundstelle": "The Basics of Bone in Health and Disease · Umkehrphase",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK45504/"
+        }
+      ],
+      "einordnung": "Die Zeitspannen beziehen sich auf die jeweiligen Phasen. Der Player zeigt ihre Reihenfolge in Zeitraffung."
+    }
+  }
+}

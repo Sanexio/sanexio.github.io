@@ -1,0 +1,475 @@
+{
+  "organsysteme": [
+    "bewegungsapparat"
+  ],
+  "id": "muskelfasertypen",
+  "gewebe": "muskel",
+  "label": "Muskelfasertypen und Ermüdung",
+  "form": "Kombination",
+  "beziehungsart": "Zeitkurve",
+  "begruendung": "Typ I verkürzt sich langsam und hält wiederholte Arbeit mit hoher oxidativer Kapazität länger aufrecht. Typ IIa verkürzt sich schneller und kombiniert oxidative und glykolytische Bereitstellung. Typ IIx ist schnell und bei intensiver Wiederholung besonders ermüdbar.",
+  "formel": "Typ I → Typ IIa → Typ IIx · zunehmende typische Verkürzungsgeschwindigkeit",
+  "einordnung": "Typ I mit langsamer Myosin-Schwerkette arbeitet langsam und ausdauernd. Typ IIa mit MyHC-IIa verkürzt sich schneller und verbindet oxidative mit glykolytischer Energiebereitstellung. Typ IIx mit MyHC-IIx verkürzt sich am schnellsten und ist bei wiederholter hoher Belastung besonders ermüdbar. In histochemischen und elektronenmikroskopischen Präparaten des menschlichen Quadrizeps lagen Kapillarversorgung pro Faserfläche und Mitochondriengehalt bei Typ I am höchsten, bei Typ IIa dazwischen und bei der historisch als IIB gefärbten schnellen Gruppe am niedrigsten. Die Färbung trennt reine IIx-Fasern und Mischfasern nicht entsprechend einer heutigen Myosin-Typisierung. Für maximal isometrisch aktivierte menschliche Einzelfasern wurde der myofibrilläre ATP-Umsatz aus Messungen an permeabilisierten Fasern auf 35 °C hochgerechnet: Typ I 6,5, Typ IIa 17,6 und Typ IIx 26,6 mmol pro kg Trockenmasse und Sekunde. In vivo lagen die Zuckungszeiten vom Stimulationsbeginn bis zur maximalen optisch erfassten Sarkomerverschiebung einzelner motorischer Einheiten beim Menschen im Vastus lateralis bei 40–218 ms und im Soleus bei 64–251 ms. Diese Einheiten wurden keinem reinen Myosin-Typ zugeordnet. Vergleichbare Zuckungszeiten getrennt nach I, IIa und IIx sind in diesen Humanmessungen daher nicht belegt. In menschlichen Soleusproben überwog Typ I mit 67–95 % der Fasern. Im menschlichen Rectus femoris überwog in einer Autopsieserie Typ II insgesamt. Die Studie trennt seinen Anteil nicht in IIa und IIx. Die IMP-Befunde nach maximaler dynamischer Belastung stammen dagegen aus Biopsien des menschlichen Vastus lateralis. Kreatinphosphat sank in allen untersuchten Gruppen, ATP nur in Typ-II-Fasern, besonders in den IIx-haltigen Mischfasern IIa/x und IIx/a. Aus diesen Einzelbefunden lässt sich kein prozentualer Beitrag der Fasertypen zur Ermüdung des gesamten Muskels ableiten.",
+  "einordnung_quellen": [
+    {
+      "werk": "Schiaffino und Reggiani (2011), Fiber Types in Mammalian Skeletal Muscles",
+      "fundstelle": "Abschnitte zu Myosinisoformen, mechanischen Eigenschaften und Stoffwechsel, hochgerechneter myofibrillärer ATP-Umsatz bei maximaler Isometrie",
+      "url": "https://journals.physiology.org/doi/full/10.1152/physrev.00031.2010",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Ingjer (1979), Capillary supply and mitochondrial content of different skeletal muscle fiber types in untrained and endurance-trained men",
+      "fundstelle": "Abstract, flächenbezogene Kapillarversorgung und ultrastruktureller Mitochondriengehalt im humanen Quadrizeps",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/421683/",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Murach et al. (2020), Fiber typing human skeletal muscle with fluorescent immunohistochemistry",
+      "fundstelle": "Einleitung und Methodenvergleich, reine MyHC-IIx- und Hybridfasern",
+      "url": "https://journals.physiology.org/doi/10.1152/japplphysiol.00624.2019",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Sanchez et al. (2015), In Vivo Imaging of Human Sarcomere Twitch Dynamics in Individual Motor Units",
+      "fundstelle": "Ergebnisse zu Zuckungszeiten und Abb. 3D, Vastus lateralis und Soleus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5920519/",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Pilegaard et al. (1999), Distribution of the lactate/H+ transporter isoforms MCT1 and MCT4 in human skeletal muscle",
+      "fundstelle": "Ergebnisse und Tabelle 2, Fasertypanteile im menschlichen Soleus",
+      "url": "https://journals.physiology.org/doi/10.1152/ajpendo.1999.276.5.E843",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Jennekens et al. (1971), Data on the distribution of fibre types in five human limb muscles",
+      "fundstelle": "Abstract, Typ I unter 50 % im Rectus femoris menschlicher Autopsiepräparate",
+      "url": "https://doi.org/10.1016/0022-510X(71)90215-2",
+      "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Karatzaferi et al. (2001), Metabolic changes in single human muscle fibres during brief maximal exercise",
+      "fundstelle": "Methoden zur Biopsie des Vastus lateralis und Tabelle 1, ATP, PCr und IMP nach Belastung",
+      "url": "https://doi.org/10.1113/eph8602223",
+      "abrufdatum": "2026-12-26"
+    }
+  ],
+  "messwerte": [
+    {
+      "id": "maximalbelastung",
+      "label": "Dauer der maximalen Belastung im Faserversuch",
+      "einheit": "s",
+      "normalwert": 10,
+      "bereich": {
+        "min": 10,
+        "max": 10,
+        "bezug": "Dynamische Maximalbelastung mit anschließender Einzel­faseranalyse.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Karatzaferi et al. (2001), Metabolic changes in single human muscle fibres during brief maximal exercise",
+        "fundstelle": "Abstract und Tabelle 1, Metabolite nach maximaler dynamischer Belastung",
+        "url": "https://doi.org/10.1113/eph8602223",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Die Protokolldauer war für den Vergleich vorgegeben."
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "imp-iiax",
+      "label": "IMP nach Belastung in Mischfasern IIa/x",
+      "einheit": "mmol/kg Trockenmasse",
+      "normalwert": 16,
+      "bereich": {
+        "min": 15,
+        "max": 17,
+        "bezug": "Mittelwert und Band von einem Standardfehler. IMP zeigt hier einen erhöhten Umsatz von Adeninnukleotiden an.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Karatzaferi et al. (2001), Metabolic changes in single human muscle fibres during brief maximal exercise",
+        "fundstelle": "Abstract und Tabelle 1, Metabolite nach maximaler dynamischer Belastung",
+        "url": "https://doi.org/10.1113/eph8602223",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Die Belastung erhöhte IMP in den schnellen Fasern."
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel"
+        }
+      ]
+    },
+    {
+      "id": "imp-iixa",
+      "label": "IMP nach Belastung in Mischfasern IIx/a",
+      "einheit": "mmol/kg Trockenmasse",
+      "normalwert": 18,
+      "bereich": {
+        "min": 14,
+        "max": 22,
+        "bezug": "Mittelwert und Band von einem Standardfehler. Die Proben dieser Gruppe enthielten beide schnellen Myosinisoformen.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Karatzaferi et al. (2001), Metabolic changes in single human muscle fibres during brief maximal exercise",
+        "fundstelle": "Abstract und Tabelle 1, Metabolite nach maximaler dynamischer Belastung",
+        "url": "https://doi.org/10.1113/eph8602223",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "Die Gruppenmittel dienen als Protokollbefund und liefern keine feste Ermüdungszeit."
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "myosinprofil",
+      "label": "Von der Myosinisoform zur Fasermechanik",
+      "reiz": "Eine isolierte Muskelfaser wird aktiviert.",
+      "rezeptor": null,
+      "signalweg": "Die langsame und die schnellen Myosinisoformen haben unterschiedliche mechanische Eigenschaften.",
+      "antwort": "Schnelle Fasern erreichen in den Versuchen höhere Verkürzungsgeschwindigkeiten als langsame Fasern.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Bottinelli et al. (1996), Force-velocity properties of human skeletal muscle fibres",
+        "fundstelle": "Abstract, Myosinisoformen und Verkürzungsgeschwindigkeit",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8887767/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel"
+        }
+      ]
+    },
+    {
+      "id": "energiestatus",
+      "label": "Stoffwechsel bei hoher Beanspruchung",
+      "reiz": "Kurze maximale dynamische Arbeit.",
+      "rezeptor": null,
+      "signalweg": "Der ATP-Bedarf steigt. Kreatinphosphat fällt in allen untersuchten Fasertypen.",
+      "antwort": "Der stärkste ATP-Abfall wurde in schnelleren Fasern mit IIx-Myosin beobachtet.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Karatzaferi et al. (2001), Metabolic changes in single human muscle fibres during brief maximal exercise",
+        "fundstelle": "Abstract und Tabelle 1, Metabolite nach maximaler dynamischer Belastung",
+        "url": "https://doi.org/10.1113/eph8602223",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Gerader Oberschenkelmuskel"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Gerader Oberschenkelmuskel": [
+      "kms2:muscle:2614:L",
+      "kms2:muscle:2614:R",
+      "female:node:415",
+      "female:node:418"
+    ]
+  },
+  "katalogluecken": [
+    "Muskelfasertypen I, IIa und IIx"
+  ],
+  "molekularkette": {
+    "label": "Verkürzungsgeschwindigkeit bei maximaler Leistung von Typ I und Typ IIa",
+    "einordnung": "Die Hill-Hyperbel vergleicht Skelettmuskel-Einzelfasern mit MyHC-I und MyHC-IIa aus dem Quadrizeps gesunder junger Männer. Die Fasern wurden chemisch permeabilisiert und maximal aktiviert. Im Modell liegt das Leistungsmaximum von Typ IIa bei etwa der dreifachen Verkürzungsgeschwindigkeit von Typ I. Unabhängig davon lag die gemessene mittlere Spitzenleistung pro Faservolumen bei 1,99 W/L für Typ I und 6,92 W/L für Typ IIa. MyHC-IIx und Mischfasern waren in diesem Vergleich nicht enthalten. Die Studie erlaubt keine Aufteilung der Leistung des ganzen Muskels nach Fasertyp. In maximal isometrisch aktivierten, permeabilisierten menschlichen Einzelfasersegmenten des Vastus lateralis bei 20 °C betrug der gesamte ATP-Umsatz in der Messreihe BDM plus Triton 112 ± 5 µM/s bei Typ I, 227 ± 18 µM/s bei Typ IIa und 309 ± 46 µM/s bei Typ IIx (Mittelwert ± SEM, IIx in der Studie als IIB bezeichnet, nur zwei IIx-Fasern).\n\nIn adulten menschlichen Skelettmuskelfasern bildet das von ACTA1 kodierte α-Aktin das dünne Filament als gemeinsamen Bindungspartner der Myosinmotoren. Die langsame Myosin-Schwerkette in Typ I ist MYH7, in Typ IIa dominiert MYH2 und in Typ IIx MYH1. Johnson et al. geben für gereinigte rekombinante Motordomänen menschlicher Myosin-Schwerketten auf gemeinsame Pufferbedingungen bezogene aktinaktivierte ATPase-Umsatzzahlen von 5,94 s⁻¹ für MYH7, 26,4 s⁻¹ für MYH2 und 32,9 s⁻¹ für MYH1 (IIx/IId). Diese Raten beschreiben den katalytischen Umsatz einzelner Motordomänen im biochemischen Assay. Der oben angegebene volumetrische ATP-Umsatz der permeabilisierten Fasersegmente umfasst mehrere ATP-verbrauchende Prozesse. In derselben Messreihe entfielen auf die Actomyosin-ATPase 43 ± 4, 132 ± 14 und 108 ± 13 µM/s und auf die ATPase des sarkoplasmatischen Retikulums 54 ± 4, 66 ± 8 und 169 ± 42 µM/s, jeweils für Typ I, IIa und IIx (Mittelwert ± SEM). Der Anteil von ACTA1 oder einer einzelnen Myosinisoform an der Spitzenleistung des gesamten Muskels wurde damit nicht gemessen. In situ hybridisierte menschliche Muskelschnitte ordnen die historisch als IIB gefärbten Fasern dem IIx-Programm zu. Das von MYH4 kodierte IIb-Protein ist im adulten menschlichen Extremitätenmuskel keine reguläre Fasertyp-Isoform. Im menschlichen Vastus lateralis wurde dennoch MYH4-Transkription nachgewiesen. In adultem weißem Gastrocnemius der Ratte ist IIb dagegen eine dominante Proteinisoform.\n\nIm sarkoplasmatischen Retikulum pumpen SERCA-Isoformen Kalzium zurück. In Einzelfaser-Westernblots aus menschlichen Muskelbiopsien überwog SERCA2a in langsamen und SERCA1a in schnellen Fasern. Beide Isoformen konnten in einzelnen Fasern gemeinsam vorkommen. Die Blots geben keinen isoformspezifischen Anteil des Kalziumrücktransports und keinen Anteil an der berechneten Geschwindigkeit an. Calcineurin und NFAT regulieren das langsame Faserprogramm. In vivo transfizierte Rattenmuskeln zeigten nach langsamem Aktivitätsmuster eine NFAT-abhängige Förderung der langsamen Myosinexpression. Bei transgenen Mäusen förderte muskuläre PGC-1α-Expression in normalerweise schnellen Muskeln ein langsameres und oxidativeres Programm mit erhöhter Expression mitochondrialer Stoffwechselgene. PGC-1α fördert mitochondriale Biogenese, ist dafür aber in Maus-Knockout-Experimenten nicht zwingend erforderlich. Die Nagerexperimente belegen regulatorische Beiträge. Ein quantitativer Anteil von Calcineurin–NFAT oder PGC-1α am menschlichen Leistungsunterschied ist daraus nicht ableitbar.\n\nIn histochemischen und elektronenmikroskopischen Präparaten des menschlichen Quadrizeps war die Kapillarversorgung pro Faserfläche bei Typ I am höchsten und bei der historisch als IIB gefärbten Gruppe am niedrigsten, IIa lag dazwischen. Die Kapillarversorgung hing eng mit dem Mitochondriengehalt zusammen. Eine separate Quantifizierung für molekular typisierte reine IIx-Fasern liefert diese Histochemie nicht. Nach kurzer maximaler dynamischer Belastung sank der ATP-Gehalt in menschlichen Vastus-lateralis-Biopsien bei IIa und besonders in den IIx-haltigen Mischfasern, während sich bei Typ I kein signifikanter Rückgang zeigte. Der Anteil einzelner Fasertypen am gesamten Kraft- oder Leistungsverlust folgt daraus nicht. Histochemisch überwog Typ I im menschlichen Soleus mit 70 % langsam zuckenden Fasern im Autopsiematerial. Im menschlichen Rectus femoris überwog in einer anderen Autopsieserie Typ II insgesamt, ohne Aufteilung in IIa und IIx. In vivo lagen die optisch gemessenen Zeiten vom Reiz bis zum Maximum der Sarkomerverkürzung einzelner motorischer Einheiten beim Menschen im Soleus bei 64–251 ms und im Vastus lateralis bei 40–218 ms. Die Einheiten wurden dort keiner Myosinisoform zugeordnet. Vergleichbare Zuckungszeiten für Typ I, IIa und IIx einzeln sind mit diesen Messungen nicht belegt.",
+    "einordnung_quellen": [
+      {
+        "werk": "Gilliver et al. (2009), Experimental Physiology",
+        "fundstelle": "Abstract, Methods und Tabelle 1, Kraft-Geschwindigkeits-Fit und Spitzenleistung der menschlichen Einzelfasern",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19638363/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Szentesi et al. (2001), Journal of Physiology",
+        "fundstelle": "Methods, Results und Tabelle 2, Zeilen Total, AM und SR ATPase, Spalten BDM plus Triton, und Zuordnung der humanen IIB- zur IIX-Isoform",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2278479/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Ingjer (1979), European Journal of Applied Physiology and Occupational Physiology",
+        "fundstelle": "Abstract, flächenbezogene Kapillarversorgung und ultrastruktureller Mitochondriengehalt",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/421683/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Karatzaferi et al. (2001), Experimental Physiology",
+        "fundstelle": "Abstract, Methoden und Tabelle 1, humaner Vastus lateralis vor und nach maximaler Belastung",
+        "url": "https://doi.org/10.1113/eph8602223",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Edgerton, Smith und Simpson (1975), Histochemical Journal",
+        "fundstelle": "Abstract, histochemische Faserverteilung in menschlichen Autopsiepräparaten des Soleus",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/123895/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Jennekens, Tomlinson und Walton (1971), Journal of the Neurological Sciences",
+        "fundstelle": "Abstract, histochemische Typ-I/II-Verteilung im Rectus femoris menschlicher Autopsiepräparate",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0022510X71902152",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Sanchez et al. (2015), Neuron",
+        "fundstelle": "Results, Abb. 3D und Definition von t_c, optische Messung einzelner humaner motorischer Einheiten in vivo",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5920519/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Nowak et al. (1999), Nature Genetics",
+        "fundstelle": "Abstract und Abb. 4: menschliches Skelettmuskel-α-Aktin (ACTA1) im dünnen Filament und Interaktion mit Myosin",
+        "url": "https://www.nature.com/articles/ng1099_208",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Smerdu et al. (1994), American Journal of Physiology – Cell Physiology",
+        "fundstelle": "Abstract und Results: In-situ-Hybridisierung humaner Muskelschnitte, langsame, IIa- und IIx-Transkripte, historische IIB-Färbung",
+        "url": "https://doi.org/10.1152/ajpcell.1994.267.6.C1723",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Johnson et al. (2019), Journal of Biological Chemistry",
+        "fundstelle": "Tabellen 1 und 2: Zuordnung der humanen MYH-Gene und aktinaktivierte ATPase-Umsatzzahlen der rekombinanten S1-Motordomänen",
+        "url": "https://doi.org/10.1074/jbc.RA119.009825",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Pandorf et al. (2020), American Journal of Physiology – Cell Physiology",
+        "fundstelle": "Methods, Discussion und Abb. 5–6: MYH4-Transkription in menschlichen Vastus-lateralis-Biopsien und Abgrenzung zum IIb-Protein",
+        "url": "https://doi.org/10.1152/ajpcell.00166.2018",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Rinaldi et al. (2008), American Journal of Physiology – Regulatory, Integrative and Comparative Physiology",
+        "fundstelle": "Einleitung: Dominanz von IIb-Myosin auf Protein- und mRNA-Ebene im weißen medialen Gastrocnemius der adulten Ratte",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2494810/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Fajardo et al. (2013), PLOS ONE",
+        "fundstelle": "Methods und Abb. 3: SERCA1a und SERCA2a im Westernblot isolierter menschlicher Muskelfasern",
+        "url": "https://doi.org/10.1371/journal.pone.0084304",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "McCullagh et al. (2004), Proceedings of the National Academy of Sciences",
+        "fundstelle": "Abstract und Results: NFAT-Reporter und Blockade der Calcineurin-abhängigen NFAT-Aktivierung in adulten und regenerierenden Rattenmuskeln",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC489979/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Lin et al. (2002), Nature",
+        "fundstelle": "Abstract und Results: oxidatives und langsames Faserprogramm nach muskulärer PGC-1α-Expression in transgenen Mäusen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12181572/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Leone et al. (2005), Cell Metabolism",
+        "fundstelle": "Abstract und Results: Effekte der PGC-1α-Deletion bei Mäusen auf mitochondriale Funktion und Biogenese",
+        "url": "https://doi.org/10.1016/j.cmet.2005.03.002",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "vSlow",
+        "label": "Unbelastete Verkürzungsgeschwindigkeit Typ I",
+        "einheit": "Faserlängen/s",
+        "beispiel": 0.37,
+        "bereich": {
+          "min": 0.2,
+          "max": 0.51,
+          "art": "studie",
+          "bezug": "Mittelwert und Spannweite menschlicher Typ-I-Fasern, Tabelle 1."
+        },
+        "quelle": {
+          "werk": "Gilliver et al. (2009), Experimental Physiology",
+          "fundstelle": "Tabelle 1, Methods, Kraft-Geschwindigkeits-Fit und gemessene Spannweiten",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1113/expphysiol.2009.048314#page=4",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "aSlow",
+        "label": "Hill-Krümmungsparameter a/P₀ Typ I",
+        "einheit": "1",
+        "beispiel": 0.06,
+        "bereich": {
+          "min": 0.039,
+          "max": 0.115,
+          "art": "studie",
+          "bezug": "Mittelwert und Spannweite menschlicher Typ-I-Fasern, Tabelle 1."
+        },
+        "quelle": {
+          "werk": "Gilliver et al. (2009), Experimental Physiology",
+          "fundstelle": "Tabelle 1, Methods, Kraft-Geschwindigkeits-Fit und gemessene Spannweiten",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1113/expphysiol.2009.048314#page=4",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "vFast",
+        "label": "Unbelastete Verkürzungsgeschwindigkeit Typ IIa",
+        "einheit": "Faserlängen/s",
+        "beispiel": 0.95,
+        "bereich": {
+          "min": 0.53,
+          "max": 1.19,
+          "art": "studie",
+          "bezug": "Mittelwert und Spannweite menschlicher Typ-IIa-Fasern, Tabelle 1."
+        },
+        "quelle": {
+          "werk": "Gilliver et al. (2009), Experimental Physiology",
+          "fundstelle": "Tabelle 1, Methods, Kraft-Geschwindigkeits-Fit und gemessene Spannweiten",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1113/expphysiol.2009.048314#page=4",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "aFast",
+        "label": "Hill-Krümmungsparameter a/P₀ Typ IIa",
+        "einheit": "1",
+        "beispiel": 0.1,
+        "bereich": {
+          "min": 0.074,
+          "max": 0.159,
+          "art": "studie",
+          "bezug": "Mittelwert und Spannweite menschlicher Typ-IIa-Fasern, Tabelle 1."
+        },
+        "quelle": {
+          "werk": "Gilliver et al. (2009), Experimental Physiology",
+          "fundstelle": "Tabelle 1, Methods, Kraft-Geschwindigkeits-Fit und gemessene Spannweiten",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1113/expphysiol.2009.048314#page=4",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "slow",
+        "label": "Geschwindigkeit bei maximaler Leistung Typ I",
+        "einheit": "Faserlängen/s",
+        "beispiel": 0.07111044957559685,
+        "bereich": {
+          "min": 0.04,
+          "max": 0.1,
+          "art": "studie",
+          "bezug": "Publizierte Spannweite der Vopt-Werte menschlicher Typ-I-Fasern, Tabelle 1."
+        },
+        "quelle": {
+          "werk": "Gilliver et al. (2009), Experimental Physiology",
+          "fundstelle": "Tabelle 1, Methods, Kraft-Geschwindigkeits-Fit und gemessene Spannweiten",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1113/expphysiol.2009.048314#page=4",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "fast",
+        "label": "Geschwindigkeit bei maximaler Leistung Typ IIa",
+        "einheit": "Faserlängen/s",
+        "beispiel": 0.220079355083763,
+        "bereich": {
+          "min": 0.13,
+          "max": 0.27,
+          "art": "studie",
+          "bezug": "Publizierte Spannweite der Vopt-Werte menschlicher Typ-IIa-Fasern, Tabelle 1."
+        },
+        "quelle": {
+          "werk": "Gilliver et al. (2009), Experimental Physiology",
+          "fundstelle": "Tabelle 1, Methods, Kraft-Geschwindigkeits-Fit und gemessene Spannweiten",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1113/expphysiol.2009.048314#page=4",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Die langsame schwere Myosinkette (MYH7, P12883) bildet im Sarkomer dicke Filamente.",
+        "quelle": {
+          "werk": "UniProtKB P12883",
+          "fundstelle": "Function, MYH7",
+          "url": "https://www.uniprot.org/entry/Q2M1Y6",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Die schnelle schwere Myosinkette Myosin-2 (MYH2, Q9UKX2) stellt die Motoren der Typ-IIa-Faser.",
+        "quelle": {
+          "werk": "UniProtKB Q9UKX2",
+          "fundstelle": "Protein und Gen, MYH2",
+          "url": "https://www.uniprot.org/uniprot/Q9UKX2",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Die schwere Myosinkette unterscheidet in den menschlichen Faserproben die langsame Isoform von der schnellen IIa-Isoform.",
+        "quelle": {
+          "werk": "Sonne et al. (2023), Abnormal myosin post-translational modifications and ATP turnover time associated with human congenital myopathy-related RYR1 mutations",
+          "fundstelle": "Methods, MHC-Isoformen der humanen Fasern",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10909445/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Die Motoren ziehen bei Aktivierung an dünnen Filamenten mit Skelettmuskel-α-Aktin (ACTA1, P68133). Die Faser verkürzt sich unter Last.",
+        "quelle": {
+          "werk": "UniProtKB P68133",
+          "fundstelle": "Function, ACTA1",
+          "url": "https://www.uniprot.org/uniprot/P68133",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Mit q = a/P₀ lautet die Hill-Beziehung F(v)/P₀ = q × (Vmax − v) / (q × Vmax + v). Aus dem Maximum von F(v) × v folgt je Fasertyp Vopt = Vmax × (√(q × (1 + q)) − q).",
+        "quelle": {
+          "werk": "Gilliver et al. (2009), Experimental Physiology",
+          "fundstelle": "Tabelle 1, Methods, Kraft-Geschwindigkeits-Fit und gemessene Spannweiten",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1113/expphysiol.2009.048314#page=4",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "motorische-endplatte",
+        "zelltyp": "muskelfaser",
+        "label": "Adulte Skelettmuskelfaser",
+        "rolle": "ACTA1 bildet die dünnen Filamente als gemeinsame Bindungspartner der Myosinmotoren.",
+        "molekuele": [
+          "ACTA1"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Gerader Oberschenkelmuskel",
+        "ta2": "TA2:2614",
+        "ziel": "kms2:muscle:2614:L"
+      }
+    ],
+    "regler": "vSlow"
+  }
+}

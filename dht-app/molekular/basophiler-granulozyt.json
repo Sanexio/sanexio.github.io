@@ -1,0 +1,238 @@
+{
+  "id": "basophiler-granulozyt",
+  "titel": "Blut · Basophiler Granulozyt",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "basophiler-granulozyt",
+      "name": "Basophiler Granulozyt",
+      "praeparat_id": "blutausstrich-thrombozyten",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "HDC (Histaminprogramm)",
+        "FCER1A",
+        "IL3RA"
+      ],
+      "funktion": "Setzt bei Aktivierung Histamin und weitere Mediatoren frei und wirkt bei Typ-2- und allergischen Antworten mit.",
+      "molekuel_ids": [
+        "HDC",
+        "fcer1a",
+        "ms4a2",
+        "fcer1g",
+        "syk"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Zytosol",
+      "funktion": "Bildet Histamin durch Decarboxylierung von L-Histidin.",
+      "zelltyp_ids": [
+        "basophiler-granulozyt"
+      ],
+      "molekuel_ids": [
+        "HDC"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "HDC",
+      "name": "Histidindecarboxylase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Bildet Histamin durch Decarboxylierung von L-Histidin.",
+      "lokalisation": "Zytosol",
+      "hgnc_symbol": "HDC",
+      "hgnc_id": "HGNC:4855",
+      "uniprot_id": "P19113",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "DCHS_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P19113.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P19113"
+    },
+    {
+      "id": "fcer1a",
+      "name": "FcεRI α-Kette",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "Die FcεRI-α-Kette bindet IgE an der Oberfläche des Basophilen und ermöglicht die Aktivierung durch quervernetzende Antigene.",
+      "hgnc_symbol": "FCER1A",
+      "hgnc_id": "HGNC:3609",
+      "uniprot_id": "P12319",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "FCERA_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P12319.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P12319"
+    },
+    {
+      "id": "ms4a2",
+      "name": "FcεRI β-Kette",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "Die β-Kette verstärkt im Basophilen das Signal des durch IgE-gebundenes Antigen quervernetzten FcεRI.",
+      "hgnc_symbol": "MS4A2",
+      "hgnc_id": "HGNC:7316",
+      "uniprot_id": "Q01362",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "FCERB_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q01362.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q01362"
+    },
+    {
+      "id": "fcer1g",
+      "name": "FcεRI γ-Kette",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "Die γ-Kette des FcεRI stellt im Basophilen ITAM-Motive für die frühe Signalübertragung nach Rezeptorquervernetzung bereit.",
+      "hgnc_symbol": "FCER1G",
+      "hgnc_id": "HGNC:3611",
+      "uniprot_id": "P30273",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "FCERG_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P30273.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P30273"
+    },
+    {
+      "id": "syk",
+      "name": "Spleen-Tyrosinkinase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "lokalisation": "Zytoplasma",
+      "funktion": "SYK bindet im Basophilen an phosphorylierte ITAMs des FcεRI-Komplexes und leitet das Degranulationssignal weiter.",
+      "hgnc_symbol": "SYK",
+      "hgnc_id": "HGNC:11491",
+      "uniprot_id": "P43405",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "KSYK_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P43405.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P43405"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Granuläres Histamin",
+      "rolle": "Synthetisiertes Histamin kann in Granula gespeichert und bei Aktivierung freigesetzt werden."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Histamin-Biosynthese",
+      "quellen": [
+        {
+          "werk": "Single-Cell Omics Analysis of Human Basophils Reveals Two Transcriptionally Distinct Populations",
+          "fundstelle": "Zirkulierende humane Basophile, Einzelzell- und Oberflächenprofil",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256280/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P19113 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P19113.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "HDC",
+          "nach": "zellantwort",
+          "wirkung": "Synthetisiertes Histamin kann in Granula gespeichert und bei Aktivierung freigesetzt werden.",
+          "zellkontext": "Basophiler Granulozyt"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Granulocytus basophilicus",
+    "herkunftsgewebe": "Seltener zirkulierender Granulozyt mit stark basophilen Granula. Für Blutzellen besteht kein eigenes Gewebeprofil.",
+    "stoffwechselwege": [
+      {
+        "name": "Histidindecarboxylierung",
+        "beschreibung": "HDC bildet aus Histidin und unter CO₂-Abgabe Histamin. Pyridoxalphosphat ist der Cofaktor.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P19113 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P19113.json"
+        }
+      },
+      {
+        "name": "Aktivierungsabhängige Sekretion",
+        "beschreibung": "Basophile sind zirkulierende, granuläre Effektorzellen, deren Aktivierung die Abgabe gespeicherter Mediatoren auslöst.",
+        "quelle": {
+          "werk": "Single-Cell Omics Analysis of Human Basophils Reveals Two Transcriptionally Distinct Populations",
+          "fundstelle": "Zirkulierende humane Basophile, Einzelzell- und Oberflächenprofil",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256280/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "In welchem Kompartiment findet man reife Basophile typischerweise bei der Differenzialzählung?",
+        "antwort": "Im peripheren Blut.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256280/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Was kodiert HDC?",
+        "antwort": "Histidindecarboxylase.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P19113.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Welches Substrat liefert das Gerüst für Histamin?",
+        "antwort": "L-Histidin.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P19113.json"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wie unterscheiden sich Basophiler und Mastzelle beim üblichen Aufenthaltsort?",
+        "antwort": "Basophile zirkulieren im Blut. Reife Mastzellen sind überwiegend gewebeständig.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256280/"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Beweist ein HDC-positiver Zellbefund im Gewebe eine Basophilenidentität?",
+        "antwort": "Histidindecarboxylase stützt die Histaminsynthese. Zellidentität erfordert weitere Marker und die Morphologie.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P19113.json"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Welcher Teil der Histaminantwort ist bei akut ausgelöster Degranulation unmittelbar betroffen?",
+        "antwort": "Die Freisetzung bereits in Granula gespeicherten Histamins.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256280/"
+      }
+    ]
+  }
+}

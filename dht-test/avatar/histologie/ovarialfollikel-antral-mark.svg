@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="905" height="197" viewBox="0 0 905 197" role="img" aria-label="Granulosa am Antrum des Schweinefollikels">
+  <defs>
+    <filter id="he-saettigung" color-interpolation-filters="sRGB">
+      <feColorMatrix type="saturate" values="0.84"/>
+    </filter>
+  </defs>
+  <image filter="url(#he-saettigung)" href="ovarialfollikel-antral-he.png" width="905" height="197"/>
+  <circle id="granulosa" cx="470" cy="106" r="27" fill="none" stroke="#184f69" shape-rendering="crispEdges" stroke-width="6"/>
+  <text x="511" y="133" font-family="system-ui,sans-serif" font-size="24" font-weight="650" fill="#392b27" stroke="white" stroke-width="4" paint-order="stroke">Granulosa</text>
+</svg>

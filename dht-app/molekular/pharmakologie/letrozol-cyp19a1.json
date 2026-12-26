@@ -1,0 +1,64 @@
+{
+  "wirkstoff": {
+    "name": "Letrozol",
+    "inn": "letrozole",
+    "chembl_id": "CHEMBL1444",
+    "atc": "L02BG04",
+    "atc_quelle": "https://atcddd.fhi.no/atc_ddd_index/?code=L02BG04&showdescription=no"
+  },
+  "ziel": {
+    "uniprot_id": "P11511",
+    "gen": "CYP19A1",
+    "kandidat_ref": "DHTMOL5/ergebnis/kandidaten/ovarialfollikel/kandidat.json"
+  },
+  "mechanismus": "Reversibler nichtsteroidaler Aromatase-Inhibitor",
+  "bindungsort": "Hämnahes aktives Zentrum der Aromatase; die Triazolgruppe vermittelt die Wechselwirkung mit dem Häm-Eisen.",
+  "mechanismus_quelle": {
+    "kennung": "10.1007/s10549-007-9696-3",
+    "url": "https://doi.org/10.1007/s10549-007-9696-3",
+    "fundstelle": "Mechanism of action, nichtsteroidale Aromatasehemmer"
+  },
+  "effekt_signalweg": {
+    "id": "zweizell",
+    "schritt_nr": 8,
+    "effekt": "Hemmt die Aromatisierung von Androstendion zu Östron im Granulosazell-Zweig."
+  },
+  "effekt_physiologie": "Die lokale Östrogenbildung aus Androgenvorstufen nimmt ab.",
+  "beziehungsart": "Sättigung",
+  "zuordnung": "Bei festem Substrat und gegebenem Protokoll nähert sich die Enzymhemmung mit steigender Inhibitorkonzentration einem Plateau.",
+  "kinetik": {
+    "modell": "hill_hemmung",
+    "ic50_oder_ec50": {
+      "typ": "IC50",
+      "wert": 18.0,
+      "einheit": "nM",
+      "herkunft": "Mensch, Plazentamikrosomen"
+    },
+    "n": 1,
+    "n_quelle": "Fachtext, Abschnitt Normierung: n = 1 als Ein-Stellen-Lehrannahme, kein Messwert.",
+    "quelle": {
+      "kennung": "CHEMBL1787614",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/assay/CHEMBL1787614.json",
+      "fundstelle": "Aktivität 6219414, Androstendion-Aromatisierung, Durchfluss-Szintillometrie"
+    },
+    "messgroesse": "Hemmung der Aromatisierung im mikrosomalen Assay.",
+    "grenze": "Das Präparat stammt aus der Plazenta. Die IC50 ist substratabhängig und weder Km noch eine gemessene Follikelantwort."
+  },
+  "rechenbeispiele": [
+    {
+      "faktor": 0.1,
+      "konzentration": 1.8,
+      "einheit": "nM",
+      "anteil": 0.09090909090909091,
+      "quelle": "Normierung im Fachtext und Kennwert mit Quelle unter kinetik."
+    },
+    {
+      "faktor": 10,
+      "konzentration": 180.0,
+      "einheit": "nM",
+      "anteil": 0.9090909090909091,
+      "quelle": "Normierung im Fachtext und Kennwert mit Quelle unter kinetik."
+    }
+  ],
+  "warnhinweis_lehre": "Lehrmodell, keine Therapieempfehlung"
+}

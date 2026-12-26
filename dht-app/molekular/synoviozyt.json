@@ -1,0 +1,288 @@
+{
+  "id": "synoviozyt",
+  "titel": "Synoviozyten · Typ A und Typ B",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "synoviozyt-typ-a",
+      "name": "Makrophagenartiger Synoviozyt Typ A",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "CD68"
+      ],
+      "funktion": "Der residente Makrophage kleidet zusammen mit fibroblastären Synoviozyten die Gelenkhöhle von innen aus. Die bindegewebige Intima geht ohne durchgehende Basalmembran in die Subintima über. Im Mausmodell bilden residente Auskleidungsmakrophagen eine Barriere gegen Entzündungszellen.",
+      "molekuel_ids": [
+        "cd68"
+      ],
+      "praeparat_id": "synovialmembran-praeparat"
+    },
+    {
+      "id": "synoviozyt-typ-b",
+      "name": "Fibroblastärer Synoviozyt Typ B",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "PRG4"
+      ],
+      "funktion": "Der fibroblastäre Synoviozyt trägt Lubricin und Hyaluronan zur Gelenkflüssigkeit bei. Lubricin verringert die Grenzreibung an den Knorpeloberflächen.",
+      "molekuel_ids": [
+        "prg4",
+        "has1",
+        "has2",
+        "cdh11"
+      ],
+      "praeparat_id": "synovialmembran-praeparat"
+    }
+  ],
+  "organellen": [
+    {
+      "id": "vesikel-typ-a",
+      "typ": "Vakuolen und endolysosomale Kompartimente",
+      "funktion": "Typ A zeigt ultrastrukturell zahlreiche Vakuolen und pinozytoseähnliche Vesikel.",
+      "zelltyp_ids": [
+        "synoviozyt-typ-a"
+      ],
+      "molekuel_ids": [
+        "cd68"
+      ]
+    },
+    {
+      "id": "er-typ-b",
+      "typ": "Raues endoplasmatisches Retikulum",
+      "funktion": "In Typ B ist das raue endoplasmatische Retikulum besonders ausgeprägt.",
+      "zelltyp_ids": [
+        "synoviozyt-typ-b"
+      ],
+      "molekuel_ids": []
+    },
+    {
+      "id": "membran-typ-b",
+      "typ": "Plasmamembran",
+      "funktion": "Hyaluronansynthasen bilden an der Membran das extrazelluläre Hyaluronan.",
+      "zelltyp_ids": [
+        "synoviozyt-typ-b"
+      ],
+      "molekuel_ids": [
+        "has1",
+        "has2"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "cd68",
+      "name": "CD68 (Macrosialin)",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Vorwiegend intrazelluläres Membranglykoprotein. Im menschlichen Synovialschnitt dient der immunhistochemische Nachweis zur Einordnung der Typ-A-Makrophagen.",
+      "hgnc_symbol": "CD68",
+      "hgnc_id": "HGNC:1693",
+      "uniprot_id": "P34810",
+      "quellen": [
+        {
+          "werk": "Smith et al. (2003)",
+          "fundstelle": "Abb. 1B und Ergebnisse zum CD68-Nachweis in Makrophagen der humanen synovialen Auskleidung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1754505/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P34810 · Macrosialin · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P34810.json"
+        }
+      ]
+    },
+    {
+      "id": "prg4",
+      "name": "Lubricin (Proteoglykan 4)",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Sekretiertes Glykoprotein der Gelenkflüssigkeit. Es schützt die Knorpeloberfläche und senkt die Reibung bei direktem Oberflächenkontakt.",
+      "hgnc_symbol": "PRG4",
+      "hgnc_id": "HGNC:9364",
+      "uniprot_id": "Q92954",
+      "quellen": [
+        {
+          "werk": "Boundary lubrication of articular cartilage: role of synovial fluid constituents",
+          "fundstelle": "Messung von Reibungskoeffizienten an bovinen Knorpeloberflächen nach Zugabe von PRG4 aus Synovialflüssigkeit",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17328061/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q92954 · Proteoglycan 4 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92954.json"
+        }
+      ]
+    },
+    {
+      "id": "has1",
+      "name": "Hyaluronansynthase 1",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Polymerisiert Hyaluronan aus UDP-Glucuronsäure und UDP-N-Acetylglucosamin. In den untersuchten humanen Synovialproben überwog meist HAS1-mRNA.",
+      "hgnc_symbol": "HAS1",
+      "hgnc_id": "HGNC:4818",
+      "uniprot_id": "Q92839",
+      "quellen": [
+        {
+          "werk": "Differential regulation and expression of hyaluronan synthases in human articular chondrocytes, synovial cells and osteosarcoma cells",
+          "fundstelle": "Messung der Hyaluronansynthese und der meist vorherrschenden HAS1-mRNA in humanen Synovialproben",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11171074/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q92839 · Hyaluronan synthase 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92839.json"
+        }
+      ]
+    },
+    {
+      "id": "has2",
+      "name": "Hyaluronansynthase 2",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Polymerisiert Hyaluronan aus UDP-Glucuronsäure und UDP-N-Acetylglucosamin. HAS2-mRNA ist in humanen Synovialfibroblasten nachweisbar.",
+      "hgnc_symbol": "HAS2",
+      "hgnc_id": "HGNC:4819",
+      "uniprot_id": "Q92819",
+      "quellen": [
+        {
+          "werk": "Differential regulation and expression of hyaluronan synthases in human articular chondrocytes, synovial cells and osteosarcoma cells",
+          "fundstelle": "Isoformspezifische RT-PCR einschließlich HAS2 in humanen Synovialfibroblasten und parallele Messung der Hyaluronansynthese",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11171074/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q92819 · Hyaluronan synthase 2 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92819.json"
+        }
+      ]
+    },
+    {
+      "id": "cdh11",
+      "name": "Cadherin-11",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Cadherin-11 verbindet fibroblastenartige Typ-B-Synoviozyten über gleichartige Adhäsionskontakte und trägt zur Ausbildung der synovialen Deckschicht bei. [Cadherin-11 Provides Specific Cellular Adhesion between Fibroblast-like Synoviocytes. UniProtKB P55287, Function.]",
+      "hgnc_symbol": "CDH11",
+      "hgnc_id": "HGNC:1750",
+      "uniprot_id": "P55287",
+      "id_hinweis": "AlphaFold DB: AF-P55287-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Cadherin-11 Provides Specific Cellular Adhesion between Fibroblast-like Synoviocytes",
+          "fundstelle": "Immunhistochemie der menschlichen synovialen Deckschicht sowie Cadherin-11-abhängige homophile Aggregation im Adhäsionsversuch",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2211995/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P55287 · Cadherin-11 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P55287.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "auskleidungsmakrophagen",
+      "name": "Residente Auskleidungsmakrophagen",
+      "rolle": "Makrophagenpopulation der Synovialintima."
+    },
+    {
+      "id": "barriere",
+      "name": "Synoviale Makrophagenbarriere",
+      "rolle": "Zellkontakte begrenzen im Mausmodell den Zutritt entzündlicher Zellen."
+    },
+    {
+      "id": "hyaluronan",
+      "name": "Hyaluronan der Gelenkflüssigkeit",
+      "rolle": "Extrazelluläres Polysaccharid."
+    },
+    {
+      "id": "gelenkoberflaechen",
+      "name": "Gegenüberliegende Knorpeloberflächen",
+      "rolle": "Grenzschmierung schützt die Kontaktflächen bei Reibung."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "intima-barriere",
+      "name": "Bindegewebige Auskleidung und Makrophagenbarriere",
+      "quellen": [
+        {
+          "werk": "Barland et al. (1962)",
+          "fundstelle": "Results, Typ-A- und Typ-B-Ultrastruktur sowie Übergang zur Subintima ohne Basalmembran",
+          "url": "https://doi.org/10.1083/jcb.14.2.207"
+        },
+        {
+          "werk": "Smith et al. (2003)",
+          "fundstelle": "Results und Abb. 1B, CD68-positive Makrophagen in der menschlichen synovialen Auskleidung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1754505/"
+        },
+        {
+          "werk": "Ramprasad et al. (1996)",
+          "fundstelle": "Abstract, überwiegend intrazelluläre Lokalisation sowie Rezeptoraktivität in aktivierten Makrophagen",
+          "url": "https://doi.org/10.1073/pnas.93.25.14833"
+        },
+        {
+          "werk": "Culemann et al. (2019)",
+          "fundstelle": "Abb. 1–2, Auskleidung und Tight-Junction-vermittelte Barriere in Mausgelenken",
+          "url": "https://doi.org/10.1038/s41586-019-1471-1"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "auskleidungsmakrophagen",
+          "nach": "barriere",
+          "wirkung": "bilden eine Schutzschicht mit Zellkontakten",
+          "zellkontext": "Synovialintima der Maus"
+        }
+      ]
+    },
+    {
+      "id": "synovialfluessigkeit",
+      "name": "Hyaluronanbildung und Grenzschmierung",
+      "quellen": [
+        {
+          "werk": "Recklies et al. (2001)",
+          "fundstelle": "Abstract und Ergebnisse, HAS-Transkripte in humanen Synovialfibroblasten und frischem Synovium",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1221623/"
+        },
+        {
+          "werk": "Itano et al. (1999)",
+          "fundstelle": "Abstract und Ergebnisse, Membranfraktionen rekombinanter HAS-Isoenzyme und Hyaluronansynthese",
+          "url": "https://doi.org/10.1074/jbc.274.35.25085"
+        },
+        {
+          "werk": "Rhee et al. (2005)",
+          "fundstelle": "Abb. 2 und 4–5, Prg4-Expression im Gelenk und Schutz der Knorpeloberfläche im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC548698/"
+        },
+        {
+          "werk": "Schmidt et al. (2007)",
+          "fundstelle": "Abstract, Reibungsmessungen an bovinen Knorpelpaaren mit definierten Synovialfluidbestandteilen",
+          "url": "https://doi.org/10.1002/art.22446"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "has1",
+          "nach": "hyaluronan",
+          "wirkung": "synthetisiert das Polysaccharid aus aktivierten Zuckern",
+          "zellkontext": "Fibroblastärer Synoviozyt Typ B"
+        },
+        {
+          "von": "has2",
+          "nach": "hyaluronan",
+          "wirkung": "synthetisiert das Polysaccharid aus aktivierten Zuckern",
+          "zellkontext": "Fibroblastärer Synoviozyt Typ B"
+        },
+        {
+          "von": "prg4",
+          "nach": "gelenkoberflaechen",
+          "wirkung": "vermindert die Reibung im Grenzschmiermodus",
+          "zellkontext": "Gelenkspalt"
+        }
+      ]
+    }
+  ],
+  "kinetik": []
+}

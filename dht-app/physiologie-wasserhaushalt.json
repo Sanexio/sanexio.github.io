@@ -1,0 +1,424 @@
+{
+  "organsysteme": [
+    "harn"
+  ],
+  "id": "wasserhaushalt",
+  "label": "Wasserhaushalt",
+  "gewebe": "epithel",
+  "gewebebezug": "Sammelrohr-Hauptzellen sind das Ziel von ADH. V₂-Rezeptoren fördern den Einbau von Aquaporin-2 in die apikale Epithelmembran.",
+  "form": "Regelkreis",
+  "beziehungsart": "Schwellenantwort",
+  "kinetik": "mol13Calculations.keratin-ortskurve",
+  "begruendung": "Für den Durstbeginn wird dieselbe Schwellwertfunktion wie in mol13Calculations.keratin-ortskurve in kinetik.js genutzt. ADH steigt oberhalb seines eigenen Regressionsschnittpunkts linear.",
+  "formel": "ADH-Schätzwert = Steigung × max(0, Osm − ADH-Schwelle) · Durstsignal ab Durstschwelle",
+  "einordnung": "In einer internationalen Isotopenstudie lag das mittels Deuteriumverdünnung bestimmte Gesamtkörperwasser im Mittel bei 60,0 % des Körpergewichts von Geburt bis zum Alter von sechs Monaten und mit 60 Jahren bei 50,4 % bei Männern und 42,0 % bei Frauen. Im physiologischen Modell eines 70-kg-Erwachsenen entfallen etwa 65 % des Körperwassers auf den Intrazellulärraum und 35 % auf den Extrazellulärraum. In der Doubly-Labeled-Water-Datenbank lag der aus der Deuteriumausscheidung geschätzte Tagesumsatz bei etwa 4,3 L bei Männern von 20 bis 30 Jahren und 3,4 L bei Frauen von 25 bis 60 Jahren. Bei über 70-Jährigen waren es im Mittel 3,1 L bei Männern und 2,8 L bei Frauen. Der Laborreferenzbereich für menschliches Heparinplasma beträgt bei OHSU 275–295 mOsm/kg H₂O. Studien am Menschen ergeben für den Beginn des osmotischen Durstes eine gepoolte Plasmaosmolalität von 285,23 mOsm/kg (95-%-Konfidenzintervall 283,94–286,52 mOsm/kg). Bei gesunden Erwachsenen in Ruhe wurden bei 22 °C und 30 % relativer Luftfeuchte aus lokalen Messungen rund 0,38 L pro Tag insensibler Hautwasserverlust für 1,75 m² Körperoberfläche geschätzt. Für die Atemwege nennt eine Literaturauswertung bei überwiegend sitzenden Erwachsenen etwa 0,25–0,35 L pro Tag.",
+  "einordnung_quellen": [
+    {
+      "werk": "Yamada et al. (2022), Variation in human water turnover associated with environmental and lifestyle factors",
+      "fundstelle": "Abb. 1 und 2 sowie Ergebnistext zur Beziehung von Alter, Körperwasseranteil und Wasserumsatz. Deuteriumdaten aus der IAEA Doubly Labelled Water Database.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36423296/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Chumlea et al. (1999), Total body water data for white adults 18 to 64 years of age: The Fels Longitudinal Study",
+      "fundstelle": "Einleitung, erste Seite, physiologische Modellaufteilung des Körperwassers eines 70-kg-Menschen.",
+      "url": "https://www.kidney-international.org/article/S0085253815462829/pdf",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Oregon Health & Science University Lab Services, Osmolality, Plasma",
+      "fundstelle": "Specimen Requirements und Reference Range, Lithiumheparinplasma.",
+      "url": "https://www.ohsu.edu/lab-services/osmolality-plasma",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Hughes et al. (2018), The sensitivity of the human thirst response to changes in plasma osmolality: a systematic review",
+      "fundstelle": "Results, Abb. 3, gepoolte Durstschwelle ± 95-%-Konfidenzintervall aus experimentellen Humanstudien.",
+      "url": "https://doi.org/10.1186/s13741-017-0081-4",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Lamke, Nilsson und Reithner (1977), Insensible perspiration from the skin under standardized environmental conditions",
+      "fundstelle": "Abstract, Wasserdampfdruckgradient an der Haut gesunder Erwachsener und Hochrechnung des Tagesverlusts bei 22 °C und 30 % relativer Feuchte.",
+      "url": "https://doi.org/10.3109/00365517709092637",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Institute of Medicine (2005), Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate",
+      "fundstelle": "Kapitel Water, Abschnitt Water Losses, Respiratory Water Loss, Tagesverlust bei überwiegend sitzenden Menschen.",
+      "url": "https://www.nationalacademies.org/read/10925/chapter/6",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
+  "rueckwirkung": [
+    "− Höhere Plasmaosmolalität steigert ADH. Das Sammelrohr hält mehr Wasser zurück und dämpft damit den Osmolalitätsanstieg.",
+    "− Oberhalb der Durstschwelle begünstigt Durst die Wasseraufnahme. Resorbiertes Wasser senkt die Plasmaosmolalität."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Ball, Endotext, Normal and Abnormal Physiology of the Hypothalamus and Posterior Pituitary",
+    "fundstelle": "§ 3.3.1, Abb. 6, lineare VP-Regression bei hypertoner Stimulation",
+    "url": "https://www.endotext.org/wp-content/uploads/pdfs/normal-and-abnormal-physiology-of-the-hypothalamus-posterior-pituitary.pdf#page=9",
+    "abrufdatum": "2026-12-24"
+  },
+  "messwerte": [
+    {
+      "id": "osm",
+      "label": "Plasmaosmolalität",
+      "einheit": "mOsm/kg",
+      "normalwert": 284,
+      "bereich": {
+        "min": 284,
+        "max": 295,
+        "bezug": "Bereich der Osmoregulation nach Endotext, Einstieg am Regressionsschnittpunkt"
+      },
+      "quelle": {
+        "werk": "Ball, Endotext, Normal and Abnormal Physiology of the Hypothalamus and Posterior Pituitary",
+        "fundstelle": "§ 3.3.1, Abb. 6, lineare VP-Regression bei hypertoner Stimulation",
+        "url": "https://www.endotext.org/wp-content/uploads/pdfs/normal-and-abnormal-physiology-of-the-hypothalamus-posterior-pituitary.pdf#page=9",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "avpThreshold",
+      "label": "ADH-Schwelle der Regression",
+      "einheit": "mOsm/kg",
+      "normalwert": 284,
+      "bereich": {
+        "min": 284,
+        "max": 284,
+        "bezug": "Fester mittlerer Schnittpunkt der Endotext-Regression"
+      },
+      "quelle": {
+        "werk": "Ball, Endotext, Normal and Abnormal Physiology of the Hypothalamus and Posterior Pituitary",
+        "fundstelle": "§ 3.3.1, Abb. 6, lineare VP-Regression bei hypertoner Stimulation",
+        "url": "https://www.endotext.org/wp-content/uploads/pdfs/normal-and-abnormal-physiology-of-the-hypothalamus-posterior-pituitary.pdf#page=9",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "thirstThreshold",
+      "label": "Durstschwelle",
+      "einheit": "mOsm/kg",
+      "normalwert": 285.23,
+      "bereich": {
+        "min": 283.94,
+        "max": 286.52,
+        "bezug": "Gepoolte Schätzung mit Grenzen des 95-%-Konfidenzintervalls"
+      },
+      "quelle": {
+        "werk": "Hughes et al., Perioperative Medicine (2018)",
+        "fundstelle": "Gepoolter Schwellenwert für osmotischen Durst, Abstract und Abb. 3",
+        "url": "https://doi.org/10.1186/s13741-017-0081-4",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "slope",
+      "label": "Steigung der ADH-Regression",
+      "einheit": "(pmol/L)/(mOsm/kg)",
+      "normalwert": 0.43,
+      "bereich": {
+        "min": 0.43,
+        "max": 0.43,
+        "bezug": "Publizierter Koeffizient"
+      },
+      "quelle": {
+        "werk": "Ball, Endotext, Normal and Abnormal Physiology of the Hypothalamus and Posterior Pituitary",
+        "fundstelle": "§ 3.3.1, Abb. 6, lineare VP-Regression bei hypertoner Stimulation",
+        "url": "https://www.endotext.org/wp-content/uploads/pdfs/normal-and-abnormal-physiology-of-the-hypothalamus-posterior-pituitary.pdf#page=9",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "thirst",
+      "label": "Durstsignal",
+      "einheit": "1",
+      "normalwert": 0,
+      "bereich": {
+        "min": 0,
+        "max": 1,
+        "bezug": "Binäre Modellkodierung des Schwellenübertritts"
+      },
+      "quelle": {
+        "werk": "Hughes et al., Perioperative Medicine (2018)",
+        "fundstelle": "Gepoolter Schwellenwert für osmotischen Durst, Abstract und Abb. 3",
+        "url": "https://doi.org/10.1186/s13741-017-0081-4",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "avp",
+      "label": "Osmotisch geschätztes ADH",
+      "einheit": "pmol/L",
+      "normalwert": 0,
+      "bereich": {
+        "min": 0,
+        "max": 4.73,
+        "bezug": "Endpunkte der publizierten Regression im gewählten Osmolalitätsbereich"
+      },
+      "quelle": {
+        "werk": "Ball, Endotext, Normal and Abnormal Physiology of the Hypothalamus and Posterior Pituitary",
+        "fundstelle": "§ 3.3.1, Abb. 6, lineare VP-Regression bei hypertoner Stimulation",
+        "url": "https://www.endotext.org/wp-content/uploads/pdfs/normal-and-abnormal-physiology-of-the-hypothalamus-posterior-pituitary.pdf#page=9",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "zellbezug": [
+    "sammelrohr-hauptzelle"
+  ],
+  "strukturverweise": {
+    "Hypothalamus": [
+      "female:node:355",
+      "female:node:356",
+      "georest:95ee49ea7637be5b"
+    ],
+    "Neurohypophyse": [
+      "TA2:3859:M"
+    ],
+    "Niere": [
+      "org1:organ:kidney-left",
+      "org1:organ:kidney-right"
+    ],
+    "Nierenbecken": [
+      "geoorg-e6b130219714530c",
+      "geoorg-042615d3793795d5",
+      "female:node:642",
+      "female:node:662"
+    ]
+  },
+  "katalogluecken": [
+    "Sammelrohr"
+  ],
+  "molekularkette": {
+    "label": "Harnosmolalität bei intakter Antidiurese",
+    "einordnung": "Das Beispiel kombiniert die Mitte der humanen Serumreferenz (285 mOsm/kg H₂O) mit dem unteren Urin-Serum-Quotienten bei Wasserdefizit (3). Die berechneten 855 mOsm/kg H₂O liegen im Konzentrationsbereich intakter menschlicher Nieren (800–1400 mOsm/kg H₂O). Bei einem überwiegend osmotischen Reiz steuern Durst und Vasopressin (ADH) die Wasserbilanz. Osmosensorische Neurone im OVLT der Maus reagieren auf Hypertonizität unter Beteiligung der ΔN-TRPV1-Variante (Ciura et al., Wyrosdic et al.). Magnocelluläre Neurone der Nuclei supraopticus und paraventricularis bilden Vasopressin, immunhistochemisch in der Ratte lokalisiert. Das Prohormon wird beim Axontransport gespalten. Vasopressin und Neurophysin II gelangen über die Neurohypophyse ins Blut. In menschlichen Familien verursachen Varianten der Neurophysin-II-Region des AVP-Gens zentralen Diabetes insipidus. Transfizierte neuronale Zellen hielten den mutierten Vorläufer intrazellulär zurück. Copeptin aus demselben Vorläufer ist eine stabile Messgröße im menschlichen Serum und Plasma (Morgenthaler et al.). Ein quantitativer Beitrag der einzelnen Kerngebiete zur menschlichen Vasopressinfreisetzung ist aus diesen Befunden nicht ableitbar. Bei gesunden Erwachsenen unter hypertoner Kochsalzinfusion lagen die aus Plasmaosmolalität und Reizantwort geschätzten Schwellen bei 281 mOsm/kg für Durst und 285 mOsm/kg für die Vasopressinfreisetzung. Bei Volumenmangel gewinnt die Kreislaufregulation an Gewicht: Die Entlastung von Barorezeptoren kann Vasopressin und das Renin-Angiotensin-System aktivieren. Angiotensin II stimuliert die Aldosteronfreisetzung und kann am Subfornikalorgan den Durst auslösen. Lokale Gabe induzierte Trinken bei wassergesättigten Ratten (Simpson und Routtenberg). Aldosteron aktiviert ENaC in Hauptzellen, gezeigt anhand amiloridempfindlicher Ganzzellströme aus kortikalen Ratten-Sammelrohren (Frindt und Palmer). Nach akuter Volumenexpansion der Maus blieb bei Ausfall der Guanylatzyklase A die schnelle Natriurese und Diurese trotz ANP-Freisetzung aus (Kishimoto et al.). Die Beiträge von Subfornikalorgan, ENaC und ANP/GC-A zum menschlichen Modellresultat sind anhand dieser Versuche nicht quantifizierbar. Bei ausgeprägter Hypovolämie mit hypotoner Hyponatriämie kann der Volumenreiz die osmotische Hemmung der Vasopressinfreisetzung überwiegen. Die dadurch eingeschränkte Ausscheidung freien Wassers kann die Hyponatriämie aufrechterhalten. In der Nierenpyramide transportieren Epithelzellen des dicken aufsteigenden Henle-Schenkels NaCl über NKCC2. Dieser Transport trägt zum Markgradienten bei, wie die Polyurie im NKCC2-Mausmodell zeigt. Im inneren Mark bis zur Nierenpapille trägt der Harnstofftransport aus dem terminalen Sammelrohr über UT-A1 und UT-A3 zur Anreicherung von Harnstoff bei. Bei Mäusen mit Ausfall beider Transporter war unter proteinreicher Kost die Harnkonzentrierung nach Wasserentzug vermindert. Die Sammelrohr-Hauptzellen regulieren über den Vasopressinrezeptor AVPR2 und den apikalen Einbau von AQP2 die Wasserpermeabilität. In isoliert perfundierten Ratten-Sammelrohren nahm die Permeabilität parallel zur AQP2-Anreicherung an der apikalen Membran zu. Der Markgradient liefert die treibende Kraft, die Hauptzellen ermöglichen den Wasserentzug aus dem Harn. Für die errechneten 855 mOsm/kg H₂O ist die quantitative Aufteilung auf NaCl-Transport, Harnstofftransport und Wasserpermeabilität beim Menschen in diesen Quellen nicht belegt. Der empirische Quotient fasst ihre gemeinsame Wirkung zusammen.",
+    "einordnung_quellen": [
+      {
+        "werk": "Wyrosdic et al., Trpv4 Mediates Hypotonic Inhibition of Central Osmosensory Neurons via Taurine Gliotransmission",
+        "fundstelle": "Abstract, ΔN-TRPV1 und Messungen an OVLT-Neuronen der Maus",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29791836/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Identification of the vasopressin producing and of the oxytocin producing neurons in the hypothalamic magnocellular neurosecretory system of the rat",
+        "fundstelle": "Abstract, Immunenzym-Histochemie an Rattenhypothalamus und Neurallappen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/53102/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "A novel mutation in the coding region for neurophysin-II is associated with autosomal dominant neurohypophyseal diabetes insipidus",
+        "fundstelle": "Abstract, Prozessierung und Freisetzung von AVP und Neurophysin II",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8706292/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Familial neurohypophyseal diabetes insipidus: clinical, genetic and functional studies of novel mutations in the arginine vasopressin gene",
+        "fundstelle": "Abstract, menschliche Familien und transfizierte neuronale Zellen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33433888/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Morgenthaler et al., Assay for the measurement of copeptin, a stable peptide derived from the precursor of vasopressin",
+        "fundstelle": "Abstract, Herkunft und Stabilität in Humanserum und -plasma",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16269513/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Simpson und Routtenberg, Subfornical organ: site of drinking elicitation by angiotensin II",
+        "fundstelle": "Abstract, lokale Gabe bei wassergesättigten Ratten",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/4353653/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Frindt und Palmer, Acute effects of aldosterone on the epithelial Na channel in rat kidney",
+        "fundstelle": "Abstract, Ganzzellableitungen an Hauptzellen kortikaler Rattensammelrohre",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25520012/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Kishimoto et al., The heart communicates with the kidney exclusively through the guanylyl cyclase-A receptor",
+        "fundstelle": "Abstract, ANP und renale Ausscheidung nach Volumenexpansion bei Wildtyp- und Knockout-Mäusen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8650246/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Mayo Clinic Laboratories, Osmolality, Serum",
+        "fundstelle": "UOSMS, Reference Values, Humanserum",
+        "url": "https://renal.testcatalog.org/show/UOSMS",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Mayo Clinic Laboratories, Osmolality, Random, Urine",
+        "fundstelle": "UOSMU, Interpretation, Konzentrationsvermögen und Quotient bei Wasserdefizit",
+        "url": "https://www.mayocliniclabs.com/test-catalog/Overview/41236",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Ciura, Liedtke & Bourque (2011), Hypertonicity Sensing in Organum Vasculosum Lamina Terminalis Neurons",
+        "fundstelle": "Abstract und Results, Ableitungen an isolierten OVLT-Neuronen der Maus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6703397/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Thompson, Burd & Baylis (1986), The osmotic thresholds for thirst and vasopressin release are similar in healthy man",
+        "fundstelle": "Abstract, Regressionsgleichungen aus hypertoner Kochsalzinfusion",
+        "url": "https://doi.org/10.1042/cs0710651",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Giannattasio et al. (1993), Reflex vasopressin and renin modulation by cardiac receptors in humans",
+        "fundstelle": "Abstract, Plasmavasopressin und Reninaktivität bei Unterkörper-Unterdruck mit und ohne kardiale Denervierung",
+        "url": "https://doi.org/10.1161/01.HYP.21.4.461",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Biron et al. (1961), The effects of intravenous infusions of valine-5 angiotensin II and other pressor agents on urinary electrolytes and corticosteroids, including aldosterone",
+        "fundstelle": "Versuchsreihe mit Angiotensin-II-Infusion, Aldosteron und Elektrolytausscheidung",
+        "url": "https://doi.org/10.1172/JCI104261",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "European Journal of Clinical Investigation (1987), Pathogenesis of clinical hyponatremia: observations of vasopressin and fluid intake in 100 hyponatremic medical patients",
+        "fundstelle": "Abstract, nichtosmotische Vasopressinstimulation bei hypoosmolaren Patienten einschließlich primären Volumenmangels",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3108002/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Takahashi et al. (2000), Uncompensated polyuria in a mouse model of Bartter’s syndrome",
+        "fundstelle": "Abstract und Discussion, NKCC2-Ausfall und NaCl-Rückresorption im dicken aufsteigenden Schenkel",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC25846/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Fenton et al. (2004), Urinary concentrating defect in mice with selective deletion of phloretin-sensitive urea transporters in the renal collecting duct",
+        "fundstelle": "Abstract, isolierte innermedulläre Sammelrohre, innermedulläres Gewebe und Urin nach Wasserentzug",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15123796/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Nielsen et al. (1995), Vasopressin increases water permeability of kidney collecting duct by inducing translocation of aquaporin-CD water channels to plasma membrane",
+        "fundstelle": "Abstract, apikale AQP2-Lokalisation und Wasserpermeabilität in isoliert perfundierten Ratten-Sammelrohren",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC42627/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Ilori et al. (2013), Urine concentration in the diabetic mouse requires both urea and water transporters",
+        "fundstelle": "Introduction, V2-Rezeptor und AQP2 in Hauptzellen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3543621/",
+        "abrufdatum": "2026-12-25"
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "q = Uₒₛₘ / Sₒₛₘ, empirischer Konzentrationsquotient",
+        "quelle": {
+          "werk": "Mayo Clinic Laboratories, Osmolality, Random, Urine",
+          "fundstelle": "UOSMU, Interpretation, Konzentrationsvermögen und Quotient bei Wasserdefizit",
+          "url": "https://www.mayocliniclabs.com/test-catalog/Overview/41236",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Uₒₛₘ = q × Sₒₛₘ",
+        "quelle": {
+          "werk": "Mayo Clinic Laboratories, Osmolality, Random, Urine",
+          "fundstelle": "UOSMU, Interpretation, Konzentrationsvermögen und Quotient bei Wasserdefizit",
+          "url": "https://www.mayocliniclabs.com/test-catalog/Overview/41236",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "serumOsm",
+        "label": "Serumosmolalität",
+        "einheit": "mOsm/kg H₂O",
+        "beispiel": 285,
+        "bereich": {
+          "min": 275,
+          "max": 295,
+          "art": "norm",
+          "bezug": "Laborreferenz. Beispiel ist die Intervallmitte."
+        },
+        "quelle": {
+          "werk": "Mayo Clinic Laboratories, Osmolality, Serum",
+          "fundstelle": "UOSMS, Reference Values",
+          "url": "https://renal.testcatalog.org/show/UOSMS",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "id": "ratio",
+        "label": "Empirischer Urin-Serum-Quotient",
+        "einheit": "1",
+        "beispiel": 3,
+        "bereich": {
+          "min": 3,
+          "max": 4,
+          "art": "norm",
+          "bezug": "Erwarteter Quotient bei Wasserdefizit und intakter Antidiurese."
+        },
+        "quelle": {
+          "werk": "Mayo Clinic Laboratories, Osmolality, Random, Urine",
+          "fundstelle": "UOSMU, Interpretation, Konzentrationsvermögen und Quotient bei Wasserdefizit",
+          "url": "https://www.mayocliniclabs.com/test-catalog/Overview/41236",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "urineOsm",
+        "label": "Osmolalität des konzentrierten Harns",
+        "einheit": "mOsm/kg H₂O",
+        "beispiel": 855,
+        "bereich": {
+          "min": 800,
+          "max": 1400,
+          "art": "norm",
+          "bezug": "Physiologisches Konzentrationsvermögen laut Laborkatalog. Hydratation und Alter beeinflussen die Probe."
+        },
+        "quelle": {
+          "werk": "Mayo Clinic Laboratories, Osmolality, Random, Urine",
+          "fundstelle": "UOSMU, Interpretation, Konzentrationsvermögen und Quotient bei Wasserdefizit",
+          "url": "https://www.mayocliniclabs.com/test-catalog/Overview/41236",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "sammelrohr-hauptzelle",
+        "zelltyp": "hauptzelle",
+        "label": "Sammelrohr-Hauptzelle",
+        "molekuele": [
+          "AVPR2",
+          "AQP2"
+        ],
+        "rolle": "Der Vasopressinrezeptor erhöht die apikale Wasserpermeabilität durch AQP2."
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Nierenpyramide",
+        "ta2": "TA2:3379",
+        "ziel": "female:node:581"
+      },
+      {
+        "label": "Nierenpapille",
+        "ta2": "TA2:3381",
+        "ziel": "female:node:569"
+      }
+    ],
+    "regler": "ratio"
+  }
+}

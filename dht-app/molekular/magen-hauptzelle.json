@@ -1,0 +1,339 @@
+{
+  "id": "magen-hauptzelle",
+  "titel": "Magenhauptzelle",
+  "andockpunkte": [
+    {
+      "praeparat_id": "magen",
+      "lehrversuch_id": "digestion-absorption",
+      "bezug": "Das Corpuspräparat zeigt die tiefen Drüsenabschnitte. Der Verdauungslehrversuch verbindet die dort produzierte Enzymvorstufe mit der Proteinspaltung im Magenlumen."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "magen-hauptzelle",
+      "name": "Magenhauptzelle",
+      "praeparat_id": "magen",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "PGA3",
+        "PGC",
+        "LIPF"
+      ],
+      "funktion": "Magenhauptzellen geben Pepsinogene und gastrische Lipase in das Drüsenlumen ab.",
+      "molekuel_ids": [
+        "pga3",
+        "pga4",
+        "pga5",
+        "pgc",
+        "lipf"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "magen-hauptzelle-kompartiment-1",
+      "typ": "Apikale Sekretgranula",
+      "funktion": "Speichern sekretorische Verdauungsproteine bis zur Abgabe.",
+      "zelltyp_ids": [
+        "magen-hauptzelle"
+      ],
+      "molekuel_ids": [
+        "pga3",
+        "pga4",
+        "pga5",
+        "pgc",
+        "lipf"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "pga3",
+      "name": "Pepsinogen A-3",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Sekretiertes Zymogen der Pepsin-A-Gruppe.",
+      "hgnc_symbol": "PGA3",
+      "hgnc_id": "HGNC:8885",
+      "uniprot_id": "P0DJD8",
+      "quellen": [
+        {
+          "werk": "Localization of pepsinogen (A and C) and cellular differentiation of pepsinogen-synthesizing cells in the human gastric mucosa",
+          "fundstelle": "Immunogold-Lokalisation der Pepsinogen-A-Gruppe in sekretorischen Granula humaner Magenhauptzellen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2032552/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P0DJD8 · Pepsin A-3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P0DJD8.json"
+        }
+      ]
+    },
+    {
+      "id": "pga4",
+      "name": "Pepsinogen A-4",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Sekretiertes Zymogen der Pepsin-A-Gruppe.",
+      "hgnc_symbol": "PGA4",
+      "hgnc_id": "HGNC:8886",
+      "uniprot_id": "P0DJD7",
+      "quellen": [
+        {
+          "werk": "The Human Protein Atlas · Stomach",
+          "fundstelle": "Abschnitt Gastric chief cells, Einzelzell-Expression von PGA4 und PGA5 in humanen Hauptzellen und Einordnung als Pepsinvorstufen",
+          "url": "https://v25.proteinatlas.org/humanproteome/single%2Bcell/tissue%2Bcell%2Btype/stomach"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P0DJD7 · Pepsin A-4 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P0DJD7.json"
+        }
+      ]
+    },
+    {
+      "id": "pga5",
+      "name": "Pepsinogen A-5",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Sekretiertes Zymogen der Pepsin-A-Gruppe.",
+      "hgnc_symbol": "PGA5",
+      "hgnc_id": "HGNC:8887",
+      "uniprot_id": "P0DJD9",
+      "quellen": [
+        {
+          "werk": "The Human Protein Atlas · Stomach",
+          "fundstelle": "Abschnitt Gastric chief cells, Einzelzell-Expression von PGA4 und PGA5 in humanen Hauptzellen und Einordnung als Pepsinvorstufen",
+          "url": "https://v25.proteinatlas.org/humanproteome/single%2Bcell/tissue%2Bcell%2Btype/stomach"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P0DJD9 · Pepsin A-5 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P0DJD9.json"
+        }
+      ]
+    },
+    {
+      "id": "pgc",
+      "name": "Pepsinogen C",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Vorstufe von Gastricsin.",
+      "hgnc_symbol": "PGC",
+      "hgnc_id": "HGNC:8890",
+      "uniprot_id": "P20142",
+      "quellen": [
+        {
+          "werk": "Localization of pepsinogen (A and C) and cellular differentiation of pepsinogen-synthesizing cells in the human gastric mucosa",
+          "fundstelle": "Immunogold-Nachweis von Pepsinogen C in humanen Magenhauptzellen als sekretorischer Vorstufe",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2032552/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P20142 · Gastricsin · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P20142.json"
+        }
+      ]
+    },
+    {
+      "id": "lipf",
+      "name": "Gastrische Lipase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Hydrolysiert Triacylglycerine im Magen.",
+      "hgnc_symbol": "LIPF",
+      "hgnc_id": "HGNC:6622",
+      "uniprot_id": "P07098",
+      "quellen": [
+        {
+          "werk": "Immunocytolocalization of human gastric lipase in chief cells of the fundic mucosa",
+          "fundstelle": "Nachweis der im Magensaft aktiven Magenlipase in den Hauptzellen der humanen Fundusschleimhaut",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2656594/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P07098 · Gastric triacylglycerol lipase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P07098.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "saures-lumen",
+      "name": "Saures Magenlumen",
+      "rolle": "Begünstigt Pepsinogen-Aktivierung und Pepsinaktivität."
+    },
+    {
+      "id": "pepsin-a",
+      "name": "Aktives Pepsin A",
+      "rolle": "Proteolytisches Produkt nach Abspaltung des Prosegments."
+    },
+    {
+      "id": "nahrungsprotein",
+      "name": "Nahrungsprotein",
+      "rolle": "Proteolytisches Substrat."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "magen-hauptzelle-weg",
+      "name": "Magenhauptzelle · molekularer Ablauf",
+      "quellen": [
+        {
+          "werk": "Johnston et al. · Activity/stability of human pepsin",
+          "fundstelle": "Abb. 1 und Abstract: humanes Pepsin 3b, Aktivitätsmaximum bei pH 2,0 und im Assay inaktiv ab pH 6,5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17417109/"
+        },
+        {
+          "werk": "Pepsinogen synthesis and secretion in isolated gastric glands",
+          "fundstelle": "Abstract: Neusynthese und Sekretion von Pepsinogen in isolierten Magendrüsen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC498775/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "PGA3 · Funktion und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P0DJD8.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "PGA4 · Funktion und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P0DJD7.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "PGA5 · Funktion und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P0DJD9.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "PGC · Funktion und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P20142.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "LIPF · Funktion und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P07098.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "pga3",
+          "nach": "pepsin-a",
+          "wirkung": "Aus sekretierter Pepsinogen-A-Vorstufe entsteht im sauren Lumen aktives Pepsin.",
+          "zellkontext": "Magenlumen"
+        },
+        {
+          "von": "saures-lumen",
+          "nach": "pepsin-a",
+          "wirkung": "Der pH beeinflusst die Aktivität des gebildeten Enzyms.",
+          "zellkontext": "Magenlumen"
+        },
+        {
+          "von": "pepsin-a",
+          "nach": "nahrungsprotein",
+          "wirkung": "Pepsin hydrolysiert Peptidbindungen.",
+          "zellkontext": "Magenlumen"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "magen-hauptzelle-modell",
+      "molekuel_id": "pga3",
+      "modelltyp": "Kompartiment",
+      "formel": "(cutoff - ph) / (cutoff - optimum) if ph < cutoff else 0",
+      "kontext": "Schwellenantwort. Das Lehrmodell interpoliert linear zwischen maximaler Aktivität bei pH 2 und der Inaktivitätsgrenze pH 6,5. Es beschreibt bereits gebildetes Pepsin über den gewählten pH-Bereich. Die Messung an Pepsin 3b illustriert die Enzymgruppe. Weder ein PGA3-spezifischer Fit noch die Sekretionsrate wurden daraus abgeleitet.",
+      "parameter": [
+        {
+          "name": "ph",
+          "einheit": "pH",
+          "normalwert": 4.25,
+          "bereich": {
+            "min": 2,
+            "max": 8,
+            "bedeutung": "Lehrausschnitt der pH-Achse ab dem Aktivitätsmaximum."
+          },
+          "quelle": {
+            "werk": "Johnston et al. · Activity/stability of human pepsin",
+            "fundstelle": "Abb. 1 und Abstract: humanes Pepsin 3b, Aktivitätsmaximum bei pH 2,0 und im Assay inaktiv ab pH 6,5. Abruf 2026-12-24 (UTC)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17417109/"
+          }
+        },
+        {
+          "name": "optimum",
+          "einheit": "pH",
+          "normalwert": 2,
+          "bereich": {
+            "min": 2,
+            "max": 2,
+            "bedeutung": "Gemessenes Aktivitätsmaximum im Assay."
+          },
+          "quelle": {
+            "werk": "Johnston et al. · Activity/stability of human pepsin",
+            "fundstelle": "Abb. 1 und Abstract: humanes Pepsin 3b, Aktivitätsmaximum bei pH 2,0 und im Assay inaktiv ab pH 6,5. Abruf 2026-12-24 (UTC)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17417109/"
+          }
+        },
+        {
+          "name": "cutoff",
+          "einheit": "pH",
+          "normalwert": 6.5,
+          "bereich": {
+            "min": 6.5,
+            "max": 6.5,
+            "bedeutung": "Gemessene Inaktivitätsgrenze im Assay."
+          },
+          "quelle": {
+            "werk": "Johnston et al. · Activity/stability of human pepsin",
+            "fundstelle": "Abb. 1 und Abstract: humanes Pepsin 3b, Aktivitätsmaximum bei pH 2,0 und im Assay inaktiv ab pH 6,5. Abruf 2026-12-24 (UTC)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17417109/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "maximum",
+          "eingaben": {
+            "ph": "2"
+          },
+          "erwartet": 1,
+          "einheit": "1 (relative Pepsinaktivität)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Messreferenzpunkt für die Normierung."
+        },
+        {
+          "id": "lehrmitte",
+          "eingaben": {
+            "ph": "4.25"
+          },
+          "erwartet": 0.5,
+          "einheit": "1 (relative Pepsinaktivität)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Mitte der linearen Lehrinterpolation."
+        },
+        {
+          "id": "schwelle",
+          "eingaben": {
+            "ph": "6.5"
+          },
+          "erwartet": 0,
+          "einheit": "1 (relative Pepsinaktivität)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Inaktivitätsgrenze."
+        },
+        {
+          "id": "jenseits",
+          "eingaben": {
+            "ph": "8"
+          },
+          "erwartet": 0,
+          "einheit": "1 (relative Pepsinaktivität)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Oberhalb der Inaktivitätsgrenze."
+        }
+      ]
+    }
+  ]
+}

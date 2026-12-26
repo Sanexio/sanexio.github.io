@@ -1,0 +1,449 @@
+{
+  "id": "nebenschilddruese-hauptzelle",
+  "titel": "Nebenschilddrüse – Hauptzelle",
+  "andockpunkte": [
+    {
+      "praeparat_id": "nebenschilddruese",
+      "lehrversuch_id": "mineral-metabolism",
+      "bezug": "Hauptzellreiches Präparat als Morphologieanker. Der Lehrversuch behandelt den systemischen Mineralstoffhaushalt."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "hauptzelle",
+      "name": "Parathyreoidale Hauptzelle",
+      "praeparat_id": "nebenschilddruese",
+      "gewebe_bezug": "morphologie",
+      "marker": [
+        "PTH",
+        "CASR"
+      ],
+      "funktion": "Erfasst extrazelluläres ionisiertes Calcium und reguliert die PTH-Abgabe.",
+      "molekuel_ids": [
+        "CASR",
+        "PTH",
+        "GNAQ",
+        "PLCB1",
+        "VDR",
+        "KL"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "membran",
+      "typ": "Plasmamembran und Signalinnenseite",
+      "funktion": "Sensor und Kopplung an G-Protein und Effektor.",
+      "zelltyp_ids": [
+        "hauptzelle"
+      ],
+      "molekuel_ids": [
+        "CASR",
+        "GNAQ",
+        "PLCB1",
+        "KL"
+      ]
+    },
+    {
+      "id": "granula",
+      "typ": "Sekretgranula",
+      "funktion": "Speichern reifes PTH für regulierte Freisetzung.",
+      "zelltyp_ids": [
+        "hauptzelle"
+      ],
+      "molekuel_ids": [
+        "PTH"
+      ]
+    },
+    {
+      "id": "kern",
+      "typ": "Zellkern",
+      "funktion": "Calcitriolabhängige Transkriptionsregulation.",
+      "zelltyp_ids": [
+        "hauptzelle"
+      ],
+      "molekuel_ids": [
+        "VDR"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "CASR",
+      "name": "Calcium-sensing-Rezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Erfasst freies extrazelluläres Ca²⁺ und dämpft bei Aktivierung die PTH-Abgabe.",
+      "uniprot_id": "P41180",
+      "hgnc_symbol": "CASR",
+      "hgnc_id": "HGNC:1514",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Brown et al. (1993)",
+          "fundstelle": "Einleitung zur kalziumabhängigen PTH-Freisetzung und Ergebnisse zur funktionellen Charakterisierung des aus Rindernebenschilddrüsen klonierten CaSR",
+          "url": "https://doi.org/10.1038/366575a0"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P41180 · Extracellular calcium-sensing receptor · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P41180.json"
+        }
+      ]
+    },
+    {
+      "id": "PTH",
+      "name": "Parathormon",
+      "klasse": "Hormon",
+      "entitaet": "prozessiertes_peptid",
+      "funktion": "Sekretiertes Peptid, das den Calcium- und Phosphathaushalt reguliert.",
+      "uniprot_id": "P01270",
+      "hgnc_symbol": "PTH",
+      "hgnc_id": "HGNC:9606",
+      "id_hinweis": "UniProt referenziert den humanen Präprohormon-Vorläufer. · Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Brown et al. (1993)",
+          "fundstelle": "Einleitung zur kalziumabhängigen PTH-Freisetzung und Ergebnisse zur funktionellen Charakterisierung des aus Rindernebenschilddrüsen klonierten CaSR",
+          "url": "https://doi.org/10.1038/366575a0"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P01270 · Parathyroid hormone · Vorläufer für Parathormon · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01270.json"
+        }
+      ]
+    },
+    {
+      "id": "PTH1R",
+      "name": "PTH/PTHrP-Rezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Vermittelt PTH-Wirkung an Zielzellen in Niere und Knochen.",
+      "uniprot_id": "Q03431",
+      "hgnc_symbol": "PTH1R",
+      "hgnc_id": "HGNC:9608",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Parathyroid hormone 1 receptor is essential to induce FGF23 production and maintain systemic mineral ion homeostasis",
+          "fundstelle": "Mausmodell: PTH1R-abhängige Antwort in langen Knochen und Kopplung an den renalen Phosphathaushalt",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4684518/"
+        },
+        {
+          "werk": "In vivo evidence for an interplay of FGF23/Klotho/PTH axis on the phosphate handling in renal proximal tubules",
+          "fundstelle": "Konditionelle PTH1R-Deletion in proximalen Nierentubuli der Maus",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6293295/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q03431 · Parathyroid hormone/parathyroid hormone-related peptide receptor · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q03431.json"
+        }
+      ]
+    },
+    {
+      "id": "GNAQ",
+      "name": "Gαq",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "GTPase des Gq/11-Signalzweigs, die PLCβ aktivieren kann.",
+      "uniprot_id": "P50148",
+      "hgnc_symbol": "GNAQ",
+      "hgnc_id": "HGNC:4390",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Parathyroid-Specific Double Knockout of Gq and G11 α-Subunits Leads to a Phenotype Resembling Germline Knockout of the Extracellular Ca2+-Sensing Receptor",
+          "fundstelle": "Einleitung zur Phospholipase-C-Kopplung und Ergebnisse des Gαq/Gα11-Doppelknockouts in der Nebenschilddrüse der Maus",
+          "url": "https://academic.oup.com/mend/article/21/1/274/2738601"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P50148 · Guanine nucleotide-binding protein G(q) subunit alpha · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P50148.json"
+        }
+      ]
+    },
+    {
+      "id": "PLCB1",
+      "name": "Phospholipase C β1",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Beispielisoform der Gq-regulierten PLCβ, hydrolysiert PIP₂ zu IP₃ und DAG.",
+      "uniprot_id": "Q9NQ66",
+      "hgnc_symbol": "PLCB1",
+      "hgnc_id": "HGNC:15917",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Molecular characterization of normal and physiologically suppressed human parathyroid glands at single-cell resolution",
+          "fundstelle": "Abb. 3 und zugehörige Ergebnisse zum PLCB1-Transkriptnachweis als Komponente des Calcium-Sensing-Signalwegs im humanen Parathyreoidea-Zellcluster",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13586761/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9NQ66 · 1-phosphatidylinositol 4,5-bisphosphate phosphodiesterase beta-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NQ66.json"
+        }
+      ]
+    },
+    {
+      "id": "VDR",
+      "name": "Vitamin-D-Rezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Calcitriolabhängiger nukleärer Transkriptionsfaktor.",
+      "uniprot_id": "P11473",
+      "hgnc_symbol": "VDR",
+      "hgnc_id": "HGNC:12679",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Direct suppression of Pth gene expression by the vitamin D prohormones doxercalciferol and calcidiol requires the vitamin D receptor",
+          "fundstelle": "Calcitriolabhängige Hemmung der PTH-Expression und -Freisetzung in Nebenschilddrüsenexplantaten mit und ohne VDR",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21169421/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P11473 · Vitamin D3 receptor · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P11473.json"
+        }
+      ]
+    },
+    {
+      "id": "KL",
+      "name": "α-Klotho",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Korezeptor des kanonischen FGF23–FGFR-Komplexes.",
+      "uniprot_id": "Q9UEF7",
+      "hgnc_symbol": "KL",
+      "hgnc_id": "HGNC:6344",
+      "id_hinweis": "Schema-Klasse Rezeptor bildet hier die Korezeptorfunktion ab. · Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Parathyroid-Specific Deletion of Klotho Unravels a Novel Calcineurin-Dependent FGF23 Signaling Pathway That Regulates PTH Secretion",
+          "fundstelle": "Einleitung zur Korezeptorfunktion im kanonischen FGF23-Signalweg und Ergebnisse zur alternativen Signalübertragung in Klotho-defizienten Mausnebenschilddrüsen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3861040/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9UEF7 · Klotho · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9UEF7.json"
+        }
+      ]
+    },
+    {
+      "id": "FGF23",
+      "name": "Fibroblasten-Wachstumsfaktor 23",
+      "klasse": "Hormon",
+      "entitaet": "protein",
+      "funktion": "Knochenhormon für Phosphatausscheidung und Calcitriolregulation.",
+      "uniprot_id": "Q9GZV9",
+      "hgnc_symbol": "FGF23",
+      "hgnc_id": "HGNC:3680",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "The parathyroid is a target organ for FGF23 in rats",
+          "fundstelle": "Einleitung zur Freisetzung aus Knochenzellen und zur renalen Phosphat- und Calcitriolregulation, Ergebnisse zur Hemmung der PTH-Sekretion in Rattennebenschilddrüsen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2066196/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9GZV9 · Fibroblast growth factor 23 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9GZV9.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "cao",
+      "name": "Extrazelluläres ionisiertes Calcium",
+      "rolle": "CaSR-Agonist"
+    },
+    {
+      "id": "calcitriol",
+      "name": "Calcitriol",
+      "rolle": "Ligand des VDR"
+    },
+    {
+      "id": "fgfr-kl",
+      "name": "FGFR–α-Klotho-Komplex",
+      "rolle": "Kanonischer Rezeptorkomplex für FGF23"
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "calcium-pth",
+      "name": "Calciumabhängige PTH-Freisetzung",
+      "quellen": [
+        {
+          "werk": "Leach et al., IUPHAR CVIII, Calcium-Sensing Receptor",
+          "fundstelle": "S. 563 und Abschnitt zur PTH-Sekretion",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7116503/"
+        },
+        {
+          "werk": "Brown und MacLeod, Extracellular Calcium Sensing and Extracellular Calcium Signaling",
+          "fundstelle": "Abb. 7B, inverse Vierparameterform und Normierung (Y−D)/(A−D)",
+          "url": "https://doi.org/10.1152/physrev.2001.81.1.239"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "cao",
+          "nach": "CASR",
+          "wirkung": "Aktiviert den Rezeptor bei steigendem freien Calcium.",
+          "zellkontext": "Hauptzelle, extrazellulär"
+        },
+        {
+          "von": "CASR",
+          "nach": "GNAQ",
+          "wirkung": "Aktiviert den Gq/11-Zweig.",
+          "zellkontext": "Hauptzelle, zytosolische Membranseite"
+        },
+        {
+          "von": "GNAQ",
+          "nach": "PLCB1",
+          "wirkung": "Kann PLCβ aktivieren. PLCβ1 ist im Katalog die Beispielisoform.",
+          "zellkontext": "Hauptzelle, Signalmodell"
+        },
+        {
+          "von": "CASR",
+          "nach": "PTH",
+          "wirkung": "Die integrierte CaSR-Antwort hemmt die Freisetzung unter Beteiligung von Gq/11 und Gi/o.",
+          "zellkontext": "Hauptzelle, sekretorisch"
+        }
+      ]
+    },
+    {
+      "id": "mineral-feedback",
+      "name": "Organübergreifende Rückkopplung",
+      "quellen": [
+        {
+          "werk": "Bergwitz und Jüppner, Regulation of Phosphate Homeostasis by PTH, Vitamin D, and FGF23",
+          "fundstelle": "Abschnitte PTH, Vitamin D und FGF23",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4777331/"
+        },
+        {
+          "werk": "Olauson et al., Parathyroid-Specific Deletion of Klotho",
+          "fundstelle": "Discussion, kanonischer FGFR/Klotho-Weg und Mausbefund",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3861040/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "PTH",
+          "nach": "PTH1R",
+          "wirkung": "Aktiviert den Rezeptor an Zielzellen.",
+          "zellkontext": "Niere und Knochen"
+        },
+        {
+          "von": "PTH1R",
+          "nach": "calcitriol",
+          "wirkung": "Fördert in der Niere die Calcitriolbildung.",
+          "zellkontext": "Niere, proximaler Tubulus"
+        },
+        {
+          "von": "calcitriol",
+          "nach": "VDR",
+          "wirkung": "Aktiviert die genomische Rückkopplung.",
+          "zellkontext": "Hauptzelle, Zellkern"
+        },
+        {
+          "von": "VDR",
+          "nach": "PTH",
+          "wirkung": "Dämpft die Transkription des PTH-Gens.",
+          "zellkontext": "Hauptzelle, Zellkern"
+        },
+        {
+          "von": "KL",
+          "nach": "fgfr-kl",
+          "wirkung": "Ermöglicht den klassischen FGF23-empfindlichen Komplex.",
+          "zellkontext": "Niere und Nebenschilddrüse"
+        },
+        {
+          "von": "FGF23",
+          "nach": "fgfr-kl",
+          "wirkung": "Aktiviert den kanonischen Signalweg.",
+          "zellkontext": "Niere und Nebenschilddrüse"
+        },
+        {
+          "von": "fgfr-kl",
+          "nach": "PTH",
+          "wirkung": "Kann die PTH-Sekretion dämpfen. Ein Klotho-unabhängiger Weg wurde im Mausmodell beschrieben.",
+          "zellkontext": "Nebenschilddrüse"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "pth-invers",
+      "molekuel_id": "PTH",
+      "modelltyp": "Hill",
+      "formel": "R = 1 / (1 + (C / C50)**n)",
+      "kontext": "Regelkennlinie für ionisiertes Ca²⁺ von etwa 0,9 bis 1,4 mmol/L. R ist die auf die Spanne ihrer Asymptoten normierte PTH-Sekretionskonstante. ANNAHME: Die symmetrische Hill-Form (auf logarithmischer Calciumachse) ersetzt die asymmetrische reverse Sigmoide des im Abstract beschriebenen Zweipool-Modells. n = 5 ist ein Lehrwert aus dem im Gutachten genannten Hill-äquivalenten Bereich 3–8. Das veröffentlichte Abstract bestätigt die Kurvenform und enthält keinen Exponenten. Die Tabellen 3.3/3.4 der Dissertation liegen lokal nicht vor. Die reale Sekretionsrate hängt auch vom gespeicherten PTH ab.",
+      "parameter": [
+        {
+          "name": "C50",
+          "einheit": "mmol/L",
+          "normalwert": 1.2159,
+          "quelle": {
+            "werk": "Shrestha (2008), A Mathematical Model of Acute Response of Parathyroid Hormone to Changes in Plasma Ionized Calcium in Normal Humans",
+            "fundstelle": "Gl. 3.2, Tab. 3.3 und 3.4, Kalibrierung auf aggregierte menschliche Clamp-Antwort",
+            "url": "https://www.academia.edu/81400490/A_Mathematical_Model_of_Acute_Response_of_Parathyroid_Hormone_to_Changes_in_Plasma_Ionized_Calcium_in_Normal_Humans"
+          },
+          "bereich": {
+            "min": 1.2159,
+            "max": 1.2159,
+            "bedeutung": "Publizierter Modell- oder Assaypunkt"
+          }
+        },
+        {
+          "name": "n",
+          "einheit": "1",
+          "normalwert": 5,
+          "quelle": {
+            "werk": "Shrestha et al. (2010), A mathematical model of parathyroid hormone response to acute changes in plasma ionized calcium concentration in humans",
+            "fundstelle": "Abstract: asymmetrische reverse Sigmoide. n = 5 ist eine Lehrannahme gemäß Gutachten.",
+            "url": "https://doi.org/10.1016/j.mbs.2010.04.001"
+          },
+          "bereich": {
+            "min": 3,
+            "max": 8,
+            "bedeutung": "ANNAHME: Hill-äquivalenter Lehrbereich laut Gutachten"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "pth-invers-1",
+          "eingaben": {
+            "C": "C50",
+            "C50": "C50",
+            "n": "n"
+          },
+          "erwartet": 0.5,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Am Modell-Sollwert."
+        },
+        {
+          "id": "pth-invers-2",
+          "eingaben": {
+            "C": "1.01 * C50",
+            "C50": "C50",
+            "n": "n"
+          },
+          "erwartet": 0.487564651,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Ein Prozent oberhalb des Modell-Sollwerts."
+        }
+      ]
+    }
+  ]
+}

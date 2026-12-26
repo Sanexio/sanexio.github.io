@@ -1,0 +1,324 @@
+{
+  "id": "foveolaere-magenschleimzelle",
+  "titel": "Foveoläre Magenschleimzelle",
+  "andockpunkte": [
+    {
+      "praeparat_id": "magen",
+      "lehrversuch_id": "gastric-titratable-acid-output",
+      "bezug": "Die Zelle ergänzt den DHT-Lehrversuch zur Säuresekretion um die schleimbildende Oberfläche des Magens."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "foveolaere-magenschleimzelle",
+      "name": "Foveoläre Magenschleimzelle",
+      "praeparat_id": "magen",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "MUC5AC"
+      ],
+      "funktion": "MUC5AC ist ein gelbildendes Muzin der oberflächlichen Magenschleimhaut. TFF1 kommt mit MUC5AC in oberflächlichen Zellen vor; beide Proteine wurden in humanem Magenschleim miteinander assoziiert gefunden.",
+      "molekuel_ids": [
+        "muc5ac",
+        "tff1",
+        "krt8",
+        "agr2",
+        "cldn4"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "foveolaere-magenschleimzelle-1",
+      "typ": "Apikales Sekret",
+      "funktion": "MUC5AC ist ein gelbildendes Muzin der oberflächlichen Magenschleimhaut.",
+      "zelltyp_ids": [
+        "foveolaere-magenschleimzelle"
+      ],
+      "molekuel_ids": [
+        "muc5ac"
+      ]
+    },
+    {
+      "id": "foveolaere-magenschleimzelle-2",
+      "typ": "Apikales Sekret",
+      "funktion": "TFF1 kommt mit MUC5AC in oberflächlichen Zellen vor; beide Proteine wurden in humanem Magenschleim miteinander assoziiert gefunden.",
+      "zelltyp_ids": [
+        "foveolaere-magenschleimzelle"
+      ],
+      "molekuel_ids": [
+        "tff1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "muc5ac",
+      "name": "MUC5AC",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "MUC5AC ist ein gelbildendes Muzin der oberflächlichen Magenschleimhaut.",
+      "hgnc_symbol": "MUC5AC",
+      "hgnc_id": "HGNC:7515",
+      "uniprot_id": "P98088",
+      "quellen": [
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "MUC5AC · Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P98088.json"
+        },
+        {
+          "werk": "Ruchaud-Sparagano et al.",
+          "fundstelle": "TFF1 und MUC5AC in humaner oberflächlicher Magenschleimhaut",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15289936/"
+        },
+        {
+          "werk": "Ho et al.",
+          "fundstelle": "Immunhistochemische Lokalisation des gastralen Oberflächenmuzins MUC5AC",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7657101/"
+        }
+      ]
+    },
+    {
+      "id": "tff1",
+      "name": "TFF1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "TFF1 kommt mit MUC5AC in oberflächlichen Zellen vor; beide Proteine wurden in humanem Magenschleim miteinander assoziiert gefunden.",
+      "hgnc_symbol": "TFF1",
+      "hgnc_id": "HGNC:11755",
+      "uniprot_id": "P04155",
+      "quellen": [
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "TFF1 · Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P04155.json"
+        },
+        {
+          "werk": "Ruchaud-Sparagano et al.",
+          "fundstelle": "TFF1 und MUC5AC in humaner oberflächlicher Magenschleimhaut",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15289936/"
+        },
+        {
+          "werk": "Ho et al.",
+          "fundstelle": "Immunhistochemische Lokalisation des gastralen Oberflächenmuzins MUC5AC",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7657101/"
+        }
+      ]
+    },
+    {
+      "id": "krt8",
+      "name": "Keratin 8",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Keratin 8 trägt in foveolären Zellen zum Intermediärfilamentgerüst des einschichtigen Magendeckepithels bei.",
+      "hgnc_symbol": "KRT8",
+      "hgnc_id": "HGNC:6446",
+      "uniprot_id": "P05787",
+      "quellen": [
+        {
+          "werk": "Gut, doi:10.1136/gutjnl-2025-335793, Supplementary Table 3",
+          "fundstelle": "Humane foveoläre Zellen, KRT8 als differenziell exprimiertes Gen",
+          "url": "https://gut.bmj.com/content/gutjnl/early/2025/07/21/gutjnl-2025-335793/DC2/embed/inline-supplementary-material-2.pdf"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "K2C8_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P05787.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P05787",
+      "id_hinweis": "AlphaFold DB: AF-P05787-F1 (Strukturvorhersage)"
+    },
+    {
+      "id": "agr2",
+      "name": "Anterior gradient protein 2",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "AGR2 unterstützt die Reifung der foveolären Schleimzelllinie und ihrer Muzinproduktion, wie veränderte foveoläre Zellmorphologie und Muzinfärbung im Agr2-Knockout der Maus zeigen.",
+      "hgnc_symbol": "AGR2",
+      "hgnc_id": "HGNC:328",
+      "uniprot_id": "O95994",
+      "quellen": [
+        {
+          "werk": "Loss of Anterior Gradient 2 (Agr2) Expression Results in Hyperplasia and Defective Lineage Maturation in the Murine Stomach",
+          "fundstelle": "Veränderte Oberflächenschleimzellen und Muzinfärbung im Mausmagen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3567683/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AGR2_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/O95994.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/O95994",
+      "id_hinweis": "AlphaFold DB: AF-O95994-F1 (Strukturvorhersage)"
+    },
+    {
+      "id": "cldn4",
+      "name": "Claudin 4",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Claudin 4 kann an Zellkontakten des foveolären Epithels zur parazellulären Barriere beitragen und ist im normalen Magenepithel fokal nachweisbar.",
+      "hgnc_symbol": "CLDN4",
+      "hgnc_id": "HGNC:2046",
+      "uniprot_id": "O14493",
+      "quellen": [
+        {
+          "werk": "Claudin-4 overexpression is associated with epigenetic derepression in gastric carcinoma",
+          "fundstelle": "Abb. 1a und Tabelle S3, schwache fokale Immunfärbung im normalen humanen Magenepithel",
+          "url": "https://www.nature.com/articles/labinvest2011117"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CLD4_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/O14493.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/O14493",
+      "id_hinweis": "AlphaFold DB: AF-O14493-F1 (Strukturvorhersage)"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zielt-1",
+      "name": "Schleimgel",
+      "rolle": "MUC5AC ist ein gelbildendes Muzin der oberflächlichen Magenschleimhaut."
+    },
+    {
+      "id": "zielt-2",
+      "name": "MUC5AC-haltiger Schleim",
+      "rolle": "TFF1 kommt mit MUC5AC in oberflächlichen Zellen vor; beide Proteine wurden in humanem Magenschleim miteinander assoziiert gefunden."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "foveolaere-magenschleimzelle-weg",
+      "name": "Foveoläre Magenschleimzelle und Organfunktion",
+      "quellen": [
+        {
+          "werk": "Ruchaud-Sparagano et al.",
+          "fundstelle": "TFF1 und MUC5AC in humaner oberflächlicher Magenschleimhaut",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15289936/"
+        },
+        {
+          "werk": "Ho et al.",
+          "fundstelle": "Immunhistochemische Lokalisation des gastralen Oberflächenmuzins MUC5AC",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7657101/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "MUC5AC · Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P98088.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "TFF1 · Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P04155.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "muc5ac",
+          "nach": "zielt-1",
+          "wirkung": "MUC5AC ist ein gelbildendes Muzin der oberflächlichen Magenschleimhaut.",
+          "zellkontext": "Foveoläre Magenschleimzelle"
+        },
+        {
+          "von": "tff1",
+          "nach": "zielt-2",
+          "wirkung": "TFF1 kommt mit MUC5AC in oberflächlichen Zellen vor; beide Proteine wurden in humanem Magenschleim miteinander assoziiert gefunden.",
+          "zellkontext": "Foveoläre Magenschleimzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "foveolaere-magenschleimzelle-rechnung",
+      "molekuel_id": "tff1",
+      "modelltyp": "Kompartiment",
+      "formel": "ketten * (ende - start + 1)",
+      "kontext": "Sättigung ist die passende qualitative Beziehungsart für die Interaktion. Für TFF1 und MUC5AC wird hier keine Bindungskurve parametrisiert. Die Positionsrechnung zählt die reife TFF1-Kette inklusive beider Grenzen. Die gewählten Kettenzahlen sind Zählbeispiele ohne Aussage über physiologische Oligomere, Sekretkonzentrationen oder MUC5AC:TFF1-Stöchiometrie.",
+      "parameter": [
+        {
+          "name": "ketten",
+          "einheit": "Ketten",
+          "normalwert": 1,
+          "bereich": {
+            "min": 1,
+            "max": 3,
+            "bedeutung": "Ganzzahlige Szenarien zur Sequenzzählung."
+          },
+          "quelle": {
+            "werk": "UniProtKB",
+            "fundstelle": "TFF1 · Chain, Position 25 bis 84",
+            "url": "https://rest.uniprot.org/uniprotkb/P04155.json"
+          }
+        },
+        {
+          "name": "start",
+          "einheit": "Sequenzposition",
+          "normalwert": 25,
+          "bereich": {
+            "min": 25,
+            "max": 25,
+            "bedeutung": "Erster Rest der reifen Referenzkette."
+          },
+          "quelle": {
+            "werk": "UniProtKB",
+            "fundstelle": "TFF1 · Chain, Position 25 bis 84",
+            "url": "https://rest.uniprot.org/uniprotkb/P04155.json"
+          }
+        },
+        {
+          "name": "ende",
+          "einheit": "Sequenzposition",
+          "normalwert": 84,
+          "bereich": {
+            "min": 84,
+            "max": 84,
+            "bedeutung": "Letzter Rest der reifen Referenzkette."
+          },
+          "quelle": {
+            "werk": "UniProtKB",
+            "fundstelle": "TFF1 · Chain, Position 25 bis 84",
+            "url": "https://rest.uniprot.org/uniprotkb/P04155.json"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "ketten": "1"
+          },
+          "erwartet": 60,
+          "einheit": "Aminosäurereste",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die Positionsrechnung zählt die reife TFF1-Kette inklusive beider Grenzen. Die gewählten Kettenzahlen sind Zählbeispiele ohne Aussage über physiologische Oligomere, Sekretkonzentrationen oder MUC5AC:TFF1-Stöchiometrie."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "ketten": "2"
+          },
+          "erwartet": 120,
+          "einheit": "Aminosäurereste",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die Positionsrechnung zählt die reife TFF1-Kette inklusive beider Grenzen. Die gewählten Kettenzahlen sind Zählbeispiele ohne Aussage über physiologische Oligomere, Sekretkonzentrationen oder MUC5AC:TFF1-Stöchiometrie."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "ketten": "3"
+          },
+          "erwartet": 180,
+          "einheit": "Aminosäurereste",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die Positionsrechnung zählt die reife TFF1-Kette inklusive beider Grenzen. Die gewählten Kettenzahlen sind Zählbeispiele ohne Aussage über physiologische Oligomere, Sekretkonzentrationen oder MUC5AC:TFF1-Stöchiometrie."
+        }
+      ]
+    }
+  ]
+}

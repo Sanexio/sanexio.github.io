@@ -1,0 +1,248 @@
+{
+  "id": "iga-plasmazelle",
+  "titel": "Immunsystem · IgA-Plasmazelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "iga-plasmazelle",
+      "name": "IgA-sezernierende Plasmazelle",
+      "praeparat_id": "gaumenmandel-krypte",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "JCHAIN",
+        "IGHA1 oder IGHA2",
+        "SDC1 (CD138)"
+      ],
+      "funktion": "Sekretiert IgA. J-Ketten-haltiges polymeres IgA kann durch Epithelzellen an die Schleimhautoberfläche transportiert werden.",
+      "molekuel_ids": [
+        "JCHAIN",
+        "igha1",
+        "igha2",
+        "xbp1",
+        "prdm1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Sekretorischer Weg und extrazelluläres polymeres IgA",
+      "funktion": "Stabilisiert die Assemblierung polymerer Immunglobuline und bildet einen Teil der Erkennungsoberfläche für pIgR.",
+      "zelltyp_ids": [
+        "iga-plasmazelle"
+      ],
+      "molekuel_ids": [
+        "JCHAIN"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "JCHAIN",
+      "name": "Immunglobulin-J-Kette",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Stabilisiert die Assemblierung polymerer Immunglobuline und bildet einen Teil der Erkennungsoberfläche für pIgR.",
+      "lokalisation": "Sekretorischer Weg und extrazelluläres polymeres IgA",
+      "hgnc_symbol": "JCHAIN",
+      "hgnc_id": "HGNC:5713",
+      "uniprot_id": "P01591",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "IGJ_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01591.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P01591"
+    },
+    {
+      "id": "igha1",
+      "name": "IgA1, α1-Konstantregion",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Endoplasmatisches Retikulum und Sekret",
+      "funktion": "IgA1-sezernierende Plasmazellen bauen mit IGHA1 die konstanten Regionen der schweren Ketten von IgA1 auf.",
+      "hgnc_symbol": "IGHA1",
+      "hgnc_id": "HGNC:5478",
+      "uniprot_id": "P01876",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "IGHA1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01876.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P01876"
+    },
+    {
+      "id": "igha2",
+      "name": "IgA2, α2-Konstantregion",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Endoplasmatisches Retikulum und Sekret",
+      "funktion": "IgA2-sezernierende Plasmazellen bauen mit IGHA2 die konstanten Regionen der schweren Ketten von IgA2 auf.",
+      "hgnc_symbol": "IGHA2",
+      "hgnc_id": "HGNC:5479",
+      "uniprot_id": "P01877",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "IGHA2_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01877.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P01877"
+    },
+    {
+      "id": "xbp1",
+      "name": "XBP1",
+      "klasse": "Transkriptionsfaktor",
+      "entitaet": "protein",
+      "lokalisation": "Zellkern",
+      "funktion": "Aktives XBP1 erweitert in IgA-Plasmazellen den sekretorischen Apparat für die Synthese großer Antikörpermengen.",
+      "hgnc_symbol": "XBP1",
+      "hgnc_id": "HGNC:12801",
+      "uniprot_id": "P17861",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "XBP1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P17861.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P17861"
+    },
+    {
+      "id": "prdm1",
+      "name": "BLIMP-1",
+      "klasse": "Transkriptionsfaktor",
+      "entitaet": "protein",
+      "lokalisation": "Zellkern",
+      "funktion": "BLIMP-1 unterdrückt in IgA-Plasmazellen das B-Zell-Programm und stabilisiert die Differenzierung zur antikörpersezernierenden Zelle.",
+      "hgnc_symbol": "PRDM1",
+      "hgnc_id": "HGNC:9346",
+      "uniprot_id": "O75626",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PRDM1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O75626.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/O75626"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Polymeres IgA",
+      "rolle": "Die J-Kette verbindet IgA-Einheiten, deren Komplex epithelialen pIgR binden kann."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "J-Ketten-abhängige IgA-Assemblierung",
+      "quellen": [
+        {
+          "werk": "Domínguez Conde et al. (2022)",
+          "fundstelle": "Humaner Immunatlas: T-Zell-, NK-, Plasma- und myeloische Populationen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P01591 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01591.json"
+        },
+        {
+          "werk": "Wang et al. · RCSB PDB 6LX3",
+          "fundstelle": "Humane Kryo-EM-Struktur sekretorischen IgA mit J-Kette",
+          "url": "https://www.rcsb.org/structure/6LX3"
+        },
+        {
+          "werk": "Johansen et al. (2001)",
+          "fundstelle": "Bedeutung der J-Kette für pIgR-vermittelten Transport von IgA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11673531/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "JCHAIN",
+          "nach": "zellantwort",
+          "wirkung": "Die J-Kette verbindet IgA-Einheiten, deren Komplex epithelialen pIgR binden kann.",
+          "zellkontext": "IgA-sezernierende Plasmazelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Plasmocytus immunoglobulinum A secernens",
+    "herkunftsgewebe": "Terminal differenzierte antikörpersezernierende B-Linien-Zelle, hier als mukosale IgA-Plasmazelle. Für Immunzellen besteht kein eigenes Gewebeprofil.",
+    "stoffwechselwege": [
+      {
+        "name": "Assemblierung im sekretorischen Weg",
+        "beschreibung": "J-Kette und Immunglobulinketten werden intrazellulär zu polymerem IgA zusammengesetzt.",
+        "quelle": {
+          "werk": "Wang et al. · RCSB PDB 6LX3",
+          "fundstelle": "Humane Kryo-EM-Struktur sekretorischen IgA mit J-Kette",
+          "url": "https://www.rcsb.org/structure/6LX3"
+        }
+      },
+      {
+        "name": "Epithelialer Transport",
+        "beschreibung": "Nach Sekretion der Immunglobuline erkennt pIgR den J-Ketten-haltigen IgA-Komplex auf der basolateralen Epithelseite.",
+        "quelle": {
+          "werk": "Johansen et al. (2001)",
+          "fundstelle": "Bedeutung der J-Kette für pIgR-vermittelten Transport von IgA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11673531/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Aus welcher Zelllinie stammt die Plasmazelle?",
+        "antwort": "Aus der B-Zell-Linie.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Protein kodiert JCHAIN?",
+        "antwort": "Die Immunglobulin-J-Kette.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P01591.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Welche Form hat das in der Struktur 6LX3 gezeigte IgA?",
+        "antwort": "Ein J-Ketten-haltiges Dimer mit sekretorischer Komponente.",
+        "beleg": "https://www.rcsb.org/structure/6LX3"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Welche Zelle stellt den Transportrezeptor pIgR für den Weg durch das Schleimhautepithel bereit?",
+        "antwort": "Die Epithelzelle, welche das von Plasmazellen gebildete polymere IgA aufnimmt.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/11673531/"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Reicht J-Ketten-Positivität zur Unterscheidung zwischen IgA und IgM?",
+        "antwort": "Die J-Kette kann an beiden polymeren Immunglobulinklassen beteiligt sein. Die schwere Kette entscheidet über den Isotyp.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P01591.json"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Welcher Transportschritt wird bei gestörter Erkennung des IgA-J-Ketten-Komplexes durch pIgR beeinträchtigt?",
+        "antwort": "Die Transzytose durch das Epithel zur Schleimhautoberfläche.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/11673531/"
+      }
+    ]
+  }
+}

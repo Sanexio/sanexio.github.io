@@ -1,0 +1,60 @@
+{
+  "organsystem": "sinne",
+  "ablaeufe": {
+    "sehen": {
+      "titel": "Phototransduktion im Stäbchen",
+      "bild": "staebchen",
+      "phasen": [
+        {
+          "name": "Dunkelstrom",
+          "text": "cGMP hält CNG-Kanäle im Außensegment offen. Na⁺ und Ca²⁺ strömen ein. Das Stäbchen ist relativ depolarisiert und setzt fortlaufend Glutamat frei."
+        },
+        {
+          "name": "Photon aktiviert Rhodopsin",
+          "text": "Ein absorbiertes Photon isomerisiert 11-cis-Retinal zu all-trans-Retinal. Aktiviertes Rhodopsin schaltet das G-Protein Transducin an."
+        },
+        {
+          "name": "cGMP fällt",
+          "text": "Aktives Transducin aktiviert die Phosphodiesterase PDE6. Sie hydrolysiert cGMP und CNG-Kanäle schließen."
+        },
+        {
+          "name": "Hyperpolarisation",
+          "text": "Der Einstrom über CNG-Kanäle sinkt, während K⁺ im Innensegment weiter ausströmt. Die Glutamatfreisetzung am synaptischen Ende nimmt ab."
+        },
+        {
+          "name": "Erholung",
+          "text": "Rhodopsin und Transducin werden inaktiviert. Guanylatcyclase stellt cGMP wieder her. CNG-Kanäle öffnen erneut."
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "R. S. Molday und O. L. Moritz, Photoreceptors at a glance",
+          "fundstelle": "Poster · Phototransduktion im Außensegment und Synapse",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712787/"
+        }
+      ]
+    },
+    "hoeren": {
+      "titel": "Wanderwelle auf der Basilarmembran",
+      "bild": "welle",
+      "phasen": [
+        {
+          "name": "Hoher Ton",
+          "text": "Die durch den Steigbügel angeregte Wanderwelle läuft von der Basis in Richtung Spitze. Bei hohen Frequenzen erreicht sie ihr Maximum in der Nähe der Basis und klingt dahinter rasch ab."
+        },
+        {
+          "name": "Tiefer Ton",
+          "text": "Bei tiefen Frequenzen läuft die Welle weiter bis zur Spitze. Das Auslenkungsmaximum liegt weiter apikal."
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "L. Robles und M. A. Ruggero, Mechanics of the Mammalian Cochlea",
+          "fundstelle": "Abschn. II und Abb. 1 · Ausbreitung Basis zur Spitze und frequenzabhängiger Maximalort",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3590856/"
+        }
+      ],
+      "einordnung": "Beide Tonlagen sind getrennte Versuche. Die Kurve zeigt Ausbreitungsrichtung und Ort des Maximums in Bildkoordinaten."
+    }
+  }
+}

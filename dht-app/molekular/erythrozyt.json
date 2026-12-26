@@ -1,0 +1,637 @@
+{
+  "id": "erythrozyt",
+  "titel": "Blut · Erythrozyt",
+  "andockpunkte": [
+    {
+      "praeparat_id": "blutausstrich-thrombozyten",
+      "lehrversuch_id": "hematocrit-plasma-cell-volume",
+      "bezug": "Der vorhandene Blutausstrich dient als Gewebeanker. Der Hämatokritversuch liefert Volumenkontext und erhält als Anschluss einen separaten Gleichgewichtsversuch zur Sauerstoffbindung."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "erythrozyt",
+      "name": "Reifer Erythrozyt",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "HBA1",
+        "HBB",
+        "SLC4A1"
+      ],
+      "funktion": "Bindet Sauerstoff und unterstützt den Kohlendioxidtransport.",
+      "molekuel_ids": [
+        "HBA1",
+        "HBB",
+        "BPGM",
+        "CA2",
+        "SLC4A1",
+        "CA1",
+        "SPTA1",
+        "SPTB"
+      ],
+      "praeparat_id": "blutausstrich-thrombozyten"
+    }
+  ],
+  "organellen": [
+    {
+      "id": "membrankompartiment",
+      "typ": "Plasmamembran und Membranskelett",
+      "funktion": "Organell-Ebene als funktionelles Kompartiment des organellenfreien reifen Erythrozyten.",
+      "zelltyp_ids": [
+        "erythrozyt"
+      ],
+      "molekuel_ids": [
+        "SLC4A1",
+        "SPTA1",
+        "SPTB"
+      ]
+    },
+    {
+      "id": "erythrozyt-zytosol",
+      "typ": "Zytosol",
+      "funktion": "Funktionskompartiment des reifen, organellenfreien Erythrozyten.",
+      "zelltyp_ids": [
+        "erythrozyt"
+      ],
+      "molekuel_ids": [
+        "HBA1",
+        "HBB",
+        "BPGM",
+        "CA2"
+      ]
+    },
+    {
+      "id": "erythrozyt-membran",
+      "typ": "Plasmamembran",
+      "funktion": "Funktionskompartiment für Anionenaustausch.",
+      "zelltyp_ids": [
+        "erythrozyt"
+      ],
+      "molekuel_ids": [
+        "SLC4A1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "HBA1",
+      "name": "Hämoglobin α",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Alpha-Kette von HbA. HBA1 und HBA2 kodieren die gleiche reife Alpha-Kette.",
+      "hgnc_symbol": "HBA1",
+      "hgnc_id": "HGNC:4823",
+      "uniprot_id": "P69905",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "HBA_HUMAN · humane Proteinreferenz (Hemoglobin subunit alpha)",
+          "url": "https://rest.uniprot.org/uniprotkb/P69905.json"
+        },
+        {
+          "werk": "Park et al. (2006)",
+          "fundstelle": "Kristallstrukturen von humanem HbA: α-/β-Untereinheiten und O₂-Ligand beider Hämgruppen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16765986/"
+        },
+        {
+          "werk": "Mutations in the paralogous human α-globin genes yielding identical hemoglobin variants",
+          "fundstelle": "Humane HBA1- und HBA2-Paraloge und gleiche Hämoglobinvarianten bei entsprechenden Aminosäureänderungen",
+          "url": "https://doi.org/10.1007/s00277-008-0624-3"
+        }
+      ]
+    },
+    {
+      "id": "HBB",
+      "name": "Hämoglobin β",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Beta-Kette von HbA; ihre Hämgruppe bindet Sauerstoff.",
+      "hgnc_symbol": "HBB",
+      "hgnc_id": "HGNC:4827",
+      "uniprot_id": "P68871",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "HBB_HUMAN · humane Proteinreferenz (Hemoglobin subunit beta)",
+          "url": "https://rest.uniprot.org/uniprotkb/P68871.json"
+        },
+        {
+          "werk": "Park et al. (2006)",
+          "fundstelle": "Kristallstrukturen von humanem HbA: α-/β-Untereinheiten und O₂-Ligand beider Hämgruppen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16765986/"
+        }
+      ]
+    },
+    {
+      "id": "SLC4A1",
+      "name": "Band 3",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Elektroneutraler Chlorid-Hydrogencarbonat-Austausch.",
+      "hgnc_symbol": "SLC4A1",
+      "hgnc_id": "HGNC:11027",
+      "uniprot_id": "P02730",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "B3AT_HUMAN · humane Proteinreferenz (Band 3 anion transport protein)",
+          "url": "https://rest.uniprot.org/uniprotkb/P02730.json"
+        },
+        {
+          "werk": "Cryo-EM structures of the human band 3 transporter",
+          "fundstelle": "Humaner Band-3-Austauscher mit gebundenem Chlorid oder Bicarbonat und funktionelle Charakterisierung des Anionenaustauschs",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11338459/"
+        }
+      ]
+    },
+    {
+      "id": "CA1",
+      "name": "Carboanhydrase I",
+      "klasse": "Enzym",
+      "funktion": "Beschleunigt die reversible Hydratation von Kohlendioxid.",
+      "entitaet": "protein",
+      "hgnc_symbol": "CA1",
+      "hgnc_id": "HGNC:1368",
+      "uniprot_id": "P00915",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-23",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CAH1_HUMAN · humane Proteinreferenz (Carbonic anhydrase 1)",
+          "url": "https://rest.uniprot.org/uniprotkb/P00915.json"
+        },
+        {
+          "werk": "The importance of carbonic anhydrase B and C for the unloading of CO2 by the human erythrocyte",
+          "fundstelle": "Stopped-Flow-Bestimmung der CO₂-Hydratation und Rückreaktion der humanen erythrozytären Isoenzyme CA I und CA II",
+          "url": "https://doi.org/10.1111/j.1748-1716.1981.tb06918.x"
+        }
+      ]
+    },
+    {
+      "id": "CA2",
+      "name": "Carboanhydrase 2",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Beschleunigt die reversible Hydratation von Kohlendioxid.",
+      "hgnc_symbol": "CA2",
+      "hgnc_id": "HGNC:1373",
+      "uniprot_id": "P00918",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CAH2_HUMAN · humane Proteinreferenz (Carbonic anhydrase 2)",
+          "url": "https://rest.uniprot.org/uniprotkb/P00918.json"
+        },
+        {
+          "werk": "The importance of carbonic anhydrase B and C for the unloading of CO2 by the human erythrocyte",
+          "fundstelle": "Stopped-Flow-Bestimmung der CO₂-Hydratation und Rückreaktion der humanen erythrozytären Isoenzyme CA I und CA II",
+          "url": "https://doi.org/10.1111/j.1748-1716.1981.tb06918.x"
+        }
+      ]
+    },
+    {
+      "id": "SPTA1",
+      "name": "α-Spektrin",
+      "klasse": "Strukturprotein",
+      "funktion": "Bildet mit β-Spektrin das elastische Membranskelett.",
+      "entitaet": "protein",
+      "hgnc_symbol": "SPTA1",
+      "hgnc_id": "HGNC:11272",
+      "uniprot_id": "P02549",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-23",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SPTA1_HUMAN · humane Proteinreferenz (Spectrin alpha chain, erythrocytic 1)",
+          "url": "https://rest.uniprot.org/uniprotkb/P02549.json"
+        },
+        {
+          "werk": "Structural and functional effects of hereditary hemolytic anemia-associated point mutations in the alpha spectrin tetramer site",
+          "fundstelle": "α/β-Tetramerbindung, Membranskelett und mechanische Instabilität bei beeinträchtigter Tetramerbildung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2424163/"
+        }
+      ]
+    },
+    {
+      "id": "SPTB",
+      "name": "β-Spektrin",
+      "klasse": "Strukturprotein",
+      "funktion": "Bildet mit α-Spektrin ein mechanisch belastbares Netz.",
+      "entitaet": "protein",
+      "hgnc_symbol": "SPTB",
+      "hgnc_id": "HGNC:11274",
+      "uniprot_id": "P11277",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-23",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SPTB1_HUMAN · humane Proteinreferenz (Spectrin beta chain, erythrocytic)",
+          "url": "https://rest.uniprot.org/uniprotkb/P11277.json"
+        },
+        {
+          "werk": "Structural and functional effects of hereditary hemolytic anemia-associated point mutations in the alpha spectrin tetramer site",
+          "fundstelle": "α/β-Tetramerbindung, Membranskelett und mechanische Instabilität bei beeinträchtigter Tetramerbildung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2424163/"
+        }
+      ]
+    },
+    {
+      "id": "BPGM",
+      "name": "Bisphosphoglyceratmutase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Bildet 2,3-Bisphosphoglycerat im erythrozytären Nebenweg der Glykolyse.",
+      "hgnc_symbol": "BPGM",
+      "hgnc_id": "HGNC:1093",
+      "uniprot_id": "P07738",
+      "id_hinweis": "Homo sapiens (Taxon 9606), Registerabruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PMGE_HUMAN · humane Proteinreferenz (Bisphosphoglycerate mutase)",
+          "url": "https://rest.uniprot.org/uniprotkb/P07738.json"
+        },
+        {
+          "werk": "Rosa et al. (1978)",
+          "fundstelle": "Erythrozyten mit vollständiger BPGM-Defizienz und stark vermindertem 2,3-Bisphosphoglycerat",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC371847/"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "bicarbonat",
+      "name": "Hydrogencarbonat",
+      "rolle": "Substrat des Anionenaustauschs"
+    },
+    {
+      "id": "bpg",
+      "name": "2,3-BPG",
+      "rolle": "Stabilisiert bevorzugt das Desoxy-Hb"
+    },
+    {
+      "id": "hba",
+      "name": "HbA-Tetramer",
+      "rolle": "Kooperative Bindungseinheit"
+    },
+    {
+      "id": "o2",
+      "name": "Sauerstoff",
+      "rolle": "Ligand"
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "co2-transport",
+      "name": "Kohlendioxidtransport im Gewebe",
+      "quellen": [
+        {
+          "werk": "Cell physiology and molecular mechanism of anion transport by erythrocyte band 3/AE1",
+          "fundstelle": "Abschnitte zu CO₂-Transport und Membranskelett",
+          "url": "https://doi.org/10.1152/ajpcell.00275.2021"
+        },
+        {
+          "werk": "Erythrocyte metabolism",
+          "fundstelle": "Abschnitte zu Rapoport–Luebering-Nebenweg und Membrantransport",
+          "url": "https://doi.org/10.1111/apha.14081"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "CA1",
+          "nach": "bicarbonat",
+          "wirkung": "Beschleunigt die Bildung aus CO₂ und Wasser.",
+          "zellkontext": "Erythrozyt"
+        },
+        {
+          "von": "CA2",
+          "nach": "bicarbonat",
+          "wirkung": "Beschleunigt die Bildung aus CO₂ und Wasser.",
+          "zellkontext": "Erythrozyt"
+        },
+        {
+          "von": "bicarbonat",
+          "nach": "SLC4A1",
+          "wirkung": "Wird im Gewebe im Austausch gegen Chlorid exportiert.",
+          "zellkontext": "Erythrozyt"
+        }
+      ]
+    },
+    {
+      "id": "hb-affinitaet",
+      "name": "Allosterie von HbA",
+      "quellen": [
+        {
+          "werk": "Popel, Theory of Oxygen Transport to Tissue, Crit Rev Biomed Eng 17, 73–147",
+          "fundstelle": "Oxygen equilibrium curve, Gleichung 4 und Abbildung 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5445261/"
+        },
+        {
+          "werk": "Erythrocyte metabolism",
+          "fundstelle": "Abschnitte zu Rapoport–Luebering-Nebenweg und Membrantransport",
+          "url": "https://doi.org/10.1111/apha.14081"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "BPGM",
+          "nach": "bpg",
+          "wirkung": "Erzeugt den allosterischen Effektor.",
+          "zellkontext": "Erythrozyt"
+        },
+        {
+          "von": "bpg",
+          "nach": "HBB",
+          "wirkung": "Bindet in der zentralen Tasche zwischen den β-Ketten des desoxygenierten HbA.",
+          "zellkontext": "Erythrozyt"
+        }
+      ]
+    },
+    {
+      "id": "hb-bohr",
+      "name": "Bindung und Gewebeabgabe",
+      "quellen": [
+        {
+          "werk": "Pittman, Regulation of Tissue Oxygenation",
+          "fundstelle": "Kap. 4, Oxygen Transport, Abb. 2 und Hill-Gleichung",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK54103/"
+        },
+        {
+          "werk": "Evaluation of Severinghaus’ Equation",
+          "fundstelle": "S. 137, Tab. 1 und Gl. für log P50",
+          "url": "https://doi.org/10.2170/jjphysiol.27.135"
+        },
+        {
+          "werk": "UniProtKB P07738",
+          "fundstelle": "Function und Subcellular location",
+          "url": "https://rest.uniprot.org/uniprotkb/P07738.json"
+        },
+        {
+          "werk": "UniProtKB P00918",
+          "fundstelle": "Function und Subcellular location",
+          "url": "https://rest.uniprot.org/uniprotkb/P00918.json"
+        },
+        {
+          "werk": "UniProtKB P02730",
+          "fundstelle": "Function und Subcellular location",
+          "url": "https://rest.uniprot.org/uniprotkb/P02730.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "HBA1",
+          "nach": "hba",
+          "wirkung": "Liefert Alpha-Ketten",
+          "zellkontext": "Zytosol"
+        },
+        {
+          "von": "HBB",
+          "nach": "hba",
+          "wirkung": "Liefert Beta-Ketten",
+          "zellkontext": "Zytosol"
+        },
+        {
+          "von": "o2",
+          "nach": "hba",
+          "wirkung": "Bindung begünstigt weitere Bindung",
+          "zellkontext": "Zytosol"
+        },
+        {
+          "von": "BPGM",
+          "nach": "bpg",
+          "wirkung": "Erzeugt allosterischen Effektor",
+          "zellkontext": "Zytosol"
+        },
+        {
+          "von": "bpg",
+          "nach": "hba",
+          "wirkung": "Stabilisiert die sauerstoffarme Konformation",
+          "zellkontext": "Zytosol"
+        },
+        {
+          "von": "CA2",
+          "nach": "bicarbonat",
+          "wirkung": "Reversible CO₂-Hydratation mit Protonenbildung im Gewebe",
+          "zellkontext": "Zytosol"
+        },
+        {
+          "von": "bicarbonat",
+          "nach": "SLC4A1",
+          "wirkung": "Austausch mit Chlorid, in der Lunge umgekehrt",
+          "zellkontext": "Membran"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "hba-hill",
+      "molekuel_id": "HBB",
+      "modelltyp": "Hill",
+      "formel": "Y = pO2**n / (P50**n + pO2**n)",
+      "kontext": "HbA-Modellkurve für menschliches Blut nach Popel, als Tetramer-Modell mit HBB als Verweisanker. pO2 in torr. Y ist der Sättigungsanteil.",
+      "parameter": [
+        {
+          "name": "P50",
+          "einheit": "torr",
+          "normalwert": 26,
+          "bereich": {
+            "min": 26,
+            "max": 26,
+            "bedeutung": "Publizierter Referenzwert als fester Modellparameter. Streuung hier nicht abgebildet."
+          },
+          "quelle": {
+            "werk": "Popel, Theory of Oxygen Transport to Tissue, Crit Rev Biomed Eng 17, 73–147",
+            "fundstelle": "Oxygen equilibrium curve, Gleichung 4 und Abbildung 1",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5445261/"
+          }
+        },
+        {
+          "name": "n",
+          "einheit": "1",
+          "normalwert": 2.7,
+          "bereich": {
+            "min": 2.7,
+            "max": 2.7,
+            "bedeutung": "Publizierter Referenzwert als fester Modellparameter. Streuung hier nicht abgebildet."
+          },
+          "quelle": {
+            "werk": "Popel, Theory of Oxygen Transport to Tissue, Crit Rev Biomed Eng 17, 73–147",
+            "fundstelle": "Oxygen equilibrium curve, Gleichung 4 und Abbildung 1",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5445261/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "hba-hill-1",
+          "eingaben": {
+            "pO2": "P50",
+            "P50": "P50",
+            "n": "n"
+          },
+          "erwartet": 0.5,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Halbsättigung."
+        },
+        {
+          "id": "hba-hill-2",
+          "eingaben": {
+            "pO2": "1.5 * P50",
+            "P50": "P50",
+            "n": "n"
+          },
+          "erwartet": 0.749276,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Anderthalbfacher Halbsättigungsdruck."
+        }
+      ]
+    },
+    {
+      "id": "hb-hill",
+      "molekuel_id": "HBB",
+      "modelltyp": "Hill",
+      "formel": "P**n / (P**n + (P50 * 10**(b * (pHref - pH)))**n)",
+      "kontext": "HbA-Gleichgewichtsbindung. Konstanter Temperatur-, CO₂- und BPG-Kontext; pH verschiebt P50 als isolierter Bohr-Modellterm. Kombiniert Hill-Näherung nach Pittman mit dem lokalen pH-Term nach der Arbeit zur Severinghaus-Gleichung; pH 7,24 entstammt deren Rechenbeispiel (S. 139) und wird hier als synthetische Eingabe verwendet. Die Hyperbel mit Exponent eins ist die unkooperative mathematische Kontrolle bei gleichem P50.",
+      "parameter": [
+        {
+          "name": "P50",
+          "einheit": "mmHg",
+          "normalwert": 27.1,
+          "bereich": {
+            "min": 27.1,
+            "max": 27.1,
+            "bedeutung": "Mittelwert am Standardpunkt, für diesen Vergleich fixiert"
+          },
+          "quelle": {
+            "werk": "Evaluation of Severinghaus’ Equation",
+            "fundstelle": "S. 137, Tab. 1 und Gl. für log P50",
+            "url": "https://doi.org/10.2170/jjphysiol.27.135"
+          }
+        },
+        {
+          "name": "pHref",
+          "einheit": "1 (pH)",
+          "normalwert": 7.4,
+          "bereich": {
+            "min": 7.4,
+            "max": 7.4,
+            "bedeutung": "Standard-pH, für diesen Vergleich fixiert"
+          },
+          "quelle": {
+            "werk": "Evaluation of Severinghaus’ Equation",
+            "fundstelle": "S. 137, Tab. 1 und Gl. für log P50",
+            "url": "https://doi.org/10.2170/jjphysiol.27.135"
+          }
+        },
+        {
+          "name": "b",
+          "einheit": "pro pH-Einheit",
+          "normalwert": 0.48,
+          "bereich": {
+            "min": 0.48,
+            "max": 0.48,
+            "bedeutung": "Empirischer Koeffizient des isolierten pH-Terms"
+          },
+          "quelle": {
+            "werk": "Evaluation of Severinghaus’ Equation",
+            "fundstelle": "S. 137, Tab. 1 und Gl. für log P50",
+            "url": "https://doi.org/10.2170/jjphysiol.27.135"
+          }
+        },
+        {
+          "name": "n",
+          "einheit": "1",
+          "normalwert": 2.7,
+          "bereich": {
+            "min": 1,
+            "max": 2.7,
+            "bedeutung": "Lehrvergleich von unkooperativer Referenz und humanem Hb-Hillwert"
+          },
+          "quelle": {
+            "werk": "Pittman, Regulation of Tissue Oxygenation",
+            "fundstelle": "Kap. 4, Oxygen Transport, Abb. 2 und Hill-Gleichung",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK54103/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "halbsaettigung",
+          "eingaben": {
+            "P": "P50",
+            "pH": "pHref"
+          },
+          "erwartet": 0.5,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Standardpunkt des Modells."
+        },
+        {
+          "id": "bohr-rechts",
+          "eingaben": {
+            "P": "P50",
+            "pH": "7.24"
+          },
+          "erwartet": 0.382851133,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Synthetische Eingabe nach der Arbeit zur Severinghaus-Gleichung, S. 139, bei festem Standarddruck."
+        },
+        {
+          "id": "unterhalb-p50",
+          "eingaben": {
+            "P": "P50 / 2",
+            "pH": "pHref"
+          },
+          "erwartet": 0.133368557,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Didaktischer Vergleich bei halbem Referenzdruck."
+        },
+        {
+          "id": "unterhalb-kontrolle",
+          "eingaben": {
+            "P": "P50 / 2",
+            "pH": "pHref",
+            "n": "1"
+          },
+          "erwartet": 0.333333333,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Unkooperative Kontrolle nach Pittman."
+        },
+        {
+          "id": "oberhalb-p50",
+          "eingaben": {
+            "P": "2 * P50",
+            "pH": "pHref"
+          },
+          "erwartet": 0.866631443,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Didaktischer Vergleich bei doppeltem Referenzdruck."
+        },
+        {
+          "id": "oberhalb-kontrolle",
+          "eingaben": {
+            "P": "2 * P50",
+            "pH": "pHref",
+            "n": "1"
+          },
+          "erwartet": 0.666666667,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Unkooperative Kontrolle nach Pittman."
+        }
+      ]
+    }
+  ]
+}

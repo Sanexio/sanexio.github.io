@@ -1,0 +1,308 @@
+{
+  "id": "endometrium-druesenzelle",
+  "titel": "Endometrium · Sekretorische Endometriumdrüsenzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "endometrium-druesenzelle",
+      "name": "Sekretorische Endometriumdrüsenzelle",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "PAEP",
+        "SCGB2A2"
+      ],
+      "funktion": "Verändert das Drüsensekret nach der Ovulation in Antwort auf Progesteron und trägt zum endometrialen Milieu für die Implantation bei.",
+      "molekuel_ids": [
+        "EPCAM",
+        "CDH1",
+        "PGR",
+        "PAEP",
+        "SLC5A1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "r-er",
+      "typ": "Raues ER",
+      "funktion": "Synthetisiert exportbestimmte Sekretproteine.",
+      "zelltyp_ids": [
+        "endometrium-druesenzelle"
+      ],
+      "molekuel_ids": [
+        "PAEP"
+      ]
+    },
+    {
+      "id": "golgi",
+      "typ": "Golgi-Apparat",
+      "funktion": "Modifiziert und sortiert sekretorische Glykoproteine vor apikaler Abgabe.",
+      "zelltyp_ids": [
+        "endometrium-druesenzelle"
+      ],
+      "molekuel_ids": [
+        "PAEP"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "EPCAM",
+      "name": "EpCAM",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Epithelialer Oberflächenmarker mit Funktion bei Zellkontakten.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "EPCAM",
+      "hgnc_id": "HGNC:11529",
+      "uniprot_id": "P16422",
+      "quellen": [
+        {
+          "werk": "An improved method for isolation of epithelial and stromal cells from the human endometrium",
+          "fundstelle": "Abb. 1C · immunhistochemischer EpCAM-Nachweis im humanen endometrialen Drüsenepithel",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4848580/"
+        },
+        {
+          "werk": "Evidence for a role of the epithelial glycoprotein 40 (Ep-CAM) in epithelial cell-cell adhesion",
+          "fundstelle": "Ergebnisse zur Umlagerung von EpCAM an Zellkontakte und zu Antikörper-Blockade in epithelialen Zellmodellen außerhalb des Endometriums",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7842256/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P16422 · Epithelial cell adhesion molecule · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P16422.json"
+        }
+      ]
+    },
+    {
+      "id": "CDH1",
+      "name": "E-Cadherin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Erhält die seitlichen Zellkontakte der polarisierten Drüse.",
+      "lokalisation": "Laterale Plasmamembran",
+      "hgnc_symbol": "CDH1",
+      "hgnc_id": "HGNC:1748",
+      "uniprot_id": "P12830",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CADH1_HUMAN · humane Proteinreferenz (Cadherin-1)",
+          "url": "https://rest.uniprot.org/uniprotkb/P12830.json"
+        },
+        {
+          "werk": "Organoids can be established reliably from cryopreserved biopsy catheter-derived endometrial tissue of infertile women",
+          "fundstelle": "Abb. 4a–b: E-Cadherin-Immunfärbung an Zellkontakten humaner polarisierter Endometriumorganoide",
+          "url": "https://www.rbmojournal.com/article/S1472-6483%2820%2930174-7/fulltext"
+        }
+      ]
+    },
+    {
+      "id": "PGR",
+      "name": "Progesteronrezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Steuert kontext- und zyklusabhängig die Transkription progesteronresponsiver Gene.",
+      "lokalisation": "Zellkern, ligandengesteuert",
+      "hgnc_symbol": "PGR",
+      "hgnc_id": "HGNC:8910",
+      "uniprot_id": "P06401",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PRGR_HUMAN · humane Proteinreferenz (Progesterone receptor)",
+          "url": "https://rest.uniprot.org/uniprotkb/P06401.json"
+        },
+        {
+          "werk": "Turco et al. (2017)",
+          "fundstelle": "Abb. 3: zyklusabhängige Rezeptorverteilung und Transkriptionsantwort auf Progesteron im humanen Drüsenorganoid",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5410172/"
+        }
+      ]
+    },
+    {
+      "id": "PAEP",
+      "name": "Glycodelin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Ein sekretorisches Glykoprotein der endometrialen Drüsen.",
+      "lokalisation": "Sekretorischer Weg und Drüsenlumen",
+      "hgnc_symbol": "PAEP",
+      "hgnc_id": "HGNC:8573",
+      "uniprot_id": "P09466",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PAEP_HUMAN · humane Proteinreferenz (Glycodelin)",
+          "url": "https://rest.uniprot.org/uniprotkb/P09466.json"
+        },
+        {
+          "werk": "Turco et al. (2017)",
+          "fundstelle": "Abb. 3 und 4: Glycodelin in humanen sekretorischen Endometriumdrüsen und Hormonantwort im Drüsenorganoid",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5410172/"
+        }
+      ]
+    },
+    {
+      "id": "SLC5A1",
+      "name": "Natrium-Glucose-Cotransporter SGLT1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Koppelt Glucoseaufnahme an den Na⁺-Gradienten. Das Transkript steigt im humanen Drüsenepithel in der mittleren Lutealphase an.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "SLC5A1",
+      "hgnc_id": "HGNC:11036",
+      "uniprot_id": "P13866",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SC5A1_HUMAN · humane Proteinreferenz (Sodium/glucose cotransporter 1)",
+          "url": "https://rest.uniprot.org/uniprotkb/P13866.json"
+        },
+        {
+          "werk": "Loss of Endometrial Sodium Glucose Cotransporter SGLT1 is Detrimental to Embryo Survival and Fetal Growth in Pregnancy",
+          "fundstelle": "Supplementary Fig. 1b: humanes mikrodisseziertes Drüsenepithel, Vergleich frühe und mittlere Lutealphase. Transportversuche zur Na⁺-Kopplung",
+          "url": "https://www.nature.com/articles/s41598-017-11674-3"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "progesteron",
+      "name": "Progesteron",
+      "rolle": "Hormoneller Stimulus nach der Ovulation."
+    },
+    {
+      "id": "programm",
+      "name": "Sekretorisches Transkriptionsprogramm",
+      "rolle": "Zyklusabhängige Aktivität der Drüse."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Hormonantwort und Drüsendifferenzierung",
+      "quellen": [
+        {
+          "werk": "Mapping the temporal and spatial dynamics of the human endometrium in vivo and in vitro",
+          "fundstelle": "Räumliche Kartierung der humanen Drüsenzellen und Hormonantwort in Organoiden",
+          "url": "https://www.nature.com/articles/s41588-021-00972-2"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "EPCAM (P16422) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P16422/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CDH1 (P12830) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P12830/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PGR (P06401) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P06401/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PAEP (P09466) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P09466/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SLC5A1 (P13866) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P13866/entry"
+        },
+        {
+          "werk": "Loss of Endometrial Sodium Glucose Cotransporter SGLT1",
+          "fundstelle": "Mikrodisseziertes humanes Drüsenepithel, Supplementary Figure 1b",
+          "url": "https://www.nature.com/articles/s41598-017-11674-3"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "progesteron",
+          "nach": "PGR",
+          "wirkung": "Bindet an den nukleären Steroidrezeptor.",
+          "zellkontext": "Sekretorische Endometriumdrüsenzelle"
+        },
+        {
+          "von": "PGR",
+          "nach": "programm",
+          "wirkung": "Verändert die Expression progesteronresponsiver Zielgene.",
+          "zellkontext": "Sekretorische Endometriumdrüsenzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Cellula epithelialis secretoria glandulae endometrii",
+    "herkunftsgewebe": "Einschichtiges Epithel der endometrialen Drüsen, insbesondere in der sekretorischen Zyklusphase.",
+    "stoffwechselwege": [
+      {
+        "name": "Glycodelinbiosynthese",
+        "beschreibung": "Das PAEP-Protein wird im ER synthetisiert, in der sekretorischen Bahn glykosyliert und in das Drüsenlumen abgegeben.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PAEP (P09466) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P09466/entry"
+        }
+      },
+      {
+        "name": "Glykogenumsatz in der Sekretphase",
+        "beschreibung": "Im frühen sekretorischen Stadium sind subnukleäre Glykogendepots ultrastrukturell sichtbar. Der Befund hängt von der Zyklusphase ab.",
+        "quelle": {
+          "werk": "The Nucleolar Channel System of Human Endometrium",
+          "fundstelle": "Abb. 1A, subnukleäre Glykogendepots im sekretorischen humanen Endometrium",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1877118/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo liegt die beschriebene Drüsenzelle?",
+        "antwort": "Im Epithel der Endometriumdrüsen.",
+        "beleg": "https://www.nature.com/articles/s41588-021-00972-2"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Proteinprodukt bezeichnet PAEP?",
+        "antwort": "Glycodelin.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P09466/entry"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Welches Hormon ist nach der Ovulation maßgeblich für die sekretorische Umstellung?",
+        "antwort": "Progesteron.",
+        "beleg": "https://www.nature.com/articles/s41588-021-00972-2"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wie gelangt Glycodelin zur Lumenseite?",
+        "antwort": "Über ER, Golgi und apikale Sekretion.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P09466/entry"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Warum ist die zeitliche Angabe bei einem Glykogenbefund im Endometrium wichtig?",
+        "antwort": "Die Verteilung der Speicher in den Drüsenzellen verändert sich im Zyklus.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1877118/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was bedeutet ein schwächeres progesteronresponsives Transkriptionsprogramm für das Epithel?",
+        "antwort": "Die progesteronabhängige sekretorische Differenzierung und damit Teile des Drüsensekrets können vermindert sein.",
+        "beleg": "https://www.nature.com/articles/s41588-021-00972-2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "id": "oligodendrozyt",
+  "titel": "Oligodendrozyt",
+  "andockpunkte": [
+    {
+      "praeparat_id": "rueckenmark-querschnitt-orientierung",
+      "lehrversuch_id": "motor-axon-conduction-distance",
+      "bezug": "Der fotografische Rückenmarksquerschnitt zeigt weiße und graue Substanz. Der Motoraxon-Lehrversuch verankert die Funktion der Erregungsleitung. Das Foto dient der ZNS-Gewebeorientierung, der Versuch dem Axonfunktionskontext."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "oligodendrozyt",
+      "name": "Oligodendrozyt",
+      "praeparat_id": "rueckenmark-querschnitt-orientierung",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "MBP",
+        "PLP1"
+      ],
+      "funktion": "Oligodendrozyten umwickeln Axonsegmente im ZNS und bilden kompakte Myelinscheiden.",
+      "molekuel_ids": [
+        "mbp",
+        "plp1",
+        "mag",
+        "mog",
+        "cnp"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "oligodendrozyt-kompartiment",
+      "typ": "Gliafortsatz und Myelinmembran",
+      "funktion": "Oligodendrozyten umwickeln Axonsegmente im ZNS und bilden kompakte Myelinscheiden.",
+      "zelltyp_ids": [
+        "oligodendrozyt"
+      ],
+      "molekuel_ids": [
+        "mbp",
+        "plp1",
+        "mag",
+        "mog",
+        "cnp"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "mbp",
+      "name": "Basisches Myelinprotein",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Trägt zur Kompaktierung der zytoplasmatischen Membranseiten bei.",
+      "hgnc_symbol": "MBP",
+      "hgnc_id": "HGNC:6925",
+      "uniprot_id": "P02686"
+    },
+    {
+      "id": "plp1",
+      "name": "Proteolipidprotein 1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Integrales Protein des kompakten ZNS-Myelins.",
+      "hgnc_symbol": "PLP1",
+      "hgnc_id": "HGNC:9086",
+      "uniprot_id": "P60201"
+    },
+    {
+      "id": "mag",
+      "name": "Myelin-assoziiertes Glykoprotein",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Komponente der axonnahen Myelinmembran.",
+      "hgnc_symbol": "MAG",
+      "hgnc_id": "HGNC:6783",
+      "uniprot_id": "P20916"
+    },
+    {
+      "id": "mog",
+      "name": "Myelin-Oligodendrozyten-Glykoprotein",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Protein der äußeren Myelinoberfläche.",
+      "hgnc_symbol": "MOG",
+      "hgnc_id": "HGNC:7197",
+      "uniprot_id": "Q16653"
+    },
+    {
+      "id": "cnp",
+      "name": "CNPase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Myelinassoziiertes Enzym in nichtkompakten Bereichen der Scheide.",
+      "hgnc_symbol": "CNP",
+      "hgnc_id": "HGNC:2158",
+      "uniprot_id": "P09543"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "axon",
+      "name": "Axon",
+      "rolle": "Wird vom Gliafortsatz umwickelt."
+    },
+    {
+      "id": "myelin",
+      "name": "Kompaktes Myelin",
+      "rolle": "Aus verdichteter Gliazellmembran gebildet."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "oligodendrozyt-weg",
+      "name": "Oligodendrozyt · molekularer Ablauf",
+      "quellen": [
+        {
+          "werk": "Czopka et al. · Individual oligodendrocytes have only a few hours in which to generate new myelin sheaths in vivo",
+          "fundstelle": "Abstract und Lebendbildgebung: neue Scheiden entstehen in einzelnen Zebrafisch-Oligodendrozyten in ungefähr fünf Stunden",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23806617/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "mag",
+          "nach": "axon",
+          "wirkung": "MAG liegt an der axonzugewandten Kontaktzone.",
+          "zellkontext": "Periaxonale Membran"
+        },
+        {
+          "von": "mbp",
+          "nach": "myelin",
+          "wirkung": "MBP fördert die Annäherung zytoplasmatischer Membranseiten.",
+          "zellkontext": "Kompakte Myelinscheide"
+        },
+        {
+          "von": "plp1",
+          "nach": "myelin",
+          "wirkung": "PLP1 ist eine integrale Komponente der kompakten Scheide.",
+          "zellkontext": "Kompakte Myelinscheide"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "oligodendrozyt-modell",
+      "molekuel_id": "mbp",
+      "modelltyp": "Kompartiment",
+      "formel": "t / T",
+      "kontext": "Zeitkurve eines normierten Lehrfortschritts der initialen Scheidenanlage. t=0 ist der Beginn des Anlagefensters. Die lineare Interpolation veranschaulicht dessen ungefähre Dauer im Zebrafisch und liefert keine instantane Bildungsrate. Wachstum und gelegentliche Retraktionen werden separat betrachtet.",
+      "parameter": [
+        {
+          "name": "T",
+          "einheit": "h",
+          "normalwert": 5,
+          "bereich": {
+            "min": 5,
+            "max": 5,
+            "bedeutung": "Gerundete Dauer der initialen Anlage im Zebrafisch."
+          },
+          "quelle": {
+            "werk": "Czopka et al. · Individual oligodendrocytes have only a few hours in which to generate new myelin sheaths in vivo",
+            "fundstelle": "Abstract und Lebendbildgebung: neue Scheiden entstehen in einzelnen Zebrafisch-Oligodendrozyten in ungefähr fünf Stunden. Abruf 2026-12-24 (UTC)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23806617/"
+          }
+        },
+        {
+          "name": "t",
+          "einheit": "h",
+          "normalwert": 5,
+          "bereich": {
+            "min": 0,
+            "max": 5,
+            "bedeutung": "Lehrfenster ab Beginn der Scheidenanlage."
+          },
+          "quelle": {
+            "werk": "Czopka et al. · Individual oligodendrocytes have only a few hours in which to generate new myelin sheaths in vivo",
+            "fundstelle": "Abstract und Lebendbildgebung: neue Scheiden entstehen in einzelnen Zebrafisch-Oligodendrozyten in ungefähr fünf Stunden. Abruf 2026-12-24 (UTC)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23806617/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "start",
+          "eingaben": {
+            "t": "0"
+          },
+          "erwartet": 0,
+          "einheit": "1 (normierter Lehrfortschritt)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Beginn des Lehrfensters."
+        },
+        {
+          "id": "mitte",
+          "eingaben": {
+            "t": "2.5"
+          },
+          "erwartet": 0.5,
+          "einheit": "1 (normierter Lehrfortschritt)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Mitte des Lehrfensters."
+        },
+        {
+          "id": "ende",
+          "eingaben": {
+            "t": "5"
+          },
+          "erwartet": 1,
+          "einheit": "1 (normierter Lehrfortschritt)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Ende des Lehrfensters."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": "cholangiocyt",
+  "titel": "Cholangiozyt",
+  "andockpunkte": [
+    {
+      "praeparat_id": "intrahepatische-gallengaenge",
+      "lehrversuch_id": "verdauung-leberlaeppchen",
+      "bezug": "Die Zelle ergänzt das Leberläppchenmodell um die duktale Modifikation der von Hepatozyten gebildeten Galle."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "cholangiocyt",
+      "name": "Cholangiozyt",
+      "praeparat_id": "intrahepatische-gallengaenge",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "KRT19"
+      ],
+      "funktion": "CFTR trägt zur duktalen Bicarbonatsekretion bei. KRT19 kennzeichnet das Epithel zytoskelettal.",
+      "molekuel_ids": [
+        "cftr",
+        "krt19",
+        "ano1",
+        "sctr",
+        "aqp1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "cholangiocyt-kompartiment",
+      "typ": "Apikale Membran",
+      "funktion": "CFTR trägt zur duktalen Bicarbonatsekretion bei. KRT19 kennzeichnet das Epithel zytoskelettal.",
+      "zelltyp_ids": [
+        "cholangiocyt"
+      ],
+      "molekuel_ids": [
+        "cftr"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "cftr",
+      "name": "CFTR",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Unterstützt durch apikale Chloridleitfähigkeit die Bicarbonatsekretion.",
+      "hgnc_symbol": "CFTR",
+      "hgnc_id": "HGNC:1884",
+      "uniprot_id": "P13569",
+      "quellen": [
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "CFTR, Function und Sequenzmerkmale",
+          "url": "https://rest.uniprot.org/uniprotkb/P13569.json"
+        },
+        {
+          "werk": "Primärstudie",
+          "fundstelle": "Abstract, Results: 8 pS Einzelkanalleitfähigkeit in humanen Kontrollcholangiocyten.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11786964/"
+        }
+      ]
+    },
+    {
+      "id": "krt19",
+      "name": "KRT19",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Strukturprotein und epithelialer Marker.",
+      "hgnc_symbol": "KRT19",
+      "hgnc_id": "HGNC:6436",
+      "uniprot_id": "P08727",
+      "quellen": [
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "KRT19, Function und Sequenzmerkmale",
+          "url": "https://rest.uniprot.org/uniprotkb/P08727.json"
+        },
+        {
+          "werk": "Primärstudie",
+          "fundstelle": "Abstract, Results: 8 pS Einzelkanalleitfähigkeit in humanen Kontrollcholangiocyten.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11786964/"
+        }
+      ]
+    },
+    {
+      "id": "ano1",
+      "name": "TMEM16A",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "TMEM16A vermittelt in Cholangiocyten einen durch intrazelluläres Calcium aktivierten Chloridstrom, der auf luminale Nukleotidsignale anspricht.",
+      "hgnc_symbol": "ANO1",
+      "hgnc_id": "HGNC:21625",
+      "uniprot_id": "Q5XXA6",
+      "quellen": [
+        {
+          "werk": "Identification and Functional Characterization of TMEM16A, a Ca2+-activated Cl− Channel Activated by Extracellular Nucleotides, in Biliary Epithelium",
+          "fundstelle": "Chloridstrom in humanen und murinen Cholangiocyten, Knockdown",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3013035/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ANO1_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/Q5XXA6.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q5XXA6",
+      "id_hinweis": "AlphaFold DB: AF-Q5XXA6-F1 (Strukturvorhersage)"
+    },
+    {
+      "id": "sctr",
+      "name": "Sekretinrezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Der basolaterale Sekretinrezeptor startet in Cholangiocyten größerer Gallengänge das cAMP-Signal für die duktale Sekretion.",
+      "hgnc_symbol": "SCTR",
+      "hgnc_id": "HGNC:10608",
+      "uniprot_id": "P47872",
+      "quellen": [
+        {
+          "werk": "Large but not small intrahepatic bile ducts are involved in secretin-regulated ductal bile secretion",
+          "fundstelle": "Sekretinantwort und SCTR-Expression in isolierten großen Rattengallengängen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9176215/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SCTR_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P47872.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P47872",
+      "id_hinweis": "AlphaFold DB: AF-P47872-F1 (Strukturvorhersage)"
+    },
+    {
+      "id": "aqp1",
+      "name": "Aquaporin 1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "AQP1 erleichtert nach sekretinabhängiger Verlagerung an die apikale Membran den osmotischen Wasserfluss aus Cholangiocyten in die Galle, gezeigt an Ratten-Cholangiocyten.",
+      "hgnc_symbol": "AQP1",
+      "hgnc_id": "HGNC:633",
+      "uniprot_id": "P29972",
+      "quellen": [
+        {
+          "werk": "Secretin induces the apical insertion of aquaporin-1 water channels in rat cholangiocytes",
+          "fundstelle": "Sekretinabhängige AQP1-Verlagerung in Ratten-Cholangiocyten",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9887005/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AQP1_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P29972.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P29972",
+      "id_hinweis": "AlphaFold DB: AF-P29972-F1 (Strukturvorhersage)"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "signal",
+      "name": "Chlorid",
+      "rolle": "CFTR leitet Chlorid über die apikale Membran."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "cholangiocyt-weg",
+      "name": "Cholangiozyt und Organfunktion",
+      "quellen": [
+        {
+          "werk": "Primärstudie",
+          "fundstelle": "Abstract, Results: 8 pS Einzelkanalleitfähigkeit in humanen Kontrollcholangiocyten.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11786964/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "CFTR, Function und Sequenzmerkmale",
+          "url": "https://rest.uniprot.org/uniprotkb/P13569.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "KRT19, Function und Sequenzmerkmale",
+          "url": "https://rest.uniprot.org/uniprotkb/P08727.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "cftr",
+          "nach": "signal",
+          "wirkung": "CFTR leitet Chlorid über die apikale Membran.",
+          "zellkontext": "Cholangiozyt"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "cholangiocyt-rechnung",
+      "molekuel_id": "cftr",
+      "modelltyp": "Hodgkin-Huxley/Kanal",
+      "formel": "8 * spannung / 1000",
+      "kontext": "ANNAHME: Triebspannung −50 bis +50 mV als Lehrfenster. Ohmsche Näherung für einen offenen Kanal bei konstanter Leitfähigkeit. 1 pS × 1 mV ergibt 0,001 pA.",
+      "parameter": [
+        {
+          "name": "spannung",
+          "einheit": "mV",
+          "normalwert": 0,
+          "bereich": {
+            "min": -50,
+            "max": 50,
+            "bedeutung": "ANNAHME: Triebspannung −50 bis +50 mV als Lehrfenster. Ohmsche Näherung für einen offenen Kanal bei konstanter Leitfähigkeit. 1 pS × 1 mV ergibt 0,001 pA."
+          },
+          "quelle": {
+            "werk": "Primärstudie",
+            "fundstelle": "Abstract, Results: 8 pS Einzelkanalleitfähigkeit in humanen Kontrollcholangiocyten.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11786964/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "spannung": "-50"
+          },
+          "erwartet": -0.4,
+          "einheit": "pA",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Umrechnung gemäß Modell und Einheit."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "spannung": "0"
+          },
+          "erwartet": 0,
+          "einheit": "pA",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Umrechnung gemäß Modell und Einheit."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "spannung": "50"
+          },
+          "erwartet": 0.4,
+          "einheit": "pA",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Umrechnung gemäß Modell und Einheit."
+        }
+      ]
+    }
+  ]
+}

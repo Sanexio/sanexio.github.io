@@ -1,0 +1,542 @@
+{
+  "animationsdatei": "bewegungsapparat.json",
+  "organsysteme": [
+    "bewegungsapparat"
+  ],
+  "id": "knochenumbau",
+  "gewebe": "stuetzgewebe",
+  "label": "Knochenumbau und Lastanpassung",
+  "form": "Regelkreis",
+  "beziehungsart": "Zeitkurve",
+  "begruendung": "Knochenresorption und Neubildung sind am Umbauort gekoppelt. Mechanische Reize beeinflussen die lokale Architektur.",
+  "formel": "Mikroschaden → Resorption → Matrixneubildung → Mineralisierung",
+  "einordnung": "Im erwachsenen menschlichen Skelett werden schätzungsweise 25–28 % der Spongiosa und 3–5 % der Kortikalis pro Jahr umgebaut. An einem lokalen Umbauort dauert die Resorption nach histomorphometrischen Daten etwa 30–40 Tage, die anschließende Knochenformation rund 150 Tage. Für einzelne menschliche Osteoklasten und Osteoblasten nennt die Literatur geschätzte Lebensdauern von bis zu 25 bzw. 200 Tagen. Osteozyten machen laut Bolamperti et al. mehr als 90 % der Knochenzellen des adulten Skeletts aus.\n\nIn der longitudinalen Fels-Studie lag das geschätzte Maximum von Knochenmineralgehalt und flächenbezogener Dichte in der Ganzkörper-DXA bei weißen Frauen und Männern zwischen Anfang und Ende der Zwanziger, bei Frauen früher. In der SWAN-Kohorte sank die mittels DXA erfasste Knochendichte vom zweiten bis zum fünften Jahr nach der letzten Menstruation an Lendenwirbelsäule und Schenkelhals um rund 1,1 % pro Jahr.",
+  "einordnung_quellen": [
+    {
+      "werk": "Hart et al., Biological basis of bone strength: anatomy, physiology and measurement",
+      "fundstelle": "Bone remodelling, S. 9 der PDF-Fassung · geschätzte Jahresraten für beide Kompartimente im adulten Skelett",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7493450/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Eriksen, Cellular mechanisms of bone remodeling",
+      "fundstelle": "The remodeling cycle, Abb. 1 · histomorphometrische Phasendauern am lokalen Umbauort",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3028072/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Genetics of Aging Bone",
+      "fundstelle": "Absatz zu Lebensdauern im menschlichen Knochen · Obergrenzen für Osteoklasten und Osteoblasten",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948189/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Bolamperti et al. (2022), Bone remodeling: an operational process ensuring survival and bone mechanical competence",
+      "fundstelle": "Abschnitt zu Osteozyten · Anteil an den Knochenzellen des adulten Skeletts",
+      "url": "https://www.nature.com/articles/s41413-022-00219-8",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Peak bone mass and patterns of change in total bone mineral density and bone mineral contents from childhood into young adulthood",
+      "fundstelle": "Abstract, Conclusions · modellierte Maxima aus longitudinaler Ganzkörper-DXA der Fels-Studie",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4402109/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Faster Lumbar Spine Bone Loss in Midlife Predicts Subsequent Fracture Independent of Starting Bone Mineral Density",
+      "fundstelle": "Einleitung und Methods · jährliche DXA-Verlustraten in der frühen Postmenopause der SWAN-Kohorte",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8208668/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    }
+  ],
+  "rueckwirkung": [
+    "− Erneuerte Matrix und angepasste Geometrie reduzieren lokale Schadens- und Dehnungsreize bei vergleichbarer Last."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "U.S. Surgeon General (2004), Bone Health and Osteoporosis",
+    "fundstelle": "The Basics of Bone in Health and Disease, Remodeling und Anpassung an Belastung",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK45504/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "resorptionsphase",
+      "label": "Dauer der lokalen Resorptionsphase",
+      "einheit": "Wochen",
+      "normalwert": 3,
+      "bereich": {
+        "min": 3,
+        "max": 3,
+        "bezug": "Richtwert eines lokalen erwachsenen Knochenumbaus.",
+        "art": "Lehrbuchrichtwert"
+      },
+      "quelle": {
+        "werk": "Sims und Martin (2014), Coupling the activities of bone formation and resorption",
+        "fundstelle": "Einleitung, Dauer von Resorption und Formation an einem Umbauort",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3899560/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "phasisch",
+        "bezug": "Osteoklastenaktivität nimmt nach Aktivierung zu und endet vor der überwiegenden Formationsphase."
+      },
+      "strukturen": [
+        {
+          "name": "Oberschenkelknochen rechts",
+          "fma_id": "FMA24474",
+          "ta2_id": "TA2:1360"
+        },
+        {
+          "name": "Oberschenkelknochen links",
+          "fma_id": "FMA24475",
+          "ta2_id": "TA2:1360"
+        },
+        {
+          "name": "Osteozyten"
+        },
+        {
+          "name": "Osteoblasten"
+        },
+        {
+          "name": "Osteoklasten"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "formationsphase",
+      "label": "Dauer der lokalen Knochenformationsphase",
+      "einheit": "Monate",
+      "normalwert": 3.5,
+      "bereich": {
+        "min": 3,
+        "max": 4,
+        "bezug": "Richtbereich am selben Umbauort nach der Resorption. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Physiologische Spanne"
+      },
+      "quelle": {
+        "werk": "Sims und Martin (2014), Coupling the activities of bone formation and resorption",
+        "fundstelle": "Einleitung, Dauer von Resorption und Formation an einem Umbauort",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3899560/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "phasisch",
+        "bezug": "Osteoblasten füllen die resorbierte Zone schrittweise mit neuer Matrix."
+      },
+      "strukturen": [
+        {
+          "name": "Oberschenkelknochen rechts",
+          "fma_id": "FMA24474",
+          "ta2_id": "TA2:1360"
+        },
+        {
+          "name": "Oberschenkelknochen links",
+          "fma_id": "FMA24475",
+          "ta2_id": "TA2:1360"
+        },
+        {
+          "name": "Osteozyten"
+        },
+        {
+          "name": "Osteoblasten"
+        },
+        {
+          "name": "Osteoklasten"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "mechanische-anpassung",
+      "label": "Mechanisch beeinflusster Knochenumbau",
+      "reiz": "Mechanische Beanspruchung ändert lokal die Gewebedehnung oder erzeugt Mikroschäden.",
+      "rezeptor": "Osteozyten erfassen mechanisch induzierte Flüssigkeitsbewegung im lakunokanalikulären Netzwerk.",
+      "signalweg": "Lokale Signale beeinflussen Knochenaufbau und Osteoklastendifferenzierung. Nach der Resorption bilden Osteoblasten neue Matrix.",
+      "antwort": "Erneuerung ersetzt geschädigte Matrix. Lastabhängiger Aufbau kann die Steifigkeit lokal erhöhen.",
+      "rueckkopplung": "− Erneuerte Matrix und angepasste Geometrie reduzieren lokale Schadens- und Dehnungsreize bei vergleichbarer Last.",
+      "quelle": {
+        "werk": "U.S. Surgeon General (2004), Bone Health and Osteoporosis",
+        "fundstelle": "The Basics of Bone in Health and Disease, Remodeling und Anpassung an Belastung",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK45504/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Oberschenkelknochen rechts",
+          "fma_id": "FMA24474",
+          "ta2_id": "TA2:1360"
+        },
+        {
+          "name": "Oberschenkelknochen links",
+          "fma_id": "FMA24475",
+          "ta2_id": "TA2:1360"
+        },
+        {
+          "name": "Osteozyten"
+        },
+        {
+          "name": "Osteoblasten"
+        },
+        {
+          "name": "Osteoklasten"
+        },
+        {
+          "name": "Lakunokanalikuläres Netzwerk"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Oberschenkelknochen links": [
+      "kms2:bone:femur-l:L",
+      "female:node:1028"
+    ],
+    "Oberschenkelknochen rechts": [
+      "kms2:bone:femur-r:R",
+      "female:node:998"
+    ]
+  },
+  "katalogluecken": [
+    "Lakunokanalikuläres Netzwerk",
+    "Osteoblasten",
+    "Osteoklasten",
+    "Osteozyten"
+  ],
+  "molekularkette": {
+    "label": "Abbau von Typ-I-Kollagen im Tagesverlauf",
+    "einordnung": "Z-FR-MCA ist das synthetische fluorogene Messsubstrat bei Aguda et al. (2014, Tabelle 1). Fibrilläres Typ-I-Kollagen ist eine gebundene Matrix und wird über einen anderen Mechanismus gespalten (Abb. 6). Das Modell verwendet deshalb Plasma-β-CTX, ein freigesetztes C-terminales Telopeptid von Typ-I-Kollagen, als systemischen Marker des Knochenabbaus. Der Arbeitspunkt um 10:00 Uhr ist der erste ausgewertete Probenzeitpunkt bei körperlicher Ruhe im standardisierten Tagesprofil gesunder älterer Männer von Van der Spoel et al. (§ 2.3 und Abb. 1). Der Cosinor schätzt die Plasmakonzentration. Lokale Kollagenkonzentration und Umsatz pro Cathepsin-K-Molekül lassen sich daraus nicht bestimmen.\n\nDer erwachsene Knochen wird im gesamten Skelett lokal umgebaut. In der Kortikalis (TA2:379) eröffnen Osteoklasten Resorptionstunnel. Osteoblasten kleiden diese anschließend mit konzentrischen Knochenlamellen aus, sodass sekundäre Osteone mit Havers-Kanal entstehen. Im mittleren Femurschaft (Femur TA2:1360, Schaft TA2:1371) fanden Gocha und Agnew die höchste Dichte histologischer Umbauereignisse typischerweise im äußeren Kortikalisdrittel, besonders lateral und anterolateral. Dieser Befund beschreibt die räumliche Verteilung der Osteone und Resorptionshöhlen. Einen Anteil am zirkulierenden β-CTX belegt er nicht. In der Spongiosa (TA2:380) liegt der Umbau an den Trabekeloberflächen zum Endost (TA2:387) und roten Knochenmark (TA2:390). Humane Biopsien vom Beckenkamm (TA2:1322) zeigen dort Umbaukompartimente unter einer osteoblastären Zellhaube mit Kapillarkontakten. Kristensen et al. belegen die Rekrutierung osteoblastärer Vorläufer sowohl auf Umkehrflächen nach der Resorption als auch auf Formationsflächen. Die relative Beteiligung der Rekrutierungswege ist unbelegt. Das Periost (TA2:384) ist vor allem für die belastungsabhängige Modellierung der äußeren Form relevant. Das periostnahe Kortikalisdrittel und das Periost (TA2:384) sind anatomisch verschiedene Orte. Die Aufteilung des Plasma-β-CTX auf Knochen, Kortikalis und Spongiosa oder einzelne Oberflächen ist in der Humanstudie unbelegt.\n\nOsteoklasten (CL:0000092) setzen bei der Kollagenresorption β-CTX frei und tragen damit direkt zum gemessenen Marker bei. Osteoblasten (CL:0000062) ersetzen die resorbierte Matrix. Osteozyten (CL:0000137) erfassen mechanische Belastung im Lakunen-Kanalikuli-System und steuern den lokalen Umbau unter anderem über Sclerostin. Der lokale Rückgang von Sclerostin bei höherer Dehnung wurde in vivo im Mausmodell gezeigt. Osteoblastäre Deckzellen und Präosteoblasten (CL:0007010) sowie Endothelzellen benachbarter Knochenmarkkapillaren (CL:0020122) sind an Rekrutierung und Kopplung beteiligt. Für diese aufbauenden und regulierenden Zellen ist kein eigener Anteil am Plasma-β-CTX quantifiziert. Die lokale Formationsdauer gehört zur osteoblastären Phase und kann aus β-CTX nicht abgeleitet werden.\n\nIn der Resorptionslakune säuert die V-ATPase am Bürstensaum des Osteoklasten das Kompartiment an und ermöglicht die Demineralisierung. Blair et al. wiesen die polarisierte Protonenpumpe im Osteoklastenpräparat und durch Membrananalysen nach. Cathepsin K übernimmt die Spaltung fibrillären Kollagens (Aguda et al., Abb. 6). Erbliche CTSK-Defekte bei Menschen mit Pyknodysostose belegen die Bedeutung der Protease für den Umbau. Die Studien liefern keine getrennten Beiträge von Ansäuerung und Proteolyse zur Höhe des Plasma-β-CTX.\n\nOsteozyten liefern im adulten Mausmodell den überwiegenden Teil des für die Osteoklastenbildung beim Umbau nötigen RANKL. RANK auf Vorläufern vermittelt die Differenzierung. Als löslicher Bindungspartner fängt Osteoprotegerin RANKL ab. Zelltypspezifische Deletionen bei Mäusen zeigen, dass osteoblastäres Osteoprotegerin die lokale Resorption hemmt. Osteozytäres Sklerostin bindet die Wnt-Korezeptoren LRP5/6. Die Hemmung des kanonischen Wnt-Signals wurde in humanen A293T-Zellen und murinen MC3T3-Osteoblastenvorläufern gemessen. In transgenen Mäusen mit dauerhaft aktiviertem PTH1R in Osteozyten sank Sost und der Umbau nahm zu. Humane SOST-Verlustvarianten bei Sklerosteose und eine familiäre LRP5-Variante mit hoher Knochenmasse stützen die Bedeutung dieses Wegs beim Menschen. Die Befunde liefern keine quantitative Signalaufteilung für das humane Tagesprofil.\n\nRUNX2 und Osterix (SP7) steuern aufeinanderfolgende Schritte der Osteoblastendifferenzierung. Bei murinen Keimbahn-Knockouts führte der jeweilige Verlust zum Ausfall der Knochenbildung durch fehlende Osteoblastenreifung. Die Experimente belegen die Notwendigkeit für die Aufbauphase. Sie ergeben keinen eigenen Anteil der Osteoblasten am Resorptionsmarker.",
+    "messwerte": [
+      {
+        "id": "clockHour",
+        "label": "Uhrzeit der Plasmaprobe",
+        "einheit": "h",
+        "beispiel": 10,
+        "bereich": {
+          "min": 0,
+          "max": 24,
+          "art": "studie",
+          "bezug": "Ein voller Tag im Studienprotokoll mit körperlicher Ruhe und standardisierten Mahlzeiten. 0 und 24 bezeichnen dieselbe Tagesphase."
+        },
+        "quelle": {
+          "werk": "Van der Spoel et al. (2019), Bone 120, 61–69",
+          "fundstelle": "24-Stunden-Protokoll und Probenzeiten, Abb. 1",
+          "url": "https://doi.org/10.1016/j.bone.2018.10.002",
+          "abrufdatum": "2026-12-26"
+        }
+      },
+      {
+        "id": "mesor",
+        "label": "Geschätztes Tagesmittel (Mesor)",
+        "einheit": "ng/mL",
+        "beispiel": 0.26,
+        "bereich": {
+          "min": 0.19,
+          "max": 0.32,
+          "art": "studie",
+          "bezug": "Schätzung und 95-%-Konfidenzintervall des Mesors bei den älteren Männern."
+        },
+        "quelle": {
+          "werk": "Van der Spoel et al. (2019), Bone 120, 61–69",
+          "fundstelle": "§ 3.3, CTX, Männer",
+          "url": "https://doi.org/10.1016/j.bone.2018.10.002",
+          "abrufdatum": "2026-12-26"
+        }
+      },
+      {
+        "id": "amplitude",
+        "label": "Amplitude der Tagesschwankung",
+        "einheit": "ng/mL",
+        "beispiel": 0.1,
+        "bereich": {
+          "min": 0.06,
+          "max": 0.14,
+          "art": "studie",
+          "bezug": "Schätzung und 95-%-Konfidenzintervall der Amplitude bei den älteren Männern."
+        },
+        "quelle": {
+          "werk": "Van der Spoel et al. (2019), Bone 120, 61–69",
+          "fundstelle": "§ 3.3, CTX, Männer",
+          "url": "https://doi.org/10.1016/j.bone.2018.10.002",
+          "abrufdatum": "2026-12-26"
+        }
+      },
+      {
+        "id": "peakHour",
+        "label": "Uhrzeit des Tagesmaximums",
+        "einheit": "h",
+        "beispiel": 4.3,
+        "bereich": {
+          "min": 2.7666666666666666,
+          "max": 5.833333333333333,
+          "art": "studie",
+          "bezug": "Akrophase bei den älteren Männern, 04:18 Uhr (95-%-Konfidenzintervall 02:46 bis 05:50 Uhr)."
+        },
+        "quelle": {
+          "werk": "Van der Spoel et al. (2019), Bone 120, 61–69",
+          "fundstelle": "§ 3.3, Akrophasenschätzung im Ergebnisteil, Uhrzeiten in Dezimalstunden",
+          "url": "https://doi.org/10.1016/j.bone.2018.10.002",
+          "abrufdatum": "2026-12-26"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "ctx",
+        "label": "Geschätztes β-CTX im EDTA-Plasma",
+        "einheit": "ng/mL",
+        "beispiel": 0.2678459095727845,
+        "bereich": {
+          "min": 0.16,
+          "max": 0.36,
+          "art": "studie",
+          "bezug": "Tagesminimum und Tagesmaximum des publizierten Cosinor-Modells der älteren Männer, berechnet aus Mesor 0,26 ± Amplitude 0,10 ng/mL. Die Spanne beschreibt das modellierte Gruppenprofil unter Studienbedingungen."
+        },
+        "quelle": {
+          "werk": "Van der Spoel et al. (2019), Bone 120, 61–69",
+          "fundstelle": "§ 3.3, Mesor und Amplitude, Abb. 2",
+          "url": "https://doi.org/10.1016/j.bone.2018.10.002",
+          "abrufdatum": "2026-12-26"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Cathepsin K bindet über Glykosaminoglykane an die Kollagenfibrille und spaltet sie als Dimer. Die Peptidkinetik mit Z-FR-MCA beschreibt einen separaten In-vitro-Assay.",
+        "quelle": {
+          "werk": "Aguda et al. (2014), PNAS",
+          "fundstelle": "Tabelle 1 (synthetisches Substrat) und Abb. 6 (fibrilläres Kollagen)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267343/",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "β-CTX ist ein Abbauprodukt von Typ-I-Kollagen. Sein Verlauf im EDTA-Plasma zeigt den Tagesrhythmus des Knochenabbaus an.",
+        "quelle": {
+          "werk": "Van der Spoel et al. (2019), Bone 120, 61–69",
+          "fundstelle": "Methoden, Bone markers, und § 4, Discussion",
+          "url": "https://doi.org/10.1016/j.bone.2018.10.002",
+          "abrufdatum": "2026-12-26"
+        }
+      },
+      {
+        "formel": "β-CTX(t) = Mesor + Amplitude × cos(2π × (t − Akrophase) / 24 h). Auf dem Tagesprofil liegen die Extremwerte bei Mesor ± Amplitude.",
+        "quelle": {
+          "werk": "Van der Spoel et al. (2019), Bone 120, 61–69",
+          "fundstelle": "Cosinor-Analyse, § 3.3 und Abb. 2",
+          "url": "https://doi.org/10.1016/j.bone.2018.10.002",
+          "abrufdatum": "2026-12-26"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "knochen-umbau",
+        "zelltyp": "osteoklast",
+        "label": "Osteoklast",
+        "rolle": "Cathepsin K spaltet Matrixproteine im Resorptionskompartiment.",
+        "molekuele": [
+          "CTSK"
+        ]
+      },
+      {
+        "paket": "knochen-umbau",
+        "zelltyp": "osteoblast",
+        "label": "Osteoblast",
+        "rolle": "Bildet die Ersatzmatrix nach Resorption und mineralisiert sie. β-CTX erfasst die vorausgehende Resorption.",
+        "molekuele": [
+          "ALPL"
+        ],
+        "quelle": {
+          "werk": "Andersen et al. (2009), A physical mechanism for coupling bone resorption and formation in adult human bone",
+          "fundstelle": "Abstract, menschliche Knochenbiopsien, Umbaukompartiment und Kapillaren",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19095960/",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Linker Oberschenkelknochen",
+        "ta2": "TA2:1360",
+        "ziel": "female:node:1028",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "fundstelle": "Caput II, Substantia compacta 379, Substantia spongiosa 380, Periosteum 384, Endosteum 387, Medulla rubra ossis 390, Crista iliaca 1322, Os femoris 1360 und Corpus ossis femoris 1371",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Rechter Oberschenkelknochen (Beispiel für einen Umbauort)",
+        "ta2": "TA2:1360",
+        "ziel": "female:node:998",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "fundstelle": "Caput II, Substantia compacta 379, Substantia spongiosa 380, Periosteum 384, Endosteum 387, Medulla rubra ossis 390, Crista iliaca 1322, Os femoris 1360 und Corpus ossis femoris 1371",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Rotes Knochenmark (Quelle osteoblastärer Vorläufer am trabekulären Umbauort)",
+        "ta2": "TA2:390",
+        "ziel": "TA2:390:detail:female",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "fundstelle": "Caput II, Substantia compacta 379, Substantia spongiosa 380, Periosteum 384, Endosteum 387, Medulla rubra ossis 390, Crista iliaca 1322, Os femoris 1360 und Corpus ossis femoris 1371",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Rotes Knochenmark (Quelle osteoblastärer Vorläufer am trabekulären Umbauort)",
+        "ta2": "TA2:390",
+        "ziel": "TA2:390:detail:male",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "fundstelle": "Caput II, Substantia compacta 379, Substantia spongiosa 380, Periosteum 384, Endosteum 387, Medulla rubra ossis 390, Crista iliaca 1322, Os femoris 1360 und Corpus ossis femoris 1371",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "regler": "clockHour",
+    "einordnung_quellen": [
+      {
+        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+        "fundstelle": "Caput II, Substantia compacta 379, Substantia spongiosa 380, Periosteum 384, Endosteum 387, Medulla rubra ossis 390, Crista iliaca 1322, Os femoris 1360 und Corpus ossis femoris 1371",
+        "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Cell Ontology",
+        "fundstelle": "CL:0000092, CL:0000062, CL:0000137, CL:0007010 und CL:0020122",
+        "url": "https://raw.githubusercontent.com/obophenotype/cell-ontology/master/cl.obo",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Eriksen (2010), Cellular mechanisms of bone remodeling",
+        "fundstelle": "Cancellous vs. cortical bone remodeling, Phasen und Umbaukompartiment",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3028072/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Andersen et al. (2009), A physical mechanism for coupling bone resorption and formation in adult human bone",
+        "fundstelle": "Abstract, menschliche Knochenbiopsien, Umbaukompartiment und Kapillaren",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19095960/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Kristensen et al. (2014), Osteoblast recruitment routes in human cancellous bone remodeling",
+        "fundstelle": "Abstract, humane Beckenkammbiopsien, osteoblastäre Vorläufer und Kapillarkontakte",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24412092/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Robling et al. (2008), Mechanical stimulation of bone in vivo reduces osteocyte expression of Sost/sclerostin",
+        "fundstelle": "Abstract, lokale mechanische Belastung der Kortikalis und osteozytäres Sclerostin im Mausmodell",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18089564/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Van der Spoel et al. (2019), Bone 120, 61–69",
+        "fundstelle": "Einleitung und §§ 2.5, 3.3, Ursprung und Plasmamessung von β-CTX",
+        "url": "https://doi.org/10.1016/j.bone.2018.10.002",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Gocha und Agnew, Spatial variation in osteon population density at the human femoral midshaft",
+        "fundstelle": "Results und Abb. 5–7, regionale Dichte histologischer Umbauereignisse im adulten menschlichen Femurschaft",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4831343/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Kristensen et al., Osteoblast Recruitment Routes in Human Cancellous Bone Remodeling",
+        "fundstelle": "Abstract und Abb. 8, humane Beckenkammbiopsien, Rekrutierung auf Umkehr- und Formationsflächen und Beitrag osteoblastärer Deckzellen",
+        "url": "https://ajp.amjpathol.org/article/S0002-9440(13)00801-8/fulltext",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Aguda et al. (2014), Structural basis of collagen fiber degradation by cathepsin K",
+        "fundstelle": "Tabelle 1, synthetisches fluorogenes Substrat, und Abb. 6, Spaltung von Kollagenfasern",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267343/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Blair et al. (1989), Osteoclastic bone resorption by a polarized vacuolar proton pump",
+        "fundstelle": "Abstract, Aktivität der vakuolären Protonenpumpe und Lokalisation am Bürstensaum",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2528207/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Gelb et al. (1996), Pycnodysostosis, a lysosomal disease caused by cathepsin K deficiency",
+        "fundstelle": "Abstract, CTSK-Varianten und humaner Phänotyp",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8703060/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Xiong et al. (2015), Osteocytes, not Osteoblasts or Lining Cells, are the Main Source of the RANKL Required for Osteoclast Formation in Remodeling Bone",
+        "fundstelle": "Results, Osteoklastenzahl und Knochenmasse nach Sost-Cre-vermittelter Rankl-Deletion in Mäusen",
+        "url": "https://doi.org/10.1371/journal.pone.0138189",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Tumor necrosis factor receptor family member RANK mediates osteoclast differentiation and activation induced by osteoprotegerin ligand",
+        "fundstelle": "Abstract, RANK und Osteoklastendifferenzierung in murinen Vorläuferkulturen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10097072/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Cawley et al. (2020), Local Production of Osteoprotegerin by Osteoblasts Suppresses Bone Resorption",
+        "fundstelle": "Summary, RANKL-Bindung und konditionelle Opg-Deletionen in Mäusen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32905775/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Li et al. (2005), Sclerostin binds to LRP5/6 and antagonizes canonical Wnt signaling",
+        "fundstelle": "Abstract und Results, Korezeptorbindung und Wnt-Reporter in A293T- und MC3T3-Zellen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15778503/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "O’Brien et al. (2008), Control of Bone Mass and Remodeling by PTH Receptor Signaling in Osteocytes",
+        "fundstelle": "Results, DMP1-caPTHR1-Maus, Sost-Expression und histomorphometrischer Umbau",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2491588/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Brunkow et al. (2001), Bone Dysplasia Sclerosteosis Results from Loss of the SOST Gene Product",
+        "fundstelle": "Abstract und Results, SOST-Verlustvarianten in menschlichen Familien",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11179006/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Boyden et al. (2002), High bone density due to a mutation in LDL-receptor-related protein 5",
+        "fundstelle": "Abstract und Results, LRP5-Variante in menschlicher Familie mit hoher Knochenmasse",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12015390/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Komori et al. (1997), Targeted disruption of Cbfa1 results in a complete lack of bone formation owing to maturational arrest of osteoblasts",
+        "fundstelle": "Abstract, Cbfa1/Runx2-Knockout der Maus",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9182763/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Nakashima et al. (2002), The Novel Zinc Finger-Containing Transcription Factor Osterix Is Required for Osteoblast Differentiation and Bone Formation",
+        "fundstelle": "Abstract, Osx-Knockout der Maus und Einordnung hinter RUNX2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11792318/",
+        "abrufdatum": "2026-12-26"
+      }
+    ]
+  }
+}

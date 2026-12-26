@@ -1,0 +1,309 @@
+{
+  "id": "endozervix-sekretzelle",
+  "titel": "Sekretorische Epithelzelle der Endozervix",
+  "andockpunkte": [
+    {
+      "praeparat_id": "endocervix-schleimhaut",
+      "lehrversuch_id": "cervical-mucus-water-fraction",
+      "bezug": "Die Zelle unterlegt das DHT-Modell zur Hydratation des Zervixschleims mit dessen sekretorischem Epithel und zwei unterschiedlichen Muzintypen."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "endozervix-sekretzelle",
+      "name": "Sekretorische Epithelzelle der Endozervix",
+      "praeparat_id": "endocervix-schleimhaut",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "MUC5B"
+      ],
+      "funktion": "Sekretiertes gelbildendes MUC5B gehört zur Muzinmatrix im Endozervixschleim. MUC4 ist ein membranständiges Muzin; Transkripte wurden in humaner Endozervix lokalisiert.",
+      "molekuel_ids": [
+        "muc5b",
+        "muc4",
+        "cftr",
+        "ano1",
+        "slc12a2"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "endozervix-sekretzelle-1",
+      "typ": "Apikales Sekret",
+      "funktion": "Sekretiertes gelbildendes MUC5B gehört zur Muzinmatrix im Endozervixschleim.",
+      "zelltyp_ids": [
+        "endozervix-sekretzelle"
+      ],
+      "molekuel_ids": [
+        "muc5b"
+      ]
+    },
+    {
+      "id": "endozervix-sekretzelle-2",
+      "typ": "Apikale Membran",
+      "funktion": "MUC4 ist ein membranständiges Muzin; Transkripte wurden in humaner Endozervix lokalisiert.",
+      "zelltyp_ids": [
+        "endozervix-sekretzelle"
+      ],
+      "molekuel_ids": [
+        "muc4"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "muc5b",
+      "name": "MUC5B",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Sekretiertes gelbildendes MUC5B gehört zur Muzinmatrix im Endozervixschleim.",
+      "hgnc_symbol": "MUC5B",
+      "hgnc_id": "HGNC:7516",
+      "uniprot_id": "Q9HC84",
+      "quellen": [
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "MUC5B · Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HC84.json"
+        },
+        {
+          "werk": "Audie et al.",
+          "fundstelle": "In-situ-Hybridisierung für Muzintranskripte in humaner Endozervix",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7745080/"
+        },
+        {
+          "werk": "Andersch-Björkman et al.",
+          "fundstelle": "Gelbildendes MUC5B in humanem Endozervixschleim nachgewiesen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17220477/"
+        },
+        {
+          "werk": "DHT SAMMEL40 · cervical-mucus-water-fraction",
+          "fundstelle": "Modellintervall, Regler und Stoffbilanz im kompilierten Lehrkatalog; Hydratationsstudie als Hintergrund",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9288332/"
+        }
+      ]
+    },
+    {
+      "id": "muc4",
+      "name": "MUC4",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "MUC4 ist ein membranständiges Muzin; Transkripte wurden in humaner Endozervix lokalisiert.",
+      "hgnc_symbol": "MUC4",
+      "hgnc_id": "HGNC:7514",
+      "uniprot_id": "Q99102",
+      "quellen": [
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "MUC4 · Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q99102.json"
+        },
+        {
+          "werk": "Audie et al.",
+          "fundstelle": "In-situ-Hybridisierung für Muzintranskripte in humaner Endozervix",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7745080/"
+        },
+        {
+          "werk": "Andersch-Björkman et al.",
+          "fundstelle": "Gelbildendes MUC5B in humanem Endozervixschleim nachgewiesen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17220477/"
+        },
+        {
+          "werk": "DHT SAMMEL40 · cervical-mucus-water-fraction",
+          "fundstelle": "Modellintervall, Regler und Stoffbilanz im kompilierten Lehrkatalog; Hydratationsstudie als Hintergrund",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9288332/"
+        }
+      ]
+    },
+    {
+      "id": "cftr",
+      "name": "CFTR",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "CFTR ermöglicht im endozervikalen Drüsenepithel den apikalen Anionentransport, der zur Hydratation des abgegebenen Zervixschleims beiträgt.",
+      "hgnc_symbol": "CFTR",
+      "hgnc_id": "HGNC:1884",
+      "uniprot_id": "P13569",
+      "quellen": [
+        {
+          "werk": "Functional evaluation of the cystic fibrosis transmembrane conductance regulator in the endocervix",
+          "fundstelle": "CFTR-Strom in primären endozervikalen Makakenzellkulturen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9476216/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CFTR_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P13569.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P13569",
+      "id_hinweis": "AlphaFold DB: AF-P13569-F1 (Strukturvorhersage)"
+    },
+    {
+      "id": "ano1",
+      "name": "TMEM16A",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "Apikales TMEM16A bietet endozervikalen Sekretzellen bei ansteigendem intrazellulärem Calcium einen zusätzlichen Weg für den Chloridtransport zum Schleim.",
+      "hgnc_symbol": "ANO1",
+      "hgnc_id": "HGNC:21625",
+      "uniprot_id": "Q5XXA6",
+      "quellen": [
+        {
+          "werk": "Hormonal regulation of non-CFTR ion channels in the endocervix",
+          "fundstelle": "Abb. 3, endozervikale Lokalisation und Einordnung des Kanalmechanismus",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10355220/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ANO1_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/Q5XXA6.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q5XXA6",
+      "id_hinweis": "AlphaFold DB: AF-Q5XXA6-F1 (Strukturvorhersage)"
+    },
+    {
+      "id": "slc12a2",
+      "name": "NKCC1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "NKCC1 führt endozervikalen Sekretzellen basolateral Chlorid zu und stellt es damit für den apikalen Export ins Schleimsekret bereit.",
+      "hgnc_symbol": "SLC12A2",
+      "hgnc_id": "HGNC:10911",
+      "uniprot_id": "P55011",
+      "quellen": [
+        {
+          "werk": "Hormonal regulation of non-CFTR ion channels in the endocervix",
+          "fundstelle": "Abb. 3, basolaterales NKCC1 und hormonregulierte Transkription",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10355220/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "S12A2_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P55011.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P55011",
+      "id_hinweis": "AlphaFold DB: AF-P55011-F1 (Strukturvorhersage)"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zielt-1",
+      "name": "Zervixschleim",
+      "rolle": "Sekretiertes gelbildendes MUC5B gehört zur Muzinmatrix im Endozervixschleim."
+    },
+    {
+      "id": "zielt-2",
+      "name": "Glykokalyx",
+      "rolle": "MUC4 ist ein membranständiges Muzin; Transkripte wurden in humaner Endozervix lokalisiert."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "endozervix-sekretzelle-weg",
+      "name": "Sekretorische Epithelzelle der Endozervix und Organfunktion",
+      "quellen": [
+        {
+          "werk": "Audie et al.",
+          "fundstelle": "In-situ-Hybridisierung für Muzintranskripte in humaner Endozervix",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7745080/"
+        },
+        {
+          "werk": "Andersch-Björkman et al.",
+          "fundstelle": "Gelbildendes MUC5B in humanem Endozervixschleim nachgewiesen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17220477/"
+        },
+        {
+          "werk": "DHT SAMMEL40 · cervical-mucus-water-fraction",
+          "fundstelle": "Modellintervall, Regler und Stoffbilanz im kompilierten Lehrkatalog; Hydratationsstudie als Hintergrund",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9288332/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "MUC5B · Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HC84.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "MUC4 · Function und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q99102.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "muc5b",
+          "nach": "zielt-1",
+          "wirkung": "Sekretiertes gelbildendes MUC5B gehört zur Muzinmatrix im Endozervixschleim.",
+          "zellkontext": "Sekretorische Epithelzelle der Endozervix"
+        },
+        {
+          "von": "muc4",
+          "nach": "zielt-2",
+          "wirkung": "MUC4 ist ein membranständiges Muzin; Transkripte wurden in humaner Endozervix lokalisiert.",
+          "zellkontext": "Sekretorische Epithelzelle der Endozervix"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "endozervix-sekretzelle-rechnung",
+      "molekuel_id": "muc5b",
+      "modelltyp": "Kompartiment",
+      "formel": "100 - wasser",
+      "kontext": "Regelkennlinie des Lehrversuchs für komplementäre Massenanteile. Die Bilanz gibt die gesamte Trockenmasse als Massenanteil an. Sie bestimmt weder den MUC5B-Anteil noch die Viskosität und ist keine klinische Norm für eine bestimmte Zyklusphase.",
+      "parameter": [
+        {
+          "name": "wasser",
+          "einheit": "%",
+          "normalwert": 98,
+          "bereich": {
+            "min": 93.8,
+            "max": 99.5,
+            "bedeutung": "Stellintervall des DHT-Lehrversuchs; 98 % ist seine Vergleichsreferenz."
+          },
+          "quelle": {
+            "werk": "DHT SAMMEL40 · cervical-mucus-water-fraction",
+            "fundstelle": "Modellintervall, Regler und Stoffbilanz im kompilierten Lehrkatalog; Hydratationsstudie als Hintergrund",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9288332/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "wasser": "93.8"
+          },
+          "erwartet": 6.2,
+          "einheit": "%",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die Bilanz gibt die gesamte Trockenmasse als Massenanteil an. Sie bestimmt weder den MUC5B-Anteil noch die Viskosität und ist keine klinische Norm für eine bestimmte Zyklusphase."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "wasser": "98"
+          },
+          "erwartet": 2,
+          "einheit": "%",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die Bilanz gibt die gesamte Trockenmasse als Massenanteil an. Sie bestimmt weder den MUC5B-Anteil noch die Viskosität und ist keine klinische Norm für eine bestimmte Zyklusphase."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "wasser": "99.5"
+          },
+          "erwartet": 0.5,
+          "einheit": "%",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die Bilanz gibt die gesamte Trockenmasse als Massenanteil an. Sie bestimmt weder den MUC5B-Anteil noch die Viskosität und ist keine klinische Norm für eine bestimmte Zyklusphase."
+        }
+      ]
+    }
+  ]
+}

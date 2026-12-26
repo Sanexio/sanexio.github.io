@@ -1,0 +1,251 @@
+{
+  "id": "kortikales-pvalb-interneuron",
+  "titel": "Großhirnrinde · Parvalbumin-Interneuron",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "kortikales-pvalb-interneuron",
+      "name": "Kortikales Parvalbumin-Interneuron",
+      "praeparat_id": "grosshirnrinde-neurone-maus",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "PVALB",
+        "GAD1 (GABAerges Profil)"
+      ],
+      "funktion": "Hemmt kortikale Zielneurone über GABA und beeinflusst den Zeitpunkt ihrer Erregung.",
+      "molekuel_ids": [
+        "GAD1",
+        "pvalb",
+        "kcnc1",
+        "slc32a1",
+        "gad2"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Zytosol",
+      "funktion": "Decarboxyliert L-Glutamat zu GABA unter Beteiligung von Pyridoxalphosphat.",
+      "zelltyp_ids": [
+        "kortikales-pvalb-interneuron"
+      ],
+      "molekuel_ids": [
+        "GAD1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "GAD1",
+      "name": "Glutamatdecarboxylase 67",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Decarboxyliert L-Glutamat zu GABA unter Beteiligung von Pyridoxalphosphat.",
+      "lokalisation": "Zytosol",
+      "hgnc_symbol": "GAD1",
+      "hgnc_id": "HGNC:4092",
+      "uniprot_id": "Q99259",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "DCE1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q99259.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q99259"
+    },
+    {
+      "id": "pvalb",
+      "name": "Parvalbumin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Zytoplasma",
+      "funktion": "Parvalbumin puffert Calcium in schnell feuernden kortikalen Interneuronen und beeinflusst die Dynamik ihrer GABA-Freisetzung.",
+      "hgnc_symbol": "PVALB",
+      "hgnc_id": "HGNC:9704",
+      "uniprot_id": "P20472",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PRVA_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P20472.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P20472"
+    },
+    {
+      "id": "kcnc1",
+      "name": "Kv3.1",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "Kv3.1 beschleunigt die Repolarisation und erlaubt PVALB-Interneuronen kurze, rasch aufeinanderfolgende Aktionspotenziale.",
+      "hgnc_symbol": "KCNC1",
+      "hgnc_id": "HGNC:6233",
+      "uniprot_id": "P48547",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "KCNC1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P48547.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P48547"
+    },
+    {
+      "id": "slc32a1",
+      "name": "VGAT",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "lokalisation": "Synaptische Vesikel",
+      "funktion": "VGAT lädt die Vesikel des PVALB-Interneurons mit GABA für die schnelle synaptische Hemmung seiner Zielzellen.",
+      "hgnc_symbol": "SLC32A1",
+      "hgnc_id": "HGNC:11018",
+      "uniprot_id": "Q9H598",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "VIAAT_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9H598.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q9H598"
+    },
+    {
+      "id": "gad2",
+      "name": "GAD65",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "lokalisation": "Präsynaptisches Zytoplasma",
+      "funktion": "GAD65 synthetisiert GABA aus Glutamat in den präsynaptischen Endigungen des kortikalen PVALB-Interneurons.",
+      "hgnc_symbol": "GAD2",
+      "hgnc_id": "HGNC:4093",
+      "uniprot_id": "Q05329",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "DCE2_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q05329.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q05329"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Hemmende Synapse",
+      "rolle": "Mit GAD67 synthetisiertes GABA steht für die Freisetzung an inhibitorischen Synapsen zur Verfügung."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "GABA-Biosynthese im kortikalen Interneuron",
+      "quellen": [
+        {
+          "werk": "Hodge et al. (2019)",
+          "fundstelle": "Humane Großhirnrinde, Abb. 1 und erweiterte Abb. 8–9",
+          "url": "https://doi.org/10.1038/s41586-019-1506-7"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q99259 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q99259.json"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P20472 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P20472.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "GAD1",
+          "nach": "zellantwort",
+          "wirkung": "GAD67 wandelt Glutamat in GABA um und trägt so zur Versorgung präsynaptischer Vesikel bei.",
+          "zellkontext": "Kortikales Parvalbumin-Interneuron"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Interneuron parvalbuminicum corticis cerebri",
+    "herkunftsgewebe": "Lokales inhibitorisches Neuron mit PVALB-Expression in der Großhirnrinde.",
+    "stoffwechselwege": [
+      {
+        "name": "Calciumbindung",
+        "beschreibung": "Parvalbumin bindet zweiwertige Kationen über EF-Hand-Motive.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P20472 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P20472.json"
+        }
+      },
+      {
+        "name": "Kortikale Hemmung",
+        "beschreibung": "PVALB-positive Subklassen sind Teil der GABAergen kortikalen Neuronenpopulation.",
+        "quelle": {
+          "werk": "Hodge et al. (2019)",
+          "fundstelle": "Humane Großhirnrinde, Abb. 1 und erweiterte Abb. 8–9",
+          "url": "https://doi.org/10.1038/s41586-019-1506-7"
+        }
+      },
+      {
+        "name": "GABA-Biosynthese",
+        "beschreibung": "Glutamatdecarboxylase 67 bildet den inhibitorischen Transmitter aus Glutamat.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q99259 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q99259.json"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "In welchem Gewebe liegt das beschriebene PVALB-Interneuron?",
+        "antwort": "In der Großhirnrinde.",
+        "beleg": "https://doi.org/10.1038/s41586-019-1506-7"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welcher Transmitter prägt seine hemmende Wirkung?",
+        "antwort": "GABA.",
+        "beleg": "https://doi.org/10.1038/s41586-019-1506-7"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Was ist die Funktion von Parvalbumin nach einem intrazellulären Calciumanstieg?",
+        "antwort": "Es bindet vorübergehend einen Teil des freien Calciums.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P20472.json"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Was verbindet sich in der EF-Hand von Parvalbumin mit koordinierenden Aminosäuren?",
+        "antwort": "Zweiwertige Ionen wie Calcium.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P20472.json"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Welche zusätzliche transkriptomische Information stützt bei PVALB-Expression eine inhibitorische Zellidentität?",
+        "antwort": "GABAerge Markergene wie GAD1 oder GAD2.",
+        "beleg": "https://doi.org/10.1038/s41586-019-1506-7"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was kann der PVALB-Nachweis über das axonale Ziel der einzelnen Zelle aussagen?",
+        "antwort": "Er stützt die Klassenidentität. Einzelne axonale Ziele müssen morphologisch oder funktionell ermittelt werden.",
+        "beleg": "https://doi.org/10.1038/s41586-019-1506-7"
+      }
+    ]
+  }
+}

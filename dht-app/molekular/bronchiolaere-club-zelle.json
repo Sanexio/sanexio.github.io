@@ -1,0 +1,309 @@
+{
+  "id": "bronchiolaere-club-zelle",
+  "titel": "Bronchioläre Club-Zelle",
+  "andockpunkte": [
+    {
+      "praeparat_id": "bronchiole-elastika",
+      "lehrversuch_id": "airway-flow-volume",
+      "bezug": "Sie ergänzt die Bronchiolenansicht und den Strömungsversuch um die sekretorische Oberfläche der kleinen Atemwege."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "bronchiolaere-club-zelle",
+      "name": "Bronchioläre Club-Zelle",
+      "praeparat_id": "bronchiole-elastika",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "SCGB1A1"
+      ],
+      "funktion": "SCGB1A1 kodiert das sekretierte Uteroglobin und markiert die Club-Zellpopulation im humanen kleinen Atemwegsepithel. CYP2F1 ist ein mikrosomales Cytochrom P450 und gehört zum Expressionsprofil humaner Club-Zellen.",
+      "molekuel_ids": [
+        "scgb1a1",
+        "cyp2f1",
+        "cftr",
+        "sftpb",
+        "slc12a2"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "bronchiolaere-club-zelle-1",
+      "typ": "Apikales Sekret",
+      "funktion": "SCGB1A1 kodiert das sekretierte Uteroglobin und markiert die Club-Zellpopulation im humanen kleinen Atemwegsepithel.",
+      "zelltyp_ids": [
+        "bronchiolaere-club-zelle"
+      ],
+      "molekuel_ids": [
+        "scgb1a1"
+      ]
+    },
+    {
+      "id": "bronchiolaere-club-zelle-2",
+      "typ": "Endoplasmatisches Retikulum",
+      "funktion": "CYP2F1 ist ein mikrosomales Cytochrom P450 und gehört zum Expressionsprofil humaner Club-Zellen.",
+      "zelltyp_ids": [
+        "bronchiolaere-club-zelle"
+      ],
+      "molekuel_ids": [
+        "cyp2f1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "scgb1a1",
+      "name": "SCGB1A1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "SCGB1A1 kodiert das sekretierte Uteroglobin und markiert die Club-Zellpopulation im humanen kleinen Atemwegsepithel.",
+      "hgnc_symbol": "SCGB1A1",
+      "hgnc_id": "HGNC:12523",
+      "uniprot_id": "P11684",
+      "quellen": [
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "SCGB1A1 · Funktion und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P11684.json"
+        },
+        {
+          "werk": "Zuo et al.",
+          "fundstelle": "Einzelzell-Transkriptome des humanen kleinen Atemwegsepithels",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6290945/"
+        }
+      ]
+    },
+    {
+      "id": "cyp2f1",
+      "name": "CYP2F1",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "CYP2F1 ist ein mikrosomales Cytochrom P450 und gehört zum Expressionsprofil humaner Club-Zellen.",
+      "hgnc_symbol": "CYP2F1",
+      "hgnc_id": "HGNC:2632",
+      "uniprot_id": "P24903",
+      "quellen": [
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "CYP2F1 · Funktion und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P24903.json"
+        },
+        {
+          "werk": "Zuo et al.",
+          "fundstelle": "Einzelzell-Transkriptome des humanen kleinen Atemwegsepithels",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6290945/"
+        }
+      ]
+    },
+    {
+      "id": "cftr",
+      "name": "CFTR",
+      "klasse": "Ionenkanal",
+      "entitaet": "protein",
+      "funktion": "CFTR vermittelt in sekretorischen Zellen der kleinen humanen Atemwege die Chloridabgabe und trägt so zur Hydratation des Flüssigkeitsfilms bei.",
+      "hgnc_symbol": "CFTR",
+      "hgnc_id": "HGNC:1884",
+      "uniprot_id": "P13569",
+      "quellen": [
+        {
+          "werk": "Secretory Cells Dominate Airway CFTR Expression and Function in Human Airway Superficial Epithelia",
+          "fundstelle": "Humane kleine Atemwege, Einzelzellanalysen und CFTR-abhängige Chloridströme",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8456462/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CFTR_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P13569.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P13569",
+      "id_hinweis": "AlphaFold DB: AF-P13569-F1 (Strukturvorhersage)"
+    },
+    {
+      "id": "sftpb",
+      "name": "Surfactant-Protein B",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Eine SCGB1A1-positive clubzellartige Untergruppe terminaler Bronchiolen exprimiert SP-B, ein Protein für die Ausbreitung von Surfactantlipiden am Luft-Flüssigkeits-Übergang.",
+      "hgnc_symbol": "SFTPB",
+      "hgnc_id": "HGNC:10801",
+      "uniprot_id": "P07988",
+      "quellen": [
+        {
+          "werk": "A Unique Cellular Organization of Human Distal Airways and Its Disarray in Chronic Obstructive Pulmonary Disease",
+          "fundstelle": "SCGB1A1-positive pre-TB-S-Zellen mit SFTPB-Expression",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10161760/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PSPB_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P07988.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P07988",
+      "id_hinweis": "AlphaFold DB: AF-P07988-F1 (Strukturvorhersage)"
+    },
+    {
+      "id": "slc12a2",
+      "name": "NKCC1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "NKCC1 führt sekretorischen Zellen der kleinen humanen Atemwege Chlorid basolateral zu und erhält so das Angebot für den apikalen CFTR-Strom.",
+      "hgnc_symbol": "SLC12A2",
+      "hgnc_id": "HGNC:10911",
+      "uniprot_id": "P55011",
+      "quellen": [
+        {
+          "werk": "Secretory Cells Dominate Airway CFTR Expression and Function in Human Airway Superficial Epithelia",
+          "fundstelle": "Abb. 4G, SLC12A2-Expression in sekretorischen Zellen und Transportmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8456462/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "S12A2_HUMAN · humane Proteinreferenz und Funktion",
+          "url": "https://rest.uniprot.org/uniprotkb/P55011.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P55011",
+      "id_hinweis": "AlphaFold DB: AF-P55011-F1 (Strukturvorhersage)"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "ziel-1",
+      "name": "Atemwegsoberfläche",
+      "rolle": "SCGB1A1 kodiert das sekretierte Uteroglobin und markiert die Club-Zellpopulation im humanen kleinen Atemwegsepithel."
+    },
+    {
+      "id": "ziel-2",
+      "name": "Xenobiotika",
+      "rolle": "CYP2F1 ist ein mikrosomales Cytochrom P450 und gehört zum Expressionsprofil humaner Club-Zellen."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "bronchiolaere-club-zelle-weg",
+      "name": "Bronchioläre Club-Zelle und Organfunktion",
+      "quellen": [
+        {
+          "werk": "Zuo et al.",
+          "fundstelle": "Einzelzell-Transkriptome des humanen kleinen Atemwegsepithels",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6290945/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "SCGB1A1 · Funktion und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P11684.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "CYP2F1 · Funktion und kanonische Sequenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P24903.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "scgb1a1",
+          "nach": "ziel-1",
+          "wirkung": "SCGB1A1 kodiert das sekretierte Uteroglobin und markiert die Club-Zellpopulation im humanen kleinen Atemwegsepithel.",
+          "zellkontext": "Bronchioläre Club-Zelle"
+        },
+        {
+          "von": "cyp2f1",
+          "nach": "ziel-2",
+          "wirkung": "CYP2F1 ist ein mikrosomales Cytochrom P450 und gehört zum Expressionsprofil humaner Club-Zellen.",
+          "zellkontext": "Bronchioläre Club-Zelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "bronchiolaere-club-zelle-rechnung",
+      "molekuel_id": "scgb1a1",
+      "modelltyp": "Kompartiment",
+      "formel": "ketten * (ende - start + 1)",
+      "kontext": "Die reife Referenzkette reicht von Rest 22 bis 91. Der SCGB1A1-Homodimerfall zählt zwei reife Ketten. Der dritte Fall stellt als Lehrbeispiel drei Ketten nebeneinander.",
+      "parameter": [
+        {
+          "name": "ketten",
+          "einheit": "Ketten",
+          "normalwert": 1,
+          "bereich": {
+            "min": 1,
+            "max": 3,
+            "bedeutung": "Rechenfenster der drei belegten beziehungsweise deklarierten Fälle."
+          },
+          "quelle": {
+            "werk": "UniProtKB",
+            "fundstelle": "SCGB1A1 · Chain und Subunit",
+            "url": "https://rest.uniprot.org/uniprotkb/P11684.json"
+          }
+        },
+        {
+          "name": "start",
+          "einheit": "Sequenzposition",
+          "normalwert": 22,
+          "bereich": {
+            "min": 22,
+            "max": 22,
+            "bedeutung": "Referenzposition oder fester Umrechnungswert."
+          },
+          "quelle": {
+            "werk": "UniProtKB",
+            "fundstelle": "SCGB1A1 · Chain und Subunit",
+            "url": "https://rest.uniprot.org/uniprotkb/P11684.json"
+          }
+        },
+        {
+          "name": "ende",
+          "einheit": "Sequenzposition",
+          "normalwert": 91,
+          "bereich": {
+            "min": 91,
+            "max": 91,
+            "bedeutung": "Referenzposition oder fester Umrechnungswert."
+          },
+          "quelle": {
+            "werk": "UniProtKB",
+            "fundstelle": "SCGB1A1 · Chain und Subunit",
+            "url": "https://rest.uniprot.org/uniprotkb/P11684.json"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "ketten": "1"
+          },
+          "erwartet": 70,
+          "einheit": "Aminosäurereste",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die reife Referenzkette reicht von Rest 22 bis 91. Der SCGB1A1-Homodimerfall zählt zwei reife Ketten. Der dritte Fall stellt als Lehrbeispiel drei Ketten nebeneinander."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "ketten": "2"
+          },
+          "erwartet": 140,
+          "einheit": "Aminosäurereste",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die reife Referenzkette reicht von Rest 22 bis 91. Der SCGB1A1-Homodimerfall zählt zwei reife Ketten. Der dritte Fall stellt als Lehrbeispiel drei Ketten nebeneinander."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "ketten": "3"
+          },
+          "erwartet": 210,
+          "einheit": "Aminosäurereste",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Die reife Referenzkette reicht von Rest 22 bis 91. Der SCGB1A1-Homodimerfall zählt zwei reife Ketten. Der dritte Fall stellt als Lehrbeispiel drei Ketten nebeneinander."
+        }
+      ]
+    }
+  ]
+}

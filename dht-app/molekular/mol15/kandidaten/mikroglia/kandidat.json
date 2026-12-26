@@ -1,0 +1,229 @@
+{
+  "id": "mikroglia",
+  "titel": "Mikroglia",
+  "andockpunkte": [
+    {
+      "praeparat_id": "netzhaut-he",
+      "lehrversuch_id": "vision",
+      "bezug": "Das Netzhautfoto gibt den retinalen Gewebekontext. Der vorhandene Sehversuch ist der Organanker. Glia-Identität und Fortsatzbewegung stammen aus separaten Untersuchungen."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "mikroglia",
+      "name": "Mikroglia",
+      "praeparat_id": "netzhaut-he",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "AIF1",
+        "P2RY12",
+        "TMEM119"
+      ],
+      "funktion": "Überwacht das neurale Gewebe durch reversible Fortsatzbewegung und kann Fortsätze nach einem lokalen Schadensreiz gerichtet ausstrecken.",
+      "molekuel_ids": [
+        "aif1",
+        "p2ry12",
+        "tmem119",
+        "cx3cr1",
+        "entpd1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "fortsatzkortex",
+      "typ": "Membran und Aktinkortex",
+      "funktion": "Reizdetektion an der Membran und Umbau des Fortsatzes.",
+      "zelltyp_ids": [
+        "mikroglia"
+      ],
+      "molekuel_ids": [
+        "aif1",
+        "p2ry12",
+        "tmem119",
+        "cx3cr1",
+        "entpd1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "aif1",
+      "name": "IBA1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Ca²⁺-bindendes, aktinassoziiertes Protein und ein gebräuchlicher Mikroglia-/Myeloidmarker.",
+      "hgnc_symbol": "AIF1",
+      "hgnc_id": "HGNC:352",
+      "uniprot_id": "P55008"
+    },
+    {
+      "id": "p2ry12",
+      "name": "P2Y12-Rezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "ADP-sensitiver purinerger Rezeptor, an gerichteten Fortsatzantworten beteiligt.",
+      "hgnc_symbol": "P2RY12",
+      "hgnc_id": "HGNC:18124",
+      "uniprot_id": "Q9H244"
+    },
+    {
+      "id": "tmem119",
+      "name": "TMEM119",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Membranprotein, das als Marker für Mikroglia verwendet wird.",
+      "hgnc_symbol": "TMEM119",
+      "hgnc_id": "HGNC:27884",
+      "uniprot_id": "Q4V9L6"
+    },
+    {
+      "id": "cx3cr1",
+      "name": "Fraktalkinrezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Erfasst neuronale CX3CL1-Signale.",
+      "hgnc_symbol": "CX3CR1",
+      "hgnc_id": "HGNC:2558",
+      "uniprot_id": "P49238"
+    },
+    {
+      "id": "entpd1",
+      "name": "CD39",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Hydrolysiert extrazelluläres ATP und ADP zu AMP.",
+      "hgnc_symbol": "ENTPD1",
+      "hgnc_id": "HGNC:3363",
+      "uniprot_id": "P49961"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "purine",
+      "name": "ATP/ADP im Extrazellularraum",
+      "rolle": "Lokales Nukleotidsignal."
+    },
+    {
+      "id": "bewegung",
+      "name": "Gerichtete Fortsatzantwort",
+      "rolle": "Frühe lokale Antwort auf Schaden."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "mikroglia-weg",
+      "name": "Mikroglia · molekularer Ablauf",
+      "quellen": [
+        {
+          "werk": "Imaging the dynamics of individual processes of microglia in the living retina in vivo",
+          "fundstelle": "Ergebnisse: Mausretina 0,6 ± 0,4 µm/min (Mittelwert ± SD), 129 Fortsätze, 26 Zellen, 7 Mäuse",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8547988/"
+        },
+        {
+          "werk": "Davalos et al., ATP mediates rapid microglial response to local brain injury in vivo",
+          "fundstelle": "Abstract: ATP-abhängige gerichtete Fortsatzreaktion nach lokaler Läsion im Mausgehirn",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15895084/"
+        },
+        {
+          "werk": "The adenosine generating enzymes CD39/CD73 control microglial processes ramification in the mouse brain",
+          "fundstelle": "Abb. 3 und 4: P2Y12 und CD39 beeinflussen die Fortsatzmorphologie im Maushirnschnitt",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5380357/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "purine",
+          "nach": "p2ry12",
+          "wirkung": "ADP aktiviert den Rezeptor.",
+          "zellkontext": "Mikrogliafortsatz"
+        },
+        {
+          "von": "purine",
+          "nach": "entpd1",
+          "wirkung": "CD39 setzt ATP und ADP um und verändert die Purinsignale.",
+          "zellkontext": "Extrazellularraum"
+        },
+        {
+          "von": "p2ry12",
+          "nach": "bewegung",
+          "wirkung": "Purinerge Signalgebung unterstützt die gerichtete Fortsatzantwort.",
+          "zellkontext": "Mikroglia"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "mikroglia-modell",
+      "molekuel_id": "aif1",
+      "modelltyp": "Kompartiment",
+      "formel": "v * t",
+      "kontext": "Zeitkurve. Kumulierte Weglänge eines Fortsatzes bei konstanter repräsentativer Geschwindigkeit. Ausstrecken und Einziehen tragen beide bei. Die Gerade bildet Überwachung in der Mausretina ab. Die gerichtete Schadensantwort ist im Signalweg fachlich erklärt und gehört nicht zur numerischen Zeitkurve.",
+      "parameter": [
+        {
+          "name": "v",
+          "einheit": "µm/min",
+          "normalwert": 0.6,
+          "bereich": {
+            "min": 0.2,
+            "max": 1,
+            "bedeutung": "Lehrband Mittelwert ± eine Standardabweichung aus retinaler In-vivo-Zeitserie; keine Min-Max-Beobachtung."
+          },
+          "quelle": {
+            "werk": "Imaging the dynamics of individual processes of microglia in the living retina in vivo",
+            "fundstelle": "Ergebnisse: Mausretina 0,6 ± 0,4 µm/min (Mittelwert ± SD), 129 Fortsätze, 26 Zellen, 7 Mäuse. Abruf 2026-12-24 (UTC)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8547988/"
+          }
+        },
+        {
+          "name": "t",
+          "einheit": "min",
+          "normalwert": 35,
+          "bereich": {
+            "min": 0,
+            "max": 35,
+            "bedeutung": "Lehrfenster vom Start bis zum kürzesten berichteten Mittelungsintervall (35–95 min)."
+          },
+          "quelle": {
+            "werk": "Imaging the dynamics of individual processes of microglia in the living retina in vivo",
+            "fundstelle": "Ergebnisse: Mausretina 0,6 ± 0,4 µm/min (Mittelwert ± SD), 129 Fortsätze, 26 Zellen, 7 Mäuse. Abruf 2026-12-24 (UTC)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8547988/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "beginn",
+          "eingaben": {
+            "t": "0"
+          },
+          "erwartet": 0,
+          "einheit": "µm (kumulierte Weglänge)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Weglänge am Start."
+        },
+        {
+          "id": "zehn-minuten",
+          "eingaben": {
+            "t": "10"
+          },
+          "erwartet": 6,
+          "einheit": "µm (kumulierte Weglänge)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Kumulierter Weg bei Referenzgeschwindigkeit."
+        },
+        {
+          "id": "referenzfenster",
+          "eingaben": {
+            "t": "35"
+          },
+          "erwartet": 21,
+          "einheit": "µm (kumulierte Weglänge)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Kumulierter Weg in 35 Minuten."
+        }
+      ]
+    }
+  ]
+}

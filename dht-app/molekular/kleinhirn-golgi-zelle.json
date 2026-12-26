@@ -1,0 +1,256 @@
+{
+  "id": "kleinhirn-golgi-zelle",
+  "titel": "Kleinhirnrinde · Golgi-Zelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "kleinhirn-golgi-zelle",
+      "name": "Golgi-Zelle der Kleinhirnrinde",
+      "praeparat_id": "kleinhirnrinde",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "GAD1"
+      ],
+      "funktion": "Hemmt Körnerzellen an cerebellären Glomeruli und begrenzt ihre Antwort auf Moosfaseraktivität.",
+      "molekuel_ids": [
+        "GAD1",
+        "slc32a1",
+        "gad2",
+        "grm2",
+        "slc6a5"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Zytosol",
+      "funktion": "Decarboxyliert L-Glutamat zu GABA unter Beteiligung von Pyridoxalphosphat.",
+      "zelltyp_ids": [
+        "kleinhirn-golgi-zelle"
+      ],
+      "molekuel_ids": [
+        "GAD1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "GAD1",
+      "name": "Glutamatdecarboxylase 67",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Decarboxyliert L-Glutamat zu GABA unter Beteiligung von Pyridoxalphosphat.",
+      "lokalisation": "Zytosol",
+      "hgnc_symbol": "GAD1",
+      "hgnc_id": "HGNC:4092",
+      "uniprot_id": "Q99259",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "DCE1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q99259.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q99259"
+    },
+    {
+      "id": "slc32a1",
+      "name": "VGAT",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "lokalisation": "Synaptische Vesikel",
+      "funktion": "VGAT belädt Vesikel der Kleinhirn-Golgi-Zelle mit GABA für die Hemmung der Körnerzellen im Glomerulus.",
+      "hgnc_symbol": "SLC32A1",
+      "hgnc_id": "HGNC:11018",
+      "uniprot_id": "Q9H598",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "VIAAT_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9H598.json"
+        },
+        {
+          "werk": "An inhibitory nucleo-cortical circuit controls cerebellar Golgi cell activity",
+          "fundstelle": "GlyT2-Markierung und inhibitorische Zellpopulationen im Maus-Kleinhirn",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4461794/"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q9H598"
+    },
+    {
+      "id": "gad2",
+      "name": "GAD65",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "lokalisation": "Präsynaptisches Zytoplasma",
+      "funktion": "GAD65 liefert an Endigungen der Golgi-Zelle GABA aus Glutamat für die inhibitorische Übertragung auf Körnerzellen.",
+      "hgnc_symbol": "GAD2",
+      "hgnc_id": "HGNC:4093",
+      "uniprot_id": "Q05329",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "DCE2_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q05329.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q05329"
+    },
+    {
+      "id": "grm2",
+      "name": "Metabotroper Glutamatrezeptor 2",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "mGluR2 vermittelt in einer Teilpopulation von Kleinhirn-Golgi-Zellen eine länger anhaltende glutamaterge Hemmung über Kaliumkanäle.",
+      "hgnc_symbol": "GRM2",
+      "hgnc_id": "HGNC:4594",
+      "uniprot_id": "Q14416",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "GRM2_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q14416.json"
+        },
+        {
+          "werk": "Neki et al. (1996)",
+          "fundstelle": "mGluR2-positive Golgi-Zellen in der Körnerschicht der Ratte",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8951875/"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q14416"
+    },
+    {
+      "id": "slc6a5",
+      "name": "GlyT2",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "GlyT2 nimmt in der glycinergen Teilpopulation der Kleinhirn-Golgi-Zellen Glycin für die inhibitorische Übertragung wieder auf.",
+      "hgnc_symbol": "SLC6A5",
+      "hgnc_id": "HGNC:11051",
+      "uniprot_id": "Q9Y345",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SC6A5_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y345.json"
+        },
+        {
+          "werk": "An inhibitory nucleo-cortical circuit controls cerebellar Golgi cell activity",
+          "fundstelle": "GlyT2-Markierung und inhibitorische Zellpopulationen im Maus-Kleinhirn",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4461794/"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q9Y345"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "GABA",
+      "rolle": "Die Bildung des Transmitters ermöglicht die Versorgung hemmender präsynaptischer Vesikel."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "GABA-Biosynthese in der Körnerschicht",
+      "quellen": [
+        {
+          "werk": "Only a Minority of the Inhibitory Inputs to Cerebellar Golgi Cells Originates from Local GABAergic Cells",
+          "fundstelle": "Inhibitory synapses and localization of cerebellar Golgi cells",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4876488/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q99259 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q99259.json"
+        },
+        {
+          "werk": "Human Protein Atlas",
+          "fundstelle": "Humanes Kleinhirn: Körnerschicht und Synapsenglomeruli",
+          "url": "https://v24.proteinatlas.org/humanproteome/brain/cerebellum"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "GAD1",
+          "nach": "zellantwort",
+          "wirkung": "Die Bildung des Transmitters ermöglicht die Versorgung hemmender präsynaptischer Vesikel.",
+          "zellkontext": "Golgi-Zelle der Kleinhirnrinde"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Neuron golgiense corticis cerebelli",
+    "herkunftsgewebe": "Hemmendes Interneuron mit Soma in der Körnerschicht der Kleinhirnrinde.",
+    "stoffwechselwege": [
+      {
+        "name": "Glutamatdecarboxylierung",
+        "beschreibung": "Bei der GABA-Bildung aus L-Glutamat wird CO₂ abgespalten.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q99259 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q99259.json"
+        }
+      },
+      {
+        "name": "Glomeruläre Hemmung",
+        "beschreibung": "Golgi-Endigungen verringern die Erregbarkeit von Körnerzelldendriten im Glomerulus.",
+        "quelle": {
+          "werk": "Human Protein Atlas",
+          "fundstelle": "Humanes Kleinhirn: Körnerschicht und Synapsenglomeruli",
+          "url": "https://v24.proteinatlas.org/humanproteome/brain/cerebellum"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo befindet sich der Zellkörper der Golgi-Zelle?",
+        "antwort": "In der Körnerschicht der Kleinhirnrinde.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4876488/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welcher Transmitter vermittelt die klassische Hemmung der Körnerzelle?",
+        "antwort": "GABA.",
+        "beleg": "https://v24.proteinatlas.org/humanproteome/brain/cerebellum"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Was wird bei der GABA-Synthese aus Glutamat abgespalten?",
+        "antwort": "Kohlenstoffdioxid.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q99259.json"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Welches Vitamin-B6-Derivat benötigt die Glutamatdecarboxylase?",
+        "antwort": "Pyridoxalphosphat.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/Q99259.json"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "An welcher örtlichen Kontaktstruktur treffen Golgi-Endigungen und Körnerzelldendriten zusammen?",
+        "antwort": "Im Glomerulus der Körnerschicht.",
+        "beleg": "https://v24.proteinatlas.org/humanproteome/brain/cerebellum"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Was geschieht mit der Körnerzellantwort, wenn glomeruläre Hemmung ausfällt?",
+        "antwort": "Im sonst gleichen lokalen Schaltkreis lässt sich die Körnerzelle leichter erregen.",
+        "beleg": "https://v24.proteinatlas.org/humanproteome/brain/cerebellum"
+      }
+    ]
+  }
+}

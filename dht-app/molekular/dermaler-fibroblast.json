@@ -1,0 +1,236 @@
+{
+  "id": "dermaler-fibroblast",
+  "titel": "Dermis · Fibroblast",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "dermaler-fibroblast",
+      "name": "Dermaler Fibroblast",
+      "praeparat_id": "haut",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "COL1A1"
+      ],
+      "funktion": "Synthetisiert und erneuert Komponenten der extrazellulären Matrix, einschließlich fibrillären Kollagens Typ I.",
+      "molekuel_ids": [
+        "COL1A1",
+        "col1a2",
+        "col3a1",
+        "dcn",
+        "fn1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Raues ER und extrazelluläre Kollagenfibrillen",
+      "funktion": "Die α1(I)-Kette ist zweimal in der üblichen Typ-I-Kollagen-Tripelhelix vertreten.",
+      "zelltyp_ids": [
+        "dermaler-fibroblast"
+      ],
+      "molekuel_ids": [
+        "COL1A1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "COL1A1",
+      "name": "Kollagen Typ I, α1-Kette",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Die α1(I)-Kette ist zweimal in der üblichen Typ-I-Kollagen-Tripelhelix vertreten.",
+      "lokalisation": "Raues ER und extrazelluläre Kollagenfibrillen",
+      "hgnc_symbol": "COL1A1",
+      "hgnc_id": "HGNC:2197",
+      "uniprot_id": "P02452",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CO1A1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02452.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P02452"
+    },
+    {
+      "id": "col1a2",
+      "name": "Kollagen Typ I, α2-Kette",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Extrazelluläre Matrix",
+      "funktion": "Dermale Fibroblasten bilden α2-Ketten für das Typ-I-Kollagen, das der Dermis Zugfestigkeit verleiht.",
+      "hgnc_symbol": "COL1A2",
+      "hgnc_id": "HGNC:2198",
+      "uniprot_id": "P08123",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CO1A2_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P08123.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P08123"
+    },
+    {
+      "id": "col3a1",
+      "name": "Kollagen III",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Extrazelluläre Matrix",
+      "funktion": "Dermale Fibroblasten liefern Kollagen III, das zusammen mit Kollagen I fibrilläre Netzwerke der Dermis bildet.",
+      "hgnc_symbol": "COL3A1",
+      "hgnc_id": "HGNC:2201",
+      "uniprot_id": "P02461",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CO3A1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02461.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P02461"
+    },
+    {
+      "id": "dcn",
+      "name": "Decorin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Extrazelluläre Matrix",
+      "funktion": "Dermale Fibroblasten sezernieren Decorin, das an Kollagenfibrillen bindet und deren Durchmesser mitreguliert.",
+      "hgnc_symbol": "DCN",
+      "hgnc_id": "HGNC:2705",
+      "uniprot_id": "P07585",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PGS2_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P07585.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P07585"
+    },
+    {
+      "id": "fn1",
+      "name": "Fibronectin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Extrazelluläre Matrix",
+      "funktion": "Dermale Fibroblasten lagern Fibronectin als fibrilläre Matrix ab, an der sie über Integrine haften und Zugkräfte übertragen.",
+      "hgnc_symbol": "FN1",
+      "hgnc_id": "HGNC:3778",
+      "uniprot_id": "P02751",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "FINC_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02751.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P02751"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Fibrilläres Kollagen",
+      "rolle": "Aus sezernierten und prozessierten Vorstufen entstehen zugfeste Kollagenfibrillen."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Aufbau der kollagenen Dermismatrix",
+      "quellen": [
+        {
+          "werk": "Solé-Boldo et al. (2020)",
+          "fundstelle": "Dermale Fibroblasten des Menschen und ihre Transkriptomgruppen",
+          "url": "https://doi.org/10.1038/s42003-020-0922-4"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P02452 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02452.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "COL1A1",
+          "nach": "zellantwort",
+          "wirkung": "Aus sezernierten und prozessierten Vorstufen entstehen zugfeste Kollagenfibrillen.",
+          "zellkontext": "Dermaler Fibroblast"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Fibroblastus dermidis",
+    "herkunftsgewebe": "Mesenchymale Zelle im interstitiellen Bindegewebe der Dermis.",
+    "stoffwechselwege": [
+      {
+        "name": "Prokollagensynthese",
+        "beschreibung": "In der sekretorischen Bahn falten sich zwei α1(I)-Ketten mit einer α2(I)-Kette zur Prokollagen-Tripelhelix.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P02452 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P02452.json"
+        }
+      },
+      {
+        "name": "Matrixorganisation",
+        "beschreibung": "Dermale Fibroblastengruppen unterscheiden sich nach Lage und in matrixbezogenen Expressionsprogrammen.",
+        "quelle": {
+          "werk": "Solé-Boldo et al. (2020)",
+          "fundstelle": "Dermale Fibroblasten des Menschen und ihre Transkriptomgruppen",
+          "url": "https://doi.org/10.1038/s42003-020-0922-4"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "In welcher Hautschicht liegt der beschriebene Fibroblast?",
+        "antwort": "In der Dermis.",
+        "beleg": "https://doi.org/10.1038/s42003-020-0922-4"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welche Kollagenkette kodiert COL1A1?",
+        "antwort": "Die α1-Kette des Kollagens Typ I.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P02452.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Wie ist die häufigste Typ-I-Kollagen-Tripelhelix zusammengesetzt?",
+        "antwort": "Aus zwei α1(I)-Ketten und einer α2(I)-Kette.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P02452.json"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Welche mechanische Funktion erfüllt fibrilläres Kollagen in der Dermis?",
+        "antwort": "Es nimmt Zugkräfte auf.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P02452.json"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Wie ist ein Unterschied in Matrixmarkern zwischen papillären und retikulären Fibroblasten einzuordnen?",
+        "antwort": "Er passt zur regionalen Heterogenität dermaler Fibroblasten.",
+        "beleg": "https://doi.org/10.1038/s42003-020-0922-4"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Kann ein einzelner COL1A1-Nachweis die Herkunft eines Fibroblasten aus der Haut beweisen?",
+        "antwort": "Für die Zuordnung zur Dermis braucht man den Gewebekontext und weitere Merkmale.",
+        "beleg": "https://doi.org/10.1038/s42003-020-0922-4"
+      }
+    ]
+  }
+}

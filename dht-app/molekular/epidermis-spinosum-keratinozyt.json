@@ -1,0 +1,246 @@
+{
+  "id": "epidermis-spinosum-keratinozyt",
+  "titel": "Haut · Keratinozyt der Stachelzellschicht",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "epidermis-spinosum-keratinozyt",
+      "name": "Keratinozyt des Stratum spinosum",
+      "praeparat_id": "haut",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "KRT10",
+        "KRT1"
+      ],
+      "funktion": "Verstärkt den Zellverband beim Übergang von der basalen Schicht zur epidermalen Barriere.",
+      "molekuel_ids": [
+        "KRT10",
+        "krt1",
+        "dsg1",
+        "dsc1",
+        "dsp"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Intermediärfilamente mit Verankerung an Desmosomen",
+      "funktion": "Koppelt mit Keratin 1 in differenzierenden suprabasalen Keratinozyten und trägt zur Spannungsverteilung bei.",
+      "zelltyp_ids": [
+        "epidermis-spinosum-keratinozyt"
+      ],
+      "molekuel_ids": [
+        "KRT10"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "KRT10",
+      "name": "Keratin 10",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Koppelt mit Keratin 1 in differenzierenden suprabasalen Keratinozyten und trägt zur Spannungsverteilung bei.",
+      "lokalisation": "Intermediärfilamente mit Verankerung an Desmosomen",
+      "hgnc_symbol": "KRT10",
+      "hgnc_id": "HGNC:6413",
+      "uniprot_id": "P13645",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "K1C10_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P13645.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P13645"
+    },
+    {
+      "id": "krt1",
+      "name": "Keratin 1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Intermediärfilamente",
+      "funktion": "Keratin 1 paart sich in suprabasalen Stachelzellen mit Keratin 10 und erhöht die mechanische Belastbarkeit der Epidermis.",
+      "hgnc_symbol": "KRT1",
+      "hgnc_id": "HGNC:6412",
+      "uniprot_id": "P04264",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "K2C1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P04264.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P04264"
+    },
+    {
+      "id": "dsg1",
+      "name": "Desmoglein 1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Desmosomen",
+      "funktion": "Desmoglein 1 vermittelt in suprabasalen Keratinozyten die desmosomale Haftung an Nachbarzellen.",
+      "hgnc_symbol": "DSG1",
+      "hgnc_id": "HGNC:3048",
+      "uniprot_id": "Q02413",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "DSG1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q02413.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q02413"
+    },
+    {
+      "id": "dsc1",
+      "name": "Desmocollin 1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Desmosomen",
+      "funktion": "Desmocollin 1 trägt in den oberen differenzierenden Schichten des Stratum spinosum zur desmosomalen Zellhaftung bei.",
+      "hgnc_symbol": "DSC1",
+      "hgnc_id": "HGNC:3035",
+      "uniprot_id": "Q08554",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "DSC1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q08554.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q08554"
+    },
+    {
+      "id": "dsp",
+      "name": "Desmoplakin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Desmosomale Plaque",
+      "funktion": "Desmoplakin verankert die Keratinfilamente der Stachelzelle an den Desmosomen und verteilt so mechanische Last über den Zellverband.",
+      "hgnc_symbol": "DSP",
+      "hgnc_id": "HGNC:3052",
+      "uniprot_id": "P15924",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "DESP_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P15924.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Zellverband",
+      "rolle": "Desmosomale Kontakte koppeln das Filamentnetz eines Keratinozyten mechanisch an benachbarte Zellen."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Suprabasaler Keratinwechsel",
+      "quellen": [
+        {
+          "werk": "Wiedemann et al.",
+          "fundstelle": "Humane Epidermis, Abb. 4: Basal-, Stachel- und Körnerzellcluster",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9939370/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P13645 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P13645.json"
+        },
+        {
+          "werk": "Spatially resolved proteomic map shows that extracellular matrix regulates epidermal growth",
+          "fundstelle": "Abb. 1: epidermale Schichten und Basalmembranzone",
+          "url": "https://doi.org/10.1038/s41467-022-31659-9"
+        },
+        {
+          "werk": "Human Protein Atlas",
+          "fundstelle": "Haut: Stachelzellschicht und Interzellularbrücken",
+          "url": "https://www.proteinatlas.org/learn/dictionary/normal/skin"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "KRT10",
+          "nach": "zellantwort",
+          "wirkung": "Desmosomale Kontakte koppeln das Filamentnetz eines Keratinozyten mechanisch an benachbarte Zellen.",
+          "zellkontext": "Keratinozyt des Stratum spinosum"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Keratinocytus strati spinosi epidermidis",
+    "herkunftsgewebe": "Suprabasale Differenzierungsstufe der Epidermis zwischen Basal- und Körnerzellschicht.",
+    "stoffwechselwege": [
+      {
+        "name": "Differenzierungswechsel",
+        "beschreibung": "Suprabasale Zellen wechseln zum Muster KRT1/KRT10.",
+        "quelle": {
+          "werk": "Wiedemann et al.",
+          "fundstelle": "Humane Epidermis, Abb. 4: Basal-, Stachel- und Körnerzellcluster",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9939370/"
+        }
+      },
+      {
+        "name": "Filamentbildung",
+        "beschreibung": "KRT10 bildet mit Typ-II-Keratinen Intermediärfilamente in differenzierendem Plattenepithel.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P13645 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P13645.json"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "In welcher Lage sitzt der Stachelzellkeratinozyt?",
+        "antwort": "Oberhalb der Basalschicht und unterhalb der Körnerzellschicht.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9939370/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Keratinpaar kennzeichnet die suprabasale Differenzierung?",
+        "antwort": "KRT1 und KRT10.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9939370/"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Welche Kontakte geben der Stachelzellschicht ihren histologischen Eindruck?",
+        "antwort": "Desmosomen halten Fortsätze benachbarter Keratinozyten beim Schrumpfen der Zellkörper in Kontakt.",
+        "beleg": "https://www.proteinatlas.org/learn/dictionary/normal/skin"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wie trägt Keratin 10 zur Gewebefestigkeit bei?",
+        "antwort": "Als Partner von Keratin 1 bildet es ein mechanisch belastbares Filamentnetz.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P13645.json"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Was zeigt bei einem Zellprofil der Wechsel von KRT5/KRT14 zu KRT1/KRT10?",
+        "antwort": "Den Übergang von der basalen zur suprabasalen Differenzierung.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9939370/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Wieso reicht KRT10 allein für die Trennung von Stachel- und Körnerzellschicht nicht aus?",
+        "antwort": "Der Marker erfasst suprabasale Differenzierung. Für die Körnerzellschicht kommen Lage und späte Marker wie FLG oder LORICRIN hinzu.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9939370/"
+      }
+    ]
+  }
+}

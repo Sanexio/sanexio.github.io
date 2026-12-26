@@ -1,0 +1,302 @@
+{
+  "id": "milz-rotpulpa-makrophage",
+  "titel": "Milz · Rotpulpa-Makrophage",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "milz-rotpulpa-makrophage",
+      "name": "Rotpulpa-Makrophage",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "CD163",
+        "CD68"
+      ],
+      "funktion": "Entfernt gealterte Erythrozyten aus dem Blut und führt freigesetztes Eisen dem Stoffwechsel wieder zu.",
+      "molekuel_ids": [
+        "CD163",
+        "FCGR2A",
+        "SLC40A1",
+        "HMOX1",
+        "spic"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "phagolysosom",
+      "typ": "Phagolysosomen",
+      "funktion": "Verdauen aufgenommene Erythrozyten und setzen Hämoglobinbestandteile frei.",
+      "zelltyp_ids": [
+        "milz-rotpulpa-makrophage"
+      ],
+      "molekuel_ids": []
+    },
+    {
+      "id": "r-er",
+      "typ": "Endoplasmatisches Retikulum",
+      "funktion": "Trägt Hämoxygenase-1 für den Abbau freigesetzten Häms.",
+      "zelltyp_ids": [
+        "milz-rotpulpa-makrophage"
+      ],
+      "molekuel_ids": [
+        "HMOX1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "CD163",
+      "name": "Hämoglobin-Haptoglobin-Scavengerrezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Internalisiert lösliche Hämoglobin-Haptoglobin-Komplexe.",
+      "lokalisation": "Plasmamembran und Endosomen",
+      "hgnc_symbol": "CD163",
+      "hgnc_id": "HGNC:1631",
+      "uniprot_id": "Q86VB7",
+      "quellen": [
+        {
+          "werk": "Identification of the haemoglobin scavenger receptor",
+          "fundstelle": "CD163-abhängige Endozytose von Haptoglobin-Hämoglobin-Komplexen in Rezeptor-Expressionsmodellen und humanen myelomonozytären Zellen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11196644/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q86VB7 · Scavenger receptor cysteine-rich type 1 protein M130 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q86VB7.json"
+        }
+      ]
+    },
+    {
+      "id": "FCGR2A",
+      "name": "Fcγ-Rezeptor IIA",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Bindet Fc-Abschnitte von IgG und kann Phagozytose opsonisierter Zellen auslösen.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "FCGR2A",
+      "hgnc_id": "HGNC:3616",
+      "uniprot_id": "P12318",
+      "quellen": [
+        {
+          "werk": "Nagelkerke et al. (2018)",
+          "fundstelle": "Ergebnisse zur Fcγ-Rezeptorausstattung und Phagozytose IgG-opsonisierter Zielzellen durch humane Rotpulpa-Makrophagen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29692344/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P12318 · Low affinity immunoglobulin gamma Fc region receptor II-a · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P12318.json"
+        }
+      ]
+    },
+    {
+      "id": "SLC40A1",
+      "name": "Ferroportin",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Exportiert Eisen aus dem Makrophagen.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "SLC40A1",
+      "hgnc_id": "HGNC:10909",
+      "uniprot_id": "Q9NP59",
+      "quellen": [
+        {
+          "werk": "Iron release from macrophages after erythrophagocytosis is up-regulated by ferroportin 1 overexpression and down-regulated by hepcidin",
+          "fundstelle": "Messung des Ferroportin-abhängigen Eisenexports nach Erythrophagozytose in Makrophagen und Gewebezuordnung zur Milz",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC547844/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9NP59 · Ferroportin · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NP59.json"
+        }
+      ]
+    },
+    {
+      "id": "HMOX1",
+      "name": "Hämoxygenase-1",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Baut Häm zu Biliverdin, CO und freigesetztem Eisen ab.",
+      "lokalisation": "ER-Membran, zytosolische Seite",
+      "hgnc_symbol": "HMOX1",
+      "hgnc_id": "HGNC:5013",
+      "uniprot_id": "P09601",
+      "quellen": [
+        {
+          "werk": "Dysfunction of the heme recycling system in heme oxygenase 1–deficient mice: effects on macrophage viability and tissue iron distribution",
+          "fundstelle": "Einleitung zu Reaktionsprodukten des Hämabbaus und Ergebnisse zur Erythrophagozytose und Lebensfähigkeit von Rotpulpa-Makrophagen bei HO-1-Verlust",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3031391/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P09601 · Heme oxygenase 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P09601.json"
+        }
+      ]
+    },
+    {
+      "id": "spic",
+      "name": "Transkriptionsfaktor SPI-C",
+      "klasse": "Transkriptionsfaktor",
+      "entitaet": "protein",
+      "funktion": "Häm induziert SPI-C im Mausmodell, wodurch Monozyten das Differenzierungsprogramm eisenrezyklierender Makrophagen der Milzrotpulpa einschlagen. [Heme-mediated SPI-C induction promotes monocyte differentiation into iron-recycling macrophages · Maus. UniProtKB Q8N5J4, Function.]",
+      "hgnc_symbol": "SPIC",
+      "hgnc_id": "HGNC:29549",
+      "uniprot_id": "Q8N5J4",
+      "id_hinweis": "AlphaFold DB: AF-Q8N5J4-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Heme-mediated SPI-C induction promotes monocyte differentiation into iron-recycling macrophages",
+          "fundstelle": "Ergebnisse zur Häm-induzierten Spi-C-Expression und Differenzierung von Monozyten zu Rotpulpa-Makrophagen im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4010949/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q8N5J4 · Transcription factor Spi-C · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8N5J4.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "hepcidin",
+      "name": "Hepcidin",
+      "rolle": "Leberhormon zur Regulierung des systemischen Eisenflusses."
+    },
+    {
+      "id": "eisen",
+      "name": "Mobilisierbares Eisen",
+      "rolle": "Produkt des Hämabbaus."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Eisenfreisetzung und ihre Begrenzung",
+      "quellen": [
+        {
+          "werk": "Nagelkerke et al. · Red pulp macrophages in the human spleen",
+          "fundstelle": "Humane Rotpulpa-Makrophagen, Oberflächenprofil und Fc-vermittelte Phagozytose",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29692344/"
+        },
+        {
+          "werk": "Macrophages and Iron Metabolism",
+          "fundstelle": "Erythrophagozytose, Hämabbau, Ferroportin und Hepcidin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27763254/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CD163 (Q86VB7) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q86VB7/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "FCGR2A (P12318) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P12318/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "SLC40A1 (Q9NP59) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q9NP59/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "HMOX1 (P09601) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P09601/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "HMOX1",
+          "nach": "eisen",
+          "wirkung": "Setzt Eisen aus Häm frei.",
+          "zellkontext": "Rotpulpa-Makrophage"
+        },
+        {
+          "von": "eisen",
+          "nach": "SLC40A1",
+          "wirkung": "Steht für den Export zur Verfügung.",
+          "zellkontext": "Rotpulpa-Makrophage"
+        },
+        {
+          "von": "hepcidin",
+          "nach": "SLC40A1",
+          "wirkung": "Bindet und vermindert die Verfügbarkeit des Exporters an der Zelloberfläche.",
+          "zellkontext": "Rotpulpa-Makrophage"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Macrophagus pulpae rubrae splenis",
+    "herkunftsgewebe": "Makrophagen der roten Milzpulpa, vor allem in den Milzsträngen.",
+    "stoffwechselwege": [
+      {
+        "name": "Hämabbau",
+        "beschreibung": "Hämoxygenase-1 spaltet Häm nach Erythrozytenabbau. Dabei entstehen Biliverdin, CO und rückgewinnbares Eisen.",
+        "quelle": {
+          "werk": "Macrophages and Iron Metabolism",
+          "fundstelle": "Erythrophagozytose, Hämabbau, Ferroportin und Hepcidin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27763254/"
+        }
+      },
+      {
+        "name": "Eisenrecycling",
+        "beschreibung": "Zytosolisches Eisen kann in Ferritin gespeichert oder über Ferroportin exportiert werden. Hepcidin begrenzt den Export.",
+        "quelle": {
+          "werk": "Macrophages and Iron Metabolism",
+          "fundstelle": "Erythrophagozytose, Hämabbau, Ferroportin und Hepcidin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27763254/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "In welchem Milzkompartiment liegen diese Makrophagen?",
+        "antwort": "In der roten Pulpa, etwa in den Milzsträngen.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/29692344/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welcher Transporter führt Eisen aus dem Makrophagen ab?",
+        "antwort": "Ferroportin, kodiert von SLC40A1.",
+        "beleg": "https://www.uniprot.org/uniprotkb/Q9NP59/entry"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Wie unterscheiden sich die Fracht von CD163 und die eines Fcγ-Rezeptors?",
+        "antwort": "CD163 bindet Hämoglobin-Haptoglobin-Komplexe. Fcγ-Rezeptoren erkennen IgG auf opsonisierter Fracht.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/29692344/"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Wie entstehen aus phagozytierten Erythrozyten wiederverwendbare Eisenionen?",
+        "antwort": "Das Hämoglobin wird abgebaut. Die Hämoxygenase spaltet freies Häm und setzt Eisen frei.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/27763254/"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Was folgt aus einem Anstieg von Hepcidin für den Eisenexport?",
+        "antwort": "Ferroportin ist an der Oberfläche weniger verfügbar, Eisen verbleibt vermehrt im Makrophagen.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/27763254/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Warum kann eine Zelle trotz wirksamer Erythrophagozytose wenig Eisen abgeben?",
+        "antwort": "Die Aufnahme und der Hämabbau können funktionieren, während der ferroportinabhängige Export gehemmt ist.",
+        "beleg": "https://pubmed.ncbi.nlm.nih.gov/27763254/"
+      }
+    ]
+  }
+}

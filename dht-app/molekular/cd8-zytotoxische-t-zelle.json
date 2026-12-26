@@ -1,0 +1,238 @@
+{
+  "id": "cd8-zytotoxische-t-zelle",
+  "titel": "Immunsystem · Zytotoxische CD8⁺-T-Zelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "cd8-zytotoxische-t-zelle",
+      "name": "Zytotoxische CD8⁺-T-Zelle",
+      "praeparat_id": "lymphknoten-normal",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "CD3",
+        "CD8A",
+        "PRF1 (zytotoxischer Effektor)"
+      ],
+      "funktion": "Erkennt passende Peptide auf MHC-I und kann erkannte Zielzellen durch Perforin- und Granzymfreisetzung beseitigen.",
+      "molekuel_ids": [
+        "CD8A",
+        "prf1",
+        "gzmb",
+        "gzma",
+        "lck"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Zellmembran und immunologische Synapse",
+      "funktion": "Bindet als Teil des CD8-Korezeptors die membrannahe Region der MHC-Klasse I und unterstützt die TCR-Signalübertragung.",
+      "zelltyp_ids": [
+        "cd8-zytotoxische-t-zelle"
+      ],
+      "molekuel_ids": [
+        "CD8A"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "CD8A",
+      "name": "T-Zell-Korezeptor CD8α",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Bindet als Teil des CD8-Korezeptors die membrannahe Region der MHC-Klasse I und unterstützt die TCR-Signalübertragung.",
+      "lokalisation": "Zellmembran und immunologische Synapse",
+      "hgnc_symbol": "CD8A",
+      "hgnc_id": "HGNC:1706",
+      "uniprot_id": "P01732",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CD8A_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01732.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P01732"
+    },
+    {
+      "id": "prf1",
+      "name": "Perforin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Zytotoxische Granula",
+      "funktion": "Die aktivierte zytotoxische T-Zelle setzt Perforin in die Immun­synapse frei, um den Eintritt von Granzymen in die Zielzelle zu ermöglichen.",
+      "hgnc_symbol": "PRF1",
+      "hgnc_id": "HGNC:9360",
+      "uniprot_id": "P14222",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "PERF_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P14222.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P14222"
+    },
+    {
+      "id": "gzmb",
+      "name": "Granzym B",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "lokalisation": "Zytotoxische Granula",
+      "funktion": "Die zytotoxische T-Zelle liefert Granzym B über die Immunsynapse an Zielzellen, in denen die Protease apoptotische Signalwege auslöst.",
+      "hgnc_symbol": "GZMB",
+      "hgnc_id": "HGNC:4709",
+      "uniprot_id": "P10144",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "GRAB_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P10144.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P10144"
+    },
+    {
+      "id": "gzma",
+      "name": "Granzym A",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "lokalisation": "Zytotoxische Granula",
+      "funktion": "Die aktivierte CD8-T-Zelle setzt Granzym A aus lytischen Granula frei und liefert diese Serinprotease in die Immunsynapse.",
+      "hgnc_symbol": "GZMA",
+      "hgnc_id": "HGNC:4708",
+      "uniprot_id": "P12544",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "GRAA_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P12544.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P12544"
+    },
+    {
+      "id": "lck",
+      "name": "Lck",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "lokalisation": "Innenseite der Plasmamembran",
+      "funktion": "CD8-assoziiertes Lck startet nach Peptid-MHC-I-Erkennung die Phosphorylierung des T-Zell-Rezeptorkomplexes.",
+      "hgnc_symbol": "LCK",
+      "hgnc_id": "HGNC:6524",
+      "uniprot_id": "P06239",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "LCK_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P06239.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P06239"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Antigenspezifische Zielzellantwort",
+      "rolle": "Die TCR-abhängige Erkennung mit CD8-Beteiligung stabilisiert den Kontakt und kann gerichtete Degranulation auslösen."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Antigenerkennung und zytotoxische Antwort",
+      "quellen": [
+        {
+          "werk": "Domínguez Conde et al. (2022)",
+          "fundstelle": "Humaner Immunatlas: T-Zell-, NK-, Plasma- und myeloische Populationen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P01732 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01732.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "CD8A",
+          "nach": "zellantwort",
+          "wirkung": "Die TCR-abhängige Erkennung mit CD8-Beteiligung stabilisiert den Kontakt und kann gerichtete Degranulation auslösen.",
+          "zellkontext": "Zytotoxische CD8⁺-T-Zelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Lymphocytus T cytotoxicus CD8 positivus",
+    "herkunftsgewebe": "Aktivierter zytotoxischer Effektor der konventionellen CD8-T-Zelllinie in Blut, lymphatischen Organen und Zielgeweben. Eigenes Gewebeprofil fehlt im Bestand.",
+    "stoffwechselwege": [
+      {
+        "name": "MHC-I-Korezeption",
+        "beschreibung": "CD8 bindet eine vom Peptidkontakt des TCR verschiedene Region der MHC-Klasse I.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P01732 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P01732.json"
+        }
+      },
+      {
+        "name": "Zytotoxisches Effektorenprogramm",
+        "beschreibung": "Effektor-CD8-Zellen exprimieren unter anderem Perforin und Granzyme.",
+        "quelle": {
+          "werk": "Domínguez Conde et al. (2022)",
+          "fundstelle": "Humaner Immunatlas: T-Zell-, NK-, Plasma- und myeloische Populationen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Welche MHC-Klasse bindet der CD8-Korezeptor?",
+        "antwort": "MHC-Klasse I.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P01732.json"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches klassische Effektormolekül bildet Poren bei granulaabhängiger Zytotoxizität?",
+        "antwort": "Perforin.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Welche Aufgabe hat der TCR im Unterschied zum CD8-Korezeptor?",
+        "antwort": "Er erkennt den spezifischen Peptid-MHC-I-Komplex. CD8 unterstützt die Bindung und den Signalweg.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P01732.json"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Warum ist CD8-Nachweis allein kein Beleg für akute Zytotoxizität?",
+        "antwort": "Auch naive Zellen tragen CD8. Für einen zytotoxischen Effektor sind das Aktivierungs- und Granulaprofil entscheidend.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Woran lässt sich eine CD8-T-Zelle von einer CD3-negativen NK-Zelle trennen?",
+        "antwort": "Durch CD3 und den T-Zell-Rezeptor in der CD8-T-Zelle.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612735/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Wie beeinflusst ein fehlender passender Peptid-MHC-I-Komplex die TCR-abhängige Zielerkennung?",
+        "antwort": "Die spezifische Erkennung über diesen TCR kommt nicht zustande.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P01732.json"
+      }
+    ]
+  }
+}

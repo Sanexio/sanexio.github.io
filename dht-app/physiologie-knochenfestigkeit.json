@@ -1,0 +1,336 @@
+{
+  "organsysteme": [
+    "bewegungsapparat"
+  ],
+  "id": "knochenfestigkeit",
+  "gewebe": "stuetzgewebe",
+  "label": "Knochenfestigkeit und Belastungsrichtung",
+  "form": "Kombination",
+  "beziehungsart": "Schwellenantwort",
+  "begruendung": "Kompakter Knochen ist anisotrop. Zug, Druck, Biegung und Torsion belasten die Knochenstruktur unterschiedlich. Bei Biegung entstehen auf gegenüberliegenden Seiten Zug- und Druckspannungen.",
+  "formel": "Axiale Nennspannung im Materialversuch · σ = F/A",
+  "einordnung": "An hydratisierten Kortikalisproben aus dem Femurschaft menschlicher Körperspender von 46–99 Jahren ergaben monotone einachsige Längsversuche unter Zug einen Elastizitätsmodul von 18,16 ± 1,88 GPa und eine maximale Spannung von 92,95 ± 10,07 MPa. Unter Druck waren es 18,97 ± 1,84 GPa und 153,59 ± 21,63 MPa (Mittelwerte ± Standardabweichung).\n\nAn einzelnen Trabekeln aus menschlichen Humerusköpfen ergaben Biegeversuch und Finite-Elemente-Auswertung Elastizitätsmoduln von 829–3.396 MPa. Die Spanne beschreibt einzelne Knochenbälkchen. Als Größenordnung für poröse menschliche Spongiosaproben werden scheinbare Moduln von 10–3.000 MPa angegeben.\n\nFür Kortikalis werden als ungefähre Volumenanteile 35–45 % Mineral, 35–45 % Typ-I-Kollagen und 15–25 % Wasser angegeben. In der NMR-Messreihe an sechs menschlichen Femurschaftproben lag der geschätzte Wasseranteil bei 17,3–35,6 Vol.-%. Bei längs zur Schaftachse geführten Rissversuchen an menschlicher Humeruskortikalis sank die Zähigkeit bei Rissbeginn laut Altersregression zwischen 40 und 100 Jahren um etwa 40 %.",
+  "einordnung_quellen": [
+    {
+      "werk": "Mirzaali et al. (2016), Mechanical properties of cortical bone and their relationships with age, gender, composition and microindentation properties in the elderly",
+      "fundstelle": "Methods · Proben und Makroversuche; Tab. 3 · E₀ und maximale Spannung in Zug und Druck",
+      "url": "https://doi.org/10.1016/j.bone.2015.11.018",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Determination of E-modulus of cancellous bone derived from human humeri and validation of plotted single trabeculae (2022)",
+      "fundstelle": "Abstract · Methods und Results, Einzeltrabekel",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35855729/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Morgan, Unnikrisnan und Hussein (2018), Bone Mechanical Properties in Healthy and Diseased States",
+      "fundstelle": "Trabecular Bone · Macroscopic Behavior, Literaturspanne für den scheinbaren Modul menschlicher Spongiosaproben",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6053074/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Granke, Does und Nyman (2015), The Role of Water Compartments in the Material Properties of Cortical Bone",
+      "fundstelle": "Introduction · ungefähre Volumenanteile aus der Literatur",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4526331/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Horch et al. (2010), Characterization of 1H NMR Signal in Human Cortical Bone for Magnetic Resonance Imaging",
+      "fundstelle": "Methods · Human cortical bone preparation; Discussion · geschätzte Wasservolumenfraktionen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2933073/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Nalla et al. (2004), Effect of aging on the toughness of human cortical bone: evaluation by R-curves",
+      "fundstelle": "Methods · menschliche Humerusschäfte und Längsrisse; Discussion und Abb. 2a · Altersregression für Rissinitiierung",
+      "url": "https://doi.org/10.1016/j.bone.2004.07.016",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    }
+  ],
+  "messwerte": [
+    {
+      "id": "zugfestigkeit-quer",
+      "label": "Bruchspannung bei Zug quer zur Längsachse",
+      "einheit": "MPa",
+      "normalwert": 53,
+      "bereich": {
+        "min": 42.3,
+        "max": 63.7,
+        "bezug": "Kompakte menschliche Femurproben. Mittelwert und Band von einer Standardabweichung.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Reilly und Burstein (1975), The elastic and ultimate properties of compact bone tissue",
+        "fundstelle": "Tabellen der Zugfestigkeit menschlicher kompakter Femurknochenproben",
+        "url": "https://doi.org/10.1016/0021-9290(75)90075-5",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Quer zur Längsachse war die Zugfestigkeit geringer."
+      },
+      "strukturen": [
+        {
+          "name": "Oberschenkelknochen"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "zugfestigkeit-laengs",
+      "label": "Bruchspannung bei Zug entlang der Längsachse",
+      "einheit": "MPa",
+      "normalwert": 133,
+      "bereich": {
+        "min": 117.4,
+        "max": 148.6,
+        "bezug": "Kompakte menschliche Femurproben. Mittelwert und Band von einer Standardabweichung.",
+        "art": "Studienmessung"
+      },
+      "quelle": {
+        "werk": "Reilly und Burstein (1975), The elastic and ultimate properties of compact bone tissue",
+        "fundstelle": "Tabellen der Zugfestigkeit menschlicher kompakter Femurknochenproben",
+        "url": "https://doi.org/10.1016/0021-9290(75)90075-5",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "In Längsrichtung war die Zugfestigkeit größer."
+      },
+      "strukturen": [
+        {
+          "name": "Oberschenkelknochen"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "anpassung-an-belastung",
+      "label": "Anpassung an wiederkehrende Belastung",
+      "reiz": "Wiederkehrende dynamische Verformung.",
+      "rezeptor": null,
+      "signalweg": "Mechanische Reize beeinflussen die lokale Knochenbildung und den Umbau.",
+      "antwort": "Die Verteilung der Knochensubstanz kann sich über die Zeit ändern.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Rubin und Lanyon (1984), Regulation of bone formation by applied dynamic loads",
+        "fundstelle": "Abstract, dynamische Belastung und Knochenbildung im Tierexperiment",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6699056/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Oberschenkelknochen"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Oberschenkelknochen": [
+      "kms2:bone:femur-l:L",
+      "kms2:bone:femur-r:R",
+      "female:node:998",
+      "female:node:1028"
+    ]
+  },
+  "katalogluecken": [],
+  "molekularkette": {
+    "label": "Einfluss der Hydroxyapatitfraktion auf die Zugfestigkeit",
+    "einordnung": "Die Rechnung beschreibt die maximale Zugspannung von Kortikalis aus dem Rinderfemur. Sie interpoliert exponentiell zwischen den Endpunkten der EDTA-Versuche von Todoh et al. Die intakte Kortikalis enthielt 46,5 Vol.-% Hydroxyapatit und erreichte 77 MPa. Nach weitgehender Demineralisierung verblieben 0,3 Vol.-% Mineral und 12 MPa Zugfestigkeit. Die 77 MPa liegen innerhalb der in Abb. 5b für intakte Rinderproben abgelesenen Streuung. Die Differenz von 65 MPa beschreibt den Versuchsvergleich. Eine Aufteilung der Zugfestigkeit in unabhängige Mineral- und Kollagenanteile ist daraus nicht ableitbar, da sich bei der Demineralisierung auch der Wassergehalt änderte. Typ-I-Kollagen bildet die verformbare Matrix, die steifen Hydroxyapatitplättchen verstärken den Verbund. Bei Zug übertragen Kollagenlagen durch Scherung Last zwischen den Mineralplättchen. In feuchten fibrolamellären Proben aus dem Rinderfemur betrugen die Längsdehnungen der mineralisierten Fibrillen und Mineralpartikel im Mittel rund 41 % bzw. 16 % der Gewebedehnung. Das sind Dehnungsverhältnisse. Für längs belastete Kortikalisproben aus der Mitte des menschlichen Femurs werden als Vergleich 133 MPa maximale Zugspannung und 193 MPa maximale Druckspannung angegeben. Bei Zug öffnen sich Querrisse, während unter Druck schräg verlaufende Scherrisse auftreten. Die beiden Lastarten beanspruchen die Kortikalis somit über verschiedene Versagensmechanismen. In menschlichen Femurproben bestimmten Bayraktar et al. auf Gewebeebene 19,9 ± 1,8 GPa für die Kortikalis im Zugversuch und 18,0 ± 2,8 GPa für das Material der Schenkelhalstrabekel, geschätzt aus Druckversuchen und Mikro-Finite-Element-Modellen. Der zweite Wert gilt für das Material der Trabekel. Die Steifigkeit der porösen Spongiosa als Ganzes hängt zusätzlich von ihrer Architektur ab. In einer menschlichen Kadavertibia betrug der Ascheanteil 66,34 % der fettfreien Trockenmasse des gesamten Knochens. In menschlicher Kortikalis trägt das Gleiten mineralisierter Kollagenfibrillen zur plastischen Verformung vor der Rissspitze und damit zur intrinsischen Zähigkeit bei. Rissablenkung und Rissbrücken tragen auf größerer Skala zusätzlich zur Zähigkeit bei. Ein separater Prozentanteil der Fibrillen an der Gesamtzähigkeit ist in diesen Versuchen nicht bestimmt. Im menschlichen Schenkelhals überwog im Belastungsversuch die Kortikalis. Bei paarigen menschlichen Kadaverfemora unterschieden sich die Bruchlasten nach Entfernung der Schenkelhalsspongiosa gegenüber den intakten Vergleichsseiten im Mittel um 7,0 % (ΔF bezogen auf die mittlere Bruchlast). Ein allgemeiner prozentualer Anteil der Spongiosa am Gesamtwiderstand des Femurs ist damit nicht belegt. Osteoblasten bilden die Typ-I-Kollagenmatrix und fördern über gewebsunspezifische alkalische Phosphatase den Abbau von mineralisationshemmendem Pyrophosphat. Diese regulatorische Rolle wurde unter anderem in primären Osteoblastenkulturen aus der Mauskalotte untersucht. Ein eigener quantitativer Beitrag der Osteoblasten zur gemessenen Zugfestigkeit ist in diesen Versuchen nicht bestimmt.\n\nIm Typ-I-Kollagen bildet die Tripelhelix den Grundbaustein der Fibrillen. Die Humangenetik der Osteogenesis imperfecta belegt, dass Glycin-Substitutionen in der helikalen Domäne von COL1A1 oder COL1A2 mit Knochenfragilität einhergehen. Extrazelluläre Lysyloxidase leitet die enzymatische Vernetzung der Fibrillen ein. In Wirbelproben von Ratten beeinträchtigte ihre Hemmung das Quervernetzungsmuster und die mechanische Belastbarkeit. Nichtenzymatische Glykierung wirkt anders. In ribosylierten menschlichen Spongiosapräparaten nahm die Energiedissipation nach Überschreiten der Fließgrenze ab. Der Befund betrifft die Sprödigkeit. Ein Anteil der jeweiligen Vernetzung an den 77 MPa der Rinderkortikalis lässt sich aus diesen Prüfungen nicht bestimmen.\n\nIn TEM- und STEM-Tomogrammen reifen menschlichen Lamellenknochens sind die Mineralplättchen nanoskalig. Sie bilden annähernd parallele Stapel, deren Aggregate benachbarte Kollagenfibrillen überspannen. An Kontaktzonen zwischen Mineralaggregaten fanden Poundarik et al. Osteocalcin und Osteopontin bei der Untersuchung menschlicher und boviner Knochenproben. In Bruchversuchen an Knochen von Knockout-Mäusen verminderte der Ausfall jedes der beiden Proteine die Bruchzähigkeit. Ein separater Prozentanteil jedes Proteins an der Zugfestigkeit menschlicher Kortikalis ist damit nicht bestimmt.\n\nBei zyklischer Ermüdung der Rattenulna in vivo löst die Apoptose von Osteozyten an Mikroschäden die lokale osteoklastische Resorption aus. In der Reparatur entfernen Osteoklasten geschädigte Matrix und Osteoblasten ersetzen sie. Diese Zellrollen betreffen den Umbau. Die Zugprüfung der isolierten Rinderkortikalis weist ihnen keinen eigenen Anteil am Ergebnis zu.",
+    "einordnung_quellen": [
+      {
+        "werk": "Todoh et al., Effect of Gradual Demineralization on the Mineral Fraction and Mechanical Properties of Cortical Bone (2009)",
+        "fundstelle": "Results und Discussion, Abb. 3 und 5b, Volumenanteile, Hydratation und Zugfestigkeit der Rinderkortikalis",
+        "url": "https://www.jstage.jst.go.jp/article/jbse/4/2/4_2_230/_pdf",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Gupta et al., Cooperative deformation of mineral and collagen in bone at the nanoscale (2006)",
+        "fundstelle": "Tabelle 1 (Wet samples), Abb. 4–5 und Sample Preparation, bovine fibrolamelläre Femurproben",
+        "url": "https://doi.org/10.1073/pnas.0604237103",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Reilly und Burstein, The elastic and ultimate properties of compact bone tissue (1975)",
+        "fundstelle": "Humanes Kompaktgewebe, richtungsabhängige Festigkeitsversuche",
+        "url": "https://doi.org/10.1016/0021-9290(75)90075-5",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Biomechanics of Bone, Kapitel 2",
+        "fundstelle": "Tabelle Mean Values for Human Bone Material Parameters, Cortical (midfemur), longitudinal tension und compression",
+        "url": "https://doi.org/10.1016/B978-012098652-1/50104-9",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Holzer et al., Hip Fractures and the Contribution of Cortical Versus Trabecular Bone to Femoral Neck Strength (2009)",
+        "fundstelle": "Materials and Methods und Results, paarige menschliche Kadaverfemora und ΔF/Fmean nach Spongiosaentfernung",
+        "url": "https://doi.org/10.1359/jbmr.081108",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Murshed et al., Unique coexpression in osteoblasts of broadly expressed genes accounts for the spatial restriction of ECM mineralization to bone (2005)",
+        "fundstelle": "Abstract und Materials and Methods, Typ-I-Kollagen, TNAP, Pyrophosphat und primäre Osteoblasten aus Mauskalotten",
+        "url": "https://doi.org/10.1101/gad.1276205",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Nordin und Frankel (Hrsg.), Basic Biomechanics of the Musculoskeletal System",
+        "fundstelle": "Kapitel 2, Tensile Loading und Compressive Loading, Abb. 2-14 und 2-15",
+        "url": "https://info.lww.com/rs/681-FHE-429/images/TextbookCatalogue_2018_online_APAC.pdf#page=83",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Bayraktar et al., Comparison of the elastic and yield properties of human femoral trabecular and cortical bone tissue (2004)",
+        "fundstelle": "Abstract und Methods, kortikaler Zugversuch und mikrostrukturbasierte Schätzung des Trabekel-Gewebemoduls",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0021929003002574",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Mitchell et al., The Chemical Composition of the Adult Human Body and Its Bearing on the Biochemistry of Growth (1945)",
+        "fundstelle": "Tabelle II und anschließender Text, Ascheanteil der gesamten Tibia auf fettfreier Trockenbasis",
+        "url": "https://doi.org/10.1016/S0021-9258(19)51339-4",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Zimmermann et al., Age-related changes in the plasticity and toughness of human cortical bone at multiple length scales (2011)",
+        "fundstelle": "Discussion, fibrilläres Gleiten, Rissablenkung und Rissbrücken in menschlicher Kortikalis",
+        "url": "https://doi.org/10.1073/pnas.1107966108",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Marini et al. (2007), Consortium for Osteogenesis Imperfecta Mutations in the Helical Domain of Type I Collagen",
+        "fundstelle": "Abstract, Einleitung und Ergebnisse zu Glycin-Substitutionen in den helikalen Domänen menschlicher Kollagenketten.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4144349/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Paschalis et al. (2011), Lathyrism-induced alterations in collagen cross-links influence the mechanical properties of bone material without affecting the mineral",
+        "fundstelle": "Einleitung und Abstract, LOX-Hemmung durch β-APN und mechanische Prüfung von Rattenwirbeln.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21920485/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Tang et al. (2007), Effects of non-enzymatic glycation on cancellous bone fragility",
+        "fundstelle": "Abstract und Ergebnisse, Ribosylierung menschlicher Spongiosapräparate und Energieaufnahme jenseits der Fließgrenze.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398019/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Reznikov et al. (2018), Fractal-like hierarchical organization of bone begins at the nanoscale",
+        "fundstelle": "Abstract und Abb. 2, 5 und 6, Elektronenmikroskopie und Tomografie von menschlichem Lamellenknochen.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29724924/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Poundarik et al. (2012), Dilatational band formation in bone",
+        "fundstelle": "Abstract, Mikroskopie und mechanische Tests an Menschen- und Rinderknochen sowie Frakturversuche an Knochen von Knockout-Mäusen.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3511118/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Cardoso et al. (2009), Osteocyte Apoptosis Controls Activation of Intracortical Resorption in Response to Bone Fatigue",
+        "fundstelle": "Abstract und Einleitung, Ermüdungsbelastung der Rattenulna, Apoptosehemmung und anschließende Resorption sowie zellulärer Umbau.",
+        "url": "https://doi.org/10.1359/jbmr.081210",
+        "abrufdatum": "2026-12-26"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "mineral",
+        "label": "Hydroxyapatit-Volumenanteil",
+        "einheit": "Vol.-%",
+        "beispiel": 46.5,
+        "bereich": {
+          "min": 0.3,
+          "max": 46.5,
+          "art": "studie",
+          "bezug": "Kortikalisproben aus Rinderfemora, von vollständig EDTA-demineralisiert bis intakt."
+        },
+        "quelle": {
+          "werk": "Todoh et al. (2009), Journal of Biomechanical Science and Engineering",
+          "fundstelle": "Results und Discussion, Abb. 3 und 5b, Mineralanteil und Zugfestigkeit der Endpunkte",
+          "url": "https://www.jstage.jst.go.jp/article/jbse/4/2/4_2_230/_pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "strength",
+        "label": "Interpolierte maximale Zugspannung",
+        "einheit": "MPa",
+        "beispiel": 77,
+        "bereich": {
+          "min": 70,
+          "max": 85,
+          "art": "studie",
+          "bezug": "Ungefähre Messspanne der intakten Rinderfemur-Kortikalis. Aus den äußeren Messpunkten der Gruppe mit dem höchsten Hydroxyapatitanteil in Abb. 5b auf ganze MPa abgelesen."
+        },
+        "quelle": {
+          "werk": "Todoh et al. (2009), Journal of Biomechanical Science and Engineering",
+          "fundstelle": "Results und Abb. 5b, Zugfestigkeit der intakten Rinderfemur-Kortikalis",
+          "url": "https://www.jstage.jst.go.jp/article/jbse/4/2/4_2_230/_pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "Die gewebsunspezifische alkalische Phosphatase (ALPL, P05186) hydrolysiert Pyrophosphat. Dadurch sinkt die Hemmung der Hydroxyapatit-Kristallbildung.",
+        "quelle": {
+          "werk": "UniProtKB P05186",
+          "fundstelle": "Function, Pyrophosphat-Hydrolyse und Skelettmineralisierung",
+          "url": "https://www.uniprot.org/uniprot/PPBT_HUMAN",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Fibrilläres Typ-I-Kollagen mit α1-Ketten (COL1A1, P02452) bildet die organische Matrix des Verbunds.",
+        "quelle": {
+          "werk": "UniProtKB P02452",
+          "fundstelle": "Function, COL1A1 im fibrillären Typ-I-Kollagen",
+          "url": "https://www.uniprot.org/uniprot/P02452",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Die Hydroxyapatitfraktion beeinflusst die Lastübertragung im Mineral-Kollagen-Verbund. Entsprechend der beobachteten exponentiellen Abhängigkeit interpoliert σ = 12 × (77 / 12)^((Mineralanteil − 0,3) / (46,5 − 0,3)) die beiden publizierten Endpunkte.",
+        "quelle": {
+          "werk": "Todoh et al. (2009), Journal of Biomechanical Science and Engineering",
+          "fundstelle": "Results und Discussion, Abb. 3 und 5b, Mineralanteil und Zugfestigkeit der Endpunkte",
+          "url": "https://www.jstage.jst.go.jp/article/jbse/4/2/4_2_230/_pdf",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "knochen-umbau",
+        "zelltyp": "osteoblast",
+        "label": "Osteoblast",
+        "rolle": "ALPL unterstützt die Mineralisierung der organischen Knochenmatrix.",
+        "molekuele": [
+          "ALPL"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Linker Oberschenkelknochen",
+        "ta2": "TA2:1360",
+        "ziel": "female:node:1028"
+      }
+    ],
+    "regler": "mineral"
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "id": "sebozyt",
+  "titel": "Sebozyt",
+  "andockpunkte": [
+    {
+      "praeparat_id": "haarfollikel-talgdruese",
+      "lehrversuch_id": "haut-talgdruese-sebozytenfluss",
+      "bezug": "Der Follikelschnitt verbindet die hellen Drüsenläppchen mit dem Haarschaft. Der vorhandene Lehrversuch beschreibt den Sebozytenfluss bei holokriner Sekretion. Der Tracer-Assay ergänzt ihn um die Lipidsynthese der Drüse."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "sebozyt",
+      "name": "Sebozyt",
+      "praeparat_id": "haarfollikel-talgdruese",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "FDFT1"
+      ],
+      "funktion": "Sebozyten akkumulieren Lipide in Lipidtröpfchen. Reife Zellen zerfallen bei der holokrinen Sekretion und entleeren ihren Inhalt in den Follikel. Die Squalensynthase bildet Squalen aus Farnesyldiphosphat. Die Fettsäuresynthase erzeugt Fettsäuren als Bausteine anderer Lipidklassen. [Metabolic underpinnings of sebaceous lipogenesis]",
+      "molekuel_ids": [
+        "fdft1",
+        "fasn",
+        "scd",
+        "dgat1",
+        "cidea"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "sebozyt-kompartiment",
+      "typ": "Endoplasmatisches Retikulum",
+      "funktion": "Sebozyten akkumulieren Lipide in Lipidtröpfchen. Reife Zellen zerfallen bei der holokrinen Sekretion und entleeren ihren Inhalt in den Follikel. Die Squalensynthase bildet Squalen aus Farnesyldiphosphat. Die Fettsäuresynthase erzeugt Fettsäuren als Bausteine anderer Lipidklassen. [Metabolic underpinnings of sebaceous lipogenesis]",
+      "zelltyp_ids": [
+        "sebozyt"
+      ],
+      "molekuel_ids": [
+        "fdft1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "fdft1",
+      "name": "Squalensynthase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Bildet Squalen aus Farnesyldiphosphat. [UniProtKB P37268]",
+      "hgnc_symbol": "FDFT1",
+      "hgnc_id": "HGNC:3629",
+      "uniprot_id": "P37268",
+      "quellen": [
+        {
+          "werk": "UV-A Radiation Impairs Sebaceous-Gland-Related Skin Barrier Function by Inducing Inflammation and Altering Intracellular Sebum-Like Lipid Composition",
+          "fundstelle": "FDFT1-Expressionsmessung in kultivierten primären humanen Sebozyten und Einordnung des Squalenzweigs der Lipidsynthese",
+          "url": "https://doi.org/10.1111/jocd.70392"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P37268 · Squalene synthase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P37268.json"
+        }
+      ]
+    },
+    {
+      "id": "fasn",
+      "name": "Fettsäuresynthase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Katalysiert die De-novo-Synthese von Fettsäuren. [UniProtKB P49327]",
+      "hgnc_symbol": "FASN",
+      "hgnc_id": "HGNC:3594",
+      "uniprot_id": "P49327",
+      "quellen": [
+        {
+          "werk": "UV-A Radiation Impairs Sebaceous-Gland-Related Skin Barrier Function by Inducing Inflammation and Altering Intracellular Sebum-Like Lipid Composition",
+          "fundstelle": "Ergänzende Abb. S1d–e zur FASN-Expression kultivierter primärer humaner Sebozyten mit sebazösem Lipidsyntheseprofil",
+          "url": "https://doi.org/10.1111/jocd.70392"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P49327 · Fatty acid synthase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P49327.json"
+        }
+      ]
+    },
+    {
+      "id": "scd",
+      "name": "Stearoyl-CoA-Desaturase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "SCD führt in Sebozyten Doppelbindungen in gesättigte Acyl-CoAs ein und liefert einfach ungesättigte Fettsäurebausteine für Sebumlipide. [Expression of Lipogenic Factors in Human Sebaceous Glands and Cultured Sebocytes. UniProtKB O00767, Function.]",
+      "hgnc_symbol": "SCD",
+      "hgnc_id": "HGNC:10571",
+      "uniprot_id": "O00767",
+      "id_hinweis": "AlphaFold DB: AF-O00767-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Expression of lipogenic factors galectin-12, resistin, SREBP-1, and SCD in human sebaceous glands and cultured sebocytes",
+          "fundstelle": "Expressionsnachweis der Stearoyl-CoA-Desaturase in humanen Talgdrüsen und kultivierten Sebozyten, mit Einordnung in die Lipogenese",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17363919/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O00767 · Stearoyl-CoA desaturase · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O00767.json"
+        }
+      ]
+    },
+    {
+      "id": "dgat1",
+      "name": "Diacylglycerol-Acyltransferase 1",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "DGAT1 bildet in der Talgdrüse aus Diacylglycerol und Acyl-CoA Triglyceride zur Speicherung in Lipidtröpfchen. [Cidea Control of Lipid Storage and Secretion in Mouse and Human Sebaceous Glands. UniProtKB O75907, Function.]",
+      "hgnc_symbol": "DGAT1",
+      "hgnc_id": "HGNC:2843",
+      "uniprot_id": "O75907",
+      "id_hinweis": "AlphaFold DB: AF-O75907-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Leptin modulates the effects of acyl CoA:diacylglycerol acyltransferase deficiency on murine fur and sebaceous glands",
+          "fundstelle": "Einleitung zur Triacylglycerinsynthese durch DGAT1 und Befunde zu Lipidzusammensetzung und Talgdrüsenatrophie bei Dgat1-defizienten Mäusen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC150839/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O75907 · Diacylglycerol O-acyltransferase 1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O75907.json"
+        }
+      ]
+    },
+    {
+      "id": "cidea",
+      "name": "Lipidtröpfchenprotein CIDEA",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "CIDEA fördert in reifen Sebozyten das Wachstum von Lipidtröpfchen und beeinflusst dadurch die Menge an gespeichertem und abgegebenem Talg. [Cidea Control of Lipid Storage and Secretion in Mouse and Human Sebaceous Glands. UniProtKB O60543, Function.]",
+      "hgnc_symbol": "CIDEA",
+      "hgnc_id": "HGNC:1976",
+      "uniprot_id": "O60543",
+      "id_hinweis": "AlphaFold DB: AF-O60543-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Cidea Control of Lipid Storage and Secretion in Mouse and Human Sebaceous Glands",
+          "fundstelle": "Ergebnisse zu Lipidtröpfchengröße und Talg im Mausmodell sowie zum Zusammenhang von CIDEA-Expression und Talgsekretion beim Menschen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4019032/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "O60543 · Lipid transferase CIDEA · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/O60543.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "farnesyldiphosphat",
+      "name": "Farnesyldiphosphat",
+      "rolle": "Substrat der Squalensynthase."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "sebozyt-weg",
+      "name": "Sebozyt und Organfunktion",
+      "quellen": [
+        {
+          "werk": "Metabolic underpinnings of sebaceous lipogenesis",
+          "fundstelle": "Einleitung und Abbildung 2, Differenzierung und holokrine Sekretion.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12034822/"
+        },
+        {
+          "werk": "Lipogenese isolierter humaner Talgdrüsen",
+          "fundstelle": "Abstract. Markierte Glukose bei 2 mmol/L, 114,8 ± 22,3 pmol je Drüse und Stunde (Mittelwert ± SE), 20,2 % des Lipidsignals in Squalen.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3516725/"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "P37268 · Function und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P37268.json"
+        },
+        {
+          "werk": "UniProtKB",
+          "fundstelle": "P49327 · Function und humane Proteinidentität",
+          "url": "https://rest.uniprot.org/uniprotkb/P49327.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "farnesyldiphosphat",
+          "nach": "fdft1",
+          "wirkung": "Squalen entsteht durch reduktive Kondensation von Farnesyldiphosphat. [UniProtKB P37268]",
+          "zellkontext": "Endoplasmatisches Retikulum"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "sebozyt-modell",
+      "molekuel_id": "fdft1",
+      "modelltyp": "Kompartiment",
+      "formel": "rate * f",
+      "kontext": "ANNAHME für die Randrechnungen: Der gemeldete Squalenanteil am markierten Lipidsignal bleibt über die ±SE-Spanne der Gesamtrate konstant. Berechnet wird der Squalen zugeordnete Anteil der Tracer-Lipogeneserate bei 2 mmol/L Glukose aus isolierten menschlichen Drüsen. Das Ergebnis ist weder Squalen-Stoffmenge noch eine in vivo gemessene Sekretionsrate.",
+      "parameter": [
+        {
+          "name": "rate",
+          "einheit": "pmol Glukoseäquivalent/(Drüse·h)",
+          "normalwert": 114.8,
+          "bereich": {
+            "min": 92.5,
+            "max": 137.1,
+            "bedeutung": "Gesamtrate als Mittelwert ± SE im Tracer-Assay."
+          },
+          "quelle": {
+            "werk": "Lipogenese isolierter humaner Talgdrüsen",
+            "fundstelle": "Abstract. Markierte Glukose bei 2 mmol/L, 114,8 ± 22,3 pmol je Drüse und Stunde (Mittelwert ± SE), 20,2 % des Lipidsignals in Squalen.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/3516725/"
+          }
+        },
+        {
+          "name": "f",
+          "einheit": "dimensionslos",
+          "normalwert": 0.202,
+          "bereich": {
+            "min": 0.202,
+            "max": 0.202,
+            "bedeutung": "Gemeldete 20,2 % des markierten Lipidsignals. Fest gehaltener Lehrparameter."
+          },
+          "quelle": {
+            "werk": "Lipogenese isolierter humaner Talgdrüsen",
+            "fundstelle": "Abstract. Markierte Glukose bei 2 mmol/L, 114,8 ± 22,3 pmol je Drüse und Stunde (Mittelwert ± SE), 20,2 % des Lipidsignals in Squalen.",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/3516725/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "fall-1",
+          "eingaben": {
+            "rate": "92.5"
+          },
+          "erwartet": 18.685,
+          "einheit": "pmol Glukoseäquivalent/(Drüse·h)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Untere Rate."
+        },
+        {
+          "id": "fall-2",
+          "eingaben": {
+            "rate": "114.8"
+          },
+          "erwartet": 23.1896,
+          "einheit": "pmol Glukoseäquivalent/(Drüse·h)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Mittlere Rate."
+        },
+        {
+          "id": "fall-3",
+          "eingaben": {
+            "rate": "137.1"
+          },
+          "erwartet": 27.6942,
+          "einheit": "pmol Glukoseäquivalent/(Drüse·h)",
+          "abs_toleranz": 1e-09,
+          "beschreibung": "Obere Rate."
+        }
+      ]
+    }
+  ]
+}

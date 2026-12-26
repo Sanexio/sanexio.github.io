@@ -7,7 +7,9 @@ header p{margin:2px 0 10px;color:#4d6266;font-size:.9rem}
 #view,#view canvas{width:100%;height:100%;display:block;touch-action:none}
 #status,#name{position:absolute;left:10px;margin:0;padding:4px 10px;border-radius:8px;background:#ffffffe8;font-size:.9rem}
 #status{bottom:10px}
-#name{top:10px;font-weight:600}
+#name{top:10px;max-width:min(36rem,calc(100% - 76px));overflow-wrap:anywhere;font-weight:600;pointer-events:none}
+.benennungsgrund,.struktur-erklaerung{display:block;margin-top:.25em;font-weight:400}
+.ebenengrund:not([hidden]){display:block;max-width:16ch;margin-top:.2em;font-size:.8em}
 #status:empty{display:none}
 .bedienung{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:10px 0}
 .gruppe{display:flex;flex-wrap:wrap;gap:6px}
@@ -55,6 +57,14 @@ a{color:#0b6b6b}
 #physiologie input { width: 100%; max-width: 13rem; }
 #physiologie p { margin: .35rem 0; }
 #physiologie p:empty { display: none; }
+
+#anatomie-lerninhalt { background: white; border: 1px solid #c9ded8; border-radius: 10px; padding: .8rem 1rem; }
+#anatomie-lerninhalt h2 { margin: 0 0 .4rem; font-size: 1.15rem; }
+#anatomie-lerninhalt p { margin: .35rem 0 .65rem; }
+#anatomie-lerninhalt select { max-width: 100%; font: inherit; margin: .2rem .4rem; }
+#anatomie-lerninhalt ul { padding-inline-start: 1.25rem; }
+#anatomie-lerninhalt li { margin-block: .4rem; }
+#anatomie-lerninhalt details details { padding-inline-start: .8rem; }
 
 .dashboard-link { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: .35rem; font-weight: 650; }
 #befunde { border-bottom: 1px solid #c9ded8; margin-bottom: 1.2rem; padding-bottom: .85rem; }
@@ -177,3 +187,17 @@ a{color:#0b6b6b}
   color: inherit;
   font: inherit;
 }
+
+#histologie-dialog {
+  box-sizing: border-box;
+  width: min(58rem, calc(100% - 1.5rem));
+  max-height: calc(100% - 1.5rem);
+  border: 1px solid #718c84;
+  border-radius: 12px;
+  color: inherit;
+}
+#histologie-dialog::backdrop { background: #102927a0; }
+#histologie-dialog form { display: flex; justify-content: flex-end; }
+#histologie-dialog figure { margin: 1rem 0; }
+#histologie-dialog img { display: block; max-width: 100%; max-height: 65vh; object-fit: contain; }
+#histologie-dialog dd { margin: 0 0 .75rem; }

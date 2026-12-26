@@ -1,6 +1,12 @@
+import { loadPhysiologyBase, loadPhysiologyModels } from './physiologie-datensaetze.js';
+import { appendStructureLinks } from './physiologie-fachansicht.js';
+import { mountPhysiologyAnimation } from './physiologie-animation.js';
+import { mountMolekulareRechenkette } from './molekulare-rechenketten.js';
 import * as THREE from 'three';
+import { sampleCardiacCycle } from './cardiac-cycle.js';
 import { cardiacFrame, phase, vitalClock } from './vitalmodell.js';
-import { breathAmount, renalAppearance, renalRibbons, thoraxMaterial, thoraxPosition, urinaryCycle } from './organbewegung.js';
+import { dht_twin_lymph_wave } from './twin-math.js';
+import { breathAmount, renalAppearance, renalRibbons, thoraxMaterial, urinaryCycle } from './organbewegung.js';
 import { femaleDigestiveRules, installPeristalsis } from './darmbewegung.js';
 
 const roles = {
@@ -25,51 +31,9 @@ const caption = {
 const clamp = x => Math.max(0, Math.min(1, x));
 const smooth = x => clamp(x) ** 2 * (3 - 2 * clamp(x));
 
-function route(points, hue, speed, breathe) {
-  const shape = points.map(point => new THREE.Vector3(...point));
-  const line = new THREE.Line(
-    new THREE.BufferGeometry().setFromPoints(shape),
-    new THREE.LineBasicMaterial({color: hue, transparent: true, opacity: .46, depthTest: false}),
-  );
-  const pulse = new THREE.Mesh(
-    new THREE.SphereGeometry(.0036, 8, 6),
-    new THREE.MeshBasicMaterial({color: hue, depthTest: false}),
-  );
-  pulse.renderOrder = 8;
-  line.renderOrder = 7;
-  const distances = [0];
-  for (let i = 1; i < shape.length; i++) {
-    distances.push(distances[i - 1] + shape[i - 1].distanceTo(shape[i]));
-  }
-  const length = distances.at(-1);
-  return {
-    addTo(group) { group.add(line, pulse); },
-    update(time, amount) {
-      const current = time * speed % length;
-      if (breathe) {
-        const positions = line.geometry.getAttribute('position');
-        shape.forEach((base, i) => {
-          const moved = breathe(base, amount);
-          positions.setXYZ(i, moved.x, moved.y, moved.z);
-        });
-        positions.needsUpdate = true;
-      }
-      let lo = 0, hi = shape.length - 1;
-      while (hi - lo > 1) {
-        const mid = Math.floor((lo + hi) / 2);
-        if (distances[mid] <= current) lo = mid;
-        else hi = mid;
-      }
-      pulse.position.lerpVectors(shape[lo], shape[hi], (current - distances[lo]) / (distances[hi] - distances[lo] || 1));
-      if (breathe) pulse.position.copy(breathe(pulse.position, amount));
-    },
-  };
-}
-
-function compose(mode, layer, figure, scene, data, renalControls) {
+function compose(mode, layer, figure, scene, data, renalControls, femaleIDs) {
   const overlay = new THREE.Group();
   scene.add(overlay);
-  const routes = [];
   const pulmonary = mode === 'pulmonary';
   const respiratory = { value: 0 };
   const peristalsis = { value: 0 };
@@ -78,13 +42,6 @@ function compose(mode, layer, figure, scene, data, renalControls) {
   const renal = figure === 'm' && (mode === 'kidney' || mode === 'combined');
   const cycle = renal ? urinaryCycle() : null;
   let previousTime = 0;
-  if (mode === 'circulation' || pulmonary) {
-    for (const path of data.flows.filter(item => item.pulmonary === pulmonary)) {
-      const deform = pulmonary ? (point, amount) => thoraxPosition(point, amount, data.breath.displacement) : null;
-      routes.push(route(path.points, path.type === 'Arterie' ? 0xf13c28 : 0x254de1, data.flowSpeed[path.type], deform));
-    }
-  }
-  for (const path of routes) path.addTo(overlay);
   if (renal) overlay.add(renalRibbons(data.urinary, respiratory, peristalsis));
 
   const selections = [];
@@ -96,22 +53,25 @@ function compose(mode, layer, figure, scene, data, renalControls) {
     ? femaleDigestiveRules(layer, data.motion.digestion)
     : new Map(data.digest.structures.map(rule => [rule.file, rule]));
   const renalRules = new Map(data.urinary.structures.map(rule => [rule.file, rule.role]));
+  const targets = mode === 'combined' ? Object.values(roles).flat() : roles[mode];
   layer?.traverse(mesh => {
     if (!mesh.isMesh) return;
     const label = mesh.userData.label;
-    const targets = mode === 'combined' ? Object.values(roles).flat() : roles[mode];
     const rule = usesDigestion && digestiveRules.get(mesh.userData.id);
     const renalRole = renal && renalRules.get(mesh.userData.id);
     const record = {mesh, visible: mesh.visible, position: mesh.position.clone(), scale: mesh.scale.clone(), material: mesh.material, geometry: mesh.geometry};
     original.push(record);
+    const selected = rule || (femaleIDs ? femaleIDs.has(mesh.userData.id) : renalRole || targets?.includes(label));
     if (pulmonary) {
       mesh.material = thoraxMaterial(mesh, respiratory, data.breath.displacement);
-    } else if (mode === 'lymph' || rule || renalRole || targets?.includes(label)) {
+    } else if (mode === 'lymph' || selected) {
       mesh.material = mesh.material.clone();
       mesh.material.emissive.set(mode === 'lymph' ? 0x338a52 : 0x28635e);
       const bounds = new THREE.Box3().setFromObject(mesh);
       record.center = bounds.getCenter(new THREE.Vector3());
-      if (label === 'Herz') heartBox.union(bounds);
+      record.heart = femaleIDs ? mode === 'heart' : label === 'Herz';
+      record.breathing = femaleIDs ? mode === 'breathing' : roles.breathing.includes(label);
+      if (record.heart) heartBox.union(bounds);
       if (rule) {
         record.digestiveRole = rule.role;
         record.band = { value: -1 };
@@ -126,13 +86,14 @@ function compose(mode, layer, figure, scene, data, renalControls) {
   });
   const heartCenter = heartBox.isEmpty() ? null : heartBox.getCenter(new THREE.Vector3());
   return {
-    targets: selections.length + routes.length + (renal ? data.urinary.paths.length : 0),
+    targets: selections.length + (renal ? data.urinary.paths.length : 0),
     renal: cycle,
     spatialTargets: selections.filter(item => item.band).length,
     update(frame, mealTime) {
       const { seconds: time, heartRate: bpm, heartPhase, breathPhase: breath } = frame;
       const cardiac = cardiacFrame(data.cardiacRates, bpm, heartPhase);
-      const beat = cardiac.force;
+      if (femaleIDs && !selections.length) return '';
+      const femaleCycle = femaleIDs && mode === 'heart' ? sampleCardiacCycle(heartPhase, bpm) : null;
       const inspiration = data.vital.breathing.inspirationFraction;
       const inflation = breath < inspiration ? smooth(breath / inspiration) : 1 - smooth((breath - inspiration) / (1 - inspiration));
       respiratory.value = breathAmount(frame, inspiration);
@@ -159,13 +120,16 @@ function compose(mode, layer, figure, scene, data, renalControls) {
       for (const item of selections) {
         const {mesh, position, scale, center} = item;
         const label = mesh.userData.label;
-        if (label === 'Herz' && heartCenter) {
+        if (item.heart && heartCenter) {
+          const beat = femaleCycle
+            ? (['female:node:676', 'female:node:678'].includes(mesh.userData.id) ? femaleCycle.atrial : femaleCycle.ventricular)
+            : cardiac.force;
           const contraction = 1 - data.heart.display * beat;
           mesh.scale.copy(scale).multiplyScalar(contraction);
           const origin = mesh.parent.worldToLocal(heartCenter.clone());
           mesh.position.copy(position).sub(origin).multiplyScalar(contraction).add(origin);
           mesh.material.emissiveIntensity = .25 + .45 * beat;
-        } else if (roles.breathing.includes(label)) {
+        } else if (item.breathing) {
           const amplitude = data.breath.displacement;
           const depth = inflation * frame.depth;
           mesh.scale.set(scale.x * (1 + amplitude.lungLateralFraction * depth), scale.y, scale.z * (1 + amplitude.lungAPFraction * depth));
@@ -177,7 +141,7 @@ function compose(mode, layer, figure, scene, data, renalControls) {
           );
           mesh.material.emissiveIntensity = .12 + .45 * inflation;
         } else if (mode === 'lymph') {
-          mesh.material.emissiveIntensity = .3 + Math.exp(-((center.y - time % 6 / 6 * 1.65) ** 2) / .025) * 2;
+          mesh.material.emissiveIntensity = dht_twin_lymph_wave(time, center.y);
         } else if (item.band || roles.digestion.includes(label)) {
           const waves = phase(frame.gutSeconds, data.vital.digestion.stomachPerMinute);
           if (item.band) {
@@ -191,8 +155,7 @@ function compose(mode, layer, figure, scene, data, renalControls) {
           mesh.material.emissiveIntensity = .22 + .2 * inflation;
         }
       }
-      routes.forEach(path => path.update(frame.flowTime, respiratory.value));
-      if (mode === 'heart') return cardiac.label;
+      if (mode === 'heart') return femaleCycle?.phaseName ?? cardiac.label;
       if (mode === 'breathing' || pulmonary) return breath < inspiration ? 'Einatmung' : 'Ausatmung';
       if (mode === 'digestion') return digestiveLabel || (meal < 0 ? 'Schlucken startet die Passage' : 'Durchlauf abgeschlossen');
       if (urinary) return 'Harnblase · ' + Math.round(urinary.volume) + ' / ' + urinary.capacity
@@ -217,7 +180,7 @@ function compose(mode, layer, figure, scene, data, renalControls) {
   };
 }
 
-export function mountPhysiology({scene, open, restore}) {
+export function mountPhysiology({scene, open, restore, openStructure}) {
   const find = id => document.getElementById(id);
   const selector = find('physio-ablauf'), status = find('physio-status'), phaseText = find('physio-phase');
   const pause = find('physio-pause'), swallow = find('physio-bissen'), pulse = find('puls'), breath = find('atem');
@@ -245,13 +208,14 @@ export function mountPhysiology({scene, open, restore}) {
   breath.addEventListener('input', labels);
   labels();
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  let pending, active, animation, activePanel, clock, vital, generation = 0;
+  let pending, active, animation, activePanel, closeAblauf, clock, vital, generation = 0;
   let frame;
   function preset(rest) {
     if (!vital) return;
     pulse.value = rest ? vital.defaults.heartRate : vital.digestion.coupling.loadHeartRate;
     breath.value = rest ? vital.defaults.respiratoryRate : vital.breathing.loadRate;
     labels();
+    animation?.controlsChanged?.();
   }
   find('vital-ruhe').addEventListener('click', () => preset(true));
   find('vital-last').addEventListener('click', () => preset(false));
@@ -264,6 +228,8 @@ export function mountPhysiology({scene, open, restore}) {
 
   function stop(restoreLayer) {
     generation++;
+    closeAblauf?.();
+    closeAblauf = null;
     animation?.close();
     if (activePanel) activePanel.hidden = true;
     activePanel = null;
@@ -276,29 +242,33 @@ export function mountPhysiology({scene, open, restore}) {
     renalControls.panel.hidden = true;
     find('herz-auswahl').hidden = true;
     panel.hidden = find('physio-puls').hidden = find('physio-atem').hidden = pause.hidden = swallow.hidden = true;
-    restore(restoreLayer);
+    return restore(restoreLayer);
   }
 
-  selector.addEventListener('change', async () => {
+  selector.addEventListener('change', async event => {
     const mode = selector.value;
-    stop(!mode);
-    if (!mode) return;
+    const activation = event.detail ?? { previousFocus: document.activeElement };
+    const disabled = selector.selectedOptions[0]?.disabled;
+    stop(!mode || disabled);
+    if (!mode || disabled) return;
     selector.value = mode;
     const mine = generation;
     status.textContent = 'Ablauf wird geladen …';
     try {
-      pending ||= Promise.all([
-        load('./physiologie-daten.json'), load('./vitalkopplung.json'), load('./vitalherzphasen.json'),
-        load('./organbewegung.json'), load('./harnwege.json'),
-      ]).then(([data, vital, cardiac, motion, urinary]) => {
-        if (cardiac.rates.length !== 191) throw new Error('Unvollständige Herzphasen');
-        return { ...data, vital, cardiacRates: cardiac.rates, motion, urinary };
-      }).catch(error => { pending = null; throw error; });
+      pending ||= loadPhysiologyBase(load).catch(error => { pending = null; throw error; });
       const data = await pending;
       if (mine !== generation) return;
-      const composition = await open(mode, data);
+      const { rechenkette, fachmodell, phys1, modelle, ablaufdaten } = await loadPhysiologyModels(mode, load);
+      if (mine !== generation) return;
+      const composition = await open(mode, { ...data, phys1, rechenkette, fachmodell }, activation);
       if (mine !== generation) {
         composition?.animation?.close();
+        return;
+      }
+      if (composition?.unavailable) {
+        selector.value = '';
+        status.textContent = composition.unavailable;
+        composition.notify();
         return;
       }
       if (!composition) {
@@ -306,25 +276,52 @@ export function mountPhysiology({scene, open, restore}) {
         status.textContent = 'Dieser Ablauf ist für die ' + figure + ' Referenzfigur verfügbar.';
         return;
       }
-      animation = composition.animation ?? compose(mode, composition.layer, composition.figure, scene, data, renalControls);
-      renalControls.panel.hidden = !animation.renal;
+      animation = composition.animation ?? compose(mode, composition.layer, composition.figure, scene, data, renalControls, composition.femaleIDs);
+      renalControls.panel.hidden = !animation.renal && mode !== 'hormone-examples';
+      renalControls.empty.hidden = mode === 'hormone-examples';
       find('herz-auswahl').hidden = mode !== 'heart-detail';
       activePanel = composition.panel;
-      if (activePanel) activePanel.hidden = false;
+      if (activePanel) {
+        if (ablaufdaten) closeAblauf = mountPhysiologyAnimation(activePanel, ablaufdaten.ablauf);
+        activePanel.hidden = false;
+        activePanel.querySelector('[data-physio-close]')?.addEventListener('click', () => {
+          stop(true);
+          (find('physio-' + mode + '-open') ?? selector).focus();
+        });
+        activePanel.querySelector('[data-pulse-pause]')?.addEventListener('click', () => pause.click());
+        if (modelle.length) {
+          appendStructureLinks(activePanel, modelle, openStructure);
+          for (const model of modelle) mountMolekulareRechenkette(activePanel, model, openStructure);
+          const heading = activePanel.querySelector('h3');
+          heading?.setAttribute('tabindex', '-1');
+          heading?.focus({ preventScroll: mode !== 'pulswelle' && !fachmodell });
+        }
+      }
       active = mode;
       previous = undefined;
+      if (!vital) {
+        pulse.value = data.vital.defaults.heartRate;
+        breath.value = data.vital.defaults.respiratoryRate;
+        labels();
+      }
       vital = data.vital;
-      clock = vitalClock(vital);
+      clock = vitalClock(vital, { nativeFrames: true });
+      outputs[3].title = 'Lehrmodell mit Füllungsgrenze ab ' + vital.cardiac.fillingLimitHeartRate + ' Schlägen/min.';
       frame = clock.advance(0, Number(pulse.value), Number(breath.value));
       meal = mode === 'combined' ? 0 : null;
       paused = reducedMotion.matches;
       pause.textContent = paused ? 'Fortsetzen' : 'Pausieren';
-      pause.hidden = false;
+      pause.hidden = animation.manual === true || mode === 'pulswelle';
       swallow.hidden = !['digestion', 'combined'].includes(mode);
-      panel.hidden = find('physio-puls').hidden = find('physio-atem').hidden = false;
-      status.textContent = animation.targets ? (animation.caption ?? caption[mode]) : 'In dieser Figur ohne passendes Netz.';
+      panel.hidden = find('physio-puls').hidden = find('physio-atem').hidden = animation.usesVitalControls === false;
+      const statusCaption = animation.caption ?? caption[mode] ??
+        (fachmodell ?? rechenkette)?.titel ?? ablaufdaten?.ablauf.titel;
+      status.textContent = animation.manual || animation.targets ? statusCaption : composition.figure === 'w'
+        ? 'Für diese Funktionsansicht ist kein gesichertes Netz im weiblichen Modell vorhanden.'
+        : 'In dieser Figur ohne passendes Netz.';
       status.dataset.targets = animation.targets;
       if (animation.spatialTargets) status.dataset.spatialTargets = animation.spatialTargets;
+      animation.shown?.();
     } catch (error) {
       if (mine !== generation) return;
       console.error(error);
@@ -345,9 +342,10 @@ export function mountPhysiology({scene, open, restore}) {
       if (!active) return;
       const dt = !paused && !document.hidden && previous !== undefined ? (now - previous) / 1000 : 0;
       previous = now;
-      frame = clock.advance(dt, Number(pulse.value), Number(breath.value));
+      const effective = animation.effectiveReadings;
+      frame = clock.advance(dt, effective?.hr ?? Number(pulse.value), effective?.rr ?? Number(breath.value));
       values(frame);
-      const message = animation.update(frame, meal);
+      const message = animation.update(frame, meal, paused);
       if (phaseText.textContent !== message) phaseText.textContent = message;
     },
   };

@@ -1,0 +1,397 @@
+{
+  "id": "prostata-druesenepithelzelle",
+  "titel": "Prostata-Drüsenepithelzelle",
+  "andockpunkte": [
+    {
+      "praeparat_id": "prostata-druesen",
+      "lehrversuch_id": "reproduktion-prostata-zitrat",
+      "bezug": "Präparat Mensch. Lieferstand W91. Historische Präparat-ID in c99cb53 ist prostata-druesen. Humanes Präparat; Bindungsanker aus einem Ratten-Rezeptorassay."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "prostata-druesenepithelzelle",
+      "name": "Prostata-Drüsenepithelzelle",
+      "praeparat_id": "prostata-druesen",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "AR",
+        "KLK3",
+        "NKX3-1"
+      ],
+      "funktion": "Androgenantwort, Zitratanreicherung und Sekretion.",
+      "molekuel_ids": [
+        "AR",
+        "SRD5A2",
+        "KLK3",
+        "KLK2",
+        "SLC39A1",
+        "ACO2",
+        "NKX3-1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "prostata-druesenepithelzelle-kern",
+      "typ": "Zellkern",
+      "funktion": "Androgenabhängige Regulation epithelialer Transkription.",
+      "zelltyp_ids": [
+        "prostata-druesenepithelzelle"
+      ],
+      "molekuel_ids": [
+        "AR",
+        "NKX3-1"
+      ]
+    },
+    {
+      "id": "prostata-druesenepithelzelle-er",
+      "typ": "Endoplasmatisches Retikulum",
+      "funktion": "Androgenumwandlung und Synthese sekretorischer Proteasen.",
+      "zelltyp_ids": [
+        "prostata-druesenepithelzelle"
+      ],
+      "molekuel_ids": [
+        "SRD5A2",
+        "KLK2",
+        "KLK3"
+      ]
+    },
+    {
+      "id": "prostata-druesenepithelzelle-mitochondrium",
+      "typ": "Mitochondrium",
+      "funktion": "Zitratstoffwechsel mit zinkempfindlicher Aconitase.",
+      "zelltyp_ids": [
+        "prostata-druesenepithelzelle"
+      ],
+      "molekuel_ids": [
+        "ACO2"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "AR",
+      "name": "Androgenrezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Ligandenabhängiger Transkriptionsfaktor.",
+      "uniprot_id": "P10275",
+      "hgnc_symbol": "AR",
+      "hgnc_id": "HGNC:644",
+      "id_hinweis": "Humanreferenz (Homo sapiens, Taxon 9606). Abruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Transcriptional regulation of the Nkx3.1 gene in prostate luminal stem cell specification and cancer initiation via its 3′ genomic region",
+          "fundstelle": "Androgenentzug und -substitution im Mausmodell sowie Transkriptionsanalysen im Prostataepithel",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5566512/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P10275 · Androgen receptor · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P10275.json"
+        }
+      ]
+    },
+    {
+      "id": "SRD5A2",
+      "name": "5α-Reduktase Typ 2",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "ER-Membranenzym, reduziert Testosteron zu Dihydrotestosteron.",
+      "uniprot_id": "P31213",
+      "hgnc_symbol": "SRD5A2",
+      "hgnc_id": "HGNC:11285",
+      "id_hinweis": "Humanreferenz (Homo sapiens, Taxon 9606). Abruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Cell Type Specific Expression of Steroid 5α-Reductase 2",
+          "fundstelle": "Immunhistochemischer Nachweis in basalen Epithelzellen und Stroma normaler Prostata",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0022534717327581"
+        },
+        {
+          "werk": "NF-κB and androgen receptor variant 7 induce expression of SRD5A isoforms and confer 5ARI resistance",
+          "fundstelle": "SRD5A2-Knockdown in humanen Prostataepithelzellen vermindert die Testosteronantwort",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27197599/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P31213 · 3-oxo-5-alpha-steroid 4-dehydrogenase 2 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P31213.json"
+        }
+      ]
+    },
+    {
+      "id": "KLK3",
+      "name": "Prostataspezifisches Antigen (PSA)",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Sekretierte Serinprotease, spaltet u. a. Semenogeline.",
+      "uniprot_id": "P07288",
+      "hgnc_symbol": "KLK3",
+      "hgnc_id": "HGNC:6364",
+      "id_hinweis": "Humanreferenz (Homo sapiens, Taxon 9606). Abruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Activation of the zymogen form of prostate-specific antigen by human glandular kallikrein 2",
+          "fundstelle": "Prostatische Sekretion von PSA und experimenteller Nachweis der Spaltung von Seminalgelproteinen durch aktiviertes PSA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9299549/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P07288 · Prostate-specific antigen · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P07288.json"
+        }
+      ]
+    },
+    {
+      "id": "KLK2",
+      "name": "Kallikrein 2",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Sekretierte Serinprotease, kann Pro-PSA aktivieren.",
+      "uniprot_id": "P20151",
+      "hgnc_symbol": "KLK2",
+      "hgnc_id": "HGNC:6363",
+      "id_hinweis": "Humanreferenz (Homo sapiens, Taxon 9606). Abruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Activation of the zymogen form of prostate-specific antigen by human glandular kallikrein 2",
+          "fundstelle": "Prostatische Sekretion von hK2 und experimentelle Aktivierung von Pro-PSA durch rekombinantes hK2",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9299549/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P20151 · Kallikrein-2 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P20151.json"
+        }
+      ]
+    },
+    {
+      "id": "SLC39A1",
+      "name": "ZIP1",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Erhöht die zelluläre Zinkaufnahme.",
+      "uniprot_id": "Q9NY26",
+      "hgnc_symbol": "SLC39A1",
+      "hgnc_id": "HGNC:12876",
+      "id_hinweis": "Humanreferenz (Homo sapiens, Taxon 9606). Abruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Franklin et al. (2003)",
+          "fundstelle": "Ergebnisse zur hZIP1-Expression und zur erhöhten Zinkaufnahme nach hZIP1-Überexpression in humanen Prostatazelllinien",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4465841/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q9NY26 · Zinc transporter ZIP1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NY26.json"
+        }
+      ]
+    },
+    {
+      "id": "ACO2",
+      "name": "Mitochondriale Aconitase",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Isomerisiert Zitrat zu Isocitrat; Zink begrenzt die Zitratoxidation.",
+      "uniprot_id": "Q99798",
+      "hgnc_symbol": "ACO2",
+      "hgnc_id": "HGNC:118",
+      "id_hinweis": "Humanreferenz (Homo sapiens, Taxon 9606). Abruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Costello et al.",
+          "fundstelle": "Ergebnisse zur Hemmung der mitochondrialen Aconitase durch Zink in Zellen der Prostata",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0021925818508310"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q99798 · Aconitate hydratase, mitochondrial · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q99798.json"
+        }
+      ]
+    },
+    {
+      "id": "NKX3-1",
+      "name": "NKX3.1",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Nukleärer Homeobox-Transkriptionsfaktor für Prostataepithel-Identität.",
+      "uniprot_id": "Q99801",
+      "hgnc_symbol": "NKX3-1",
+      "hgnc_id": "HGNC:7838",
+      "id_hinweis": "Humanreferenz (Homo sapiens, Taxon 9606). Abruf 2026-12-24",
+      "quellen": [
+        {
+          "werk": "Roles for Nkx3.1 in prostate development and cancer",
+          "fundstelle": "Expression im murinen Prostataepithel und Defekte der Gangmorphogenese und sekretorischen Differenzierung nach gezielter Genausschaltung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC316645/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q99801 · Homeobox protein Nkx-3.1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q99801.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "T",
+      "name": "Testosteron",
+      "rolle": "Ligand und Substrat für SRD5A2"
+    },
+    {
+      "id": "DHT",
+      "name": "Dihydrotestosteron",
+      "rolle": "Androgenrezeptor-Ligand"
+    },
+    {
+      "id": "Zn",
+      "name": "Zinkion",
+      "rolle": "Modulator der mitochondrialen Aconitase"
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "androgen",
+      "name": "Androgenantwort und Zitratstoffwechsel",
+      "quellen": [
+        {
+          "werk": "Wilson und French, J Biol Chem, PMID 184085",
+          "fundstelle": "Ergebnisse zum Rattenrezeptor; W91 leitet Kd = ln(2)/(15 h × 2·10⁸ M⁻¹h⁻¹) ≈ 0,231 nM ab",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/184085/"
+        },
+        {
+          "werk": "Franklin et al., PMID 6708548",
+          "fundstelle": "Abstract, Androgenwirkung auf Zitrat in Ratten-Prostataorgankultur",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6708548/"
+        },
+        {
+          "werk": "Costello et al., J Biol Chem",
+          "fundstelle": "Results, Hemmung mitochondrialer Aconitase durch Zink",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0021925818508310"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "T",
+          "nach": "SRD5A2",
+          "wirkung": "Wird zu DHT reduziert.",
+          "zellkontext": "ER-Membran"
+        },
+        {
+          "von": "SRD5A2",
+          "nach": "DHT",
+          "wirkung": "Bildet DHT.",
+          "zellkontext": "ER-Membran"
+        },
+        {
+          "von": "DHT",
+          "nach": "AR",
+          "wirkung": "Aktiviert den Androgenrezeptor.",
+          "zellkontext": "Drüsenepithel"
+        },
+        {
+          "von": "AR",
+          "nach": "KLK3",
+          "wirkung": "Fördert die Transkription androgenabhängig.",
+          "zellkontext": "Zellkern"
+        },
+        {
+          "von": "KLK2",
+          "nach": "KLK3",
+          "wirkung": "Kann die Proform des PSA aktivieren.",
+          "zellkontext": "Sekret"
+        },
+        {
+          "von": "SLC39A1",
+          "nach": "Zn",
+          "wirkung": "Erhöht die Aufnahme in die Zelle.",
+          "zellkontext": "Plasmamembran"
+        },
+        {
+          "von": "Zn",
+          "nach": "ACO2",
+          "wirkung": "Begrenzt den ersten Schritt der Zitratoxidation.",
+          "zellkontext": "Mitochondrienmatrix"
+        }
+      ]
+    }
+  ],
+  "kinetik": [
+    {
+      "id": "ar-bindung",
+      "molekuel_id": "AR",
+      "modelltyp": "Ligandenbindung",
+      "formel": "f = T/(Kd+T)",
+      "kontext": "Ratten-Rezeptorassay (Rattus norvegicus). W91 nutzt Rezeptorbelegung als normierte didaktische Stellvertretergröße der Zitratanreicherung. Absolute Zitratkonzentrationen und humane Affinitäten sind mit diesem Modell nicht bestimmt.",
+      "parameter": [
+        {
+          "name": "Kd",
+          "einheit": "nM",
+          "normalwert": 0.231,
+          "bereich": {
+            "min": 0.231,
+            "max": 0.231,
+            "bedeutung": "Fester Ansatz im referenzierten Lehrversuch"
+          },
+          "quelle": {
+            "werk": "Wilson und French, J Biol Chem, PMID 184085",
+            "fundstelle": "Ergebnisse zum Rattenrezeptor; W91 leitet Kd = ln(2)/(15 h × 2·10⁸ M⁻¹h⁻¹) ≈ 0,231 nM ab",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/184085/"
+          }
+        },
+        {
+          "name": "T",
+          "einheit": "nM",
+          "normalwert": 0.231,
+          "bereich": {
+            "min": 0.05775,
+            "max": 0.924,
+            "bedeutung": "Lehrbereich des referenzierten Modells"
+          },
+          "quelle": {
+            "werk": "Wilson und French, J Biol Chem, PMID 184085",
+            "fundstelle": "Ergebnisse zum Rattenrezeptor; W91 leitet Kd = ln(2)/(15 h × 2·10⁸ M⁻¹h⁻¹) ≈ 0,231 nM ab",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/184085/"
+          }
+        }
+      ],
+      "rechenbeispiele": [
+        {
+          "id": "unten-f",
+          "eingaben": {
+            "T": "0.05775"
+          },
+          "erwartet": 0.2,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Sollwert f am Wellen-Referenzpunkt unten"
+        },
+        {
+          "id": "mitte-f",
+          "eingaben": {
+            "T": "0.231"
+          },
+          "erwartet": 0.5,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Sollwert f am Wellen-Referenzpunkt mitte"
+        },
+        {
+          "id": "oben-f",
+          "eingaben": {
+            "T": "0.924"
+          },
+          "erwartet": 0.8,
+          "einheit": "1",
+          "abs_toleranz": 1e-06,
+          "beschreibung": "Sollwert f am Wellen-Referenzpunkt oben"
+        }
+      ]
+    }
+  ]
+}

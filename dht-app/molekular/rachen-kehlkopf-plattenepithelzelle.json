@@ -1,0 +1,295 @@
+{
+  "id": "rachen-kehlkopf-plattenepithelzelle",
+  "titel": "Rachen und Kehlkopf · Suprabasale Plattenepithelzelle",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "rachen-kehlkopf-plattenepithelzelle",
+      "name": "Suprabasale Plattenepithelzelle",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "KRT13",
+        "KRT4"
+      ],
+      "funktion": "Verbindet benachbarte Zellen zu einer mechanisch belastbaren, feuchten Oberfläche für Schlucken und Stimmlippenschwingung.",
+      "molekuel_ids": [
+        "CDH1",
+        "DSG3",
+        "KRT13",
+        "AQP3",
+        "ivl"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "r-er",
+      "typ": "Raues ER",
+      "funktion": "Produziert die Membranproteine der Zellkontakte.",
+      "zelltyp_ids": [
+        "rachen-kehlkopf-plattenepithelzelle"
+      ],
+      "molekuel_ids": [
+        "CDH1",
+        "DSG3"
+      ]
+    },
+    {
+      "id": "golgi",
+      "typ": "Golgi-Apparat",
+      "funktion": "Verarbeitet und sortiert Oberflächen-Cadherine.",
+      "zelltyp_ids": [
+        "rachen-kehlkopf-plattenepithelzelle"
+      ],
+      "molekuel_ids": [
+        "CDH1",
+        "DSG3"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "CDH1",
+      "name": "E-Cadherin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Bildet Ca²⁺-abhängige Adhärenskontakte und koppelt über Catenine an Aktin.",
+      "lokalisation": "Laterale Plasmamembran",
+      "hgnc_symbol": "CDH1",
+      "hgnc_id": "HGNC:1748",
+      "uniprot_id": "P12830",
+      "quellen": [
+        {
+          "werk": "Epithelium of the human vocal fold as a vibrating tissue",
+          "fundstelle": "E-Cadherin-Nachweis an Zellkontakten in den unteren Schichten humaner adulter Stimmlippen sowie ultrastrukturelle Untersuchung des Zellverbands",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33261983/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P12830 · Cadherin-1 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P12830.json"
+        }
+      ]
+    },
+    {
+      "id": "DSG3",
+      "name": "Desmoglein 3",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Vermittelt mechanische Zell-Zell-Haftung über das Keratin-gekoppelte Desmosom.",
+      "lokalisation": "Plasmamembran der Desmosomen",
+      "hgnc_symbol": "DSG3",
+      "hgnc_id": "HGNC:3050",
+      "uniprot_id": "P32926",
+      "quellen": [
+        {
+          "werk": "Targeted Disruption of the Pemphigus Vulgaris Antigen (Desmoglein 3) Gene in Mice Causes Loss of Keratinocyte Cell Adhesion with a Phenotype Similar to Pemphigus Vulgaris",
+          "fundstelle": "Oropharyngeale Erosionen und histologisch nachgewiesener Verlust der Zelladhäsion in basalen und suprabasalen Keratinozyten nach Dsg3-Deletion im Mausmodell",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2136216/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P32926 · Desmoglein-3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P32926.json"
+        }
+      ]
+    },
+    {
+      "id": "KRT13",
+      "name": "Keratin 13",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Bildet mit Typ-II-Keratinen belastbare Filamente in unverhornten Schleimhäuten.",
+      "lokalisation": "Zytosolisches Intermediärfilament",
+      "hgnc_symbol": "KRT13",
+      "hgnc_id": "HGNC:6415",
+      "uniprot_id": "P13646",
+      "quellen": [
+        {
+          "werk": "Human embryonic stem cell-derived epithelial cells in a novel in vitro model of vocal mucosa",
+          "fundstelle": "Ergebnisse zum Nachweis von Keratin 13 im stratifizierten Stimmlippenepithelmodell und im nativen Vergleich",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23672433/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P13646 · Keratin, type I cytoskeletal 13 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P13646.json"
+        }
+      ]
+    },
+    {
+      "id": "AQP3",
+      "name": "Aquaporin-3",
+      "klasse": "Transporter",
+      "entitaet": "protein",
+      "funktion": "Erhöht die Permeabilität für Wasser und Glycerol entlang ihrer Gradienten. In diesem Profil belegt über humanes orales Plattenepithel als Vergleich.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "AQP3",
+      "hgnc_id": "HGNC:636",
+      "uniprot_id": "Q92482",
+      "quellen": [
+        {
+          "werk": "Expression of transmembrane protein aquaporin-3 in oral epithelial dysplasia and oral squamous cell carcinoma",
+          "fundstelle": "Immunhistochemischer Nachweis in normaler humaner Mundschleimhaut als Vergleichsgewebe für das orale Plattenepithel",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33187942/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q92482 · Aquaporin-3 · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92482.json"
+        }
+      ]
+    },
+    {
+      "id": "ivl",
+      "name": "Involucrin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Involucrin gehört zum Differenzierungsprogramm der oberen Plattenepithelzellen der Stimmlippe und stellt dort Protein für die widerstandsfähige Zellhülle bereit. [Identification of Distinct Layers Within the Stratified Squamous Epithelium of the Adult Human True Vocal Fold. UniProtKB P07476, Function.]",
+      "hgnc_symbol": "IVL",
+      "hgnc_id": "HGNC:6187",
+      "uniprot_id": "P07476",
+      "id_hinweis": "AlphaFold DB: AF-P07476-F1 (Strukturvorhersage)",
+      "quellen": [
+        {
+          "werk": "Identification of Distinct Layers Within the Stratified Squamous Epithelium of the Adult Human True Vocal Fold",
+          "fundstelle": "Immunhistochemischer Nachweis des Hüllproteins Involucrin in den oberen Epithelschichten menschlicher Stimmlippen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4910522/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P07476 · Involucrin · humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P07476.json"
+        }
+      ]
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "plaque",
+      "name": "Desmosomale Plaque",
+      "rolle": "Verbindet Desmosomen mit den Keratinfilamenten."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Mechanischer Kraftschluss im Epithel",
+      "quellen": [
+        {
+          "werk": "Human Embryonic Stem Cell-Derived Epithelial Cells in a Novel In Vitro Model of Vocal Mucosa",
+          "fundstelle": "Vergleich nativer menschlicher Stimmlippen mit Plattenepithel und Kontaktstrukturen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3761441/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CDH1 (P12830) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P12830/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "DSG3 (P32926) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P32926/entry"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "KRT13 (P13646) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P13646/entry"
+        },
+        {
+          "werk": "Human Protein Atlas · AQP3",
+          "fundstelle": "Unverhornte orale Schleimhaut als epitheliale Referenz; kein Nachweis einzelner Stimmlippenlagen",
+          "url": "https://www.proteinatlas.org/ENSG00000165272-AQP3/tissue/primary+data"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "AQP3 (Q92482) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/Q92482/entry"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "DSG3",
+          "nach": "plaque",
+          "wirkung": "Überträgt Zug vom Zell-Zell-Kontakt auf intrazelluläre Adapterproteine.",
+          "zellkontext": "Suprabasale Plattenepithelzelle"
+        },
+        {
+          "von": "plaque",
+          "nach": "KRT13",
+          "wirkung": "Koppelt an das Keratinnetz, das Zug über die Zellschicht verteilt.",
+          "zellkontext": "Suprabasale Plattenepithelzelle"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Cellula epithelialis squamosa suprabasalis",
+    "herkunftsgewebe": "Unverhorntes mehrschichtiges Plattenepithel im Oro- und Hypopharynx sowie auf den membranösen Stimmlippen. Die respiratorischen Abschnitte haben Flimmerepithel.",
+    "stoffwechselwege": [
+      {
+        "name": "Biosynthese des Keratinnetzes",
+        "beschreibung": "Unverhornte suprabasale Zellen bilden unter anderem K4/K13-Intermediärfilamente, die mechanische Spannung auf Zellkontakte verteilen.",
+        "quelle": {
+          "werk": "Human Embryonic Stem Cell-Derived Epithelial Cells in a Novel In Vitro Model of Vocal Mucosa",
+          "fundstelle": "Vergleich nativer menschlicher Stimmlippen mit Plattenepithel und Kontaktstrukturen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3761441/"
+        }
+      },
+      {
+        "name": "Cadherinbiosynthese und Membranumsatz",
+        "beschreibung": "Neue Cadherine durchlaufen ER und Golgi. Endozytose und Recycling helfen, Adhärenskontakte bei Zellumbau neu zu organisieren.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "CDH1 (P12830) · Function/Subcellular location",
+          "url": "https://www.uniprot.org/uniprotkb/P12830/entry"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Welcher Abschnitt des Kehlkopfs trägt unverhorntes Plattenepithel?",
+        "antwort": "Die mechanisch belasteten membranösen Stimmlippen sind ein Beispiel.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3761441/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Keratin ist typisch für suprabasale Zellen unverhornter Stimmlippenschleimhaut?",
+        "antwort": "Keratin 13.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3761441/"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Wie wird Zug an einem Desmosom verteilt?",
+        "antwort": "Desmogleine verbinden Zellmembranen. Plaqueproteine leiten Zug in die Keratinfilamente weiter.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P32926/entry"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Womit verbindet sich ein E-Cadherin-Kontakt intrazellulär?",
+        "antwort": "Mit dem Aktin-Netz über Adapter aus der Catenin-Familie.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P12830/entry"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Welche Eigenschaft leidet bei Verlust vieler Desmosomen, wenn die Zellschicht schwingt?",
+        "antwort": "Ihre Widerstandsfähigkeit gegen Scherung und mechanische Trennung sinkt.",
+        "beleg": "https://www.uniprot.org/uniprotkb/P32926/entry"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Darf ein Stimmlippenprofil ohne Weiteres für jede Rachenwand gelten?",
+        "antwort": "Schleimhauttypen unterscheiden sich. Der Nasopharynx trägt überwiegend respiratorisches Epithel.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3761441/"
+      }
+    ]
+  }
+}

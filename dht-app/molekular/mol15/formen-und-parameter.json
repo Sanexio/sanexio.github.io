@@ -1,0 +1,159 @@
+[
+  {
+    "zelle": "typ-ii-pneumozyt",
+    "formen": [
+      "Sättigung"
+    ],
+    "verbindungsart": null,
+    "parameterbelege": [
+      {
+        "name": "atp",
+        "einheit": "nM",
+        "normalwert": 100,
+        "bereich": {
+          "min": 0,
+          "max": 1000,
+          "bedeutung": "Lehrfenster 0–10 × EC50."
+        },
+        "quelle": {
+          "werk": "Rice und Singleton, P2-purinoceptors regulate surfactant secretion from rat isolated alveolar type II cells",
+          "fundstelle": "Abstract, ATP-induzierte Phosphatidylcholin-Sekretion, EC50 100 nM. Abruf 2026-12-24 (UTC)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3801783/"
+        }
+      },
+      {
+        "name": "ec50",
+        "einheit": "nM",
+        "normalwert": 100,
+        "bereich": {
+          "min": 100,
+          "max": 100,
+          "bedeutung": "Berichteter Punktschätzer. Feste Referenz ohne Konfidenzintervall."
+        },
+        "quelle": {
+          "werk": "Rice und Singleton, P2-purinoceptors regulate surfactant secretion from rat isolated alveolar type II cells",
+          "fundstelle": "Abstract, ATP-induzierte Phosphatidylcholin-Sekretion, EC50 100 nM. Abruf 2026-12-24 (UTC)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3801783/"
+        }
+      }
+    ]
+  },
+  {
+    "zelle": "pankreas-azinuszelle",
+    "formen": [
+      "Sättigung"
+    ],
+    "verbindungsart": null,
+    "parameterbelege": [
+      {
+        "name": "c",
+        "einheit": "µmol/L",
+        "normalwert": 10,
+        "bereich": {
+          "min": 0,
+          "max": 10,
+          "bedeutung": "Pufferkontrolle bis 10 µmol/L Carbachol im humanen Schnitt."
+        },
+        "quelle": {
+          "werk": "Liang et al., Ex vivo human pancreatic slice preparations offer a valuable model for studying pancreatic exocrine biology",
+          "fundstelle": "Abb. 1A und 2A: Carbachol 1–10 µmol/L, apikale Exozytose bei 10 µmol/L. Abruf 2026-12-24 (UTC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5392586/"
+        }
+      },
+      {
+        "name": "k",
+        "einheit": "µmol/L",
+        "normalwert": 5,
+        "bereich": {
+          "min": 5,
+          "max": 5,
+          "bedeutung": "Didaktisch gesetzter Halbwert in der Mitte des Fensters. Keine aus der Studie gefittete EC50."
+        },
+        "quelle": {
+          "werk": "Liang et al., Ex vivo human pancreatic slice preparations offer a valuable model for studying pancreatic exocrine biology",
+          "fundstelle": "Abb. 1A und 2A: Carbachol 1–10 µmol/L, apikale Exozytose bei 10 µmol/L. Abruf 2026-12-24 (UTC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5392586/"
+        }
+      }
+    ]
+  },
+  {
+    "zelle": "leydig-zelle",
+    "formen": [
+      "Sättigung",
+      "Regelkennlinie"
+    ],
+    "verbindungsart": "Regelkreis",
+    "parameterbelege": [
+      {
+        "name": "lh",
+        "einheit": "ng/mL",
+        "normalwert": 2.5,
+        "bereich": {
+          "min": 0,
+          "max": 5,
+          "bedeutung": "0 als Kontrolle; 0,1–5 ng/mL stimulierten Androgenbildung im Rattenassay. 5 ng/mL ist im Modell die Normierungsskala."
+        },
+        "quelle": {
+          "werk": "Androgen and Luteinizing Hormone Stimulate the Function of Rat Immature Leydig Cells Through Different Transcription Signals",
+          "fundstelle": "Abb. 1C/D: LH 0,1–5 ng/mL an Tag 1 und 2, unreife Leydig-Zellen der Ratte. Abruf 2026-12-24 (UTC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8011569/"
+        }
+      },
+      {
+        "name": "g",
+        "einheit": "1",
+        "normalwert": 1,
+        "bereich": {
+          "min": 0,
+          "max": 2,
+          "bedeutung": "Didaktische Rückkopplungsstärke. 0 öffnet den Kreis, 1 ist die Rechenreferenz; kein empirischer Achsen-Gain."
+        },
+        "quelle": {
+          "werk": "DHT-Bestandslehrversuch testicular-axis-stationary-feedback und Stanley et al., Identification, Proliferation, and Differentiation of Adult Leydig Stem Cells",
+          "fundstelle": "Das DHT-Modell liefert den Regelkreisanker. Die Studie liefert den Gewebekontext der LH-abhängigen Leydig-Differenzierung.. Abruf 2026-12-24 (UTC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3512003/"
+        }
+      }
+    ]
+  },
+  {
+    "zelle": "mikroglia",
+    "formen": [
+      "Zeitkurve"
+    ],
+    "verbindungsart": null,
+    "parameterbelege": [
+      {
+        "name": "v",
+        "einheit": "µm/min",
+        "normalwert": 0.6,
+        "bereich": {
+          "min": 0.2,
+          "max": 1,
+          "bedeutung": "Lehrband Mittelwert ± eine Standardabweichung aus retinaler In-vivo-Zeitserie; keine Min-Max-Beobachtung."
+        },
+        "quelle": {
+          "werk": "Imaging the dynamics of individual processes of microglia in the living retina in vivo",
+          "fundstelle": "Ergebnisse: Mausretina 0,6 ± 0,4 µm/min (Mittelwert ± SD), 129 Fortsätze, 26 Zellen, 7 Mäuse. Abruf 2026-12-24 (UTC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8547988/"
+        }
+      },
+      {
+        "name": "t",
+        "einheit": "min",
+        "normalwert": 35,
+        "bereich": {
+          "min": 0,
+          "max": 35,
+          "bedeutung": "Lehrfenster vom Start bis zum kürzesten berichteten Mittelungsintervall (35–95 min)."
+        },
+        "quelle": {
+          "werk": "Imaging the dynamics of individual processes of microglia in the living retina in vivo",
+          "fundstelle": "Ergebnisse: Mausretina 0,6 ± 0,4 µm/min (Mittelwert ± SD), 129 Fortsätze, 26 Zellen, 7 Mäuse. Abruf 2026-12-24 (UTC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8547988/"
+        }
+      }
+    ]
+  }
+]

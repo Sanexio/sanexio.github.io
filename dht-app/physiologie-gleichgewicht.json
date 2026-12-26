@@ -1,0 +1,485 @@
+{
+  "organsysteme": [
+    "sinne"
+  ],
+  "id": "gleichgewicht",
+  "gewebe": "nerven",
+  "label": "Gleichgewicht und Blickstabilisierung",
+  "form": "Regelkreis",
+  "beziehungsart": "Regelkennlinie",
+  "begruendung": "Die langsame Augenbewegung kompensiert rasche Kopfdrehungen. Otolithen erfassen zusätzlich lineare Beschleunigung und Neigung relativ zur Schwerkraft.",
+  "formel": "VOR-Verstärkung = |Augengeschwindigkeit| / |Kopfgeschwindigkeit|. Idealisierte Antwort: Auge ≈ −Kopf",
+  "einordnung": "In Oberflächenpräparaten menschlicher Felsenbeine wurden im Mittel rund 7 600 Haarzellen je Bogengangsampulle (Crista), 33 100 je Utriculusmakula und 18 800 je Sacculusmakula gezählt (Altersgruppe bis 40 Jahre). Bei wachen Javaneraffen ergaben extrazelluläre Einzelableitungen aus Bogengangsafferenzen in Ruhe beispielhaft rund 95 Impulse/s für eine regelmäßig und 90 Impulse/s für eine unregelmäßig feuernde Afferenz. Beim Menschen setzte der horizontale vestibulookuläre Reflex auf abrupte Drehung nach rund 10 ms ein, bestimmt aus magnetischen Kopf- und Augenspulenaufzeichnungen. Isolierte kalzitische Otokonien der Wanderratte erreichten bei Gleichgewichtszentrifugation Dichten von 2,47–2,65 g/cm³.",
+  "einordnung_quellen": [
+    {
+      "werk": "Bergström (1973), Morphological Studies of the Vestibular Nerve",
+      "fundstelle": "Abschnitt B.4, S. 22, und Tabelle II, Haarzellzahlen nach Rosenhall.",
+      "url": "https://ntrs.nasa.gov/api/citations/19730024309/downloads/19730024309.pdf#page=21",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Manrique-Huarte et al. (2020), Correlation between High-Resolution Computed Tomography Scan Findings and Histological Findings in Human Vestibular End Organs and Surgical Implications",
+      "fundstelle": "Diskussion, Oberflächenpräparate menschlicher Felsenbeine nach Rosenhall.",
+      "url": "https://karger.com/aud/article/25/1-2/42/45440/Correlation-between-High-Resolution-Computed",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Sadeghi et al. (2007), Neural Variability, Detection Thresholds, and Information Transmission in the Vestibular System",
+      "fundstelle": "Materials and Methods, extrazelluläre Einzelableitungen an wachen Makaken. Results, Abb. 1A–D, Ruheentladung zweier Beispielafferenzen.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/mid/CAMS6008/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Javaneraffe (Macaca fascicularis)"
+    },
+    {
+      "werk": "Crane und Demer (1998), Human Horizontal Vestibulo-Ocular Reflex Initiation: Effects of Acceleration, Target Distance, and Unilateral Deafferentation",
+      "fundstelle": "Methods, magnetische Spulenaufzeichnung von Kopf und Auge. Discussion, Latenz um 10 ms.",
+      "url": "https://doi.org/10.1152/jn.1998.80.3.1151",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Pote, Weber und Kretsinger (1993), Inferred protein content and distribution from density measurements of calcitic and aragonitic otoconia",
+      "fundstelle": "Abstract, Gleichgewichtszentrifugation kalzitischer Otokonien der Wanderratte.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8509312/",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Wanderratte (Rattus norvegicus)"
+    },
+    {
+      "werk": "Kniep (2015), Otoconia: Mimicking a calcite-based functional material of the human body",
+      "fundstelle": "Abschnitt zur Charakterisierung biogener und biomimetischer Otokonien, Dichtewerte der Rattenotokonien mit Verweis auf Pote et al. [32].",
+      "url": "https://doi.org/10.1515/pac-2015-0201",
+      "abrufdatum": "2026-12-25",
+      "spezies": "Wanderratte (Rattus norvegicus)"
+    }
+  ],
+  "rueckwirkung": [
+    "− Kompensatorische Augenbewegung vermindert den Bildschlupf. Wiederholter Bildschlupf liefert einen Fehler für die Kalibrierung."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Cullen (2012), Trends in Neurosciences: The vestibular system",
+    "fundstelle": "Vestibulo-ocular reflex, Abbildung 4 und Einleitung",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4000483/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "vor-verstaerkung",
+      "label": "Ideale Verstärkung des horizontalen VOR",
+      "einheit": "1",
+      "normalwert": 1,
+      "bereich": {
+        "min": 1,
+        "max": 1,
+        "bezug": "Idealisierter Lehrbuchbezug für betragsgleiche kompensatorische Geschwindigkeit.",
+        "art": "Modellwert"
+      },
+      "quelle": {
+        "werk": "Cullen (2012), Trends in Neurosciences: The vestibular system",
+        "fundstelle": "Vestibulo-ocular reflex, Abbildung 4 und Einleitung",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4000483/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "reizabhängig",
+        "bezug": "Vestibuläre Anpassung kann die Verstärkung verändern, wenn wiederholt Bildbewegung auf der Retina verbleibt."
+      },
+      "strukturen": [
+        {
+          "name": "Bogengänge"
+        },
+        {
+          "name": "Vestibularnerv"
+        },
+        {
+          "name": "Vestibulariskerne"
+        },
+        {
+          "name": "Äußerer gerader Augenmuskel links",
+          "fma_id": "FMA49055",
+          "ta2_id": "TA2:2045"
+        },
+        {
+          "name": "Innerer gerader Augenmuskel rechts",
+          "fma_id": "FMA49056",
+          "ta2_id": "TA2:2044"
+        },
+        {
+          "name": "Kleinhirn"
+        },
+        {
+          "name": "Retina"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "vor-latenz",
+      "label": "Latenz des vestibulookulären Reflexes",
+      "einheit": "ms",
+      "normalwert": 5.5,
+      "bereich": {
+        "min": 5,
+        "max": 6,
+        "bezug": "Berichtete Latenz der sehr schnellen Antwort auf Kopfbewegung. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Physiologische Spanne"
+      },
+      "quelle": {
+        "werk": "Cullen (2012), Trends in Neurosciences: The vestibular system",
+        "fundstelle": "Vestibulo-ocular reflex, Abbildung 4 und Einleitung",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4000483/",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "konstant",
+        "bezug": "Die physiologische Verzögerung begrenzt den Beginn der Kompensation. Sie dient hier als Referenzparameter."
+      },
+      "strukturen": [
+        {
+          "name": "Bogengänge"
+        },
+        {
+          "name": "Vestibularnerv"
+        },
+        {
+          "name": "Vestibulariskerne"
+        },
+        {
+          "name": "Äußerer gerader Augenmuskel links",
+          "fma_id": "FMA49055",
+          "ta2_id": "TA2:2045"
+        },
+        {
+          "name": "Innerer gerader Augenmuskel rechts",
+          "fma_id": "FMA49056",
+          "ta2_id": "TA2:2044"
+        },
+        {
+          "name": "Kleinhirn"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "blickstabilisierung",
+      "label": "Vestibulookulärer Reflex",
+      "reiz": "Der Kopf dreht nach rechts.",
+      "rezeptor": "Haarzellen in den Ampullen der horizontalen Bogengänge ändern ihre Aktivität gegensinnig.",
+      "signalweg": "Vestibulariskerne treiben über Abduzenskerne und mediales Längsbündel die Augenmuskelkerne an.",
+      "antwort": "Die langsame Augenbewegung geht nach links. Kleinhirn und visuelle Signale kalibrieren die längerfristige Verstärkung.",
+      "rueckkopplung": "− Kompensatorische Augenbewegung vermindert den Bildschlupf. Wiederholter Bildschlupf liefert einen Fehler für die Kalibrierung.",
+      "quelle": {
+        "werk": "Cullen (2012), Trends in Neurosciences: The vestibular system",
+        "fundstelle": "Vestibulo-ocular reflex, Abbildung 4 und Einleitung",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4000483/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Bogengänge"
+        },
+        {
+          "name": "Vestibularnerv"
+        },
+        {
+          "name": "Vestibulariskerne"
+        },
+        {
+          "name": "Äußerer gerader Augenmuskel links",
+          "fma_id": "FMA49055",
+          "ta2_id": "TA2:2045"
+        },
+        {
+          "name": "Innerer gerader Augenmuskel rechts",
+          "fma_id": "FMA49056",
+          "ta2_id": "TA2:2044"
+        },
+        {
+          "name": "Kleinhirn"
+        },
+        {
+          "name": "Retina"
+        }
+      ]
+    },
+    {
+      "id": "otolithen",
+      "label": "Erfassung linearer Beschleunigung",
+      "reiz": "Translation des Kopfes oder Neigung relativ zur Schwerkraft.",
+      "rezeptor": "Haarzellen von Utriculus und Sacculus.",
+      "signalweg": "Die mit Otokonien beschwerte Membran verschiebt sich und biegt Stereozilien.",
+      "antwort": "Vestibuläre Afferenzen liefern eine Schätzung der gravito-inertialen Beschleunigung.",
+      "rueckkopplung": null,
+      "quelle": {
+        "werk": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e",
+        "fundstelle": "§ 14.1, Audition, Equilibrium, Vision, Gustation und Olfaction",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Utriculus"
+        },
+        {
+          "name": "Sacculus"
+        },
+        {
+          "name": "Vestibularnerv"
+        },
+        {
+          "name": "Vestibulariskerne"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Bogengänge": [
+      "TA2:7009:detail:male",
+      "TA2:7009:detail:female"
+    ],
+    "Innerer gerader Augenmuskel rechts": [
+      "female:node:407",
+      "kms2:muscle:2044:R"
+    ],
+    "Kleinhirn": [
+      "nerven:kleinhirn"
+    ],
+    "Retina": [
+      "geoorg-8f3c57cbb2a409d6",
+      "geoorg-3dbd86930faa6d9d",
+      "female:node:25",
+      "female:node:50"
+    ],
+    "Sacculus": [
+      "TA2:7001:detail:male",
+      "TA2:7001:detail:female"
+    ],
+    "Utriculus": [
+      "TA2:6999:detail:male",
+      "TA2:6999:detail:female"
+    ],
+    "Vestibulariskerne": [
+      "TA2:5933:detail:male",
+      "TA2:5933:detail:female"
+    ],
+    "Vestibularnerv": [
+      "za-f554ef39a39661d4",
+      "za-82ade9c7d07cadb7"
+    ],
+    "Äußerer gerader Augenmuskel links": [
+      "female:node:404",
+      "kms2:muscle:2045:L"
+    ]
+  },
+  "katalogluecken": [],
+  "molekularkette": {
+    "label": "Einzelkanalstrom in der Utriculus-Haarzelle",
+    "einordnung": "In der Typ-II-Haarzelle der Utriculusmakula übertragen die Tip-Links aus CDH23 und PCDH15 die Auslenkung der Stereozilien auf die mechanosensitiven Kanäle. CDH23 sitzt im oberen und PCDH15 im unteren Teil des Tip-Links (Kazmierczak et al., immunhistochemisch an Nagerhaarzellen). Die beiden Proteine übertragen die Kraft in Serie. Humanbefunde aus Familien mit CDH23- beziehungsweise PCDH15-Varianten belegen Usher-Syndrom Typ 1D beziehungsweise 1F (Bolz et al., Ahmed et al.). Die Beiträge der beiden Proteine zur Kraftübertragung sind darin nicht quantitativ aufgeteilt. Im intakten Vestibularorgan strömt nach Öffnung K⁺ aus der Endolymphe entlang seines elektrochemischen Gradienten ein (Bartolami et al.). Die Einzelkanalmessung im Versuchsbad bestimmt den Gesamtstrom. Der Kaliumanteil unter physiologischer Endolymphe ist daraus nicht quantifizierbar. Der Kaliumkreislauf umfasst die basolaterale Abgabe aus Haarzellen und die Rücksekretion durch das nicht sensorische Epithel. In organotypischen Utriculuskulturen der Maus stützen die Befunde eine frühe Rolle der Übergangszellen, während im Modell des reifen Epithels die dunklen Zellen die Sekretion übernehmen (Bartolami et al., Abb. 7). Immunhistochemie an menschlichem fetalem Utriculus und Ampullen weist Transportproteine für die Kaliumhomöostase in beiden Zelltypen nach. Die Flussanteile beider Zelltypen beim Menschen sind damit nicht bestimmt. Die Rechnung erfasst den gesamten Einwärtsstrom eines einzelnen bereits geöffneten Kanals bei vorgegebener Triebspannung. In frisch exzidierten Typ-II-Haarzellen aus dem Utriculus junger Mäuse mit funktionsfähigem Tmc1 und ohne funktionsfähiges Tmc2 betrug der mittlere Einzelkanalleitwert 50 ± 18 pS (vier Zellen). Mit der Triebspannung von −94 mV aus Abb. 6B folgen rechnerisch −4,7 pA und ein aus der berichteten Leitwertstreuung abgeleiteter Bereich von −6,392 bis −3,008 pA. Dieser Bereich gilt für die Mauspräparation bei fester Triebspannung. Pan et al. berichten für Typ-II-Utriculuszellen der komplementären Mausgruppe mit funktionsfähigem Tmc2 und ohne funktionsfähiges Tmc1 101 ± 18 pS (drei Zellen), etwa doppelt so viel Leitwert. TMC1 und TMC2 sind Komponenten des Mechanotransduktionskanals. Gezielte Änderungen an TMC1 in Haarzellen aus Maus-Innenohrexplantaten änderten den Strom durch den Einzelkanal und stützen seine porenbildende Funktion (Pan et al. 2018). Bei Mäusen mit Ausfall beider Gene fehlte die Mechanotransduktion in vestibulären Haarzellen trotz erhaltener Tip-Links (Kawashima et al.). Der Genotypvergleich misst keine prozentuale Aufteilung zwischen TMC1 und TMC2 im Wildtyp. Auch die Anteile der Haarzelltypen I und II am Gesamtstrom der Makula und ein menschlicher Referenzbereich für den Einzelkanalstrom sind mit diesen Daten nicht belegt. An der nachgeschalteten Bandsynapse löst der Ca²⁺-Einstrom über CaV1.3 die Otoferlin-abhängige Vesikelfreisetzung aus. In Patch-Clamp-Kapazitätsmessungen an reifen Utriculus-Haarzellen der Maus war die anhaltende exozytotische Kapazitätszunahme bei Typ II etwa zehnmal so groß wie bei Typ I. Sie fiel beim Ausfall von CaV1.3 oder Otoferlin weitgehend aus. An der Kelchsynapse von Typ I konnte die afferente Endigung unter diesen Bedingungen weiterhin Aktionspotenziale erzeugen. Das belegt einen nichtquantalen Übertragungsweg. Die Anteile beider Wege beim Menschen sind damit nicht bestimmt (Spaiardi et al.). Bei adulten Mäusen lokalisierten Spitzmaul et al. KCNQ4 an den postsynaptischen Kelchen der Typ-I-Haarzellen, besonders in zentralen Arealen von Makulae und Cristae. KCNQ4 gehört hier zur nachgeschalteten afferenten Endigung. Ein Anteil am apikalen Einzelkanalstrom der Typ-II-Zelle ist damit nicht gemessen. Utriculus und Sacculus erfassen lineare Beschleunigung und die Schwerkraftkomponente bei Kopfneigung. Die mit Otokonien beschwerte Membran verschiebt sich gegenüber der Makula und lenkt die Haarbündel aus. Otoconin-90 organisiert die organische Kristallmatrix und rekrutiert unter anderem Otolin. In Oc90-Knockout-Mäusen war die Matrix stark vermindert (Zhao et al.). Wie viel Otoconin-90 zur mechanischen Auslenkung der menschlichen Makula beiträgt, wurde dort nicht gemessen. Bei lebenden narkotisierten Totenkopfaffen lagen die bevorzugten Richtungen der Afferenzen nahe der jeweiligen Makulaebene. Bei aufrechtem Kopf ist der Utriculus vorwiegend für horizontale Komponenten empfindlich, der Sacculus für Komponenten in der vertikalen Sagittalebene. Die drei Bogengänge sprechen je nach Ausrichtung auf Drehbeschleunigung an. Die träge Endolymphe erzeugt einen Druckunterschied an der Cupula, deren Auslenkung die Haarbündel in der Ampulle biegt. Bei der Krötenfisch-Messung in vivo folgte die Cupula über einen Teil des Frequenzbereichs näherungsweise der Drehgeschwindigkeit. Sacculus und Bogengänge liefern keinen Anteil am berechneten Strom der einzelnen Utriculus-Haarzelle. Bei 14 gesunden Menschen auf einer Bewegungsplattform im Dunkeln betrugen die geometrischen Mittel der Richtungserkennungsschwellen bei 1 Hz 0,84 °/s für Drehung um die Hochachse, 0,48 cm/s für seitliche und 1,67 cm/s für vertikale Translation, jeweils als Spitzengeschwindigkeit. Die Probandenmessung liefert keine getrennten Prozentsätze für einzelne Bogengänge, Utriculus und Sacculus und keine Schwelle für die Öffnung eines Einzelkanals.",
+    "einordnung_quellen": [
+      {
+        "werk": "Alagramam et al. (2011), Mutations in protocadherin 15 and cadherin 23 affect tip links and mechanotransduction in mammalian sensory hair cells",
+        "fundstelle": "Abstract und Ergebnisse: Tip-Link-Komplex und Strukturveränderungen in vestibulären Haarbündeln der Maus",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21532990/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Pan et al. (2013), TMC1 and TMC2 are components of the mechanotransduction channel in hair cells of the mammalian inner ear",
+        "fundstelle": "S. 510–511, Tmc Function in Vestibular Hair Cells und Abb. 6A–C: Leitwerte nach Genotyp, Spannungsbedingung in Abb. 6B",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3827726/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Jones et al. (1999), Vestibular responses to linear acceleration are absent in otoconia-deficient C57BL/6JEi-het mice",
+        "fundstelle": "Einleitung und Ergebnisse: Scherung an der Makula und fehlende Antworten bei Mäusen ohne Otokonien",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378595599000908",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Fernández und Goldberg (1976), Physiology of peripheral neurons innervating otolith organs of the squirrel monkey, I",
+        "fundstelle": "Abstract und Ergebnisse: statische Neigung, Zentrifugalreize und Polarisationsvektoren relativ zu beiden Makulaebenen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/824412/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Rabbitt et al. (2009), Dynamic displacement of normal and detached semicircular canal cupula",
+        "fundstelle": "Einleitung und Discussion, Cupula Displacement: Endolymphmechanik und gleichzeitige Cupula- und Afferenzmessungen im lebenden Krötenfisch",
+        "url": "https://link.springer.com/article/10.1007/s10162-009-0174-y",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Rabbitt (1999), Directional coding of three-dimensional movements by the vestibular semicircular canals",
+        "fundstelle": "Einleitung und Modell: Orientierung der drei Bogengänge und richtungsabhängige Antwort auf Kopfrotation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10420568/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Valko et al. (2012), Vestibular labyrinth contributions to human whole-body motion discrimination",
+        "fundstelle": "Methods, Abb. 1 und Tab. 2, Zeile 1 Hz: geometrische Mittel der Spitzengeschwindigkeiten bei Richtungserkennung",
+        "url": "https://www.jneurosci.org/content/jneuro/32/39/13537.full.pdf#page=3",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Kazmierczak et al. (2007), Cadherin 23 and protocadherin 15 interact to form tip-link filaments in sensory hair cells",
+        "fundstelle": "Abstract, Immunlokalisation von CDH23 und PCDH15 in den beiden Teilen des Tip-Links bei Nagern",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17805295/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Bartolami et al. (2011), Critical Roles of Transitional Cells and Na/K-ATPase in the Formation of Vestibular Endolymph",
+        "fundstelle": "Einleitung, elektrochemischer Gradient für den apikalen Kaliumeinstrom aus der Endolymphe",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6633285/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Kawashima et al. (2011), Mechanotransduction in mouse inner ear hair cells requires transmembrane channel–like genes",
+        "fundstelle": "Ergebnisse, Abb. 2 und 4, vestibuläre Transduktionsströme und erhaltene Tip-Links beim Doppel-Knockout der Maus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3223072/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Spaiardi et al. (2022), Signal transmission in mature mammalian vestibular hair cells",
+        "fundstelle": "Abstract, Ergebnisse und Diskussion, Abb. 2–5 und 8, Kapazitätsmessung an reifen Maus-Utriculuszellen und Ableitung am afferenten Kelch",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9353129/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Bolz et al. (2001), Mutation of CDH23, encoding a new member of the cadherin gene family, causes Usher syndrome type 1D",
+        "fundstelle": "Abstract, humaner Familienstammbaum mit CDH23-Varianten und Usher-Syndrom Typ 1D",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11138009/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Ahmed et al. (2001), Mutations of the protocadherin gene PCDH15 cause Usher syndrome type 1F",
+        "fundstelle": "Abstract, PCDH15-Varianten in zwei menschlichen Familien mit Usher-Syndrom Typ 1F",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11398101/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Pan et al. (2018), TMC1 Forms the Pore of Mechanosensory Transduction Channels in Vertebrate Inner Ear Hair Cells",
+        "fundstelle": "Results, Cystein-Substitutionen und Änderungen von Einzelkanalstrom in Haarzellen aus Maus-Innenohrexplantaten",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6360533/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Zhao et al. (2007), Gene targeting reveals the role of Oc90 as the essential organizer of the otoconial organic matrix",
+        "fundstelle": "Abstract und Results, Proteinanalysen, Histologie und Ultrastruktur von Wildtyp- und Oc90-Knockout-Mausotokonien",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1950278/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Spitzmaul et al. (2013), Vestibular Role of KCNQ4 and KCNQ5 K+ Channels Revealed by Mouse Models",
+        "fundstelle": "Results, Immunlokalisation an afferenten Kelchen adulter Mäuse und Ganzzellmessungen an Haarzellen mutierter Tiere",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3611004/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Developmental Expression of Membrane Pumps and Ion Channels in Human Vestibular Endolymph Homeostasis (2026)",
+        "fundstelle": "Einleitung und Abb. 1 zum Kaliumkreislauf, Abschnitte 3.1–3.5 und 4.3 zur Immunhistochemie an fetalen menschlichen Vestibularorganen",
+        "url": "https://doi.org/10.1002/dneu.70010",
+        "abrufdatum": "2026-12-26"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "conductance",
+        "label": "Einzelkanalleitwert",
+        "einheit": "pS",
+        "beispiel": 50,
+        "bereich": {
+          "min": 32,
+          "max": 68,
+          "art": "studie",
+          "bezug": "Mittelwert ± berichtete Streuung für Tmc1-positive, Tmc2-defiziente Typ-II-Haarzellen des Maus-Utriculus."
+        },
+        "quelle": {
+          "werk": "Pan et al., Neuron (2013)",
+          "fundstelle": "Abb. 6B und zugehöriger Ergebnisteil, Leitwert und treibende Spannung",
+          "url": "https://doi.org/10.1016/j.neuron.2013.06.019",
+          "abrufdatum": "2026-12-26"
+        }
+      },
+      {
+        "id": "drive",
+        "label": "Elektrische Triebspannung",
+        "einheit": "mV",
+        "beispiel": -94,
+        "bereich": {
+          "min": -94,
+          "max": -94,
+          "art": "studie",
+          "bezug": "Triebspannung aus Abb. 6B für diese Mauspräparation."
+        },
+        "quelle": {
+          "werk": "Pan et al., Neuron (2013)",
+          "fundstelle": "Abb. 6B und zugehöriger Ergebnisteil, Leitwert und treibende Spannung",
+          "url": "https://doi.org/10.1016/j.neuron.2013.06.019",
+          "abrufdatum": "2026-12-26"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "current",
+        "label": "Einwärtsstrom des offenen Einzelkanals",
+        "einheit": "pA",
+        "beispiel": -4.7,
+        "bereich": {
+          "min": -6.392,
+          "max": -3.008,
+          "art": "studie",
+          "bezug": "Aus dem publizierten Maus-Leitwert von 50 ± 18 pS bei der in Abb. 6B verwendeten Triebspannung rückgerechnet. Der Bereich beschreibt die berichtete Stichprobenstreuung."
+        },
+        "quelle": {
+          "werk": "Pan et al., Neuron (2013)",
+          "fundstelle": "Abb. 6B und zugehöriger Ergebnisteil, Leitwert und treibende Spannung",
+          "url": "https://doi.org/10.1016/j.neuron.2013.06.019",
+          "abrufdatum": "2026-12-26"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "I = g · ΔV / 1000, mit g in pS, ΔV in mV und I in pA.",
+        "quelle": {
+          "werk": "Pan et al., Neuron (2013)",
+          "fundstelle": "Abb. 6B und zugehöriger Ergebnisteil, Leitwert und treibende Spannung",
+          "url": "https://doi.org/10.1016/j.neuron.2013.06.019",
+          "abrufdatum": "2026-12-26"
+        }
+      },
+      {
+        "formel": "Auslenkung der Stereozilien spannt die Tip-Links aus CDH23 (Q9H251) und PCDH15 (Q96QU1). Dadurch öffnet der mechanosensitive Kanal mit TMC1 (Q8TDI8). Bei negativer Triebspannung depolarisiert der Kationeneinstrom die Haarzelle.",
+        "quelle": {
+          "werk": "UniProtKB",
+          "fundstelle": "TMC1 Q8TDI8, Function und Subunit",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8TDI8.json",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "vestibulaere-haarzelle",
+        "zelltyp": "vestibulaere-haarzelle",
+        "label": "Vestibuläre Haarzelle",
+        "rolle": "Tip-Links übertragen die Bündelauslenkung auf die mechanosensitiven Kanäle.",
+        "molekuele": [
+          "cdh23",
+          "pcdh15",
+          "tmc1"
+        ]
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Utriculus",
+        "ta2": "TA2:6999",
+        "ziel": "TA2:6999:detail:male"
+      }
+    ],
+    "regler": "conductance"
+  }
+}

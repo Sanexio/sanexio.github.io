@@ -1,0 +1,714 @@
+{
+  "animationsdatei": "endokrin.json",
+  "organsysteme": [
+    "endokrin"
+  ],
+  "id": "nebennierenachse",
+  "gewebe": "epithel",
+  "label": "Nebennierenachse",
+  "form": "Regelkreis",
+  "beziehungsart": "Regelkennlinie",
+  "begruendung": "ACTH vermittelt die Cortisolantwort. Cortisol schließt die negative Rückkopplung.",
+  "formel": "CRH/AVP ↑ → ACTH ↑ → Cortisol ↑ → CRH/ACTH ↓",
+  "einordnung": "Bei zwölf gesunden Erwachsenen ergab die stabile Isotopenverdünnung mit Massenspektrometrie aus seriellen Blutproben im Mittel eine Cortisolproduktion von 9,9 mg pro Tag. Im physiologischen 24-Stunden-Serumprofil lag der Morgengipfel um 08:32 Uhr bei 15,5 µg/dL und der Tiefpunkt um 00:18 Uhr unter 2 µg/dL. Aus seriellen Serumproben gesunder Erwachsener wurden mittels Dekonvolution im Mittel 16,4 Cortisolpulse je 24 Stunden bei Männern und 18,5 bei Frauen geschätzt. Im menschlichen Plasma bindet Transcortin (CBG) etwa 80–90 % des zirkulierenden Cortisols, Albumin etwa 7–15 %.\n\nIn drei Humanstudien stieg das freie Cortisol im Speichel innerhalb der ersten 30 Minuten nach dem Aufwachen um 50–75 %. Mayo Clinic Laboratories gibt für ACTH im menschlichen EDTA-Plasma bei Entnahme zwischen 07:00 und 10:00 Uhr einen Referenzbereich von 7,2–63 pg/mL an. Nach 250 µg ACTH lagen bei gesunden Erwachsenen die studienspezifischen unteren Grenzwerte für Plasma-Cortisol mittels LC-MS/MS nach 30 und 60 Minuten bei 411 bzw. 470 nmol/L. Bei vier Männern betrug die Halbwertszeit der langsamen Phase nach intravenöser Gabe von 0,8 oder 2 mg Cortisol im Plasmamodell 66 ± 18 Minuten (Mittelwert ± SD).",
+  "einordnung_quellen": [
+    {
+      "werk": "Esteban et al. (1991), Daily cortisol production rate in man determined by stable isotope dilution/mass spectrometry, The Journal of clinical endocrinology and metabolism",
+      "fundstelle": "Abstract, gesunde Kontrollgruppe: Blutproben über 24 Stunden und mittlere Produktionsrate in mg/Tag.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1986026/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Debono et al. (2009), Modified-release hydrocortisone to provide circadian cortisol profiles, The Journal of clinical endocrinology and metabolism",
+      "fundstelle": "Abstract, Results: Konzentration und Zeitpunkt von Gipfel und Tiefpunkt im physiologischen Serumprofil.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19223520/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Roelfsema et al. (2017), Impact of age, sex and body mass index on cortisol secretion in 143 healthy adults, Endocrine Connections",
+      "fundstelle": "Tab. 5, Pulse frequency: unadjustierte Gruppenmittel aus der Dekonvolution der Serumprofile.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5597974/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Le Rouzic und Rousseau (2025), Binding for life: corticosteroid binding globulin from vertebrate physiology to human diseases, Frontiers in Endocrinology",
+      "fundstelle": "Abschnitt 4.1: Bindungsanteile des zirkulierenden Cortisols an Transcortin und Albumin im menschlichen Plasma.",
+      "url": "https://doi.org/10.3389/fendo.2025.1647096",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Pruessner et al. (1997), Free Cortisol Levels after Awakening: A Reliable Biological Marker for the Assessment of Adrenocortical Activity, Life Sciences",
+      "fundstelle": "Abstract: serielle Speichelproben ab dem Aufwachen und relativer Anstieg in den ersten 30 Minuten.",
+      "url": "https://doi.org/10.1016/S0024-3205(97)01008-4",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Mayo Clinic Laboratories, Adrenocorticotropic Hormone, Plasma (ACTH)",
+      "fundstelle": "Specimen Required und Reference Values: EDTA-Plasma und morgendliches Entnahmefenster.",
+      "url": "https://www.mayocliniclabs.com/test-catalog/overview/8411",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Okutan et al. (2024), Determination of cortisol cut-off limits and steroid dynamics in the ACTH stimulation test: a comparative analysis using Roche Elecsys Cortisol II immunoassay and LC-MS/MS, Endocrine",
+      "fundstelle": "Abstract, Methods und Results: ACTH-Dosis und untere LC-MS/MS-Grenzen im Plasma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38460071/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Kraan et al. (1997), Kinetics of intravenously dosed cortisol in four men. Consequences for calculation of the plasma cortisol production rate, The Journal of steroid biochemistry and molecular biology",
+      "fundstelle": "Abstract, Ergebnisse der Plasmaanalyse, Punkt (d): Halbwertszeit der langsamen Phase bei beiden Dosen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9449215/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch (Homo sapiens)"
+    }
+  ],
+  "rueckwirkung": [
+    "− Cortisol hemmt die hypothalamische und hypophysäre Aktivierung."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "StatPearls: Physiology, Cortisol",
+    "fundstelle": "HPA Axis und diurnaler Verlauf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538239/",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "acth",
+      "label": "ACTH in der frühen Morgenprobe",
+      "einheit": "pg/mL",
+      "normalwert": 30,
+      "bereich": {
+        "min": 9,
+        "max": 52,
+        "bezug": "Methodenabhängiger Erwachsenenbezug für eine frühe Morgenprobe. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Referenzintervall"
+      },
+      "quelle": {
+        "werk": "MedlinePlus Medical Encyclopedia (2025, Review), ACTH blood test; mit McPherson und Pincus (Hrsg., 2022), Henry’s Clinical Diagnosis and Management by Laboratory Methods, 24. Auflage",
+        "fundstelle": "Normal Results, frühe Morgenprobe",
+        "url": "https://medlineplus.gov/ency/article/003695.htm",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "CRH und AVP treiben die hypophysäre ACTH-Sekretion an."
+      },
+      "strukturen": [
+        {
+          "name": "Hypothalamus"
+        },
+        {
+          "name": "Hypophysenvorderlappen"
+        },
+        {
+          "name": "Nebennierenrinde"
+        },
+        {
+          "name": "Zona fasciculata"
+        }
+      ]
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "cortisol",
+      "label": "Cortisol im Blut um 8 Uhr",
+      "einheit": "µg/dL",
+      "normalwert": 15,
+      "bereich": {
+        "min": 5,
+        "max": 25,
+        "bezug": "Beispiel für Gesamtcortisol um 8 Uhr bei Erwachsenen. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
+        "art": "Referenzintervall"
+      },
+      "quelle": {
+        "werk": "MedlinePlus Medical Encyclopedia (2025, Review), Cortisol blood test; mit McPherson und Pincus (Hrsg., 2022), Henry’s Clinical Diagnosis and Management by Laboratory Methods, 24. Auflage",
+        "fundstelle": "Normal Results, 8-Uhr-Probe",
+        "url": "https://medlineplus.gov/ency/article/003693.htm",
+        "abrufdatum": "2026-12-25"
+      },
+      "regelrichtung": {
+        "richtung": "steigt",
+        "bezug": "ACTH steigert die Cortisolsynthese in der Zona fasciculata."
+      },
+      "strukturen": [
+        {
+          "name": "Hypothalamus"
+        },
+        {
+          "name": "Hypophysenvorderlappen"
+        },
+        {
+          "name": "Nebennierenrinde"
+        },
+        {
+          "name": "Zona fasciculata"
+        }
+      ]
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "hpa",
+      "label": "Hypothalamus-Hypophysen-Nebennierenrinden-Achse",
+      "reiz": "Zirkadiane Signale oder Belastung erhöhen den zentralen Antrieb.",
+      "rezeptor": "Hypothalamische neurosekretorische Neurone integrieren neuronale und hormonelle Signale.",
+      "signalweg": "CRH und AVP → ACTH aus dem Hypophysenvorderlappen → MC2-Rezeptor der Nebennierenrinde.",
+      "antwort": "Die Cortisolfreisetzung steigt zeitverzögert.",
+      "rueckkopplung": "− Cortisol hemmt die hypothalamische und hypophysäre Aktivierung.",
+      "quelle": {
+        "werk": "StatPearls: Physiology, Cortisol",
+        "fundstelle": "HPA Axis und diurnaler Verlauf",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK538239/",
+        "abrufdatum": "2026-12-25"
+      },
+      "strukturen": [
+        {
+          "name": "Hypothalamus"
+        },
+        {
+          "name": "Hypophysenvorderlappen"
+        },
+        {
+          "name": "Nebennierenrinde"
+        },
+        {
+          "name": "Zona fasciculata"
+        }
+      ]
+    }
+  ],
+  "strukturverweise": {
+    "Hypophysenvorderlappen": [
+      "TA2:3855:M"
+    ],
+    "Hypothalamus": [
+      "female:node:355",
+      "female:node:356",
+      "georest:95ee49ea7637be5b"
+    ],
+    "Nebenniere": [
+      "TA2:3874:L",
+      "TA2:3874:R"
+    ],
+    "Nebennierenmark": [
+      "TA2:3882:detail:male",
+      "TA2:3882:detail:female"
+    ],
+    "Nebennierenrinde": [
+      "TA2:3881:detail:male",
+      "TA2:3881:detail:female"
+    ]
+  },
+  "katalogluecken": [
+    "Zona fasciculata"
+  ],
+  "molekularkette": {
+    "label": "Cortisolsekretion beim ACTH-Pulsanstieg",
+    "einordnung": "Die Kette berechnet die statische Cortisolantwort beim Pulsanstieg mit Gruppenmitteln gesunder menschlicher Kontrollen aus Roelfsema et al. Der ACTH-Arbeitspunkt von 18 ng/L ist der Median der individuellen nächtlichen Plasma-Mittelwerte gesunder Erwachsener bei Veldhuis et al. Die Ergebnisspanne entsteht durch Einsetzen der beobachteten ACTH-Spannweite in diese Kurve. Sie beschreibt die Modellantwort auf diese Eingaben. Im Nucleus paraventricularis des Hypothalamus setzen parvozelluläre Neurone CRH und AVP an der Eminentia mediana in den hypophysären Pfortaderplexus frei. CRH stimuliert kortikotrope Zellen der Pars distalis zur ACTH-Sekretion, AVP verstärkt den Reiz. Hypothalamus, Pfortaderplexus und Adenohypophyse bestimmen damit den ACTH-Eingang. Einzelanteile von CRH und AVP an der berechneten Cortisolrate sind nicht belegt. Cortisol hemmt die hypothalamische CRH- und die hypophysäre ACTH-Freisetzung. Diese Rückkopplung auf beiden Ebenen sowie Pulsverzögerung, Erholungsphase und Abbau liegen außerhalb der statischen Rechnung. In beiden Nebennieren bilden die Zellen der Zona fasciculata den Hauptort der ACTH-abhängigen Cortisolproduktion. Die Zona glomerulosa liefert vorwiegend Aldosteron unter Angiotensin-II- und Kaliumkontrolle. Die Zona reticularis bildet unter ACTH vorwiegend Androgenvorstufen. In menschlichen Nebennierenschnitten wurde CYP11B1 in Fasciculata und Reticularis nachgewiesen. Die Immunfärbung quantifiziert keinen Sekretionsanteil. Die Aufteilung auf linke und rechte Nebenniere, einzelne Zellen und Rindenzonen ist für die Modellantwort nicht belegt. Das Nebennierenmark bildet Katecholamine und hat in der Rechnung keinen eigenen Term. Bei gesunden Erwachsenen lag der Gipfel des 24-Stunden-Serumcortisolprofils bei 08:32 Uhr, der Tiefpunkt bei 00:18 Uhr. Aus seriellen Blutproben gesunder Menschen wurden Halbwertszeiten von 20 ± 1,3 min für endogenes ACTH und 49 ± 2,4 min für Gesamtcortisol geschätzt (Mittelwert ± Standardfehler). Für verabreichtes humanes CRH betrug die im menschlichen peripheren Plasma bestimmte Halbwertszeit 30,5 ± 3,3 min (Mittelwert ± Standardfehler). Die CRH-Messung liefert keine Halbwertszeit im Pfortaderplexus.\n\nIn kortikotropen Zellen der Adenohypophyse vermittelt CRHR1 den stimulierenden CRH-Eingang. Mäuse ohne CRHR1 setzten bei Stress weniger ACTH und Corticosteron frei (Timpl et al.). Die Prohormonkonvertase PC1/3 spaltet POMC zu ACTH, experimentell in der murinen kortikotropen Hypophysenzelllinie AtT-20 belegt (Benjannet et al.). Diese Befunde stützen die Rolle der kortikotropen Zelle als Lieferantin des ACTH-Signals. Ein Anteil einzelner kortikotroper Zellen oder von CRHR1 an der modellierten menschlichen Cortisolrate ist nicht bestimmt.\n\nIn der Zona fasciculata nimmt MC2R das ACTH-Signal auf. MRAP unterstützt den Transport des Rezeptors zur Zelloberfläche und ermöglicht ACTH-Bindung und Signalübertragung. Das zeigen Rezeptorexpression, Radioligandbindung und cAMP-Messung in CHO-Zellen des Chinesischen Hamsters (Sebag und Hinkle). Beim Menschen belegt familiärer Glukokortikoidmangel durch MRAP-Varianten die Bedeutung dieses Schritts für die ACTH-Antwort (Metherell et al.). StAR vermittelt den akut geschwindigkeitsbestimmenden Cholesterintransport zur inneren Mitochondrienmembran. Dort katalysiert CYP11A1 mit der Bildung von Pregnenolon den ersten enzymatischen Schritt der Steroidbiosynthese. Funktionsverluste beider Proteine können beim Menschen die Steroidproduktion einschränken (Lin et al., Tee et al.). CYP11B1 katalysiert den letzten Schritt von 11-Desoxycortisol zu Cortisol. In der humanen Nebennierenrinden-Zelllinie NCI-H295R zeigten Reporterexperimente eine unterschiedliche Transkriptionsregulation von CYP11B1 und dem Aldosteronsynthase-Gen CYP11B2 (Wang et al.). Die Zellversuche und die Humangenetik belegen Funktionen, liefern aber keine separaten Anteile dieser Schritte an der Ganzorgan-Sekretionsrate.\n\nDer Glukokortikoidrezeptor vermittelt die bremsende Rückkopplung. Seine Blockade erhöhte bei neonatalen Mäusen nach maternaler Deprivation Plasma-ACTH sowie die Expression von POMC in der Adenohypophyse und von CRH im Nucleus paraventricularis (Schmidt et al.). Das FKBP5-Genprodukt FKBP51 moduliert die Empfindlichkeit des Glukokortikoidrezeptors. In Mausversuchen mit regionen- und zelltypspezifischen Rezeptor-Deletionen sowie in hippocampalen Primärneuronen war FKBP5 an der Regulation dieser Empfindlichkeit beteiligt (PMID 34077736). Der Anteil von FKBP5 an der menschlichen Rückkopplung ist damit nicht quantifiziert. Im renalen Zielgewebe schützt 11β-HSD2 den Mineralokortikoidrezeptor, indem sie Cortisol zu Cortison inaktiviert. Befunde bei Menschen mit HSD11B2-Defekten und Messungen von Cortisol- und Cortisonmetaboliten im Urin stützen diese Schutzfunktion (PMID 9661590). Die renale Inaktivierung liegt der berechneten adrenalen Sekretionsrate zeitlich nach.",
+    "messwerte": [
+      {
+        "id": "acth",
+        "label": "ACTH im Plasma",
+        "einheit": "ng/L",
+        "beispiel": 18,
+        "quelle": {
+          "werk": "Veldhuis et al. (2011), Tripartite Control of Dynamic ACTH-Cortisol Dose Responsiveness by Age, Body Mass Index, and Gender in 111 Healthy Adults, The Journal of Clinical Endocrinology and Metabolism",
+          "fundstelle": "Results · Median und Spannweite der individuellen ACTH-Nachtmittelwerte",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3167672/",
+          "abrufdatum": "2026-12-25"
+        },
+        "bereich": {
+          "min": 7.4,
+          "max": 45,
+          "bezug": "Gesunde Erwachsene. Spannweite der individuellen über acht Nachtstunden gemittelten Plasma-ACTH-Konzentrationen.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "ec50",
+        "label": "EC₅₀ beim Pulsanstieg",
+        "einheit": "ng/L",
+        "beispiel": 20,
+        "quelle": {
+          "werk": "Roelfsema et al. · Diminished Adrenal Responsiveness in Cushing’s Disease",
+          "fundstelle": "Tab. 3 · Spalte Controls (C), Anfang und Erholung der Pulse",
+          "url": "https://doi.org/10.1210/jc.2011-1878",
+          "abrufdatum": "2026-12-26"
+        },
+        "bereich": {
+          "min": 20,
+          "max": 20,
+          "bezug": "Gesunde menschliche Kontrollgruppe. Parameter der aus Hormonprofilen rekonstruierten Dosis-Wirkungs-Kurve.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "slope",
+        "label": "Steigung des logistischen Terms",
+        "einheit": "L/ng",
+        "beispiel": 0.59,
+        "quelle": {
+          "werk": "Roelfsema et al. · Diminished Adrenal Responsiveness in Cushing’s Disease",
+          "fundstelle": "Tab. 3 · Spalte Controls (C), Anfang und Erholung der Pulse",
+          "url": "https://doi.org/10.1210/jc.2011-1878",
+          "abrufdatum": "2026-12-26"
+        },
+        "bereich": {
+          "min": 0.59,
+          "max": 0.59,
+          "bezug": "Gesunde menschliche Kontrollgruppe. Parameter der aus Hormonprofilen rekonstruierten Dosis-Wirkungs-Kurve.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "basal",
+        "label": "Basale Cortisolsekretion",
+        "einheit": "nmol/(L·min)",
+        "beispiel": 1.7,
+        "quelle": {
+          "werk": "Roelfsema et al. · Diminished Adrenal Responsiveness in Cushing’s Disease",
+          "fundstelle": "Tab. 3 · Spalte Controls (C), Anfang und Erholung der Pulse",
+          "url": "https://doi.org/10.1210/jc.2011-1878",
+          "abrufdatum": "2026-12-26"
+        },
+        "bereich": {
+          "min": 1.7,
+          "max": 1.7,
+          "bezug": "Gesunde menschliche Kontrollgruppe. Parameter der aus Hormonprofilen rekonstruierten Dosis-Wirkungs-Kurve.",
+          "art": "studie"
+        }
+      },
+      {
+        "id": "efficacy",
+        "label": "Maximaler stimulierter Beitrag",
+        "einheit": "nmol/(L·min)",
+        "beispiel": 21,
+        "quelle": {
+          "werk": "Roelfsema et al. · Diminished Adrenal Responsiveness in Cushing’s Disease",
+          "fundstelle": "Tab. 3 · Spalte Controls (C), Anfang und Erholung der Pulse",
+          "url": "https://doi.org/10.1210/jc.2011-1878",
+          "abrufdatum": "2026-12-26"
+        },
+        "bereich": {
+          "min": 21,
+          "max": 21,
+          "bezug": "Gesunde menschliche Kontrollgruppe. Parameter der aus Hormonprofilen rekonstruierten Dosis-Wirkungs-Kurve.",
+          "art": "studie"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "secretion",
+        "label": "Cortisolsekretionsrate",
+        "einheit": "nmol/(L·min)",
+        "beispiel": 6.636096120960941,
+        "quelle": {
+          "werk": "Roelfsema et al. · Diminished Adrenal Responsiveness in Cushing’s Disease",
+          "fundstelle": "Tab. 3 · Spalte Controls (C), Anfang und Erholung der Pulse",
+          "url": "https://doi.org/10.1210/jc.2011-1878",
+          "abrufdatum": "2026-12-26"
+        },
+        "bereich": {
+          "min": 1.7123998834288752,
+          "max": 22.699991751489794,
+          "bezug": "Gesunde Erwachsene. Spannweite der individuellen über acht Nachtstunden gemittelten Plasma-ACTH-Konzentrationen. Die Grenzen sind durch Einsetzen in die Modellkurve berechnet.",
+          "art": "studie"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "ACTH aktiviert MC2R (Q01718) in der Nebennierenrinde. Gs stimuliert die Adenylylcyclase und damit den cAMP-abhängigen steroidogenen Signalweg.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "Q01718 · Function",
+          "url": "https://rest.uniprot.org/uniprotkb/Q01718.txt",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "CYP11B1 (P15538) hydroxiliert 11-Desoxycortisol zu Cortisol.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P15538 · Function",
+          "url": "https://rest.uniprot.org/uniprotkb/P15538.txt",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "formel": "Sekretionsrate = basal + efficacy / (1 + exp(−slope × (ACTH − EC₅₀))).",
+        "quelle": {
+          "werk": "Roelfsema et al. (2012), Diminished adrenal sensitivity and ACTH efficacy in obese premenopausal women, European Journal of Endocrinology",
+          "fundstelle": "Methods · Dose–response model, S. 636 · Logistische Teilfunktion für den Pulsanstieg",
+          "url": "https://doi.org/10.1530/EJE-12-0592",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug": [
+      {
+        "paket": "nebennierenrinde",
+        "zelltyp": "zf",
+        "label": "Zona-fasciculata-Zelle",
+        "rolle": "ACTH-Rezeptor und Enzym des letzten Cortisol-Syntheseschritts.",
+        "molekuele": [
+          "MC2R",
+          "CYP11B1"
+        ],
+        "fma": "FMA:69547",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+          "fundstelle": "FMA:69547, Type II cell of adrenal cortex",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Type+II+cell+of+adrenal+cortex&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "paket": "cortisol-achse",
+        "zelltyp": "kortikotrophe-zelle",
+        "label": "Kortikotrope Zelle",
+        "rolle": "Liefert den ACTH-Eingang der Rechenkette nach Stimulation durch CRH und AVP.",
+        "molekuele": [
+          "CRHR1",
+          "ACTH"
+        ],
+        "fma": "FMA:83098",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+          "fundstelle": "FMA:83098, Corticotroph",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Corticotroph&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "paket": "nebennierenrinde",
+        "zelltyp": "zg",
+        "label": "Zona-glomerulosa-Zelle",
+        "rolle": "Bildet Aldosteron. Dieser Zweig trägt keinen modellierten Anteil zur Cortisolantwort bei.",
+        "molekuele": [
+          "AGTR1",
+          "CYP11B2"
+        ],
+        "fma": "FMA:69273",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+          "fundstelle": "FMA:69273, Type I cell of adrenal cortex",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Type+I+cell+of+adrenal+cortex&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Nebennierenrinde",
+        "ta2": "TA2:3881",
+        "ziel": "TA2:3881:detail:male"
+      },
+      {
+        "label": "Hypothalamus links",
+        "ta2": "TA2:5714",
+        "ziel": "female:node:355",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Hypothalamus, TA2:5714",
+          "url": "https://fipat.library.dal.ca/wp-content/uploads/2021/08/FIPAT-TA2-Part-5.pdf#page=11",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Hypothalamus rechts",
+        "ta2": "TA2:5714",
+        "ziel": "female:node:356",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Hypothalamus, TA2:5714",
+          "url": "https://fipat.library.dal.ca/wp-content/uploads/2021/08/FIPAT-TA2-Part-5.pdf#page=11",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Adenohypophyse",
+        "ta2": "TA2:3855",
+        "ziel": "TA2:3855:M",
+        "quelle": {
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 4, Glandulae endocrinae, TA2:3855",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=2",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Nebennierenrinde (weiblicher Atlas)",
+        "ta2": "TA2:3881",
+        "ziel": "TA2:3881:detail:female",
+        "quelle": {
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 4, Glandulae endocrinae, TA2:3881",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=3",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Linke Nebenniere",
+        "ta2": "TA2:3874",
+        "ziel": "TA2:3874:L",
+        "quelle": {
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 4, Glandulae endocrinae, TA2:3874",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=3",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Rechte Nebenniere",
+        "ta2": "TA2:3874",
+        "ziel": "TA2:3874:R",
+        "quelle": {
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 4, Glandulae endocrinae, TA2:3874",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=3",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "regler": "acth",
+    "strukturverweise_ohne_katalogziel": [
+      {
+        "label": "Nucleus paraventricularis hypothalami",
+        "ta2": "TA2:5722",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Hypothalamus, TA2:5722",
+          "url": "https://fipat.library.dal.ca/wp-content/uploads/2021/08/FIPAT-TA2-Part-5.pdf#page=12",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Eminentia mediana",
+        "ta2": "TA2:5784",
+        "quelle": {
+          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 5, Organa circumventricularia, TA2:5784",
+          "url": "https://fipat.library.dal.ca/wp-content/uploads/2021/08/FIPAT-TA2-Part-5.pdf#page=15",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Hypophysärer Pfortaderplexus",
+        "fma": "FMA:323254",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+          "fundstelle": "FMA:323254, Hypophyseal portal venous plexus",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Hypophyseal+portal+venous+plexus&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Pars distalis der Hypophyse",
+        "ta2": "TA2:3857",
+        "quelle": {
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage",
+          "fundstelle": "Teil 4, Glandulae endocrinae, TA2:3857",
+          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=2",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Zona glomerulosa",
+        "fma": "FMA:69225",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+          "fundstelle": "FMA:69225, Zona glomerulosa of adrenal gland",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Zona+glomerulosa+of+adrenal+gland&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Zona fasciculata",
+        "fma": "FMA:69234",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+          "fundstelle": "FMA:69234, Zona fasciculata of adrenal gland",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Zona+fasciculata+of+adrenal+gland&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Zona reticularis",
+        "fma": "FMA:69236",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+          "fundstelle": "FMA:69236, Zona reticularis of adrenal gland",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Zona+reticularis+of+adrenal+gland&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "zellbezug_ohne_paket": [
+      {
+        "label": "Parvozelluläres CRH-Neuron",
+        "cl": "CL:4072021",
+        "rolle": "Liefert CRH an das hypophysäre Pfortadersystem.",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:4072021, corticotropin-releasing neuron",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=corticotropin-releasing+neuron&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Parvozelluläre AVP-sezernierende Zelle",
+        "cl": "CL:1001505",
+        "rolle": "Liefert AVP zur Verstärkung der CRH-Wirkung. Die Kennung bezeichnet die übergeordnete Zellklasse.",
+        "quelle": {
+          "werk": "Cell Ontology (EMBL-EBI OLS)",
+          "fundstelle": "CL:1001505, parvocellular neurosecretory cell",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=parvocellular+neurosecretory+cell&ontology=cl",
+          "abrufdatum": "2026-12-25"
+        }
+      },
+      {
+        "label": "Zona-reticularis-Zelle",
+        "fma": "FMA:69564",
+        "rolle": "Liefert vor allem Androgenvorstufen. Ein Cortisolanteil ist nicht quantifiziert.",
+        "quelle": {
+          "werk": "Foundational Model of Anatomy, University of Washington (EMBL-EBI OLS)",
+          "fundstelle": "FMA:69564, Type III cell of adrenal cortex",
+          "url": "https://www.ebi.ac.uk/ols4/api/search?q=Type+III+cell+of+adrenal+cortex&ontology=fma",
+          "abrufdatum": "2026-12-25"
+        }
+      }
+    ],
+    "einordnung_quellen": [
+      {
+        "werk": "Nicolaides, Kino und Chrousos (2020), AIDS and HPA Axis, Endotext, Onlinefassung vom 18. November 2020",
+        "fundstelle": "S. 3–4, Abb. 1A und Organization of the HPA Axis, CRH, AVP, ACTH und beide Rückkopplungsebenen",
+        "url": "https://www.endotext.org/wp-content/uploads/pdfs/aids-and-hpa-axis.pdf#page=4",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Endotext, Adrenal Androgens",
+        "fundstelle": "Adrenal Cortex und Regulation of Adrenal Androgens, Abb. 2 und 8",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK278929/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "StatPearls, Physiology, Adrenal Gland",
+        "fundstelle": "Function, Aldosteronregulation und ACTH-Antwort",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK537260/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "High-Resolution Tissue Mass Spectrometry Imaging Reveals a Refined Functional Anatomy of the Human Adult Adrenal Gland",
+        "fundstelle": "Results, Abb. 1 und 2, Immunhistochemie und Katecholaminverteilung in menschlichen Nebennierenschnitten",
+        "url": "https://academic.oup.com/endo/article-pdf/159/3/1511/24150063/en.2018-00064.pdf#page=4",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Veldhuis et al. (2011), Tripartite Control of Dynamic ACTH-Cortisol Dose Responsiveness by Age, Body Mass Index, and Gender in 111 Healthy Adults, The Journal of Clinical Endocrinology and Metabolism",
+        "fundstelle": "Results, Tab. 1, Mean ACTH concentration für die gesamte Kohorte",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3167672/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Roelfsema et al. (2011), Endogenous ACTH Concentration-Cortisol Secretion Dose Analysis Unmasks Decreased ACTH Potency in Cushing's Disease with Restoration after Successful Pituitary Adenomectomy, The Journal of Clinical Endocrinology & Metabolism",
+        "fundstelle": "Methods, Dose-response analysis, und Tab. 3, gesunde Kontrollgruppe, Pulsanstieg",
+        "url": "https://doi.org/10.1210/jc.2011-1878",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Debono et al. (2009), Modified-release hydrocortisone to provide circadian cortisol profiles, The Journal of clinical endocrinology and metabolism",
+        "fundstelle": "Abstract, Results, Acrophase und Time of nadir der gesunden Referenzgruppe",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19223520/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Keenan et al. (2004), Endogenous ACTH concentration-dependent drive of pulsatile cortisol secretion in the human, American journal of physiology. Endocrinology and metabolism",
+        "fundstelle": "Abstract, Ergebnispunkt 3, geschätzte Halbwertszeiten im menschlichen Blut",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15186998/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Saphier et al. (1992), A comparison of the clearance of ovine and human corticotrophin-releasing hormone (CRH) in man and sheep: a possible role for CRH-binding protein, The Journal of endocrinology",
+        "fundstelle": "Abstract, humanes CRH im menschlichen Plasma, Mittelwert und Standardfehler",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1319455/",
+        "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Timpl et al. (1998), Impaired stress response and reduced anxiety in mice lacking a functional corticotropin-releasing hormone receptor 1, Nature genetics",
+        "fundstelle": "Abstract, Expression in der Adenohypophyse und verminderte ACTH- und Corticosteronantwort im Mausmodell",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9620773/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Benjannet et al. (1991), PC1 and PC2 are proprotein convertases capable of cleaving proopiomelanocortin at distinct pairs of basic residues, Proceedings of the National Academy of Sciences",
+        "fundstelle": "Abstract, Prozessierung von Maus-POMC durch PC1 in Zelllinien einschließlich AtT-20",
+        "url": "https://doi.org/10.1073/pnas.88.9.3564",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Sebag und Hinkle (2009), Regions of melanocortin 2 (MC2) receptor accessory protein necessary for dual topology and MC2 receptor trafficking and signaling, The Journal of biological chemistry",
+        "fundstelle": "Abstract, Oberflächenexpression, ACTH-Bindung und cAMP-Antwort in CHO-Zellen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18981183/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Metherell et al. (2005), Mutations in MRAP, encoding a new interacting partner of the ACTH receptor, cause familial glucocorticoid deficiency type 2, Nature genetics",
+        "fundstelle": "Abstract, Humangenetik der ACTH-Resistenz und Interaktion von MRAP mit MC2R",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15654338/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Lin et al. (1995), Role of steroidogenic acute regulatory protein in adrenal and gonadal steroidogenesis, Science (New York, N.Y.)",
+        "fundstelle": "Abstract, funktionslose StAR-Varianten bei menschlicher lipoider Nebennierenhyperplasie",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7892608/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Tee et al. (2013), Varied Clinical Presentations of Seven Patients With Mutations in CYP11A1 Encoding the Cholesterol Side-Chain Cleavage Enzyme, P450scc, The Journal of Clinical Endocrinology and Metabolism",
+        "fundstelle": "Einleitung und Ergebnisse, StAR-abhängige Cholesterinzufuhr, erster enzymatischer Schritt und menschliche CYP11A1-Funktionsdefekte",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3565115/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Rone et al. (2012), Identification of a Dynamic Mitochondrial Protein Complex Driving Cholesterol Import, Trafficking, and Metabolism to Steroid Hormones, Molecular Endocrinology",
+        "fundstelle": "Einleitung, geschwindigkeitsbestimmender Transport zur inneren Mitochondrienmembran und StAR-Regulation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5416962/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Wang et al. (2000), Transcriptional regulation of human 11beta-hydroxylase (hCYP11B1), Endocrinology [humane NCI-H295R-Zelllinie]",
+        "fundstelle": "Abstract, Reaktionsprodukt und Reporterexperimente in humanen NCI-H295R-Zellen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11014212/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Schmidt et al. (2005), Glucocorticoid receptor blockade disinhibits pituitary-adrenal activity during the stress hyporesponsive period of the mouse, Endocrinology",
+        "fundstelle": "Abstract, Plasma-ACTH sowie POMC- und CRH-mRNA nach GR-Blockade in neonatalen Mäusen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15591147/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Hartmann et al. (2021), Mineralocorticoid receptors dampen glucocorticoid receptor sensitivity to stress via regulation of FKBP5, Cell reports [Mausversuche und Vergleich mit humanem Gewebe]",
+        "fundstelle": "Abstract, hippocampale Primärneurone und zelltypspezifische Rezeptor-Deletionen im Mausmodell",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34077736/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Dave-Sharma et al. (1998), Examination of genotype and phenotype relationships in 14 patients with apparent mineralocorticoid excess, The Journal of clinical endocrinology and metabolism",
+        "fundstelle": "Abstract, Cortisol-Inaktivierung durch 11β-HSD2, Humangenetik sowie Urinmetaboliten",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9661590/",
+        "abrufdatum": "2026-12-26"
+      }
+    ]
+  }
+}

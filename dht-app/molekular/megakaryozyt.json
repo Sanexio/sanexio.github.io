@@ -1,0 +1,238 @@
+{
+  "id": "megakaryozyt",
+  "titel": "Knochenmark · Megakaryozyt",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "megakaryozyt",
+      "name": "Megakaryozyt",
+      "praeparat_id": "knochenmark-haematopoese",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "MPL",
+        "ITGA2B",
+        "ITGB3"
+      ],
+      "funktion": "Bildet Blutplättchen aus Zytoplasmafortsätzen zur Sinusoidenbahn.",
+      "molekuel_ids": [
+        "MPL",
+        "itga2b",
+        "gp1ba",
+        "nfe2",
+        "tubb1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Plasmamembran",
+      "funktion": "Überträgt Thrombopoetinsignale mithilfe von JAK2 und unterstützt die Bildung der Megakaryozytenlinie.",
+      "zelltyp_ids": [
+        "megakaryozyt"
+      ],
+      "molekuel_ids": [
+        "MPL"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "MPL",
+      "name": "Thrombopoetinrezeptor",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "funktion": "Überträgt Thrombopoetinsignale mithilfe von JAK2 und unterstützt die Bildung der Megakaryozytenlinie.",
+      "lokalisation": "Plasmamembran",
+      "hgnc_symbol": "MPL",
+      "hgnc_id": "HGNC:7217",
+      "uniprot_id": "P40238",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "TPOR_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P40238.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P40238"
+    },
+    {
+      "id": "itga2b",
+      "name": "Integrin αIIb",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "Megakaryozyten bilden αIIb für den späteren Fibrinogenrezeptor der von ihnen abgeschnürten Thrombozyten.",
+      "hgnc_symbol": "ITGA2B",
+      "hgnc_id": "HGNC:6138",
+      "uniprot_id": "P08514",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "ITA2B_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P08514.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P08514"
+    },
+    {
+      "id": "gp1ba",
+      "name": "GPIbα",
+      "klasse": "Rezeptor",
+      "entitaet": "protein",
+      "lokalisation": "Plasmamembran",
+      "funktion": "Megakaryozyten bauen GPIbα in die Membran ihrer Prothrombozyten ein, damit daraus entstehende Thrombozyten Von-Willebrand-Faktor binden können.",
+      "hgnc_symbol": "GP1BA",
+      "hgnc_id": "HGNC:4439",
+      "uniprot_id": "P07359",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "GP1BA_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P07359.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/P07359"
+    },
+    {
+      "id": "nfe2",
+      "name": "NF-E2",
+      "klasse": "Transkriptionsfaktor",
+      "entitaet": "protein",
+      "lokalisation": "Zellkern",
+      "funktion": "NF-E2 steuert in reifen Megakaryozyten ein Transkriptionsprogramm für die Bildung und Freisetzung von Thrombozyten.",
+      "hgnc_symbol": "NFE2",
+      "hgnc_id": "HGNC:7780",
+      "uniprot_id": "Q16621",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "NFE2_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q16621.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q16621"
+    },
+    {
+      "id": "tubb1",
+      "name": "β1-Tubulin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "lokalisation": "Mikrotubuli",
+      "funktion": "β1-Tubulin bildet Mikrotubuli, die Prothrombozytenfortsätze des Megakaryozyten stützen und die spätere Plättchenform mitbestimmen.",
+      "hgnc_symbol": "TUBB1",
+      "hgnc_id": "HGNC:16257",
+      "uniprot_id": "Q9H4B7",
+      "quellen": [
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "TBB1_HUMAN · Funktion und humane Proteinreferenz",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9H4B7.json"
+        }
+      ],
+      "struktur_url": "https://alphafold.ebi.ac.uk/entry/Q9H4B7"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "zellantwort",
+      "name": "Megakaryozytendifferenzierung",
+      "rolle": "Das Rezeptorsignal begünstigt Wachstum und Differenzierung megakaryozytärer Vorläufer."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "hauptweg",
+      "name": "Thrombopoetin-abhängige Megakaryopoese",
+      "quellen": [
+        {
+          "werk": "Megakaryocyte Differentiation and Platelet Formation from Human Cord Blood-derived CD34+ Cells",
+          "fundstelle": "Humane Megakaryozytenreifung und Proplatelet-Bildung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5908394/"
+        },
+        {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P40238 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P40238.json"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "MPL",
+          "nach": "zellantwort",
+          "wirkung": "Das Rezeptorsignal begünstigt Wachstum und Differenzierung megakaryozytärer Vorläufer.",
+          "zellkontext": "Megakaryozyt"
+        }
+      ]
+    }
+  ],
+  "kinetik": [],
+  "lernprofil": {
+    "name_latein": "Megakaryocytus medullae ossium",
+    "herkunftsgewebe": "Große, bei Reife meist polyploide Zelle des Knochenmarks mit gelapptem Kern. Blutbildendes Mark ist bisher kein eigenes Gewebeprofil.",
+    "stoffwechselwege": [
+      {
+        "name": "Thrombopoetinsignal",
+        "beschreibung": "Bindung von Thrombopoetin an MPL aktiviert nachgeschaltete Kinasen wie JAK2.",
+        "quelle": {
+          "werk": "UniProtKB/Swiss-Prot",
+          "fundstelle": "P40238 · Function / humane Referenz",
+          "url": "https://rest.uniprot.org/uniprotkb/P40238.json"
+        }
+      },
+      {
+        "name": "Proplatelet-Bildung",
+        "beschreibung": "Das reife Zytoplasma bildet lange Fortsätze, aus denen Thrombozyten hervorgehen.",
+        "quelle": {
+          "werk": "Megakaryocyte Differentiation and Platelet Formation from Human Cord Blood-derived CD34+ Cells",
+          "fundstelle": "Humane Megakaryozytenreifung und Proplatelet-Bildung",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5908394/"
+        }
+      }
+    ],
+    "fragen": [
+      {
+        "id": "frage-1",
+        "stufe": "Erinnern",
+        "frage": "Wo liegt der typische reife Megakaryozyt?",
+        "antwort": "Im blutbildenden Knochenmark, häufig in der Nähe von Sinusoiden.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5908394/"
+      },
+      {
+        "id": "frage-2",
+        "stufe": "Erinnern",
+        "frage": "Welches Signalprotein bindet an MPL?",
+        "antwort": "Thrombopoetin.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P40238.json"
+      },
+      {
+        "id": "frage-3",
+        "stufe": "Verstehen",
+        "frage": "Wie entsteht die Polyploidie während der Megakaryozytenreifung?",
+        "antwort": "Durch DNA-Replikations- und Endomitosezyklen ohne vollständige Zellteilung.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5908394/"
+      },
+      {
+        "id": "frage-4",
+        "stufe": "Verstehen",
+        "frage": "Aus welchem Zellbestandteil werden Thrombozyten gebildet?",
+        "antwort": "Aus Zytoplasmafortsätzen des Megakaryozyten.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5908394/"
+      },
+      {
+        "id": "frage-5",
+        "stufe": "Anwenden",
+        "frage": "Warum enthalten die gebildeten Thrombozyten trotz des polyploiden Ursprungs keinen Zellkern?",
+        "antwort": "Sie gehen aus den Zytoplasmafortsätzen hervor. Der polyploide Kern bleibt im Megakaryozyten.",
+        "beleg": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5908394/"
+      },
+      {
+        "id": "frage-6",
+        "stufe": "Anwenden",
+        "frage": "Welcher Teil der Blutbildung ist durch gestörte Thrombopoetin-MPL-Signale direkt betroffen?",
+        "antwort": "Die Vermehrung und Differenzierung der megakaryozytären Linie.",
+        "beleg": "https://rest.uniprot.org/uniprotkb/P40238.json"
+      }
+    ]
+  }
+}
