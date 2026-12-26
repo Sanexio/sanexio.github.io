@@ -9,7 +9,30 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Merkel-Komplexe (SA I) signalisieren anhaltenden Druck und Kanten. Meissner-Körperchen (FA I) reagieren auf Bewegung und langsameres Flattern. Pacini-Körperchen (FA II) sind auf schnelle Vibration empfindlich. SA-II-Afferenzen reagieren anhaltend auf Hautdehnung und werden klassisch Ruffini-Endigungen zugeordnet.",
   "formel": "Mechanischer Reiz → Entladung taktiler Afferenzen → zentrale Auswertung",
-  "einordnung": "Schnell und langsam adaptierend beschreibt die Antwort auf einen gehaltenen Reizsprung. Die gemessenen Zeitkonstanten unten beschreiben die Schwellenverschiebung unter andauernder Vibration. Beide Versuche erfassen unterschiedliche Vorgänge.",
+  "einordnung": "Für die unbehaarte Haut einer menschlichen Hand schätzten Johansson und Vallbo rund 17.000 niedrigschwellige taktile Einheiten. In ihrer Medianus-Mikroneurografie an wachen Menschen verteilten sich die 334 erfassten Einheiten auf SA I (25,1 %), SA II (19,2 %), RA I (42,8 %) und RA II (12,9 %).\n\nBeim statischen Zweipunkttest mit einer Prüfscheibe lagen die ortsbezogenen Mittelwerte bei gesunden Erwachsenen in einer indischen Stichprobe an den Fingerkuppen bei 2,78–3,50 mm und in der mittleren Handfläche bei 5,39–7,13 mm. In immunhistologisch untersuchten Schnitten unbehaarter menschlicher Fingerhaut nahm die Dichte der Meissner-Körperchen über die Altersgruppen hinweg signifikant ab.",
+  "einordnung_quellen": [
+    {
+      "werk": "Johansson und Vallbo (1979), Tactile sensibility in the human hand: relative and absolute densities of four types of mechanoreceptive units in glabrous skin",
+      "fundstelle": "Tab. 1 · Stichprobenanteile; Discussion · geschätzte Gesamtzahl",
+      "url": "https://doi.org/10.1113/jphysiol.1979.sp012619",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "The Normal Static Two-Point Discrimination in the Palmar Aspect of Hand in Adults and Children in a Sample Indian Population (2024)",
+      "fundstelle": "Abstract, Methods und Results · Prüfscheibe und ortsbezogene Mittelwerte bei Erwachsenen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11436338/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "García-Piqueras et al. (2019), Ageing of the somatosensory system at the periphery: age-related changes in cutaneous mechanoreceptors",
+      "fundstelle": "Results · Ageing of digital Meissner’s corpuscles, Abb. 1 · immunhistologische Dichtebestimmung",
+      "url": "https://doi.org/10.1111/joa.12983",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    }
+  ],
   "messwerte": [
     {
       "id": "saii-reizdauer",

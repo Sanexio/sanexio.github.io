@@ -11,13 +11,34 @@
   "kinetik": "mol13Calculations.keratin-ortskurve",
   "begruendung": "Die vereinfachte Richtungsantwort kippt am gewählten Kalzium-Arbeitspunkt. mol13Calculations.keratin-ortskurve in kinetik.js liefert die dazu verglichenen Zustände. Die endokrine PTH-Kennlinie verläuft in vivo stetig.",
   "formel": "PTH-Richtung = Signal unterhalb − Signal oberhalb · Calcitriol- und Phosphaturie-Antrieb unterhalb · Calcitonin-Gegenrichtung oberhalb",
-  "einordnung": "Die Phosphorposition gibt an, wo der eingegebene Phosphatwert innerhalb des Referenzintervalls für menschliches Serum liegt (als Phosphor 2,5–4,5 mg/dL). Sie beschreibt die Lage zwischen den Grenzen. Die gegenläufigen Darm- und Nierenwirkungen gehen in diese Anzeige nicht ein.",
+  "einordnung": "Für einen Erwachsenen mit rund 70 kg Körpergewicht wird der Gesamtkalziumbestand auf etwa 1.000 g geschätzt. Den größten Teil speichert das Skelett. Etwa 40 % des Kalziums im menschlichen Serum sind proteingebunden, überwiegend an Albumin. Endotext nennt für Gesamtserumkalzium 8,5–10,5 mg/dL und für Serumphosphat, als Phosphor angegeben, 2,5–4,5 mg/dL. Das Mayo-Referenzintervall für direkt gemessenes ionisiertes Kalzium im Serum von 24- bis 97-Jährigen beträgt 4,57–5,43 mg/dL.\n\nDie beispielhafte Tagesbilanz in Endotext beschreibt bei 1.000 mg Nahrungskalzium rund 200 mg intestinale Nettoaufnahme. Die Nieren filtrieren dabei rund 10 g Kalzium pro Tag und scheiden rund 200 mg im Urin aus. Der überwiegende Teil der filtrierten Last wird tubulär rückresorbiert.",
   "einordnung_quellen": [
     {
+      "werk": "Calcium Homeostasis and Disorders: An Integrated Clinical and Laboratory Approach",
+      "fundstelle": "Physiology · geschätzter Körperbestand, Skelettspeicher und proteingebundene Serumfraktion",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557683/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
       "werk": "Endotext, Calcium and Phosphate Homeostasis",
-      "fundstelle": "S. 9, Phosphorus Metabolism und Tab. 13, Referenzintervall für humanes Blutphosphat, gemessen als Phosphor",
-      "url": "https://www.endotext.org/wp-content/uploads/pdfs/calcium-and-phosphate-homeostasis.pdf#page=9",
-      "abrufdatum": "2026-12-25",
+      "fundstelle": "Calcium Metabolism und Phosphorus Metabolism · Referenzintervalle im menschlichen Serum",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279023/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Mayo Clinic Laboratories, Calcium, Ionized, Serum (CAI)",
+      "fundstelle": "Reference Values und Method Description · ionenselektive Elektrode, Serum und Altersgruppe",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/8378",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Endotext, Approach to Hypercalcemia",
+      "fundstelle": "Calcium Homeostasis · Abb. 1 und begleitender Text zur typischen Tagesbilanz",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279129/",
+      "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
     }
   ],

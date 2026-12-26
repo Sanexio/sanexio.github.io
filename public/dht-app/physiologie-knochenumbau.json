@@ -10,7 +10,51 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Knochenresorption und Neubildung sind am Umbauort gekoppelt. Mechanische Reize beeinflussen die lokale Architektur.",
   "formel": "Mikroschaden → Resorption → Matrixneubildung → Mineralisierung",
-  "einordnung": "Zeitwerte beziehen sich auf einen lokalen Umbauort im erwachsenen Knochen. Modellierung verändert unter anderem unter mechanischer Belastung die Form. Die systemische Mineralregulation ist in Kalzium-Phosphat enthalten.",
+  "einordnung": "Im erwachsenen menschlichen Skelett werden schätzungsweise 25–28 % der Spongiosa und 3–5 % der Kortikalis pro Jahr umgebaut. An einem lokalen Umbauort dauert die Resorption nach histomorphometrischen Daten etwa 30–40 Tage, die anschließende Knochenformation rund 150 Tage. Für einzelne menschliche Osteoklasten und Osteoblasten nennt die Literatur geschätzte Lebensdauern von bis zu 25 bzw. 200 Tagen. Osteozyten machen mehr als 90 % der Zellen des adulten Skeletts aus.\n\nIn der longitudinalen Fels-Studie lag das geschätzte Maximum von Knochenmineralgehalt und flächenbezogener Dichte in der Ganzkörper-DXA bei weißen Frauen und Männern zwischen Anfang und Ende der Zwanziger, bei Frauen früher. In der SWAN-Kohorte sank die mittels DXA erfasste Knochendichte vom zweiten bis zum fünften Jahr nach der letzten Menstruation an Lendenwirbelsäule und Schenkelhals um rund 1,1 % pro Jahr.",
+  "einordnung_quellen": [
+    {
+      "werk": "Hart et al., Biological basis of bone strength: anatomy, physiology and measurement",
+      "fundstelle": "Bone remodelling, S. 9 der PDF-Fassung · geschätzte Jahresraten für beide Kompartimente im adulten Skelett",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7493450/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Eriksen, Cellular mechanisms of bone remodeling",
+      "fundstelle": "The remodeling cycle, Abb. 1 · histomorphometrische Phasendauern am lokalen Umbauort",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3028072/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Genetics of Aging Bone",
+      "fundstelle": "Absatz zu Lebensdauern im menschlichen Knochen · Obergrenzen für Osteoklasten und Osteoblasten",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948189/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Bone remodeling: an operational process ensuring survival and bone mechanical competence",
+      "fundstelle": "Abschnitt zu Osteozyten · Anteil an den Knochenzellen des adulten Skeletts",
+      "url": "https://www.nature.com/articles/s41413-022-00219-8",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Peak bone mass and patterns of change in total bone mineral density and bone mineral contents from childhood into young adulthood",
+      "fundstelle": "Abstract, Conclusions · modellierte Maxima aus longitudinaler Ganzkörper-DXA der Fels-Studie",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4402109/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Faster Lumbar Spine Bone Loss in Midlife Predicts Subsequent Fracture Independent of Starting Bone Mineral Density",
+      "fundstelle": "Einleitung und Methods · jährliche DXA-Verlustraten in der frühen Postmenopause der SWAN-Kohorte",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8208668/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    }
+  ],
   "rueckwirkung": [
     "− Erneuerte Matrix und angepasste Geometrie reduzieren lokale Schadens- und Dehnungsreize bei vergleichbarer Last."
   ],

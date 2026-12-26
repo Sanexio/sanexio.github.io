@@ -9,7 +9,51 @@
   "beziehungsart": "Schwellenantwort",
   "begruendung": "Kompakter Knochen ist anisotrop. Zug, Druck, Biegung und Torsion belasten die Knochenstruktur unterschiedlich. Bei Biegung entstehen auf gegenüberliegenden Seiten Zug- und Druckspannungen.",
   "formel": "Axiale Nennspannung im Materialversuch · σ = F/A",
-  "einordnung": "Im Sinne des Wolffschen Gesetzes passt sich Knochen über Umbau an wiederkehrende mechanische Beanspruchung an. Frakturgrenzen hängen unter anderem von Querschnitt, Lastverteilung, Belastungsgeschwindigkeit und Materialzustand ab. Die Probenfestigkeiten illustrieren die Richtungsabhängigkeit der Bruchschwelle.",
+  "einordnung": "An hydratisierten Kortikalisproben aus dem Femurschaft menschlicher Körperspender von 46–99 Jahren ergaben monotone einachsige Längsversuche unter Zug einen Elastizitätsmodul von 18,16 ± 1,88 GPa und eine maximale Spannung von 92,95 ± 10,07 MPa. Unter Druck waren es 18,97 ± 1,84 GPa und 153,59 ± 21,63 MPa (Mittelwerte ± Standardabweichung).\n\nAn einzelnen Trabekeln aus menschlichen Humerusköpfen ergaben Biegeversuch und Finite-Elemente-Auswertung Elastizitätsmoduln von 829–3.396 MPa. Die Spanne beschreibt einzelne Knochenbälkchen. Als Größenordnung für poröse menschliche Spongiosaproben werden scheinbare Moduln von 10–3.000 MPa angegeben.\n\nFür Kortikalis werden als ungefähre Volumenanteile 35–45 % Mineral, 35–45 % Typ-I-Kollagen und 15–25 % Wasser angegeben. In der NMR-Messreihe an sechs menschlichen Femurschaftproben lag der geschätzte Wasseranteil bei 17,3–35,6 Vol.-%. Bei längs zur Schaftachse geführten Rissversuchen an menschlicher Humeruskortikalis sank die Zähigkeit bei Rissbeginn laut Altersregression zwischen 40 und 100 Jahren um etwa 40 %.",
+  "einordnung_quellen": [
+    {
+      "werk": "Mirzaali et al. (2016), Mechanical properties of cortical bone and their relationships with age, gender, composition and microindentation properties in the elderly",
+      "fundstelle": "Methods · Proben und Makroversuche; Tab. 3 · E₀ und maximale Spannung in Zug und Druck",
+      "url": "https://doi.org/10.1016/j.bone.2015.11.018",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Determination of E-modulus of cancellous bone derived from human humeri and validation of plotted single trabeculae (2022)",
+      "fundstelle": "Abstract · Methods und Results, Einzeltrabekel",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35855729/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Morgan, Unnikrisnan und Hussein (2018), Bone Mechanical Properties in Healthy and Diseased States",
+      "fundstelle": "Trabecular Bone · Macroscopic Behavior, Literaturspanne für den scheinbaren Modul menschlicher Spongiosaproben",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6053074/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Granke, Does und Nyman (2015), The Role of Water Compartments in the Material Properties of Cortical Bone",
+      "fundstelle": "Introduction · ungefähre Volumenanteile aus der Literatur",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4526331/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Horch et al. (2010), Characterization of 1H NMR Signal in Human Cortical Bone for Magnetic Resonance Imaging",
+      "fundstelle": "Methods · Human cortical bone preparation; Discussion · geschätzte Wasservolumenfraktionen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2933073/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Nalla et al. (2004), Effect of aging on the toughness of human cortical bone: evaluation by R-curves",
+      "fundstelle": "Methods · menschliche Humerusschäfte und Längsrisse; Discussion und Abb. 2a · Altersregression für Rissinitiierung",
+      "url": "https://doi.org/10.1016/j.bone.2004.07.016",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    }
+  ],
   "messwerte": [
     {
       "id": "zugfestigkeit-quer",

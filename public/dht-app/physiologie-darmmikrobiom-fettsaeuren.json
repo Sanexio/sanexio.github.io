@@ -9,25 +9,28 @@
   "beziehungsart": "Zeitkurve",
   "begruendung": "Darmmikroben fermentieren Ballaststoffe und resistente Stärke, die im Dünndarm der Verdauung entgehen. Dabei entstehen unter anderem Acetat, Propionat und Butyrat.",
   "formel": "Fermentierbares Substrat → Acetat, Propionat, Butyrat → Aufnahme und Verwertung durch den Wirt",
-  "einordnung": "In menschlichen Autopsieproben lag die Gesamtkonzentration kurzkettiger Fettsäuren im Lumen im Mittel bei 131 mmol/kg Darminhalt im Zäkum und bei 80 mmol/kg im absteigenden Kolon. Bei isolierten Kolonozyten aus menschlichen Operationsproben entfielen mit 10 mmol/L Butyrat als einzigem zugesetztem Substrat 73 % der Sauerstoffaufnahme im aufsteigenden und 75 % im absteigenden Kolon auf Butyrat. Bei isolierten Rattenkolonozyten waren es mit 10 mmol/L Butyrat allein 86 %. Der Anteil am menschlichen Energiebedarf der Kolonozyten in vivo bleibt damit offen.",
+  "einordnung": "In menschlichen Autopsieproben ergab die Gas-Flüssig-Chromatographie eine mittlere Gesamtkonzentration kurzkettiger Fettsäuren von 131 mmol/kg Darminhalt im Zäkum und 80 mmol/kg im absteigenden Kolon. Im Plasma aus postmortal gewonnenem Blut lagen die Gesamtmittelwerte bei 375 µmol/L in der Pfortader, 148 µmol/L in der Lebervene und 79 µmol/L in einer peripheren Vene.\n\nMcNeil schätzte anhand der Literatur zur Dickdarmfermentation und Verwertung ihrer Produkte einen Beitrag von 5–10 % zum menschlichen Gesamtenergiebedarf. Bei isolierten Kolonozyten aus menschlichen Operationsproben entfielen mit Butyrat als einzigem zugesetztem Substrat 73 % der Sauerstoffaufnahme im aufsteigenden und 75 % im absteigenden Kolon auf Butyrat. Der Anteil am Energiebedarf menschlicher Kolonozyten in vivo bleibt anhand dieser Messung offen.",
   "einordnung_quellen": [
     {
       "werk": "Cummings et al. (1987), Short chain fatty acids in human large intestine, portal, hepatic and venous blood",
-      "fundstelle": "Abstract · Gesamtkonzentration in menschlichem Zäkum und absteigendem Kolon, Darminhalt aus Autopsieproben",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/3678950/",
-      "abrufdatum": "2026-12-25"
+      "fundstelle": "Abstract und Methods, S. 1221–1222 · Gas-Flüssig-Chromatographie des Darminhalts und Gesamtkonzentrationen in menschlichem venösem Plasma aus Autopsieproben",
+      "url": "https://gut.bmj.com/content/28/10/1221",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "McNeil (1984), The contribution of the large intestine to energy supplies in man",
+      "fundstelle": "Abstract · Literaturabschätzung des Beitrags zum menschlichen Energiebedarf",
+      "url": "https://doi.org/10.1093/ajcn/39.2.338",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
     },
     {
       "werk": "Roediger (1980), Role of anaerobic bacteria in the metabolic welfare of the colonic mucosa in man",
-      "fundstelle": "Summary und Methods, S. 793–794 · isolierte menschliche Kolonozyten aus Operationsproben, Inkubation mit Butyrat als einzigem zugesetztem Substrat",
+      "fundstelle": "Summary und Methods, S. 793–794 · Sauerstoffaufnahme isolierter humaner Kolonozyten aus Operationsproben",
       "url": "https://doi.org/10.1136/gut.21.9.793",
-      "abrufdatum": "2026-12-25"
-    },
-    {
-      "werk": "Roediger (1982), Utilization of nutrients by isolated epithelial cells of the rat colon",
-      "fundstelle": "Abstract · isolierte Rattenkolonozyten, Inkubation mit Butyrat als einzigem zugesetztem Substrat",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/7084619/",
-      "abrufdatum": "2026-12-25"
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
     }
   ],
   "messwerte": [

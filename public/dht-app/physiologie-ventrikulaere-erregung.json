@@ -17,25 +17,35 @@
   "beziehungsart": "Zeitdifferenz",
   "begruendung": "Die Differenz der lokalen APD₈₀-Werte beschreibt den Unterschied der Repolarisationsdauer zwischen innerer und äußerer Schicht im Präparat. Der Vergleichsabstand zieht die gemessene innere APD₈₀ vom gewählten Reizintervall ab.",
   "formel": "ΔAPD₈₀ = APD₈₀(innen) − APD₈₀(außen) | Vergleichsabstand = Reizintervall − Labor-APD₈₀(innen)",
-  "einordnung": "In isolierten, perfundierten menschlichen Herzen begann die Kammererregung links an mehreren endokardnahen Stellen und breitete sich durch das Arbeitsmyokard zum Epikard aus. Bei Menschen mit normalem QRS unter offener Herzoperation erschien die erste epikardiale Erregungsfront am vorderen rechten Ventrikel, 7–25 ms nach QRS-Beginn. Die letzten epikardialen Messstellen lagen in basalen Segmenten und wurden nach 63–96 ms erreicht.\n\nIm optisch kartierten, koronarperfundierten Keil aus der posterolateralen linken Kammerwand nichtinsuffizienter menschlicher Herzen betrug die mittlere APD₈₀ bei 2000 ms Reizintervall in der mittleren Wandschicht 455 ± 20 ms (Mittelwert ± Standardfehler). Dieser Messwert liegt zwischen den beiden in der Kette verglichenen Wandlagen.",
+  "einordnung": "In digitalen 12-Kanal-EKGs aus der brasilianischen Primärversorgung lagen die Referenzperzentile (2.–98. Perzentil) bei 30–39-jährigen Erwachsenen für die QRS-Dauer bei 78–114 ms für Männer und 72–108 ms für Frauen. Für das nach Fridericia korrigierte QT-Intervall lagen sie bei 371–443 ms für Männer und 382–454 ms für Frauen.\n\nBei der Elektrodenkartierung isolierter, perfundierter menschlicher Herzen lag die jeweils späteste gemessene ventrikuläre Aktivierung in fünf Herzen 62–80 ms nach Beginn des linksventrikulären Hohlraumpotenzials. Bei Menschen mit normalem QRS unter offener Herzoperation erschien die erste epikardiale Erregungsfront am vorderen rechten Ventrikel 7–25 ms nach QRS-Beginn. Die letzten epikardialen Messstellen lagen in basalen Segmenten und wurden nach 63–96 ms erreicht.\n\nIn optisch kartierten linksventrikulären Keilpräparaten menschlicher Spenderherzen betrug die mittlere Aktionspotenzialdauer bei endokardialer Stimulation mit 1 Hz subendokardial 360 ms, subepikardial 317 ms. Die Aktivierung durch die Wand dauerte im Mittel 32 ms. Die Streuung der Repolarisationszeit zwischen diesen Wandlagen betrug im Mittel 15 ms bei einer Differenz der Aktionspotenzialdauern von 42 ms.",
   "einordnung_quellen": [
     {
+      "werk": "Palhares et al. (2017), Normal limits of the electrocardiogram derived from a large database of Brazilian primary care patients",
+      "fundstelle": "Methods · digitales 12-Kanal-EKG; Tab. 4 · 2. und 98. Perzentil, Altersgruppe 30–39, Overall QRS Duration und QTc Fridericia",
+      "url": "https://doi.org/10.1186/s12872-017-0572-8",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
+    },
+    {
       "werk": "Durrer et al. (1970), Total Excitation of the Isolated Human Heart",
-      "fundstelle": "Abstract · endokardnahe Initialareale und Ausbreitung zum Epikard in isolierten perfundierten menschlichen Herzen",
-      "url": "https://www.ahajournals.org/doi/pdf/10.1161/01.cir.41.6.899#page=1",
-      "abrufdatum": "2026-12-25"
+      "fundstelle": "Methods und Abb. 1 · intramurale Elektrodenkartierung und Zeitnullpunkt; Discussion, Validity of Methods, S. 909 · fünf späteste Aktivierungszeiten",
+      "url": "https://doi.org/10.1161/01.cir.41.6.899",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
     },
     {
       "werk": "Wyndham et al. (1979), Epicardial Activation of the Intact Human Heart without Conduction Defect",
-      "fundstelle": "Abstract · zeitliche und räumliche Abfolge der epikardialen Aktivierung bei Menschen mit normalem QRS während offener Herzoperation",
+      "fundstelle": "Abstract · Beginn und späteste epikardiale Aktivierung während offener Herzoperation",
       "url": "https://pubmed.ncbi.nlm.nih.gov/758108/",
-      "abrufdatum": "2026-12-25"
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
     },
     {
-      "werk": "Glukhov et al. (2010), Transmural Dispersion of Repolarization in Failing and Nonfailing Human Ventricle",
-      "fundstelle": "Abstract, Statistical Analysis und Abb. 3 · APD₈₀ der mittleren Wandschicht in nichtinsuffizienten humanen linksventrikulären Keilpräparaten",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2842469/",
-      "abrufdatum": "2026-12-25"
+      "werk": "Boukens et al. (2015), Transmural APD gradient synchronizes repolarization in the human left ventricular wall",
+      "fundstelle": "Abstract, Results und Abb. 1F · optische Kartierung bei 1 Hz und Vergleich von Aktivierung, APD und Repolarisationszeit",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4571834/",
+      "abrufdatum": "2026-12-26",
+      "spezies": "Mensch"
     }
   ],
   "rueckwirkung": [

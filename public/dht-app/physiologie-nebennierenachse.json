@@ -184,7 +184,7 @@
   ],
   "molekularkette": {
     "label": "Cortisolsekretion beim ACTH-Pulsanstieg",
-    "einordnung": "Die Kette berechnet die statische Cortisolantwort beim Pulsanstieg mit Gruppenmitteln gesunder menschlicher Kontrollen aus Roelfsema et al. Der ACTH-Arbeitspunkt von 18 ng/L ist der Median der individuellen nächtlichen Plasma-Mittelwerte gesunder Erwachsener bei Veldhuis et al. Die Ergebnisspanne entsteht durch Einsetzen der beobachteten ACTH-Spannweite in diese Kurve. Sie beschreibt die Modellantwort auf diese Eingaben. Im Nucleus paraventricularis des Hypothalamus setzen parvozelluläre Neurone CRH und AVP an der Eminentia mediana in den hypophysären Pfortaderplexus frei. CRH stimuliert kortikotrope Zellen der Pars distalis zur ACTH-Sekretion, AVP verstärkt den Reiz. Hypothalamus, Pfortaderplexus und Adenohypophyse bestimmen damit den ACTH-Eingang. Einzelanteile von CRH und AVP an der berechneten Cortisolrate sind nicht belegt. Cortisol hemmt die hypothalamische CRH- und die hypophysäre ACTH-Freisetzung. Diese Rückkopplung auf beiden Ebenen sowie Pulsverzögerung, Erholungsphase und Abbau liegen außerhalb der statischen Rechnung. In beiden Nebennieren bilden die Zellen der Zona fasciculata den Hauptort der ACTH-abhängigen Cortisolproduktion. Die Zona glomerulosa liefert vorwiegend Aldosteron unter Angiotensin-II- und Kaliumkontrolle. Die Zona reticularis bildet unter ACTH vorwiegend Androgenvorstufen. In menschlichen Nebennierenschnitten wurde CYP11B1 in Fasciculata und Reticularis nachgewiesen. Die Immunfärbung quantifiziert keinen Sekretionsanteil. Die Aufteilung auf linke und rechte Nebenniere, einzelne Zellen und Rindenzonen ist für die Modellantwort nicht belegt. Das Nebennierenmark bildet Katecholamine und hat in der Rechnung keinen eigenen Term. Bei gesunden Erwachsenen lag der Gipfel des 24-Stunden-Serumcortisolprofils bei 08:32 Uhr, der Tiefpunkt bei 00:18 Uhr. Aus seriellen Blutproben gesunder Menschen wurden Halbwertszeiten von 20 ± 1,3 min für endogenes ACTH und 49 ± 2,4 min für Gesamtcortisol geschätzt (Mittelwert ± Standardfehler). Für verabreichtes humanes CRH betrug die im menschlichen peripheren Plasma bestimmte Halbwertszeit 30,5 ± 3,3 min (Mittelwert ± Standardfehler). Die CRH-Messung liefert keine Halbwertszeit im Pfortaderplexus.",
+    "einordnung": "Die Kette berechnet die statische Cortisolantwort beim Pulsanstieg mit Gruppenmitteln gesunder menschlicher Kontrollen aus Roelfsema et al. Der ACTH-Arbeitspunkt von 18 ng/L ist der Median der individuellen nächtlichen Plasma-Mittelwerte gesunder Erwachsener bei Veldhuis et al. Die Ergebnisspanne entsteht durch Einsetzen der beobachteten ACTH-Spannweite in diese Kurve. Sie beschreibt die Modellantwort auf diese Eingaben. Im Nucleus paraventricularis des Hypothalamus setzen parvozelluläre Neurone CRH und AVP an der Eminentia mediana in den hypophysären Pfortaderplexus frei. CRH stimuliert kortikotrope Zellen der Pars distalis zur ACTH-Sekretion, AVP verstärkt den Reiz. Hypothalamus, Pfortaderplexus und Adenohypophyse bestimmen damit den ACTH-Eingang. Einzelanteile von CRH und AVP an der berechneten Cortisolrate sind nicht belegt. Cortisol hemmt die hypothalamische CRH- und die hypophysäre ACTH-Freisetzung. Diese Rückkopplung auf beiden Ebenen sowie Pulsverzögerung, Erholungsphase und Abbau liegen außerhalb der statischen Rechnung. In beiden Nebennieren bilden die Zellen der Zona fasciculata den Hauptort der ACTH-abhängigen Cortisolproduktion. Die Zona glomerulosa liefert vorwiegend Aldosteron unter Angiotensin-II- und Kaliumkontrolle. Die Zona reticularis bildet unter ACTH vorwiegend Androgenvorstufen. In menschlichen Nebennierenschnitten wurde CYP11B1 in Fasciculata und Reticularis nachgewiesen. Die Immunfärbung quantifiziert keinen Sekretionsanteil. Die Aufteilung auf linke und rechte Nebenniere, einzelne Zellen und Rindenzonen ist für die Modellantwort nicht belegt. Das Nebennierenmark bildet Katecholamine und hat in der Rechnung keinen eigenen Term. Bei gesunden Erwachsenen lag der Gipfel des 24-Stunden-Serumcortisolprofils bei 08:32 Uhr, der Tiefpunkt bei 00:18 Uhr. Aus seriellen Blutproben gesunder Menschen wurden Halbwertszeiten von 20 ± 1,3 min für endogenes ACTH und 49 ± 2,4 min für Gesamtcortisol geschätzt (Mittelwert ± Standardfehler). Für verabreichtes humanes CRH betrug die im menschlichen peripheren Plasma bestimmte Halbwertszeit 30,5 ± 3,3 min (Mittelwert ± Standardfehler). Die CRH-Messung liefert keine Halbwertszeit im Pfortaderplexus.\n\nIn kortikotropen Zellen der Adenohypophyse vermittelt CRHR1 den stimulierenden CRH-Eingang. Mäuse ohne CRHR1 setzten bei Stress weniger ACTH und Corticosteron frei (Timpl et al.). Die Prohormonkonvertase PC1/3 spaltet POMC zu ACTH, experimentell in der murinen kortikotropen Hypophysenzelllinie AtT-20 belegt (Benjannet et al.). Diese Befunde stützen die Rolle der kortikotropen Zelle als Lieferantin des ACTH-Signals. Ein Anteil einzelner kortikotroper Zellen oder von CRHR1 an der modellierten menschlichen Cortisolrate ist nicht bestimmt.\n\nIn der Zona fasciculata nimmt MC2R das ACTH-Signal auf. MRAP unterstützt den Transport des Rezeptors zur Zelloberfläche und ermöglicht ACTH-Bindung und Signalübertragung. Das zeigen Rezeptorexpression, Radioligandbindung und cAMP-Messung in CHO-Zellen des Chinesischen Hamsters (Sebag und Hinkle). Beim Menschen belegt familiärer Glukokortikoidmangel durch MRAP-Varianten die Bedeutung dieses Schritts für die ACTH-Antwort (Metherell et al.). StAR vermittelt den akut geschwindigkeitsbestimmenden Cholesterintransport zur inneren Mitochondrienmembran. Dort katalysiert CYP11A1 mit der Bildung von Pregnenolon den ersten enzymatischen Schritt der Steroidbiosynthese. Funktionsverluste beider Proteine können beim Menschen die Steroidproduktion einschränken (Lin et al., Tee et al.). CYP11B1 katalysiert den letzten Schritt von 11-Desoxycortisol zu Cortisol. In der humanen Nebennierenrinden-Zelllinie NCI-H295R zeigten Reporterexperimente eine unterschiedliche Transkriptionsregulation von CYP11B1 und dem Aldosteronsynthase-Gen CYP11B2 (Wang et al.). Die Zellversuche und die Humangenetik belegen Funktionen, liefern aber keine separaten Anteile dieser Schritte an der Ganzorgan-Sekretionsrate.\n\nDer Glukokortikoidrezeptor vermittelt die bremsende Rückkopplung. Seine Blockade erhöhte bei neonatalen Mäusen nach maternaler Deprivation Plasma-ACTH sowie die Expression von POMC in der Adenohypophyse und von CRH im Nucleus paraventricularis (Schmidt et al.). Das FKBP5-Genprodukt FKBP51 moduliert die Empfindlichkeit des Glukokortikoidrezeptors. In Mausversuchen mit regionen- und zelltypspezifischen Rezeptor-Deletionen sowie in hippocampalen Primärneuronen war FKBP5 an der Regulation dieser Empfindlichkeit beteiligt (PMID 34077736). Der Anteil von FKBP5 an der menschlichen Rückkopplung ist damit nicht quantifiziert. Im renalen Zielgewebe schützt 11β-HSD2 den Mineralokortikoidrezeptor, indem sie Cortisol zu Cortison inaktiviert. Befunde bei Menschen mit HSD11B2-Defekten und Messungen von Cortisol- und Cortisonmetaboliten im Urin stützen diese Schutzfunktion (PMID 9661590). Die renale Inaktivierung liegt der berechneten adrenalen Sekretionsrate zeitlich nach.",
     "messwerte": [
       {
         "id": "acth",
@@ -614,6 +614,72 @@
         "fundstelle": "Abstract, humanes CRH im menschlichen Plasma, Mittelwert und Standardfehler",
         "url": "https://pubmed.ncbi.nlm.nih.gov/1319455/",
         "abrufdatum": "2026-12-25"
+      },
+      {
+        "werk": "Timpl et al., Impaired stress response and reduced anxiety in mice lacking a functional corticotropin-releasing hormone receptor 1",
+        "fundstelle": "Abstract, Expression in der Adenohypophyse und verminderte ACTH- und Corticosteronantwort im Mausmodell",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9620773/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Benjannet et al., PC1 and PC2 are proprotein convertases capable of cleaving proopiomelanocortin at distinct pairs of basic residues",
+        "fundstelle": "Abstract, Prozessierung von Maus-POMC durch PC1 in Zelllinien einschließlich AtT-20",
+        "url": "https://doi.org/10.1073/pnas.88.9.3564",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Sebag und Hinkle, Regions of melanocortin 2 receptor accessory protein necessary for dual topology and MC2 receptor trafficking and signaling",
+        "fundstelle": "Abstract, Oberflächenexpression, ACTH-Bindung und cAMP-Antwort in CHO-Zellen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18981183/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Metherell et al., Mutations in MRAP cause familial glucocorticoid deficiency type 2",
+        "fundstelle": "Abstract, Humangenetik der ACTH-Resistenz und Interaktion von MRAP mit MC2R",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15654338/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Lin et al., Role of steroidogenic acute regulatory protein in adrenal and gonadal steroidogenesis",
+        "fundstelle": "Abstract, funktionslose StAR-Varianten bei menschlicher lipoider Nebennierenhyperplasie",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7892608/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Tee et al., Varied Clinical Presentations of Seven Patients With Mutations in CYP11A1",
+        "fundstelle": "Einleitung und Ergebnisse, StAR-abhängige Cholesterinzufuhr, erster enzymatischer Schritt und menschliche CYP11A1-Funktionsdefekte",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3565115/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Identification of a Dynamic Mitochondrial Protein Complex Driving Cholesterol Import, Trafficking, and Metabolism to Steroid Hormones",
+        "fundstelle": "Einleitung, geschwindigkeitsbestimmender Transport zur inneren Mitochondrienmembran und StAR-Regulation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5416962/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Wang et al., Transcriptional regulation of human 11beta-hydroxylase (hCYP11B1)",
+        "fundstelle": "Abstract, Reaktionsprodukt und Reporterexperimente in humanen NCI-H295R-Zellen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11014212/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Schmidt et al., Glucocorticoid receptor blockade disinhibits pituitary-adrenal activity during the stress hyporesponsive period of the mouse",
+        "fundstelle": "Abstract, Plasma-ACTH sowie POMC- und CRH-mRNA nach GR-Blockade in neonatalen Mäusen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15591147/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Mineralocorticoid receptors dampen glucocorticoid receptor sensitivity to stress via regulation of FKBP5",
+        "fundstelle": "Abstract, hippocampale Primärneurone und zelltypspezifische Rezeptor-Deletionen im Mausmodell",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34077736/",
+        "abrufdatum": "2026-12-26"
+      },
+      {
+        "werk": "Examination of genotype and phenotype relationships in 14 patients with apparent mineralocorticoid excess",
+        "fundstelle": "Abstract, Cortisol-Inaktivierung durch 11β-HSD2, Humangenetik sowie Urinmetaboliten",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9661590/",
+        "abrufdatum": "2026-12-26"
       }
     ]
   }
