@@ -1,0 +1,120 @@
+{
+  "id": "leber-galle-pankreas",
+  "label": "Leber, Galle und exokrines Pankreas",
+  "einordnung": "Die Leber synthetisiert Gallensäuren. Die Gallenblase speichert und konzentriert die Galle zwischen Mahlzeiten. Das exokrine Pankreas liefert Verdauungsenzyme und Bicarbonat an den Dünndarm.",
+  "messwerte": [
+    {
+      "id": "bilirubin-gesamt",
+      "label": "Gesamtbilirubin im Nüchternserum",
+      "einheit": "mg/dL",
+      "bereich": {
+        "min": 0.194,
+        "max": 0.956,
+        "bezug": "Median und zentrales 95-%-Referenzintervall gesunder Erwachsener im Alter von 18 bis 70 Jahren im Kollektiv der Stadt Ibb; Mindray-BS-240 nach nächtlichem Fasten."
+      },
+      "struktur_ids": [
+        "TA2:3023:M"
+      ],
+      "quelle": {
+        "werk": "Abbas et al., Scientific Reports (2025), Determination of reference intervals for common liver function tests among healthy adults",
+        "fundstelle": "Tabelle 3, TBIL, Zeile Combined; Methods zur Nüchternentnahme und zum Assay",
+        "url": "https://doi.org/10.1038/s41598-025-97545-8"
+      },
+      "normalwert": 0.44
+    },
+    {
+      "id": "gallenblasenvolumen",
+      "label": "Nüchternvolumen der Gallenblase",
+      "einheit": "mL",
+      "bereich": {
+        "min": 1.9,
+        "max": 45.5,
+        "bezug": "Beobachtete Min-Max-Spanne der sonografischen Ellipsoidmessungen bei Gesunden nach nächtlichem Fasten."
+      },
+      "struktur_ids": [
+        "TA2:3081:M"
+      ],
+      "quelle": {
+        "werk": "Donald et al., AJR American Journal of Roentgenology (1991), Gallbladder contractility: variation in normal subjects",
+        "fundstelle": "Abstract, fasting gallbladder volume",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1892030/"
+      }
+    },
+    {
+      "id": "pankreasamylase",
+      "label": "Pankreatische Isoamylase im Serum",
+      "einheit": "U/L",
+      "bereich": {
+        "min": 13,
+        "max": 53,
+        "bezug": "Referenzintervall der multizentrischen Serum-Messreihe für die pankreatische Isoamylase; IFCC-basierte Assaybedingungen. Die Serumaktivität misst keine luminale Sekretionsrate."
+      },
+      "struktur_ids": [
+        "TA2:3114:M",
+        "female:node:555"
+      ],
+      "quelle": {
+        "werk": "Junge et al., Clinical Biochemistry (2001), Development and evaluation of assays for total and pancreatic amylase",
+        "fundstelle": "Abstract, Results, serum reference range for P-amylase",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11849619/"
+      }
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "gallensaeuresynthese",
+      "label": "Enterohepatische Rückkopplung der Gallensäuresynthese",
+      "reiz": "Mehr Gallensäuren gelangen bei der Rückresorption in die Enterozyten des terminalen Ileums.",
+      "rezeptor": "Der nukleäre Gallensäurerezeptor FXR in ilealen Enterozyten.",
+      "signalweg": "Aktivierter FXR steigert FGF19 → Transport im Pfortaderblut → FGFR4 mit Korezeptor β-Klotho an Hepatozyten → verringerte Expression der Cholesterin-Hydroxylase CYP7A1.",
+      "antwort": "Die Leber synthetisiert weniger Gallensäuren aus Cholesterin.",
+      "rueckkopplung": "Die reduzierte Neusynthese begrenzt die Vergrößerung des enterohepatischen Gallensäurepools.",
+      "struktur_ids": [
+        "TA2:3023:M",
+        "female:node:506"
+      ],
+      "quelle": {
+        "werk": "Stellaard und Lütjohann, American Journal of Physiology-Gastrointestinal and Liver Physiology (2021), Dynamics of the enterohepatic circulation of bile acids in healthy humans",
+        "fundstelle": "Abschnitt zur Gallensäuresynthese und Abbildung der FXR-abhängigen Rückkopplung",
+        "url": "https://doi.org/10.1152/ajpgi.00476.2020"
+      }
+    },
+    {
+      "id": "sekretin",
+      "label": "Sekretin und Bicarbonatsekretion",
+      "reiz": "Saurer Mageninhalt tritt in das Duodenum ein.",
+      "rezeptor": "Säureempfindliche enteroendokrine S-Zellen; Sekretin bindet an Rezeptoren der pankreatischen Gangzellen.",
+      "signalweg": "Sekretinrezeptor → Adenylatcyclase → cAMP und Proteinkinase A → Aktivierung von CFTR und gekoppeltem Anionentransport.",
+      "antwort": "Die Pankreasgänge geben bicarbonatreiche Flüssigkeit ins Darmlumen ab.",
+      "rueckkopplung": "Bicarbonat puffert die Säure und schwächt den Reiz für die S-Zellen ab.",
+      "struktur_ids": [
+        "TA2:2944:M",
+        "TA2:3129:M",
+        "female:node:517"
+      ],
+      "quelle": {
+        "werk": "Pandol, The Exocrine Pancreas, 1. Auflage (2010)",
+        "fundstelle": "Water and Ion Secretion from the Pancreatic Ductal System, Stimulation of Pancreatic Ductal Secretion",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK54130/"
+      }
+    },
+    {
+      "id": "cck-gallenblase",
+      "label": "Cholecystokinin und Gallenblasenentleerung",
+      "reiz": "Fettsäuren und Verdauungsprodukte von Proteinen erreichen den proximalen Dünndarm.",
+      "rezeptor": "Enteroendokrine I-Zellen setzen Cholecystokinin frei; der CCK1-Rezeptor vermittelt die Kontraktion der Gallenblasenmuskulatur.",
+      "signalweg": "Das Darmhormon gelangt mit dem Blut zur Gallenblase und verstärkt die Kontraktion der glatten Muskulatur.",
+      "antwort": "Galle gelangt in den Dünndarm. Gallensäuren erleichtern dort die Aufnahme von Lipiden.",
+      "rueckkopplung": "Mit der Entfernung des nährstoffreichen Darminhalts sinkt der Reiz für die Freisetzung.",
+      "struktur_ids": [
+        "TA2:2944:M",
+        "TA2:3081:M"
+      ],
+      "quelle": {
+        "werk": "Betts et al., OpenStax Anatomy and Physiology, 2. Auflage (2022)",
+        "fundstelle": "Abschnitt 23.6, Regulation of Pancreatic Secretion und The Gallbladder",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "defaults": {
-    "heartRate": 60,
+    "heartRate": 75,
     "respiratoryRate": 12
   },
   "limits": {
@@ -28,7 +28,7 @@
     "venousMetresPerBeat": 0.1,
     "spacingMetres": 0.1,
     "pulseWave": {
-      "arterialMetresPerBeat": 0.32,
+      "arterialMetresPerSecond": 7,
       "venousMetresPerBeat": 0.16,
       "arterialHighlight": 0.82,
       "venousHighlight": 0.28,
@@ -37,7 +37,7 @@
     }
   },
   "cardiac": {
-    "strokeVolumeMl": 72,
+    "fillingLimitHeartRate": 160,
     "referenceHeartRate": 72
   },
   "digestion": {

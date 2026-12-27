@@ -1,0 +1,161 @@
+{
+  "id": "pankreas-parenchym",
+  "titel": "Pankreasparenchym mit Azini und Inseln",
+  "grundgewebe": "epithel",
+  "bauplan": [
+    "Im Schnitt hebt sich die endokrine Insel heller als das umgebende exokrine Azinusgewebe ab.",
+    "Schaltstücke nehmen das Sekret der Azini auf. Intra- und interlobuläre Gänge sammeln es und leiten es schließlich in den Hauptgang. Das Gangepithel trägt durch Bicarbonat- und Flüssigkeitssekretion zum Pankreassaft bei.",
+    "Der zusätzliche menschliche H&E-Schnitt zeigt exokrines Gewebe im Umfeld kleiner Gänge. Für den Hauptgang selbst fehlt ein eigenes Schnittpräparat. Die MRCP-Kennzahlen betreffen sein Lumen."
+  ],
+  "organe": [
+    {
+      "id": "TA2:3114:M",
+      "name": "Bauchspeicheldrüse"
+    },
+    {
+      "id": "female:node:553",
+      "name": "Bauchspeicheldrüse (Pankreas)",
+      "katalogIds": [
+        "female:node:553"
+      ],
+      "bezug": "Drüsenparenchym mit Azini und Inseln."
+    },
+    {
+      "id": "female:node:554",
+      "name": "Schwanz der Bauchspeicheldrüse",
+      "katalogIds": [
+        "female:node:554"
+      ],
+      "bezug": "Drüsenparenchym mit Azini und Inseln."
+    },
+    {
+      "id": "female:node:555",
+      "name": "Körper der Bauchspeicheldrüse",
+      "katalogIds": [
+        "female:node:555"
+      ],
+      "bezug": "Drüsenparenchym mit Azini und Inseln."
+    },
+    {
+      "id": "female:node:556",
+      "name": "Hakenfortsatz der Bauchspeicheldrüse",
+      "katalogIds": [
+        "female:node:556"
+      ],
+      "bezug": "Drüsenparenchym mit Azini und Inseln."
+    },
+    {
+      "id": "female:node:557",
+      "name": "Kopf der Bauchspeicheldrüse",
+      "katalogIds": [
+        "female:node:557"
+      ],
+      "bezug": "Drüsenparenchym mit Azini und Inseln."
+    },
+    {
+      "id": "female:node:558",
+      "name": "Hals der Bauchspeicheldrüse",
+      "katalogIds": [
+        "female:node:558"
+      ],
+      "bezug": "Drüsenparenchym mit Azini und Inseln."
+    },
+    {
+      "id": "TA2:3129:M",
+      "name": "Bauchspeicheldrüsengang",
+      "katalogIds": [
+        "TA2:3129:M"
+      ],
+      "bezug": "Hauptgang des exokrinen Gangsystems."
+    }
+  ],
+  "zellen": [
+    {
+      "kandidat": "pankreas-betazelle.json",
+      "id": "betazelle",
+      "name": "Pankreas-Betazelle"
+    },
+    {
+      "kandidat": "pankreas-alphazelle.json",
+      "id": "pankreas-alphazelle",
+      "name": "Pankreatische Alphazelle"
+    },
+    {
+      "kandidat": "pankreas-azinuszelle.json",
+      "id": "pankreas-azinuszelle",
+      "name": "Exokrine Pankreas-Azinuszelle"
+    }
+  ],
+  "praeparate": [
+    {
+      "id": "pankreas-schnitt",
+      "sha256": "3cfec47755efd69d79b6f6d12c85460a59f46d51c4621215c1cd1225fbb35d0b"
+    },
+    {
+      "id": "pankreas-exokrin-he",
+      "sha256": "535b6075d3aa04987743932d03a6e60d1ddcbfe6c8a6597f3700e19ed254ba3f"
+    }
+  ],
+  "kennzahlen": [
+    {
+      "name": "Kartierte Inseln",
+      "einheit": "Inseln",
+      "wert": 5423,
+      "bereich": {
+        "min": 5423,
+        "max": 5423,
+        "typ": "Ein menschliches Spenderpankreas; Einzelbefund"
+      },
+      "quelle": {
+        "werk": "Ionescu-Tîrgoviște et al. (2015)",
+        "fundstelle": "Abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26417671/",
+        "abruf": "2026-12-24"
+      }
+    },
+    {
+      "name": "Obere Referenzgrenze des Hauptgangdurchmessers in der MRCP (unter 65 Jahre)",
+      "einheit": "mm",
+      "wert": 3,
+      "bereich": {
+        "min": 3,
+        "max": 3,
+        "typ": "Gerundetes 95. Perzentil der jeweiligen Altersgruppe"
+      },
+      "quelle": {
+        "werk": "Beyer et al. (2023), Age-dependent reference values for the diameter of the common bile duct and pancreatic duct on MRCP",
+        "fundstelle": "Abstract, Ergebnisse der Quantilregression, 774 gesunde Personen mit Messung des Pankreasgangs insgesamt",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36828626/",
+        "abruf": "2026-12-24"
+      }
+    },
+    {
+      "name": "Obere Referenzgrenze des Hauptgangdurchmessers in der MRCP (ab 65 Jahren)",
+      "einheit": "mm",
+      "wert": 4,
+      "bereich": {
+        "min": 4,
+        "max": 4,
+        "typ": "Gerundetes 95. Perzentil der jeweiligen Altersgruppe"
+      },
+      "quelle": {
+        "werk": "Beyer et al. (2023), Age-dependent reference values for the diameter of the common bile duct and pancreatic duct on MRCP",
+        "fundstelle": "Abstract, Ergebnisse der Quantilregression, 774 gesunde Personen mit Messung des Pankreasgangs insgesamt",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36828626/",
+        "abruf": "2026-12-24"
+      }
+    }
+  ],
+  "beziehung": {
+    "name": "Humanbeleg",
+    "begruendung": "Die Inselzahl stammt aus einem kartierten Spenderorgan. Die oberen MRCP-Referenzgrenzen gelten für zwei Altersgruppen. Histologische Epithelhöhe und Wanddicke des Hauptgangs bleiben offen."
+  },
+  "quellen": [
+    {
+      "werk": "Ionescu-Tîrgoviște et al. (2015)",
+      "fundstelle": "Abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26417671/",
+      "abruf": "2026-12-24"
+    }
+  ]
+}

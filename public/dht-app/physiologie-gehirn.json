@@ -62,6 +62,13 @@
       "url": "https://www.ahajournals.org/doi/pdf/10.1161/01.STR.20.1.45#page=1",
       "abrufdatum": "2026-12-25",
       "spezies": "Mensch (Homo sapiens)"
+    },
+    {
+      "werk": "Kety und Schmidt (1948), The nitrous oxide method for the quantitative determination of cerebral blood flow in man",
+      "fundstelle": "Tabelle III und umgestellte Fick-Gleichung · 34 Messungen an 14 gesunden jungen Männern in Ruhe.",
+      "url": "https://doi.org/10.1172/JCI101994",
+      "abrufdatum": "2026-12-27",
+      "spezies": "Mensch"
     }
   ],
   "messwerte": [
@@ -103,6 +110,63 @@
         "werk": "Whiteley et al., Neurology (2006), CSF opening pressure: reference interval and the effect of body mass index",
         "fundstelle": "Abstract, prospektiv bestimmtes Referenzintervall",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17101909/"
+      }
+    },
+    {
+      "id": "blutfluss",
+      "label": "Zerebraler Blutfluss",
+      "einheit": "mL/(100 g · min)",
+      "beispiel": 54,
+      "quelle": {
+        "werk": "Kety und Schmidt (1948), The nitrous oxide method for the quantitative determination of cerebral blood flow in man",
+        "fundstelle": "Tabelle III und umgestellte Fick-Gleichung · 34 Messungen an 14 gesunden jungen Männern in Ruhe.",
+        "url": "https://doi.org/10.1172/JCI101994",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 54,
+        "max": 54,
+        "bezug": "Mittelwert der N₂O-Messungen.",
+        "art": "studie"
+      }
+    },
+    {
+      "id": "o2_differenz",
+      "label": "Arteriovenöse Sauerstoffdifferenz",
+      "einheit": "mL O₂/100 mL Blut",
+      "beispiel": 6.3,
+      "quelle": {
+        "werk": "Kety und Schmidt (1948), The nitrous oxide method for the quantitative determination of cerebral blood flow in man",
+        "fundstelle": "Tabelle III und umgestellte Fick-Gleichung · 34 Messungen an 14 gesunden jungen Männern in Ruhe.",
+        "url": "https://doi.org/10.1172/JCI101994",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 6.3,
+        "max": 6.3,
+        "bezug": "Mittelwert aus arterieller und zerebralvenöser Blutprobe.",
+        "art": "studie"
+      }
+    },
+    {
+      "id": "druck",
+      "label": "Mittlerer femoraler arterieller Blutdruck",
+      "einheit": "mmHg",
+      "beispiel": 86,
+      "quelle": {
+        "werk": "Kety und Schmidt (1948), The nitrous oxide method for the quantitative determination of cerebral blood flow in man",
+        "fundstelle": "Tabelle III und umgestellte Fick-Gleichung · 34 Messungen an 14 gesunden jungen Männern in Ruhe.",
+        "url": "https://doi.org/10.1172/JCI101994",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 86,
+        "max": 86,
+        "bezug": "Mittelwert in Ruhe.",
+        "art": "studie"
       }
     }
   ],
@@ -580,7 +644,12 @@
           "abrufdatum": "2026-12-25"
         }
       }
-    ]
+    ],
+    "materialbindung": {
+      "repolarisation": [
+        "physiomol2-q9uqd0"
+      ]
+    }
   },
   "katalogluecken": [
     "CA3-Feld (Ursprung der Schaffer-Kollateralen)",
@@ -589,5 +658,68 @@
     "Präsynaptisches Bouton",
     "Synaptischer Spalt",
     "Postsynaptischer Dornfortsatz"
+  ],
+  "formel": "Sauerstoffverbrauch = Blutfluss × arteriovenöse Sauerstoffdifferenz / 100. Widerstand ≈ arterieller Druck / Blutfluss.",
+  "ergebnisse": [
+    {
+      "id": "o2_verbrauch",
+      "label": "Zerebraler Sauerstoffverbrauch",
+      "einheit": "mL O₂/(100 g · min)",
+      "beispiel": 3.4019999999999997,
+      "quelle": {
+        "werk": "Kety und Schmidt (1948), The nitrous oxide method for the quantitative determination of cerebral blood flow in man",
+        "fundstelle": "Tabelle III und umgestellte Fick-Gleichung · 34 Messungen an 14 gesunden jungen Männern in Ruhe.",
+        "url": "https://doi.org/10.1172/JCI101994",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 3.4019999999999997,
+        "max": 3.4019999999999997,
+        "bezug": "Arbeitspunkt des Modells · Fick-Prinzip auf gerundete Gruppenmittel angewandt. Die Studie berichtet 3,3 als Mittel der Einzelrechnungen.",
+        "art": "abgeleitet"
+      }
+    },
+    {
+      "id": "gefaesswiderstand",
+      "label": "Zerebraler Gefäßwiderstand (Näherung)",
+      "einheit": "mmHg · 100 g · min/mL",
+      "beispiel": 1.5925925925925926,
+      "quelle": {
+        "werk": "Kety und Schmidt (1948), The nitrous oxide method for the quantitative determination of cerebral blood flow in man",
+        "fundstelle": "Tabelle III und umgestellte Fick-Gleichung · 34 Messungen an 14 gesunden jungen Männern in Ruhe.",
+        "url": "https://doi.org/10.1172/JCI101994",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 1.5925925925925926,
+        "max": 1.5925925925925926,
+        "bezug": "Arbeitspunkt des Modells · Der femorale Druck dient als Näherung für den treibenden Druck. Quotient der Gruppenmittel.",
+        "art": "abgeleitet"
+      }
+    }
+  ],
+  "rechenweg": [
+    {
+      "formel": "o2_verbrauch = blutfluss * o2_differenz / 100",
+      "quelle": {
+        "werk": "Kety und Schmidt (1948), The nitrous oxide method for the quantitative determination of cerebral blood flow in man",
+        "fundstelle": "Tabelle III und umgestellte Fick-Gleichung · 34 Messungen an 14 gesunden jungen Männern in Ruhe.",
+        "url": "https://doi.org/10.1172/JCI101994",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      }
+    },
+    {
+      "formel": "gefaesswiderstand = druck / blutfluss",
+      "quelle": {
+        "werk": "Kety und Schmidt (1948), The nitrous oxide method for the quantitative determination of cerebral blood flow in man",
+        "fundstelle": "Tabelle III und umgestellte Fick-Gleichung · 34 Messungen an 14 gesunden jungen Männern in Ruhe.",
+        "url": "https://doi.org/10.1172/JCI101994",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      }
+    }
   ]
 }

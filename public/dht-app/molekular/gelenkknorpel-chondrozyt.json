@@ -48,6 +48,17 @@
         "hapln1",
         "comp"
       ]
+    },
+    {
+      "id": "kompartiment",
+      "typ": "Extrazelluläre Gelenkknorpelmatrix",
+      "funktion": "Die Alpha-1-Ketten bilden Kollagen Typ II, einen fibrillären Bestandteil der Knorpelmatrix.",
+      "zelltyp_ids": [
+        "gelenkknorpel-chondrozyt"
+      ],
+      "molekuel_ids": [
+        "col2a1"
+      ]
     }
   ],
   "molekuele": [
@@ -191,6 +202,11 @@
       "id": "naehrstoffversorgung",
       "name": "Stofftransport zur Knorpelzelle",
       "rolle": "Gelöste Stoffe durchqueren die Matrix des unverkalkten Gelenkknorpels."
+    },
+    {
+      "id": "gewebebefund",
+      "name": "Extrazelluläre Gelenkknorpelmatrix",
+      "rolle": "Gelenkchondrozyten bilden und erhalten die extrazelluläre Knorpelmatrix."
     }
   ],
   "signalwege": [
@@ -277,6 +293,30 @@
           "nach": "naehrstoffversorgung",
           "wirkung": "liefert gelöste Stoffe, die von der Oberfläche in die Matrix diffundieren",
           "zellkontext": "Reifer unverkalkter Gelenkknorpel"
+        }
+      ]
+    },
+    {
+      "id": "gelenkknorpel-chondrozyt-gewebekontext",
+      "name": "Molekül im Gewebekontext",
+      "schritte": [
+        {
+          "von": "col2a1",
+          "nach": "gewebebefund",
+          "wirkung": "Die Alpha-1-Ketten bilden Kollagen Typ II, einen fibrillären Bestandteil der Knorpelmatrix.",
+          "zellkontext": "gelenkknorpel-chondrozyt"
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "Gebhard et al. (2003), Quantification of expression levels of cellular differentiation markers does not support a general shift in the cellular phenotype of osteoarthritic chondrocytes",
+          "fundstelle": "Abstract, humaner normaler und degenerativ veränderter Gelenkknorpel; Typ II als Hauptprodukt differenzierter Chondrozyten",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12507585/"
+        },
+        {
+          "werk": "HGNC, direkter Symbolabruf",
+          "fundstelle": "Approved symbol, HGNC ID und UniProt ID des menschlichen Eintrags · Abruf 2026-12-24",
+          "url": "https://rest.genenames.org/fetch/symbol/COL2A1"
         }
       ]
     }

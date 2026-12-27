@@ -9,7 +9,7 @@
   "form": "Regelkreis",
   "beziehungsart": "Schwellenantwort",
   "kinetik": "mol13Calculations.keratin-ortskurve",
-  "begruendung": "Die vereinfachte Richtungsantwort kippt am gewählten Kalzium-Arbeitspunkt. mol13Calculations.keratin-ortskurve in kinetik.js liefert die dazu verglichenen Zustände. Die endokrine PTH-Kennlinie verläuft in vivo stetig.",
+  "begruendung": "In der Nebenschilddrüse reagiert die PTH-Ausschüttung stetig auf das ionisierte Calcium. Das Modell unterscheidet die Reglerantwort unterhalb und oberhalb eines gewählten Arbeitspunkts.",
   "formel": "PTH-Richtung = Signal unterhalb − Signal oberhalb · Calcitriol- und Phosphaturie-Antrieb unterhalb · Calcitonin-Gegenrichtung oberhalb",
   "einordnung": "Die Mayo-Referenzintervalle im menschlichen Serum betragen für Gesamtkalzium 8,6–10,0 mg/dL (18–59 Jahre) und 8,8–10,2 mg/dL (ab 60 Jahren), für ionisiertes Kalzium 4,57–5,43 mg/dL (24–97 Jahre) und für anorganisches Phosphat, als Phosphor angegeben, 2,5–4,5 mg/dL (ab 18 Jahren). Etwa 40 % des Serumkalziums sind proteingebunden, überwiegend an Albumin.\n\nIm menschlichen Serum beträgt das Mayo-Referenzintervall für intaktes PTH ab 18 Jahren 15–65 pg/mL. Biologisch aktive PTH-Formen haben eine Halbwertszeit von etwa 5 Minuten. Mayo gibt für Gesamt-25-OH-Vitamin-D 20–50 ng/mL als optimalen Bereich an. Für 1,25-Dihydroxyvitamin D gelten ab 16 Jahren 18–64 pg/mL bei Männern und 18–78 pg/mL bei Frauen.\n\nIm Bilanzbeispiel für einen Erwachsenen werden bei 1.000 mg Nahrungskalzium pro Tag netto rund 200 mg intestinal aufgenommen. Die Nieren filtrieren rund 10 g am Tag, wovon rund 200 mg im Urin ausgeschieden werden. Das Skelett speichert etwa 1 kg Kalzium.",
   "einordnung_quellen": [
@@ -117,7 +117,7 @@
     },
     {
       "id": "phosphorus",
-      "label": "Serumphosphat als Phosphor",
+      "label": "Serumphosphat als Phosphor (Arbeitspunkt des Modells)",
       "einheit": "mg/dL",
       "normalwert": 2.5,
       "bereich": {
@@ -795,5 +795,32 @@
         "abrufdatum": "2026-12-26"
       }
     ]
+  },
+  "modellkurve": {
+    "titel": "PTH-Sekretion bei verändertem ionisiertem Kalzium",
+    "achse": {
+      "min": 1.05,
+      "max": 1.4,
+      "label": "Ionisiertes Kalzium (mmol/L)"
+    },
+    "start": 1.25,
+    "schritt": 0.005,
+    "ausgabe": {
+      "min": 0,
+      "max": 100,
+      "label": "Relative PTH-Sekretion (%)"
+    },
+    "linien": [
+      "PTH-Sekretion"
+    ],
+    "halbpunkt": 1.184,
+    "breite": 0.03,
+    "bezug": "Arbeitspunkt des Modells. Die Mittelpunktskonzentration von 1,184 mmol/L stammt aus dem Assay für intaktes PTH bei 20 gesunden Personen unter Kalzium- und EDTA-Infusion. Die Breite von 0,03 mmol/L ist ein Darstellungsparameter. Die Kurve zeigt einen normierten Sekretionsbereich.",
+    "quelle": {
+      "werk": "The modulation of circulating parathyroid hormone immunoheterogeneity in man by ionized calcium concentration",
+      "fundstelle": "Abstract, sigmoidal angepasste Daten und Mittelpunkt für intaktes PTH",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1740486/",
+      "abrufdatum": "2026-12-27"
+    }
   }
 }

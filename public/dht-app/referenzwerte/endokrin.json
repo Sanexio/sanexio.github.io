@@ -1,0 +1,127 @@
+{
+  "id": "endokrin",
+  "label": "Endokrine Organe",
+  "einordnung": "Die Hypothalamus-Hypophysen-Achsen der Schilddrüse und der Nebennierenrinde arbeiten mit negativer Rückkopplung. Cortisol hat einen Tagesrhythmus, daher gehört die Entnahmezeit zum Bezugsbereich.",
+  "messwerte": [
+    {
+      "id": "tsh",
+      "label": "Thyreotropin im Serum",
+      "einheit": "mIU/L",
+      "bereich": {
+        "min": 0.58,
+        "max": 3.49,
+        "bezug": "Median und zentrales 95-%-Referenzintervall bei schilddrüsengesunden Erwachsenen im Münchner Kollektiv; Elecsys-Assays, Blutabnahme zwischen 12 und 18 Uhr im nicht nüchternen Zustand."
+      },
+      "struktur_ids": [
+        "TA2:3855:M",
+        "TA2:3863:M"
+      ],
+      "quelle": {
+        "werk": "Ganslmeier et al., LaboratoriumsMedizin (2014), Regional adjustment of thyroid hormone reference intervals",
+        "fundstelle": "Tabelle 1, TSH; Population und Probenentnahme unter Participants",
+        "url": "https://doi.org/10.1515/labmed-2014-0008"
+      },
+      "normalwert": 1.57
+    },
+    {
+      "id": "ft4",
+      "label": "Freies Thyroxin im Serum",
+      "einheit": "pmol/L",
+      "bereich": {
+        "min": 11.58,
+        "max": 20.46,
+        "bezug": "Median und zentrales 95-%-Referenzintervall bei schilddrüsengesunden Erwachsenen im Münchner Kollektiv; Elecsys-Assays, Blutabnahme zwischen 12 und 18 Uhr im nicht nüchternen Zustand."
+      },
+      "struktur_ids": [
+        "TA2:3863:M"
+      ],
+      "quelle": {
+        "werk": "Ganslmeier et al., LaboratoriumsMedizin (2014), Regional adjustment of thyroid hormone reference intervals",
+        "fundstelle": "Tabelle 1, fT4; Population und Probenentnahme unter Participants",
+        "url": "https://doi.org/10.1515/labmed-2014-0008"
+      },
+      "normalwert": 15.44
+    },
+    {
+      "id": "cortisol-morgens",
+      "label": "Cortisol morgens",
+      "einheit": "nmol/L",
+      "bereich": {
+        "min": 132.9,
+        "max": 537.0,
+        "bezug": "Median und zentrales 95-%-Referenzintervall für Serum oder Plasma gesunder Studienteilnehmender, Cortisol-II-Assay; 06:00–10:00 Uhr."
+      },
+      "struktur_ids": [
+        "TA2:3874:L",
+        "TA2:3874:R"
+      ],
+      "quelle": {
+        "werk": "Vogeser et al., Clinical Chemistry and Laboratory Medicine (2017), Multicenter performance evaluation of a second generation cortisol assay",
+        "fundstelle": "Tabelle 5, Serum or plasma a.m.",
+        "url": "https://doi.org/10.1515/cclm-2016-0400"
+      },
+      "normalwert": 302.7
+    },
+    {
+      "id": "cortisol-nachmittags",
+      "label": "Cortisol nachmittags und abends",
+      "einheit": "nmol/L",
+      "bereich": {
+        "min": 68.2,
+        "max": 327.0,
+        "bezug": "Median und zentrales 95-%-Referenzintervall für Serum oder Plasma gesunder Studienteilnehmender, Cortisol-II-Assay; 16:00–22:00 Uhr."
+      },
+      "struktur_ids": [
+        "TA2:3874:L",
+        "TA2:3874:R"
+      ],
+      "quelle": {
+        "werk": "Vogeser et al., Clinical Chemistry and Laboratory Medicine (2017), Multicenter performance evaluation of a second generation cortisol assay",
+        "fundstelle": "Tabelle 5, Serum or plasma p.m.",
+        "url": "https://doi.org/10.1515/cclm-2016-0400"
+      },
+      "normalwert": 160.6
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "schilddruesenachse",
+      "label": "Hypothalamus-Hypophysen-Schilddrüsen-Achse",
+      "reiz": "Die Schilddrüsenhormonwirkung an Hypothalamus und Adenohypophyse nimmt ab.",
+      "rezeptor": "Nukleäre Schilddrüsenhormonrezeptoren in der Rückkopplung. TRH-Rezeptoren an Thyreotropen und TSH-Rezeptoren an Schilddrüsenfollikelzellen vermitteln die Folgesignale.",
+      "signalweg": "Die nachlassende Hemmung erhöht die TRH-Freisetzung. TRH steigert die TSH-Sekretion. TSH aktiviert in der Schilddrüse vorwiegend den Adenylatcyclase/cAMP-Weg.",
+      "antwort": "Die Schilddrüse steigert Synthese und Freisetzung von T4 und T3. Gewebe können T4 zu T3 umwandeln.",
+      "rueckkopplung": "Die zunehmende Schilddrüsenhormonwirkung dämpft die Freisetzung von TRH und TSH.",
+      "struktur_ids": [
+        "georest:95ee49ea7637be5b",
+        "TA2:3855:M",
+        "TA2:3863:M"
+      ],
+      "quelle": {
+        "werk": "Betts et al., OpenStax Anatomy and Physiology, 2. Auflage (2022)",
+        "fundstelle": "Abschnitte 17.2 und 17.4, Regulation of TH Synthesis and Release",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland"
+      }
+    },
+    {
+      "id": "cortisolachse",
+      "label": "Hypothalamus-Hypophysen-Nebennierenrinden-Achse",
+      "reiz": "Die zirkadiane Ansteuerung oder eine Belastung steigert die CRH-Freisetzung aus dem Hypothalamus.",
+      "rezeptor": "CRH-Rezeptoren an kortikotropen Hypophysenzellen und ACTH-Rezeptoren an den Zellen der Zona fasciculata.",
+      "signalweg": "CRH → hypophysäres ACTH → Aktivierung des Melanocortin-Rezeptors MC2R in der Nebennierenrinde → cAMP/Proteinkinase A und gesteigerte Steroidsynthese.",
+      "antwort": "Die Nebennierenrinde setzt mehr Cortisol frei, das unter anderem die Energiebereitstellung unterstützt.",
+      "rueckkopplung": "Cortisol hemmt über Glucocorticoidrezeptoren die CRH- und ACTH-Freisetzung.",
+      "struktur_ids": [
+        "georest:95ee49ea7637be5b",
+        "TA2:3855:M",
+        "TA2:3874:L",
+        "TA2:3874:R"
+      ],
+      "quelle": {
+        "werk": "Spiga et al., Comprehensive Physiology (2014), HPA Axis-Rhythms",
+        "fundstelle": "Physiology of the HPA axis, insbesondere Glucocorticoid steroidogenesis und negative Rückkopplung",
+        "url": "https://doi.org/10.1002/j.2040-4603.2014.tb00576.x"
+      }
+    }
+  ]
+}

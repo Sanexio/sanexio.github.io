@@ -1,0 +1,31 @@
+{
+  "id": "leber-gefaessreste",
+  "titel": "Obliterierte Gefäße als Leberbänder",
+  "grundgewebe": "stuetzgewebe",
+  "bauplan": [
+    "Das Ligamentum teres hepatis geht auf die fetale Nabelvene zurück, das Ligamentum venosum auf den Ductus venosus. Nach Verschluss bleiben bindegewebige Gefäßreste mit unterschiedlicher Ursprungstopografie."
+  ],
+  "organe": [
+    {
+      "name": "Ligamentum venosum",
+      "id": "female:node:550",
+      "katalogIds": [
+        "female:node:550"
+      ]
+    },
+    {
+      "name": "Ligamentum teres hepatis",
+      "id": "female:node:551",
+      "katalogIds": [
+        "female:node:551"
+      ]
+    }
+  ],
+  "zellen": [],
+  "praeparate": [],
+  "kennzahlen": [],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Maße der obliterierten Gefäßreste fehlen."
+  }
+}

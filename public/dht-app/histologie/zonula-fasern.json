@@ -1,0 +1,48 @@
+{
+  "id": "zonula-fasern",
+  "titel": "Zonulafasern",
+  "grundgewebe": "stuetzgewebe",
+  "bauplan": [
+    "Fibrillinreiche Mikrofibrillen verbinden den Ziliarkörper mit der Linsenkapsel. Die Messung beschreibt die Lage der sichtbaren Insertion am Auge."
+  ],
+  "organe": [
+    {
+      "name": "Fibrae zonulares links",
+      "id": "geoorg-42df638181649dc8",
+      "katalogIds": [
+        "geoorg-42df638181649dc8"
+      ]
+    },
+    {
+      "name": "Fibrae zonulares rechts",
+      "id": "geoorg-908a1b9c92465e3e",
+      "katalogIds": [
+        "geoorg-908a1b9c92465e3e"
+      ]
+    }
+  ],
+  "zellen": [],
+  "praeparate": [],
+  "kennzahlen": [
+    {
+      "name": "Abstand sichtbarer Zonulainsertion zum Limbus",
+      "einheit": "mm",
+      "wert": 1.3,
+      "quelle": {
+        "werk": "Rohrberg et al. (2024)",
+        "fundstelle": "Abstract, 76 menschliche Augen mit sichtbarer Insertion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38913255/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 0.7,
+        "max": 2.1,
+        "typ": "Mittelwert mit beobachteter Spannweite"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Faserdicke bleibt offen."
+  }
+}

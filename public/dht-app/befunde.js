@@ -187,12 +187,12 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
     addLabLinks(summary, anatomy.entry(id), anatomy.figure());
     if (!neighbors.length) return;
     const list = node('details', undefined, summary);
-    node('summary', 'Benachbarte Organnetze', list);
+    node('summary', 'Benachbarte Organnetze', list).dataset.hilfe = 'befund-abschnitt';
     const buttons = node('div', undefined, list);
     buttons.className = 'gruppe';
     for (const neighbor of neighbors) {
       const match = [...organs].find(([, label]) => label === neighbor);
-      if (match) button(neighbor, buttons, () => focus(match[0], true));
+      if (match) button(neighbor, buttons, () => focus(match[0], true)).dataset.hilfe = 'struktur-3d';
     }
   }
 
@@ -202,6 +202,7 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
       const link = button(lab.title, location, () => {
         if (figure === anatomy.figure()) anatomy.openLab(lab.id, link);
       });
+      link.dataset.hilfe = 'labor-oeffnen';
       link.dataset.structureLab = lab.id;
     }
   }
@@ -237,9 +238,9 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
       ? 'Seit ' + date.format(new Date(previous.day)) + '  ' + (row.wert > previous.row.wert ? '+' : '') + number.format(row.wert - previous.row.wert) + ' ' + row.einheit
       : 'Kein vergleichbarer Vorwert';
     node('p', comparison, article);
-    if (label && organs.has(label)) button('Auf der Figur zeigen', article, () => focus(label));
+    if (label && organs.has(label)) button('Auf der Figur zeigen', article, () => focus(label)).dataset.hilfe = 'struktur-3d';
     const details = node('details', undefined, article);
-    node('summary', 'Verlauf und Details', details);
+    node('summary', 'Verlauf und Details', details).dataset.hilfe = 'befund-abschnitt';
     details.addEventListener('toggle', () => {
       if (!details.open || details.children.length > 1) return;
       graph(details, [points], row.bezeichnung + ' · synthetischer Verlauf');
@@ -260,17 +261,26 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
     node('p', [entry.latin, system, entry.id].filter(Boolean).join(' · '), location);
     const aliases = [...new Set(entry.names)].filter(name => name !== entry.title && name !== entry.latin);
     if (aliases.length) node('p', aliases.join(' · '), location);
+    const lexicon = await anatomy.readLexicon();
+    if (token !== focusRequest) return;
+    const article = lexicon.get(entry.id);
     const binding = catalog.lexicon[entry.id];
-    if (binding) {
+    if (article) {
+      node('p', article.text, location).className = 'lexikontext';
+    } else if (binding) {
       node('h4', binding[0], location);
       node('p', binding[1], location);
       node('small', binding[2], location);
     }
     if (entry.sourceURL) {
       const source = node('p', undefined, location);
-      node('a', entry.credit, source).href = entry.sourceURL;
+      const credit = node('a', entry.credit, source);
+      credit.dataset.hilfe = 'quelle';
+      credit.href = entry.sourceURL;
       source.append(' · ');
-      node('a', entry.license, source).href = entry.licenseURL;
+      const license = node('a', entry.license, source);
+      license.dataset.hilfe = 'quelle';
+      license.href = entry.licenseURL;
     } else if (entry.credit) {
       node('p', [entry.credit, entry.license].filter(Boolean).join(' · '), location);
     }
@@ -288,7 +298,7 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
         render();
         groups.scrollIntoView({ block: 'nearest' });
       }
-    });
+    }).dataset.hilfe = 'befunde-anzeigen';
     const adjacent = entry.web.length ? await anatomy.show(entry, figure) : [];
     if (token !== focusRequest) return;
     if (adjacent === null || !entry.web.length) {
@@ -300,10 +310,10 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
       .filter(other => other !== entry).slice(0, 4);
     if (neighbors.length) {
       const details = node('details', undefined, location);
-      node('summary', 'Benachbarte Strukturen', details);
+      node('summary', 'Benachbarte Strukturen', details).dataset.hilfe = 'befund-abschnitt';
       const buttons = node('div', undefined, details);
       buttons.className = 'gruppe';
-      for (const neighbor of neighbors) button(neighbor.title, buttons, () => detailAtlas(neighbor, catalog, figure));
+      for (const neighbor of neighbors) button(neighbor.title, buttons, () => detailAtlas(neighbor, catalog, figure)).dataset.hilfe = 'strukturkarte';
     }
   }
 
@@ -323,7 +333,7 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
       catalog = await loadCatalog();
     } catch (error) {
       if (serial !== searchRequest) return;
-      for (const [id, label] of legacy) button(label, results, () => focus(id, true));
+      for (const [id, label] of legacy) button(label, results, () => focus(id, true)).dataset.hilfe = 'struktur-3d';
       node('p', error.message, results);
       return;
     }
@@ -337,7 +347,7 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
         node('p', binding[1], get('strukturdetails'));
         node('small', binding[2], get('strukturdetails'));
       }
-    });
+    }).dataset.hilfe = 'struktur-3d';
     const known = new Set(legacy.map(([id]) => id));
     const matches = catalog[figure].filter(entry => !known.has(entry.id) && contains(entry, query));
     matches.sort((a, b) => Number(folded(b.title) === query || folded(b.id) === query)
@@ -352,10 +362,15 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
         const title = side && !folded(entry.title).includes(side) ? entry.title + ' ' + side : entry.title;
         const result = button(title + ' · ' + (layerNames[entry.layer] ?? entry.layer), results,
           () => detailAtlas(entry, catalog, figure));
+        result.dataset.hilfe = 'strukturkarte';
         result.dataset.struktur = entry.id;
       }
       shown += 24;
-      if (shown < matches.length) button('Weitere Treffer', results, page).dataset.weitere = '';
+      if (shown < matches.length) {
+        const more = button('Weitere Treffer', results, page);
+        more.dataset.hilfe = 'weitere-treffer';
+        more.dataset.weitere = '';
+      }
     }
     page();
   }
@@ -436,7 +451,7 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
     node('h3', 'Abweichungen', alerts);
     node('p', abnormal.length ? abnormal.length + ' Werte außerhalb der zugehörigen Referenz.' : 'Keine Abweichung in dieser Auswahl.', alerts);
     const explanation = node('details', undefined, alerts);
-    node('summary', 'Referenzbalken verstehen', explanation);
+    node('summary', 'Referenzbalken verstehen', explanation).dataset.hilfe = 'befund-abschnitt';
     node('p', 'Der Balken zeigt die Position des Werts im angegebenen Laborreferenzbereich. Die Referenz kann sich je Untersuchung unterscheiden.', explanation);
     const shortcuts = node('div', undefined, alerts);
     shortcuts.className = 'gruppe';
@@ -446,11 +461,11 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
         card.closest('details').open = true;
         card.querySelector('h4').focus();
         if (row.strukturen[0]) focus(row.strukturen[0].id);
-      });
+      }).dataset.hilfe = 'befund-abweichung';
     }
     if (abnormal.length > 3) button('Alle Abweichungen zeigen', shortcuts, () => {
       for (const row of abnormal) document.getElementById('befund-' + row.id).closest('details').open = true;
-    });
+    }).dataset.hilfe = 'befund-alle';
 
     const pressure = get('druck');
     pressure.replaceChildren();
@@ -459,7 +474,7 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
       node('h3', 'Blutdruck', pressure);
       node('p', number.format(sys.at(-1).row.wert) + ' / ' + value(dia.at(-1).row), pressure);
       const details = node('details', undefined, pressure);
-      node('summary', 'Systolischer und diastolischer Verlauf', details);
+      node('summary', 'Systolischer und diastolischer Verlauf', details).dataset.hilfe = 'befund-abschnitt';
       graph(details, [sys, dia], 'Synthetischer Blutdruck · systolisch und diastolisch');
       node('p', 'Obere Kurve: systolisch. Untere Kurve: diastolisch.', details);
     }
@@ -472,7 +487,7 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
       const section = node('details', undefined, groups);
       section.open = expanded.has(category) || Boolean(filter);
       const count = categoryRows.filter(row => deviation(row) !== 0).length;
-      node('summary', category + ' · ' + categoryRows.length + ' Werte' + (count ? ' · ' + count + ' abweichend' : ''), section);
+      node('summary', category + ' · ' + categoryRows.length + ' Werte' + (count ? ' · ' + count + ' abweichend' : ''), section).dataset.hilfe = 'befund-abschnitt';
       section.addEventListener('toggle', () => section.open ? expanded.add(category) : expanded.delete(category));
       const cards = node('div', undefined, section);
       cards.className = 'befunde-karten';
@@ -529,6 +544,7 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
         node('span', 'Ohne Kalenderdatum', row);
       }
       const control = button(record.title, row, record.activate);
+      control.dataset.hilfe = 'befund-zeitleiste';
       if (record.exam) control.dataset.untersuchung = record.exam;
     }
     syncTimelineSelection();
@@ -586,9 +602,9 @@ export function mountFindings(showOrgan, complaints, nearby, showComplaint, anat
       const item = node('li', undefined, texts);
       const detail = node('details', undefined, item);
       detail.dataset.beispiel = id;
-      node('summary', title + ' · ' + date.format(new Date(day)), detail);
+      node('summary', title + ' · ' + date.format(new Date(day)), detail).dataset.hilfe = 'befund-abschnitt';
       node('p', category + ' · synthetischer Texteintrag · ' + organs.get(id), detail);
-      button('Auf der Figur zeigen', detail, () => focus(id, true));
+      button('Auf der Figur zeigen', detail, () => focus(id, true)).dataset.hilfe = 'struktur-3d';
     }
     const mac = get('mac').querySelector('dl');
     for (const [label, measurement] of [['GPT', '82 U/l'], ['LDL', '150 mg/dl'], ['HDL', '55 mg/dl'], ['HbA1c', '5,4 %'], ['eGFR', '95 ml/min/1,73 m²'], ['CRP', '2 mg/l']]) {

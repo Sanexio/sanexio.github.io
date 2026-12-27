@@ -698,13 +698,16 @@ export function renderKinetics(model, element) {
     const row = element('div');
     row.style.marginBlock = (compact || model.id === 'aqp2-pf') ? '4px' : '8px';
     const reference = element('a', `${p.quelle.werk} · ${p.quelle.fundstelle}`);
+    reference.dataset.hilfe = 'quelle';
     reference.href = p.quelle.url;
     reference.target = '_blank';
     reference.rel = 'noopener';
     reference.style.display = 'inline';
     if (min < max) {
       const range = element('input');
+      range.dataset.hilfe = 'rechnung-wert';
       const number = element('input');
+      number.dataset.hilfe = 'rechnung-wert';
       range.type = 'range';
       number.type = 'number';
       for (const control of [range, number]) {
@@ -740,6 +743,7 @@ export function renderKinetics(model, element) {
       if (!citations.has(key)) citations.set(key, reference);
       const citationNumber = Array.from(citations.keys()).indexOf(key) + 1;
       const label = element('a', '[' + citationNumber + ']');
+      label.dataset.hilfe = 'quelle';
       label.href = reference.href;
       label.title = bedeutung + ' · ' + reference.textContent;
       label.setAttribute('aria-label', p.name + ' · ' + label.title);
@@ -804,3 +808,14 @@ export function renderKinetics(model, element) {
   update();
   return section;
 }
+
+// Normierte Lehrkurven. Die Assay- und Versuchsgrenzen stehen beim Datensatz.
+export const homeostaticCurves = {
+  temperaturregelung: [
+    difference => Math.max(0, difference),
+    difference => Math.max(0, -difference),
+  ],
+  'kalzium-phosphat': [
+    (calcium, { halbpunkt, breite }) => 100 / (1 + Math.exp((calcium - halbpunkt) / breite)),
+  ],
+};

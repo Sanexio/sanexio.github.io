@@ -1,0 +1,91 @@
+{
+  "id": "pankreas-azinuszelle",
+  "titel": "Exokrine Pankreas-Azinuszelle",
+  "andockpunkte": [
+    {
+      "praeparat_id": "pankreas-schnitt",
+      "lehrversuch_id": "pancreatic-fat-absorption-coefficient",
+      "bezug": "Anatomischer Kontext: Exokrine Azini der Bauchspeicheldrüse. Präparat als Gewebekontext. Lehrversuch als Kontextanker.",
+      "struktur_id": "TA2:3114:M"
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "pankreas-azinuszelle",
+      "name": "Exokrine Pankreas-Azinuszelle",
+      "praeparat_id": "pankreas-schnitt",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "Mensch: PRSS1-positive Zellen im exokrinen Azinusgewebe."
+      ],
+      "funktion": "Gibt Verdauungsenzym-Vorstufen über den apikalen Zellpol ab.",
+      "molekuel_ids": [
+        "prss1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Apikales Zymogengranulum",
+      "funktion": "Speicher für sezernierbare Verdauungsenzyme und deren Vorstufen.",
+      "zelltyp_ids": [
+        "pankreas-azinuszelle"
+      ],
+      "molekuel_ids": [
+        "prss1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "prss1",
+      "name": "Kationisches Trypsinogen",
+      "klasse": "Enzym",
+      "entitaet": "protein",
+      "funktion": "Inaktive Vorstufe von Trypsin.",
+      "hgnc_symbol": "PRSS1",
+      "hgnc_id": "HGNC:9475",
+      "uniprot_id": "P07477"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "befund",
+      "name": "Apikale Sekretion",
+      "rolle": "In menschlichen Pankreasschnitten wurde nach cholinerger Stimulation apikale Exozytose beobachtet."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "pankreas-azinuszelle-zusammenhang",
+      "name": "Apikale Sekretion",
+      "schritte": [
+        {
+          "von": "prss1",
+          "nach": "befund",
+          "wirkung": "In menschlichen Pankreasschnitten wurde nach cholinerger Stimulation apikale Exozytose beobachtet.",
+          "zellkontext": "pankreas-azinuszelle"
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "Muraro et al. 2016, A Single-Cell Transcriptome Atlas of the Human Pancreas",
+          "fundstelle": "Abb. S4D: PRSS1-positive Zellen in Azinusgewebe · Abruf 2026-12-24",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5092539/"
+        },
+        {
+          "werk": "Liang et al. 2017, Ex vivo human pancreatic slice preparations offer a valuable model for studying pancreatic exocrine biology",
+          "fundstelle": "Abb. 1A und 2A: apikale Exozytose in menschlichem Gewebe · Abruf 2026-12-24",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5392586/"
+        },
+        {
+          "werk": "HGNC, gene symbol report",
+          "fundstelle": "Approved symbol, HGNC ID und UniProt ID des menschlichen Eintrags · Abruf 2026-12-24",
+          "url": "https://rest.genenames.org/fetch/symbol/PRSS1"
+        }
+      ]
+    }
+  ],
+  "kinetik": []
+}

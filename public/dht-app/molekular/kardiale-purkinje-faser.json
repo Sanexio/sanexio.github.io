@@ -1,0 +1,101 @@
+{
+  "id": "kardiale-purkinje-faser",
+  "titel": "Kardiale Purkinje-Faser",
+  "andockpunkte": [
+    {
+      "praeparat_id": "herzmuskel",
+      "lehrversuch_id": "herz-purkinje-fasern",
+      "struktur_id": "anat9:purkinje",
+      "bezug": "Herzmuskelpräparat als Organkontext. Für diesen Zelltyp ist hier kein eigenes Präparat belegt."
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "kardiale-purkinje-faser",
+      "name": "Kardiale Purkinje-Faser",
+      "praeparat_id": "herzmuskel",
+      "gewebe_bezug": "organkontext",
+      "marker": [
+        "Mensch: blass und glykogenreich, mit wenigen randständigen Myofibrillen (Kugler et al. 2018).",
+        "Mensch: zylindrisch, End-zu-End verbunden, feines Netz (Ono et al. 2009).",
+        "ANNAHME für den Menschen: großer Durchmesser im Vergleich zum Arbeitsmyokard; hier kein Messwert belegt."
+      ],
+      "funktion": "Spezialisierte Herzmuskelzelle für schnelle Erregungsleitung zum Kammermyokard.",
+      "molekuel_ids": [
+        "TNNT2"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "zellmembran",
+      "typ": "Zellmembran",
+      "funktion": "Elektrische Erregung und Weiterleitung.",
+      "zelltyp_ids": [
+        "kardiale-purkinje-faser"
+      ],
+      "molekuel_ids": []
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "TNNT2",
+      "name": "Kardiales Troponin T",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Verankert den Troponinkomplex am Tropomyosin.",
+      "hgnc_symbol": "TNNT2",
+      "hgnc_id": "HGNC:11949",
+      "uniprot_id": "P45379"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "purkinje-netz",
+      "name": "Purkinje-Netz",
+      "rolle": "Subendokardialer Leitungsweg."
+    },
+    {
+      "id": "kammermyokard",
+      "name": "Kammermyokard",
+      "rolle": "Arbeitsmyokard als Ziel der Erregungsleitung."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "purkinje-weiterleitung",
+      "name": "Purkinje-Netz → Kammermyokard",
+      "quellen": [
+        {
+          "werk": "Ono et al. 2009",
+          "fundstelle": "Abstract: Purkinje-Zellen der Gruppe II beim Menschen; Artenvergleich · Abruf 2026-12-24",
+          "url": "https://doi.org/10.1679/aohc.72.139"
+        },
+        {
+          "werk": "Kugler et al. 2018",
+          "fundstelle": "Abstract: Best-Karmin, 32 menschliche Herzen · Abruf 2026-12-24",
+          "url": "https://doi.org/10.1016/j.hrthm.2017.09.044"
+        },
+        {
+          "werk": "Rawling et al. 1985",
+          "fundstelle": "Linksventrikuläres Purkinje-Netz des Hundes, S. 252–261; Bereich aus DHT-Bestand · Abruf 2026-12-24",
+          "url": "https://doi.org/10.1161/01.RES.57.2.252"
+        },
+        {
+          "werk": "Durrer et al. 1970",
+          "fundstelle": "S. 907, Intramural Conduction Velocity · Abruf 2026-12-24",
+          "url": "https://dspace.library.uu.nl/bitstream/handle/1874/206909/062%20Total%20excitation%20of%20the%20isolated%20human%20heart.pdf"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "purkinje-netz",
+          "nach": "kammermyokard",
+          "wirkung": "Hund: 1,59–1,67 m/s ist der im DHT-Lehrversuch verwendete Bereich. Mensch: Durrer et al. schätzten die Größenordnung in einem isolierten Herzen aus zwei Purkinje-Potentialen indirekt auf etwa 2 m/s (rund 2 cm und 10 ms). Eine direkte Messung der Purkinje-Leitungsgeschwindigkeit beim Menschen liegt in dieser Studie nicht vor.",
+          "zellkontext": "kardiale-purkinje-faser"
+        }
+      ]
+    }
+  ],
+  "kinetik": []
+}

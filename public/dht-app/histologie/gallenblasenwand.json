@@ -1,0 +1,56 @@
+{
+  "id": "gallenblasenwand",
+  "titel": "Schleimhaut und Muskelwand der Gallenblase",
+  "grundgewebe": "epithel",
+  "bauplan": [
+    "Einschichtiges hochprismatisches Epithel folgt den Schleimhautfalten. Unter der Lamina propria liegen unregelmäßig orientierte glatte Muskelbündel.",
+    "Die Bildquelle dokumentiert die Spezies des Präparats nicht ausdrücklich. Die Kennzahl stammt aus der Humanstudie."
+  ],
+  "organe": [
+    {
+      "id": "TA2:3081:M",
+      "name": "Gallenblase"
+    },
+    {
+      "id": "female:node:560",
+      "name": "Vesica biliaris"
+    }
+  ],
+  "zellen": [],
+  "praeparate": [
+    {
+      "id": "gallenblase-wand",
+      "sha256": "c242b9120c8bfb0c1d1b95b20bc92b8370683e188cfee58a80dc7b0fee00ed14"
+    }
+  ],
+  "kennzahlen": [
+    {
+      "name": "Gallenblasenwanddicke, Mittelwert",
+      "einheit": "mm",
+      "wert": 2.6,
+      "quelle": {
+        "werk": "Matcuk et al. (2014)",
+        "fundstelle": "Abstract, sonografische Messungen in der Vergleichsgruppe ohne die untersuchten Pathologien",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24901778/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 1.0,
+        "max": 4.2,
+        "typ": "Mittelwert ± Standardabweichung"
+      }
+    }
+  ],
+  "beziehung": {
+    "name": "Humanbefund",
+    "begruendung": "Sonografische Gesamtwanddicke mit einer Streuung von ±1,6 mm. Einzelne histologische Schichten wurden damit nicht vermessen."
+  },
+  "quellen": [
+    {
+      "werk": "Matcuk et al. (2014)",
+      "fundstelle": "Abstract, sonografische Messungen in der Vergleichsgruppe ohne die untersuchten Pathologien",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24901778/",
+      "abruf": "2026-12-24"
+    }
+  ]
+}

@@ -9,11 +9,18 @@
   "organe": [
     {
       "id": "FMA7264",
-      "name": "Oberer Papillarmuskel der linken Herzkammer"
+      "name": "Oberer Papillarmuskel der linken Herzkammer",
+      "katalogIds": [
+        "anat9:papillary-left-anterior",
+        "female:node:681"
+      ]
     },
     {
       "id": "FMA17558",
-      "name": "Gebärmutter"
+      "name": "Gebärmutter",
+      "katalogIds": [
+        "female:node:473"
+      ]
     }
   ],
   "zellen": [

@@ -156,6 +156,13 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/11969304/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
+    },
+    {
+      "werk": "Sartori et al. (2010), Influence of demographic and metabolic variables on forearm blood flow and vascular conductance in individuals without overt heart disease",
+      "fundstelle": "Tabellen 2 und 5 · Männer, Baseline 3 Minuten vor Handgriff und dritte Handgriffminute.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20539845/",
+      "abrufdatum": "2026-12-27",
+      "spezies": "Mensch"
     }
   ],
   "molekularkette": {
@@ -424,5 +431,127 @@
       }
     ],
     "regler": "radiusRatio"
-  }
+  },
+  "messwerte": [
+    {
+      "id": "fluss_unten",
+      "label": "Unterarmfluss in Ruhe",
+      "einheit": "mL/(min · 100 mL Gewebe)",
+      "beispiel": 1.99,
+      "quelle": {
+        "werk": "Sartori et al. (2010), Influence of demographic and metabolic variables on forearm blood flow and vascular conductance in individuals without overt heart disease",
+        "fundstelle": "Tabellen 2 und 5 · Männer, Baseline 3 Minuten vor Handgriff und dritte Handgriffminute.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20539845/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 1.99,
+        "max": 1.99,
+        "bezug": "Mittelwert der 95 Männer ohne klinisch erkennbare Herzerkrankung. Messung drei Minuten vor dem Handgriff.",
+        "art": "studie"
+      }
+    },
+    {
+      "id": "fluss_oben",
+      "label": "Unterarmfluss in der dritten Handgriffminute",
+      "einheit": "mL/(min · 100 mL Gewebe)",
+      "beispiel": 2.82,
+      "quelle": {
+        "werk": "Sartori et al. (2010), Influence of demographic and metabolic variables on forearm blood flow and vascular conductance in individuals without overt heart disease",
+        "fundstelle": "Tabellen 2 und 5 · Männer, Baseline 3 Minuten vor Handgriff und dritte Handgriffminute.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20539845/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 2.82,
+        "max": 2.82,
+        "bezug": "Dieselbe Teilkohorte, dritte Minute isometrischer Handgriff.",
+        "art": "studie"
+      }
+    },
+    {
+      "id": "frequenz_handgriff",
+      "label": "Herzfrequenz in der dritten Handgriffminute",
+      "beispiel": 74.1,
+      "einheit": "Schläge/min",
+      "quelle": {
+        "werk": "Sartori et al. (2010), Influence of demographic and metabolic variables on forearm blood flow and vascular conductance in individuals without overt heart disease",
+        "fundstelle": "Tabellen 2 und 5 · Männer, Baseline 3 Minuten vor Handgriff und dritte Handgriffminute.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20539845/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 74.1,
+        "max": 74.1,
+        "bezug": "Mittelwert der 95 Männer ohne klinisch erkennbare Herzerkrankung.",
+        "art": "studie"
+      }
+    }
+  ],
+  "formel": "Flusszunahme = Unterarmfluss in der dritten Handgriffminute − Ruhefluss. Blutvolumen je Herzschlag = Unterarmfluss / Herzfrequenz.",
+  "ergebnisse": [
+    {
+      "id": "fluss_spannweite",
+      "label": "Absolute Flusszunahme beim Handgriff",
+      "einheit": "mL/(min · 100 mL Gewebe)",
+      "beispiel": 0.8299999999999998,
+      "quelle": {
+        "werk": "Sartori et al. (2010), Influence of demographic and metabolic variables on forearm blood flow and vascular conductance in individuals without overt heart disease",
+        "fundstelle": "Tabellen 2 und 5 · Männer, Baseline 3 Minuten vor Handgriff und dritte Handgriffminute.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20539845/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 0.8299999999999998,
+        "max": 0.8299999999999998,
+        "bezug": "Arbeitspunkt des Modells · Differenz der Mittelwerte der 95 Männer. Lokale Unterarmmessung.",
+        "art": "abgeleitet"
+      }
+    },
+    {
+      "id": "fluss_schlag",
+      "label": "Unterarm-Blutvolumen je Herzschlag beim Handgriff",
+      "beispiel": 0.03805668016194332,
+      "einheit": "mL/(Schlag · 100 mL Gewebe)",
+      "quelle": {
+        "werk": "Sartori et al. (2010), Influence of demographic and metabolic variables on forearm blood flow and vascular conductance in individuals without overt heart disease",
+        "fundstelle": "Tabellen 2 und 5 · Männer, Baseline 3 Minuten vor Handgriff und dritte Handgriffminute.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20539845/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 0.03805668016194332,
+        "max": 0.03805668016194332,
+        "bezug": "Arbeitspunkt des Modells · Quotient aus den Mittelwerten von Unterarmfluss und Herzfrequenz. Lokal normiert auf 100 mL Unterarmgewebe.",
+        "art": "abgeleitet"
+      }
+    }
+  ],
+  "rechenweg": [
+    {
+      "formel": "fluss_spannweite = fluss_oben - fluss_unten",
+      "quelle": {
+        "werk": "Sartori et al. (2010), Influence of demographic and metabolic variables on forearm blood flow and vascular conductance in individuals without overt heart disease",
+        "fundstelle": "Tabellen 2 und 5 · Männer, Baseline 3 Minuten vor Handgriff und dritte Handgriffminute.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20539845/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      }
+    },
+    {
+      "formel": "fluss_schlag = fluss_oben / frequenz_handgriff",
+      "quelle": {
+        "werk": "Sartori et al. (2010), Influence of demographic and metabolic variables on forearm blood flow and vascular conductance in individuals without overt heart disease",
+        "fundstelle": "Tabellen 2 und 5 · Männer, Baseline 3 Minuten vor Handgriff und dritte Handgriffminute.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20539845/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      }
+    }
+  ]
 }

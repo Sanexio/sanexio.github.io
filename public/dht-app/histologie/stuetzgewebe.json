@@ -8,11 +8,19 @@
   "organe": [
     {
       "id": "FMA9615",
-      "name": "Ringknorpel"
+      "name": "Ringknorpel",
+      "katalogIds": [
+        "georest:888a529f443eff42",
+        "female:node:890"
+      ]
     },
     {
       "id": "FMA55099",
-      "name": "Schildknorpel"
+      "name": "Schildknorpel",
+      "katalogIds": [
+        "georest:9cf0878d5d75e918",
+        "female:node:891"
+      ]
     }
   ],
   "zellen": [

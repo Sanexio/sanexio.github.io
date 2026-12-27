@@ -1,0 +1,84 @@
+{
+  "id": "linsengewebe",
+  "titel": "Linsenepithel und Linsenfasern",
+  "grundgewebe": "epithel",
+  "bauplan": [
+    "Ein einschichtiges Epithel liegt der Vorderkapsel an. Am Äquator differenzieren Epithelzellen zu langgestreckten Linsenfasern. Reife zentrale Fasern verlieren Zellkern und Organellen."
+  ],
+  "organe": [
+    {
+      "name": "Lens links",
+      "id": "geoorg-71175898a70b9e64",
+      "katalogIds": [
+        "geoorg-71175898a70b9e64"
+      ]
+    },
+    {
+      "name": "Lens rechts",
+      "id": "geoorg-4339d36068e15606",
+      "katalogIds": [
+        "geoorg-4339d36068e15606"
+      ]
+    },
+    {
+      "name": "Lens rechts",
+      "id": "female:node:39",
+      "katalogIds": [
+        "female:node:39"
+      ]
+    },
+    {
+      "name": "Lens links",
+      "id": "female:node:66",
+      "katalogIds": [
+        "female:node:66"
+      ]
+    }
+  ],
+  "zellen": [
+    {
+      "kandidat": "linsenfaserzelle.json",
+      "id": "linsenfaserzelle",
+      "name": "Linsenfaserzelle"
+    }
+  ],
+  "praeparate": [],
+  "kennzahlen": [
+    {
+      "name": "Querschnittsfläche kortikaler Linsenfasern",
+      "einheit": "µm²",
+      "wert": 24.0,
+      "quelle": {
+        "werk": "Taylor et al. (1996)",
+        "fundstelle": "Abstract, normale transparente menschliche Linsen im Alter 44–71 Jahre, EM",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8641842/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 15.0,
+        "max": 33.0,
+        "typ": "Mittelwert ± SD"
+      }
+    },
+    {
+      "name": "Querschnittsfläche der Fasern im adulten Linsenkern",
+      "einheit": "µm²",
+      "wert": 7.0,
+      "quelle": {
+        "werk": "Taylor et al. (1996)",
+        "fundstelle": "Abstract, gleiche Linsen, anderer Messort",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8641842/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 5.0,
+        "max": 9.0,
+        "typ": "Mittelwert ± SD"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Quantitative Epithelhöhe fehlt."
+  }
+}

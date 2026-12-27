@@ -4,6 +4,80 @@
   "purpose": "Zusammenhänge; kein Medizinprodukt, keine Bewertung",
   "status": "VORGABE für iPhone/Mac; Browserimplementierung",
   "sources": {
+    "PHYS6-O2": {
+      "work": "Weil et al. (1970)",
+      "locator": "Abstract: A bei Ruhe-CO₂ und bei ±5 mmHg; steiler Ast 50–60 mmHg, Asymptotenbereich 30–40 mmHg",
+      "url": "https://doi.org/10.1172/JCI106322",
+      "accessed": "2026-12-24"
+    },
+    "PHYS6-BARO-TIME": {
+      "work": "Ogoh et al. (2003), J Physiol 550:317–329",
+      "locator": "Abstract und Methods: Ruhe-Druckantwort zu 74 % über den Gefäßleitwert; Herzfrequenzmaximum 2–3 s und MAP-Maximum 6–8 s",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12730341/",
+      "accessed": "2026-12-24"
+    },
+    "PHYS6-SVR": {
+      "work": "Comunale et al. (2021), Ventricular wall stress and vascular remodeling during pregnancy",
+      "locator": "Tabelle 3, unterer Ruhe-Referenzwert für Nichtschwangere",
+      "url": "https://www.research.unipd.it/retrieve/e14fb26f-38b3-3de1-e053-1705fe0ac030/IJNMBE2021Comunale%26al.pdf",
+      "accessed": "2026-12-24"
+    },
+    "PHYS6-SET": {
+      "work": "DHT fever-thermal-setpoint und PHYS5 Temperaturregelung; Clinical Methods, 3. Auflage, Temperature; MSD Manual, Fever",
+      "locator": "Lehrversuch: Sollwert − Istwert; physiologie-temperaturregelung.json, messwerte.target und rueckwirkung_quelle",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK331/",
+      "accessed": "2026-12-24"
+    },
+    "PHYS6-EVAP": {
+      "work": "PHYS5 Temperaturregelung; National Academies (2005), Dietary Reference Intakes for Water",
+      "locator": "physiologie-temperaturregelung.json, messwerte.latentHeat; Kapitel 4, Rechenbeispiel Belastung",
+      "url": "https://www.nationalacademies.org/read/10925/chapter/6",
+      "accessed": "2026-12-24"
+    },
+    "PHYS6-CP": {
+      "work": "Xu et al. (2022 online, 2023 Heft), The specific heat of the human body is lower than previously believed",
+      "showProvenance": true,
+      "species": "Mensch und Tiergewebe (IT’IS-Ersatzdaten, Art je nach Eingangsbeleg)",
+      "humanComparison": {
+        "work": "Xu et al. (2022 online, 2023 Heft)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10274559/",
+        "finding": "2,98 kJ/(kg·K) sind eine Schätzung für den Menschen aus MRT-Gewebemassen und Literaturwerten. Ein direkt gemessener Ganzkörperwert ist hier nicht belegt. IT’IS nennt Primaten, Schweine und Schafe als Beispiele für Ersatzdaten, Xu et al. schlüsseln die Artenanteile ihrer Schätzung nicht auf."
+      },
+      "locator": "Abstract und Methods: 2,98 kJ/(kg·K) aus MRT-basierten menschlichen Gewebemassen und Wärmekapazitäten aus der IT’IS-Datenbank berechnet; die Datenbank verwendet bei fehlenden Humanwerten auch Tiergewebe",
+      "url": "https://doi.org/10.1080/23328940.2022.2088034",
+      "accessed": "2026-12-24"
+    },
+    "PHYS6-CAL": {
+      "work": "Maughan (2014), Human Nutrition, IOC Encyclopaedia of Sports Medicine",
+      "locator": "Kapitel 1, Tabelle 1.4 und Absatz Indirect calorimetry",
+      "url": "https://stillmed.olympic.org/media/Document%20Library/OlympicOrg/IOC/Who-We-Are/Commissions/Medical-and-Scientific-Commission/Encyclopaedia/2014_Maughan_02.pdf",
+      "accessed": "2026-12-24"
+    },
+    "PHYS6-HEAT": {
+      "work": "Betts et al. (2022), OpenStax Anatomy and Physiology 2e, 24.6 Energy and Heat Balance",
+      "locator": "Thermoregulation: ca. 60/15/3/20 %, ohne Aufschlüsselung der Differenz zu 100 %.",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance",
+      "accessed": "2026-12-24"
+    },
+    "PHYS6-PERFUSION": {
+      "work": "Paulides et al. (2021), ESHO benchmarks for computational modeling and optimization in hyperthermia therapy",
+      "showProvenance": true,
+      "species": "Modellmaterial Blut (Art der Eingangsdaten in der Tabelle offen)",
+      "humanComparison": {
+        "work": "Blake et al. (2000)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10740543/",
+        "finding": "An menschlichem Vollblut mit 43,1 % Hämatokrit wurden 3594 J/(kg·K) gemessen. Trudnowski und Rico (1974, DOI 10.1093/clinchem/20.5.615) bestimmten bei 37 °C eine relative Dichte von 1,0506 gegenüber Wasser bei 4 °C."
+      },
+      "locator": "Tabelle 3, Modellmaterialdaten Blood: 1050 kg/m³ und 3617 J/kg/K; Lehrversuch: Wärmestrom = Massenstrom × cp × Temperaturdifferenz",
+      "url": "https://doi.org/10.1080/02656736.2021.1979254",
+      "accessed": "2026-12-24"
+    },
+    "PHYS6-EVAP-LIMIT": {
+      "work": "Cramer und Jay (2019), Partitional calorimetry (online 2018); DHT skin-evaporative-heat-balance",
+      "locator": "Respiratory heat loss: sensible Erwärmung und latente Befeuchtung der Atemluft, abhängig von Ventilation und Umgebung. Maximum evaporative capacity: 200 W als DHT-Vorgabe.",
+      "url": "https://doi.org/10.1152/japplphysiol.00191.2018",
+      "accessed": "2026-12-24"
+    },
     "O22.4": {
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
       "locator": "External Respiration / Internal Respiration; Figure 22.22",
@@ -28,7 +102,52 @@
       "license": "Aktuelle OpenStax-Seite (2026): CC BY-NC-SA 4.0; nur Fakten/Prinzipien referenziert, keine Texte/Bilder übernommen. Ältere CC-BY-4.0-Fassung nicht als aktuelle Lizenz behauptet.",
       "supports": "Transport Q=HR*SV"
     },
+    "BERGMAN-DOG-1979": {
+      "work": "Bergman et al. (1979)",
+      "label": "Ursprung des Glukose-Minimalmodells",
+      "humanComparison": {
+        "work": "Bergman et al. (1989), Abb. 3",
+        "url": "https://doi.org/10.2337/diab.38.12.1512",
+        "finding": "Beim humanen IVGTT betrug die geschätzte Glukoseeffektivität S_G = 0,026 ± 0,008 min⁻¹ bei normaler Glukosetoleranz. Die Studie weist für die Gruppe mit Typ-2-Diabetes S_I = 0,61 ± 0,25 × 10⁻⁴ min⁻¹/(µU/mL) aus, 90 % unter der Vergleichsgruppe. Die DHT-Koeffizienten sind freie Modellwahlen."
+      },
+      "species": "Hund",
+      "locator": "Intravenöse Glukosegabe bei wachen Hunden; Ursprung des Glukose-Minimalmodells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/443421/"
+    },
+    "TOFFOLO-DOG-1980": {
+      "work": "Toffolo et al. (1980)",
+      "label": "Ursprung des Insulin-Minimalmodells",
+      "humanComparison": {
+        "work": "Bergman et al. (1981)",
+        "url": "https://www.jci.org/articles/view/110398",
+        "finding": "Das humane IVGTT-Minimalmodell schätzt die Glukoseempfindlichkeit beider Sekretionsphasen. Bei schlanken Personen mit niedriger Glukosetoleranz war φ₂ gegenüber der schlanken Gruppe mit guter Toleranz um 77 % vermindert (Tabelle IV). Die DHT-Sekretionsgleichung verwendet frei gewählte Koeffizienten."
+      },
+      "species": "Hund",
+      "locator": "Intravenöse Glukosegabe bei wachen Hunden; Ursprung des Insulin-Minimalmodells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7002673/"
+    },
+    "PHYS8-KATONA": {
+      "work": "Katona et al. (1982)",
+      "species": "Mensch",
+      "locator": "Zehn Nichtathleten in Ruhe: Eigenfrequenz 102/min, Sympathikus ×1,20, Vagus ×0,51, beobachtet 62/min.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7107476/"
+    },
+    "PHYS10-DIREKT": {
+      "work": "Jéquier (1975), Direct calorimetry: a new clinical approach for measuring thermoregulatory responses in man",
+      "locator": "Abstract: getrennte Messung respiratorischer und kutaner Wärmeverluste, kutan jedoch Konvektion und Strahlung zusammen. Kein Beleg für eine konstante 2-Prozentpunkte-Ergänzung der Betts-Aufteilung.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1180849/"
+    },
+    "PHYS8-HALL": {
+      "work": "John E. Hall (2011), Guyton and Hall Textbook of Medical Physiology, 12. Auflage",
+      "locator": "Abb. 73-4: 60/15/3/22 % im Lehrbeispiel. Die 22 % sind dort insgesamt Verdunstung; die Abbildung erklärt den Unterschied zu Betts et al. nicht experimentell.",
+      "url": "https://www.minams.edu.pk/cPanel/ebooks/Medical/6.%20Guyton%20and%20Hall%20Textbook%20of%20Medical%20Physiology%2C.pdf#page=890"
+    },
     "BERGMAN": {
+      "work": "Bergman (2021), Modellgeschichte mit Hundeversuchen und Humanvalidierung",
+      "historicalAnimalSources": [
+        "BERGMAN-DOG-1979",
+        "TOFFOLO-DOG-1980"
+      ],
       "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2020.583016/full",
       "locator": "Minimal Model; remote insulin compartment; glucose effectiveness and insulin action",
       "license": "CC BY",
@@ -127,9 +246,288 @@
       "title": "STOFF7 Quellen und ausgewiesene Wahl",
       "url": "QUELLEN_STOFF7.md",
       "supports": "Drei Wasserräume, ADH, Wasser/Na/K-Bilanzen; alle neuen Koeffizienten als Wahl"
+    },
+    "PHYS7-CO2": {
+      "work": "Dahan et al. (2007)",
+      "locator": "Results: normaler CO₂-Gesamtgain ≈ 1,5",
+      "url": "https://doi.org/10.1371/journal.pmed.0040239",
+      "accessed": "2026-12-24"
+    },
+    "PHYS7-POTTS": {
+      "work": "Potts et al. (1993)",
+      "locator": "Abstract: maximale Ruheantwort auf 5-s-Karotisreize, offene Schleife",
+      "url": "https://doi.org/10.1152/ajpheart.1993.265.6.H1928",
+      "accessed": "2026-12-24"
+    },
+    "PHYS7-LATENCY": {
+      "work": "Eckberg (1976)",
+      "locator": "Abstract Punkt 4: Latenz zum Sinusknoten",
+      "url": "https://doi.org/10.1113/jphysiol.1976.sp011445",
+      "accessed": "2026-12-24"
+    },
+    "PHYS7-WATER": {
+      "work": "OpenStax College Physics 2e",
+      "locator": "14.3, Tabelle 14.2: Wasser bei 37 °C",
+      "url": "https://openstax.org/books/college-physics-2e/pages/14-3-phase-change-and-latent-heat",
+      "accessed": "2026-12-24"
+    },
+    "PHYS7-ADH-TRACER": {
+      "work": "Baumann und Dingman (1976)",
+      "locator": "Abstract: ¹²⁵I-Arginin-Vasopressin, n=10",
+      "url": "https://doi.org/10.1172/JCI108377",
+      "accessed": "2026-12-24"
+    },
+    "PHYS7-ADH-DRINK": {
+      "work": "Thompson et al. (1987)",
+      "locator": "Abstract: ADH nach Trinken 6,5 → 1,3 pmol/L in 20 min bei nahezu unveränderter Osmolalität",
+      "url": "https://doi.org/10.1152/ajpregu.1987.252.6.R1142",
+      "accessed": "2026-12-24"
+    },
+    "PHYS7-CAT": {
+      "work": "Iscoe et al. (1998)",
+      "humanComparison": {
+        "work": "Duffin und McAvoy (1988)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3151077/",
+        "finding": "Beim Rückatmungsversuch mit acht Menschen lagen die geschätzten CO₂-Schwellen bei rund 45 mmHg zentral und 39 mmHg peripher. Die Versuchsbedingungen unterscheiden sich von denen der Katzenstudie."
+      },
+      "locator": "Abstract: CO₂-Schwellen",
+      "url": "https://doi.org/10.1016/s0034-5687(98)00052-8",
+      "accessed": "2026-12-24"
+    },
+    "PHYS7-RABBIT": {
+      "work": "Ikeda et al. (1996)",
+      "humanComparison": {
+        "work": "Yingthawornsuk et al. (2002)",
+        "url": "https://cinc.org/archives/2002/pdf/461.pdf",
+        "finding": "Bei 14 Gesunden ergab der Fit aus Messungen bei variierter Atmung zentral 0,17 ± 0,04 Hz Eckfrequenz und peripher 0,06 ± 0,01 Hz Eigenfrequenz. Für die dB/Oktave-Steigungen nach Ikedas Protokoll ist kein vergleichbarer Humanwert belegt."
+      },
+      "locator": "Abstract: Übertragungsfunktion des Baroreflexes",
+      "url": "https://doi.org/10.1152/ajpheart.1996.271.3.H882",
+      "accessed": "2026-12-24"
+    },
+    "PHYS6-CO2": {
+      "work": "Jensen, Mask und Tschakovsky (2010), Respiratory Physiology & Neurobiology 170, 185–197",
+      "locator": "Tabelle 2, erster hyperoxischer Durchgang, zentrale V̇ES",
+      "url": "https://doi.org/10.1016/j.resp.2009.12.007",
+      "accessed": "2026-12-24"
+    },
+    "PHYS6-BARO": {
+      "work": "Holwerda et al. (2013), Frontiers in Physiology 4:29",
+      "locator": "Tabelle 2, Ruhe-Gop der CA-Gruppe (carotid-cardiac)",
+      "url": "https://doi.org/10.3389/fphys.2013.00029",
+      "accessed": "2026-12-24"
+    },
+    "PHYS6-BARO-SVR": {
+      "work": "Credeur et al. (2014), Effect of aging on carotid baroreflex control of blood pressure and leg vascular conductance in women",
+      "locator": "Tabelle 2, Neck pressure +40 Torr, junge Frauen, TVC 59 → 56 ml/min/mmHg",
+      "url": "https://doi.org/10.1152/ajpheart.00036.2014",
+      "accessed": "2026-12-24"
+    },
+    "KESTILA-1998": {
+      "work": "Kestilä et al. (1998)",
+      "locator": "Abstract: glomeruläre Expression von NPHS1 und Mutationen bei Menschen mit kongenitalem nephrotischem Syndrom.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9660941/",
+      "species": "Mensch",
+      "accessed": "2026-12-24"
+    },
+    "HSU-2017": {
+      "work": "Hsu et al. (2017)",
+      "locator": "Abstract: CA II und Band 3 beim CO₂/HCO₃⁻-Austausch menschlicher Erythrozyten.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28596233/",
+      "species": "Mensch",
+      "accessed": "2026-12-24"
+    },
+    "ANDERSEN-SALTIN-1985": {
+      "work": "Andersen und Saltin (1985)",
+      "locator": "Abstract: arterio-venöse O₂-Differenz und O₂-Aufnahme der belasteten Kniestrecker beim Menschen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4057091/",
+      "species": "Mensch",
+      "accessed": "2026-12-24"
     }
   },
   "parameters": {
+    "chemoCo2Gain": {
+      "value": 1.5,
+      "unit": "L/min/mmHg",
+      "sources": [
+        "PHYS7-CO2"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Gesamtantwort bei Normoxie; arterieller pCO₂ als Stellvertreter für den CO₂-Reiz."
+    },
+    "chemoO2Asymptote": {
+      "value": 32,
+      "unit": "mmHg",
+      "sources": [
+        "PHYS6-O2"
+      ],
+      "classification": "ANNAHME",
+      "derivation": "Aus PHYS6 beibehalten; im belegten Intervall 30–40 mmHg, genaue Lage ungeprüft."
+    },
+    "chemoO2Gain": {
+      "value": 180.2,
+      "unit": "L/min · mmHg",
+      "sources": [
+        "PHYS6-O2"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Isokapnischer Mittelwert bei Ruhe-PACO₂."
+    },
+    "svr0": {
+      "value": 1133,
+      "unit": "dyn·s·cm⁻⁵",
+      "sources": [
+        "PHYS6-SVR"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "DHT-Ruheanker am unteren Ende des Referenzintervalls."
+    },
+    "temperature0": {
+      "value": 37,
+      "unit": "°C",
+      "sources": [
+        "PHYS6-SET"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Ruhetemperatur und normaler Sollwert."
+    },
+    "feverSetpoint": {
+      "value": 38,
+      "unit": "°C",
+      "sources": [
+        "PHYS6-SET"
+      ],
+      "classification": "ANNAHME",
+      "derivation": "Synthetischer Fiebersollwert: +1 °C relativ zu 37 °C, abgeleitet aus beobachteten Fiebertemperaturen."
+    },
+    "latentHeat": {
+      "value": 2430,
+      "unit": "J/g",
+      "sources": [
+        "PHYS7-WATER"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Verdunstungsenthalpie von Wasser bei 37 °C; als Ersatzwert für Schweiß verwendet (ANNAHME für Schweiß)."
+    },
+    "sweatGain": {
+      "value": 0.3,
+      "unit": "L/h/K",
+      "sources": [
+        "PHYS6-EVAP"
+      ],
+      "classification": "ANNAHME",
+      "derivation": "Zusätzlicher Schweiß pro K Überschreitung des Sollwerts; keine Kalibrierung eines Schweißreglers."
+    },
+    "sweatEvapLimit": {
+      "value": 200,
+      "unit": "W",
+      "sources": [
+        "PHYS6-EVAP-LIMIT"
+      ],
+      "classification": "ANNAHME",
+      "derivation": "Voreingestelltes Emax aus dem Lehrversuch als feste Umweltgrenze für Schweißverdunstung übernommen."
+    },
+    "sweatEvapFraction": {
+      "value": 0.2,
+      "unit": "1",
+      "sources": [
+        "PHYS6-EVAP"
+      ],
+      "classification": "ANNAHME",
+      "derivation": "Wirksamer Anteil des Schweißes im festgelegten Lehrklima; basale insensible Verluste sind bereits verdunstet."
+    },
+    "bodyHeatCapacity": {
+      "label": "Spezifische Ganzkörper-Wärmekapazität",
+      "value": 2980,
+      "unit": "J/kg/K",
+      "sources": [
+        "PHYS6-CP"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Berechnete Ganzkörper-Wärmekapazität aus menschlichen Gewebemassen und Literaturwerten einschließlich tierischer Ersatzdaten. Effektive Kapazität des isothermen Gewebemodells."
+    },
+    "oxygenHeat": {
+      "value": 20,
+      "unit": "J/ml O₂",
+      "sources": [
+        "PHYS6-CAL"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Gerundetes kalorisches O₂-Äquivalent. ANNAHME: Der gesamte Mehrumsatz erscheint im Modell als Wärme, ohne mechanischen Export."
+    },
+    "radiationShare": {
+      "value": 0.6,
+      "unit": "1",
+      "sources": [
+        "PHYS6-HEAT"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Strahlung: ausgewiesener Anteil am Ruhe-Gesamtverlust."
+    },
+    "convectionShare": {
+      "value": 0.15,
+      "unit": "1",
+      "sources": [
+        "PHYS6-HEAT"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Konvektion: ausgewiesener Anteil am Ruhe-Gesamtverlust."
+    },
+    "conductionShare": {
+      "value": 0.03,
+      "unit": "1",
+      "sources": [
+        "PHYS6-HEAT"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Leitung: ausgewiesener Anteil am Ruhe-Gesamtverlust."
+    },
+    "ambientTemperature": {
+      "value": 24,
+      "unit": "°C",
+      "sources": [
+        "PHYS6-HEAT"
+      ],
+      "classification": "ANNAHME",
+      "derivation": "Festes, bekleidetes Lehrklima mit gemeinsamer Luft-, Strahlungs- und Kontakttemperatur."
+    },
+    "skinTemperature0": {
+      "value": 34,
+      "unit": "°C",
+      "sources": [
+        "PHYS6-HEAT"
+      ],
+      "classification": "ANNAHME",
+      "derivation": "Gewählter Haut-Referenzpunkt zur Kalibrierung des trockenen Wärmeübergangs."
+    },
+    "shiverGain": {
+      "value": 60,
+      "unit": "W/K",
+      "sources": [
+        "PHYS6-SET"
+      ],
+      "classification": "ANNAHME",
+      "derivation": "Effektive zusätzliche Wärmeproduktion pro K unter Sollwert; offene Energiezufuhr ohne separaten Substratverbrauch."
+    },
+    "bloodHeatCapacity": {
+      "label": "Volumetrische Wärmekapazität des Blutes",
+      "value": 3797.85,
+      "unit": "J/L/K",
+      "sources": [
+        "PHYS6-PERFUSION"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "1050 kg/m³ × 3617 J/kg/K ÷ 1000 L/m³, wie im eingebetteten Lehrversuch."
+    },
+    "skinFlowGain": {
+      "value": 1,
+      "unit": "1/K",
+      "sources": [
+        "PHYS6-PERFUSION"
+      ],
+      "classification": "ANNAHME",
+      "derivation": "Exponentielle relative Durchblutungsantwort auf Sollwertabweichung; nicht empirisch kalibriert."
+    },
     "dt": {
       "value": 0.05,
       "unit": "s",
@@ -165,7 +563,7 @@
         "O19.4"
       ],
       "classification": "Bestand",
-      "derivation": "Bestandsvorgabe; wird nur gelesen."
+      "derivation": "Ruhevorgabe; Eingabe verschiebt den Ausgangswert des aktiven Baroreflexes."
     },
     "resp": {
       "value": 14,
@@ -175,7 +573,7 @@
         "O22.3"
       ],
       "classification": "Bestand",
-      "derivation": "Bestandsvorgabe; wird nur gelesen."
+      "derivation": "Ruhevorgabe; Eingabe verschiebt den Ausgangswert des aktiven Chemoreflexes."
     },
     "urine": {
       "value": 62.5,
@@ -442,7 +840,7 @@
         "BERGMAN"
       ],
       "classification": "schematische Wahl",
-      "derivation": "Gewählte Glukoseeffektivität; nicht aus Patientendaten geschätzt."
+      "derivation": "Schematische Glukoseeffektivität. Bergmans historisches Hundemodell liefert die Struktur, der Zahlenwert ist eine DHT-Wahl."
     },
     "si": {
       "value": 0.003,
@@ -646,9 +1044,161 @@
         "WAHL"
       ],
       "evidence": "Unveränderte ärztliche Vorgabe; herausgeführt STOFF4"
+    },
+    "chemoO2GainHighCo2": {
+      "value": 453.4,
+      "unit": "L/min · mmHg",
+      "sources": [
+        "PHYS6-O2"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Mittelwert bei PACO₂ +5 mmHg."
+    },
+    "chemoO2GainLowCo2": {
+      "value": 30.2,
+      "unit": "L/min · mmHg",
+      "sources": [
+        "PHYS6-O2"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Mittelwert bei PACO₂ −5 mmHg."
+    },
+    "chemoCo2Offset": {
+      "value": 5,
+      "unit": "mmHg",
+      "sources": [
+        "PHYS6-O2"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Abstand der beiden CO₂-Messbedingungen zur Ruhe."
+    },
+    "baroPressureGain": {
+      "value": 0.3,
+      "unit": "mmHg/mmHg",
+      "sources": [
+        "PHYS7-POTTS"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Betrag der maximalen Karotis-MAP-Verstärkung. Dient als lokaler Koeffizient des Ersatzmodells."
+    },
+    "baroVascularShare": {
+      "value": 0.74,
+      "unit": "1",
+      "sources": [
+        "PHYS6-BARO-TIME"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Gefäßleitwertanteil an der MAP-Spitze; der verbleibende Herzzeitvolumenanteil beträgt 26 %."
+    },
+    "baroHeartLatency": {
+      "value": 0.24,
+      "unit": "s",
+      "sources": [
+        "PHYS7-LATENCY"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Latenz bis zum Sinusknoten."
+    },
+    "baroHeartSeconds": {
+      "value": 1,
+      "unit": "s",
+      "sources": [
+        "PHYS6-BARO-TIME"
+      ],
+      "classification": "ANNAHME",
+      "derivation": "Gewählte Zeitkonstante für den schnelleren Herzarm; 2–3 s bis zur Spitze sind keine Zeitkonstante."
+    },
+    "baroVascularSeconds": {
+      "value": 3,
+      "unit": "s",
+      "sources": [
+        "PHYS6-BARO-TIME"
+      ],
+      "classification": "ANNAHME",
+      "derivation": "Gewählte Zeitkonstante für den langsameren Gefäßarm; 6–8 s bis zur Spitze sind keine Zeitkonstante."
+    },
+    "evaporationShare": {
+      "value": 0.2,
+      "unit": "1",
+      "sources": [
+        "PHYS6-HEAT"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Verdunstung: ausgewiesener Anteil am Ruhe-Gesamtverlust."
+    },
+    "chemoO2Threshold": {
+      "value": 60,
+      "unit": "mmHg",
+      "sources": [
+        "PHYS6-O2"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Obere Kante des publizierten Bereichs als harter Einstieg; arterielle Anwendung der alveolär erhobenen Kurve."
+    },
+    "baroHeartGain": {
+      "value": 0.3,
+      "unit": "Schläge/min/mmHg",
+      "sources": [
+        "PHYS6-BARO"
+      ],
+      "classification": "Quellenwert",
+      "derivation": "Betrag des kardialen Gop. Modell verwendet zusammengefasste kardiale Antwort inklusive vagalem Anteil."
+    },
+    "baroResistanceGain": {
+      "value": 1.8159806295399563,
+      "unit": "dyn·s·cm⁻⁵/mmHg",
+      "sources": [
+        "PHYS6-BARO-SVR"
+      ],
+      "classification": "aus Messwerten abgeleitet",
+      "derivation": "Sekante aus den Gruppenmittelwerten: (80000/56 − 80000/59)/40. ANNAHME: Kammerüberdruck als nominale Karotis-Druckstörung; Sekante als symmetrische lokale Modellverstärkung."
+    },
+    "baroSeconds": {
+      "value": 3,
+      "unit": "s",
+      "sources": [
+        "PHYS6-BARO-TIME"
+      ],
+      "classification": "ANNAHME",
+      "derivation": "Ein gemeinsamer Tiefpass; Peakzeit ist keine gemessene Zeitkonstante."
     }
   },
   "equations": [
+    {
+      "id": "TEMPERATURE",
+      "equation": "C·dT/dt = M·oxygenHeat + Zittern − Strahlung − Konvektion − Leitung − Verdunstung; C=bodyHeatCapacity·Körpermasse",
+      "sources": [
+        "PHYS6-CAL",
+        "PHYS6-CP",
+        "PHYS6-SET",
+        "PHYS6-EVAP",
+        "PHYS6-EVAP-LIMIT",
+        "PHYS7-WATER",
+        "PHYS6-PERFUSION",
+        "PHYS6-HEAT"
+      ],
+      "simplification": "Haut im quasistationären Gleichgewicht; Blut führt cp·Hautfluss·(T−Thaut) zu, drei linearisierte trockene Pfade geben ihn ab. Ruheanteile 60/15/3/20 % ohne Normierung; 2 % ungeklärt und als nicht abgeführte Wärme in dT/dt sichtbar. ANNAHME: Verdunstungswärme auf 20 % in Ruhe kalibriert; Abweichungen des Verdunstungsmassenstroms relativ zur Wasserbilanz-Ruhe werden mit der Verdunstungsenthalpie von Wasser verrechnet. ANNAHME: Die Hautdurchblutung wird am Sollwert für unveränderten trockenen Ruhewärmefluss vorjustiert. Sollwertfehler steuert zusätzlich Schweiß, Hautfluss und Zittern; kein Temperatursprung durch Fieber."
+    },
+    {
+      "id": "CHEMOREFLEX",
+      "equation": "V̇Hyp = A(PACO₂) · [1/(PAO₂−c) − 1/(PAO₂,Ruhe−c)]; RR = clamp(RR_offen + (V̇CO₂ + V̇Hyp)/VT)",
+      "sources": [
+        "PHYS7-CO2",
+        "PHYS6-O2"
+      ],
+      "simplification": "Durchgehende, am alveolären Ruhepunkt zentrierte Hyperbel; an und unter der Asymptote greift die Atemfrequenzobergrenze. Sofortantwort; Apnoe und Atemfrequenzgrenzen gelten."
+    },
+    {
+      "id": "BAROREFLEX",
+      "equation": "MAP = HZV·SVR/80; ΔMAP (linearisiert, offen) = 0,30 · (0,26·Fehler_Herz + 0,74·Fehler_Gefäß)",
+      "sources": [
+        "PHYS7-POTTS",
+        "PHYS7-LATENCY",
+        "PHYS6-BARO-TIME",
+        "PHYS6-SVR"
+      ],
+      "simplification": "Arterieller MAP als Karotisdruck, CVP=0 und festes Schlagvolumen. Zwei Tiefpässe mit getrennten angenommenen Zeitkonstanten; Sinusknoten mit Latenz. Lokale lineare Karotisantwort ohne belegte Schwellen."
+    },
     {
       "id": "HILL",
       "equation": "S(p)=p^n/(p50^n+p^n); p(S)=p50*(S/(1-S))^(1/n)",
@@ -669,7 +1219,7 @@
     },
     {
       "id": "O2-FLUX",
-      "equation": "JL=M/(poL-poA)*(pL-pA); JT=M/(Ca0-Ct0)*(Ca-Ct); F=Q*(Ca-Cv); V=RR/resp*(M+ventO*(poL-pL)), during hold V=0",
+      "equation": "JL=M/(poL-poA)*(pL-pA); JT=M/(Ca0-Ct0)*(Ca-Ct); F=Q*(Ca-Cv); V=Ventilation/restVentilation*(oxygenUse+ventO*(poL-pL)), during hold V=0",
       "sources": [
         "O22.4",
         "O22.5"
@@ -687,7 +1237,7 @@
     },
     {
       "id": "CO2-FLUX",
-      "equation": "F=(N/(pcV-pcA))*(Q/Q0)*(pV-pA); JL=N/(pcA-pcL)*(pA-pL); JT=N/(pcT-pcV)*(pT-pV); E=RR/resp*(N+ventC*(pL-pcL)), during hold E=0",
+      "equation": "F=(N/(pcV-pcA))*(Q/Q0)*(pV-pA); JL=N/(pcA-pcL)*(pA-pL); JT=N/(pcT-pcV)*(pT-pV); E=Ventilation/restVentilation*(oxygenUse*rq+ventC*(pL-pcL)), during hold E=0",
       "sources": [
         "O22.4",
         "O22.5"
@@ -767,19 +1317,965 @@
       "simplification": "Kontrollvolumen-Bilanz zusätzlich inmg für jeden Stoff. Gase als STPD-äquivalente Menge, Humaninsulin-Aktivität über feste Referenzmasse, Wasser mit konstanter Dichte. Nicht atomar zwischen Stoffarten gekoppelt."
     }
   ],
+  "zellbezug": {
+    "konvention": "Paket-, Zell- und Genkennungen verweisen auf den Molekularkatalog. Sie beschreiben den beteiligten Mechanismus oder Zellkontext. Die Modellkoeffizienten stammen aus Organwerten oder Modellannahmen.",
+    "rechengruppen": {
+      "TEMPERATURE": [
+        {
+          "groesse": "Wärmeproduktion M·oxygenHeat",
+          "bezug": "Hepatozyten und Muskelfasern tragen zum Stoffwechsel bei. Der Gesamtumsatz und sein kalorisches O₂-Äquivalent werden auf Körperebene angesetzt.",
+          "zellen": [
+            {
+              "paket": "leber-hepatozyt",
+              "zelle": "hepatozyt",
+              "genkennungen": [
+                "GYS2",
+                "PYGL",
+                "INSR"
+              ]
+            },
+            {
+              "paket": "motorische-endplatte",
+              "zelle": "muskelfaser",
+              "genkennungen": [
+                "CACNA1S",
+                "RYR1"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Zittern",
+          "bezug": "Wärme aus wiederholter Aktivierung von Skelettmuskelfasern.",
+          "zellen": [
+            {
+              "paket": "motorische-endplatte",
+              "zelle": "muskelfaser",
+              "genkennungen": [
+                "CACNA1S",
+                "RYR1"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Schweiß und Verdunstung",
+          "bezug": "Der ekkrine Gang verändert die Elektrolytzusammensetzung des Schweißes. Die Verdunstungsleistung hängt von der Wasserabgabe und den Umweltbedingungen ab.",
+          "zellen": [
+            {
+              "paket": "ekkrine-schweissdruesen-gangzelle",
+              "zelle": "ekkrine-schweissdruesen-gangzelle",
+              "genkennungen": [
+                "CFTR",
+                "SCNN1A"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Strahlung, Konvektion, Leitung, latente Wärme, Verdunstungsgrenze",
+          "bezug": "Physikalische Austauschgrößen an Körperoberflächen und in der Umgebung.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        },
+        {
+          "groesse": "Hautfluss und Blutwärmetransport",
+          "bezug": "Perfusion und Wärmekapazität des Blutes sind Eigenschaften des Gefäßbetts und des Vollbluts.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        },
+        {
+          "groesse": "Körper-/Haut-/Umgebungstemperatur, Sollwert, Wärmekapazität, dT/dt und offene 2 %",
+          "bezug": "Temperaturen und Speicherterm gelten für Kompartimente; der Sollwert ist eine Systemvorgabe. Für die Differenz fehlt die Zuordnung zu einem Wärmepfad.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ],
+      "CHEMOREFLEX": [
+        {
+          "groesse": "PAO₂, PACO₂, Hypoxiehyperbel, CO₂-Gain, Atemfrequenz und Ventilation",
+          "bezug": "Alveoläre Gasdrücke und Ventilation sind Systemgrößen. CO₂-Gain und Hypoxiehyperbel sind Gesamtantworten. Typ-I-Glomuszellen tragen den peripheren Hypoxiesensor bei. Ein passendes Paket fehlt. Die tierischen CO₂-Schwellen (Katze) sind getrennte Vergleichsdaten.",
+          "zellen": [],
+          "fehlendeZelle": "Typ-I-Glomuszelle des Glomus caroticum",
+          "status": "zellpaket_fehlt"
+        }
+      ],
+      "BAROREFLEX": [
+        {
+          "groesse": "Herzfrequenzarm und autonome Ruhemodulation",
+          "bezug": "Der Sinusknoten setzt sympathische und vagale Signale in Taktänderungen um. Katonas Ruhefaktoren stammen aus einem Humanversuch.",
+          "zellen": [
+            {
+              "paket": "sinusknoten",
+              "zelle": "sinusknoten-schrittmacherzelle",
+              "genkennungen": [
+                "HCN4",
+                "ADRB1",
+                "CHRM2"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "MAP, Karotisdruckersatz, SVR, Druckfehler, Gesamtgain, Verteilung, Latenz und Filterzeiten",
+          "bezug": "Druck und Widerstand beschreiben das Gefäßnetz; die Transfergrößen beschreiben den gesamten Reflex einschließlich Sensoren und Effektoren.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ],
+      "HILL": [
+        {
+          "groesse": "Hb-Sättigung, P50, Hill-Exponent und Hb-Kapazität",
+          "bezug": "O₂-Bindung an Hämoglobin im Erythrozyten; P50 und Hill-Exponent charakterisieren die Bindungskurve.",
+          "zellen": [
+            {
+              "paket": "erythrozyt",
+              "zelle": "erythrozyt",
+              "genkennungen": [
+                "HBA1",
+                "HBB"
+              ]
+            }
+          ]
+        }
+      ],
+      "FLOW": [
+        {
+          "groesse": "HR, Schlagvolumen, HZV Q/Q0",
+          "bezug": "Der Sinusknoten gibt den Takt vor. Arbeitsmyokard erzeugt die Auswurfkraft. HZV und Schlagvolumen ergeben sich auf Organebene aus der Pumpe und ihren Lastbedingungen.",
+          "zellen": [
+            {
+              "paket": "sinusknoten",
+              "zelle": "sinusknoten-schrittmacherzelle",
+              "genkennungen": [
+                "HCN4",
+                "ADRB1",
+                "CHRM2"
+              ]
+            },
+            {
+              "paket": "myokard-arbeitszelle",
+              "zelle": "ventrikulaere-arbeitszelle",
+              "genkennungen": [
+                "TNNT2",
+                "ATP2A2",
+                "RYR2"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "O₂-Verbrauch M, CO₂-Produktion N und RQ",
+          "bezug": "Die kontrahierende Skelettmuskulatur trägt zum oxidativen Umsatz bei. M, N und RQ aggregieren alle Gewebe und Substrate.",
+          "zellen": [
+            {
+              "paket": "motorische-endplatte",
+              "zelle": "muskelfaser",
+              "genkennungen": [
+                "CACNA1S",
+                "RYR1"
+              ]
+            }
+          ],
+          "status": "ein_zelltyp",
+          "humanEvidence": "ANDERSEN-SALTIN-1985"
+        }
+      ],
+      "O2-FLUX": [
+        {
+          "groesse": "Pulmonale O₂-Aufnahme JL",
+          "bezug": "Die Diffusionsbarriere umfasst Typ-I-Epithel und Kapillarendothel; Hämoglobin bindet den aufgenommenen Sauerstoff. Die Paketmarker dienen der Zuordnung zur Barriere, der Leitwert ist aus dem Ruhepunkt abgeleitet.",
+          "zellen": [
+            {
+              "paket": "lunge-typ-ii-pneumozyt",
+              "zelle": "typ-i",
+              "genkennungen": [
+                "AQP5"
+              ]
+            },
+            {
+              "paket": "lunge-typ-ii-pneumozyt",
+              "zelle": "kapillarendothel",
+              "genkennungen": [
+                "VEGFA"
+              ]
+            },
+            {
+              "paket": "erythrozyt",
+              "zelle": "erythrozyt",
+              "genkennungen": [
+                "HBA1",
+                "HBB"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Gewebeabgabe JT, Kreislauftransport F und alveoläre O₂-Zufuhr V",
+          "bezug": "Hämoglobin liefert O₂ für die Gewebeabgabe. Die menschliche Beinbilanz zeigt die O₂-Extraktion der arbeitenden Muskulatur. JT und F bleiben Sammelflüsse, V bleibt ein Luftstrom.",
+          "zellen": [
+            {
+              "paket": "erythrozyt",
+              "zelle": "erythrozyt",
+              "genkennungen": [
+                "HBA1",
+                "HBB"
+              ]
+            },
+            {
+              "paket": "motorische-endplatte",
+              "zelle": "muskelfaser",
+              "genkennungen": [
+                "CACNA1S",
+                "RYR1"
+              ]
+            }
+          ],
+          "status": "mehrere_zelltypen",
+          "humanEvidence": "ANDERSEN-SALTIN-1985"
+        }
+      ],
+      "O2-ODE": [
+        {
+          "groesse": "O₂-Pools LO/AO/VO/TO, pL, Cj, Sj und Bestandsänderungen",
+          "bezug": "Die arteriellen und venösen Blutpools umfassen Hb-gebundenen Sauerstoff. Der Alveolargasraum, der effektive Gewebepuffer und die Bestandsänderungen bleiben Kompartimentgrößen.",
+          "zellen": [
+            {
+              "paket": "erythrozyt",
+              "zelle": "erythrozyt",
+              "genkennungen": [
+                "HBA1",
+                "HBB"
+              ]
+            }
+          ],
+          "status": "ein_zelltyp",
+          "humanEvidence": "ANDERSEN-SALTIN-1985"
+        }
+      ],
+      "CO2-FLUX": [
+        {
+          "groesse": "Pulmonaler CO₂-Austausch JL",
+          "bezug": "Transfer über dieselbe Diffusionsbarriere; Erythrozyten vermitteln CO₂/HCO₃⁻-Umsetzung und Chloridaustausch. Das Modell nutzt einen effektiven Leitwert.",
+          "zellen": [
+            {
+              "paket": "lunge-typ-ii-pneumozyt",
+              "zelle": "typ-i",
+              "genkennungen": [
+                "AQP5"
+              ]
+            },
+            {
+              "paket": "lunge-typ-ii-pneumozyt",
+              "zelle": "kapillarendothel",
+              "genkennungen": [
+                "VEGFA"
+              ]
+            },
+            {
+              "paket": "erythrozyt",
+              "zelle": "erythrozyt",
+              "genkennungen": [
+                "CA2",
+                "SLC4A1"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "CO₂-Kreislauftransport F, Gewebefluss JT, Ausatmung E",
+          "bezug": "Erythrozyten ermöglichen den Bicarbonattransport im Blut über CO₂-Hydratisierung und Anionenaustausch. Der Rechenfluss F bleibt Advektion eines effektiven Inhalts. JT und E bleiben aggregierte Gewebe- bzw. Luftflüsse.",
+          "zellen": [
+            {
+              "paket": "erythrozyt",
+              "zelle": "erythrozyt",
+              "genkennungen": [
+                "CA2",
+                "SLC4A1"
+              ]
+            }
+          ],
+          "status": "ein_zelltyp",
+          "humanEvidence": "HSU-2017"
+        }
+      ],
+      "CO2-ODE": [
+        {
+          "groesse": "CO₂-Pools LC/AC/VC/TC, Partialdrücke und Bestandsänderungen",
+          "bezug": "Im arteriellen und venösen Blut ermöglichen Erythrozyten die Umwandlung zwischen CO₂ und Bicarbonat. Das Modell bilanziert effektive Gesamtpools ohne getrennte Reaktionskinetik.",
+          "zellen": [
+            {
+              "paket": "erythrozyt",
+              "zelle": "erythrozyt",
+              "genkennungen": [
+                "CA2",
+                "SLC4A1"
+              ]
+            }
+          ],
+          "status": "ein_zelltyp",
+          "humanEvidence": "HSU-2017"
+        }
+      ],
+      "ORAL": [
+        {
+          "groesse": "Darmresorption a",
+          "bezug": "Enterozyten nehmen Glukose auf und geben sie ans Blut ab.",
+          "zellen": [
+            {
+              "paket": "duenndarm-enterozyt",
+              "zelle": "enterozyt",
+              "genkennungen": [
+                "SLC5A1",
+                "SLC2A2"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Leberaufnahme liverFraction·b und Abgabe h",
+          "bezug": "Hepatozyten speichern und mobilisieren Glukoseäquivalente.",
+          "zellen": [
+            {
+              "paket": "leber-hepatozyt",
+              "zelle": "hepatozyt",
+              "genkennungen": [
+                "GYS2",
+                "PYGL",
+                "INSR"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Pfortaderfluss b, Pools D/P/H und Zeitkonstanten",
+          "bezug": "Effektive Transport- und Poolgrößen; die Zeitkonstanten fassen die jeweiligen Organprozesse zusammen.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ],
+      "GLUCOSE": [
+        {
+          "groesse": "Glukoseproduktion prod und Aufnahme use",
+          "bezug": "Leber mobilisiert Glukose; Muskel, Fett und Leber tragen zur Aufnahme bei. Der Muskelverweis gibt Zellkontext; sein vorhandenes Paket beschreibt die motorische Endplatte.",
+          "zellen": [
+            {
+              "paket": "leber-hepatozyt",
+              "zelle": "hepatozyt",
+              "genkennungen": [
+                "GYS2",
+                "PYGL",
+                "INSR"
+              ]
+            },
+            {
+              "paket": "motorische-endplatte",
+              "zelle": "muskelfaser",
+              "genkennungen": [
+                "CACNA1S",
+                "RYR1"
+              ]
+            },
+            {
+              "paket": "adipozyt-weiss",
+              "zelle": "adipozyt-weiss",
+              "genkennungen": [
+                "slc2a4"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "G, GB, dGB/dt, p1 und Glukoseverteilungsvolumen",
+          "bezug": "Systemkonzentration, Bilanz, zusammengefasste Glukosewirksamkeit und effektiver Verteilungsraum.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ],
+      "INSULIN": [
+        {
+          "groesse": "Insulinsekretion sec",
+          "bezug": "Glukosesensorik und Freisetzung der Insel-Betazelle.",
+          "zellen": [
+            {
+              "paket": "pankreas-betazelle",
+              "zelle": "betazelle",
+              "genkennungen": [
+                "GCK",
+                "KCNJ11",
+                "INS"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "clear, IB, I, dIB/dt, X, dX/dt, si, tauX, tauI, Verteilungsvolumen",
+          "bezug": "Hepatozyten nehmen Insulin rezeptorvermittelt auf. In weißen Adipozyten vermittelt GLUT4 die insulinabhängige Glukoseaufnahme. Clearance, Insulinpool und Verzögerung bleiben effektive Ganzkörpergrößen.",
+          "zellen": [
+            {
+              "paket": "leber-hepatozyt",
+              "zelle": "hepatozyt",
+              "genkennungen": [
+                "INSR"
+              ]
+            },
+            {
+              "paket": "adipozyt-weiss",
+              "zelle": "adipozyt-weiss",
+              "genkennungen": [
+                "slc2a4"
+              ]
+            }
+          ]
+        }
+      ],
+      "WATER": [
+        {
+          "groesse": "Tubuläre Rückresorption und ADH-abhängige Harnkonzentrierung",
+          "bezug": "Proximaler Tubulus trägt zur weitgehend isoosmotischen Rückresorption bei; sein Paket belegt Glukose-/Na⁺-Transport. Sammelrohr-Hauptzellen regulieren über AVPR2 und Aquaporine die Wasserpermeabilität. Der Markgradient ist im effektiven Harnmodell pauschal enthalten.",
+          "zellen": [
+            {
+              "paket": "proximaler-tubulus-epithelzelle",
+              "zelle": "proximaler-tubulus-epithelzelle",
+              "genkennungen": [
+                "slc5a2",
+                "slc2a2"
+              ]
+            },
+            {
+              "paket": "sammelrohr-hauptzelle",
+              "zelle": "hauptzelle",
+              "genkennungen": [
+                "AVPR2",
+                "AQP2",
+                "AQP3",
+                "AQP4"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Darmwasserresorption",
+          "bezug": "Enterozytischer Soluttransport begünstigt osmotische Wasseraufnahme.",
+          "zellen": [
+            {
+              "paket": "duenndarm-enterozyt",
+              "zelle": "enterozyt",
+              "genkennungen": [
+                "SLC5A1",
+                "SLC2A2"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Na⁺/K⁺ im Schweiß",
+          "bezug": "Ekkrine Gangzellen modifizieren den Primärschweiß; die Modellkonzentrationen sind effektiv.",
+          "zellen": [
+            {
+              "paket": "ekkrine-schweissdruesen-gangzelle",
+              "zelle": "ekkrine-schweissdruesen-gangzelle",
+              "genkennungen": [
+                "CFTR",
+                "SCNN1A"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "ADH-Spiegel, Harnfluss, Harnosmolalität, Na⁺/K⁺-Bilanz, Wasserräume, Blasenfüllung und Auslass, Haut- und Atemwasser",
+          "bezug": "Der Detrusor erzeugt durch Kontraktion den Druck zur Blasenentleerung. Der Modellabfluss ist ein linearer Speicherterm ohne Miktionsreflex. ADH-Spiegel, Harnwerte, Wasser- und Elektrolytbilanzen bleiben Systemgrößen. Für die ADH-Sekretion fehlen magnocelluläre AVP-Neurone.",
+          "zellen": [
+            {
+              "paket": "harnblase",
+              "zelle": "detrusor-muskelzelle",
+              "genkennungen": [
+                "CHRM3",
+                "MYLK"
+              ]
+            }
+          ]
+        }
+      ],
+      "BALANCE": [
+        {
+          "groesse": "Inventar, Ein-/Ausgänge und Bilanzrest",
+          "bezug": "Buchhaltung über Modellgrenzen.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ],
+      "EULER": [
+        {
+          "groesse": "dt, Schritt, Zeit und Ereignisse",
+          "bezug": "Numerik und Versuchssteuerung.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ],
+      "MASS-MG": [
+        {
+          "groesse": "Massenumrechnungen von O₂, CO₂, Glukose, Insulin und Wasser",
+          "bezug": "Einheiten- und Aktivitätsumrechnung der Gesamtpools.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ],
+      "STOFF4": [
+        {
+          "groesse": "Belastungsantwort, Laktatbildung und zusätzlicher Glukoseverbrauch",
+          "bezug": "Aktive Muskelfasern tragen zu Glykolyse und Laktatabgabe bei. Die Modell-Zeitkonstanten und Flüsse gelten für den ganzen Körper.",
+          "zellen": [
+            {
+              "paket": "motorische-endplatte",
+              "zelle": "muskelfaser",
+              "genkennungen": [
+                "CACNA1S",
+                "RYR1"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Laktatkonzentration/-abbau, HCO₃⁻-Puffer, pH, respiratorische und kardiale Belastungsgains",
+          "bezug": "Erythrozyten koppeln CO₂ und Bicarbonat. Laktatabbau, Blut-pH und die Belastungsgains bleiben systemische Bilanz- und Antwortgrößen.",
+          "zellen": [
+            {
+              "paket": "erythrozyt",
+              "zelle": "erythrozyt",
+              "genkennungen": [
+                "CA2",
+                "SLC4A1"
+              ]
+            }
+          ],
+          "status": "ein_zelltyp",
+          "humanEvidence": "HSU-2017"
+        }
+      ],
+      "STOFF5": [
+        {
+          "groesse": "Glukagon- und Adrenalin-Gegenregulation",
+          "bezug": "Insel-α-Zelle und chromaffine Markzelle liefern Hormonsignale; Hepatozyten mobilisieren Glukose.",
+          "zellen": [
+            {
+              "paket": "pankreas-alphazelle",
+              "zelle": "pankreas-alphazelle",
+              "genkennungen": [
+                "gcg"
+              ]
+            },
+            {
+              "paket": "chromaffine-markzelle",
+              "zelle": "chromaffine-markzelle",
+              "genkennungen": [
+                "syt7"
+              ]
+            },
+            {
+              "paket": "leber-hepatozyt",
+              "zelle": "hepatozyt",
+              "genkennungen": [
+                "GYS2",
+                "PYGL",
+                "INSR"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Konzentrations-, Schwell- und Verzögerungsgrößen der Gegenregulation",
+          "bezug": "Effektive Systemparameter und Lehrmodellwahlen.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ],
+      "STOFF6": [
+        {
+          "groesse": "Mahlzeitverdauung, Resorption und Glukoseäquivalente",
+          "bezug": "Enterozyten tragen Bürstensaum-Enzyme und Glukosetransporter; das Modell aggregiert die Verdauung und Oxidation über mehrere Organe.",
+          "zellen": [
+            {
+              "paket": "duenndarm-enterozyt",
+              "zelle": "enterozyt",
+              "genkennungen": [
+                "SLC5A1",
+                "SLC2A2"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Mahlzeitmenge, Summen, Zeitkonstanten, Sättigungs- und Verteilungsgrößen",
+          "bezug": "Eingaben, Bilanzgrößen und effektive Lehrmodellparameter.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ],
+      "physiologie-glomerulaere-filtration": [
+        {
+          "groesse": "Filtration und tubuloglomeruläre Rückkopplung",
+          "bezug": "Podozyt als Teil der Filtrationsbarriere; Macula densa erfasst das distale NaCl-Signal.",
+          "zellen": [
+            {
+              "paket": "niere",
+              "zelle": "podozyt",
+              "genkennungen": [
+                "NPHS1",
+                "NPHS2"
+              ]
+            },
+            {
+              "paket": "niere",
+              "zelle": "md",
+              "genkennungen": [
+                "SLC12A1"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Kapillar-, Bowman- und onkotischer Druck, Nettofiltrationsdruck, Kf und GFR",
+          "bezug": "Die Schlitzmembran der Podozyten ist Teil der Filtrationsbarriere und damit für die hydraulische Filtration relevant. Drücke, Kf und GFR bleiben effektive Größen des gesamten Glomerulus.",
+          "zellen": [
+            {
+              "paket": "niere",
+              "zelle": "podozyt",
+              "genkennungen": [
+                "NPHS1"
+              ]
+            }
+          ],
+          "status": "ein_zelltyp",
+          "humanEvidence": "KESTILA-1998"
+        }
+      ],
+      "physiologie-herzzeitvolumen": [
+        {
+          "groesse": "Schlagfrequenz und Pumpfunktion (SV, HZV)",
+          "bezug": "Siehe FLOW; Takt und Auswurfkraft tragen zur Organleistung bei.",
+          "zellen": [
+            {
+              "paket": "sinusknoten",
+              "zelle": "sinusknoten-schrittmacherzelle",
+              "genkennungen": [
+                "HCN4"
+              ]
+            },
+            {
+              "paket": "myokard-arbeitszelle",
+              "zelle": "ventrikulaere-arbeitszelle",
+              "genkennungen": [
+                "TNNT2"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "EDV, ESV, effektives ESV, MAP",
+          "bezug": "Kammerfüllung, Restvolumen und Nachlast sind Organ- bzw. Kreislaufgrößen.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ],
+      "physiologie-sauerstoffbindung": [
+        {
+          "groesse": "P50, Bohr-Faktor, Hämoglobinsättigung und Hill-Exponent",
+          "bezug": "Hb-Bindung und 2,3-BPG im Erythrozyten.",
+          "zellen": [
+            {
+              "paket": "erythrozyt",
+              "zelle": "erythrozyt",
+              "genkennungen": [
+                "HBA1",
+                "HBB",
+                "BPGM"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "pH, Referenz-pH und O₂-Partialdruck",
+          "bezug": "Bedingungen der Bindungskurve im Blut.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ],
+      "physiologie-saeure-basen": [
+        {
+          "groesse": "CO₂, HCO₃⁻, pH, pK, Löslichkeit und gelöstes CO₂",
+          "bezug": "Erythrozyten beschleunigen die Einstellung des CO₂/HCO₃⁻-Gleichgewichts und tauschen Bicarbonat gegen Chlorid. pK und Löslichkeit sind Rechenkonstanten, pH und gelöstes CO₂ Größen des Blutkompartiments.",
+          "zellen": [
+            {
+              "paket": "erythrozyt",
+              "zelle": "erythrozyt",
+              "genkennungen": [
+                "CA2",
+                "SLC4A1"
+              ]
+            }
+          ],
+          "status": "ein_zelltyp",
+          "humanEvidence": "HSU-2017"
+        }
+      ],
+      "physiologie-atemmechanik": [
+        {
+          "groesse": "Compliance",
+          "bezug": "Surfactant der Typ-II-Pneumozyten beeinflusst die alveoläre Oberflächenspannung; die Compliance gilt für das Organ.",
+          "zellen": [
+            {
+              "paket": "lunge-typ-ii-pneumozyt",
+              "zelle": "typ-ii",
+              "genkennungen": [
+                "SFTPB",
+                "SFTPC"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Atemzug, Totraum, Atemwegswiderstand, Zeitkonstante, Druck und alveoläre Ventilation",
+          "bezug": "CACNA1S und RYR1 vermitteln die Erregungs-Kontraktions-Kopplung. Das Paket beschreibt den gemeinsamen Skelettmuskelfasertyp. Der Kartendruck wird aus vorgegebenem Atemzugvolumen und Compliance berechnet. Totraum und Widerstand sind Organparameter, Zeitkonstante und alveoläres Atemzugvolumen abgeleitete Größen.",
+          "zellen": [
+            {
+              "paket": "motorische-endplatte",
+              "zelle": "muskelfaser",
+              "genkennungen": [
+                "CACNA1S",
+                "RYR1"
+              ]
+            }
+          ],
+          "status": "ein_zelltyp",
+          "zellwirkung": "Inspiratorische Druckerzeugung durch Skelettmuskelfasern des Zwerchfells und der äußeren Interkostalmuskeln."
+        }
+      ],
+      "physiologie-wasserhaushalt": [
+        {
+          "groesse": "Osmolalität, VP-/Durstschwelle, Steigung, Durstantwort und AVP im Plasma",
+          "bezug": "Osmolalität, VP-/Durstschwelle, Steigung und Durstantwort gelten auf Systemebene. Das Plasmamodell bilanziert die AVP-Antwort. Die AVP-Sekretion gehört zu magnocellulären Neuronen, für die das Zellpaket fehlt.",
+          "zellen": [],
+          "fehlendeZelle": "Magnocelluläres AVP-Neuron des Hypothalamus",
+          "status": "zellpaket_fehlt"
+        }
+      ],
+      "physiologie-temperaturregelung": [
+        {
+          "groesse": "Verdunstung, Wärmeverlust durch Verdunstung und Kühlung",
+          "bezug": "Schweißabgabe liefert Flüssigkeit; Wärmeverlust und Kühlung folgen der physikalischen Verdunstungsbilanz.",
+          "zellen": [
+            {
+              "paket": "ekkrine-schweissdruesen-gangzelle",
+              "zelle": "ekkrine-schweissdruesen-gangzelle",
+              "genkennungen": [
+                "CFTR",
+                "SCNN1A"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Kern-/Solltemperatur, Differenz, Wärmeerhaltung und Verdunstungsenthalpie",
+          "bezug": "Regelzustand des ganzen Körpers und physikalische Stoffkonstante.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ],
+      "physiologie-blutzuckerregelung": [
+        {
+          "groesse": "Insulinsekretion und hormonelle Gegenregulation",
+          "bezug": "Beta-, Alpha-, chromaffine und somatotrophe Zellen liefern Insulin, Glukagon, Adrenalin und Wachstumshormon; das Cortisolpaket bildet die Achse ab.",
+          "zellen": [
+            {
+              "paket": "pankreas-betazelle",
+              "zelle": "betazelle",
+              "genkennungen": [
+                "INS"
+              ]
+            },
+            {
+              "paket": "pankreas-alphazelle",
+              "zelle": "pankreas-alphazelle",
+              "genkennungen": [
+                "gcg"
+              ]
+            },
+            {
+              "paket": "chromaffine-markzelle",
+              "zelle": "chromaffine-markzelle",
+              "genkennungen": [
+                "syt7"
+              ]
+            },
+            {
+              "paket": "somatotrophe-zelle",
+              "zelle": "somatotrophe-zelle",
+              "genkennungen": [
+                "gh1",
+                "ghrhr"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Glukosekonzentration, Hormonschwellen und Cortisolantwort",
+          "bezug": "Kortikotrophe Hypophysenzellen setzen ACTH frei. Steroidogene Zellen der Zona fasciculata bilden daraufhin Cortisol. Glukosewert und Schwellen gehören zum systemischen Provokationsversuch.",
+          "zellen": [
+            {
+              "paket": "cortisol-achse",
+              "zelle": "kortikotrophe-zelle",
+              "genkennungen": [
+                "POMC"
+              ]
+            },
+            {
+              "paket": "cortisol-achse",
+              "zelle": "fasciculata-zelle",
+              "genkennungen": [
+                "MC2R",
+                "CYP11B1"
+              ]
+            }
+          ]
+        }
+      ],
+      "physiologie-kalzium-phosphat": [
+        {
+          "groesse": "PTH- und Calcitoninantwort",
+          "bezug": "Nebenschilddrüsen-Hauptzelle und Schilddrüsen-C-Zelle bilden die Hormone.",
+          "zellen": [
+            {
+              "paket": "nebenschilddruese-hauptzelle",
+              "zelle": "hauptzelle",
+              "genkennungen": [
+                "CASR",
+                "PTH"
+              ]
+            },
+            {
+              "paket": "schilddruesen-c-zelle",
+              "zelle": "schilddruesen-c-zelle",
+              "genkennungen": [
+                "calca"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Phosphaturie",
+          "bezug": "Der proximale Tubulus beeinflusst die Phosphatausscheidung; das vorhandene Paket bildet Glukosetransport ab, ohne belegte Phosphattransporter-Zuordnung.",
+          "zellen": [
+            {
+              "paket": "proximaler-tubulus-epithelzelle",
+              "zelle": "proximaler-tubulus-epithelzelle",
+              "genkennungen": []
+            }
+          ]
+        },
+        {
+          "groesse": "Kalzium/Phosphat mit Referenzgrenzen, Phosphatposition und Calcitriolantwort",
+          "bezug": "Proximale Tubulusepithelzellen bilden Calcitriol. Die Expression von CYP27B1 im menschlichen proximalen Tubulus ist belegt (PMID 20362668). Das DHT-Paket enthält keinen Beleg zu diesem Enzym. Die Konzentrationen und Referenzgrenzen gelten auf Systemebene.",
+          "zellen": [
+            {
+              "paket": "proximaler-tubulus-epithelzelle",
+              "zelle": "proximaler-tubulus-epithelzelle",
+              "genkennungen": []
+            }
+          ]
+        }
+      ],
+      "physiologie-zyklus": [
+        {
+          "groesse": "Ovarielles Östradiol und Progesteron",
+          "bezug": "Follikuläre Granulosazellen und luteinisierte Granulosazellen tragen zur Steroidbildung bei.",
+          "zellen": [
+            {
+              "paket": "ovarialfollikel",
+              "zelle": "granulosa",
+              "genkennungen": [
+                "CYP19A1"
+              ]
+            },
+            {
+              "paket": "granulosa-luteinzelle",
+              "zelle": "granulosa-luteinzelle",
+              "genkennungen": [
+                "star",
+                "cyp11a1"
+              ]
+            }
+          ]
+        },
+        {
+          "groesse": "Zyklustag, Phase, LH/FSH-Referenz und Hormonspanne",
+          "bezug": "Zyklustag, Phase, LH/FSH-Referenz und Hormonspanne sind Systembeobachtungen. Die Sekretion von LH und FSH gehört zur gonadotrophen Zelle, für die das Zellpaket fehlt.",
+          "zellen": [],
+          "fehlendeZelle": "Gonadotrophe Zelle des Hypophysenvorderlappens",
+          "status": "zellpaket_fehlt"
+        }
+      ],
+      "physiologie-gefaessfluss": [
+        {
+          "groesse": "Gefäßfluss, Widerstand, Druckdifferenz, Radius, Länge, Viskosität und Perzentile",
+          "bezug": "Hydrodynamik und Gefäßgeometrie auf Gewebe-/Netzebene.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ],
+      "physiologie-puls": [
+        {
+          "groesse": "Arterielle Druckkurve, systolischer/diastolischer Druck und Zykluszeit",
+          "bezug": "Zykluszeit folgt aus 60/f. Die arterielle Druckkurve und ihre Extremwerte ergeben sich aus dem Auswurf und den Eigenschaften des Gefäßnetzes, einschließlich elastischer Speicherung und Wellenreflexion.",
+          "zellen": [
+            {
+              "paket": "sinusknoten",
+              "zelle": "sinusknoten-schrittmacherzelle",
+              "genkennungen": [
+                "HCN4"
+              ]
+            },
+            {
+              "paket": "myokard-arbeitszelle",
+              "zelle": "ventrikulaere-arbeitszelle",
+              "genkennungen": [
+                "TNNT2",
+                "ATP2A2",
+                "RYR2"
+              ]
+            }
+          ],
+          "status": "mehrere_zelltypen",
+          "zellwirkung": "Schrittmacherzellen erzeugen den Takt für die Zyklusdauer. Ventrikuläre Arbeitszellen erzeugen den Auswurfimpuls."
+        }
+      ],
+      "physiologie-daten": [
+        {
+          "groesse": "Kurvenstützstellen und Phasen der Animation",
+          "bezug": "Abgetastete Organverläufe und Anzeigegrößen.",
+          "zellen": [],
+          "status": "keine_einzelne_leitzelle"
+        }
+      ]
+    }
+  },
   "compartments": {
     "Lunge": "LO, LC",
     "arterielles Blut": "AO, AC, gemeinsamer Glukose/Insulin-Verteilungsraum GB, IB",
     "venöses Blut": "VO, VC",
-    "Gewebe": "TO, TC, Glukoseverbrauch use, Wirkung X",
+    "Gewebe": "TO, TC, Glukoseverbrauch use, Wirkung X, Kerntemperatur temperature",
     "Darm": "D, DW",
     "Pfortader": "P (numerischer Transit, keine 3D-Bahn)",
     "Leber": "H und offene Basalproduktion prod",
     "Niere": "q (verzögerter Harnfluss)",
     "Blase": "B"
   },
-  "initial": "Analytisches Fließgleichgewicht aus ODEs; D=P=H=DW=X=0; GB=glucose0*glucoseVolume; IB=insulin0*insulinVolume; W=water0; q=urine/60; B=q*tauBladder; VO=vein*(capacity*S(poA)-M/Q0); TO=tissue*capacity*S(poT); other gases at reference pressures",
+  "initial": "Analytisches Fließgleichgewicht aus ODEs; temperature = temperature0; D=P=H=DW=X=0; GB=glucose0*glucoseVolume; IB=insulin0*insulinVolume; W=water0; q=urine/60; B=q*tauBladder; VO=vein*(capacity*S(poA)-M/Q0); TO=tissue*capacity*S(poT); other gases at reference pressures",
   "bounds": {
+    "temperature": [
+      36.5,
+      38
+    ],
     "sa": [
       20,
       98
@@ -818,6 +2314,13 @@
   "rendering": "No new 3D geometry or vessel path; purple sparkline only, #8b4ab8.",
   "license": "Own equations/code; no source text, figures or Pulse/BioGears code/parameter files copied. Facts and principles attributed; current OpenStax page licenses distinguished from older CC BY4.0 editions.",
   "boundsEvidence": {
+    "temperature": {
+      "sources": [
+        "PHYS6-HEAT",
+        "PHYS6-SET"
+      ],
+      "derivation": "Lehrhülle von 36,5 °C (Ruhebereich) bis zum angenommenen Fiebersollwert 38 °C; keine Kappung des Zustands."
+    },
     "sa": {
       "sources": [
         "HILL"
@@ -870,6 +2373,109 @@
     }
   },
   "amountConvention": "All O2/CO2 mL are defined dry standard-volume equivalents (STPD), not measured37°C body gas volumes. Lung and CO2 capacities are effective buffers, explicitly not anatomical or temperature-corrected gas spaces. Extra massBalanceMg preserves same flux balances through fixed conversion factors.",
+  "reflexEvidence": {
+    "heat": {
+      "classification": "ungeklärt",
+      "derivation": "Betts et al. (2022), § 24.6: ungefähr 60/15/3/20 %, zusammen 98 %. Hall (2011), Abb. 73-4: 60/15/3/22 %, zusammen 100 % für das dortige Lehrbeispiel. Die direkte Human-Kalorimetrie trennt Atem- und Hautverluste, weist aber keine festen 2 Prozentpunkte für diese Lehrbuchaufteilung nach. Atemwärme hängt von Ventilation und Umgebung ab. Die Differenz bleibt bei den im Modell verwendeten Betts-Anteilen offen und geht in den Speicherterm ein.",
+      "sources": [
+        "PHYS6-HEAT",
+        "PHYS8-HALL",
+        "PHYS10-DIREKT",
+        "PHYS6-EVAP-LIMIT"
+      ],
+      "assumption": "Linearisierte Wärmeübergänge aus Ruheanteilen und Temperaturabständen; keine gemessenen W/K.",
+      "unexplainedRestFraction": 0.02
+    },
+    "autonomicRest": {
+      "source": "PHYS8-KATONA",
+      "intrinsicBpm": 102,
+      "sympatheticMultiplier": 1.2,
+      "vagalMultiplier": 0.51,
+      "observedBpm": 62,
+      "scope": "Humaner Vergleichswert, unabhängig vom lokal kalibrierten Baroreflex."
+    },
+    "chemoreflexAssumption": "A zwischen den drei CO₂-Messwerten linear interpoliert, außerhalb begrenzt; alveoläre Gase für die Hypoxiekurve.",
+    "baroreflex": {
+      "heartPeakSeconds": [
+        2,
+        3
+      ],
+      "pressurePeakSeconds": [
+        6,
+        8
+      ],
+      "heartPeakGainBpmPerMmHg": -0.31,
+      "sources": [
+        "PHYS6-BARO-TIME",
+        "PHYS7-POTTS"
+      ],
+      "assumption": "Spitzenwerte dienen als lokale Kalibrierung, Übertragung auf die statische Verstärkung ist eine Modellwahl."
+    },
+    "adh": {
+      "status": "Widerspruch offen",
+      "halfLives": [
+        {
+          "minutes": 24.1,
+          "classification": "BELEGT",
+          "method": "Plasmahalbwertszeit mit ¹²⁵I-markiertem Vasopressin",
+          "source": "PHYS7-ADH-TRACER"
+        },
+        {
+          "upperMinutes": 8.6,
+          "classification": "ABGELEITET",
+          "method": "Nach Trinken bei unterstelltem Sekretionsstopp: 20 × ln(2) / ln(6,5/1,3)",
+          "source": "PHYS7-ADH-DRINK"
+        }
+      ],
+      "adhSeconds": "ANNAHME: bisherige 600 s Modellzeitkonstante, keine Auswahl einer gemessenen Halbwertszeit.",
+      "renalSeconds": "ANNAHME: bisherige 600 s für die Harnflussantwort, mangels Messanker."
+    },
+    "animal": [
+      {
+        "classification": "TIER",
+        "label": "CO₂-Schwellen des Chemoreflexes",
+        "rechengruppe": "CHEMOREFLEX",
+        "verwendung": "Vergleichsdaten, getrennt von den Rechenparametern",
+        "species": "Katze",
+        "source": "PHYS7-CAT",
+        "condition": "dezerebriert, gelähmt, beatmet",
+        "thresholdMmHg": {
+          "centralHyperoxic": [
+            35.1,
+            6.1
+          ],
+          "peripheralHypoxic": [
+            27.8,
+            4.8
+          ]
+        },
+        "uncertainty": "SD"
+      },
+      {
+        "classification": "TIER",
+        "label": "Übertragungsfunktion des Baroreflexes",
+        "rechengruppe": "BAROREFLEX",
+        "verwendung": "Vergleichsdaten, getrennt von den Rechenparametern",
+        "species": "Kaninchen",
+        "source": "PHYS7-RABBIT",
+        "condition": "narkotisiert",
+        "cornerHz": {
+          "neural": [
+            0.12,
+            0.057
+          ],
+          "peripheral": [
+            0.071,
+            0.03
+          ]
+        },
+        "slopeDbPerOctave": {
+          "neural": 6.1,
+          "peripheral": -11.0
+        }
+      }
+    ]
+  },
   "stoff4": {
     "status": "schematisch; ausgewiesene Wahl außer einzeln belegten Konstanten",
     "durationSeconds": 300,

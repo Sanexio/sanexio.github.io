@@ -1,0 +1,440 @@
+{
+  "organsysteme": [
+    "blut_immunsystem"
+  ],
+  "id": "erworbene-immunantwort",
+  "label": "Erworbene Immunantwort und Komplement",
+  "gewebe": "blut",
+  "form": "Regelkreis",
+  "beziehungsart": "Rückkopplung",
+  "begruendung": "Peptidpräsentation und Kostimulation aktivieren T-Zellen. Unterstützte B-Zellen bilden Antikörper; parallel erkennen zytotoxische T-Zellen Zielzellen. Antikörper können zusätzlich den klassischen Komplementweg auslösen.",
+  "rueckwirkung": [
+    "Antigenentfernung reduziert den Stimulus. CTLA-4 kann die weitere Kostimulation begrenzen."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Trans-endocytosis of CD80 and CD86: a molecular basis for the cell-extrinsic function of CTLA-4",
+    "fundstelle": "Abstract, ligand removal and inhibition of CD28 costimulation",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21474713/",
+    "abrufdatum": "2026-12-27"
+  },
+  "messwerte": [
+    {
+      "id": "antikoerpertiter",
+      "label": "Anti-HBs-Titer nach der Vergleichsimpfung",
+      "einheit": "mIU/mL",
+      "bereich": {
+        "min": 6274,
+        "max": 6274,
+        "bezug": "Geometrisches Mittel einen Monat nach Abschluss der zugelassenen Vergleichsimpfung, randomisierte Studie bei gesunden Teilnehmern im Alter von 15 bis 40 Jahren"
+      },
+      "quelle": {
+        "werk": "A 2-dose regimen of a recombinant hepatitis B vaccine compared with the standard 3-dose regimen in healthy young adults",
+        "fundstelle": "Abstract, geometrischer mittlerer Titer einen Monat nach Abschluss der Vergleichsimpfung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12238579/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "titer_frueh",
+      "label": "Anti-HBs einen Monat nach Abschluss der Vergleichsimpfung",
+      "einheit": "mIU/mL",
+      "bereich": {
+        "min": 6274,
+        "max": 6274,
+        "art": "studie",
+        "bezug": "Gesunde Teilnehmende im Alter von 15–40 Jahren, einschließlich Minderjähriger. Das Abstract trennt weder nach Geschlecht noch nach Volljährigkeit."
+      },
+      "quelle": {
+        "werk": "A 2-dose regimen of a recombinant hepatitis B vaccine with the immune stimulant AS04 compared with the standard 3-dose regimen of Engerix-B in healthy young adults.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12238579/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "titer_spaet",
+      "label": "Anti-HBs sechs Monate nach Abschluss der Vergleichsimpfung",
+      "einheit": "mIU/mL",
+      "bereich": {
+        "min": 1883,
+        "max": 1883,
+        "art": "studie",
+        "bezug": "Gesunde Teilnehmende im Alter von 15–40 Jahren, einschließlich Minderjähriger. Das Abstract trennt weder nach Geschlecht noch nach Volljährigkeit."
+      },
+      "quelle": {
+        "werk": "A 2-dose regimen of a recombinant hepatitis B vaccine with the immune stimulant AS04 compared with the standard 3-dose regimen of Engerix-B in healthy young adults.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12238579/",
+        "abrufdatum": "2026-12-27"
+      }
+    }
+  ],
+  "strukturverweise": {
+    "Milz": [
+      "org1:organ:spleen",
+      "female:node:945"
+    ]
+  },
+  "katalogluecken": [],
+  "einordnung": "Gesunde Teilnehmende im Alter von 15–40 Jahren, einschließlich Minderjähriger. Das Abstract trennt weder nach Geschlecht noch nach Volljährigkeit. Geometrische Mittel der humoralen Antwort im zugelassenen Vergleichsarm. Das Verhältnis ist ein Gruppenvergleich zwischen Zeitpunkten. Es beschreibt weder individuellen Immunschutz noch Komplementaktivität.",
+  "einordnung_quellen": [
+    {
+      "werk": "A 2-dose regimen of a recombinant hepatitis B vaccine with the immune stimulant AS04 compared with the standard 3-dose regimen of Engerix-B in healthy young adults.",
+      "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12238579/",
+      "abrufdatum": "2026-12-27",
+      "spezies": "Mensch"
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "restanteil",
+      "label": "Später Titer als Anteil des frühen Titers",
+      "einheit": "%",
+      "bereich": {
+        "min": 30.012751036021676,
+        "max": 30.012751036021676,
+        "art": "abgeleitet",
+        "bezug": "Arbeitspunkt des Modells. Später Titer als Anteil des frühen Titers = 100 * titer_spaet / titer_frueh."
+      },
+      "quelle": {
+        "werk": "A 2-dose regimen of a recombinant hepatitis B vaccine with the immune stimulant AS04 compared with the standard 3-dose regimen of Engerix-B in healthy young adults.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12238579/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "titerfaktor",
+      "label": "Verhältnis früher zu später Titer",
+      "einheit": "1",
+      "bereich": {
+        "min": 3.331917153478492,
+        "max": 3.331917153478492,
+        "art": "abgeleitet",
+        "bezug": "Arbeitspunkt des Modells. Verhältnis früher zu später Titer = titer_frueh / titer_spaet."
+      },
+      "quelle": {
+        "werk": "A 2-dose regimen of a recombinant hepatitis B vaccine with the immune stimulant AS04 compared with the standard 3-dose regimen of Engerix-B in healthy young adults.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12238579/",
+        "abrufdatum": "2026-12-27"
+      }
+    }
+  ],
+  "formel": "Arbeitspunkt des Modells. Später Titer als Anteil des frühen Titers = 100 × Anti-HBs sechs Monate nach Abschluss der Vergleichsimpfung ÷ Anti-HBs einen Monat nach Abschluss der Vergleichsimpfung · Verhältnis früher zu später Titer = Anti-HBs einen Monat nach Abschluss der Vergleichsimpfung ÷ Anti-HBs sechs Monate nach Abschluss der Vergleichsimpfung",
+  "molekularkette": {
+    "label": "Erworbene Immunantwort und Komplement auf Molekülebene",
+    "einordnung": "Gesunde Teilnehmende im Alter von 15–40 Jahren, einschließlich Minderjähriger. Das Abstract trennt weder nach Geschlecht noch nach Volljährigkeit. Geometrische Mittel der humoralen Antwort im zugelassenen Vergleichsarm. Das Verhältnis ist ein Gruppenvergleich zwischen Zeitpunkten. Es beschreibt weder individuellen Immunschutz noch Komplementaktivität. Die Arbeitspunkte beschreiben die gemessene Gesamtantwort. Für die einzelnen Molekülglieder gelten die jeweils genannten Versuchsbedingungen.",
+    "einordnung_quellen": [
+      {
+        "werk": "HLA-DM induces CLIP dissociation from MHC class II alpha beta dimers and facilitates peptide loading.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Antigen aufnehmen und präsentieren“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7606781/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Dendritic cells use macropinocytosis and the mannose receptor to concentrate macromolecules in the major histocompatibility complex class II compartment: downregulation by cytokines and bacterial products.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Antigen aufnehmen und präsentieren“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7629501/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Binding of the B cell activation antigen B7 to CD28 costimulates T cell proliferation and interleukin 2 mRNA accumulation.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „T-Helferzelle aktivieren“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1847722/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Recombinant human CD40 ligand stimulates B cell proliferation and immunoglobulin E secretion.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „B-Zelle aktivieren und Antikörper bilden“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1281209/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Induction of human cytotoxic T lymphocytes that preferentially recognise tumour cells bearing a conformational p53 mutant.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Zielzelle über MHC I erkennen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11043848/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Solution Structures of Complement C2 and Its C4 Complexes Propose Pathway-specific Mechanisms for Control and Activation of the Complement Proconvertases.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Klassischen Komplementweg auslösen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27252379/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "DNA Nanostructure-Templated Antibody Complexes Provide Insights into the Geometric Requirements of Human Complement Cascade Activation.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Klassischen Komplementweg auslösen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38703132/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Structural basis of complement membrane attack complex formation.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Membranangriffskomplex bilden“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26841837/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Trans-endocytosis of CD80 and CD86: a molecular basis for the cell-extrinsic function of CTLA-4.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Kostimulation begrenzen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21474713/",
+        "abrufdatum": "2026-12-27"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "titer_frueh",
+        "label": "Anti-HBs einen Monat nach Abschluss der Vergleichsimpfung",
+        "einheit": "mIU/mL",
+        "beispiel": 6274,
+        "bereich": {
+          "min": 6274,
+          "max": 6274,
+          "art": "studie",
+          "bezug": "Gesunde Teilnehmende im Alter von 15–40 Jahren, einschließlich Minderjähriger. Das Abstract trennt weder nach Geschlecht noch nach Volljährigkeit."
+        },
+        "quelle": {
+          "werk": "A 2-dose regimen of a recombinant hepatitis B vaccine with the immune stimulant AS04 compared with the standard 3-dose regimen of Engerix-B in healthy young adults.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12238579/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "id": "titer_spaet",
+        "label": "Anti-HBs sechs Monate nach Abschluss der Vergleichsimpfung",
+        "einheit": "mIU/mL",
+        "beispiel": 1883,
+        "bereich": {
+          "min": 1883,
+          "max": 1883,
+          "art": "studie",
+          "bezug": "Gesunde Teilnehmende im Alter von 15–40 Jahren, einschließlich Minderjähriger. Das Abstract trennt weder nach Geschlecht noch nach Volljährigkeit."
+        },
+        "quelle": {
+          "werk": "A 2-dose regimen of a recombinant hepatitis B vaccine with the immune stimulant AS04 compared with the standard 3-dose regimen of Engerix-B in healthy young adults.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12238579/",
+          "abrufdatum": "2026-12-27"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "restanteil",
+        "label": "Später Titer als Anteil des frühen Titers",
+        "einheit": "%",
+        "beispiel": 30.012751036021676,
+        "bereich": {
+          "min": 30.012751036021676,
+          "max": 30.012751036021676,
+          "art": "abgeleitet",
+          "bezug": "Arbeitspunkt des Modells. Später Titer als Anteil des frühen Titers = 100 * titer_spaet / titer_frueh."
+        },
+        "quelle": {
+          "werk": "A 2-dose regimen of a recombinant hepatitis B vaccine with the immune stimulant AS04 compared with the standard 3-dose regimen of Engerix-B in healthy young adults.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12238579/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "id": "titerfaktor",
+        "label": "Verhältnis früher zu später Titer",
+        "einheit": "1",
+        "beispiel": 3.331917153478492,
+        "bereich": {
+          "min": 3.331917153478492,
+          "max": 3.331917153478492,
+          "art": "abgeleitet",
+          "bezug": "Arbeitspunkt des Modells. Verhältnis früher zu später Titer = titer_frueh / titer_spaet."
+        },
+        "quelle": {
+          "werk": "A 2-dose regimen of a recombinant hepatitis B vaccine with the immune stimulant AS04 compared with the standard 3-dose regimen of Engerix-B in healthy young adults.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12238579/",
+          "abrufdatum": "2026-12-27"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "restanteil = 100 * titer_spaet / titer_frueh",
+        "quelle": {
+          "werk": "A 2-dose regimen of a recombinant hepatitis B vaccine with the immune stimulant AS04 compared with the standard 3-dose regimen of Engerix-B in healthy young adults.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12238579/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "formel": "titerfaktor = titer_frueh / titer_spaet",
+        "quelle": {
+          "werk": "A 2-dose regimen of a recombinant hepatitis B vaccine with the immune stimulant AS04 compared with the standard 3-dose regimen of Engerix-B in healthy young adults.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12238579/",
+          "abrufdatum": "2026-12-27"
+        }
+      }
+    ],
+    "zellbezug": [],
+    "zellbezug_ohne_paket": [
+      {
+        "label": "Antigen aufnehmen und präsentieren · Dendritische Zelle",
+        "rolle": "HLA-DMA (P28067), HLA-DMB (P28068). Dendritische Zellen nehmen extrazelluläres Material auf und zerlegen Proteine in endolysosomalen Kompartimenten. HLA-DM (DMA und DMB) löst das Platzhalterpeptid CLIP aus MHC II. Antigenpeptide können anschließend binden. Aufnahme und Peptidaustausch sind in humanen Zellkulturen beziehungsweise biochemischen Ansätzen untersucht worden.",
+        "quelle": {
+          "werk": "HLA-DM induces CLIP dissociation from MHC class II alpha beta dimers and facilitates peptide loading.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Antigen aufnehmen und präsentieren“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7606781/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000451"
+      },
+      {
+        "label": "T-Helferzelle aktivieren · T-Helferzelle",
+        "rolle": "CD28 (P10747), CD80 (P33681). Eine CD4⁺-T-Zelle erkennt über den T-Zell-Rezeptor einen passenden Peptid-MHC-II-Komplex. Kostimulation unterstützt Vermehrung und Differenzierung. CD28 bindet CD80 und fördert das Aktivierungssignal. Humanes CD28 und rekombinantes B7 wurden in Bindungs- und Zellkulturversuchen geprüft.",
+        "quelle": {
+          "werk": "Binding of the B cell activation antigen B7 to CD28 costimulates T cell proliferation and interleukin 2 mRNA accumulation.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „T-Helferzelle aktivieren“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1847722/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000624"
+      },
+      {
+        "label": "B-Zelle aktivieren und Antikörper bilden · B-Zelle",
+        "rolle": "CD40LG (P29965), CD40 (P25942). Die B-Zelle bindet Antigen mit dem B-Zell-Rezeptor, präsentiert Peptid und empfängt Hilfe über CD40. CD40-Ligand (CD40LG) aktivierter T-Helferzellen bindet CD40. In kultivierten menschlichen B-Zellen führten CD40L und IL-4 zur IgE-Sekretion; andere Zytokinbedingungen können andere Klassen begünstigen.",
+        "quelle": {
+          "werk": "Recombinant human CD40 ligand stimulates B cell proliferation and immunoglobulin E secretion.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „B-Zelle aktivieren und Antikörper bilden“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1281209/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000236"
+      },
+      {
+        "label": "Zielzelle über MHC I erkennen · Zytotoxische T-Zelle",
+        "rolle": "HLA-A (P04439). Die CD8⁺-T-Zelle erkennt Peptide auf MHC I und kann den Tod der Zielzelle auslösen. HLA-A ist eine polymorphe MHC-I-Schwerkette. HLA-A2-vermittelte Erkennung und Abtötung wurden an menschlichen T-Zellen und ausgewählten Zielzelllinien in Kultur gezeigt.",
+        "quelle": {
+          "werk": "Induction of human cytotoxic T lymphocytes that preferentially recognise tumour cells bearing a conformational p53 mutant.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Zielzelle über MHC I erkennen“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11043848/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000625"
+      },
+      {
+        "label": "Klassischen Komplementweg auslösen · Makrophage",
+        "rolle": "C1QA (P02745), C1S (P09871), C4A (P0C0L4), C2 (P06681), C3 (P01024). C1 bindet an die antikörperbelegte Oberfläche. Funktionelles C3b auf der Oberfläche erleichtert später die Aufnahme durch Phagozyten. C1q erkennt Fc-Regionen. Aktiviertes C1s spaltet C4 und C2 zur klassischen C3-Konvertase C4b2a. Diese spaltet C3 in C3a und C3b. Die Konvertase wurde mit gereinigten humanen Komponenten untersucht.",
+        "quelle": {
+          "werk": "Solution Structures of Complement C2 and Its C4 Complexes Propose Pathway-specific Mechanisms for Control and Activation of the Complement Proconvertases.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Klassischen Komplementweg auslösen“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27252379/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000235"
+      },
+      {
+        "label": "Membranangriffskomplex bilden · Zielzellmembran, Plasmaproteine aus Hepatozyten",
+        "rolle": "C5 (P01031), C6 (P13671), C7 (P10643), C8A (P07357), C9 (P02748). Die Pore stört die Membranintegrität empfindlicher Zielzellen. An C5b lagern sich C6, C7, C8 und mehrere C9-Moleküle an. Der Porenaufbau wurde durch Kryo-Elektronenmikroskopie mit menschlichen Komplementproteinen bestimmt.",
+        "quelle": {
+          "werk": "Structural basis of complement membrane attack complex formation.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Membranangriffskomplex bilden“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26841837/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "label": "Kostimulation begrenzen · Regulatorische T-Zelle",
+        "rolle": "CTLA4 (P16410). Die Verfügbarkeit kostimulatorischer Liganden auf der antigenpräsentierenden Zelle nimmt beim Kontakt mit einer regulatorischen T-Zelle ab. CTLA-4 (CTLA4) kann CD80 und CD86 von der Oberfläche der antigenpräsentierenden Zelle aufnehmen und so CD28-Kostimulation mindern. Der Mechanismus wurde in experimentellen Zell- und In-vivo-Systemen untersucht. Zellkultur mit menschlichen Zellen und In-vivo-Versuche an Mäusen.",
+        "quelle": {
+          "werk": "Trans-endocytosis of CD80 and CD86: a molecular basis for the cell-extrinsic function of CTLA-4.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Kostimulation begrenzen“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21474713/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000815"
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Milz",
+        "ta2": "TA2:5163",
+        "ziel": "female:node:945"
+      }
+    ]
+  },
+  "regelkreise": [
+    {
+      "label": "Molekülkette · Antigen aufnehmen und präsentieren · Dendritische Zelle",
+      "signalweg": "HLA-DMA (P28067), HLA-DMB (P28068). Dendritische Zellen nehmen extrazelluläres Material auf und zerlegen Proteine in endolysosomalen Kompartimenten. HLA-DM (DMA und DMB) löst das Platzhalterpeptid CLIP aus MHC II. Antigenpeptide können anschließend binden. Aufnahme und Peptidaustausch sind in humanen Zellkulturen beziehungsweise biochemischen Ansätzen untersucht worden.",
+      "quelle": {
+        "werk": "HLA-DM induces CLIP dissociation from MHC class II alpha beta dimers and facilitates peptide loading.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Antigen aufnehmen und präsentieren“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7606781/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · T-Helferzelle aktivieren · T-Helferzelle",
+      "signalweg": "CD28 (P10747), CD80 (P33681). Eine CD4⁺-T-Zelle erkennt über den T-Zell-Rezeptor einen passenden Peptid-MHC-II-Komplex. Kostimulation unterstützt Vermehrung und Differenzierung. CD28 bindet CD80 und fördert das Aktivierungssignal. Humanes CD28 und rekombinantes B7 wurden in Bindungs- und Zellkulturversuchen geprüft.",
+      "quelle": {
+        "werk": "Binding of the B cell activation antigen B7 to CD28 costimulates T cell proliferation and interleukin 2 mRNA accumulation.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „T-Helferzelle aktivieren“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1847722/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · B-Zelle aktivieren und Antikörper bilden · B-Zelle",
+      "signalweg": "CD40LG (P29965), CD40 (P25942). Die B-Zelle bindet Antigen mit dem B-Zell-Rezeptor, präsentiert Peptid und empfängt Hilfe über CD40. CD40-Ligand (CD40LG) aktivierter T-Helferzellen bindet CD40. In kultivierten menschlichen B-Zellen führten CD40L und IL-4 zur IgE-Sekretion; andere Zytokinbedingungen können andere Klassen begünstigen.",
+      "quelle": {
+        "werk": "Recombinant human CD40 ligand stimulates B cell proliferation and immunoglobulin E secretion.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „B-Zelle aktivieren und Antikörper bilden“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1281209/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Zielzelle über MHC I erkennen · Zytotoxische T-Zelle",
+      "signalweg": "HLA-A (P04439). Die CD8⁺-T-Zelle erkennt Peptide auf MHC I und kann den Tod der Zielzelle auslösen. HLA-A ist eine polymorphe MHC-I-Schwerkette. HLA-A2-vermittelte Erkennung und Abtötung wurden an menschlichen T-Zellen und ausgewählten Zielzelllinien in Kultur gezeigt.",
+      "quelle": {
+        "werk": "Induction of human cytotoxic T lymphocytes that preferentially recognise tumour cells bearing a conformational p53 mutant.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Zielzelle über MHC I erkennen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11043848/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Klassischen Komplementweg auslösen · Makrophage",
+      "signalweg": "C1QA (P02745), C1S (P09871), C4A (P0C0L4), C2 (P06681), C3 (P01024). C1 bindet an die antikörperbelegte Oberfläche. Funktionelles C3b auf der Oberfläche erleichtert später die Aufnahme durch Phagozyten. C1q erkennt Fc-Regionen. Aktiviertes C1s spaltet C4 und C2 zur klassischen C3-Konvertase C4b2a. Diese spaltet C3 in C3a und C3b. Die Konvertase wurde mit gereinigten humanen Komponenten untersucht.",
+      "quelle": {
+        "werk": "Solution Structures of Complement C2 and Its C4 Complexes Propose Pathway-specific Mechanisms for Control and Activation of the Complement Proconvertases.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Klassischen Komplementweg auslösen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27252379/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Membranangriffskomplex bilden · Zielzellmembran, Plasmaproteine aus Hepatozyten",
+      "signalweg": "C5 (P01031), C6 (P13671), C7 (P10643), C8A (P07357), C9 (P02748). Die Pore stört die Membranintegrität empfindlicher Zielzellen. An C5b lagern sich C6, C7, C8 und mehrere C9-Moleküle an. Der Porenaufbau wurde durch Kryo-Elektronenmikroskopie mit menschlichen Komplementproteinen bestimmt.",
+      "quelle": {
+        "werk": "Structural basis of complement membrane attack complex formation.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Membranangriffskomplex bilden“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26841837/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Kostimulation begrenzen · Regulatorische T-Zelle",
+      "signalweg": "CTLA4 (P16410). Die Verfügbarkeit kostimulatorischer Liganden auf der antigenpräsentierenden Zelle nimmt beim Kontakt mit einer regulatorischen T-Zelle ab. CTLA-4 (CTLA4) kann CD80 und CD86 von der Oberfläche der antigenpräsentierenden Zelle aufnehmen und so CD28-Kostimulation mindern. Der Mechanismus wurde in experimentellen Zell- und In-vivo-Systemen untersucht. Zellkultur mit menschlichen Zellen und In-vivo-Versuche an Mäusen.",
+      "quelle": {
+        "werk": "Trans-endocytosis of CD80 and CD86: a molecular basis for the cell-extrinsic function of CTLA-4.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Kostimulation begrenzen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21474713/",
+        "abrufdatum": "2026-12-27"
+      }
+    }
+  ]
+}

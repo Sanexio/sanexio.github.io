@@ -1,0 +1,78 @@
+{
+  "id": "meniskus-fibrochondrozyt",
+  "titel": "Fibrochondrozyt des menschlichen Meniskus",
+  "andockpunkte": [],
+  "zelltypen": [
+    {
+      "id": "meniskus-fibrochondrozyt",
+      "name": "Fibrochondrozyt des menschlichen Meniskus",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "COL1A1-Transkripte im Fibrochondrozytencluster des menschlichen Meniskus."
+      ],
+      "funktion": "Fibrochondrozyten bilden und erhalten die fibrilläre Matrix des Meniskus.",
+      "molekuel_ids": [
+        "col1a1"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Extrazelluläre Meniskusmatrix",
+      "funktion": "Die Alpha-1-Kette ist eine Untereinheit von Kollagen Typ I in der fibrillären Matrix.",
+      "zelltyp_ids": [
+        "meniskus-fibrochondrozyt"
+      ],
+      "molekuel_ids": [
+        "col1a1"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "col1a1",
+      "name": "Kollagen Typ I, Alpha-1-Kette",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Die Alpha-1-Kette ist eine Untereinheit von Kollagen Typ I in der fibrillären Matrix.",
+      "hgnc_symbol": "COL1A1",
+      "hgnc_id": "HGNC:2197",
+      "uniprot_id": "P02452"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "gewebebefund",
+      "name": "Extrazelluläre Meniskusmatrix",
+      "rolle": "Fibrochondrozyten bilden und erhalten die fibrilläre Matrix des Meniskus."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "meniskus-fibrochondrozyt-gewebekontext",
+      "name": "Molekül im Gewebekontext",
+      "schritte": [
+        {
+          "von": "col1a1",
+          "nach": "gewebebefund",
+          "wirkung": "Die Alpha-1-Kette ist eine Untereinheit von Kollagen Typ I in der fibrillären Matrix.",
+          "zellkontext": "meniskus-fibrochondrozyt"
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "Sun et al. (2020), Single-cell RNA-seq analysis identifies meniscus progenitors and reveals the progression of meniscus degeneration",
+          "fundstelle": "Ergebnisse und Abb. 1, Fibrochondrozytencluster in menschlichen Menisken",
+          "url": "https://ard.bmj.com/content/79/3/408"
+        },
+        {
+          "werk": "HGNC, direkter Symbolabruf",
+          "fundstelle": "Approved symbol, HGNC ID und UniProt ID des menschlichen Eintrags · Abruf 2026-12-24",
+          "url": "https://rest.genenames.org/fetch/symbol/COL1A1"
+        }
+      ]
+    }
+  ],
+  "kinetik": []
+}

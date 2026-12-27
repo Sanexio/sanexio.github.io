@@ -1,0 +1,138 @@
+{
+  "id": "traenenableitende-epithelien",
+  "titel": "Tränenableitende Epithelien, regional verschieden",
+  "grundgewebe": "epithel",
+  "bauplan": [
+    "Tränenkanälchen und ihre Ampullen tragen mehrschichtiges Plattenepithel. Im Tränensack und Tränennasengang überwiegt mehrreihiges Zylinderepithel mit Becherzellen. Elastische Fasern stützen die Wand des Tränensacks."
+  ],
+  "organe": [
+    {
+      "name": "Ampulla canaliculi lacrimalis links",
+      "id": "geoorg-ad6466d176889033",
+      "katalogIds": [
+        "geoorg-ad6466d176889033"
+      ]
+    },
+    {
+      "name": "Ampulla canaliculi lacrimalis rechts",
+      "id": "geoorg-9b720257b2e28b06",
+      "katalogIds": [
+        "geoorg-9b720257b2e28b06"
+      ]
+    },
+    {
+      "name": "Canaliculus lacrimalis links",
+      "id": "geoorg-2f730d89d6911e60",
+      "katalogIds": [
+        "geoorg-2f730d89d6911e60"
+      ]
+    },
+    {
+      "name": "Canaliculus lacrimalis rechts",
+      "id": "geoorg-f46219d6bcb7d057",
+      "katalogIds": [
+        "geoorg-f46219d6bcb7d057"
+      ]
+    },
+    {
+      "name": "Saccus lacrimalis links",
+      "id": "geoorg-8f056114cf89e54f",
+      "katalogIds": [
+        "geoorg-8f056114cf89e54f"
+      ]
+    },
+    {
+      "name": "Saccus lacrimalis rechts",
+      "id": "geoorg-9701f1e1d5e04059",
+      "katalogIds": [
+        "geoorg-9701f1e1d5e04059"
+      ]
+    },
+    {
+      "name": "Ductus nasolacrimalis links",
+      "id": "geoorg-b20f7de2a066a1eb",
+      "katalogIds": [
+        "geoorg-b20f7de2a066a1eb"
+      ]
+    },
+    {
+      "name": "Ductus nasolacrimalis rechts",
+      "id": "geoorg-06659e7e30b8e3ed",
+      "katalogIds": [
+        "geoorg-06659e7e30b8e3ed"
+      ]
+    }
+  ],
+  "zellen": [],
+  "praeparate": [],
+  "kennzahlen": [
+    {
+      "name": "Länge Tränennasengang links",
+      "einheit": "mm",
+      "wert": 16.42,
+      "quelle": {
+        "werk": "Kumar et al. (2009)",
+        "fundstelle": "Abstract, 50 formalinfixierte adulte Präparate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20120450/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 14.13,
+        "max": 18.71,
+        "typ": "Mittelwert ± SD"
+      }
+    },
+    {
+      "name": "Länge Tränennasengang rechts",
+      "einheit": "mm",
+      "wert": 16.0,
+      "quelle": {
+        "werk": "Kumar et al. (2009)",
+        "fundstelle": "Abstract, 50 formalinfixierte adulte Präparate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20120450/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 13.4,
+        "max": 18.6,
+        "typ": "Mittelwert ± SD"
+      }
+    },
+    {
+      "name": "Länge Tränensack links",
+      "einheit": "mm",
+      "wert": 10.57,
+      "quelle": {
+        "werk": "Kumar et al. (2009)",
+        "fundstelle": "Abstract, 50 formalinfixierte adulte Präparate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20120450/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 9.44,
+        "max": 11.7,
+        "typ": "Mittelwert ± SD"
+      }
+    },
+    {
+      "name": "Länge Tränensack rechts",
+      "einheit": "mm",
+      "wert": 10.5,
+      "quelle": {
+        "werk": "Kumar et al. (2009)",
+        "fundstelle": "Abstract, 50 formalinfixierte adulte Präparate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20120450/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 9.46,
+        "max": 11.54,
+        "typ": "Mittelwert ± SD"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Epithelhöhe und Maße der Kanälchen fehlen."
+  }
+}

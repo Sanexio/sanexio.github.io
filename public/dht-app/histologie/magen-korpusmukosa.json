@@ -1,0 +1,123 @@
+{
+  "id": "magen-korpusmukosa",
+  "titel": "Drüsenschleimhaut des Magenkorpus",
+  "grundgewebe": "epithel",
+  "bauplan": [
+    "Unter den Magengrübchen liegen die Korpusdrüsen mit Belegzellen und tiefer gelegenen Hauptzellen."
+  ],
+  "organe": [
+    {
+      "id": "org1:organ:stomach",
+      "name": "Magen"
+    },
+    {
+      "id": "TA2:2914:M",
+      "name": "Tunica mucosa gastris",
+      "katalogIds": [
+        "TA2:2914:M"
+      ],
+      "bezug": "Magenkorpusschleimhaut als regionaler Ausschnitt der Magenschleimhaut."
+    }
+  ],
+  "zellen": [
+    {
+      "kandidat": "foveolaere-magenschleimzelle.json",
+      "id": "foveolaere-magenschleimzelle",
+      "name": "Foveoläre Magenschleimzelle"
+    },
+    {
+      "kandidat": "magen-belegzelle.json",
+      "id": "beleg",
+      "name": "Belegzelle"
+    },
+    {
+      "kandidat": "magen-hauptzelle.json",
+      "id": "magen-hauptzelle",
+      "name": "Magenhauptzelle"
+    }
+  ],
+  "praeparate": [
+    {
+      "id": "magen",
+      "sha256": "2fc8b46b4448742232443242d2a66a216c3034ddb94c867476453ca6b153cf2b"
+    }
+  ],
+  "kennzahlen": [
+    {
+      "name": "Belegzellen",
+      "einheit": "%",
+      "wert": 12,
+      "bereich": {
+        "min": 12,
+        "max": 12,
+        "typ": "Mittlerer Anteil unter Epithelzellen mit im Schnitt sichtbarem Zellkern; gesunde Männer"
+      },
+      "quelle": {
+        "werk": "Helander, Leth und Olbe (1986)",
+        "fundstelle": "Abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3789420/",
+        "abruf": "2026-12-24"
+      }
+    },
+    {
+      "name": "Schleimzellen",
+      "einheit": "%",
+      "wert": 43,
+      "bereich": {
+        "min": 43,
+        "max": 43,
+        "typ": "Mittlerer Anteil unter Epithelzellen mit im Schnitt sichtbarem Zellkern; gesunde Männer"
+      },
+      "quelle": {
+        "werk": "Helander, Leth und Olbe (1986)",
+        "fundstelle": "Abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3789420/",
+        "abruf": "2026-12-24"
+      }
+    },
+    {
+      "name": "Hauptzellen",
+      "einheit": "%",
+      "wert": 40,
+      "bereich": {
+        "min": 40,
+        "max": 40,
+        "typ": "Mittlerer Anteil unter Epithelzellen mit im Schnitt sichtbarem Zellkern; gesunde Männer"
+      },
+      "quelle": {
+        "werk": "Helander, Leth und Olbe (1986)",
+        "fundstelle": "Abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3789420/",
+        "abruf": "2026-12-24"
+      }
+    },
+    {
+      "name": "Endokrine Zellen",
+      "einheit": "%",
+      "wert": 4,
+      "bereich": {
+        "min": 4,
+        "max": 4,
+        "typ": "Mittlerer Anteil unter Epithelzellen mit im Schnitt sichtbarem Zellkern; gesunde Männer"
+      },
+      "quelle": {
+        "werk": "Helander, Leth und Olbe (1986)",
+        "fundstelle": "Abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3789420/",
+        "abruf": "2026-12-24"
+      }
+    }
+  ],
+  "beziehung": {
+    "name": "Humanbeleg",
+    "begruendung": "Die Kennzahlen beziehen sich auf das in der Quelle untersuchte menschliche Gewebe."
+  },
+  "quellen": [
+    {
+      "werk": "Helander, Leth und Olbe (1986)",
+      "fundstelle": "Abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3789420/",
+      "abruf": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "straffes-bindegewebe",
+  "titel": "Straffes Bindegewebe",
+  "grundgewebe": "stuetzgewebe",
+  "bauplan": [
+    "In der Netzschicht der Dermis verlaufen kräftige Kollagenbündel in wechselnden Richtungen. Dieses straffe, geflechtartige Bindegewebe widersteht Zug aus unterschiedlichen Richtungen."
+  ],
+  "organe": [
+    {
+      "name": "Periumbilikale Haut des Menschen · Netzschicht"
+    }
+  ],
+  "zellen": [],
+  "praeparate": [],
+  "kennzahlen": [
+    {
+      "name": "Dicke der Netzschicht",
+      "einheit": "µm",
+      "wert": 2627,
+      "quelle": {
+        "werk": "Changes in human skin composition due to intrinsic aging: a histologic and morphometric study (2024)",
+        "fundstelle": "Tabelle 1, Dicke der Netzschicht der Dermis in Gruppe 4 (ab 55 Jahren)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11364716/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 1868.3,
+        "max": 3385.7,
+        "typ": "Mittelwert ± Standardabweichung"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Die Studie liefert hier eine deskriptive Kennzahl für den angegebenen Messort."
+  }
+}

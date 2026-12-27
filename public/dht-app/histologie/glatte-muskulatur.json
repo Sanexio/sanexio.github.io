@@ -1,0 +1,47 @@
+{
+  "id": "glatte-muskulatur",
+  "titel": "Glatte Muskulatur",
+  "grundgewebe": "muskel",
+  "bauplan": [
+    "Im Detrusor bilden spindelförmige glatte Myozyten mit zentralen Kernen sich kreuzende Bündel. Dichte Körperchen und Membranverdichtungen verankern die kontraktilen Filamente. Kollagenhaltiges Bindegewebe liegt zwischen den Bündeln."
+  ],
+  "organe": [
+    {
+      "name": "Detrusor der menschlichen Harnblase",
+      "id": "TA2:3401:M",
+      "katalogIds": [
+        "TA2:3401:M"
+      ]
+    }
+  ],
+  "zellen": [
+    {
+      "kandidat": "harnblase.json",
+      "id": "detrusor-muskelzelle",
+      "name": "Detrusor-Muskelzelle"
+    }
+  ],
+  "praeparate": [],
+  "kennzahlen": [
+    {
+      "name": "Flächenanteil der glatten Muskelzellen",
+      "einheit": "%",
+      "wert": 68,
+      "quelle": {
+        "werk": "Clinical Correlation of Bladder Electron Microscopic Characteristics in Patients with Detrusor Underactivity of Various Etiologies (2022)",
+        "fundstelle": "Ergebnisse, Abb. 3E, Detrusor der Kontrollgruppe (vier Personen), Elektronenmikroskopie",
+        "url": "https://doi.org/10.3390/biomedicines10051055",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 68,
+        "max": 79,
+        "typ": "Median mit beobachteter Spannweite"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Die Studie liefert hier eine deskriptive Kennzahl für den angegebenen Messort."
+  }
+}

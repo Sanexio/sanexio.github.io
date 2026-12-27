@@ -119,17 +119,17 @@
       "id": "vor-latenz",
       "label": "Latenz des vestibulookulären Reflexes",
       "einheit": "ms",
-      "normalwert": 5.5,
+      "normalwert": 8.6,
       "bereich": {
-        "min": 5,
-        "max": 6,
-        "bezug": "Berichtete Latenz der sehr schnellen Antwort auf Kopfbewegung. Der Anzeigewert ist ein gewählter Beispielwert innerhalb der Spanne.",
-        "art": "Physiologische Spanne"
+        "min": 8.6,
+        "max": 8.6,
+        "bezug": "Gepoolter Mittelwert bei gesunden Menschen nach transienter Kopfbeschleunigung und Korrektur der passiven Augenbewegung.",
+        "art": "Studienbereich"
       },
       "quelle": {
-        "werk": "Cullen (2012), Trends in Neurosciences: The vestibular system",
-        "fundstelle": "Vestibulo-ocular reflex, Abbildung 4 und Einleitung",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4000483/",
+        "werk": "Collewijn und Smeets (2000), Journal of Neurophysiology 84, 376–389",
+        "fundstelle": "Results, gepoolte Latenz der kompensatorischen Augenbewegung",
+        "url": "https://doi.org/10.1152/jn.2000.84.1.376",
         "abrufdatum": "2026-12-25"
       },
       "regelrichtung": {
@@ -480,6 +480,11 @@
         "ziel": "TA2:6999:detail:male"
       }
     ],
-    "regler": "conductance"
+    "regler": "conductance",
+    "materialbindung": {
+      "gleichgewicht": [
+        "alphafold-q8tdi8"
+      ]
+    }
   }
 }

@@ -9,15 +9,27 @@
   "organe": [
     {
       "id": "FMA15900",
-      "name": "Harnblase"
+      "name": "Harnblase",
+      "katalogIds": [
+        "TA2:3401:M"
+      ]
     },
     {
       "id": "FMA9704",
-      "name": "Harnleiter"
+      "name": "Harnleiter",
+      "katalogIds": [
+        "TA2:3394:L",
+        "TA2:3394:R",
+        "female:node:643",
+        "female:node:663"
+      ]
     },
     {
       "id": "FMA19667",
-      "name": "Harnröhre"
+      "name": "Harnröhre",
+      "katalogIds": [
+        "TA2:3425:M"
+      ]
     }
   ],
   "zellen": [

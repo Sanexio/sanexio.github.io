@@ -9,11 +9,450 @@
   "organe": [
     {
       "id": "FMA7394",
-      "name": "Luftröhre"
+      "name": "Luftröhre",
+      "katalogIds": [
+        "TA2:3213:M"
+      ]
     },
     {
       "id": "FMA7396",
-      "name": "Linker Hauptbronchus"
+      "name": "Linker Hauptbronchus",
+      "katalogIds": [
+        "TA2:3252:L",
+        "female:node:904"
+      ]
+    },
+    {
+      "id": "female:node:899",
+      "name": "Carina tracheae",
+      "katalogIds": [
+        "female:node:899"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:902",
+      "name": "Bronchus principalis dexter rechts",
+      "katalogIds": [
+        "female:node:902"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:911",
+      "name": "Bronchus lobaris superior sinister links",
+      "katalogIds": [
+        "female:node:911"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:912",
+      "name": "Bronchus lobaris inferior sinister links",
+      "katalogIds": [
+        "female:node:912"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:914",
+      "name": "Left anterior basal segmental bronchus links",
+      "katalogIds": [
+        "female:node:914"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:915",
+      "name": "Superior lingular bronchus links",
+      "katalogIds": [
+        "female:node:915"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:916",
+      "name": "Left apical segmental bronchus links",
+      "katalogIds": [
+        "female:node:916"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:917",
+      "name": "Left posterior basal segmental bronchus links",
+      "katalogIds": [
+        "female:node:917"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:918",
+      "name": "Left medial basal segmental bronchus links",
+      "katalogIds": [
+        "female:node:918"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:919",
+      "name": "Left superior segmental bronchus links",
+      "katalogIds": [
+        "female:node:919"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:920",
+      "name": "Left anterior segmental bronchus links",
+      "katalogIds": [
+        "female:node:920"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:921",
+      "name": "Left posterior segmental bronchus links",
+      "katalogIds": [
+        "female:node:921"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:922",
+      "name": "Left lateral basal segmental bronchus links",
+      "katalogIds": [
+        "female:node:922"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:923",
+      "name": "Inferior lingular bronchus links",
+      "katalogIds": [
+        "female:node:923"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:929",
+      "name": "Bronchus lobaris medius rechts",
+      "katalogIds": [
+        "female:node:929"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:930",
+      "name": "Bronchus lobaris superior dexter rechts",
+      "katalogIds": [
+        "female:node:930"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:931",
+      "name": "Bronchus lobaris inferior dexter rechts",
+      "katalogIds": [
+        "female:node:931"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:933",
+      "name": "Right anterior segmental bronchus rechts",
+      "katalogIds": [
+        "female:node:933"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:934",
+      "name": "Right lateral basal segmental bronchus rechts",
+      "katalogIds": [
+        "female:node:934"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:935",
+      "name": "Lateral segmental bronchus rechts",
+      "katalogIds": [
+        "female:node:935"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:936",
+      "name": "Medial segmental bronchus rechts",
+      "katalogIds": [
+        "female:node:936"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:937",
+      "name": "Right medial basal segmental bronchus rechts",
+      "katalogIds": [
+        "female:node:937"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:938",
+      "name": "Right posterior basal segmental bronchus rechts",
+      "katalogIds": [
+        "female:node:938"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:939",
+      "name": "Right posterior segmental bronchus rechts",
+      "katalogIds": [
+        "female:node:939"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:940",
+      "name": "Right superior segmental bronchus rechts",
+      "katalogIds": [
+        "female:node:940"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:941",
+      "name": "Right apical segmental bronchus rechts",
+      "katalogIds": [
+        "female:node:941"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "female:node:942",
+      "name": "Right anterior basal segmental bronchus rechts",
+      "katalogIds": [
+        "female:node:942"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3237:R",
+      "name": "Rechter Hauptbronchus rechts",
+      "katalogIds": [
+        "TA2:3237:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3238:R",
+      "name": "Bronchus lobaris superior dexter rechts",
+      "katalogIds": [
+        "TA2:3238:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3239:R",
+      "name": "Bronchus segmentalis apicalis pulmonis dextri (BI) rechts",
+      "katalogIds": [
+        "TA2:3239:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3240:R",
+      "name": "Bronchus segmentalis posterior pulmonis dextri (BII) rechts",
+      "katalogIds": [
+        "TA2:3240:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3241:R",
+      "name": "Bronchus segmentalis anterior pulmonis dextri (BIII) rechts",
+      "katalogIds": [
+        "TA2:3241:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3242:R",
+      "name": "Bronchus intermedius rechts",
+      "katalogIds": [
+        "TA2:3242:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3243:R",
+      "name": "Bronchus lobaris medius rechts",
+      "katalogIds": [
+        "TA2:3243:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3244:R",
+      "name": "Bronchus segmentalis lateralis pulmonis dextri (BIV) rechts",
+      "katalogIds": [
+        "TA2:3244:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3245:R",
+      "name": "Bronchus segmentalis medialis pulmonis dextri (BV) rechts",
+      "katalogIds": [
+        "TA2:3245:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3246:R",
+      "name": "Bronchus lobaris inferior dexter rechts",
+      "katalogIds": [
+        "TA2:3246:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3247:R",
+      "name": "Bronchus segmentalis superior pulmonis dextri (BVI) rechts",
+      "katalogIds": [
+        "TA2:3247:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3248:R",
+      "name": "Bronchus segmentalis basalis med. pulmonis dextri (BVII) rechts",
+      "katalogIds": [
+        "TA2:3248:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3249:R",
+      "name": "Bronchus segmentalis basalis ant. pulmonis dextri (BVIII) rechts",
+      "katalogIds": [
+        "TA2:3249:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3250:R",
+      "name": "Bronchus segmentalis basalis lat. pulmonis dextri (BIX) rechts",
+      "katalogIds": [
+        "TA2:3250:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3251:R",
+      "name": "Bronchus segmentalis basalis posterior pulmonis dextri (BX) rechts",
+      "katalogIds": [
+        "TA2:3251:R"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3253:L",
+      "name": "Bronchus lobaris superior sinister links",
+      "katalogIds": [
+        "TA2:3253:L"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3254:L",
+      "name": "Bronchus segmentalis apicopost. pulmonis sinistri (BI+BII) links",
+      "katalogIds": [
+        "TA2:3254:L"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3255:L",
+      "name": "Bronchus segmentalis anterior pulmonis sinistri (BIII) links",
+      "katalogIds": [
+        "TA2:3255:L"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3256:L",
+      "name": "Bronchus segm. lingularis sup. pulmonis sinistri (BIV) links",
+      "katalogIds": [
+        "TA2:3256:L"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3257:L",
+      "name": "Bronchus segmentalis lingularis inf. pulmonis sinistri (BV) links",
+      "katalogIds": [
+        "TA2:3257:L"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3258:L",
+      "name": "Bronchus lobaris inferior sinister links",
+      "katalogIds": [
+        "TA2:3258:L"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3259:L",
+      "name": "Bronchus segmentalis superior pulmonis sinistri(bvi) links",
+      "katalogIds": [
+        "TA2:3259:L"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3260:L",
+      "name": "Bronchus segmentalis basalis med. pulmonis sinistri (BVII) links",
+      "katalogIds": [
+        "TA2:3260:L"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3261:L",
+      "name": "(Bronchus segmentalis basalis anteromed. pulmonis sinistri) links",
+      "katalogIds": [
+        "TA2:3261:L"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3262:L",
+      "name": "Bronchus segmentalis basalis ant. pulmonis sinistri (BVIII) links",
+      "katalogIds": [
+        "TA2:3262:L"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3263:L",
+      "name": "Bronchus segmentalis basalis lat. pulmonis sinistri (BIX) links",
+      "katalogIds": [
+        "TA2:3263:L"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
+    },
+    {
+      "id": "TA2:3264:L",
+      "name": "Bronchus segmentalis basalis posterior pulmonis sinistri (BX) links",
+      "katalogIds": [
+        "TA2:3264:L"
+      ],
+      "bezug": "Respiratorisches Epithel; das Präparat zeigt die Luftröhre als Referenz."
     }
   ],
   "zellen": [

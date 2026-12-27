@@ -1,0 +1,115 @@
+{
+  "id": "av-klappensegel",
+  "titel": "Atrioventrikuläre Klappensegel",
+  "grundgewebe": "stuetzgewebe",
+  "bauplan": [
+    "Die Segel von Mitral- und Trikuspidalklappe besitzen eine kollagenreiche tragende Schicht, eine proteoglykanreiche Schicht und elastische Anteile unter dem Endothel. Chordae setzen an der Ventrikelseite an."
+  ],
+  "organe": [
+    {
+      "name": "Cuspis inferior valvae atrioventricularis dextrae",
+      "id": "geoorg-fc441bbede9d4521",
+      "katalogIds": [
+        "geoorg-fc441bbede9d4521"
+      ]
+    },
+    {
+      "name": "Cuspis posterior valvae atrioventricularis sinistrae",
+      "id": "geoorg-8303cd32a881a556",
+      "katalogIds": [
+        "geoorg-8303cd32a881a556"
+      ]
+    },
+    {
+      "name": "Cuspis septalis valvae atrioventricularis dextrae",
+      "id": "geoorg-414240658394f5ff",
+      "katalogIds": [
+        "geoorg-414240658394f5ff"
+      ]
+    },
+    {
+      "name": "Vordersegel der Mitralklappe",
+      "id": "anat9:mitral-anterior",
+      "katalogIds": [
+        "anat9:mitral-anterior"
+      ]
+    },
+    {
+      "name": "Vordersegel der Trikuspidalklappe",
+      "id": "anat9:tricuspid-anterior",
+      "katalogIds": [
+        "anat9:tricuspid-anterior"
+      ]
+    },
+    {
+      "name": "Valva atrioventricularis sinistra",
+      "id": "female:node:689",
+      "katalogIds": [
+        "female:node:689"
+      ]
+    },
+    {
+      "name": "Valva atrioventricularis dextra",
+      "id": "female:node:690",
+      "katalogIds": [
+        "female:node:690"
+      ]
+    }
+  ],
+  "zellen": [],
+  "praeparate": [],
+  "kennzahlen": [
+    {
+      "name": "Höhe des anterioren Mitralsegels",
+      "einheit": "mm",
+      "wert": 19.3,
+      "quelle": {
+        "werk": "Khedekar et al. (2025)",
+        "fundstelle": "Volltext, Tabelle 1, 40 adulte humane Herzen",
+        "url": "https://www.icr-heart.com/article/morphometric-analysis-of-the-human-mitral-valve-a-cadaveric-study-2534/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 17.6,
+        "max": 21.0,
+        "typ": "Mittelwert ± SD"
+      }
+    },
+    {
+      "name": "Breite des posterioren Mitralsegels",
+      "einheit": "mm",
+      "wert": 33.7,
+      "quelle": {
+        "werk": "Khedekar et al. (2025)",
+        "fundstelle": "Volltext, Tabelle 1, 40 adulte humane Herzen",
+        "url": "https://www.icr-heart.com/article/morphometric-analysis-of-the-human-mitral-valve-a-cadaveric-study-2534/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 30.5,
+        "max": 36.9,
+        "typ": "Mittelwert ± SD"
+      }
+    },
+    {
+      "name": "Höhe des anterioren Trikuspidalsegels (männlich)",
+      "einheit": "cm",
+      "wert": 2.4,
+      "quelle": {
+        "werk": "Silver et al. (1971)",
+        "fundstelle": "Volltext, Tabelle zur Höhe und Breite der Segel, männliche Teilgruppe",
+        "url": "https://doi.org/10.1161/01.CIR.43.3.333",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 2.0,
+        "max": 2.8,
+        "typ": "Mittelwert ± SD"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Schichtbezogene Segeldicken fehlen."
+  }
+}

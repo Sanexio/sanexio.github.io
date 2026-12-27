@@ -1,0 +1,103 @@
+{
+  "id": "schilddruesenachse-stoerantwort",
+  "label": "Schilddrüsenachse bei verändertem Hormonspiegel",
+  "form": "Regelkreis",
+  "beziehungsart": "Negative Rückkopplung",
+  "begruendung": "Die äußere Störung variiert die Endhormone. Die relativen Sekretionsindizes zeigen die Richtung der Gegenregulation.",
+  "einordnung": "Die inverse Skalierung ist eine Modellannahme. 1 bezeichnet den individuellen Arbeitspunkt.",
+  "formel": "Hypothalamusindex = 1 / Endhormonindex; Hypophysenindex = Hypothalamusindex",
+  "rueckwirkung": [
+    "Höhere Schilddrüsenhormonspiegel hemmen die TRH- und TSH-Freisetzung."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+    "fundstelle": "§ 17.4, Regulation of TH Synthesis",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "thyroidLevel",
+      "label": "fT4/fT3 gemeinsam relativ zum Arbeitspunkt",
+      "einheit": "1",
+      "normalwert": 1,
+      "bereich": {
+        "min": 0.5,
+        "max": 1.5,
+        "bezug": "Dimensionsloser Störbereich des Lehrmodells"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 17.4, Regulation of TH Synthesis",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "trh",
+      "label": "TRH-Sekretionsindex",
+      "einheit": "1"
+    },
+    {
+      "id": "tsh",
+      "label": "TSH-Sekretionsindex",
+      "einheit": "1"
+    }
+  ],
+  "chart": {
+    "min": 0.5,
+    "max": 2
+  },
+  "referenzwerte": [
+    {
+      "id": "tsh",
+      "label": "TSH im Serum",
+      "einheit": "mIU/L",
+      "bereich": {
+        "min": 0.3,
+        "max": 4.2,
+        "bezug": "Thyroid Function Ordering Algorithm, Erwachsene"
+      },
+      "quelle": {
+        "werk": "Mayo Clinic Laboratories",
+        "fundstelle": "Thyroid Function Ordering Algorithm, Erwachsene",
+        "url": "https://www.mayocliniclabs.com/-/media/it-mmfiles/Special-Instructions/A/D/7/Thyroid_Function_Ordering_Algorithm.pdf#page=1",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "ft4",
+      "label": "Freies T4 im Serum",
+      "einheit": "ng/dL",
+      "bereich": {
+        "min": 0.9,
+        "max": 1.7,
+        "bezug": "FRT4, ab 20 Jahren"
+      },
+      "quelle": {
+        "werk": "Mayo Clinic Laboratories",
+        "fundstelle": "FRT4, ab 20 Jahren",
+        "url": "https://www.mayocliniclabs.com/test-catalog/overview/8725",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "ft3",
+      "label": "Freies T3 im Serum",
+      "einheit": "pg/mL",
+      "bereich": {
+        "min": 2,
+        "max": 4.4,
+        "bezug": "T3FR, ab 19 Jahren"
+      },
+      "quelle": {
+        "werk": "Mayo Clinic Laboratories",
+        "fundstelle": "T3FR, ab 19 Jahren",
+        "url": "https://www.mayocliniclabs.com/test-catalog/overview/621815",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ]
+}

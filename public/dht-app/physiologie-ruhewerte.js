@@ -1,6 +1,4 @@
-import herzzeitvolumen from './physiologie-herzzeitvolumen.json' with { type: 'json' };
-
-const resting = Object.fromEntries(herzzeitvolumen.messwerte.map(row => [row.id, row.normalwert]));
-export const restMap = resting.map;
-export const restingCardiacOutput = resting.hr * (resting.edv - resting.esv) / 1000;
+// Aus physiologie-herzzeitvolumen.json erzeugt: node werkzeuge/molbild1-ruhewerte.mjs
+export const restMap = 79.375;
+export const restingCardiacOutput = 75 * (120 - 50) / 1000;
 export const arterialPulseSpeed = 7;

@@ -1,0 +1,48 @@
+{
+  "id": "trommelfell-dreischichtig",
+  "titel": "Dreischichtige Trommelfellmembran",
+  "grundgewebe": "stuetzgewebe",
+  "bauplan": [
+    "Die Pars tensa besteht aus äußerem Plattenepithel, einer tragenden Faserlage und innerer Schleimhaut. Radiale und zirkuläre Fasern sind in der Pars tensa geordnet. Die Pars flaccida besitzt einen anderen Faseraufbau."
+  ],
+  "organe": [
+    {
+      "name": "Membrana tympanica links",
+      "id": "geoorg-38a7e485a4567224",
+      "katalogIds": [
+        "geoorg-38a7e485a4567224"
+      ]
+    },
+    {
+      "name": "Membrana tympanica rechts",
+      "id": "geoorg-8c74c1ef8e823495",
+      "katalogIds": [
+        "geoorg-8c74c1ef8e823495"
+      ]
+    }
+  ],
+  "zellen": [],
+  "praeparate": [],
+  "kennzahlen": [
+    {
+      "name": "Mittlere Pars-tensa-Dicke je Präparat",
+      "einheit": "µm",
+      "wert": null,
+      "quelle": {
+        "werk": "Van der Jeught et al. (2013)",
+        "fundstelle": "Abstract, humane optische Kohärenztomografie",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23673509/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 79.0,
+        "max": 97.0,
+        "typ": "Spannweite der Präparatmittelwerte"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Die eingetragene Dicke gilt allein der Pars tensa."
+  }
+}

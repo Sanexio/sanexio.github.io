@@ -8,11 +8,81 @@
   "organe": [
     {
       "id": "FMA7206",
-      "name": "Zwölffingerdarm"
+      "name": "Zwölffingerdarm",
+      "katalogIds": [
+        "TA2:2944:M"
+      ]
     },
     {
       "id": "TA2:2958:M",
-      "name": "Leerdarm"
+      "name": "Leerdarm",
+      "katalogIds": [
+        "TA2:2958:M"
+      ]
+    },
+    {
+      "id": "org1:organ:small-intestine",
+      "name": "Dünndarm",
+      "katalogIds": [
+        "org1:organ:small-intestine"
+      ],
+      "bezug": "Dünndarm-Zottenepithel; Brunner-Drüsen gehören zum Duodenum."
+    },
+    {
+      "id": "female:node:499",
+      "name": "Pars superior duodeni",
+      "katalogIds": [
+        "female:node:499"
+      ],
+      "bezug": "Dünndarm-Zottenepithel; Brunner-Drüsen gehören zum Duodenum."
+    },
+    {
+      "id": "female:node:500",
+      "name": "Bulbus duodeni",
+      "katalogIds": [
+        "female:node:500"
+      ],
+      "bezug": "Dünndarm-Zottenepithel; Brunner-Drüsen gehören zum Duodenum."
+    },
+    {
+      "id": "female:node:501",
+      "name": "Pars descendens duodeni",
+      "katalogIds": [
+        "female:node:501"
+      ],
+      "bezug": "Dünndarm-Zottenepithel; Brunner-Drüsen gehören zum Duodenum."
+    },
+    {
+      "id": "female:node:503",
+      "name": "Pars ascendens duodeni",
+      "katalogIds": [
+        "female:node:503"
+      ],
+      "bezug": "Dünndarm-Zottenepithel; Brunner-Drüsen gehören zum Duodenum."
+    },
+    {
+      "id": "female:node:504",
+      "name": "Pars horizontalis duodeni",
+      "katalogIds": [
+        "female:node:504"
+      ],
+      "bezug": "Dünndarm-Zottenepithel; Brunner-Drüsen gehören zum Duodenum."
+    },
+    {
+      "id": "female:node:506",
+      "name": "Ileum",
+      "katalogIds": [
+        "female:node:506"
+      ],
+      "bezug": "Dünndarm-Zottenepithel; Brunner-Drüsen gehören zum Duodenum."
+    },
+    {
+      "id": "female:node:507",
+      "name": "Pars terminalis ilei",
+      "katalogIds": [
+        "female:node:507"
+      ],
+      "bezug": "Dünndarm-Zottenepithel; Brunner-Drüsen gehören zum Duodenum."
     }
   ],
   "zellen": [

@@ -67,6 +67,7 @@ export function physiologyElement(tag, text) {
 
 export function physiologySource(source, label = `${source.werk} · ${source.fundstelle}`) {
   const link = physiologyElement('a', label);
+  link.dataset.hilfe = 'quelle';
   link.href = source.url;
   link.target = '_blank';
   link.rel = 'noopener';
@@ -92,6 +93,7 @@ export function mountPulse(panel, model) {
   pressure.dataset.pulsePressure = '';
   pressure.setAttribute('aria-live', 'off');
   const scrubber = el('input');
+  scrubber.dataset.hilfe = 'pulswelle-zeit';
   scrubber.type = 'range';
   scrubber.min = '0';
   scrubber.max = '1';
@@ -102,6 +104,7 @@ export function mountPulse(panel, model) {
   scrubLabel.append(scrubber);
   const time = el('p');
   const pause = el('button', 'Pausieren');
+  pause.dataset.hilfe = 'physio-pause';
   pause.type = 'button';
   pause.dataset.pulsePause = '';
   let cardiac, chart, phaseValue = 0;
@@ -143,6 +146,7 @@ export function mountPulse(panel, model) {
     'Linker Ventrikel wirft aus → Druck in der Aorta steigt',
   ]) trail.append(el('li', stage));
   const molecules = el('button', 'Signalweg der Herzmuskelzelle');
+  molecules.dataset.hilfe = 'molekular-start';
   molecules.type = 'button';
   molecules.dataset.pulseMolecular = '';
   molecules.addEventListener('click', () => openMolecular(molecules, 'herzmuskelzelle', 'kardiomyozyt', 'Signalweg'));
@@ -156,6 +160,7 @@ export function mountPulse(panel, model) {
   cycleSource.append(physiologySource(model.quelle, 'Kurvenquelle'));
   path.append(trail, molecules, cellSource);
   const close = el('button', 'Ansicht schließen');
+  close.dataset.hilfe = 'karte-zu';
   close.type = 'button';
   close.dataset.physioClose = '';
   panel.replaceChildren(title, el('p', model.form + ' · ' + model.beziehungsart));

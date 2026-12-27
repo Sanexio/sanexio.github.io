@@ -12,7 +12,7 @@
   "einordnung": "Bei fünf Personen mit instrumentierter Knieendoprothese betrug die mittlere tibiofemorale Spitzenkontaktkraft beim Gehen in der Ebene das 2,61-Fache des Körpergewichts, beim Treppaufgehen das 3,16-Fache und beim Treppabgehen das 3,46-Fache. Bei gesunden Erwachsenen von 20 bis 44 Jahren erreichten Frauen und Männer bei passiver Goniometrie im Mittel 141,9° bzw. 137,7° Beugung und 1,6° bzw. 1,0° Streckung über die Neutralstellung hinaus. Im Zugversuch an jüngeren menschlichen Leichenknien versagte der anatomisch ausgerichtete Femur-VKB-Tibia-Komplex im Mittel bei 2160 N. Im MRT gesunder Freiwilliger betrug die mittlere Dicke des Tibiagelenkknorpels bei Frauen 1,45 mm und bei Männern 1,71 mm.\n\nBei aufgetauten menschlichen Kniepräparaten in Streckstellung (0°) und unter 1000 N axialer Last betrug die tibiofemorale Kontaktfläche 1150 mm² mit Menisken und 520 mm² nach ihrer Entfernung. Der Spitzendruck stieg dabei von 3 auf 6 MPa. Auf die Menisken entfielen im Versuch 70 % der Kontaktfläche.",
   "einordnung_quellen": [
     {
-      "werk": "Kutzner et al. (2010), Loading of the knee joint during activities of daily living measured in vivo in five subjects",
+      "werk": "Kutzner et al. (2010), Loading of the knee joint during activities of daily living measured in vivo in five subjects, Journal of Biomechanics",
       "fundstelle": "Abstract, mittlere resultierende Spitzenkräfte bei instrumentierter Endoprothese.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/20537336/",
       "abrufdatum": "2026-12-26",
@@ -26,21 +26,21 @@
       "spezies": "Mensch (Homo sapiens)"
     },
     {
-      "werk": "Woo et al. (1991), Tensile properties of the human femur-anterior cruciate ligament-tibia complex",
+      "werk": "Woo et al. (1991), Tensile properties of the human femur-anterior cruciate ligament-tibia complex. The effects of specimen age and orientation, The American Journal of Sports Medicine",
       "fundstelle": "Abstract, anatomisch orientierte jüngere Leichenpräparate im Zugversuch.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/1867330/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     },
     {
-      "werk": "Minimum joint space width and tibial cartilage morphology in the knees of healthy individuals (2008)",
+      "werk": "Beattie et al. (2008), Minimum joint space width and tibial cartilage morphology in the knees of healthy individuals: a cross-sectional study, BMC Musculoskeletal Disorders",
       "fundstelle": "Abstract, Design und Results, MRT-Dicke des Tibiagelenkknorpels nach Geschlecht.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18778479/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch (Homo sapiens)"
     },
     {
-      "werk": "Fukubayashi und Kurosawa (1980), The Contact Area and Pressure Distribution Pattern of the Knee",
+      "werk": "Fukubayashi und Kurosawa (1980), The Contact Area and Pressure Distribution Pattern of the Knee: A Study of Normal and Osteoarthrotic Knee Joints, Acta Orthopaedica Scandinavica",
       "fundstelle": "S. 871–873, Abstract, Materials und Methods, Kontaktflächen und lokale Druckspitzen im Kompressionsversuch",
       "url": "https://doi.org/10.3109/17453678008990887",
       "abrufdatum": "2026-12-26",
@@ -59,7 +59,7 @@
         "art": "Studienmessung"
       },
       "quelle": {
-        "werk": "Changes of the Patellar Tendon Moment Arm Length in Different Knee Angles (2020)",
+        "werk": "Hosseinzadeh et al. (2020), Changes of the Patellar Tendon Moment rm Length in Different Knee Angles: A Biomechanical in Vivo Study, Archives of Bone and Joint Surgery",
         "fundstelle": "Abstract, mittlere senkrechte Hebelarme aus der MRT",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7547162/",
         "abrufdatum": "2026-12-25"
@@ -90,7 +90,7 @@
         "art": "Studienmessung"
       },
       "quelle": {
-        "werk": "Kutzner et al. (2010), Loading of the knee joint during activities of daily living measured in vivo in five subjects",
+        "werk": "Kutzner et al. (2010), Loading of the knee joint during activities of daily living measured in vivo in five subjects, Journal of Biomechanics",
         "fundstelle": "Abstract, mittlere Spitzen der resultierenden Implantatkraft",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20537336/",
         "abrufdatum": "2026-12-25"
@@ -119,7 +119,7 @@
       "antwort": "Die mechanische Übersetzung hängt vom Kniewinkel ab.",
       "rueckkopplung": null,
       "quelle": {
-        "werk": "Changes of the Patellar Tendon Moment Arm Length in Different Knee Angles (2020)",
+        "werk": "Hosseinzadeh et al. (2020), Changes of the Patellar Tendon Moment rm Length in Different Knee Angles: A Biomechanical in Vivo Study, Archives of Bone and Joint Surgery",
         "fundstelle": "Abstract, mittlere senkrechte Hebelarme aus der MRT",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7547162/",
         "abrufdatum": "2026-12-25"
@@ -186,7 +186,7 @@
           "bezug": "Gemessene Badkonzentrationen von M₆ bis M₁, Beispiel M₃ aus Tabelle 2 für den Versuch mit humanem Knieknorpel."
         },
         "quelle": {
-          "werk": "Zimmerman et al. (2021), Journal of Biomechanical Engineering",
+          "werk": "Zimmerman et al. (2021), Direct Osmotic Pressure Measurements in Articular Cartilage Demonstrate Nonideal and Concentration-Dependent Phenomena, Journal of Biomechanical Engineering [Rinder- und Humanknorpel]",
           "fundstelle": "Gleichungen (2.6)–(2.9), Tabelle 2, Abschnitte 3.1 und 3.2, Abb. 8b",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7872001/",
           "abrufdatum": "2026-12-25"
@@ -204,7 +204,7 @@
           "bezug": "Mittelwert ± Standardabweichung des humanen Knieknorpels ohne axiale Kompression im Referenzzustand."
         },
         "quelle": {
-          "werk": "Zimmerman et al. (2021), Journal of Biomechanical Engineering",
+          "werk": "Zimmerman et al. (2021), Direct Osmotic Pressure Measurements in Articular Cartilage Demonstrate Nonideal and Concentration-Dependent Phenomena, Journal of Biomechanical Engineering [Rinder- und Humanknorpel]",
           "fundstelle": "Gleichungen (2.6)–(2.9), Tabelle 2, Abschnitte 3.1 und 3.2, Abb. 8b",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7872001/",
           "abrufdatum": "2026-12-25"
@@ -222,7 +222,7 @@
           "bezug": "Artspezifischer Fit für die humanen Knieknorpelproben H1, Abb. 8b."
         },
         "quelle": {
-          "werk": "Zimmerman et al. (2021), Journal of Biomechanical Engineering",
+          "werk": "Zimmerman et al. (2021), Direct Osmotic Pressure Measurements in Articular Cartilage Demonstrate Nonideal and Concentration-Dependent Phenomena, Journal of Biomechanical Engineering [Rinder- und Humanknorpel]",
           "fundstelle": "Gleichungen (2.6)–(2.9), Tabelle 2, Abschnitte 3.1 und 3.2, Abb. 8b",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7872001/",
           "abrufdatum": "2026-12-25"
@@ -240,7 +240,7 @@
           "bezug": "Raumtemperatur als publizierter Modellwert einer separaten Modellstudie zum Gelenkknorpel."
         },
         "quelle": {
-          "werk": "Orozco et al. (2018), A novel mechanobiological model can predict how physiologically relevant dynamic loading causes proteoglycan loss in mechanically injured articular cartilage",
+          "werk": "Orozco et al. (2018), A novel mechanobiological model can predict how physiologically relevant dynamic loading causes proteoglycan loss in mechanically injured articular cartilage, Scientific Reports [Knorpelexplantate vom Kalb]",
           "fundstelle": "Gleichung (8), Modellwerte für R und T",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6197240/",
           "abrufdatum": "2026-12-25"
@@ -260,7 +260,7 @@
           "bezug": "Ungefährer, nach außen gerundeter Streuungsbereich der humanen H1-Messung am Bad M₃ aus Abb. 8b abgelesen."
         },
         "quelle": {
-          "werk": "Zimmerman et al. (2021), Journal of Biomechanical Engineering",
+          "werk": "Zimmerman et al. (2021), Direct Osmotic Pressure Measurements in Articular Cartilage Demonstrate Nonideal and Concentration-Dependent Phenomena, Journal of Biomechanical Engineering [Rinder- und Humanknorpel]",
           "fundstelle": "Gleichungen (2.6)–(2.9), Tabelle 2, Abschnitte 3.1 und 3.2, Abb. 8b",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7872001/",
           "abrufdatum": "2026-12-25"
@@ -289,7 +289,7 @@
       {
         "formel": "Mit der wirksamen Ladungsdichte q = ξ × cF und der Badkonzentration s gilt D = √(q² + 4s²), c⁻ = (D − q)/2, X = q/c⁻ und Φ = 1 − (ξ/2) × X/(X + 2). Der Ionenkonzentrationsunterschied führt zum Quelldruck π = R × T × Φ × (D − 2s).",
         "quelle": {
-          "werk": "Zimmerman et al. (2021), Journal of Biomechanical Engineering",
+          "werk": "Zimmerman et al. (2021), Direct Osmotic Pressure Measurements in Articular Cartilage Demonstrate Nonideal and Concentration-Dependent Phenomena, Journal of Biomechanical Engineering [Rinder- und Humanknorpel]",
           "fundstelle": "Gleichungen (2.6)–(2.9), Tabelle 2, Abschnitte 3.1 und 3.2, Abb. 8b",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7872001/",
           "abrufdatum": "2026-12-25"
@@ -298,7 +298,7 @@
       {
         "formel": "Die Rechnung verwendet R = 8,3145 J/(mol·K). Für einwertige Ionen entsprechen die Zahlenwerte in mmol/L und mEq/L hier den Zahlenwerten in mol/m³. Die Druckausgabe in MPa ist der Druck in Pa geteilt durch 10⁶.",
         "quelle": {
-          "werk": "Orozco et al. (2018), A novel mechanobiological model can predict how physiologically relevant dynamic loading causes proteoglycan loss in mechanically injured articular cartilage",
+          "werk": "Orozco et al. (2018), A novel mechanobiological model can predict how physiologically relevant dynamic loading causes proteoglycan loss in mechanically injured articular cartilage, Scientific Reports [Knorpelexplantate vom Kalb]",
           "fundstelle": "Gleichung (8), Modellwerte für R und T",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6197240/",
           "abrufdatum": "2026-12-25"
@@ -322,7 +322,7 @@
         "ta2": "TA2:1390",
         "ziel": "female:node:1044",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 2",
           "fundstelle": "Capita II–IV, Gelenkknorpel 382, Femur und Patella 1380–1393, Tibiaplateau 1398–1401, Kniegelenk 1883–1898, Streckapparat 2613–2622",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -333,7 +333,7 @@
         "ta2": "TA2:1386",
         "ziel": "female:node:1035",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 2",
           "fundstelle": "Capita II–IV, Gelenkknorpel 382, Femur und Patella 1380–1393, Tibiaplateau 1398–1401, Kniegelenk 1883–1898, Streckapparat 2613–2622",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -344,7 +344,7 @@
         "ta2": "TA2:1380",
         "ziel": "female:node:1002",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 2",
           "fundstelle": "Capita II–IV, Gelenkknorpel 382, Femur und Patella 1380–1393, Tibiaplateau 1398–1401, Kniegelenk 1883–1898, Streckapparat 2613–2622",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -355,7 +355,7 @@
         "ta2": "TA2:1890",
         "ziel": "female:node:1023",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 2",
           "fundstelle": "Capita II–IV, Gelenkknorpel 382, Femur und Patella 1380–1393, Tibiaplateau 1398–1401, Kniegelenk 1883–1898, Streckapparat 2613–2622",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -366,7 +366,7 @@
         "ta2": "TA2:1891",
         "ziel": "female:node:1024",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 2",
           "fundstelle": "Capita II–IV, Gelenkknorpel 382, Femur und Patella 1380–1393, Tibiaplateau 1398–1401, Kniegelenk 1883–1898, Streckapparat 2613–2622",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -377,7 +377,7 @@
         "ta2": "TA2:1895",
         "ziel": "female:node:1020",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 2",
           "fundstelle": "Capita II–IV, Gelenkknorpel 382, Femur und Patella 1380–1393, Tibiaplateau 1398–1401, Kniegelenk 1883–1898, Streckapparat 2613–2622",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -388,7 +388,7 @@
         "ta2": "TA2:1896",
         "ziel": "female:node:1022",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 2",
           "fundstelle": "Capita II–IV, Gelenkknorpel 382, Femur und Patella 1380–1393, Tibiaplateau 1398–1401, Kniegelenk 1883–1898, Streckapparat 2613–2622",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -399,7 +399,7 @@
         "ta2": "TA2:2614",
         "ziel": "kms2:muscle:2614:L",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 2",
           "fundstelle": "Capita II–IV, Gelenkknorpel 382, Femur und Patella 1380–1393, Tibiaplateau 1398–1401, Kniegelenk 1883–1898, Streckapparat 2613–2622",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -410,7 +410,7 @@
         "ta2": "TA2:2621",
         "ziel": "female:node:416",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 2",
           "fundstelle": "Capita II–IV, Gelenkknorpel 382, Femur und Patella 1380–1393, Tibiaplateau 1398–1401, Kniegelenk 1883–1898, Streckapparat 2613–2622",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -421,7 +421,7 @@
         "ta2": "TA2:2622",
         "ziel": "female:node:1021",
         "quelle": {
-          "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 2",
           "fundstelle": "Capita II–IV, Gelenkknorpel 382, Femur und Patella 1380–1393, Tibiaplateau 1398–1401, Kniegelenk 1883–1898, Streckapparat 2613–2622",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
           "abrufdatum": "2026-12-25"
@@ -431,7 +431,7 @@
     "regler": "salt",
     "einordnung_quellen": [
       {
-        "werk": "FIPAT, Terminologia Anatomica, 2. Auflage, Teil 2",
+        "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage, Teil 2",
         "fundstelle": "Capita II–IV, Gelenkknorpel 382, Femur und Patella 1380–1393, Tibiaplateau 1398–1401, Kniegelenk 1883–1898, Streckapparat 2613–2622",
         "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
         "abrufdatum": "2026-12-25"
@@ -443,107 +443,112 @@
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Zimmerman et al. (2021), Journal of Biomechanical Engineering",
+        "werk": "Zimmerman et al. (2021), Direct Osmotic Pressure Measurements in Articular Cartilage Demonstrate Nonideal and Concentration-Dependent Phenomena, Journal of Biomechanical Engineering [Rinder- und Humanknorpel]",
         "fundstelle": "Gleichungen (2.6)–(2.9), Tabelle 2, Abschnitte 3.1 und 3.2, Abb. 8b",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7872001/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Changes of the Patellar Tendon Moment Arm Length in Different Knee Angles (2020)",
+        "werk": "Hosseinzadeh et al. (2020), Changes of the Patellar Tendon Moment rm Length in Different Knee Angles: A Biomechanical in Vivo Study, Archives of Bone and Joint Surgery",
         "fundstelle": "Abstract, mittlere senkrechte Hebelarme aus der MRT",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7547162/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Walker und Erkman, The role of the menisci in force transmission across the knee",
+        "werk": "Walker und Erkman (1975), The role of the menisci in force transmission across the knee, Clinical Orthopaedics and Related Research",
         "fundstelle": "Abstract, mediale und laterale Lastverteilung an menschlichen Kniepräparaten",
         "url": "https://pubmed.ncbi.nlm.nih.gov/1173360/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Butler, Noyes und Grood, Ligamentous restraints to anterior-posterior drawer in the human knee",
+        "werk": "Butler et al. (1980), Ligamentous restraints to anterior-posterior drawer in the human knee. A biomechanical study, Journal of Bone and Joint Surgery",
         "fundstelle": "Tabelle I, 5 mm Schubladenverschiebung bei 90° Beugung",
         "url": "https://doi.org/10.2106/00004623-198062020-00013",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Collateral ligament strain is linearly related to coronal lower limb alignment",
+        "werk": "Peez et al. (2025), Collateral ligament strain is linearly related to coronal lower limb alignment: A biomechanical study, Knee Surgery, Sports Traumatology, Arthroscopy",
         "fundstelle": "Abstract, Varus- und Valgusbelastung menschlicher Kniepräparate",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38932622/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Noninvasive dualMRI-based strains vary by depth and region in human osteoarthritic articular cartilage",
+        "werk": "Griebel et al. (2013), Noninvasive dualMRI-based strains vary by depth and region in human osteoarthritic articular cartilage, Osteoarthritis and Cartilage",
         "fundstelle": "Methods und Results, belastete osteochondrale Explantate aus Knieendoprothesenoperationen",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3930340/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "Human meniscus cell: characterization of the primary culture and use for tissue engineering",
+        "werk": "Nakata et al. (2001), Human meniscus cell: characterization of the primary culture and use for tissue engineering, Clinical Orthopaedics and Related Research [humane Primärkultur]",
         "fundstelle": "Abstract, Matrixexpression fibroblasten- und chondrozytenähnlicher Zellen aus humanen Meniskuspräparaten in Primärkultur",
         "url": "https://pubmed.ncbi.nlm.nih.gov/11603705/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "In vitro comparison of human fibroblasts from intact and ruptured ACL for use in tissue engineering",
+        "werk": "Brune et al. (2007), In vitro comparison of human fibroblasts from intact and ruptured ACL for use in tissue engineering, European Cells & Materials [humane Fibroblastenkulturen]",
         "fundstelle": "Abstract, humane Bandfibroblasten und ihre Matrixorganisation in vitro",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18085506/",
         "abrufdatum": "2026-12-25"
       },
       {
-        "werk": "The ultrastructure of cartilage tissue and its swelling response in relation to matrix health (2021)",
+        "werk": "Brown et al. (2021), The ultrastructure of cartilage tissue and its swelling response in relation to matrix health, Journal of Anatomy [Rinderknorpel]",
         "fundstelle": "Einleitung und Modellbeschreibung, fixe Ladung der Proteoglykane und Zugspannung im Kollagennetz.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8655166/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Schmidt et al. (2007), Boundary lubrication of articular cartilage: Role of synovial fluid constituents",
+        "werk": "Schmidt et al. (2007), Boundary lubrication of articular cartilage: Role of synovial fluid constituents, Arthritis & Rheumatism",
         "fundstelle": "Abstract, Knorpel-gegen-Knorpel-Grenzreibung mit bovinen osteochondralen Präparaten, Hyaluronsäure und PRG4 allein und kombiniert.",
         "url": "https://doi.org/10.1002/art.22446",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Rhee et al. (2005), The secreted glycoprotein lubricin protects cartilage surfaces and inhibits synovial cell overgrowth",
+        "werk": "Rhee et al. (2005), The secreted glycoprotein lubricin protects cartilage surfaces and inhibits synovial cell overgrowth, Journal of Clinical Investigation [Mausmodell]",
         "fundstelle": "Einleitung und Expressionsbefunde, gefäßloser Knorpel sowie Lubricin in Synovialzellen und oberflächennahen Chondrozyten.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC548698/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Marcelino et al. (1999), CACP, encoding a secreted proteoglycan, is mutated in camptodactyly-arthropathy-coxa vara-pericarditis syndrome",
+        "werk": "Marcelino et al. (1999), CACP, encoding a secreted proteoglycan, is mutated in camptodactyly-arthropathy-coxa vara-pericarditis syndrome, Nature Genetics",
         "fundstelle": "Abstract, humane Mutationsanalyse und Synovialhyperplasie bei CACP.",
         "url": "https://doi.org/10.1038/15496",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Wang et al. (2013), Nutrition and degeneration of articular cartilage",
+        "werk": "Wang et al. (2013), Nutrition and degeneration of articular cartilage, Knee Surgery, Sports Traumatology, Arthroscopy",
         "fundstelle": "Methods und Results, getrennte Versorgungswege in osteochondralen Zylindern aus der distalen Femurtrochlea adulter Kaninchen.",
         "url": "https://doi.org/10.1007/s00167-012-1977-7",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Servin-Vences et al. (2017), Direct measurement of TRPV4 and PIEZO1 activity reveals multiple mechanotransduction pathways in chondrocytes",
+        "werk": "Servin-Vences et al. (2017), Direct measurement of TRPV4 and PIEZO1 activity reveals multiple mechanotransduction pathways in chondrocytes, eLife [Maus-Chondrozyten und HEK-Zellen]",
         "fundstelle": "Abstract und Results, Patch-Clamp bei Membrandehnung und Auslenkung des Zell-Substrat-Kontakts in primären murinen Gelenkchondrozyten.",
         "url": "https://elifesciences.org/articles/21074",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Mitchell et al. (1996), Cloning, expression, and type II collagenolytic activity of matrix metalloproteinase-13 from human osteoarthritic cartilage",
+        "werk": "Mitchell et al. (1996), Cloning, expression, and type II collagenolytic activity of matrix metalloproteinase-13 from human osteoarthritic cartilage, The Journal of Clinical Investigation",
         "fundstelle": "Abstract, MMP13 in humanen Arthrosechondrozyten und biochemische Spaltung von Typ-II-Kollagen.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/8609233/",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Little et al. (2009), Matrix metalloproteinase 13–deficient mice are resistant to osteoarthritic cartilage erosion but not chondrocyte hypertrophy or osteophyte development",
+        "werk": "Little et al. (2009), Matrix metalloproteinase 13–deficient mice are resistant to osteoarthritic cartilage erosion but not chondrocyte hypertrophy or osteophyte development, Arthritis & Rheumatism",
         "fundstelle": "Abstract, histologische Knorpelerosion und Aggrecanverlust nach operativ induzierter Kniearthrose in Mäusen.",
         "url": "https://doi.org/10.1002/art.25002",
         "abrufdatum": "2026-12-26"
       },
       {
-        "werk": "Glasson et al. (2005), Deletion of active ADAMTS5 prevents cartilage degradation in a murine model of osteoarthritis",
+        "werk": "Glasson et al. (2005), Deletion of active ADAMTS5 prevents cartilage degradation in a murine model of osteoarthritis, Nature",
         "fundstelle": "Abstract, Deletion der katalytischen Domäne und Knorpelbefund bei operativ induzierter Gelenkinstabilität der Maus.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/15800624/",
         "abrufdatum": "2026-12-26"
       }
-    ]
+    ],
+    "materialbindung": {
+      "lastverteilung": [
+        "alphafold-p16112"
+      ]
+    }
   }
 }

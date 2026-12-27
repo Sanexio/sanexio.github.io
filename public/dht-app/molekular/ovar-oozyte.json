@@ -1,0 +1,97 @@
+{
+  "id": "ovar-oozyte",
+  "titel": "Oozyte im Ovarialfollikel",
+  "andockpunkte": [
+    {
+      "praeparat_id": "ovarialfollikel-frueh-he",
+      "lehrversuch_id": "reproduktion-ovarialfollikel",
+      "bezug": "Anatomischer Kontext: Keimzelle im Follikel der Ovarialrinde. Präparat als Gewebekontext. Lehrversuch als Kontextanker.",
+      "struktur_id": "female:node:469"
+    },
+    {
+      "praeparat_id": "ovarialfollikel-frueh-he",
+      "lehrversuch_id": "reproduktion-ovarialfollikel",
+      "bezug": "Anatomischer Kontext: Keimzelle im Follikel der Ovarialrinde. Präparat als Gewebekontext. Lehrversuch als Kontextanker.",
+      "struktur_id": "female:node:470"
+    }
+  ],
+  "zelltypen": [
+    {
+      "id": "ovar-oozyte",
+      "name": "Oozyte im Ovarialfollikel",
+      "praeparat_id": "ovarialfollikel-frueh-he",
+      "gewebe_bezug": "gewebekontext",
+      "marker": [
+        "Mensch: ZP3 ist vorwiegend in Oozyten nachweisbar."
+      ],
+      "funktion": "Weibliche Keimzelle im Follikel. Die Zona pellucida umgibt die wachsende Oozyte.",
+      "molekuel_ids": [
+        "zp3"
+      ]
+    }
+  ],
+  "organellen": [
+    {
+      "id": "kompartiment",
+      "typ": "Zona pellucida (extrazellulär)",
+      "funktion": "Glykoproteinhülle der wachsenden Oozyte.",
+      "zelltyp_ids": [
+        "ovar-oozyte"
+      ],
+      "molekuel_ids": [
+        "zp3"
+      ]
+    }
+  ],
+  "molekuele": [
+    {
+      "id": "zp3",
+      "name": "Zona-pellucida-Glykoprotein 3",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Bestandteil der Zona pellucida.",
+      "hgnc_symbol": "ZP3",
+      "hgnc_id": "HGNC:13189",
+      "uniprot_id": "P21754"
+    }
+  ],
+  "signalpartner": [
+    {
+      "id": "befund",
+      "name": "Zona pellucida",
+      "rolle": "ZP3 wurde in menschlichen Oozyten nachgewiesen und ist ein Bestandteil der umgebenden Glykoproteinmatrix."
+    }
+  ],
+  "signalwege": [
+    {
+      "id": "ovar-oozyte-zusammenhang",
+      "name": "Zona pellucida",
+      "schritte": [
+        {
+          "von": "zp3",
+          "nach": "befund",
+          "wirkung": "ZP3 wurde in menschlichen Oozyten nachgewiesen und ist ein Bestandteil der umgebenden Glykoproteinmatrix.",
+          "zellkontext": "ovar-oozyte"
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "Zona pellucida components are present in human fetal ovary before follicle formation (2008)",
+          "fundstelle": "Abstract: Lokalisation von ZP3 in menschlichen Oozyten · Abruf 2026-12-24",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18502569/"
+        },
+        {
+          "werk": "Immunohistochemical localization of zona pellucida proteins ZPA, ZPB and ZPC (2000)",
+          "fundstelle": "Abstract: menschlicher Befund zur Lokalisation in späteren Follikelstadien. Vergleichsarten: Javaneraffe (Macaca fascicularis) und Maus (Mus musculus). · Abruf 2026-12-24",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11291774/"
+        },
+        {
+          "werk": "HGNC, gene symbol report",
+          "fundstelle": "Approved symbol, HGNC ID und UniProt ID des menschlichen Eintrags · Abruf 2026-12-24",
+          "url": "https://rest.genenames.org/fetch/symbol/ZP3"
+        }
+      ]
+    }
+  ],
+  "kinetik": []
+}

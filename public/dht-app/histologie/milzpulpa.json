@@ -1,0 +1,34 @@
+{
+  "id": "milzpulpa",
+  "titel": "Rote und weiße Milzpulpa",
+  "grundgewebe": "stuetzgewebe",
+  "bauplan": [
+    "Weiße Pulpa umfasst periarterioläre lymphatische Scheiden und Follikel. Die rote Pulpa besteht aus Sinusoiden und erythrozytenreichen Pulpasträngen."
+  ],
+  "organe": [
+    {
+      "id": "org1:organ:spleen",
+      "name": "Milz"
+    }
+  ],
+  "zellen": [],
+  "praeparate": [
+    {
+      "id": "milz-pulpa",
+      "sha256": "7e8f907c6c69bb82b7236bfadf0a654f8dc145abba608ab6706dd72f84443c56"
+    }
+  ],
+  "kennzahlen": [],
+  "beziehung": {
+    "name": "Humanbefund",
+    "begruendung": "Das Abstract nennt die gemessenen Volumendichten und Follikeldurchmesser als Variablen, gibt aber keine absoluten Werte an."
+  },
+  "quellen": [
+    {
+      "werk": "Milićević et al. (1996)",
+      "fundstelle": "Abstract, stereologische Punktzählung menschlicher Milzkompartimente",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8930623/",
+      "abruf": "2026-12-24"
+    }
+  ]
+}

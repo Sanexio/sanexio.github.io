@@ -1,0 +1,104 @@
+{
+  "id": "verdauung",
+  "label": "Verdauungstrakt",
+  "einordnung": "Im Nüchternzustand unterscheiden sich die luminalen Bedingungen von Magen und Duodenum deutlich. Beim Nahrungstransport arbeiten lokale Reflexe der Darmwand mit übergeordneten motorischen Mustern zusammen.",
+  "messwerte": [
+    {
+      "id": "magen-ph",
+      "label": "Intragastraler Nüchtern-pH",
+      "einheit": "pH",
+      "bereich": {
+        "min": 1.1,
+        "max": 1.6,
+        "bezug": "Median und Interquartilbereich gesunder älterer Erwachsener; mit einer Heidelberg-Kapsel intraluminal gemessen."
+      },
+      "struktur_ids": [
+        "org1:organ:stomach"
+      ],
+      "quelle": {
+        "werk": "Russell et al., Pharmaceutical Research (1993), Upper gastrointestinal pH in seventy-nine healthy, elderly, North American men and women",
+        "fundstelle": "Abstract, fasted gastric pH",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8456064/"
+      },
+      "normalwert": 1.3
+    },
+    {
+      "id": "duodenum-ph",
+      "label": "Duodenaler Nüchtern-pH",
+      "einheit": "pH",
+      "bereich": {
+        "min": 6.2,
+        "max": 6.7,
+        "bezug": "Median und Interquartilbereich gesunder älterer Erwachsener; mit einer Heidelberg-Kapsel intraluminal gemessen."
+      },
+      "struktur_ids": [
+        "TA2:2944:M"
+      ],
+      "quelle": {
+        "werk": "Russell et al., Pharmaceutical Research (1993), Upper gastrointestinal pH in seventy-nine healthy, elderly, North American men and women",
+        "fundstelle": "Abstract, fasted duodenal pH",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8456064/"
+      },
+      "normalwert": 6.5
+    },
+    {
+      "id": "speichelfluss",
+      "label": "Unstimulierter Gesamtspeichelfluss",
+      "einheit": "mL/min",
+      "bereich": {
+        "min": 0.1,
+        "max": 2.0,
+        "bezug": "Median und beobachtete Min-Max-Spanne gesunder erwachsener Freiwilliger bei passiver Sammlung von Gesamtspeichel."
+      },
+      "struktur_ids": [
+        "TA2:2810:L",
+        "TA2:2800:L",
+        "TA2:2807:L"
+      ],
+      "quelle": {
+        "werk": "Fenoll-Palomares et al., Revista Española de Enfermedades Digestivas (2004), Unstimulated salivary flow rate, pH and buffer capacity of saliva in healthy volunteers",
+        "fundstelle": "Abstract, Methods und Results zur unstimulierten Gesamtspeichelmessung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15584851/"
+      },
+      "normalwert": 0.48
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "saeuresekretion",
+      "label": "Negative Rückkopplung der Magensäuresekretion",
+      "reiz": "Die Acidität im Antrumlumen steigt.",
+      "rezeptor": "Säureempfindliche Sensorik in der antralen Schleimhaut steigert die Aktivität somatostatinfreisetzender D-Zellen.",
+      "signalweg": "Somatostatin hemmt parakrin G-Zellen → weniger Gastrin → weniger Histaminfreisetzung aus ECL-Zellen und schwächere Aktivierung der Belegzellen.",
+      "antwort": "Die Belegzellen sezernieren weniger Salzsäure.",
+      "rueckkopplung": "Die verminderte Säuresekretion begrenzt die weitere Ansäuerung des Lumens.",
+      "struktur_ids": [
+        "org1:organ:stomach"
+      ],
+      "quelle": {
+        "werk": "Dockray, Journal of Physiology (1999), Gastrin and gastric epithelial physiology",
+        "fundstelle": "Rückkopplung zwischen antralen G- und D-Zellen sowie Wirkung von Gastrin auf ECL-Zellen",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2269421/"
+      }
+    },
+    {
+      "id": "peristaltischer-reflex",
+      "label": "Peristaltischer Reflex",
+      "reiz": "Ein Bolus dehnt die Darmwand lokal.",
+      "rezeptor": "Mechanosensitive intrinsische enterische Neurone.",
+      "signalweg": "Das enterische Netzwerk aktiviert oral erregende motorische Neurone mit Acetylcholin und Tachykininen sowie aboral hemmende motorische Neurone mit unter anderem vasoaktivem intestinalem Peptid.",
+      "antwort": "Die Ringmuskulatur kontrahiert oral und erschlafft aboral des Reizes. Das begünstigt den Weitertransport.",
+      "rueckkopplung": "Der Weitertransport entlastet den ursprünglichen Dehnungsort.",
+      "struktur_ids": [
+        "TA2:2982:M",
+        "female:node:505",
+        "female:node:506"
+      ],
+      "quelle": {
+        "werk": "Grider, Gastroenterology (1989), Identification of neurotransmitters regulating intestinal peristaltic reflex in humans",
+        "fundstelle": "Abstract, Dehnungsreflex und Transmitterzuordnung im menschlichen Darm",
+        "url": "https://www.sciencedirect.com/science/article/pii/0016508589903843"
+      }
+    }
+  ]
+}

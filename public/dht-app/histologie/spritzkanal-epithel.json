@@ -1,0 +1,31 @@
+{
+  "id": "spritzkanal-epithel",
+  "titel": "Spritzkanalepithel",
+  "grundgewebe": "epithel",
+  "bauplan": [
+    "Der Spritzkanal setzt sich aus Samenleiterampulle und Ausführungsgang der Samenblase fort. Er zieht durch die Prostata. Zylindrische luminale Zellen kleiden den Gang aus."
+  ],
+  "organe": [
+    {
+      "name": "Spritzkanal links",
+      "id": "TA2:3636:L",
+      "katalogIds": [
+        "TA2:3636:L"
+      ]
+    },
+    {
+      "name": "Spritzkanal rechts",
+      "id": "TA2:3636:R",
+      "katalogIds": [
+        "TA2:3636:R"
+      ]
+    }
+  ],
+  "zellen": [],
+  "praeparate": [],
+  "kennzahlen": [],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Segmentbezogene Epithelhöhe fehlt."
+  }
+}

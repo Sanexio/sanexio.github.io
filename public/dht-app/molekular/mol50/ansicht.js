@@ -42,6 +42,7 @@ function element(tag, text = '') {
 
 function sourceLink(source) {
   const link = element('a', source.titel);
+  link.dataset.hilfe = 'quelle';
   link.href = source.url;
   return link;
 }
@@ -53,7 +54,9 @@ function renderAtlas(rows, groups) {
     if (!sections.has(row.vorgang)) {
       const section = element('details');
       section.open = Boolean(groups);
-      section.append(element('summary', row.vorgang));
+      const summary = element('summary', row.vorgang);
+      summary.dataset.hilfe = 'aufklappen';
+      section.append(summary);
       sections.set(row.vorgang, section);
     }
     const card = element('article');
@@ -92,6 +95,7 @@ export function molecularAtlas(panel, groups) {
     } catch {
       status.textContent = 'Der Molekülkatalog konnte nicht geladen werden.';
       const retry = element('button', 'Erneut laden');
+      retry.dataset.hilfe = 'molekular-laden';
       retry.type = 'button';
       retry.addEventListener('click', populate, { once: true });
       status.append(' ', retry);
@@ -107,7 +111,9 @@ export function molecularAtlasForLab(id) {
   if (!Object.hasOwn(labGroups, id)) return null;
   const groups = labGroups[id];
   const panel = element('details');
-  panel.append(element('summary', 'Tragende Moleküle'));
+  const summary = element('summary', 'Tragende Moleküle');
+  summary.dataset.hilfe = 'aufklappen';
+  panel.append(summary);
   molecularAtlas(panel, groups);
   return panel;
 }

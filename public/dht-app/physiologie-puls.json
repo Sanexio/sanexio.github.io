@@ -41,6 +41,13 @@
       "url": "https://doi.org/10.1161/HYPERTENSIONAHA.107.105445",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
+    },
+    {
+      "werk": "Peper et al. (2018), Regional assessment of carotid artery pulse wave velocity using compressed sensing accelerated high temporal resolution 2D CINE phase contrast cardiovascular magnetic resonance",
+      "fundstelle": "Methods und Results, In vivo experiments, und Abb. 9b · 23 jüngere und 10 ältere gesunde Erwachsene, rechte Karotis.",
+      "url": "https://doi.org/10.1186/s12968-018-0499-y",
+      "abrufdatum": "2026-12-27",
+      "spezies": "Mensch"
     }
   ],
   "rueckwirkung": [
@@ -449,6 +456,152 @@
         }
       }
     ],
-    "regler": "elapsed"
-  }
+    "regler": "elapsed",
+    "materialbindung": {
+      "druckwelle": [
+        "alphafold-p15502"
+      ]
+    }
+  },
+  "messwerte": [
+    {
+      "id": "karotis_distanz",
+      "label": "Mittlere Messstrecke in der rechten Karotis",
+      "einheit": "cm",
+      "beispiel": 7.8,
+      "quelle": {
+        "werk": "Peper et al. (2018), Regional assessment of carotid artery pulse wave velocity using compressed sensing accelerated high temporal resolution 2D CINE phase contrast cardiovascular magnetic resonance",
+        "fundstelle": "Methods und Results, In vivo experiments, und Abb. 9b · 23 jüngere und 10 ältere gesunde Erwachsene, rechte Karotis.",
+        "url": "https://doi.org/10.1186/s12968-018-0499-y",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 7.8,
+        "max": 7.8,
+        "bezug": "33 gesunde Erwachsene, gekrümmte Strecke im MRT.",
+        "art": "studie"
+      }
+    },
+    {
+      "id": "karotis_zeit",
+      "label": "Mittlere Laufzeit der Pulswelle",
+      "einheit": "ms",
+      "beispiel": 15,
+      "quelle": {
+        "werk": "Peper et al. (2018), Regional assessment of carotid artery pulse wave velocity using compressed sensing accelerated high temporal resolution 2D CINE phase contrast cardiovascular magnetic resonance",
+        "fundstelle": "Methods und Results, In vivo experiments, und Abb. 9b · 23 jüngere und 10 ältere gesunde Erwachsene, rechte Karotis.",
+        "url": "https://doi.org/10.1186/s12968-018-0499-y",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 15,
+        "max": 15,
+        "bezug": "Dieselbe Kohorte, Zeitversatz zwischen den Flusskurven.",
+        "art": "studie"
+      }
+    },
+    {
+      "id": "pwv_jung",
+      "label": "Mittlere lokale Pulswellengeschwindigkeit der jüngeren Gruppe",
+      "beispiel": 4.7,
+      "einheit": "m/s",
+      "quelle": {
+        "werk": "Peper et al. (2018), Regional assessment of carotid artery pulse wave velocity using compressed sensing accelerated high temporal resolution 2D CINE phase contrast cardiovascular magnetic resonance",
+        "fundstelle": "Methods und Results, In vivo experiments, und Abb. 9b · 23 jüngere und 10 ältere gesunde Erwachsene, rechte Karotis.",
+        "url": "https://doi.org/10.1186/s12968-018-0499-y",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 4.7,
+        "max": 4.7,
+        "bezug": "23 gesunde Erwachsene, 30 ± 3 Jahre.",
+        "art": "studie"
+      }
+    },
+    {
+      "id": "pwv_aelter",
+      "label": "Mittlere lokale Pulswellengeschwindigkeit der älteren Gruppe",
+      "beispiel": 7.9,
+      "einheit": "m/s",
+      "quelle": {
+        "werk": "Peper et al. (2018), Regional assessment of carotid artery pulse wave velocity using compressed sensing accelerated high temporal resolution 2D CINE phase contrast cardiovascular magnetic resonance",
+        "fundstelle": "Methods und Results, In vivo experiments, und Abb. 9b · 23 jüngere und 10 ältere gesunde Erwachsene, rechte Karotis.",
+        "url": "https://doi.org/10.1186/s12968-018-0499-y",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 7.9,
+        "max": 7.9,
+        "bezug": "10 gesunde Erwachsene, 62 ± 10 Jahre.",
+        "art": "studie"
+      }
+    }
+  ],
+  "formel": "Pulswellengeschwindigkeit = Messstrecke / Laufzeit. Relativer Altersgruppenunterschied = 100 × (ältere − jüngere Gruppe) / jüngere Gruppe.",
+  "ergebnisse": [
+    {
+      "id": "wellengeschwindigkeit",
+      "label": "Lokale Pulswellengeschwindigkeit",
+      "einheit": "m/s",
+      "beispiel": 5.2,
+      "quelle": {
+        "werk": "Peper et al. (2018), Regional assessment of carotid artery pulse wave velocity using compressed sensing accelerated high temporal resolution 2D CINE phase contrast cardiovascular magnetic resonance",
+        "fundstelle": "Methods und Results, In vivo experiments, und Abb. 9b · 23 jüngere und 10 ältere gesunde Erwachsene, rechte Karotis.",
+        "url": "https://doi.org/10.1186/s12968-018-0499-y",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 5.2,
+        "max": 5.2,
+        "bezug": "Arbeitspunkt des Modells · Quotient der Mittelwerte. Die Messung betrifft die rechte Karotis.",
+        "art": "abgeleitet"
+      }
+    },
+    {
+      "id": "pwv_unterschied",
+      "label": "Relative Differenz der Pulswellengeschwindigkeit nach Altersgruppe",
+      "beispiel": 68.08510638297872,
+      "einheit": "%",
+      "quelle": {
+        "werk": "Peper et al. (2018), Regional assessment of carotid artery pulse wave velocity using compressed sensing accelerated high temporal resolution 2D CINE phase contrast cardiovascular magnetic resonance",
+        "fundstelle": "Methods und Results, In vivo experiments, und Abb. 9b · 23 jüngere und 10 ältere gesunde Erwachsene, rechte Karotis.",
+        "url": "https://doi.org/10.1186/s12968-018-0499-y",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 68.08510638297872,
+        "max": 68.08510638297872,
+        "bezug": "Arbeitspunkt des Modells · Querschnittlicher Vergleich der beiden untersuchten Altersgruppen.",
+        "art": "abgeleitet"
+      }
+    }
+  ],
+  "rechenweg": [
+    {
+      "formel": "wellengeschwindigkeit = 10 * karotis_distanz / karotis_zeit",
+      "quelle": {
+        "werk": "Peper et al. (2018), Regional assessment of carotid artery pulse wave velocity using compressed sensing accelerated high temporal resolution 2D CINE phase contrast cardiovascular magnetic resonance",
+        "fundstelle": "Methods und Results, In vivo experiments, und Abb. 9b · 23 jüngere und 10 ältere gesunde Erwachsene, rechte Karotis.",
+        "url": "https://doi.org/10.1186/s12968-018-0499-y",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      }
+    },
+    {
+      "formel": "pwv_unterschied = 100 * (pwv_aelter - pwv_jung) / pwv_jung",
+      "quelle": {
+        "werk": "Peper et al. (2018), Regional assessment of carotid artery pulse wave velocity using compressed sensing accelerated high temporal resolution 2D CINE phase contrast cardiovascular magnetic resonance",
+        "fundstelle": "Methods und Results, In vivo experiments, und Abb. 9b · 23 jüngere und 10 ältere gesunde Erwachsene, rechte Karotis.",
+        "url": "https://doi.org/10.1186/s12968-018-0499-y",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      }
+    }
+  ]
 }

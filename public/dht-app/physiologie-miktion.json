@@ -9,7 +9,7 @@
   "beziehungsart": "Schwellenantwort",
   "begruendung": "Eine dehnbare Blase speichert bei geringem Druckanstieg. Der koordinierte Wechsel zu Detrusorkontraktion und Öffnung des Auslasses ermöglicht Entleerung.",
   "formel": "Füllvolumen ↑ → Wanddehnung ↑ → Afferenz ↑. Freigabe → Detrusoraktivität ↑ und Auslasswiderstand ↓",
-  "einordnung": "Im Miktionsprotokoll asymptomatischer, kontinenter Frauen lag das größte einzeln entleerte Volumen im Median bei 500 ml. Bei Erwachsenen ohne Miktionsbeschwerden stieg die im 24-Stunden-Protokoll erfasste mittlere Häufigkeit bei Männern von 6,0 im dritten Lebensjahrzehnt auf 8,5 bei über 70-Jährigen. In der Füllzystometrie gesunder junger Erwachsener waren erste Füllungsempfindung, erster Harndrang und starker Harndrang unterscheidbare Ereignisse. In einer urodynamischen Untersuchung gesunder Erwachsener meldeten mindestens zwei Personen den ersten Harndrang erst bei 300–400 ml. Bei freier Uroflowmetrie asymptomatischer Frauen betrug der maximale Harnfluss in der prä-, peri- und postmenopausalen Gruppe 25, 32 bzw. 23 ml/s. In der Druck-Fluss-Messung lagen die Detrusordrücke beim jeweiligen Spitzenfluss bei 29, 26 bzw. 24 cmH₂O. Bei gesunden japanischen Männern betrug der mittlere Spitzenfluss in der tragbaren Uroflowmetrie bei entleerten Volumina über 150 ml rund 24 ml/s im Alter von 20–49 Jahren und 21,8 ml/s mit 50–59 Jahren. In einer Metaanalyse nichtinvasiver Blasenfunktionsmessungen bei gesunden Frauen betrug der gepoolte mittlere Restharn 12 ml.",
+  "einordnung": "Im Miktionsprotokoll asymptomatischer, kontinenter Frauen lag das größte einzeln entleerte Volumen im Median bei 500 ml. Bei Erwachsenen ohne Miktionsbeschwerden stieg die im 24-Stunden-Protokoll erfasste mittlere Häufigkeit bei Männern von 6,0 im dritten Lebensjahrzehnt auf 8,5 bei über 70-Jährigen. In der Füllzystometrie gesunder junger Erwachsener waren erste Füllungsempfindung, erster Harndrang und starker Harndrang unterscheidbare Ereignisse. In einer urodynamischen Untersuchung gesunder Erwachsener meldeten mindestens zwei Personen den ersten Harndrang erst bei 300–400 ml. Bei freier Uroflowmetrie asymptomatischer Frauen betrug der maximale Harnfluss in der prä-, peri- und postmenopausalen Gruppe 25, 32 bzw. 23 ml/s. In der Druck-Fluss-Messung lagen die Detrusordrücke beim jeweiligen Spitzenfluss bei 29, 26 bzw. 24 cmH₂O. Bei gesunden japanischen Männern betrug der mittlere Spitzenfluss in der tragbaren Uroflowmetrie bei entleerten Volumina über 150 ml rund 24 ml/s im Alter von 20–49 Jahren und 21,8 ml/s mit 50–59 Jahren. In einer Metaanalyse nichtinvasiver Blasenfunktionsmessungen bei gesunden Frauen betrug der gepoolte mittlere Restharn 12 ml. Der äußere Harnröhrenschließmuskel der Frau ist ohne Zielstruktur. Der entsprechende Muskel des Mannes ist im Katalog erfasst, besitzt aber kein eigenes 3D-Netz.",
   "einordnung_quellen": [
     {
       "werk": "Pfisterer et al. (2007), Parameters of bladder function in pre-, peri-, and postmenopausal continent women without detrusor overactivity, Neurourology and urodynamics",
@@ -272,8 +272,7 @@
       "female:node:396"
     ],
     "Äußerer Harnröhrenschließmuskel": [
-      "kms2:muscle:2421:M",
-      "kms2:muscle:2422:M"
+      "kms2:muscle:2421:M"
     ]
   },
   "katalogluecken": [
@@ -460,17 +459,6 @@
         "quelle": {
           "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage",
           "fundstelle": "Teil 2, TA2:2421",
-          "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=67",
-          "abrufdatum": "2026-12-25"
-        }
-      },
-      {
-        "label": "Äußerer Harnröhrensphinkter der Frau",
-        "ta2": "TA2:2422",
-        "ziel": "kms2:muscle:2422:M",
-        "quelle": {
-          "werk": "FIPAT (2019), Terminologia Anatomica, 2. Auflage",
-          "fundstelle": "Teil 2, TA2:2422",
           "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=67",
           "abrufdatum": "2026-12-25"
         }
@@ -743,6 +731,11 @@
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725878/",
         "abrufdatum": "2026-12-26"
       }
-    ]
+    ],
+    "materialbindung": {
+      "harnblase": [
+        "alphafold-p20309"
+      ]
+    }
   }
 }

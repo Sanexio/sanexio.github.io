@@ -1,0 +1,166 @@
+{
+  "id": "neuron-aktionspotenzial",
+  "label": "Aktionspotenzial und Muskelzuckung",
+  "form": "Rechenkette",
+  "beziehungsart": "Physiologische Rechenbeziehung",
+  "begruendung": "Schwellenmodell für ein Lehrbuchneuron mit motorischer Endplatte. Das Ergebnis zeigt Auslösung, Endplattenpotenzial und Einzelzuckung.",
+  "einordnung": "Das Endplattenmodell verwendet seinen vorhandenen quantalen Rechenansatz und dessen Lehrschwelle. Die Einzelzuckung wird als Ereignis dargestellt.",
+  "formel": "Spannung an der Triggerzone ≥ Schwelle → Aktionspotenzial mit festem Scheitelwert · Endplattenpotenzial = freigesetzte Quanten × Miniaturpotenzial. Über der Endplattenschwelle folgt bei intakter Erregungs-Kontraktions-Kopplung eine Einzelzuckung.",
+  "rueckwirkung": [
+    "Die Größen werden gemäß der Formel berechnet."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+    "fundstelle": "§ 10.2, Excitation-Contraction Coupling",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "stimulus",
+      "label": "Spannung an der Triggerzone",
+      "einheit": "mV",
+      "normalwert": -70,
+      "bereich": {
+        "min": -80,
+        "max": -45,
+        "bezug": "Störbereich um Ruhepotenzial und Auslöseschwelle"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 12.4, Depolarization und Figure 12.23",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "rest",
+      "label": "Ruhepotenzial",
+      "einheit": "mV",
+      "normalwert": -70,
+      "bereich": {
+        "min": -70,
+        "max": -70,
+        "bezug": "Referenz des Lehrmodells"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 12.4, Depolarization und Figure 12.23",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "threshold",
+      "label": "Schwelle",
+      "einheit": "mV",
+      "normalwert": -55,
+      "bereich": {
+        "min": -55,
+        "max": -55,
+        "bezug": "Referenz des Lehrmodells"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 12.4, Depolarization und Figure 12.23",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "peak",
+      "label": "Scheitelwert",
+      "einheit": "mV",
+      "normalwert": 30,
+      "bereich": {
+        "min": 30,
+        "max": 30,
+        "bezug": "Referenz des Lehrmodells"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 12.4, Depolarization und Figure 12.23",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "quanta",
+      "label": "Quanten pro präsynaptischem Impuls",
+      "einheit": "Quanten/Impuls",
+      "normalwert": 20,
+      "bereich": {
+        "min": 0,
+        "max": 20,
+        "bezug": "Lehrbereich des vorhandenen DHT-Endplattenmodells"
+      },
+      "quelle": {
+        "werk": "DHT-Endplattenmodell",
+        "fundstelle": "Quantales Endplattenpotenzial, Modellansatz auf Basis von Wood und Slater",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1351415/",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "miniature",
+      "label": "Miniaturpotenzial",
+      "einheit": "mV",
+      "normalwert": 1,
+      "bereich": {
+        "min": 1,
+        "max": 1,
+        "bezug": "Arbeitspunkt des vorhandenen DHT-Endplattenmodells"
+      },
+      "quelle": {
+        "werk": "DHT-Endplattenmodell",
+        "fundstelle": "Quantales Endplattenpotenzial, Modellansatz auf Basis von Wood und Slater",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1351415/",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "motorThreshold",
+      "label": "Endplattenschwelle",
+      "einheit": "mV",
+      "normalwert": 10,
+      "bereich": {
+        "min": 10,
+        "max": 10,
+        "bezug": "Schwelle des Lehrmodells"
+      },
+      "quelle": {
+        "werk": "DHT-Endplattenmodell",
+        "fundstelle": "Quantales Endplattenpotenzial, Modellansatz auf Basis von Wood und Slater",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1351415/",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "fires",
+      "label": "Auslösung (0 oder 1)",
+      "einheit": "1"
+    },
+    {
+      "id": "epp",
+      "label": "Endplattenpotenzial",
+      "einheit": "mV"
+    },
+    {
+      "id": "twitch",
+      "label": "Einzelzuckung (0 oder 1)",
+      "einheit": "1"
+    },
+    {
+      "id": "maximum",
+      "label": "Scheitelspannung",
+      "einheit": "mV"
+    }
+  ],
+  "chart": {
+    "min": -80,
+    "max": 40
+  },
+  "referenzwerte": []
+}

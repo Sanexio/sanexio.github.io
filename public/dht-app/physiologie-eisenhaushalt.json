@@ -1,0 +1,611 @@
+{
+  "organsysteme": [
+    "verdauung",
+    "blut_immunsystem",
+    "endokrin"
+  ],
+  "id": "eisenhaushalt",
+  "label": "Eisenhaushalt",
+  "gewebe": "epithel",
+  "form": "Regelkreis",
+  "beziehungsart": "Rückkopplung",
+  "begruendung": "Duodenum, Leber, Knochenmark und Makrophagen stimmen die Eisenaufnahme mit der Wiederverwertung und dem Bedarf der Erythropoese ab.",
+  "formel": "Duodenale Aufnahme → Transferrin → Erythropoese → Recycling → hepatische Rückkopplung. Arbeitspunkt des Modells. Absorbierter Dosisanteil bei kleiner Dosis = 100 × Absorbiertes Eisen bei kleiner Dosis ÷ Kleine Eisendosis · Absorbierter Dosisanteil bei großer Dosis = 100 × Absorbiertes Eisen bei großer Dosis ÷ Große Eisendosis",
+  "rueckwirkung": [
+    "Hepcidin begrenzt die Eisenabgabe aus Enterozyten und Makrophagen. Bei gesteigerter Erythropoese kann Erythroferron die Hepcidinbildung hemmen. Der kausale Mechanismus wurde im Mausmodell geprüft."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Hepcidin regulates cellular iron efflux by binding to ferroportin and inducing its internalization",
+    "fundstelle": "Abstract, Ferroportin-Internalisierung in Gewebekultur",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15514116/",
+    "abrufdatum": "2026-12-27"
+  },
+  "messwerte": [
+    {
+      "id": "aufnahmeabfall",
+      "label": "Relative Abnahme der fraktionellen Eisenabsorption",
+      "einheit": "%",
+      "bereich": {
+        "min": 35,
+        "max": 45,
+        "bezug": "Isotopenversuche 1 und 2 mit insgesamt 41 nicht anämischen jungen Frauen mit niedrigen Eisenspeichern. Messung 24 Stunden nach mindestens 60 mg elementarem Eisen."
+      },
+      "quelle": {
+        "werk": "Moretti et al., Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women",
+        "fundstelle": "Abstract, Studien 1 und 2, Vergleich nach oraler Eisengabe",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "tsat_prae",
+      "label": "Transferrinsättigung, prämenopausale Frauen",
+      "einheit": "%",
+      "normalwert": 24.2,
+      "bereich": {
+        "min": 11.9,
+        "max": 36.5,
+        "bezug": "Gruppenmittel ± Standardabweichung aus Routinelaboren, keine populationsbasierten Referenzgrenzen."
+      },
+      "quelle": {
+        "werk": "Zeidan et al., Population Heterogeneity in Iron Biomarkers by Age, Sex, Menopausal Status, and Race in Healthy U.S. Adults",
+        "url": "https://doi.org/10.3390/nu18101522",
+        "fundstelle": "Abschnitte 2.1, 3.2 und Abb. 2",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "tsat_post",
+      "label": "Transferrinsättigung, postmenopausale Frauen",
+      "einheit": "%",
+      "normalwert": 25.9,
+      "bereich": {
+        "min": 15.9,
+        "max": 35.9,
+        "bezug": "Gruppenmittel ± Standardabweichung aus Routinelaboren, keine populationsbasierten Referenzgrenzen."
+      },
+      "quelle": {
+        "werk": "Zeidan et al., Population Heterogeneity in Iron Biomarkers by Age, Sex, Menopausal Status, and Race in Healthy U.S. Adults",
+        "url": "https://doi.org/10.3390/nu18101522",
+        "fundstelle": "Abschnitte 2.1, 3.2 und Abb. 2",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "tsat_juenger",
+      "label": "Transferrinsättigung, Männer unter 53 Jahren",
+      "einheit": "%",
+      "normalwert": 27.6,
+      "bereich": {
+        "min": 13.5,
+        "max": 41.7,
+        "bezug": "Gruppenmittel ± Standardabweichung aus Routinelaboren, keine populationsbasierten Referenzgrenzen."
+      },
+      "quelle": {
+        "werk": "Zeidan et al., Population Heterogeneity in Iron Biomarkers by Age, Sex, Menopausal Status, and Race in Healthy U.S. Adults",
+        "url": "https://doi.org/10.3390/nu18101522",
+        "fundstelle": "Abschnitte 2.1, 3.2 und Abb. 2",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "tsat_aelter",
+      "label": "Transferrinsättigung, Männer über 56 Jahren",
+      "einheit": "%",
+      "normalwert": 27.9,
+      "bereich": {
+        "min": 14.3,
+        "max": 41.5,
+        "bezug": "Gruppenmittel ± Standardabweichung aus Routinelaboren, keine populationsbasierten Referenzgrenzen."
+      },
+      "quelle": {
+        "werk": "Zeidan et al., Population Heterogeneity in Iron Biomarkers by Age, Sex, Menopausal Status, and Race in Healthy U.S. Adults",
+        "url": "https://doi.org/10.3390/nu18101522",
+        "fundstelle": "Abschnitte 2.1, 3.2 und Abb. 2",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "dosis_klein",
+      "label": "Kleine Eisendosis",
+      "einheit": "mg",
+      "bereich": {
+        "min": 40,
+        "max": 40,
+        "art": "studie",
+        "bezug": "Tracerstudien bei nicht-anämischen jungen Frauen mit niedrigen Eisenspeichern. Männer wurden nicht untersucht."
+      },
+      "quelle": {
+        "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "aufnahme_klein",
+      "label": "Absorbiertes Eisen bei kleiner Dosis",
+      "einheit": "mg",
+      "bereich": {
+        "min": 6.7,
+        "max": 6.7,
+        "art": "studie",
+        "bezug": "Tracerstudien bei nicht-anämischen jungen Frauen mit niedrigen Eisenspeichern. Männer wurden nicht untersucht."
+      },
+      "quelle": {
+        "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "dosis_gross",
+      "label": "Große Eisendosis",
+      "einheit": "mg",
+      "bereich": {
+        "min": 240,
+        "max": 240,
+        "art": "studie",
+        "bezug": "Tracerstudien bei nicht-anämischen jungen Frauen mit niedrigen Eisenspeichern. Männer wurden nicht untersucht."
+      },
+      "quelle": {
+        "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "aufnahme_gross",
+      "label": "Absorbiertes Eisen bei großer Dosis",
+      "einheit": "mg",
+      "bereich": {
+        "min": 18.1,
+        "max": 18.1,
+        "art": "studie",
+        "bezug": "Tracerstudien bei nicht-anämischen jungen Frauen mit niedrigen Eisenspeichern. Männer wurden nicht untersucht."
+      },
+      "quelle": {
+        "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+        "abrufdatum": "2026-12-27"
+      }
+    }
+  ],
+  "strukturverweise": {
+    "Zwölffingerdarm": [
+      "TA2:2944:M",
+      "female:node:499",
+      "female:node:501",
+      "female:node:503",
+      "female:node:504"
+    ],
+    "Leber": [
+      "TA2:3023:M",
+      "female:node:528",
+      "female:node:529"
+    ],
+    "Milz": [
+      "org1:organ:spleen",
+      "female:node:945",
+      "female:node:946",
+      "female:node:947",
+      "female:node:948",
+      "female:node:949"
+    ]
+  },
+  "katalogluecken": [],
+  "einordnung": "Tracerstudien bei nicht-anämischen jungen Frauen mit niedrigen Eisenspeichern. Männer wurden nicht untersucht. Nüchternversuch zur fraktionellen Aufnahme unterschiedlich großer oraler Eisengaben. Die Prozentwerte sind rechnerische Quoten aus den jeweiligen Dosisgruppen und keine Referenzwerte der Transferrinsättigung. Querschnitt von 7.990 erwachsenen Teilnehmenden des All of Us Research Program, nach Alter, Geschlecht und Menopausenstatus gruppiert. Gruppenmittel ± Standardabweichung aus Routinelaboren, keine populationsbasierten Referenzgrenzen.",
+  "einordnung_quellen": [
+    {
+      "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+      "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+      "abrufdatum": "2026-12-27",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Zeidan et al., Population Heterogeneity in Iron Biomarkers by Age, Sex, Menopausal Status, and Race in Healthy U.S. Adults",
+      "url": "https://doi.org/10.3390/nu18101522",
+      "fundstelle": "Abschnitte 2.1, 3.2 und Abb. 2",
+      "abrufdatum": "2026-12-27",
+      "spezies": "Mensch"
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "anteil_klein",
+      "label": "Absorbierter Dosisanteil bei kleiner Dosis",
+      "einheit": "%",
+      "bereich": {
+        "min": 16.75,
+        "max": 16.75,
+        "art": "abgeleitet",
+        "bezug": "Arbeitspunkt des Modells. Absorbierter Dosisanteil bei kleiner Dosis = 100 * aufnahme_klein / dosis_klein."
+      },
+      "quelle": {
+        "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "anteil_gross",
+      "label": "Absorbierter Dosisanteil bei großer Dosis",
+      "einheit": "%",
+      "bereich": {
+        "min": 7.541666666666668,
+        "max": 7.541666666666668,
+        "art": "abgeleitet",
+        "bezug": "Arbeitspunkt des Modells. Absorbierter Dosisanteil bei großer Dosis = 100 * aufnahme_gross / dosis_gross."
+      },
+      "quelle": {
+        "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+        "abrufdatum": "2026-12-27"
+      }
+    }
+  ],
+  "molekularkette": {
+    "label": "Eisenhaushalt auf Molekülebene",
+    "einordnung": "Tracerstudien bei nicht-anämischen jungen Frauen mit niedrigen Eisenspeichern. Männer wurden nicht untersucht. Nüchternversuch zur fraktionellen Aufnahme unterschiedlich großer oraler Eisengaben. Die Prozentwerte sind rechnerische Quoten aus den jeweiligen Dosisgruppen und keine Referenzwerte der Transferrinsättigung. Querschnitt von 7.990 erwachsenen Teilnehmenden des All of Us Research Program, nach Alter, Geschlecht und Menopausenstatus gruppiert. Gruppenmittel ± Standardabweichung aus Routinelaboren, keine populationsbasierten Referenzgrenzen. Die Arbeitspunkte beschreiben die gemessene Gesamtantwort. Für die einzelnen Molekülglieder gelten die jeweils genannten Versuchsbedingungen.",
+    "einordnung_quellen": [
+      {
+        "werk": "Slc11a2 is required for intestinal iron absorption and erythropoiesis but dispensable in placenta and liver.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Nicht-Häm-Eisen aufnehmen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15849611/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Hepcidin regulates cellular iron efflux by binding to ferroportin and inducing its internalization.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisenfreisetzung bremsen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15514116/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Competitive advantage of diferric transferrin in delivering iron to reticulocytes.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisen zur Blutbildung liefern“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6572005/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Erythroblast iron metabolism and serum soluble transferrin receptor values in the anemia of rheumatoid arthritis.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisen zur Blutbildung liefern“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11954010/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Human macrophage ferroportin biology and the basis for the ferroportin disease.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisen aus Erythrozyten zurückgewinnen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28027576/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Iron release from human monocytes after erythrophagocytosis in vitro: an investigation in normal subjects and hereditary hemochromatosis patients.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisen aus Erythrozyten zurückgewinnen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9746792/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Identification of erythroferrone as an erythroid regulator of iron metabolism.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisenfreisetzung bremsen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24880340/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisenfreisetzung bremsen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+        "abrufdatum": "2026-12-27"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "dosis_klein",
+        "label": "Kleine Eisendosis",
+        "einheit": "mg",
+        "beispiel": 40,
+        "bereich": {
+          "min": 40,
+          "max": 40,
+          "art": "studie",
+          "bezug": "Tracerstudien bei nicht-anämischen jungen Frauen mit niedrigen Eisenspeichern. Männer wurden nicht untersucht."
+        },
+        "quelle": {
+          "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "id": "aufnahme_klein",
+        "label": "Absorbiertes Eisen bei kleiner Dosis",
+        "einheit": "mg",
+        "beispiel": 6.7,
+        "bereich": {
+          "min": 6.7,
+          "max": 6.7,
+          "art": "studie",
+          "bezug": "Tracerstudien bei nicht-anämischen jungen Frauen mit niedrigen Eisenspeichern. Männer wurden nicht untersucht."
+        },
+        "quelle": {
+          "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "id": "dosis_gross",
+        "label": "Große Eisendosis",
+        "einheit": "mg",
+        "beispiel": 240,
+        "bereich": {
+          "min": 240,
+          "max": 240,
+          "art": "studie",
+          "bezug": "Tracerstudien bei nicht-anämischen jungen Frauen mit niedrigen Eisenspeichern. Männer wurden nicht untersucht."
+        },
+        "quelle": {
+          "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "id": "aufnahme_gross",
+        "label": "Absorbiertes Eisen bei großer Dosis",
+        "einheit": "mg",
+        "beispiel": 18.1,
+        "bereich": {
+          "min": 18.1,
+          "max": 18.1,
+          "art": "studie",
+          "bezug": "Tracerstudien bei nicht-anämischen jungen Frauen mit niedrigen Eisenspeichern. Männer wurden nicht untersucht."
+        },
+        "quelle": {
+          "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+          "abrufdatum": "2026-12-27"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "anteil_klein",
+        "label": "Absorbierter Dosisanteil bei kleiner Dosis",
+        "einheit": "%",
+        "beispiel": 16.75,
+        "bereich": {
+          "min": 16.75,
+          "max": 16.75,
+          "art": "abgeleitet",
+          "bezug": "Arbeitspunkt des Modells. Absorbierter Dosisanteil bei kleiner Dosis = 100 * aufnahme_klein / dosis_klein."
+        },
+        "quelle": {
+          "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "id": "anteil_gross",
+        "label": "Absorbierter Dosisanteil bei großer Dosis",
+        "einheit": "%",
+        "beispiel": 7.541666666666668,
+        "bereich": {
+          "min": 7.541666666666668,
+          "max": 7.541666666666668,
+          "art": "abgeleitet",
+          "bezug": "Arbeitspunkt des Modells. Absorbierter Dosisanteil bei großer Dosis = 100 * aufnahme_gross / dosis_gross."
+        },
+        "quelle": {
+          "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+          "abrufdatum": "2026-12-27"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "anteil_klein = 100 * aufnahme_klein / dosis_klein",
+        "quelle": {
+          "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "formel": "anteil_gross = 100 * aufnahme_gross / dosis_gross",
+        "quelle": {
+          "werk": "Oral iron supplements increase hepcidin and decrease iron absorption from daily or twice-daily doses in iron-depleted young women.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26289639/",
+          "abrufdatum": "2026-12-27"
+        }
+      }
+    ],
+    "zellbezug": [],
+    "zellbezug_ohne_paket": [
+      {
+        "label": "Nicht-Häm-Eisen aufnehmen · Enterozyt",
+        "rolle": "SLC11A2 (P49281). Enterozyten lassen zweiwertiges Eisen über die apikale Membran eintreten. DMT1 (SLC11A2) transportiert Fe²⁺. Bei Mäusen mit intestinalem Verlust des Transporters war die Aufnahme von Nicht-Häm-Eisen stark beeinträchtigt.",
+        "quelle": {
+          "werk": "Slc11a2 is required for intestinal iron absorption and erythropoiesis but dispensable in placenta and liver.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Nicht-Häm-Eisen aufnehmen“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15849611/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000584"
+      },
+      {
+        "label": "Eisen ins Blut weitergeben · Enterozyt",
+        "rolle": "SLC40A1 (Q9NP59). Enterozyten geben Eisen über ihre basolaterale Membran ab. Subzelluläre Membranen sind kein Figurenmesh. Ferroportin (SLC40A1) vermittelt den Export. In Zellkultur verringerte Hepcidinbindung die Ferroportinmenge an der Oberfläche und reduzierte den Eisenexport. Zellkultur, einschließlich menschlicher HEK293-Zellen.",
+        "quelle": {
+          "werk": "Hepcidin regulates cellular iron efflux by binding to ferroportin and inducing its internalization.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisen ins Blut weitergeben“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15514116/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000584"
+      },
+      {
+        "label": "Eisen zur Blutbildung liefern · Erythroblast",
+        "rolle": "TF (P02787), TFRC (P02786). Isolierte menschliche Erythroblasten nahmen mit Eisen beladenes Transferrin auf. Der Versuch verglich Gruppen mit unterschiedlichen Eisen- und Entzündungszuständen. Transferrin (TF) bindet Transferrinrezeptor 1 (TFRC) und gelangt über Endozytose in die Zelle. Die Aufnahme von Transferrineisen wurde an menschlichen Erythroblasten mit Tracern gemessen.",
+        "quelle": {
+          "werk": "Competitive advantage of diferric transferrin in delivering iron to reticulocytes.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisen zur Blutbildung liefern“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6572005/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000769"
+      },
+      {
+        "label": "Eisen aus Erythrozyten zurückgewinnen · Makrophage",
+        "rolle": "FTH1 (P02794), SLC40A1 (Q9NP59). In vitro ging Eisen aus aufgenommenen menschlichen Erythrozyten in das Ferritin menschlicher Monozyten über. Eisenexport aus menschlichen Makrophagen hängt von Ferroportin ab. Ferritin mit FTH1 kann Eisen speichern. Ferroportin (SLC40A1) steht für den Exportweg. Die Befunde stammen aus Versuchen mit isolierten menschlichen Monozyten und kultivierten Makrophagen.",
+        "quelle": {
+          "werk": "Human macrophage ferroportin biology and the basis for the ferroportin disease.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisen aus Erythrozyten zurückgewinnen“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28027576/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000235"
+      },
+      {
+        "label": "Eisenfreisetzung bremsen · Hepatozyt",
+        "rolle": "HAMP (P81172), SLC40A1 (Q9NP59), ERFE (Q4G0M1). Hepatozyten bilden Hepcidin. Erythroblasten können unter gesteigerter Erythropoese Erythroferron als Gegensignal abgeben. Hepcidin (HAMP) bindet Ferroportin und fördert dessen Internalisation in Zellkultur. Erythroferron (ERFE) dämpfte im Mausmodell nach Blutverlust die Hepcidinbildung. Beim Menschen wurde nach oraler Eisengabe ein Hepcidinanstieg beobachtet.",
+        "quelle": {
+          "werk": "Hepcidin regulates cellular iron efflux by binding to ferroportin and inducing its internalization.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisenfreisetzung bremsen“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15514116/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000182"
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Zwölffingerdarm",
+        "ta2": "TA2:2944",
+        "ziel": "TA2:2944:M"
+      },
+      {
+        "label": "Zwölffingerdarm",
+        "ta2": "TA2:2945",
+        "ziel": "female:node:499"
+      },
+      {
+        "label": "Zwölffingerdarm",
+        "ta2": "TA2:2948",
+        "ziel": "female:node:501"
+      },
+      {
+        "label": "Zwölffingerdarm",
+        "ta2": "TA2:2951",
+        "ziel": "female:node:503"
+      },
+      {
+        "label": "Zwölffingerdarm",
+        "ta2": "TA2:2950",
+        "ziel": "female:node:504"
+      },
+      {
+        "label": "Leber",
+        "ta2": "TA2:3023",
+        "ziel": "TA2:3023:M"
+      },
+      {
+        "label": "Leber",
+        "ta2": "TA2:3030",
+        "ziel": "female:node:529"
+      },
+      {
+        "label": "Milz",
+        "ta2": "TA2:5163",
+        "ziel": "female:node:945"
+      },
+      {
+        "label": "Milz",
+        "ta2": "TA2:5160",
+        "ziel": "female:node:946"
+      },
+      {
+        "label": "Milz",
+        "ta2": "TA2:5164",
+        "ziel": "female:node:947"
+      },
+      {
+        "label": "Milz",
+        "ta2": "TA2:5170",
+        "ziel": "female:node:948"
+      },
+      {
+        "label": "Milz",
+        "ta2": "TA2:5162",
+        "ziel": "female:node:949"
+      }
+    ]
+  },
+  "regelkreise": [
+    {
+      "label": "Molekülkette · Nicht-Häm-Eisen aufnehmen · Enterozyt",
+      "signalweg": "SLC11A2 (P49281). Enterozyten lassen zweiwertiges Eisen über die apikale Membran eintreten. DMT1 (SLC11A2) transportiert Fe²⁺. Bei Mäusen mit intestinalem Verlust des Transporters war die Aufnahme von Nicht-Häm-Eisen stark beeinträchtigt.",
+      "quelle": {
+        "werk": "Slc11a2 is required for intestinal iron absorption and erythropoiesis but dispensable in placenta and liver.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Nicht-Häm-Eisen aufnehmen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15849611/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Eisen ins Blut weitergeben · Enterozyt",
+      "signalweg": "SLC40A1 (Q9NP59). Enterozyten geben Eisen über ihre basolaterale Membran ab. Subzelluläre Membranen sind kein Figurenmesh. Ferroportin (SLC40A1) vermittelt den Export. In Zellkultur verringerte Hepcidinbindung die Ferroportinmenge an der Oberfläche und reduzierte den Eisenexport. Zellkultur, einschließlich menschlicher HEK293-Zellen.",
+      "quelle": {
+        "werk": "Hepcidin regulates cellular iron efflux by binding to ferroportin and inducing its internalization.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisen ins Blut weitergeben“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15514116/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Eisen zur Blutbildung liefern · Erythroblast",
+      "signalweg": "TF (P02787), TFRC (P02786). Isolierte menschliche Erythroblasten nahmen mit Eisen beladenes Transferrin auf. Der Versuch verglich Gruppen mit unterschiedlichen Eisen- und Entzündungszuständen. Transferrin (TF) bindet Transferrinrezeptor 1 (TFRC) und gelangt über Endozytose in die Zelle. Die Aufnahme von Transferrineisen wurde an menschlichen Erythroblasten mit Tracern gemessen.",
+      "quelle": {
+        "werk": "Competitive advantage of diferric transferrin in delivering iron to reticulocytes.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisen zur Blutbildung liefern“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6572005/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Eisen aus Erythrozyten zurückgewinnen · Makrophage",
+      "signalweg": "FTH1 (P02794), SLC40A1 (Q9NP59). In vitro ging Eisen aus aufgenommenen menschlichen Erythrozyten in das Ferritin menschlicher Monozyten über. Eisenexport aus menschlichen Makrophagen hängt von Ferroportin ab. Ferritin mit FTH1 kann Eisen speichern. Ferroportin (SLC40A1) steht für den Exportweg. Die Befunde stammen aus Versuchen mit isolierten menschlichen Monozyten und kultivierten Makrophagen.",
+      "quelle": {
+        "werk": "Human macrophage ferroportin biology and the basis for the ferroportin disease.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisen aus Erythrozyten zurückgewinnen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28027576/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Eisenfreisetzung bremsen · Hepatozyt",
+      "signalweg": "HAMP (P81172), SLC40A1 (Q9NP59), ERFE (Q4G0M1). Hepatozyten bilden Hepcidin. Erythroblasten können unter gesteigerter Erythropoese Erythroferron als Gegensignal abgeben. Hepcidin (HAMP) bindet Ferroportin und fördert dessen Internalisation in Zellkultur. Erythroferron (ERFE) dämpfte im Mausmodell nach Blutverlust die Hepcidinbildung. Beim Menschen wurde nach oraler Eisengabe ein Hepcidinanstieg beobachtet.",
+      "quelle": {
+        "werk": "Hepcidin regulates cellular iron efflux by binding to ferroportin and inducing its internalization.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Eisenfreisetzung bremsen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15514116/",
+        "abrufdatum": "2026-12-27"
+      }
+    }
+  ]
+}

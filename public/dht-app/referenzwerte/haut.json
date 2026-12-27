@@ -1,0 +1,84 @@
+{
+  "id": "haut",
+  "label": "Haut und Hautanhangsgebilde",
+  "einordnung": "Die Epidermis begrenzt den passiven Wasserverlust. Ekkrine Drüsen ermöglichen bei Wärmebelastung die Verdunstungskühlung. Haarfollikel wechseln lokal zwischen Wachstum, Rückbildung und Ruhe.",
+  "messwerte": [
+    {
+      "id": "tewl-unterarm",
+      "label": "Transepidermaler Wasserverlust am volaren Unterarm",
+      "einheit": "g/(m²·h)",
+      "bereich": {
+        "min": 6.75,
+        "max": 12.63,
+        "bezug": "Publizierter Mittelwert ± eine Standardabweichung als beschreibender Bereich der gesunden Studienteilnehmenden im Alter von 20 bis 40 Jahren; lokaler Wert am volaren Unterarm."
+      },
+      "struktur_ids": [
+        "geohaut:f324264a639af52a",
+        "geohaut:17bf4bea0a9ee08c",
+        "female:node:2"
+      ],
+      "quelle": {
+        "werk": "Espinosa-Rueda et al., European Journal of Dermatology (2021), Cutaneous homeostasis and epidermal barrier function in a young healthy Caucasian population",
+        "fundstelle": "Abstract, volar forearms; Grenzen aus Mittelwert ± Standardabweichung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34001469/"
+      },
+      "normalwert": 9.69
+    },
+    {
+      "id": "kopfhaar-telogen",
+      "label": "Dauer der Ruhephase des Kopfhaarzyklus",
+      "einheit": "Monate",
+      "bereich": {
+        "min": 2,
+        "max": 4,
+        "bezug": "Im Lehrbuch angegebene typische Dauer pro Haarfollikel. Der Bereich bezieht sich auf die Ruhephase des Follikels."
+      },
+      "struktur_ids": [
+        "geohaut:1c8d9ad40a2e3bc9"
+      ],
+      "quelle": {
+        "werk": "Betts et al., OpenStax Anatomy and Physiology, 2. Auflage (2022)",
+        "fundstelle": "Abschnitt 5.2, Hair Growth, Telogenphase",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin"
+      }
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "barriere-reparatur",
+      "label": "Wiederherstellung der epidermalen Wasserbarriere",
+      "reiz": "Eine akute Störung der Hornschicht erhöht den transepidermalen Wasserfluss und senkt lokal das extrazelluläre Calcium in oberen Epidermisschichten.",
+      "rezeptor": "Calciumsensitive Sekretionsregulation der Keratinozyten im Stratum granulosum.",
+      "signalweg": "Die Abnahme des lokalen extrazellulären Calciums fördert die Exozytose von Lamellarkörperchen und damit die Freisetzung von Lipiden und lipidverarbeitenden Enzymen.",
+      "antwort": "Die Lipide tragen zum Wiederaufbau der lamellären Barriere zwischen den Hornzellen bei.",
+      "rueckkopplung": "Die wiederhergestellte Barriere senkt den Wasserverlust. Die Calciumkopplung wurde insbesondere im Mausmodell experimentell belegt.",
+      "struktur_ids": [
+        "female:node:2"
+      ],
+      "quelle": {
+        "werk": "Menon et al., Cell and Tissue Research (1992), Localization of calcium in murine epidermis following disruption and repair of the permeability barrier",
+        "fundstelle": "Abstract, Calciumverteilung und Lamellarkörperchen nach experimenteller Barrierestörung",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1486603/"
+      }
+    },
+    {
+      "id": "thermisches-schwitzen",
+      "label": "Thermoregulation durch ekkrines Schwitzen",
+      "reiz": "Die Körperkerntemperatur steigt. Auch wärmere Haut kann die Antwort verstärken.",
+      "rezeptor": "Zentrale und periphere Thermorezeptoren; muskarinische Rezeptoren an ekkrinen Drüsen als nachgeschaltete Zielrezeptoren.",
+      "signalweg": "Präoptische hypothalamische Integration → sympathische cholinerge Fasern → Acetylcholin an muskarinischen Rezeptoren → Anstieg des intrazellulären Calciums in sekretorischen Zellen.",
+      "antwort": "Ekkrine Drüsen bilden Schweiß. Seine Verdunstung entzieht der Haut Wärme.",
+      "rueckkopplung": "Die erhöhte Wärmeabgabe wirkt dem Anstieg der Körpertemperatur entgegen.",
+      "struktur_ids": [
+        "georest:95ee49ea7637be5b",
+        "female:node:355",
+        "female:node:2"
+      ],
+      "quelle": {
+        "werk": "Cramer et al., Physiological Reviews (2022), Human temperature regulation under heat stress in health, disease, and injury",
+        "fundstelle": "Abschnitte zu Thermorezeptoren und ekkriner Schweißsekretion",
+        "url": "https://doi.org/10.1152/physrev.00047.2021"
+      }
+    }
+  ]
+}

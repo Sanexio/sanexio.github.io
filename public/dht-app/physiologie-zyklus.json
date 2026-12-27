@@ -42,6 +42,20 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/4650663/",
       "abrufdatum": "2026-12-26",
       "spezies": "Mensch"
+    },
+    {
+      "werk": "WHO Task Force (1980), Temporal relationships between ovulation and defined changes in circulating hormones. I. Probit analysis",
+      "fundstelle": "Abstract, mediane Zeit vom Plasma-LH-Gipfel bis zur Ovulation · 177 Frauen, periovulatorische Hormonmessungen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6775535/",
+      "abrufdatum": "2026-12-27",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Roos et al. (2015), Monitoring the menstrual cycle: Comparison of urinary and serum reproductive hormones referenced to true ovulation",
+      "fundstelle": "Abstract, cohort and results · 40 Frauen von 18–40 Jahren ohne bekannte Subfertilität, je ein Zyklus.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26018113/",
+      "abrufdatum": "2026-12-27",
+      "spezies": "Mensch"
     }
   ],
   "rueckwirkung": [
@@ -816,5 +830,127 @@
       }
     ],
     "regler": "progesterone"
-  }
+  },
+  "messwerte": [
+    {
+      "id": "lh_bis_eisprung",
+      "label": "Medianes Intervall vom Plasma-LH-Gipfel bis zur Ovulation",
+      "einheit": "h",
+      "beispiel": 16.5,
+      "quelle": {
+        "werk": "WHO Task Force (1980), Temporal relationships between ovulation and defined changes in circulating hormones. I. Probit analysis",
+        "fundstelle": "Abstract, mediane Zeit vom Plasma-LH-Gipfel bis zur Ovulation · 177 Frauen, periovulatorische Hormonmessungen.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6775535/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 16.5,
+        "max": 16.5,
+        "bezug": "Probit-Schätzung, WHO-Kohorte.",
+        "art": "studie"
+      }
+    },
+    {
+      "id": "zyklusdauer",
+      "label": "Mediane Zyklusdauer",
+      "einheit": "Tage",
+      "beispiel": 27,
+      "quelle": {
+        "werk": "Roos et al. (2015), Monitoring the menstrual cycle: Comparison of urinary and serum reproductive hormones referenced to true ovulation",
+        "fundstelle": "Abstract, cohort and results · 40 Frauen von 18–40 Jahren ohne bekannte Subfertilität, je ein Zyklus.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26018113/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 27,
+        "max": 27,
+        "bezug": "Prospektive Kohorte von Roos et al.",
+        "art": "studie"
+      }
+    },
+    {
+      "id": "ovulationstag",
+      "label": "Medianer Ovulationstag",
+      "einheit": "Tag",
+      "beispiel": 15,
+      "quelle": {
+        "werk": "Roos et al. (2015), Monitoring the menstrual cycle: Comparison of urinary and serum reproductive hormones referenced to true ovulation",
+        "fundstelle": "Abstract, cohort and results · 40 Frauen von 18–40 Jahren ohne bekannte Subfertilität, je ein Zyklus.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26018113/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 15,
+        "max": 15,
+        "bezug": "Dieselbe Kohorte, transvaginaler Ultraschall.",
+        "art": "studie"
+      }
+    }
+  ],
+  "formel": "Zeitbezug des LH-Gipfels: Ovulation = 0 h. Lutealphasendauer = Zyklusdauer − Ovulationstag.",
+  "ergebnisse": [
+    {
+      "id": "lh_relativ",
+      "label": "Plasma-LH-Gipfel relativ zur Ovulation",
+      "einheit": "h",
+      "beispiel": -16.5,
+      "quelle": {
+        "werk": "WHO Task Force (1980), Temporal relationships between ovulation and defined changes in circulating hormones. I. Probit analysis",
+        "fundstelle": "Abstract, mediane Zeit vom Plasma-LH-Gipfel bis zur Ovulation · 177 Frauen, periovulatorische Hormonmessungen.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6775535/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": -16.5,
+        "max": -16.5,
+        "bezug": "Arbeitspunkt des Modells · Ovulation als Zeitnullpunkt. Mediane Schätzung aus der WHO-Kohorte.",
+        "art": "abgeleitet"
+      }
+    },
+    {
+      "id": "lutealdauer",
+      "label": "Lutealphasendauer aus den Kohortenmedianen",
+      "einheit": "Tage",
+      "beispiel": 12,
+      "quelle": {
+        "werk": "Roos et al. (2015), Monitoring the menstrual cycle: Comparison of urinary and serum reproductive hormones referenced to true ovulation",
+        "fundstelle": "Abstract, cohort and results · 40 Frauen von 18–40 Jahren ohne bekannte Subfertilität, je ein Zyklus.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26018113/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      },
+      "bereich": {
+        "min": 12,
+        "max": 12,
+        "bezug": "Arbeitspunkt des Modells · Differenz der beiden Mediane. Individuelle Zykluszeiten und der Median der Einzeldifferenzen können abweichen.",
+        "art": "abgeleitet"
+      }
+    }
+  ],
+  "rechenweg": [
+    {
+      "formel": "lh_relativ = -lh_bis_eisprung",
+      "quelle": {
+        "werk": "WHO Task Force (1980), Temporal relationships between ovulation and defined changes in circulating hormones. I. Probit analysis",
+        "fundstelle": "Abstract, mediane Zeit vom Plasma-LH-Gipfel bis zur Ovulation · 177 Frauen, periovulatorische Hormonmessungen.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6775535/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      }
+    },
+    {
+      "formel": "lutealdauer = zyklusdauer - ovulationstag",
+      "quelle": {
+        "werk": "Roos et al. (2015), Monitoring the menstrual cycle: Comparison of urinary and serum reproductive hormones referenced to true ovulation",
+        "fundstelle": "Abstract, cohort and results · 40 Frauen von 18–40 Jahren ohne bekannte Subfertilität, je ein Zyklus.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26018113/",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Mensch"
+      }
+    }
+  ]
 }

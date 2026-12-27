@@ -1,0 +1,54 @@
+{
+  "id": "nebennierenrinden-parenchym",
+  "titel": "Parenchym der Nebennierenrinde",
+  "grundgewebe": "epithel",
+  "bauplan": [
+    "Unter der Kapsel folgen Zona glomerulosa, Zona fasciculata und Zona reticularis. Das Mark liegt im Inneren."
+  ],
+  "organe": [
+    {
+      "id": "TA2:3874:L",
+      "name": "Nebenniere links"
+    },
+    {
+      "id": "TA2:3874:R",
+      "name": "Nebenniere rechts"
+    }
+  ],
+  "zellen": [
+    {
+      "kandidat": "nebennierenrinde.json",
+      "id": "zg",
+      "name": "Steroidogene Zelle der Zona glomerulosa"
+    },
+    {
+      "kandidat": "nebennierenrinde.json",
+      "id": "zf",
+      "name": "Steroidogene Zelle der Zona fasciculata"
+    },
+    {
+      "kandidat": "nebennierenrinde-zona-reticularis-zelle.json",
+      "id": "nebennierenrinde-zona-reticularis-zelle",
+      "name": "Steroidogene Zelle der Zona reticularis"
+    }
+  ],
+  "praeparate": [
+    {
+      "id": "nebenniere-rindenzonen",
+      "sha256": "ed20c9117797ac9acb44e7a141662bf471914ce7836c25ad61bf3f66a31017e8"
+    }
+  ],
+  "kennzahlen": [],
+  "beziehung": {
+    "name": "Humanbeleg",
+    "begruendung": "Der Humanbeleg beschreibt die Rindenzonen ultrastrukturell. Eine quantitative Zonenangabe bleibt offen."
+  },
+  "quellen": [
+    {
+      "werk": "Belloni et al. (1987)",
+      "fundstelle": "Abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3430652/",
+      "abruf": "2026-12-24"
+    }
+  ]
+}

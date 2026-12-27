@@ -1,0 +1,53 @@
+{
+  "id": "skelettmuskel",
+  "titel": "Skelettmuskel",
+  "grundgewebe": "muskel",
+  "bauplan": [
+    "Skelettmuskelfasern sind lange, vielkernige Zellen mit randständigen Kernen. Ihre Myofibrillen zeigen durch regelmäßig angeordnete Sarkomere eine Querstreifung. Die Fasergröße hängt unter anderem von Fasertyp und Probenort ab."
+  ],
+  "organe": [
+    {
+      "name": "Musculus vastus lateralis des Menschen",
+      "katalogIds": [
+        "kms2:muscle:2618:L",
+        "kms2:muscle:2618:R"
+      ]
+    }
+  ],
+  "zellen": [
+    {
+      "kandidat": "motorische-endplatte.json",
+      "id": "muskelfaser",
+      "name": "Skelettmuskelfaser",
+      "bezug": "Zellbeispiel für neuromuskuläre Übertragung"
+    }
+  ],
+  "praeparate": [
+    {
+      "id": "motorische-endplatte",
+      "sha256": "a8ab8e20069a4c856b5e97d190c0a968e530e934c06e37ccabd35a90e30f2117"
+    }
+  ],
+  "kennzahlen": [
+    {
+      "name": "Querschnittsfläche der Typ-II-Muskelfasern",
+      "einheit": "µm²",
+      "wert": 5372,
+      "quelle": {
+        "werk": "Does one biopsy cut it? Revisiting human muscle fiber type composition variability using repeated biopsies in the vastus lateralis and gastrocnemius medialis (2024)",
+        "fundstelle": "Tabelle 2, Musculus vastus lateralis, männliche Studiengruppe, Typ-II-Faserquerschnitt",
+        "url": "https://doi.org/10.1152/japplphysiol.00394.2024",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 4110,
+        "max": 6634,
+        "typ": "Mittelwert ± Standardabweichung"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Die Studie liefert hier eine deskriptive Kennzahl für den angegebenen Messort."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "skelettmuskulatur",
+  "label": "Skelettmuskulatur",
+  "einordnung": "Der Muskel entwickelt über motorische Einheiten Kraft. Muskelspindeln melden Änderungen der Länge an das Rückenmark. Die lokale Durchblutung passt sich bei Aktivität dem Stoffwechselbedarf an.",
+  "messwerte": [
+    {
+      "id": "vastus-schubmodul",
+      "label": "Schubmodul des entspannten Musculus vastus lateralis",
+      "einheit": "kPa",
+      "bereich": {
+        "min": 6.3,
+        "max": 12.9,
+        "bezug": "Mittelwert und beobachtete Min-Max-Spanne vor Ermüdung bei gesunden, körperlich aktiven Männern; Ultraschall-Scherwellenelastografie bei 90° Knieflexion."
+      },
+      "struktur_ids": [
+        "kms2:muscle:2618:L",
+        "kms2:muscle:2618:R"
+      ],
+      "quelle": {
+        "werk": "Siracusa et al., Frontiers in Physiology (2019), Resting Muscle Shear Modulus Measured With Ultrasound Shear-Wave Elastography",
+        "fundstelle": "Discussion, Resting Shear Elastic Modulus, Basiswerte",
+        "url": "https://doi.org/10.3389/fphys.2019.00626"
+      },
+      "normalwert": 9.3
+    }
+  ],
+  "regelkreise": [
+    {
+      "id": "muskeldehnungsreflex",
+      "label": "Muskeldehnungsreflex am Kniestrecker",
+      "reiz": "Ein kurzer Zug am Kniescheibenband dehnt den Quadrizeps.",
+      "rezeptor": "Primäre Endigungen der Muskelspindeln im Quadrizeps.",
+      "signalweg": "Ia-Afferenz im Nervus femoralis → monosynaptische Erregung der gleichseitigen Alpha-Motoneurone im Rückenmark → Acetylcholin an nikotinischen Rezeptoren der motorischen Endplatten. Eine Kollaterale hemmt die Antagonisten über ein Interneuron.",
+      "antwort": "Der Quadrizeps kontrahiert. Der Unterschenkel streckt sich.",
+      "rueckkopplung": "Die Kontraktion wirkt der Dehnung des Muskels entgegen.",
+      "struktur_ids": [
+        "kms2:ligament:2622:L",
+        "kms2:muscle:2618:L",
+        "za-7c17d5e5c5b45b69",
+        "nerven:rueckenmark"
+      ],
+      "quelle": {
+        "werk": "Purves et al., Neuroscience, 2. Auflage (2001)",
+        "fundstelle": "The Spinal Cord Circuitry Underlying Muscle Stretch Reflexes",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK10809/"
+      }
+    },
+    {
+      "id": "arbeitshyperaemie",
+      "label": "Lokale Arbeitshyperämie",
+      "reiz": "Kontrahierende Muskelfasern verändern das interstitielle Milieu, unter anderem durch vorübergehenden Kaliumausstrom.",
+      "rezeptor": "Kaliumempfindliche einwärtsgleichrichtende Kaliumkanäle der Gefäßwand als einer von mehreren Signalwegen.",
+      "signalweg": "Moderater Anstieg des extrazellulären Kaliums → Aktivierung der Kaliumkanäle → Hyperpolarisation der Gefäßmuskulatur → geringere Aktivität spannungsabhängiger Calciumkanäle.",
+      "antwort": "Arteriolen im aktiven Muskel erweitern sich. Die perfusionsabhängige Sauerstoffzufuhr nimmt zu.",
+      "rueckkopplung": "Die erhöhte Perfusion unterstützt die Versorgung und den Abtransport lokal freigesetzter Stoffe. Mehrere parallele Mechanismen tragen zur Hyperämie bei.",
+      "struktur_ids": [
+        "kms2:muscle:2618:L",
+        "gefaesse:56"
+      ],
+      "quelle": {
+        "werk": "Korthuis, Skeletal Muscle Circulation, 1. Auflage (2011)",
+        "fundstelle": "Exercise Hyperemia and Regulation of Tissue Oxygenation During Muscular Activity, Kalium als lokaler Mediator",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK57139/"
+      }
+    }
+  ]
+}

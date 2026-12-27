@@ -32,6 +32,7 @@ function element(tag, text) {
 
 function sourceLink(source, label = 'Beleg') {
   const link = element('a', label);
+  link.dataset.hilfe = 'quelle';
   link.href = source.url;
   link.title = source.title + ' · ' + source.locator;
   link.target = '_blank';
@@ -50,18 +51,23 @@ export function mountAnatomyPanel(host, reveal) {
       host.dataset.figure = figure;
       host.hidden = false;
       const chooser = element('select');
+      chooser.dataset.hilfe = 'struktur-frage';
       const label = element('label', 'Struktur ');
       label.append(chooser);
       const info = element('div');
       const note = element('p', content.scope);
       const questions = element('details');
-      questions.append(element('summary', 'Lernfragen'));
+      const summary = element('summary', 'Lernfragen');
+      summary.dataset.hilfe = 'aufklappen';
+      questions.append(summary);
       for (const question of content.questions) {
         const row = element('details');
         row.dataset.level = question.stufe;
         const answer = element('p', question.antwort + ' ');
         answer.append(sourceLink(content.sources[question.source]));
-        row.append(element('summary', question.frage + ' · ' + question.stufe), answer);
+        const summary = element('summary', question.frage + ' · ' + question.stufe);
+        summary.dataset.hilfe = 'aufklappen';
+        row.append(summary, answer);
         questions.append(row);
       }
 
@@ -77,6 +83,7 @@ export function mountAnatomyPanel(host, reveal) {
         for (const relation of item.topography) {
           const row = element('li');
           const button = element('button', layerNames[relation.layer]);
+          button.dataset.hilfe = 'struktur-ebene';
           button.type = 'button';
           button.setAttribute('aria-controls', 'view');
           button.addEventListener('click', () => reveal(id, relation.layer, relation.mesh ? [relation.mesh] : [], item.id));
@@ -94,6 +101,7 @@ export function mountAnatomyPanel(host, reveal) {
         const model = item.models?.find(entry => entry.figure === figure);
         if (model) {
           const button = element('button', 'In 3D zeigen');
+          button.dataset.hilfe = 'struktur-3d';
           button.type = 'button';
           button.setAttribute('aria-controls', 'view');
           button.addEventListener('click', () => reveal(id, model.layer, model.meshes, item.id));

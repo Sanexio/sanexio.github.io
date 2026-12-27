@@ -1,5 +1,12 @@
 [
   {
+    "id": "TA2:1068:M",
+    "latein": "Vertebra lumbalis",
+    "namen": [
+      "Lendenwirbel L6 (anatomische Variante)"
+    ]
+  },
+  {
     "id": "TA2:2780:M",
     "latein": "Palatum molle",
     "namen": [
@@ -805,7 +812,7 @@
   },
   {
     "id": "TA2:3757:M",
-    "latein": "Omentum maius",
+    "latein": "Omentum majus",
     "namen": [
       "Greater omentum",
       "großes Netz"
@@ -912,7 +919,7 @@
   },
   {
     "id": "org1:organ:spleen",
-    "latein": "Lien",
+    "latein": "Splen",
     "namen": [
       "Milz"
     ]
@@ -929,6 +936,102 @@
     "latein": "Intestinum crassum",
     "namen": [
       "Dickdarm"
+    ]
+  },
+  {
+    "id": "TA2:6798:L",
+    "latein": "Lens",
+    "namen": [
+      "Augenlinse links",
+      "Lens.l"
+    ]
+  },
+  {
+    "id": "TA2:6798:R",
+    "latein": "Lens",
+    "namen": [
+      "Augenlinse rechts",
+      "Lens.r"
+    ]
+  },
+  {
+    "id": "ohr:TA2:6870:L",
+    "latein": "Membrana tympanica",
+    "namen": [
+      "Trommelfell links",
+      "Tympanic membrane.l"
+    ]
+  },
+  {
+    "id": "ohr:TA2:6870:R",
+    "latein": "Membrana tympanica",
+    "namen": [
+      "Trommelfell rechts",
+      "Tympanic membrane.r"
+    ]
+  },
+  {
+    "id": "ohr:TA2:881:L",
+    "latein": "Malleus",
+    "namen": [
+      "Hammer links",
+      "Malleus.l"
+    ]
+  },
+  {
+    "id": "ohr:TA2:881:R",
+    "latein": "Malleus",
+    "namen": [
+      "Hammer rechts",
+      "Malleus.r"
+    ]
+  },
+  {
+    "id": "ohr:TA2:888:L",
+    "latein": "Incus",
+    "namen": [
+      "Amboss links",
+      "Incus.l"
+    ]
+  },
+  {
+    "id": "ohr:TA2:888:R",
+    "latein": "Incus",
+    "namen": [
+      "Amboss rechts",
+      "Incus.r"
+    ]
+  },
+  {
+    "id": "ohr:TA2:895:L",
+    "latein": "Stapes",
+    "namen": [
+      "Steigbügel links",
+      "Stapes.l"
+    ]
+  },
+  {
+    "id": "ohr:TA2:895:R",
+    "latein": "Stapes",
+    "namen": [
+      "Steigbügel rechts",
+      "Stapes.r"
+    ]
+  },
+  {
+    "id": "ohr:TA2:6964:L",
+    "latein": "Cochlea",
+    "namen": [
+      "Schnecke links",
+      "Cochlea.l"
+    ]
+  },
+  {
+    "id": "ohr:TA2:6964:R",
+    "latein": "Cochlea",
+    "namen": [
+      "Schnecke rechts",
+      "Cochlea.r"
     ]
   }
 ]

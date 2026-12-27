@@ -565,6 +565,22 @@
         }
       }
     ],
-    "regler": "conductance"
+    "regler": "conductance",
+    "materialbindung": {
+      "hoch": [
+        "alphafold-q8tdi8",
+        "alphafold-p58743",
+        "alphafold-p63261",
+        "alphafold-q9h251",
+        "alphafold-q96qu1"
+      ],
+      "tief": [
+        "alphafold-q8tdi8",
+        "alphafold-p58743",
+        "alphafold-p63261",
+        "alphafold-q9h251",
+        "alphafold-q96qu1"
+      ]
+    }
   }
 }

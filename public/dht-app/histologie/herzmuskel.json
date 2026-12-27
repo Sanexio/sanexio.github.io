@@ -9,7 +9,75 @@
   "organe": [
     {
       "id": "FMA7264",
-      "name": "Oberer Papillarmuskel der linken Herzkammer"
+      "name": "Oberer Papillarmuskel der linken Herzkammer",
+      "katalogIds": [
+        "anat9:papillary-left-anterior",
+        "female:node:681"
+      ]
+    },
+    {
+      "id": "female:node:682",
+      "name": "Anterolateraler Kopf des oberen Papillarmuskels der linken Herzkammer",
+      "katalogIds": [
+        "female:node:682"
+      ],
+      "bezug": "Arbeitsmyokard der Herzwand beziehungsweise der Papillarmuskeln."
+    },
+    {
+      "id": "female:node:683",
+      "name": "Musculus papillaris septalis ventriculi dextri",
+      "katalogIds": [
+        "female:node:683"
+      ],
+      "bezug": "Arbeitsmyokard der Herzwand beziehungsweise der Papillarmuskeln."
+    },
+    {
+      "id": "female:node:684",
+      "name": "Musculus papillaris inferior ventriculi dextri",
+      "katalogIds": [
+        "female:node:684"
+      ],
+      "bezug": "Arbeitsmyokard der Herzwand beziehungsweise der Papillarmuskeln."
+    },
+    {
+      "id": "female:node:685",
+      "name": "Posteromedialer Kopf des unteren Papillarmuskels der linken Herzkammer",
+      "katalogIds": [
+        "female:node:685"
+      ],
+      "bezug": "Arbeitsmyokard der Herzwand beziehungsweise der Papillarmuskeln."
+    },
+    {
+      "id": "geoorg-4594f829c3727756",
+      "name": "Musculus papillaris anterior ventriculi dextri",
+      "katalogIds": [
+        "geoorg-4594f829c3727756"
+      ],
+      "bezug": "Arbeitsmyokard der Herzwand beziehungsweise der Papillarmuskeln."
+    },
+    {
+      "id": "geoorg-4eb83028e6764e5b",
+      "name": "Musculus papillaris inferior ventriculi sinistri",
+      "katalogIds": [
+        "geoorg-4eb83028e6764e5b"
+      ],
+      "bezug": "Arbeitsmyokard der Herzwand beziehungsweise der Papillarmuskeln."
+    },
+    {
+      "id": "geoorg-e2bf488a2dc5267e",
+      "name": "Musculus papillaris inferior ventriculi dextri",
+      "katalogIds": [
+        "geoorg-e2bf488a2dc5267e"
+      ],
+      "bezug": "Arbeitsmyokard der Herzwand beziehungsweise der Papillarmuskeln."
+    },
+    {
+      "id": "geoorg-ed9f8d75302870a2",
+      "name": "Musculus papillaris septalis ventriculi dextri",
+      "katalogIds": [
+        "geoorg-ed9f8d75302870a2"
+      ],
+      "bezug": "Arbeitsmyokard der Herzwand beziehungsweise der Papillarmuskeln."
     }
   ],
   "zellen": [

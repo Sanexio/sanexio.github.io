@@ -1,3 +1,4 @@
+import { physiologyResponses } from './physiologie-regelkreise.js';
 import { calculate, fachansichten, rechenketten } from './native-rechenketten.js';
 import { molekulareRechnungen } from './molekulare-rechenketten.js';
 import { mountPhysiologyTopic } from './physiologie-fachansicht.js';
@@ -53,7 +54,36 @@ for (const id of festeMolekularkarten) {
   fachansichten.set(id, mountPhysiologyTopic);
 }
 
+export const referenzwertThemen = {
+  'bindegewebe-faszien': 'Bindegewebe, Sehnen und Faszien',
+  endokrin: 'Endokrine Organe',
+  'fortpflanzung-maennlich': 'Männliche Fortpflanzung',
+  haut: 'Haut und Hautanhangsgebilde',
+  'leber-galle-pankreas': 'Leber, Galle und exokrines Pankreas',
+  skelett: 'Skelett und Knochenumbau',
+  skelettmuskulatur: 'Skelettmuskulatur',
+  verdauung: 'Verdauungstrakt',
+};
+for (const id of Object.keys(referenzwertThemen)) {
+  rechenketten.push(id);
+  fachansichten.set(id, mountPhysiologyTopic);
+}
+
 export const fachthemen = {
+  "wachstumshormon": "Wachstumshormon und IGF-1",
+  "hunger-saettigung": "Hunger und Sättigung",
+  "vegetatives-nervensystem": "Vegetatives Nervensystem",
+  "auge-mittelohr": "Akkommodation, Pupillenreflex und Mittelohr",
+  "eisenhaushalt": "Eisenhaushalt",
+  glukagon: 'Glukagon und Gegenregulation',
+  befruchtung: 'Befruchtung und frühe Schwangerschaft',
+  'verdauung-fett-eiweiss': 'Magensäure, Pankreas sowie Fett- und Eiweißverdauung',
+  leberstoffwechsel: 'Leberstoffwechsel zwischen Mahlzeit und Fasten',
+  'erworbene-immunantwort': 'Erworbene Immunantwort und Komplement',
+  'henle-gegenstrom': 'Henle-Schleife und Gegenstromprinzip',
+  atemregelung: 'Atemregelung durch Chemorezeptoren',
+  raas: 'Renin-Angiotensin-Aldosteron-System',
+  baroreflex: 'Blutdruckregelung durch den Barorezeptorreflex',
   beruehrung: 'Berührung und sensomotorische Greifregelung',
   geburt: 'Geburt und Wehenregelung',
   gehirn: 'Gehirn und Nervensystem',
@@ -113,7 +143,15 @@ export async function loadPhysiologyModels(mode, load) {
   const spezial = Object.hasOwn(spezialmodelle, mode) ? spezialmodelle[mode] : [];
   const ids = spezial.length ? spezial : (rechenmodus || fachmodus ? [mode] : []);
   const modelle = await Promise.all(ids.map(async id => {
-    const model = await load('./physiologie-' + id + '.json');
+    let directory = './physiologie-';
+    if (Object.hasOwn(physiologyResponses, id)) directory = './rechenmodelle/';
+    if (Object.hasOwn(referenzwertThemen, id)) directory = './referenzwerte/';
+    const model = await load(directory + id + '.json');
+    if (Object.hasOwn(referenzwertThemen, id)) {
+      model.strukturverweise = Object.fromEntries(
+        [...model.messwerte, ...model.regelkreise].map(row => [row.label, row.struktur_ids]),
+      );
+    }
     if (model.id !== (id === 'puls' ? 'pulswelle' : id)) {
       throw new Error('Physiologie-Datensatz passt nicht zum Modus ' + mode);
     }

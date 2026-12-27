@@ -26,6 +26,11 @@ export const zellwahl = [
     "astrozyt"
   ],
   [
+    "atemwegs-basalzelle",
+    "Basalzelle des Atemwegs-Flimmerepithels",
+    "atemwegs-basalzelle"
+  ],
+  [
     "atrialer-arbeitskardiomyozyt",
     "Vorhofmyokard · Arbeitskardiomyozyt",
     "atrialer-arbeitskardiomyozyt"
@@ -34,6 +39,11 @@ export const zellwahl = [
     "av-knoten-zelle",
     "Herz · AV-Knotenzelle",
     "av-knoten-zelle"
+  ],
+  [
+    "av-knotenzelle",
+    "AV-Knotenzelle",
+    "av-knotenzelle"
   ],
   [
     "basophiler-granulozyt",
@@ -121,6 +131,11 @@ export const zellwahl = [
     "endometrium-druesenzelle"
   ],
   [
+    "endometrium-epithelzelle",
+    "Epithelzelle des Endometriums (proliferative Phase)",
+    "endometrium-epithelzelle"
+  ],
+  [
     "endozervix-sekretzelle",
     "Sekretorische Epithelzelle der Endozervix",
     "endozervix-sekretzelle"
@@ -144,6 +159,11 @@ export const zellwahl = [
     "epidermale-merkel-zelle",
     "Haut · Merkel-Zelle",
     "epidermale-merkel-zelle"
+  ],
+  [
+    "epidermaler-keratinozyt",
+    "Epidermaler Keratinozyt",
+    "epidermaler-keratinozyt"
   ],
   [
     "epidermis-basale-keratinozyt",
@@ -236,6 +256,11 @@ export const zellwahl = [
     "iris-sphinkter-myozyt"
   ],
   [
+    "kardiale-purkinje-faser",
+    "Kardiale Purkinje-Faser",
+    "kardiale-purkinje-faser"
+  ],
+  [
     "kardiale-purkinje-faserzelle",
     "Herz · Purkinje-Faserzelle",
     "kardiale-purkinje-faserzelle"
@@ -286,6 +311,11 @@ export const zellwahl = [
     "hepatozyt"
   ],
   [
+    "leydig-zelle",
+    "Adulte Leydig-Zelle des Hodens",
+    "leydig-zelle"
+  ],
+  [
     "linsenfaserzelle",
     "Linsenfaserzelle",
     "linsenfaserzelle"
@@ -304,6 +334,11 @@ export const zellwahl = [
     "lymphknoten-keimzentrums-b-zelle",
     "Lymphknoten · Keimzentrums-B-Zelle",
     "lymphknoten-keimzentrums-b-zelle"
+  ],
+  [
+    "lymphknoten-retikulumzelle",
+    "Fibroblastische Retikulumzelle der menschlichen Lymphknoten-T-Zell-Zone",
+    "lymphknoten-retikulumzelle"
   ],
   [
     "magen-belegzelle",
@@ -329,6 +364,11 @@ export const zellwahl = [
     "melanozyt",
     "Epidermaler Melanozyt",
     "melanozyt"
+  ],
+  [
+    "meniskus-fibrochondrozyt",
+    "Fibrochondrozyt des menschlichen Meniskus",
+    "meniskus-fibrochondrozyt"
   ],
   [
     "mikrovaskulaerer-perizyt",
@@ -376,6 +416,11 @@ export const zellwahl = [
     "zg"
   ],
   [
+    "nebennierenrinde-zona-reticularis-zelle",
+    "Steroidogene Zelle der Zona reticularis",
+    "nebennierenrinde-zona-reticularis-zelle"
+  ],
+  [
     "nebenschilddruese-hauptzelle",
     "Nebenschilddrüse – Hauptzelle",
     "hauptzelle"
@@ -411,6 +456,11 @@ export const zellwahl = [
     "oesophagus-ringmuskelzelle"
   ],
   [
+    "ovar-oozyte",
+    "Oozyte im Ovarialfollikel",
+    "ovar-oozyte"
+  ],
+  [
     "ovarialfollikel",
     "Ovarialfollikel – Granulosa und Theka",
     "granulosa"
@@ -419,6 +469,11 @@ export const zellwahl = [
     "pankreas-alphazelle",
     "Pankreatische Alphazelle",
     "pankreas-alphazelle"
+  ],
+  [
+    "pankreas-azinuszelle",
+    "Exokrine Pankreas-Azinuszelle",
+    "pankreas-azinuszelle"
   ],
   [
     "pankreas-betazelle",
@@ -514,6 +569,11 @@ export const zellwahl = [
     "schilddruese",
     "Schilddrüse · Follikelzelle und Iodidaufnahme",
     "thyreozyt"
+  ],
+  [
+    "schilddruesen-c-zelle",
+    "Parafollikuläre C-Zelle der Schilddrüse",
+    "schilddruesen-c-zelle"
   ],
   [
     "schlemmkanal-endothelzelle",
@@ -639,6 +699,11 @@ export const zellwahl = [
     "vestibulaere-haarzelle",
     "Vestibuläre Haarzelle der Otolithenorgane",
     "vestibulaere-haarzelle"
+  ],
+  [
+    "vorhofmuskelzelle",
+    "Vorhofmuskelzelle",
+    "vorhofmuskelzelle"
   ],
   [
     "wachstumsfugen-chondrozyt",

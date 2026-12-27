@@ -65,6 +65,13 @@
       "fundstelle": "Methoden zur Durchflusszytometrie und Tabelle 4, Lymphozyten im peripheren Blut",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12534013/",
       "abrufdatum": "2026-12-25"
+    },
+    {
+      "werk": "Molloi et al. (2023), Dynamic Contrast-enhanced CT Lymphangiography to Quantify Thoracic Duct Lymphatic Flow",
+      "fundstelle": "Tabelle 1, Spalte US Probe · 59 Basismessungen und 12 Messungen unter Angiotensin II in 11 narkotisierten Schweinen.",
+      "url": "https://doi.org/10.1148/radiol.230959",
+      "abrufdatum": "2026-12-27",
+      "spezies": "Schwein"
     }
   ],
   "messwerte": [
@@ -109,6 +116,46 @@
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12534013/"
       },
       "normalwert": 1339.6
+    },
+    {
+      "id": "lymph_basis",
+      "label": "Ductus-thoracicus-Fluss zu Beginn",
+      "einheit": "mL/min",
+      "beispiel": 2.5,
+      "quelle": {
+        "werk": "Molloi et al. (2023), Dynamic Contrast-enhanced CT Lymphangiography to Quantify Thoracic Duct Lymphatic Flow",
+        "fundstelle": "Tabelle 1, Spalte US Probe · 59 Basismessungen und 12 Messungen unter Angiotensin II in 11 narkotisierten Schweinen.",
+        "url": "https://doi.org/10.1148/radiol.230959",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Schwein"
+      },
+      "bereich": {
+        "min": 2.5,
+        "max": 2.5,
+        "bezug": "Mittelwert per Ultraschall-Flusssonde im Schweinemodell.",
+        "art": "studie"
+      },
+      "signifikante_stellen": 3
+    },
+    {
+      "id": "lymph_ang",
+      "label": "Ductus-thoracicus-Fluss unter Angiotensin II",
+      "einheit": "mL/min",
+      "beispiel": 3.2,
+      "quelle": {
+        "werk": "Molloi et al. (2023), Dynamic Contrast-enhanced CT Lymphangiography to Quantify Thoracic Duct Lymphatic Flow",
+        "fundstelle": "Tabelle 1, Spalte US Probe · 59 Basismessungen und 12 Messungen unter Angiotensin II in 11 narkotisierten Schweinen.",
+        "url": "https://doi.org/10.1148/radiol.230959",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Schwein"
+      },
+      "bereich": {
+        "min": 3.2,
+        "max": 3.2,
+        "bezug": "Mittelwert per Ultraschall-Flusssonde im Schweinemodell.",
+        "art": "studie"
+      },
+      "signifikante_stellen": 3
     }
   ],
   "regelkreise": [
@@ -437,5 +484,68 @@
         "ziel": "female:node:955"
       }
     ]
-  }
+  },
+  "formel": "Tagesvolumen = Fluss × 1440 min/Tag / 1000 mL/L. Relative Änderung = 100 × Flussdifferenz / Basisfluss.",
+  "ergebnisse": [
+    {
+      "id": "lymph_tag",
+      "label": "Auf 24 Stunden hochgerechnetes Basisvolumen",
+      "einheit": "L/Tag",
+      "beispiel": 3.6,
+      "quelle": {
+        "werk": "Molloi et al. (2023), Dynamic Contrast-enhanced CT Lymphangiography to Quantify Thoracic Duct Lymphatic Flow",
+        "fundstelle": "Tabelle 1, Spalte US Probe · 59 Basismessungen und 12 Messungen unter Angiotensin II in 11 narkotisierten Schweinen.",
+        "url": "https://doi.org/10.1148/radiol.230959",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Schwein"
+      },
+      "bereich": {
+        "min": 3.6,
+        "max": 3.6,
+        "bezug": "Arbeitspunkt des Modells · Rechnerisch zeitkonstanter Fluss. Gemessen wurden kurze Abschnitte im narkotisierten Schwein.",
+        "art": "abgeleitet"
+      }
+    },
+    {
+      "id": "lymph_aenderung",
+      "label": "Relative Flussänderung unter Angiotensin II",
+      "einheit": "%",
+      "beispiel": 28.000000000000007,
+      "quelle": {
+        "werk": "Molloi et al. (2023), Dynamic Contrast-enhanced CT Lymphangiography to Quantify Thoracic Duct Lymphatic Flow",
+        "fundstelle": "Tabelle 1, Spalte US Probe · 59 Basismessungen und 12 Messungen unter Angiotensin II in 11 narkotisierten Schweinen.",
+        "url": "https://doi.org/10.1148/radiol.230959",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Schwein"
+      },
+      "bereich": {
+        "min": 28.000000000000007,
+        "max": 28.000000000000007,
+        "bezug": "Arbeitspunkt des Modells · Vergleich der jeweiligen Messmittelwerte. Keine Schätzung einer individuellen Paaränderung.",
+        "art": "abgeleitet"
+      }
+    }
+  ],
+  "rechenweg": [
+    {
+      "formel": "lymph_tag = lymph_basis * 1440 / 1000",
+      "quelle": {
+        "werk": "Molloi et al. (2023), Dynamic Contrast-enhanced CT Lymphangiography to Quantify Thoracic Duct Lymphatic Flow",
+        "fundstelle": "Tabelle 1, Spalte US Probe · 59 Basismessungen und 12 Messungen unter Angiotensin II in 11 narkotisierten Schweinen.",
+        "url": "https://doi.org/10.1148/radiol.230959",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Schwein"
+      }
+    },
+    {
+      "formel": "lymph_aenderung = 100 * (lymph_ang - lymph_basis) / lymph_basis",
+      "quelle": {
+        "werk": "Molloi et al. (2023), Dynamic Contrast-enhanced CT Lymphangiography to Quantify Thoracic Duct Lymphatic Flow",
+        "fundstelle": "Tabelle 1, Spalte US Probe · 59 Basismessungen und 12 Messungen unter Angiotensin II in 11 narkotisierten Schweinen.",
+        "url": "https://doi.org/10.1148/radiol.230959",
+        "abrufdatum": "2026-12-27",
+        "spezies": "Schwein"
+      }
+    }
+  ]
 }

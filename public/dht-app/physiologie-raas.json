@@ -1,0 +1,426 @@
+{
+  "organsysteme": [
+    "harn",
+    "endokrin"
+  ],
+  "id": "raas",
+  "label": "Renin-Angiotensin-Aldosteron-System",
+  "gewebe": "epithel",
+  "form": "Regelkreis",
+  "beziehungsart": "Rückkopplung",
+  "begruendung": "Die Niere koppelt das Salzangebot im Nephron an die Bildung von Angiotensin II und Aldosteron. Im distalen Nephron kann ein stärkerer Natriumrückhalt die Kaliumsekretion begünstigen.",
+  "formel": "Chloridangebot ↓ → Renin ↑ → Angiotensin II ↑ → Aldosteron ↑ → Natriumrückhalt ↑. Arbeitspunkt des Modells. Zusätzliche Natriumausscheidung bei Angiotensin-II-Abfall = Natriumausscheidung mit Angiotensin-II-Abfall (± 9) - Natriumausscheidung bei konstantem Angiotensin II (± 8) · Ausscheidungsverhältnis der zwei Versuchstage = Natriumausscheidung mit Angiotensin-II-Abfall (± 9) ÷ Natriumausscheidung bei konstantem Angiotensin II (± 8)",
+  "rueckwirkung": [
+    "Eine Zunahme des Chloridangebots am juxtaglomerulären Apparat bremst die Reninfreisetzung. Dieser lokale Mechanismus wurde am isolierten Kaninchenpräparat untersucht."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Lorenz et al., Renin release from isolated juxtaglomerular apparatus depends on macula densa chloride transport",
+    "fundstelle": "Abstract, Chloridsubstitution bei isoliert perfundiertem Kaninchenpräparat",
+    "url": "https://doi.org/10.1152/ajprenal.1991.260.4.F486",
+    "abrufdatum": "2026-12-27"
+  },
+  "messwerte": [
+    {
+      "id": "natriurese",
+      "label": "Natriumausscheidung nach Kochsalzbelastung",
+      "einheit": "mmol",
+      "normalwert": 35,
+      "bereich": {
+        "min": 35,
+        "max": 35,
+        "bezug": "Mittelwert ± 9 mmol Standardfehler, kumuliert über fünf Stunden am Kontrolltag bei acht gesunden Versuchspersonen"
+      },
+      "quelle": {
+        "werk": "Singer et al., Angiotensin II suppression is a major factor permitting excretion of an acute sodium load in humans",
+        "fundstelle": "Abstract, placebokontrollierter Crossover-Versuch, Kontrolltag nach Kochsalzinfusion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8304488/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "renin_frauen",
+      "label": "Plasma-Renin, Frauen",
+      "einheit": "mIU/L",
+      "bereich": {
+        "min": 6.1,
+        "max": 62.7,
+        "bezug": "Methodenspezifische Referenzintervalle des Plasma-Immunoassays bei morgendlicher Entnahme."
+      },
+      "quelle": {
+        "werk": "Establishment of reference intervals for aldosterone and renin in a Caucasian population using the newly developed Immunodiagnostic Systems specialty immunoassay automated system.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26589630/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "renin_männer",
+      "label": "Plasma-Renin, Männer",
+      "einheit": "mIU/L",
+      "bereich": {
+        "min": 9.0,
+        "max": 103,
+        "bezug": "Methodenspezifische Referenzintervalle des Plasma-Immunoassays bei morgendlicher Entnahme."
+      },
+      "quelle": {
+        "werk": "Establishment of reference intervals for aldosterone and renin in a Caucasian population using the newly developed Immunodiagnostic Systems specialty immunoassay automated system.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26589630/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "infusion",
+      "label": "Natriumausscheidung bei konstantem Angiotensin II (± 8)",
+      "einheit": "mmol",
+      "bereich": {
+        "min": 7,
+        "max": 7,
+        "art": "studie",
+        "bezug": "Acht gesunde Erwachsene im kontrollierten Crossover. Das Abstract schlüsselt die Werte nicht nach Geschlecht auf."
+      },
+      "quelle": {
+        "werk": "Angiotensin II suppression is a major factor permitting excretion of an acute sodium load in humans.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8304488/",
+        "abrufdatum": "2026-12-27"
+      }
+    }
+  ],
+  "strukturverweise": {
+    "Niere": [
+      "org1:organ:kidney-left",
+      "org1:organ:kidney-right"
+    ],
+    "Nebenniere": [
+      "TA2:3874:L",
+      "TA2:3874:R"
+    ]
+  },
+  "katalogluecken": [],
+  "einordnung": "Acht gesunde Erwachsene im kontrollierten Crossover. Das Abstract schlüsselt die Werte nicht nach Geschlecht auf. Verglichen wird die Natriumausscheidung über fünf Stunden nach derselben akuten Kochsalzbelastung mit und ohne Aufrechterhaltung des Angiotensin-II-Ausgangsspiegels. Die Gruppenmittel sind keine individuellen Clearancewerte. 271 ambulante normotensive irische Erwachsene im Alter von 18–65 Jahren, darunter 145 Frauen. Methodenspezifische Referenzintervalle des Plasma-Immunoassays bei morgendlicher Entnahme. Renin lag bei Frauen bei 6,1–62,7 mIU/L und bei Männern bei 9,0–103 mIU/L. Die Aldosteron-Obergrenze lag bei 1179 pmol/L bei Frauen und bei 670 pmol/L bei Männern. Beide Untergrenzen liegen unter 138 pmol/L.",
+  "einordnung_quellen": [
+    {
+      "werk": "Angiotensin II suppression is a major factor permitting excretion of an acute sodium load in humans.",
+      "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8304488/",
+      "abrufdatum": "2026-12-27",
+      "spezies": "Mensch"
+    },
+    {
+      "werk": "Establishment of reference intervals for aldosterone and renin in a Caucasian population using the newly developed Immunodiagnostic Systems specialty immunoassay automated system.",
+      "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26589630/",
+      "abrufdatum": "2026-12-27",
+      "spezies": "Mensch"
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "zusatznatrium",
+      "label": "Zusätzliche Natriumausscheidung bei Angiotensin-II-Abfall",
+      "einheit": "mmol",
+      "bereich": {
+        "min": 28,
+        "max": 28,
+        "art": "abgeleitet",
+        "bezug": "Arbeitspunkt des Modells. Zusätzliche Natriumausscheidung bei Angiotensin-II-Abfall = natriurese - infusion."
+      },
+      "quelle": {
+        "werk": "Angiotensin II suppression is a major factor permitting excretion of an acute sodium load in humans.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8304488/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "natriumfaktor",
+      "label": "Ausscheidungsverhältnis der zwei Versuchstage",
+      "einheit": "1",
+      "bereich": {
+        "min": 5.0,
+        "max": 5.0,
+        "art": "abgeleitet",
+        "bezug": "Arbeitspunkt des Modells. Ausscheidungsverhältnis der zwei Versuchstage = natriurese / infusion."
+      },
+      "quelle": {
+        "werk": "Angiotensin II suppression is a major factor permitting excretion of an acute sodium load in humans.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8304488/",
+        "abrufdatum": "2026-12-27"
+      }
+    }
+  ],
+  "molekularkette": {
+    "label": "Renin-Angiotensin-Aldosteron-System auf Molekülebene",
+    "einordnung": "Acht gesunde Erwachsene im kontrollierten Crossover. Das Abstract schlüsselt die Werte nicht nach Geschlecht auf. Verglichen wird die Natriumausscheidung über fünf Stunden nach derselben akuten Kochsalzbelastung mit und ohne Aufrechterhaltung des Angiotensin-II-Ausgangsspiegels. Die Gruppenmittel sind keine individuellen Clearancewerte. 271 ambulante normotensive irische Erwachsene im Alter von 18–65 Jahren, darunter 145 Frauen. Methodenspezifische Referenzintervalle des Plasma-Immunoassays bei morgendlicher Entnahme. Renin lag bei Frauen bei 6,1–62,7 mIU/L und bei Männern bei 9,0–103 mIU/L. Die Aldosteron-Obergrenze lag bei 1179 pmol/L bei Frauen und bei 670 pmol/L bei Männern. Beide Untergrenzen liegen unter 138 pmol/L. Die Arbeitspunkte beschreiben die gemessene Gesamtantwort. Für die einzelnen Molekülglieder gelten die jeweils genannten Versuchsbedingungen.",
+    "einordnung_quellen": [
+      {
+        "werk": "Renin release from isolated juxtaglomerular apparatus depends on macula densa chloride transport.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Rückwirkung auf die Reninfreisetzung“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2012204/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "A redox switch in angiotensinogen modulates angiotensin release.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Angiotensinbildung“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20927107/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Functional importance of angiotensin-converting enzyme-dependent in situ angiotensin II generation in the human forearm.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Angiotensinbildung“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10720592/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "NADPH oxidase-derived H(2)O(2) contributes to angiotensin II-induced aldosterone synthesis in human and rat adrenal cortical cells.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „AT₁-Signal und Aldosteron“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22214405/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Direct and Indirect Mineralocorticoid Effects Determine Distal Salt Transport.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Natriumrückhalt und Kaliumsekretion“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26712527/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Aldosterone-dependent and -independent regulation of Na",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Natriumrückhalt und Kaliumsekretion“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32628540/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Romk1 Knockout Mice Do Not Produce Bartter Phenotype but Exhibit Impaired K Excretion.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Natriumrückhalt und Kaliumsekretion“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26728465/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Angiotensin II suppression is a major factor permitting excretion of an acute sodium load in humans.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Rückwirkung auf die Reninfreisetzung“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8304488/",
+        "abrufdatum": "2026-12-27"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "natriurese",
+        "label": "Natriumausscheidung mit Angiotensin-II-Abfall (± 9)",
+        "einheit": "mmol",
+        "beispiel": 35,
+        "bereich": {
+          "min": 35,
+          "max": 35,
+          "art": "studie",
+          "bezug": "Acht gesunde Erwachsene im kontrollierten Crossover. Das Abstract schlüsselt die Werte nicht nach Geschlecht auf."
+        },
+        "quelle": {
+          "werk": "Angiotensin II suppression is a major factor permitting excretion of an acute sodium load in humans.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8304488/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "id": "infusion",
+        "label": "Natriumausscheidung bei konstantem Angiotensin II (± 8)",
+        "einheit": "mmol",
+        "beispiel": 7,
+        "bereich": {
+          "min": 7,
+          "max": 7,
+          "art": "studie",
+          "bezug": "Acht gesunde Erwachsene im kontrollierten Crossover. Das Abstract schlüsselt die Werte nicht nach Geschlecht auf."
+        },
+        "quelle": {
+          "werk": "Angiotensin II suppression is a major factor permitting excretion of an acute sodium load in humans.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8304488/",
+          "abrufdatum": "2026-12-27"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "zusatznatrium",
+        "label": "Zusätzliche Natriumausscheidung bei Angiotensin-II-Abfall",
+        "einheit": "mmol",
+        "beispiel": 28,
+        "bereich": {
+          "min": 28,
+          "max": 28,
+          "art": "abgeleitet",
+          "bezug": "Arbeitspunkt des Modells. Zusätzliche Natriumausscheidung bei Angiotensin-II-Abfall = natriurese - infusion."
+        },
+        "quelle": {
+          "werk": "Angiotensin II suppression is a major factor permitting excretion of an acute sodium load in humans.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8304488/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "id": "natriumfaktor",
+        "label": "Ausscheidungsverhältnis der zwei Versuchstage",
+        "einheit": "1",
+        "beispiel": 5.0,
+        "bereich": {
+          "min": 5.0,
+          "max": 5.0,
+          "art": "abgeleitet",
+          "bezug": "Arbeitspunkt des Modells. Ausscheidungsverhältnis der zwei Versuchstage = natriurese / infusion."
+        },
+        "quelle": {
+          "werk": "Angiotensin II suppression is a major factor permitting excretion of an acute sodium load in humans.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8304488/",
+          "abrufdatum": "2026-12-27"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "zusatznatrium = natriurese - infusion",
+        "quelle": {
+          "werk": "Angiotensin II suppression is a major factor permitting excretion of an acute sodium load in humans.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8304488/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "formel": "natriumfaktor = natriurese / infusion",
+        "quelle": {
+          "werk": "Angiotensin II suppression is a major factor permitting excretion of an acute sodium load in humans.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8304488/",
+          "abrufdatum": "2026-12-27"
+        }
+      }
+    ],
+    "zellbezug": [],
+    "zellbezug_ohne_paket": [
+      {
+        "label": "Reninfreisetzung · Juxtaglomeruläre Reninzelle",
+        "rolle": "REN (P00797). Macula-densa-Zellen melden das luminale Chloridangebot an die benachbarten reninbildenden Granulazellen. Renin (REN) wird vermehrt abgegeben. Der Einfluss des Chloridtransports wurde am isoliert perfundierten juxtaglomerulären Apparat des Kaninchens gezeigt.",
+        "quelle": {
+          "werk": "Renin release from isolated juxtaglomerular apparatus depends on macula densa chloride transport.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Reninfreisetzung“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2012204/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000648"
+      },
+      {
+        "label": "Angiotensinbildung · Endothelzelle",
+        "rolle": "REN (P00797), AGT (P01019), ACE (P12821). Endothelzellen tragen Angiotensin-konvertierendes Enzym an der Zelloberfläche. Renin spaltet Angiotensin I von Angiotensinogen (AGT) ab. ACE bildet daraus Angiotensin II. Der erste Spaltvorgang wird durch einen Strukturkomplex menschlicher Proteine gestützt; die ACE-abhängige Umwandlung wurde im menschlichen Unterarm gemessen.",
+        "quelle": {
+          "werk": "A redox switch in angiotensinogen modulates angiotensin release.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Angiotensinbildung“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20927107/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000115"
+      },
+      {
+        "label": "AT₁-Signal und Aldosteron · Nebennierenrindenzelle",
+        "rolle": "AGTR1 (P30556), CYP11B2 (P19099). Steroidbildende Zellen der Zona glomerulosa geben Aldosteron ins Blut ab. Angiotensin II aktiviert den AT₁-Rezeptor (AGTR1) und fördert die Aktivität der Aldosteronsynthase (CYP11B2). Die Rezeptorkopplung wurde in menschlichen Nebennierenrinden-Zelllinien und Rattenzellen untersucht; die Versuche quantifizieren keine menschliche Drüsenantwort im Körper.",
+        "quelle": {
+          "werk": "NADPH oxidase-derived H(2)O(2) contributes to angiotensin II-induced aldosterone synthesis in human and rat adrenal cortical cells.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „AT₁-Signal und Aldosteron“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22214405/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0002099"
+      },
+      {
+        "label": "Natriumrückhalt und Kaliumsekretion · Sammelrohr-Hauptzelle",
+        "rolle": "NR3C2 (P08235), SCNN1A (P37088), KCNJ1 (P48048). Aldosteron stimuliert über den Mineralokortikoidrezeptor den apikalen Natriumeinstrom in Hauptzellen. Der Einstrom begünstigt die Kaliumabgabe zum Lumen. Der Mineralokortikoidrezeptor (NR3C2) fördert den ENaC-vermittelten Natriumeinstrom. Der apikal gelegene ROMK (KCNJ1) leitet Kalium ins Lumen. Die Transportkopplung wurde in Mäusen untersucht. Kaliumangebot und Fluss beeinflussen die Ausscheidung zusätzlich.",
+        "quelle": {
+          "werk": "Direct and Indirect Mineralocorticoid Effects Determine Distal Salt Transport.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Natriumrückhalt und Kaliumsekretion“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26712527/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:1000714"
+      },
+      {
+        "label": "Rückwirkung auf die Reninfreisetzung · Juxtaglomeruläre Reninzelle",
+        "rolle": "REN (P00797). Die benachbarten Granulazellen geben bei höherem Chloridangebot weniger Renin ab. Die reversible Regulation der Freisetzung von Renin (REN) wurde am isolierten Kaninchenpräparat gezeigt. Eine akute Kochsalzbelastung beim Menschen senkte zirkulierendes Angiotensin II und erleichterte die Natriumausscheidung.",
+        "quelle": {
+          "werk": "Renin release from isolated juxtaglomerular apparatus depends on macula densa chloride transport.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Rückwirkung auf die Reninfreisetzung“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2012204/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000648"
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Nebenniere",
+        "ta2": "TA2:3874",
+        "ziel": "TA2:3874:L"
+      },
+      {
+        "label": "Nebenniere",
+        "ta2": "TA2:3874",
+        "ziel": "TA2:3874:R"
+      }
+    ]
+  },
+  "regelkreise": [
+    {
+      "label": "Molekülkette · Reninfreisetzung · Juxtaglomeruläre Reninzelle",
+      "signalweg": "REN (P00797). Macula-densa-Zellen melden das luminale Chloridangebot an die benachbarten reninbildenden Granulazellen. Renin (REN) wird vermehrt abgegeben. Der Einfluss des Chloridtransports wurde am isoliert perfundierten juxtaglomerulären Apparat des Kaninchens gezeigt.",
+      "quelle": {
+        "werk": "Renin release from isolated juxtaglomerular apparatus depends on macula densa chloride transport.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Reninfreisetzung“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2012204/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Angiotensinbildung · Endothelzelle",
+      "signalweg": "REN (P00797), AGT (P01019), ACE (P12821). Endothelzellen tragen Angiotensin-konvertierendes Enzym an der Zelloberfläche. Renin spaltet Angiotensin I von Angiotensinogen (AGT) ab. ACE bildet daraus Angiotensin II. Der erste Spaltvorgang wird durch einen Strukturkomplex menschlicher Proteine gestützt; die ACE-abhängige Umwandlung wurde im menschlichen Unterarm gemessen.",
+      "quelle": {
+        "werk": "A redox switch in angiotensinogen modulates angiotensin release.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Angiotensinbildung“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20927107/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · AT₁-Signal und Aldosteron · Nebennierenrindenzelle",
+      "signalweg": "AGTR1 (P30556), CYP11B2 (P19099). Steroidbildende Zellen der Zona glomerulosa geben Aldosteron ins Blut ab. Angiotensin II aktiviert den AT₁-Rezeptor (AGTR1) und fördert die Aktivität der Aldosteronsynthase (CYP11B2). Die Rezeptorkopplung wurde in menschlichen Nebennierenrinden-Zelllinien und Rattenzellen untersucht; die Versuche quantifizieren keine menschliche Drüsenantwort im Körper.",
+      "quelle": {
+        "werk": "NADPH oxidase-derived H(2)O(2) contributes to angiotensin II-induced aldosterone synthesis in human and rat adrenal cortical cells.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „AT₁-Signal und Aldosteron“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22214405/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Natriumrückhalt und Kaliumsekretion · Sammelrohr-Hauptzelle",
+      "signalweg": "NR3C2 (P08235), SCNN1A (P37088), KCNJ1 (P48048). Aldosteron stimuliert über den Mineralokortikoidrezeptor den apikalen Natriumeinstrom in Hauptzellen. Der Einstrom begünstigt die Kaliumabgabe zum Lumen. Der Mineralokortikoidrezeptor (NR3C2) fördert den ENaC-vermittelten Natriumeinstrom. Der apikal gelegene ROMK (KCNJ1) leitet Kalium ins Lumen. Die Transportkopplung wurde in Mäusen untersucht. Kaliumangebot und Fluss beeinflussen die Ausscheidung zusätzlich.",
+      "quelle": {
+        "werk": "Direct and Indirect Mineralocorticoid Effects Determine Distal Salt Transport.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Natriumrückhalt und Kaliumsekretion“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26712527/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Rückwirkung auf die Reninfreisetzung · Juxtaglomeruläre Reninzelle",
+      "signalweg": "REN (P00797). Die benachbarten Granulazellen geben bei höherem Chloridangebot weniger Renin ab. Die reversible Regulation der Freisetzung von Renin (REN) wurde am isolierten Kaninchenpräparat gezeigt. Eine akute Kochsalzbelastung beim Menschen senkte zirkulierendes Angiotensin II und erleichterte die Natriumausscheidung.",
+      "quelle": {
+        "werk": "Renin release from isolated juxtaglomerular apparatus depends on macula densa chloride transport.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Rückwirkung auf die Reninfreisetzung“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2012204/",
+        "abrufdatum": "2026-12-27"
+      }
+    }
+  ]
+}

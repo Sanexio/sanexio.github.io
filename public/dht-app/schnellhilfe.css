@@ -1,0 +1,114 @@
+html {
+  --dht-kopfhoehe: 48px;
+  --dht-kopfrand: max(12px, calc((100% - 876px) / 2));
+  overflow: hidden;
+}
+
+body {
+  position: fixed;
+  inset: var(--dht-kopfhoehe) 0 0;
+  overflow: auto;
+}
+
+.app > header {
+  --hilfe-kopf: #f5f7f7;
+  position: fixed;
+  inset: 0 var(--dht-kopfrand) auto;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  min-height: var(--dht-kopfhoehe);
+  background: var(--hilfe-kopf);
+}
+
+/* Keep the section and its playback controls together below the fixed header. */
+.app .buehne:has(+ .herz-schnitt) {
+  --dht-herzbuehne: min(70vh, 760px);
+  height: calc(var(--dht-herzbuehne) - var(--dht-kopfhoehe));
+  min-height: calc(420px - var(--dht-kopfhoehe));
+}
+
+@media (max-width: 480px) {
+  .app .buehne:has(+ .herz-schnitt) {
+    --dht-herzbuehne: min(57svh, 480px);
+    min-height: 0;
+  }
+}
+
+/* The header allowance must also win against each dialog’s max-height. */
+body :is(dialog, #histologie-dialog, #ellenbogen-dialog, #avatar-editor):modal {
+  inset-block-start: var(--dht-kopfhoehe);
+  max-block-size: calc(100dvh - var(--dht-kopfhoehe) - 12px);
+}
+
+body dialog:modal::backdrop {
+  clip-path: inset(var(--dht-kopfhoehe) 0 0);
+}
+
+#avatar-editor:modal form {
+  max-height: calc(100dvh - var(--dht-kopfhoehe) - 50px);
+}
+
+#schnellhilfe {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: #f5f7f7;
+  color: #a3212a;
+  cursor: pointer;
+}
+
+/* The same control stays actionable in the topmost modal's focus scope. */
+#schnellhilfe:popover-open {
+  position: fixed;
+  inset: 3px var(--dht-kopfrand) auto auto;
+}
+
+#schnellhilfe[aria-pressed="true"] { color: #17653b; }
+#schnellhilfe svg { width: 26px; height: 26px; }
+#schnellhilfe circle { fill: none; stroke: currentColor; stroke-width: 2; }
+#schnellhilfe path { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+#schnellhilfe[aria-pressed="true"] circle { fill: currentColor; }
+#schnellhilfe[aria-pressed="true"] path { stroke: #f5f7f7; }
+
+@media (prefers-color-scheme: dark) {
+  .app > header { --hilfe-kopf: #202c2e; color: #f5f7f7; }
+  #schnellhilfe { background: #202c2e; color: #ff8189; }
+  #schnellhilfe[aria-pressed="true"] { color: #76e3a1; }
+  #schnellhilfe[aria-pressed="true"] path { stroke: #202c2e; }
+}
+
+#schnellhilfe-karte {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  width: max-content;
+  max-width: min(300px, calc(100vw - 16px));
+  max-height: calc(100dvh - 16px);
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  padding: 10px 12px;
+  border: 1px solid #718c84;
+  border-radius: 8px;
+  background: #feffff;
+  color: #16282b;
+  box-shadow: 0 4px 16px #10292740;
+  font: .875rem/1.35 system-ui, sans-serif;
+  pointer-events: none;
+}
+
+#schnellhilfe-karte p { margin: 4px 0 0; }
+
+@media (pointer: coarse) {
+  body:has(#schnellhilfe[aria-pressed="true"]) [data-hilfe]:not(input, textarea) {
+    -webkit-touch-callout: none;
+    user-select: none;
+  }
+}

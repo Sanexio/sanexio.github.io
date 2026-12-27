@@ -8,11 +8,27 @@
   "organe": [
     {
       "id": "FMA50875",
-      "name": "Sehnerv rechts"
+      "name": "Sehnerv rechts",
+      "katalogIds": [
+        "za-085615d1342a1c8d",
+        "female:node:77"
+      ]
     },
     {
       "id": "FMA50878",
-      "name": "Sehnerv links"
+      "name": "Sehnerv links",
+      "katalogIds": [
+        "za-b82ab3094429fccf",
+        "female:node:80"
+      ]
+    },
+    {
+      "id": "org1:organ:brain",
+      "name": "Gehirn",
+      "katalogIds": [
+        "org1:organ:brain"
+      ],
+      "bezug": "Zentrales Nervengewebe; Referenzpräparat aus dem Rückenmark."
     }
   ],
   "zellen": [
@@ -55,12 +71,22 @@
       "kandidat": "mol15/kandidaten/mikroglia/kandidat.json",
       "id": "mikroglia",
       "name": "Mikroglia"
+    },
+    {
+      "kandidat": "motorische-endplatte.json",
+      "id": "muskelfaser",
+      "name": "Adulte Skelettmuskelfaser an der motorischen Endplatte",
+      "bezug": "Muskelanteil an der neuromuskulären Kontaktstelle."
     }
   ],
   "praeparate": [
     {
       "id": "rueckenmark-querschnitt-orientierung",
       "sha256": "fe8415b361505ba745b9063c29ad192549ecd5300ed44ae3ada0132c779da8e6"
+    },
+    {
+      "id": "motorische-endplatte",
+      "sha256": "a8ab8e20069a4c856b5e97d190c0a968e530e934c06e37ccabd35a90e30f2117"
     }
   ],
   "kennzahlen": [

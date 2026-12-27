@@ -2,6 +2,9 @@ import parameters from './stoffmodell/stoffmodell.json' with { type: 'json' };
 import carrier from './stoffmodell/traeger.json' with { type: 'json' };
 
 const measures = [
+  ['heart', 'Puls (geregelt)', '/min', 1], ['resp', 'Atemfrequenz (geregelt)', '/min', 1],
+  ['ventilation', 'Atemminutenvolumen', 'l/min', 2], ['map', 'Mittlerer Blutdruck', 'mmHg', 1],
+  ['temperature', 'Körpertemperatur', '°C', 2], ['temperatureSetpoint', 'Temperatursollwert', '°C', 1],
   ['glucose', 'Glukose', 'mg/dl', 1], ['insulin', 'Insulin', 'µU/ml', 1],
   ['sa', 'Sauerstoff arteriell', '%', 1], ['sv', 'Sauerstoff venös', '%', 1],
   ['co2', 'CO₂ arteriell', 'mmHg', 1], ['ph', 'pH arteriell', '', 3],
@@ -31,6 +34,11 @@ const reset = document.getElementById('stoff-reset');
 const time = document.getElementById('stoff-zeit');
 const status = document.getElementById('stoff-versuch-status');
 const rows = document.getElementById('stoff-versuch-werte');
+const vitalOutputs = {
+  map: document.getElementById('vital-map'),
+  temperature: document.getElementById('vital-temperatur'),
+  sa: document.getElementById('vital-sa'),
+};
 const cells = measures.map(([key, name, unit, digits]) => {
   const row = rows.insertRow();
   row.dataset.measure = key;
@@ -40,13 +48,15 @@ const cells = measures.map(([key, name, unit, digits]) => {
   row.append(heading);
   const cell = row.insertCell();
   cell.textContent = '–';
-  return { key, unit, format: formats.get(digits), cell };
+  return { key, unit, format: formats.get(digits), cell, vital: vitalOutputs[key] };
 });
 
 function show(values) {
   time.value = Math.floor(values.time / 60) + ' min ' + (values.time % 60) + ' s';
-  for (const { key, unit, format, cell } of cells) {
-    cell.textContent = format.format(values[key]) + (unit ? ' ' + unit : '');
+  for (const { key, unit, format, cell, vital } of cells) {
+    const reading = format.format(values[key]) + (unit ? ' ' + unit : '');
+    cell.textContent = reading;
+    if (vital) vital.textContent = reading;
   }
 }
 

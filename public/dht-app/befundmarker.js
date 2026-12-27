@@ -78,6 +78,7 @@ export function mountFindingMarkers(stage, open) {
     fan.replaceChildren();
     for (const entry of card.entries) {
       const choice = document.createElement('button');
+      choice.dataset.hilfe = 'befund-marker-eintrag';
       choice.type = 'button';
       choice.textContent = entry.symbol + ' ' + entry.title;
       choice.addEventListener('click', () => {
@@ -112,6 +113,7 @@ export function mountFindingMarkers(stage, open) {
       let marker = markerByID.get(card.id);
       if (!marker) {
         const control = document.createElement('button');
+        control.dataset.hilfe = 'befund-marker';
         const line = document.createElement('span');
         control.type = 'button';
         control.dataset.befundmarker = card.id;

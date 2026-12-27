@@ -1,7 +1,9 @@
+import { histologie } from './bestand.js';
+import { lexiconParagraph, readLexicon } from '../lexikon-ansicht.js';
 import { loadHistology, readHistologyImage } from '../../dht-test/avatar/histology-catalog.js';
 import { openMolecular } from '../molekular/ansicht.js';
 
-const katalog = {
+const preferredLabels = {
   epithel: 'Epithelgewebe',
   stuetzgewebe: 'Binde- und Stützgewebe',
   muskel: 'Muskelgewebe',
@@ -11,6 +13,18 @@ const katalog = {
   'elastischer-knorpel': 'Elastischer Knorpel',
   herzmuskel: 'Herzmuskelgewebe',
 };
+const katalog = {
+  ...preferredLabels,
+  ...Object.fromEntries(histologie.filter(([id]) => !Object.hasOwn(preferredLabels, id))),
+};
+
+export async function readProfile(id, signal) {
+  const response = await fetch(new URL(`${id}.json`, import.meta.url), { signal });
+  if (!response.ok) throw new Error('Gewebeprofil fehlt.');
+  const record = await response.json();
+  if (record.id !== id || !record.titel?.trim()) throw new Error('Gewebekennung oder Titel ist ungültig.');
+  return record;
+}
 
 const group = document.querySelector('#histologie .gruppe');
 const dialog = document.querySelector('#histologie-dialog');
@@ -29,17 +43,20 @@ function element(tag, label) {
 
 function link(label, url) {
   const node = element('a', label);
+  node.dataset.hilfe = 'quelle';
   node.href = url;
   return node;
 }
 
 function appendReferences(section, title, references) {
+  if (!references.length) return;
   const list = element('ul');
   for (const { id, name, bezug, kandidat } of references) {
-    const label = `${name} (${id})`;
+    const label = id ? `${name} (${id})` : name;
     const item = element('li');
     if (kandidat) {
       const button = element('button', label);
+      button.dataset.hilfe = 'histologie-wahl';
       button.type = 'button';
       button.setAttribute('aria-haspopup', 'dialog');
       button.addEventListener('click', () => void openCell(button, kandidat, id));
@@ -65,6 +82,7 @@ async function openCell(opener, candidate, id) {
   const heading = element('h2', 'Zelle');
   heading.id = 'histologie-zelltitel';
   const back = element('button', 'Zurück zum Gewebe');
+  back.dataset.hilfe = 'histologie-zurueck';
   back.type = 'button';
   back.addEventListener('click', () => cellDialog.close());
   const details = element('section', 'Zelldaten werden geladen …');
@@ -83,7 +101,7 @@ async function openCell(opener, candidate, id) {
     }
     const response = await fetch(new URL(`../molekular/${candidate}`, import.meta.url), { signal: request.signal });
     if (!response.ok) throw new Error('Zellpaket fehlt.');
-    const { zelltypen } = await response.json();
+    const [{ zelltypen, molekuele }, lexicon] = await Promise.all([response.json(), readLexicon()]);
     request.signal.throwIfAborted();
     const cell = zelltypen.find(item => item.id === id);
     const markers = element('ul');
@@ -91,6 +109,19 @@ async function openCell(opener, candidate, id) {
     heading.textContent = `Zelle · ${cell.name}`;
     details.replaceChildren(element('h3', 'Marker'), markers,
       element('h3', 'Funktion'), element('p', cell.funktion));
+    const article = lexiconParagraph(lexicon.get(`zelle:${cell.id}`));
+    if (article) details.prepend(article);
+    const linkedMolecules = molekuele.filter(molecule => cell.molekuel_ids.includes(molecule.id));
+    if (linkedMolecules.length) details.append(element('h3', 'Moleküle'));
+    for (const molecule of linkedMolecules) {
+      const disclosure = element('details');
+      disclosure.append(element('summary', molecule.name), element('p', molecule.funktion));
+      if (molecule.uniprot_id) {
+        disclosure.append(link('UniProt ' + molecule.uniprot_id,
+          'https://www.uniprot.org/uniprotkb/' + encodeURIComponent(molecule.uniprot_id)));
+      }
+      details.append(disclosure);
+    }
   } catch {
     if (!request.signal.aborted) {
       details.setAttribute('role', 'alert');
@@ -104,6 +135,7 @@ function profile(record) {
   section.dataset.gewebe = record.id;
   if (record.grundgewebe) {
     const parent = element('button', katalog[record.grundgewebe]);
+    parent.dataset.hilfe = 'histologie-grund';
     parent.type = 'button';
     parent.addEventListener('click', () => void openProfile(record.grundgewebe));
     const navigation = element('p', 'Grundgewebe ');
@@ -120,9 +152,16 @@ function profile(record) {
     detail.append(link(quelle.werk, quelle.url), ` · ${quelle.fundstelle} · Abruf ${quelle.abruf}`);
     metrics.append(element('dt', name), detail);
   }
-  section.append(element('h3', 'Kennzahlen'), metrics,
+  section.append(element('h3', 'Kennzahlen'), record.kennzahlen.length
+    ? metrics : element('p', 'Für dieses Profil sind keine Kennzahlen hinterlegt.'));
+  section.append(
     element('h3', record.beziehung.name ?? record.beziehung.art ?? 'Beziehung der Kennzahlen'),
     element('p', record.beziehung.begruendung));
+  for (const { werk, url, fundstelle } of record.quellen ?? []) {
+    const source = element('p');
+    source.append(link(werk, url), ` · ${fundstelle}`);
+    section.append(source);
+  }
   appendReferences(section, 'Anatomische Strukturen', record.organe);
   appendReferences(section, 'Zelltypen', record.zellen);
   return section;
@@ -151,7 +190,7 @@ async function prepareFigure(reference, slides, signal) {
   return figure;
 }
 
-async function openProfile(id) {
+export async function openProfile(id) {
   request?.abort();
   request = new AbortController();
   const { signal } = request;
@@ -160,16 +199,23 @@ async function openProfile(id) {
   status.textContent = 'Gewebeprofil wird geladen …';
   if (!dialog.open) dialog.showModal();
   try {
-    const response = await fetch(new URL(`${id}.json`, import.meta.url), { signal });
-    if (!response.ok) throw new Error('Gewebeprofil fehlt.');
-    const record = await response.json();
-    if (record.id !== id) throw new Error('Gewebeprofil stimmt nicht mit der Auswahl überein.');
-    const section = profile(record);
-    const slides = await loadHistology();
-    const figures = await Promise.all(record.praeparate.map(ref => prepareFigure(ref, slides, signal)));
+    const [record, lexicon] = await Promise.all([readProfile(id, signal), readLexicon()]);
     signal.throwIfAborted();
-    section.prepend(element('h3', 'Präparate'), ...figures);
+    const section = profile(record);
+    const explanation = lexiconParagraph(lexicon.get(`gewebe:${id}`));
+    if (explanation) section.prepend(explanation);
+    if (record.praeparate.length) {
+      const slides = await loadHistology();
+      const figures = await Promise.allSettled(record.praeparate.map(ref => prepareFigure(ref, slides, signal)));
+      signal.throwIfAborted();
+      section.prepend(element('h3', 'Präparate'), ...figures.map((figure, index) =>
+        figure.status === 'fulfilled' ? figure.value :
+          element('p', `Präparat konnte nicht verifiziert werden: ${record.praeparate[index].id}.`)));
+    } else {
+      section.prepend(element('h3', 'Präparate'), element('p', 'Für dieses Gewebeprofil ist kein Präparat hinterlegt.'));
+    }
     content.replaceChildren(section);
+    dialog.scrollTop = 0;
     status.textContent = '';
   } catch {
     if (!signal.aborted) status.textContent = 'Gewebeprofil konnte nicht geladen werden. Schließen und erneut öffnen.';
@@ -178,6 +224,7 @@ async function openProfile(id) {
 
 for (const [id, label] of Object.entries(katalog)) {
   const button = element('button', label);
+  button.dataset.hilfe = 'histologie-wahl';
   button.type = 'button';
   button.dataset.gewebe = id;
   button.setAttribute('aria-haspopup', 'dialog');

@@ -1,0 +1,44 @@
+{
+  "id": "geflechtknochen",
+  "titel": "Geflechtknochen",
+  "grundgewebe": "stuetzgewebe",
+  "bauplan": [
+    "Bei der knöchernen Frakturheilung entsteht zunächst rasch abgelagerter Geflechtknochen mit unregelmäßig orientierten Kollagenfasern. Beim Umbau kann ihn geordneter Lamellenknochen ersetzen. Die Lakunendichte ist ein Schnittflächenmaß aus dem Tiermodell."
+  ],
+  "organe": [
+    {
+      "name": "Periostaler Frakturkallus der Ratte"
+    }
+  ],
+  "zellen": [
+    {
+      "kandidat": "knochen-umbau.json",
+      "id": "osteoblast",
+      "name": "Osteoblast",
+      "bezug": "Zellbeispiel für Knochenbildung"
+    }
+  ],
+  "praeparate": [],
+  "kennzahlen": [
+    {
+      "name": "Osteozytenlakunen pro Schnittfläche",
+      "einheit": "Lakunen/mm²",
+      "wert": 1138,
+      "quelle": {
+        "werk": "Hernandez, Majeska und Schaffler (2004), Osteocyte density in woven bone",
+        "fundstelle": "Tabelle 1 (Gewebetyp), Ergebnis im Abstract: periostaler Geflechtknochen in der Stützzone des Frakturkallus",
+        "url": "https://www.sciencedirect.com/science/article/pii/S8756328204002947",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 970,
+        "max": 1306,
+        "typ": "Mittelwert ± Standardabweichung"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Die Studie liefert hier eine deskriptive Kennzahl für den angegebenen Messort."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "fibroese-leberkapsel",
+  "titel": "Fibröse Leberkapsel",
+  "grundgewebe": "stuetzgewebe",
+  "bauplan": [
+    "Eine kollagenreiche Bindegewebsschicht umhüllt die Leber. An peritoneal bedeckten Flächen liegt ihr außen Mesothel auf. Die Dicke wurde an histologischen Schnitten von Kontrolllebern gemessen."
+  ],
+  "organe": [
+    {
+      "name": "capsule of the liver",
+      "id": "female:node:528",
+      "katalogIds": [
+        "female:node:528"
+      ]
+    }
+  ],
+  "zellen": [],
+  "praeparate": [],
+  "kennzahlen": [
+    {
+      "name": "Kapseldicke in normaler Kontrollgruppe",
+      "einheit": "µm",
+      "wert": 70.12,
+      "quelle": {
+        "werk": "Llewellyn et al. (2023)",
+        "fundstelle": "Volltext, Ergebnisse zur Dicke der menschlichen Kapsel",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10393548/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 55.96,
+        "max": 84.28,
+        "typ": "Mittelwert ± SEM"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Die Kennzahl gilt für das Kontrollkollektiv."
+  }
+}

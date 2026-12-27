@@ -11,113 +11,157 @@
 <link rel="stylesheet" href="./styles.css">
 <link rel="stylesheet" href="./avatar-editor.css">
 <link rel="stylesheet" href="./appearance/avatar-morph.css">
-<script type="importmap">{"imports":{"three":"../dht-test/avatar/vendor/three.module.js"}}</script>
+<link rel="stylesheet" href="./herz-schnitt.css">
+<script type="importmap">
+{
+  "imports": {"three": "../dht-test/avatar/vendor/three.module.js"},
+  "scopes": {
+    "../dht-test/avatar/zoom-renderer.js": {
+      "../dht-test/avatar/look1-style.js": "./atlas-zoom-style.js"
+    }
+  }
+}
+</script>
 <link rel="stylesheet" href="./physiology-lab.css">
+<link rel="stylesheet" href="./schnellhilfe.css">
+<style>
+#herz-farblegende { display: none; }
+body:is([data-ready$="-gefaesse"], [data-ready$="-bodyparts3d-heart"], [data-ready$="-heart-detail"]) #herz-farblegende {
+  display: block; position: absolute; z-index: 1; bottom: .4rem; left: .5rem;
+  padding: .2rem .4rem; border-radius: .25rem; background: #fffc; color: #242424; font-size: .75rem;
+}
+</style>
 </head>
 <body>
 <main class="app">
   <header>
     <h1>Digital Health Twin</h1>
+    <button id="schnellhilfe" type="button" data-hilfe="schnellhilfe" aria-pressed="false" aria-label="Schnellhilfe ist aus" title="Schnellhilfe ist aus">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"></circle>
+        <path d="M9 9a3 3 0 1 1 4.7 2.5c-1.2.8-1.7 1.3-1.7 2.5m0 3h0"></path>
+      </svg>
+    </button>
+  </header>
+  <div class="app-einleitung">
     <p>Schematische Darstellung · keine Diagnose · es werden keine Daten erfasst oder übertragen</p>
     <div class="befunde-kurz">
-      <a class="dashboard-link" href="#befunde">Befunde ansehen</a>
-      <button id="befunde-auf-figur" type="button" aria-controls="view" aria-pressed="false" hidden>Befunde auf der Figur</button>
+      <a class="dashboard-link" href="#befunde" data-hilfe="befunde-index">Befunde ansehen</a>
+      <button id="befunde-auf-figur" type="button" aria-controls="view" aria-pressed="false" hidden data-hilfe="befunde-figur">Befunde auf der Figur</button>
       <p id="befunde-kurzstatus"></p>
     </div>
-  </header>
+  </div>
   <div class="physio-stage">
-    <section class="buehne">
-      <div id="view" tabindex="0" role="region" aria-label="3D-Figur" aria-describedby="figurenbedienung"><div id="physio-lab-badge" aria-live="polite" hidden></div></div>
-      <p id="figurenbedienung" hidden>Mit den Pfeiltasten drehen. Mit Plus und Minus zoomen. Mit Zeiger ziehen und mit Mausrad oder zwei Fingern zoomen.</p>
-      <label class="tiefenleiste">
-        <span class="nur-leser">Schnellwahl für sieben anatomische Ebenen</span>
-        <input id="tiefenstufe" type="range" min="0" max="6" step="1" value="0" aria-valuetext="Körper">
-      </label>
-      <p id="status" role="status">Figur wird geladen …</p>
+    <div>
+      <section class="buehne">
+        <div id="herz-farblegende">Rot: sauerstoffreich · Blau: sauerstoffarm</div>
+        <div id="view" class="avatar-viewport" tabindex="0" role="region" aria-label="3D-Figur" aria-describedby="figurenbedienung"><div id="physio-lab-badge" aria-live="polite" hidden></div></div>
+        <p id="figurenbedienung" hidden>Mit den Pfeiltasten drehen. Mit Plus und Minus zoomen. Mit Zeiger ziehen und mit Mausrad oder zwei Fingern zoomen.</p>
+        <label class="tiefenleiste">
+          <span class="nur-leser">Schnellwahl für sieben anatomische Ebenen</span>
+          <input id="tiefenstufe" type="range" min="0" max="6" step="1" value="0" aria-valuetext="Körper" data-hilfe="tiefe">
+        </label>
+        <button id="atlas-zoom" type="button" hidden data-hilfe="zoom-start">Hineinzoomen</button>
+      </section>
       <p id="name" aria-live="polite" hidden></p>
-      <select id="organ-lab" aria-label="Lehrversuch zum Organ" hidden></select>
-    </section>
+      <div id="struktur-gewebeprofile" hidden></div>
+      <select id="organ-lab" aria-label="Lehrversuch zum Organ" hidden data-hilfe="organ-labor"></select>
+      <p id="status" role="status">Figur wird geladen …</p>
+    </div>
     <section id="physio-card-pulswelle" class="physio-card" aria-label="Pulswelle" hidden></section>
   </div>
   <nav class="bedienung">
     <div class="gruppe" role="group" aria-label="Figur">
-      <button type="button" data-figur="m" aria-pressed="true">Männlich</button>
-      <button type="button" data-figur="w" aria-pressed="false">Weiblich</button>
-      <button type="button" id="open-avatar-editor" aria-haspopup="dialog">Avatar bearbeiten</button>
-      <button type="button" id="atlas-details-fehlen" aria-haspopup="dialog" hidden>Atlasdetails nicht verfügbar</button>
-      <label id="aussehen-wahl" hidden>Gesicht und Frisur <select id="maennliches-aussehen"></select></label>
+      <button type="button" data-figur="m" disabled aria-pressed="true" data-hilfe="figur-m">Männlich</button>
+      <button type="button" data-figur="w" disabled aria-pressed="false" data-hilfe="figur-w">Weiblich</button>
+      <button type="button" id="open-avatar-editor" aria-haspopup="dialog" data-hilfe="avatar-start">Avatar bearbeiten</button>
+      <button type="button" id="atlas-details-fehlen" aria-haspopup="dialog" hidden data-hilfe="atlas-details">Atlasdetails nicht verfügbar</button>
+      <label id="aussehen-wahl" hidden>Gesicht und Frisur <select id="maennliches-aussehen" data-hilfe="aussehen"></select></label>
     </div>
     <div class="gruppe" role="group" aria-label="BodyParts3D">
-      <button type="button" data-ebene="bodyparts3d-urinary" aria-pressed="false">BodyParts3D · Harnsystem</button>
-      <button type="button" data-ebene="bodyparts3d-digestive" aria-pressed="false">BodyParts3D · Verdauung</button>
-      <button type="button" data-ebene="bodyparts3d-larynx" aria-pressed="false">BodyParts3D · Kehlkopf</button>
-      <button type="button" data-ebene="bodyparts3d-heart" aria-pressed="false">BodyParts3D · Herz</button>
+      <button type="button" data-ebene="bodyparts3d-urinary" aria-pressed="false" data-hilfe="ebene-atlas">BodyParts3D · Harnsystem<span class="ebenengrund" hidden></span></button>
+      <button type="button" data-ebene="bodyparts3d-digestive" aria-pressed="false" data-hilfe="ebene-atlas">BodyParts3D · Verdauung<span class="ebenengrund" hidden></span></button>
+      <button type="button" data-ebene="bodyparts3d-larynx" aria-pressed="false" data-hilfe="ebene-atlas">BodyParts3D · Kehlkopf<span class="ebenengrund" hidden></span></button>
+      <button type="button" data-ebene="bodyparts3d-heart" aria-pressed="false" data-hilfe="ebene-atlas">BodyParts3D · Herz<span class="ebenengrund" hidden></span></button>
     </div>
     <div id="bodyparts3d-controls" hidden>
-      <label>Struktur <select id="bodyparts3d-structures" aria-controls="view"></select></label>
-      <a href="./lizenzen/bodyparts3d.html">Lizenz und Namensnennung</a>
+      <label>Struktur <select id="bodyparts3d-structures" aria-controls="view" data-hilfe="atlas-struktur"></select></label>
+      <a href="./lizenzen/bodyparts3d.html" data-hilfe="quelle">Lizenz und Namensnennung</a>
     </div>
-    <p id="bodyparts3d-note" hidden>Diese BodyParts3D-Präparate zeigen Strukturen der männlichen Referenzfigur.</p>
+    <p id="bodyparts3d-note" hidden></p>
     <div class="gruppe" id="ebenen" role="group" aria-label="Ebene">
-      <button type="button" data-ebene="haut" aria-pressed="true">Körper</button>
-      <button type="button" data-ebene="muskel" aria-pressed="false">Muskeln</button>
-      <button type="button" data-ebene="skelett" aria-pressed="false">Skelett</button>
-      <button type="button" data-ebene="organ" aria-pressed="false">Organe</button>
-      <button type="button" data-ebene="binde" aria-pressed="false">Bänder &amp; Sehnen</button>
-      <button type="button" data-ebene="nerven" aria-pressed="false">Nerven</button>
-      <button type="button" data-ebene="gefaesse" aria-pressed="false">Gefäße</button>
-      <button type="button" data-ebene="urinary" aria-pressed="false">Harnsystem</button>
-      <button type="button" data-ebene="reproductive" aria-pressed="false">Fortpflanzungsorgane</button>
-      <button type="button" data-ebene="lymph" aria-pressed="false">Lymphsystem</button>
-      <button type="button" data-ebene="faszien" aria-pressed="false">Faszien<span class="ebenengrund" hidden></span></button>
-      <button type="button" data-ebene="haare" aria-pressed="false">Haare<span class="ebenengrund" hidden></span></button>
+      <button type="button" data-ebene="haut" aria-pressed="true" data-hilfe="ebene">Körper</button>
+      <button type="button" data-ebene="muskel" aria-pressed="false" data-hilfe="ebene">Muskeln</button>
+      <button type="button" data-ebene="skelett" aria-pressed="false" data-hilfe="ebene">Skelett</button>
+      <button type="button" data-ebene="organ" aria-pressed="false" data-hilfe="ebene">Organe</button>
+      <button type="button" data-ebene="binde" aria-pressed="false" data-hilfe="ebene">Bänder &amp; Sehnen</button>
+      <button type="button" data-ebene="nerven" aria-pressed="false" data-hilfe="ebene">Nerven</button>
+      <button type="button" data-ebene="gefaesse" aria-pressed="false" data-hilfe="ebene">Gefäße</button>
+      <button type="button" data-ebene="urinary" aria-pressed="false" data-hilfe="ebene">Harnsystem</button>
+      <button type="button" data-ebene="reproductive" aria-pressed="false" data-hilfe="ebene">Fortpflanzungsorgane</button>
+      <button type="button" data-ebene="lymph" aria-pressed="false" data-hilfe="ebene">Lymphsystem</button>
+      <button type="button" data-ebene="faszien" aria-pressed="false" data-hilfe="ebene">Faszien<span class="ebenengrund" hidden></span></button>
+      <button type="button" data-ebene="haare" aria-pressed="false" data-hilfe="ebene">Haare<span class="ebenengrund" hidden></span></button>
     </div>
+    <section id="anatomie-ebenen-details" aria-label="Anatomie der Ebene" hidden></section>
     <div id="organsysteme" hidden>
       <label>Organsystem
-        <select id="organsystem" aria-controls="view"></select>
+        <select id="organsystem" aria-controls="view" data-hilfe="organ-wahl"></select>
       </label>
       <details>
-        <summary>Organsysteme kombinieren</summary>
-        <button type="button" id="organsysteme-alle" aria-controls="view">Alle einblenden</button>
+        <summary data-hilfe="aufklappen">Organsysteme kombinieren</summary>
+        <button type="button" id="organsysteme-alle" aria-controls="view" data-hilfe="organ-alle">Alle einblenden</button>
         <div class="gruppe" id="organsysteme-auswahl" role="group" aria-label="Sichtbare Organsysteme"></div>
       </details>
     </div>
-    <label class="regler">Hülle über der Ebene <input id="huelle" type="range" min="0" max="100" value="0" disabled></label>
+    <label for="atlas-suche">Struktur in dieser Ansicht suchen</label>
+    <input id="atlas-suche" type="search" autocomplete="off" disabled data-hilfe="atlas-suche">
+    <p id="atlas-suchstatus" role="status" hidden></p>
+    <div id="atlas-suchergebnisse" class="gruppe" hidden></div>
+    <label class="regler">Hülle über der Ebene <input id="huelle" type="range" min="0" max="100" value="0" disabled data-hilfe="huelle"></label>
     <div class="gruppe">
-      <button type="button" data-dreh="-1">↶ Drehen</button>
-      <button type="button" data-dreh="1">Drehen ↷</button>
-      <button type="button" id="ganz">Ganze Figur</button>
-      <button type="button" id="linkshaender" aria-pressed="false">Linkshänder-Modus</button>
-      <button type="button" id="lymph-node-open" aria-haspopup="dialog">Lymphknoten: 3D-Präparat</button>
-      <button type="button" id="mittelohr-open" aria-haspopup="dialog" hidden>Mittelohr-Mikro-CT</button>
-      <button type="button" id="ellenbogen-oeffnen" aria-haspopup="dialog">Ellenbogen: 3D-Modell</button>
-      <button type="button" id="beschwerde-modus" aria-pressed="false" aria-controls="beschwerde-punkte">Beschwerdeort markieren</button>
+      <button type="button" data-dreh="-1" data-hilfe="drehen">↶ Drehen</button>
+      <button type="button" data-dreh="1" data-hilfe="drehen">Drehen ↷</button>
+      <button type="button" id="ganz" data-hilfe="ganz">Ganze Figur</button>
+      <button type="button" id="linkshaender" aria-pressed="false" data-hilfe="linkshaender">Linkshänder-Modus</button>
+      <button type="button" id="lymph-node-open" aria-haspopup="dialog" data-hilfe="lymph-dialog">Lymphknoten: 3D-Präparat</button>
+      <button type="button" id="mittelohr-open" aria-haspopup="dialog" hidden data-hilfe="ohr-dialog">Mittelohr-Mikro-CT</button>
+      <button type="button" id="ellenbogen-oeffnen" aria-haspopup="dialog" data-hilfe="ellenbogen-dialog">Ellenbogen: 3D-Modell</button>
+      <button type="button" id="beschwerde-modus" aria-pressed="false" aria-controls="beschwerde-punkte" data-hilfe="beschwerde-modus">Beschwerdeort markieren</button>
     </div>
     <p id="beschwerde-status" role="status"></p>
     <section id="anatomie-lerninhalt" aria-label="Anatomischer Lernbereich" hidden></section>
     <details id="histologie">
-      <summary>Histologie · Gewebe</summary>
+      <summary data-hilfe="aufklappen">Histologie · Gewebe</summary>
       <div class="gruppe" role="group" aria-label="Gewebearten"></div>
     </details>
     <details id="physiologie">
-      <summary>Physiologische Abläufe</summary>
-      <button type="button" id="sinusknoten-molekular" aria-haspopup="dialog">Herz · Sinusknoten</button>
+      <summary data-hilfe="aufklappen">Physiologische Abläufe</summary>
+      <button type="button" id="sinusknoten-molekular" aria-haspopup="dialog" data-hilfe="sinus-molekular">Herz · Sinusknoten</button>
       <div class="gruppe" role="group" aria-label="Physiologische Lehransichten">
-        <button type="button" id="physio-pulswelle-open" aria-controls="physio-card-pulswelle">Pulswelle</button>
-        <button type="button" id="physio-gefaessfluss-open" aria-controls="physio-card-gefaessfluss">Gefäßfluss</button>
-        <button type="button" id="physio-zyklus-open" aria-controls="physio-card-zyklus">Ovarialzyklus</button>
-        <button type="button" id="physio-herzzeitvolumen-open" aria-controls="physio-card-herzzeitvolumen">Herzzeitvolumen</button>
-        <button type="button" id="physio-blutzuckerregelung-open" aria-controls="physio-card-blutzuckerregelung">Blutzuckerregelung</button>
-        <button type="button" id="physio-atemmechanik-open" aria-controls="physio-card-atemmechanik">Atemmechanik</button>
-        <button type="button" id="physio-wasserhaushalt-open" aria-controls="physio-card-wasserhaushalt">Wasserhaushalt</button>
-        <button type="button" id="physio-temperaturregelung-open" aria-controls="physio-card-temperaturregelung">Temperaturregelung</button>
-        <button type="button" id="physio-kalzium-phosphat-open" aria-controls="physio-card-kalzium-phosphat">Kalzium-Phosphat-Haushalt</button>
-        <button type="button" id="physio-sauerstoffbindung-open" aria-controls="physio-card-sauerstoffbindung">Sauerstoffbindung und Bohr-Effekt</button>
-        <button type="button" id="physio-glomerulaere-filtration-open" aria-controls="physio-card-glomerulaere-filtration">Glomeruläre Filtration</button>
-        <button type="button" id="physio-saeure-basen-open" aria-controls="physio-card-saeure-basen">Säure-Basen-Haushalt</button>
+        <button type="button" id="physio-pulswelle-open" aria-controls="physio-card-pulswelle" data-hilfe="physio-karte">Pulswelle</button>
+        <button type="button" id="physio-gefaessfluss-open" aria-controls="physio-card-gefaessfluss" data-hilfe="physio-karte">Gefäßfluss</button>
+        <button type="button" id="physio-zyklus-open" aria-controls="physio-card-zyklus" data-hilfe="physio-karte">Ovarialzyklus</button>
+        <button type="button" id="physio-herzzeitvolumen-open" aria-controls="physio-card-herzzeitvolumen" data-hilfe="physio-karte">Herzzeitvolumen</button>
+        <button type="button" id="physio-blutzuckerregelung-open" aria-controls="physio-card-blutzuckerregelung" data-hilfe="physio-karte">Blutzuckerregelung</button>
+        <button type="button" id="physio-atemmechanik-open" aria-controls="physio-card-atemmechanik" data-hilfe="physio-karte">Atemmechanik</button>
+        <button type="button" id="physio-wasserhaushalt-open" aria-controls="physio-card-wasserhaushalt" data-hilfe="physio-karte">Wasserhaushalt</button>
+        <button type="button" id="physio-temperaturregelung-open" aria-controls="physio-card-temperaturregelung" data-hilfe="physio-karte">Temperaturregelung</button>
+        <button type="button" id="physio-kalzium-phosphat-open" aria-controls="physio-card-kalzium-phosphat" data-hilfe="physio-karte">Kalzium-Phosphat-Haushalt</button>
+        <button type="button" id="physio-sauerstoffbindung-open" aria-controls="physio-card-sauerstoffbindung" data-hilfe="physio-karte">Sauerstoffbindung und Bohr-Effekt</button>
+        <button type="button" id="physio-glomerulaere-filtration-open" aria-controls="physio-card-glomerulaere-filtration" data-hilfe="physio-karte">Glomeruläre Filtration</button>
+        <button type="button" id="physio-saeure-basen-open" aria-controls="physio-card-saeure-basen" data-hilfe="physio-karte">Säure-Basen-Haushalt</button>
+        <button type="button" id="physio-baroreflex-stoerantwort-open" aria-controls="physio-card-baroreflex-stoerantwort">Arterieller Baroreflex bei verändertem Blutdruck</button>
+        <button type="button" id="physio-alveolarventilation-open" aria-controls="physio-card-alveolarventilation">Alveolarventilation und CO₂</button>
+        <button type="button" id="physio-nierenstoffbilanz-open" aria-controls="physio-card-nierenstoffbilanz">Filtrierte Last und Clearance</button>
+        <button type="button" id="physio-metabolische-kompensation-open" aria-controls="physio-card-metabolische-kompensation">Metabolische Azidose und Alkalose</button>
+        <button type="button" id="physio-respiratorische-kompensation-open" aria-controls="physio-card-respiratorische-kompensation">Respiratorische Azidose und Alkalose</button>
+        <button type="button" id="physio-neuron-aktionspotenzial-open" aria-controls="physio-card-neuron-aktionspotenzial">Aktionspotenzial und Muskelzuckung</button>
+        <button type="button" id="physio-cortisolachse-open" aria-controls="physio-card-cortisolachse">Cortisolachse</button>
+        <button type="button" id="physio-schilddruesenachse-stoerantwort-open" aria-controls="physio-card-schilddruesenachse-stoerantwort">Schilddrüsenachse bei verändertem Hormonspiegel</button>
       </div>
       <label>Ablauf
-        <select id="physio-ablauf">
+        <select id="physio-ablauf" data-hilfe="physio-ablauf">
           <option value="">Anatomie</option>
           <option value="heart">Herzschlag</option>
           <option value="heart-detail">Herzinnenraum und Klappen</option>
@@ -146,6 +190,14 @@
           <option value="sauerstoffbindung">Sauerstoffbindung und Bohr-Effekt</option>
           <option value="glomerulaere-filtration">Glomeruläre Filtration</option>
           <option value="saeure-basen">Säure-Basen-Haushalt</option>
+          <option value="baroreflex-stoerantwort">Arterieller Baroreflex bei verändertem Blutdruck</option>
+          <option value="alveolarventilation">Alveolarventilation und CO₂</option>
+          <option value="nierenstoffbilanz">Filtrierte Last und Clearance</option>
+          <option value="metabolische-kompensation">Metabolische Azidose und Alkalose</option>
+          <option value="respiratorische-kompensation">Respiratorische Azidose und Alkalose</option>
+          <option value="neuron-aktionspotenzial">Aktionspotenzial und Muskelzuckung</option>
+          <option value="cortisolachse">Cortisolachse</option>
+          <option value="schilddruesenachse-stoerantwort">Schilddrüsenachse bei verändertem Hormonspiegel</option>
           <option value="proximaler-glukosetransport">SGLT2-Sättigung im proximalen Tubulus</option>
           <option value="renale-glukosebilanz">Transportmaximum und Glukosurie</option>
           <option value="sammelrohr-vasopressin">V₂-Rezeptor und Wasserrückgewinnung</option>
@@ -160,18 +212,18 @@
         </select>
       </label>
       <label>Molekulare Zellwahl
-        <select id="molecular-cell-choice">
+        <select id="molecular-cell-choice" data-hilfe="zelle-wahl">
           <option value="">Zelle auswählen</option>
         </select>
       </label>
-      <button id="molecular-cell-open" type="button" aria-haspopup="dialog" disabled>Zelle öffnen</button>
+      <button id="molecular-cell-open" type="button" aria-haspopup="dialog" disabled data-hilfe="zelle-auf">Zelle öffnen</button>
       <details id="molecular-function-atlas">
-        <summary>Molekularer Funktionsatlas</summary>
+        <summary data-hilfe="aufklappen">Molekularer Funktionsatlas</summary>
       </details>
       <div id="lab-directory">
-        <label>Versuch, Organ oder Thema <input type="search" autocomplete="off" aria-controls="physio-lab-search-results"></label>
+        <label>Versuch, Organ oder Thema <input type="search" autocomplete="off" aria-controls="physio-lab-search-results" data-hilfe="labor-suche"></label>
         <label data-lab-level-filter>Schwierigkeit im Lernpfad
-          <select aria-controls="physio-lab-paths">
+          <select aria-controls="physio-lab-paths" data-hilfe="labor-filter">
             <option value="">Alle Lernpfade</option>
             <option value="Grundlagen">Grundlagen</option>
             <option value="Anwendung">Anwendung</option>
@@ -183,16 +235,16 @@
         <div id="physio-lab-search-results" data-lab-results role="group" aria-label="Lehrversuche zur Suche" hidden></div>
       </div>
       <label id="physio-puls" hidden>Puls
-        <input id="puls" type="range" min="30" max="220" step="1" value="60">
+        <input id="puls" type="range" min="30" max="220" step="1" value="60" data-hilfe="puls">
         <output for="puls"></output>
       </label>
       <label id="physio-atem" hidden>Atemfrequenz
-        <input id="atem" type="range" min="4" max="60" value="12">
+        <input id="atem" type="range" min="4" max="60" value="12" data-hilfe="atem">
         <output for="atem"></output>
       </label>
       <div class="gruppe">
-        <button type="button" id="physio-pause" hidden>Pausieren</button>
-        <button type="button" id="physio-bissen" hidden>Schlucken</button>
+        <button type="button" id="physio-pause" hidden data-hilfe="physio-pause">Pausieren</button>
+        <button type="button" id="physio-bissen" hidden data-hilfe="schlucken">Schlucken</button>
       </div>
       <section id="physio-card-gefaessfluss" class="physio-card" aria-label="Gefäßfluss" hidden></section>
       <section id="physio-card-zyklus" class="physio-card" aria-label="Ovarialzyklus" hidden></section>
@@ -211,30 +263,39 @@
       <section id="physio-card-sauerstoffbindung" class="physio-card" aria-label="Sauerstoffbindung und Bohr-Effekt" hidden></section>
       <section id="physio-card-glomerulaere-filtration" class="physio-card" aria-label="Glomeruläre Filtration" hidden></section>
       <section id="physio-card-saeure-basen" class="physio-card" aria-label="Säure-Basen-Haushalt" hidden></section>
+      <section id="physio-card-baroreflex-stoerantwort" class="physio-card" aria-label="Arterieller Baroreflex bei verändertem Blutdruck" hidden></section>
+      <section id="physio-card-alveolarventilation" class="physio-card" aria-label="Alveolarventilation und CO₂" hidden></section>
+      <section id="physio-card-nierenstoffbilanz" class="physio-card" aria-label="Filtrierte Last und Clearance" hidden></section>
+      <section id="physio-card-metabolische-kompensation" class="physio-card" aria-label="Metabolische Azidose und Alkalose" hidden></section>
+      <section id="physio-card-respiratorische-kompensation" class="physio-card" aria-label="Respiratorische Azidose und Alkalose" hidden></section>
+      <section id="physio-card-neuron-aktionspotenzial" class="physio-card" aria-label="Aktionspotenzial und Muskelzuckung" hidden></section>
+      <section id="physio-card-cortisolachse" class="physio-card" aria-label="Cortisolachse" hidden></section>
+      <section id="physio-card-schilddruesenachse-stoerantwort" class="physio-card" aria-label="Schilddrüsenachse bei verändertem Hormonspiegel" hidden></section>
       <section id="physio-card-proximaler-glukosetransport" class="physio-card" aria-label="SGLT2-Sättigung im proximalen Tubulus" hidden></section>
       <section id="physio-card-renale-glukosebilanz" class="physio-card" aria-label="Transportmaximum und Glukosurie" hidden></section>
       <section id="physio-card-sammelrohr-vasopressin" class="physio-card" aria-label="V₂-Rezeptor und Wasserrückgewinnung" hidden></section>
       <section id="physio-card-ventrikulaere-erregung" class="physio-card" aria-label="Erregungsablauf und Repolarisation der Herzkammer" hidden></section>
       <section id="physio-card-ventrikulaerer-kalziumtransport" class="physio-card" aria-label="Kalziumfreisetzung und Rückführung im Ventrikel" hidden></section>
+      <section id="physio-card-pulmonary-male" class="physio-card" aria-label="Lungenkreislauf" hidden></section>
       <section id="physio-fachmodell" class="physio-card" aria-label="Physiologisches Fachmodell" hidden></section>
       <div id="leber-bedienung" hidden>
-        <button type="button" id="leber-mahlzeit">Mahlzeit</button>
+        <button type="button" id="leber-mahlzeit" data-hilfe="mahlzeit">Mahlzeit</button>
         <label>Gallenblase · schematische Füllung (%)
           <progress id="leber-fuellung" value="0" max="1"></progress>
         </label>
       </div>
       <div id="lymph-bedienung" hidden>
-        <label><input id="lymph-muskelpumpe" type="checkbox"> Muskelpumpe</label>
+        <label><input id="lymph-muskelpumpe" type="checkbox" data-hilfe="muskelpumpe"> Muskelpumpe</label>
       </div>
       <div id="harn-bedienung" hidden>
         <label>Schematische Harnproduktion
-          <input id="harn-rate" type="range" min="0" max="150" step="0.5" value="62.5">
+          <input id="harn-rate" type="range" min="0" max="150" step="0.5" value="62.5" data-hilfe="harn-rate">
           <output id="harn-rate-wert" for="harn-rate">62,5 ml/h</output>
         </label>
-        <button id="harn-entleeren" type="button" disabled>Harnblase entleeren</button>
+        <button id="harn-entleeren" type="button" disabled data-hilfe="harn-leeren">Harnblase entleeren</button>
       </div>
       <label id="herz-auswahl" hidden>Herzstrukturen
-        <select id="herz-struktur">
+        <select id="herz-struktur" data-hilfe="herz-struktur">
           <option value="all">Kammern und Klappen</option>
           <option value="valves">Klappen</option>
           <option value="chambers">Vorhöfe und Kammern</option>
@@ -243,8 +304,8 @@
       <div id="vital-werte" hidden>
         <p>Synthetisches Modell</p>
         <div class="gruppe" role="group" aria-label="Modellzustand">
-          <button type="button" id="vital-ruhe">Ruhe</button>
-          <button type="button" id="vital-last">Belastung</button>
+          <button type="button" id="vital-ruhe" data-hilfe="vital-ruhe">Ruhe</button>
+          <button type="button" id="vital-last" data-hilfe="vital-last">Belastung</button>
         </div>
         <dl>
           <div><dt>Wirksamer Puls</dt><dd id="vital-puls"></dd></div>
@@ -262,16 +323,16 @@
         <p data-reflex-phase aria-live="polite"></p>
         <p>Kniescheibensehne → N. femoralis → Rückenmark (L2–L4) → N. femoralis → M. quadriceps femoris</p>
         <div class="gruppe">
-          <button type="button" data-reflex-back>Zurück</button>
-          <button type="button" data-reflex-next>Weiter</button>
-          <button type="button" data-reflex-close>Schließen</button>
+          <button type="button" data-reflex-back data-hilfe="reflex-zurueck">Zurück</button>
+          <button type="button" data-reflex-next data-hilfe="reflex-weiter">Weiter</button>
+          <button type="button" data-reflex-close data-hilfe="karte-zu">Schließen</button>
         </div>
       </section>
       <section id="nerven-beispiele" aria-label="Schematische Nervenbeispiele" hidden>
         <div class="gruppe" role="group" aria-label="Nervenbeispiel">
-          <button type="button" data-nerven-beispiel="hand" aria-pressed="false">Hand bewegen</button>
-          <button type="button" data-nerven-beispiel="foot" aria-pressed="false">Berührung am Fuß</button>
-          <button type="button" data-nerven-beispiel="rest" aria-pressed="true">Ruhezustand</button>
+          <button type="button" data-nerven-beispiel="hand" aria-pressed="false" data-hilfe="nerven-beispiel">Hand bewegen</button>
+          <button type="button" data-nerven-beispiel="foot" aria-pressed="false" data-hilfe="nerven-beispiel">Berührung am Fuß</button>
+          <button type="button" data-nerven-beispiel="rest" aria-pressed="true" data-hilfe="nerven-beispiel">Ruhezustand</button>
         </div>
         <p data-nerven-weg></p>
         <canvas width="640" height="144" role="img" hidden></canvas>
@@ -280,20 +341,20 @@
       </section>
       <section id="hormon-beispiele" aria-label="Schematische Hormonbeispiele" hidden>
         <label>Hormon
-          <select><option value="adrenalin">Adrenalin</option><option value="insulin">Insulin</option><option value="adh">ADH</option></select>
+          <select data-hilfe="hormon-wahl"><option value="adrenalin">Adrenalin</option><option value="insulin">Insulin</option><option value="adh">ADH</option></select>
         </label>
-        <div class="gruppe"><button type="button">Beispiel starten</button><button type="button" data-zurueck>Ausgangswerte</button></div>
-        <label class="hormon-herz"><input type="checkbox" data-hormon-herz checked> Herzschlag für den Hormontransport</label>
+        <div class="gruppe"><button type="button" data-hilfe="hormon-start">Beispiel starten</button><button type="button" data-zurueck data-hilfe="hormon-reset">Ausgangswerte</button></div>
+        <label class="hormon-herz"><input type="checkbox" data-hormon-herz checked data-hilfe="hormon-herz"> Herzschlag für den Hormontransport</label>
         <p data-hormonweg></p>
         <p><output></output></p>
         <div id="reproduktive-hormone">
-          <button type="button" aria-controls="reproduktive-hormonregler" aria-expanded="false"></button>
+          <button type="button" aria-controls="reproduktive-hormonregler" aria-expanded="false" data-hilfe="hormon-regler-auf"></button>
           <div id="reproduktive-hormonregler" hidden>
-            <label><span data-hormone-regler></span> <input type="range"></label>
+            <label><span data-hormone-regler></span> <input type="range" data-hilfe="hormon-regler"></label>
             <p data-hormone-phase aria-live="polite"></p>
             <div data-hormone-signale></div>
             <p>Relative Modellwerte · keine Laborwerte</p>
-            <p><a data-hormone-quelle target="_blank" rel="noopener"></a></p>
+            <p><a data-hormone-quelle target="_blank" rel="noopener" data-hilfe="quelle"></a></p>
           </div>
         </div>
       </section>
@@ -337,7 +398,7 @@
           </g>
         </svg>
         <p id="herz-volumen-art"></p>
-        <a id="herz-quellen" href="./lizenzen/herzinnenraum.txt" hidden>Quelle und Lizenz der männlichen Herzgeometrie</a>
+        <a id="herz-quellen" href="./lizenzen/herzinnenraum.txt" hidden data-hilfe="quelle">Quelle und Lizenz der männlichen Herzgeometrie</a>
       </section>
     </details>
   </nav>
@@ -346,76 +407,76 @@
     <p role="status"></p>
     <div id="ellenbogen-view" aria-label="3D-Modell der linken Ellenbogenknochen"></div>
     <div class="gruppe" role="group" aria-label="Sichtbare Knochen">
-      <label><input type="checkbox" data-knochen="Humerus" checked> Oberarmknochen</label>
-      <label><input type="checkbox" data-knochen="Ulna" checked> Elle</label>
-      <label><input type="checkbox" data-knochen="Radius" checked> Speiche</label>
+      <label><input type="checkbox" data-knochen="Humerus" checked data-hilfe="ellenbogen-knochen"> Oberarmknochen</label>
+      <label><input type="checkbox" data-knochen="Ulna" checked data-hilfe="ellenbogen-knochen"> Elle</label>
+      <label><input type="checkbox" data-knochen="Radius" checked data-hilfe="ellenbogen-knochen"> Speiche</label>
     </div>
-    <label class="regler">Strecken / Beugen <input id="ellenbogen-beugung" type="range" min="0" max="105" step="1" value="0"></label>
-    <label class="regler">Auswärts- / Einwärtsdrehen <input id="ellenbogen-drehung" type="range" min="-80" max="80" step="1" value="0"></label>
+    <label class="regler">Strecken / Beugen <input id="ellenbogen-beugung" type="range" min="0" max="105" step="1" value="0" data-hilfe="ellenbogen-beugen"></label>
+    <label class="regler">Auswärts- / Einwärtsdrehen <input id="ellenbogen-drehung" type="range" min="-80" max="80" step="1" value="0" data-hilfe="ellenbogen-drehen"></label>
     <p><output></output></p>
     <p>Starre Knochen, geschätzte Achsen. Drehwinkel relativ zur Atlaspose.</p>
-    <p><a href="./lizenzen/ellenbogen.txt">Quelle und Lizenz</a></p>
-    <form method="dialog"><button type="submit">Zurück zum Körper</button></form>
+    <p><a href="./lizenzen/ellenbogen.txt" data-hilfe="quelle">Quelle und Lizenz</a></p>
+    <form method="dialog"><button type="submit" data-hilfe="karte-zu">Zurück zum Körper</button></form>
   </dialog>
   <section class="studienbereich" aria-labelledby="studien-titel">
     <h2 id="studien-titel">Dashboard &amp; Anamnese</h2>
     <details id="befunde" open>
-      <summary>Befunde und Organstatus</summary>
+      <summary data-hilfe="aufklappen">Befunde und Organstatus</summary>
       <p role="status" id="befunde-status">Synthetische Befunde werden geladen …</p>
       <div id="befunde-inhalt" hidden>
         <div class="befunde-auswahl">
-          <label>Untersuchung <select id="befunde-termin"></select></label>
-          <label>Organ <select id="befunde-organ"></select></label>
-          <label>Struktur suchen <input id="befunde-suche" type="search" autocomplete="off"></label>
+          <label>Untersuchung <select id="befunde-termin" data-hilfe="befunde-termin"></select></label>
+          <label>Organ <select id="befunde-organ" data-hilfe="befunde-organ"></select></label>
+          <label>Struktur suchen <input id="befunde-suche" type="search" autocomplete="off" data-hilfe="befunde-suche"></label>
         </div>
-        <button type="button" id="befunde-zur-figur" hidden>Zurück zur Figur</button>
+        <button type="button" id="befunde-zur-figur" hidden data-hilfe="befunde-zurueck">Zurück zur Figur</button>
         <p id="befunde-struktur" role="status"></p>
         <div id="befunde-strukturdetails" hidden></div>
         <div id="befunde-suchergebnisse" class="gruppe"></div>
-        <p><a href="./lizenzen/strukturkatalog.txt">Quellen des Strukturkatalogs</a></p>
+        <p><a href="./lizenzen/strukturkatalog.txt" data-hilfe="quelle">Quellen des Strukturkatalogs</a></p>
         <div id="befunde-abweichungen"></div>
         <details id="befunde-zeitleiste">
-          <summary>Zeitleiste für Untersuchungen und Beschwerden</summary>
+          <summary data-hilfe="aufklappen">Zeitleiste für Untersuchungen und Beschwerden</summary>
           <ol></ol>
         </details>
         <div id="befunde-druck"></div>
         <div id="befunde-gruppen"></div>
-        <details id="befunde-texte"><summary>Beispieluntersuchungen</summary><ul></ul></details>
-        <details id="befunde-gespraech"><summary>Gesprächsvorbereitung</summary><div></div></details>
-        <details id="befunde-mac"><summary>Organübersicht · weiteres Beispiel</summary><dl></dl></details>
+        <details id="befunde-texte"><summary data-hilfe="aufklappen">Beispieluntersuchungen</summary><ul></ul></details>
+        <details id="befunde-gespraech"><summary data-hilfe="aufklappen">Gesprächsvorbereitung</summary><div></div></details>
+        <details id="befunde-mac"><summary data-hilfe="aufklappen">Organübersicht · weiteres Beispiel</summary><dl></dl></details>
       </div>
     </details>
     <details id="beschwerde-punkte" open>
-      <summary>Beschwerdepunkte</summary>
+      <summary data-hilfe="aufklappen">Beschwerdepunkte</summary>
       <p>Punkte und Angaben bleiben bis zum Neuladen im Speicher dieser Seite.</p>
-      <p><a href="#view">Punkt auf der Figur setzen</a></p>
+      <p><a href="#view" data-hilfe="beschwerde-sprung">Punkt auf der Figur setzen</a></p>
       <p data-empty>Keine Punkte gesetzt.</p>
       <ol></ol>
     </details>
     <p>Synthetische Studiendaten · Beispielwerte und Beispielbeschwerden</p>
-    <button type="button" id="studie-laden" aria-controls="studien-dashboard" aria-expanded="false">Demodaten laden</button>
+    <button type="button" id="studie-laden" aria-controls="studien-dashboard" aria-expanded="false" data-hilfe="studie-laden">Demodaten laden</button>
     <p id="studie-status" role="status"></p>
     <div id="studien-dashboard" hidden>
       <label>Organstatus
-        <select id="studien-organ"></select>
+        <select id="studien-organ" data-hilfe="studie-organ"></select>
       </label>
       <p id="studien-organstatus" role="status"></p>
       <label>Messreihe
-        <select id="studien-reihe"></select>
+        <select id="studien-reihe" data-hilfe="studie-reihe"></select>
       </label>
       <div id="studien-verlauf"></div>
       <details>
-        <summary>Synthetische Anamnese</summary>
-        <label>Beispielbeschwerde <select id="studien-anamnese"></select></label>
+        <summary data-hilfe="aufklappen">Synthetische Anamnese</summary>
+        <label>Beispielbeschwerde <select id="studien-anamnese" data-hilfe="studie-anamnese"></select></label>
         <dl id="studien-beschwerde"></dl>
-        <p><a href="#beschwerde-punkte">Beschwerdeort auf der Figur markieren</a></p>
+        <p><a href="#beschwerde-punkte" data-hilfe="beschwerde-liste">Beschwerdeort auf der Figur markieren</a></p>
       </details>
     </div>
     <details id="stoffwechsel">
-      <summary>Stoffwechsel, Hormone &amp; Gasaustausch</summary>
+      <summary data-hilfe="aufklappen">Stoffwechsel, Hormone &amp; Gasaustausch</summary>
       <p>Synthetische Referenzverläufe. Wählen Sie ein Szenario und einen Zeitpunkt in der Modellzeit.</p>
-      <label>Szenario <select disabled><option>Wird geladen</option></select></label>
-      <label>Zeitpunkt <input type="range" min="0" max="0" value="0" disabled></label>
+      <label>Szenario <select disabled data-hilfe="stoff-szenario"><option>Wird geladen</option></select></label>
+      <label>Zeitpunkt <input type="range" min="0" max="0" value="0" disabled data-hilfe="stoff-zeit"></label>
       <p><output></output></p>
       <p role="status"></p>
       <table>
@@ -425,19 +486,19 @@
       </table>
     </details>
     <details id="stoffwechsel-versuch">
-      <summary>Stoffwechsel frei simulieren</summary>
+      <summary data-hilfe="aufklappen">Stoffwechsel frei simulieren</summary>
       <p>Synthetisches Modell · Die Berechnung läuft lokal im Browser. Puls und Atemfrequenz wirken ab dem nächsten Zeitschritt.</p>
       <form id="stoff-versuch-form" autocomplete="off">
         <fieldset id="stoff-versuch-eingaben" disabled>
           <legend>Modelleingaben</legend>
           <label>Puls (Schläge/min)
-            <input id="stoff-puls" type="number" min="40" max="180" step="1" value="72" required>
+            <input id="stoff-puls" type="number" min="40" max="180" step="1" value="72" required data-hilfe="stoff-puls">
           </label>
           <label>Atemfrequenz (Atemzüge/min)
-            <input id="stoff-atmung" type="number" min="8" max="40" step="1" value="14" required>
+            <input id="stoff-atmung" type="number" min="8" max="40" step="1" value="14" required data-hilfe="stoff-atmung">
           </label>
           <label>Ereignis
-            <select id="stoff-ereignis">
+            <select id="stoff-ereignis" data-hilfe="stoff-ereignis">
               <option value="meal">Mahlzeit</option>
               <option value="mixed">Gemischte Mahlzeit</option>
               <option value="hold">Atem anhalten</option>
@@ -451,13 +512,13 @@
               <option value="waterFast">Wasserfasten</option>
             </select>
           </label>
-          <button type="button" id="stoff-ereignis-start">Ereignis auslösen</button>
+          <button type="button" id="stoff-ereignis-start" data-hilfe="stoff-start">Ereignis auslösen</button>
           <label>Zeitschritt (1–43.200 Modellsekunden)
-            <input id="stoff-schritt" type="number" min="1" max="43200" step="1" value="60" required>
+            <input id="stoff-schritt" type="number" min="1" max="43200" step="1" value="60" required data-hilfe="stoff-schritt">
           </label>
           <div class="gruppe">
-            <button type="submit" id="stoff-weiter">Zeit fortsetzen</button>
-            <button type="button" id="stoff-reset">Versuch zurücksetzen</button>
+            <button type="submit" id="stoff-weiter" data-hilfe="stoff-weiter">Zeit fortsetzen</button>
+            <button type="button" id="stoff-reset" data-hilfe="stoff-reset">Versuch zurücksetzen</button>
           </div>
         </fieldset>
       </form>
@@ -471,7 +532,7 @@
     </details>
   </section>
   <details>
-    <summary>Darstellung und Abdeckung</summary>
+    <summary data-hilfe="aufklappen">Darstellung und Abdeckung</summary>
     <p>Die Figuren, Unterwäsche und anatomischen Ebenen verwenden die mit dieser Browserfassung ausgelieferten 3D-Netze. Die Physiologie folgt synthetischen Darstellungszyklen. Beide Referenzfiguren verwenden ihre eigenen Gefäßnetze. Für die weibliche Referenz sind arterielle Abschnitte mit Streckenkoordinaten hinterlegt.</p>
     <p>Harnsystem und Fortpflanzungsorgane sind bei beiden Referenzfiguren als Teilansichten verfügbar. Faszien und Haare sind als eigene Ebenen für die männliche Referenzfigur verfügbar.</p>
     <p>In den ursprünglichen männlichen Referenzebenen fehlen Ileum, Blinddarm, Rektum und Analkanal. Bei der weiblichen Referenz fehlen Harnröhre, äußere Genitalien und das 3D-Netz des Herzinnenraums. Teile der weiblichen Harnblase, das Rektum und die Vagina sind vorhanden.</p>
@@ -479,38 +540,43 @@
 
   </details>
   <details>
-    <summary>Quellen und Lizenzen</summary>
+    <summary data-hilfe="aufklappen">Quellen und Lizenzen</summary>
     <p>Atlas und weibliches Register: CC BY 4.0 – Kristen Browne, Heidi Schlehlein, HuBMAP, Courtesy of the U.S. National Library of Medicine. Anatomische Netze und Namenszuordnungen: Z-Anatomy, CC BY-SA 4.0; BodyParts3D, CC BY 4.0. Weibliche Hülle: MakeHuman, CC0. Darstellung: three.js (MIT).</p>
     <p lang="en">BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.</p>
     <p>Verfügbare Nachweise
-      <a href="./lizenzen/bodyparts3d.html">BodyParts3D-Präparate (CC BY 4.0)</a> ·
-      <a href="./lizenzen/atlas-attribution.txt">Atlas-Nachweise</a> ·
-      <a href="./lizenzen/atlas-lizenzen.txt">Atlas-Lizenzen</a> ·
-      <a href="./lizenzen/z-anatomy-license.txt">Z-Anatomy</a> ·
-      <a href="./lizenzen/faszien-und-galea.txt">Faszien und Galea</a> ·
-      <a href="./lizenzen/unterhose-herkunft.txt">Bekleidung männlich</a> ·
-      <a href="./lizenzen/weibliche-gefaessauszuege.txt">Weibliche Gefäß-, Lymph- und Hormonnetze</a> ·
-      <a href="./lizenzen/hra-weibliche-netze.txt">Weibliche Atlasnetze dieser Fassung</a> ·
-      <a href="./lizenzen/weiblich-attribution.txt">Weiblich: Nachweise</a> ·
-      <a href="./lizenzen/weiblich-lizenzen.txt">Weiblich: Lizenzen</a> ·
-      <a href="./lizenzen/weibliche-oberflaeche-quellen.txt">Weibliche Oberfläche</a>    </p>
+      <a href="./lizenzen/bodyparts3d.html" data-hilfe="quelle">BodyParts3D-Präparate (CC BY 4.0)</a> ·
+      <a href="./lizenzen/sammelstand.html" data-hilfe="quelle">Quellen und Lizenzen der neuen Medien</a> ·
+      <a href="./lizenzen/atlas-attribution.txt" data-hilfe="quelle">Atlas-Nachweise</a> ·
+      <a href="./lizenzen/atlas-lizenzen.txt" data-hilfe="quelle">Atlas-Lizenzen</a> ·
+      <a href="./lizenzen/z-anatomy-license.txt" data-hilfe="quelle">Z-Anatomy</a> ·
+      <a href="./lizenzen/faszien-und-galea.txt" data-hilfe="quelle">Faszien und Galea</a> ·
+      <a href="./lizenzen/unterhose-herkunft.txt" data-hilfe="quelle">Bekleidung männlich</a> ·
+      <a href="./lizenzen/weibliche-gefaessauszuege.txt" data-hilfe="quelle">Weibliche Gefäß-, Lymph- und Hormonnetze</a> ·
+      <a href="./lizenzen/hra-weibliche-netze.txt" data-hilfe="quelle">Weibliche Atlasnetze dieser Fassung</a> ·
+      <a href="./lizenzen/weiblich-attribution.txt" data-hilfe="quelle">Weiblich: Nachweise</a> ·
+      <a href="./lizenzen/weiblich-lizenzen.txt" data-hilfe="quelle">Weiblich: Lizenzen</a> ·
+      <a href="./lizenzen/weibliche-oberflaeche-quellen.txt" data-hilfe="quelle">Weibliche Oberfläche</a>    </p>
   </details>
 </main>
 <dialog id="detail-nicht-verfuegbar" aria-labelledby="detail-nicht-verfuegbar-text">
   <p id="detail-nicht-verfuegbar-text">Dieser Detailbereich ist in dieser Fassung nicht verfügbar</p>
-  <form method="dialog"><button type="submit">Schließen</button></form>
+  <form method="dialog"><button type="submit" data-hilfe="karte-zu">Schließen</button></form>
 </dialog>
 <dialog id="avatar-editor" aria-labelledby="avatar-title">
   <form method="dialog">
     <h2 id="avatar-title">Charakter erstellen</h2>
     <p>Wählen Sie ein Porträt und passen Sie das zugehörige schematische 3D-Modell an.</p>
+    <div id="avatar-atlas-figure" hidden>
+      <button type="button" data-atlas-figure="m">Männlich</button>
+      <button type="button" data-atlas-figure="w">Weiblich</button>
+    </div>
     <div class="avatar-editor-body">
       <section class="avatar-catalog" aria-label="Ausgangsfigur wählen">
         <div id="avatar-filters">
-          <label>Suche <input type="search" name="avatarSearch" placeholder="Name oder Merkmal"></label>
-          <label>Alter <select data-filter="age"><option value="">Alle</option><option value="child">Kind / Jugend</option><option value="young">18–39</option><option value="adult">40–59</option><option value="older">Ab 60</option></select></label>
-          <label>Figur <select data-filter="expression"><option value="">Alle</option><option value="feminine">Weiblich</option><option value="masculine">Männlich</option></select></label>
-          <label>Körperbau <select data-filter="build"><option value="">Alle</option><option value="slim">Schlank</option><option value="middle">Mittel</option><option value="athletic">Athletisch</option><option value="broad">Kräftig</option><option value="full">Sehr kräftig</option></select></label>
+          <label>Suche <input type="search" name="avatarSearch" placeholder="Name oder Merkmal" data-hilfe="avatar-suche"></label>
+          <label>Alter <select data-filter="age" data-hilfe="avatar-filter"><option value="">Alle</option><option value="child">Kind / Jugend</option><option value="young">18–39</option><option value="adult">40–59</option><option value="older">Ab 60</option></select></label>
+          <label>Figur <select data-filter="expression" data-hilfe="avatar-filter"><option value="">Alle</option><option value="feminine">Weiblich</option><option value="masculine">Männlich</option></select></label>
+          <label>Körperbau <select data-filter="build" data-hilfe="avatar-filter"><option value="">Alle</option><option value="slim">Schlank</option><option value="middle">Mittel</option><option value="athletic">Athletisch</option><option value="broad">Kräftig</option><option value="full">Sehr kräftig</option></select></label>
         </div>
         <p id="avatar-results" aria-live="polite"></p>
         <fieldset id="avatar-gallery"><legend>Ausgangsfigur</legend></fieldset>
@@ -522,30 +588,30 @@
         <fieldset id="avatar-controls"><legend>Aussehen anpassen</legend></fieldset>
       </div>
     </div>
-    <footer><button type="button" data-avatar-reset>Ausgangsfigur zurücksetzen</button><button type="button" data-avatar-cancel>Abbrechen</button><button type="submit">Übernehmen</button></footer>
+    <footer><button type="button" data-avatar-reset data-hilfe="avatar-reset">Ausgangsfigur zurücksetzen</button><button type="button" data-avatar-cancel data-hilfe="avatar-abbruch">Abbrechen</button><button type="submit" data-hilfe="avatar-speichern">Übernehmen</button></footer>
   </form>
 </dialog>
 <dialog id="lymph-node-reference" aria-labelledby="lymph-node-title" style="width:min(42rem, 92vw)">
   <h2 id="lymph-node-title">Mesenterialer Lymphknoten</h2>
   <p>Originalpräparat in eigenen Koordinaten. Die Lage in der Körperfigur ist offen.</p>
-  <label>Struktur <select disabled></select></label>
+  <label>Struktur <select disabled data-hilfe="lymph-struktur"></select></label>
   <p role="status" aria-live="polite"></p>
   <div data-model aria-label="Drehbares Lymphknotenpräparat" style="height:min(52vh, 27rem)"></div>
-  <p>Li Yao, Kristen Browne und Heidi Schlehlein · HuBMAP Human Reference Atlas v1.4 · <a href="https://doi.org/10.48539/HBM532.TNXR.875">Originalquelle</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-  <form method="dialog"><button type="submit">Schließen</button></form>
+  <p>Li Yao, Kristen Browne und Heidi Schlehlein · HuBMAP Human Reference Atlas v1.4 · <a href="https://doi.org/10.48539/HBM532.TNXR.875" data-hilfe="quelle">Originalquelle</a> · <a href="https://creativecommons.org/licenses/by/4.0/" data-hilfe="quelle">CC BY 4.0</a></p>
+  <form method="dialog"><button type="submit" data-hilfe="karte-zu">Schließen</button></form>
 </dialog>
 <dialog id="mittelohr-reference" aria-labelledby="mittelohr-title" style="width:min(36rem, 92vw)">
   <h2 id="mittelohr-title">Rechtes Mittelohr im Mikro-CT</h2>
-  <label>Schnittebene <select disabled></select></label>
+  <label>Schnittebene <select disabled data-hilfe="ohr-schnitt"></select></label>
   <p role="status" aria-live="polite"></p>
   <div style="text-align:center"><img hidden width="502" height="624" style="max-width:100%; height:auto" alt=""></div>
   <p data-caption></p>
-  <p><a data-source-article></a> · <a data-source-license></a></p>
+  <p><a data-source-article data-hilfe="quelle"></a> · <a data-source-license data-hilfe="quelle"></a></p>
   <p data-changes></p>
-  <form method="dialog"><button type="submit">Zur 3D-Ansicht</button></form>
+  <form method="dialog"><button type="submit" data-hilfe="karte-zu">Zur 3D-Ansicht</button></form>
 </dialog>
 <dialog id="histologie-dialog" aria-labelledby="histologie-titel">
-  <form method="dialog"><button type="submit" autofocus>Schließen</button></form>
+  <form method="dialog"><button type="submit" autofocus data-hilfe="karte-zu">Schließen</button></form>
   <h2 id="histologie-titel"></h2>
   <section id="histologie-inhalt"></section>
   <p id="histologie-status" role="status"></p>
@@ -557,5 +623,6 @@
 <script type="module" src="./molekular/paketwahl.js"></script>
 <script type="module" src="./stoffwechsel.js"></script>
 <script type="module" src="./stoff-versuch.js"></script>
+<script type="module" src="./schnellhilfe.js"></script>
 </body>
 </html>

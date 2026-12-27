@@ -329,6 +329,12 @@
         "label": "Niere – Organkontext des proximalen Tubulus"
       }
     ],
-    "regler": "glucose"
+    "regler": "glucose",
+    "materialbindung": {
+      "rueckresorption": [
+        "physiomol2-p05023",
+        "alphafold-p29972"
+      ]
+    }
   }
 }

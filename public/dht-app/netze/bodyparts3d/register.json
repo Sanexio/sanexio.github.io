@@ -104,7 +104,11 @@
             "isa-FJ2603.glb",
             "isa-FJ2604.glb",
             "isa-FJ2605.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Proximaler Abschnitt des Krummdarms",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Proximal part of ileum (FMA14964)"
+          }
         },
         {
           "fma": "FMA14965",
@@ -124,7 +128,11 @@
             "isa-FJ2583.glb",
             "isa-FJ2584.glb",
             "isa-FJ2586.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Mittlerer Abschnitt des Krummdarms",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Middle part of ileum (FMA14965)"
+          }
         },
         {
           "fma": "FMA14966",
@@ -167,7 +175,11 @@
           "color": "junction",
           "files": [
             "isa-FJ2599.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Übergang vom Krummdarm zum Blinddarm",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Ileocecal junction (FMA11338)"
+          }
         },
         {
           "fma": "FMA14544",
@@ -220,7 +232,14 @@
           "color": "cartilage",
           "files": [
             "isa-FJ2773.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Keilknorpel links",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Left cuneiform cartilage (FMA55118)",
+            "ta2": "TA2:998",
+            "la": "Cartilago cuneiformis",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=20"
+          }
         },
         {
           "fma": "FMA55114",
@@ -275,7 +294,14 @@
           "color": "cartilage",
           "files": [
             "isa-FJ2795.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Keilknorpel rechts",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right cuneiform cartilage (FMA55117)",
+            "ta2": "TA2:998",
+            "la": "Cartilago cuneiformis",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=20"
+          }
         },
         {
           "fma": "FMA55099",
@@ -297,7 +323,14 @@
           "color": "connective",
           "files": [
             "isa-FJ2771.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Zungenbein-Kehldeckel-Band",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Hyo-epiglottic ligament (FMA55227)",
+            "ta2": "TA2:1656",
+            "la": "Ligamentum hyoepiglotticum",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=40"
+          }
         },
         {
           "fma": "FMA55252",
@@ -308,7 +341,14 @@
           "color": "connective",
           "files": [
             "isa-FJ2777.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Elastischer Kehlkopfkegel links",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Left conus elasticus (FMA55252)",
+            "ta2": "TA2:1660",
+            "la": "Conus elasticus",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=40"
+          }
         },
         {
           "fma": "FMA55141",
@@ -319,7 +359,14 @@
           "color": "connective",
           "files": [
             "isa-FJ2779.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Seitliches Schildknorpel-Zungenbein-Band links",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Left lateral thyrohyoid ligament (FMA55141)",
+            "ta2": "TA2:1653",
+            "la": "Ligamentum thyreohyoideum laterale",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=40"
+          }
         },
         {
           "fma": "FMA55134",
@@ -330,7 +377,14 @@
           "color": "connective",
           "files": [
             "isa-FJ2786.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Schildknorpel-Zungenbein-Membran links",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Left thyrohyoid membrane (FMA55134)",
+            "ta2": "TA2:1651",
+            "la": "Membrana thyreohyoidea",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=40"
+          }
         },
         {
           "fma": "FMA55246",
@@ -352,7 +406,14 @@
           "color": "connective",
           "files": [
             "isa-FJ2789.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Mittleres Ringknorpel-Schildknorpel-Band",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Median cricothyroid ligament (FMA55237)",
+            "ta2": "TA2:1662",
+            "la": "Ligamentum cricothyreoideum medianum",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=40"
+          }
         },
         {
           "fma": "FMA55138",
@@ -363,7 +424,14 @@
           "color": "connective",
           "files": [
             "isa-FJ2790.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Mittleres Schildknorpel-Zungenbein-Band",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Median thyrohyoid ligament (FMA55138)",
+            "ta2": "TA2:1652",
+            "la": "Ligamentum thyreohyoideum medianum",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=40"
+          }
         },
         {
           "fma": "FMA55251",
@@ -374,7 +442,14 @@
           "color": "connective",
           "files": [
             "isa-FJ2794.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Elastischer Kehlkopfkegel rechts",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right conus elasticus (FMA55251)",
+            "ta2": "TA2:1660",
+            "la": "Conus elasticus",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=40"
+          }
         },
         {
           "fma": "FMA55140",
@@ -385,7 +460,14 @@
           "color": "connective",
           "files": [
             "isa-FJ2797.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Seitliches Schildknorpel-Zungenbein-Band rechts",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right lateral thyrohyoid ligament (FMA55140)",
+            "ta2": "TA2:1653",
+            "la": "Ligamentum thyreohyoideum laterale",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=40"
+          }
         },
         {
           "fma": "FMA55133",
@@ -396,7 +478,14 @@
           "color": "connective",
           "files": [
             "isa-FJ2804.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Schildknorpel-Zungenbein-Membran rechts",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right thyrohyoid membrane (FMA55133)",
+            "ta2": "TA2:1651",
+            "la": "Membrana thyreohyoidea",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=40"
+          }
         },
         {
           "fma": "FMA55245",
@@ -418,7 +507,14 @@
           "color": "connective",
           "files": [
             "isa-FJ2807.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Schildknorpel-Kehldeckel-Band",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Thyro-epiglottic ligament (FMA55230)",
+            "ta2": "TA2:1655",
+            "la": "Ligamentum thyreoepiglotticum",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=40"
+          }
         },
         {
           "fma": "FMA46605",
@@ -628,7 +724,14 @@
           "color": "arterien",
           "files": [
             "isa-FJ1931.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Absteigende Brustaorta",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Descending thoracic aorta (FMA87217)",
+            "ta2": "TA2:4186",
+            "la": "Aorta thoracica",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=15"
+          }
         },
         {
           "fma": "FMA3789",
@@ -639,7 +742,14 @@
           "color": "arterien",
           "files": [
             "isa-FJ1932.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Bauchaorta",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Abdominal aorta (FMA3789)",
+            "ta2": "TA2:4205",
+            "la": "Aorta abdominalis",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=15"
+          }
         },
         {
           "fma": "FMA7247",
@@ -650,7 +760,14 @@
           "color": "klappen",
           "files": [
             "isa-FJ2417.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Linke vordere Tasche der Pulmonalklappe",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Left anterior cusp of pulmonary valve (FMA7247)",
+            "ta2": "TA2:4011",
+            "la": "Valvula semilunaris sinistra valvae trunci pulmonalis",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=8"
+          }
         },
         {
           "fma": "FMA7265",
@@ -661,7 +778,11 @@
           "color": "kammern",
           "files": [
             "isa-FJ2418.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Vorderer seitlicher Kopf des seitlichen Papillarmuskels der linken Herzkammer",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Anterolateral head of lateral papillary muscle of left ventricle (FMA7265)"
+          }
         },
         {
           "fma": "FMA7260",
@@ -672,7 +793,14 @@
           "color": "kammern",
           "files": [
             "isa-FJ2419.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Vorderer Papillarmuskel der rechten Herzkammer",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Anterior papillary muscle of right ventricle (FMA7260)",
+            "ta2": "TA2:4044",
+            "la": "Musculus papillaris anterior ventriculi dextri",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=9"
+          }
         },
         {
           "fma": "FMA7242",
@@ -683,7 +811,14 @@
           "color": "klappen",
           "files": [
             "isa-FJ2420.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Vorderes Segel der Mitralklappe",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Anterior leaflet of mitral valve (FMA7242)",
+            "ta2": "TA2:3989",
+            "la": "Cuspis anterior valvae atrioventricularis sinistrae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
         },
         {
           "fma": "FMA7238",
@@ -694,7 +829,14 @@
           "color": "klappen",
           "files": [
             "isa-FJ2421.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Vorderes Segel der Trikuspidalklappe",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Anterior leaflet of tricuspid valve (FMA7238)",
+            "ta2": "TA2:3984",
+            "la": "Cuspis superior valvae atrioventricularis dextrae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=6"
+          }
         },
         {
           "fma": "FMA9466",
@@ -705,7 +847,11 @@
           "color": "kammern",
           "files": [
             "isa-FJ2422.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Innenraum der linken Herzkammer",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Cavity of left ventricle (FMA9466)"
+          }
         },
         {
           "fma": "FMA9291",
@@ -716,7 +862,11 @@
           "color": "kammern",
           "files": [
             "isa-FJ2423.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Innenraum der rechten Herzkammer",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Cavity of right ventricle (FMA9291)"
+          }
         },
         {
           "fma": "FMA11359",
@@ -727,7 +877,11 @@
           "color": "kammern",
           "files": [
             "isa-FJ2424.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Innenraum des rechten Vorhofs",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Cavity of right atrium (FMA11359)"
+          }
         },
         {
           "fma": "FMA9465",
@@ -738,7 +892,11 @@
           "color": "kammern",
           "files": [
             "isa-FJ2425.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Innenraum des linken Vorhofs",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Cavity of left atrium (FMA9465)"
+          }
         },
         {
           "fma": "FMA7254",
@@ -749,7 +907,14 @@
           "color": "klappen",
           "files": [
             "isa-FJ2426.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Linke hintere Tasche der Aortenklappe",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Left posterior cusp of aortic valve (FMA7254)",
+            "ta2": "TA2:3996",
+            "la": "Valvula coronaria sinistra",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
         },
         {
           "fma": "FMA7250",
@@ -760,7 +925,11 @@
           "color": "klappen",
           "files": [
             "isa-FJ2427.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Hintere Tasche der Pulmonalklappe",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Posterior cusp of pulmonary valve (FMA7250)"
+          }
         },
         {
           "fma": "FMA13884",
@@ -771,7 +940,11 @@
           "color": "kammern",
           "files": [
             "isa-FJ2428.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Herzkammerwand",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Wall of ventricle (FMA13884)"
+          }
         },
         {
           "fma": "FMA7264",
@@ -793,7 +966,14 @@
           "color": "kammern",
           "files": [
             "isa-FJ2430.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Hinterer Papillarmuskel der rechten Herzkammer",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Posterior papillary muscle of right ventricle (FMA7261)",
+            "ta2": "TA2:4045",
+            "la": "Musculus papillaris inferior ventriculi dextri",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=9"
+          }
         },
         {
           "fma": "FMA7252",
@@ -804,7 +984,14 @@
           "color": "klappen",
           "files": [
             "isa-FJ2431.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Rechte hintere Tasche der Aortenklappe",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right posterior cusp of aortic valve (FMA7252)",
+            "ta2": "TA2:3997",
+            "la": "Valvula noncoronaria",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
         },
         {
           "fma": "FMA7243",
@@ -815,7 +1002,14 @@
           "color": "klappen",
           "files": [
             "isa-FJ2432.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Hinteres Segel der Mitralklappe",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Posterior leaflet of mitral valve (FMA7243)",
+            "ta2": "TA2:3990",
+            "la": "Cuspis posterior valvae atrioventricularis sinistrae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
         },
         {
           "fma": "FMA7239",
@@ -826,7 +1020,14 @@
           "color": "klappen",
           "files": [
             "isa-FJ2433.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Hinteres Segel der Trikuspidalklappe",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Posterior leaflet of tricuspid valve (FMA7239)",
+            "ta2": "TA2:3985",
+            "la": "Cuspis inferior valvae atrioventricularis dextrae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
         },
         {
           "fma": "FMA7249",
@@ -837,7 +1038,14 @@
           "color": "klappen",
           "files": [
             "isa-FJ2434.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Rechte vordere Tasche der Pulmonalklappe",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right anterior cusp of pulmonary valve (FMA7249)",
+            "ta2": "TA2:4010",
+            "la": "Valvula semilunaris dextra valvae trunci pulmonalis",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=8"
+          }
         },
         {
           "fma": "FMA7253",
@@ -848,7 +1056,14 @@
           "color": "klappen",
           "files": [
             "isa-FJ2435.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Vordere Tasche der Aortenklappe",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Anterior cusp of aortic valve (FMA7253)",
+            "ta2": "TA2:3995",
+            "la": "Valvula coronaria dextra",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
         },
         {
           "fma": "FMA7240",
@@ -859,7 +1074,14 @@
           "color": "klappen",
           "files": [
             "isa-FJ2436.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Scheidewandseitiges Segel der Trikuspidalklappe",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Septal leaflet of tricuspid valve (FMA7240)",
+            "ta2": "TA2:3986",
+            "la": "Cuspis septalis valvae atrioventricularis dextrae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
         },
         {
           "fma": "FMA7262",
@@ -870,7 +1092,14 @@
           "color": "kammern",
           "files": [
             "isa-FJ2437.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Scheidewandseitiger Papillarmuskel der rechten Herzkammer",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Septal papillary muscle of right ventricle (FMA7262)",
+            "ta2": "TA2:4046",
+            "la": "Musculus papillaris septalis ventriculi dextri",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=9"
+          }
         },
         {
           "fma": "FMA9531",
@@ -881,7 +1110,11 @@
           "color": "kammern",
           "files": [
             "isa-FJ2438.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Wand des linken Vorhofs",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Wall of left atrium (FMA9531)"
+          }
         },
         {
           "fma": "FMA9457",
@@ -892,7 +1125,11 @@
           "color": "kammern",
           "files": [
             "isa-FJ2439.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Wand des rechten Vorhofs",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Wall of right atrium (FMA9457)"
+          }
         },
         {
           "fma": "FMA74912",
@@ -903,7 +1140,11 @@
           "color": "arterien",
           "files": [
             "isa-FJ2631.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Stamm des vorderen Zwischenkammerastes der linken Herzkranzarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Trunk of anterior interventricular branch of left coronary artery (FMA74912)"
+          }
         },
         {
           "fma": "FMA3872",
@@ -915,7 +1156,11 @@
           "files": [
             "isa-FJ2632.glb",
             "isa-FJ2645.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Erster rechter Vorderast des vorderen Zwischenkammerastes der linken Herzkranzarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens First right anterior branch of anterior interventricular branch of left coronary artery (FMA3872)"
+          }
         },
         {
           "fma": "FMA3860",
@@ -935,7 +1180,14 @@
             "isa-FJ2640.glb",
             "isa-FJ2642.glb",
             "isa-FJ2648.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Diagonalast des vorderen absteigenden Astes der linken Herzkranzarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Diagonal branch of anterior descending branch of left coronary artery (FMA3860)",
+            "ta2": "TA2:4146",
+            "la": "Ramus diagonalis arteriae interventricularis anterioris",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=13"
+          }
         },
         {
           "fma": "FMA3876",
@@ -947,7 +1199,11 @@
           "files": [
             "isa-FJ2641.glb",
             "isa-FJ2647.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Dritter rechter Vorderast des vorderen Zwischenkammerastes der linken Herzkranzarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Third right anterior branch of anterior interventricular branch of left coronary artery (FMA3876)"
+          }
         },
         {
           "fma": "FMA3868",
@@ -959,7 +1215,14 @@
           "files": [
             "isa-FJ2643.glb",
             "isa-FJ2644.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Konusast des vorderen Zwischenkammerastes der linken Herzkranzarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Conus branch of anterior interventricular branch of left coronary artery (FMA3868)",
+            "ta2": "TA2:4144",
+            "la": "Ramus coni arteriosi arteriae interventricularis anterioris",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=13"
+          }
         },
         {
           "fma": "FMA3874",
@@ -970,7 +1233,11 @@
           "color": "arterien",
           "files": [
             "isa-FJ2646.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Zweiter rechter Vorderast des vorderen Zwischenkammerastes der linken Herzkranzarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Second right anterior branch of anterior interventricular branch of left coronary artery (FMA3874)"
+          }
         },
         {
           "fma": "FMA3895",
@@ -986,7 +1253,14 @@
             "isa-FJ2652.glb",
             "isa-FJ2653.glb",
             "isa-FJ2654.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Umlaufender Ast der linken Herzkranzarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Circumflex branch of left coronary artery (FMA3895)",
+            "ta2": "TA2:4148",
+            "la": "Arteria circumflexa cordis",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=13"
+          }
         },
         {
           "fma": "FMA4706",
@@ -997,7 +1271,14 @@
           "color": "venen",
           "files": [
             "isa-FJ2655.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Herzvenensinus",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Coronary sinus (FMA4706)",
+            "ta2": "TA2:4158",
+            "la": "Sinus coronarius",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=14"
+          }
         },
         {
           "fma": "FMA4707",
@@ -1008,7 +1289,14 @@
           "color": "venen",
           "files": [
             "isa-FJ2656.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Große Herzvene",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Great cardiac vein (FMA4707)",
+            "ta2": "TA2:4159",
+            "la": "Vena magna cordis",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=14"
+          }
         },
         {
           "fma": "FMA66403",
@@ -1027,7 +1315,14 @@
             "isa-FJ2663.glb",
             "isa-FJ2664.glb",
             "isa-FJ2665.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Vordere Zwischenkammervene",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Anterior interventricular vein (FMA66403)",
+            "ta2": "TA2:4160",
+            "la": "Vena interventricularis anterior",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=14"
+          }
         },
         {
           "fma": "FMA3818",
@@ -1042,7 +1337,14 @@
             "isa-FJ2672.glb",
             "isa-FJ2674.glb",
             "isa-FJ2675.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Randast der rechten Herzkranzarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Marginal branch of right coronary artery (FMA3818)",
+            "ta2": "TA2:4137",
+            "la": "Ramus marginalis dexter arteriae coronariae dextrae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=13"
+          }
         },
         {
           "fma": "FMA3807",
@@ -1054,7 +1356,14 @@
           "files": [
             "isa-FJ2670.glb",
             "isa-FJ2676.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Rechte Konusarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right conus artery (FMA3807)",
+            "ta2": "TA2:4132",
+            "la": "Ramus coni arteriosi arteriae coronariae dextrae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=12"
+          }
         },
         {
           "fma": "FMA3815",
@@ -1067,7 +1376,11 @@
             "isa-FJ2671.glb",
             "isa-FJ2673.glb",
             "isa-FJ2677.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Erster vorderer Kammerast der rechten Herzkranzarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens First anterior ventricular branch of right coronary artery (FMA3815)"
+          }
         },
         {
           "fma": "FMA4713",
@@ -1091,7 +1404,14 @@
             "isa-FJ2689.glb",
             "isa-FJ2690.glb",
             "isa-FJ2691.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Mittlere Herzvene",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Middle cardiac vein (FMA4713)",
+            "ta2": "TA2:4165",
+            "la": "Vena media cordis",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=14"
+          }
         },
         {
           "fma": "FMA3840",
@@ -1110,7 +1430,14 @@
             "isa-FJ2698.glb",
             "isa-FJ2699.glb",
             "isa-FJ2700.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Hinterer Zwischenkammerast der rechten Herzkranzarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Posterior interventricular branch of right coronary artery (FMA3840)",
+            "ta2": "TA2:4138",
+            "la": "Arteria interventricularis inferior",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=13"
+          }
         },
         {
           "fma": "FMA4712",
@@ -1162,7 +1489,11 @@
             "isa-FJ2720.glb",
             "isa-FJ2721.glb",
             "isa-FJ2722.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Erster hinterer Kammerast der rechten Herzkranzarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens First posterior ventricular branch of right coronary artery (FMA3837)"
+          }
         },
         {
           "fma": "FMA3802",
@@ -1173,7 +1504,11 @@
           "color": "arterien",
           "files": [
             "isa-FJ2723.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Stamm der rechten Herzkranzarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Trunk of right coronary artery (FMA3802)"
+          }
         },
         {
           "fma": "FMA4714",
@@ -1185,7 +1520,14 @@
           "files": [
             "isa-FJ2724.glb",
             "isa-FJ2731.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Kleine Herzvene",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Small cardiac vein (FMA4714)",
+            "ta2": "TA2:4166",
+            "la": "Vena parva cordis",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=14"
+          }
         },
         {
           "fma": "FMA76767",
@@ -1210,7 +1552,14 @@
             "isa-FJ2727.glb",
             "isa-FJ2728.glb",
             "isa-FJ2729.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Rechte Randvene",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right marginal vein (FMA4716)",
+            "ta2": "TA2:4167",
+            "la": "Vena marginalis dextra cordis",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=14"
+          }
         },
         {
           "fma": "FMA3892",
@@ -1223,7 +1572,11 @@
             "isa-FJ2732.glb",
             "isa-FJ2733.glb",
             "isa-FJ2734.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Scheidewandast der vorderen Zwischenkammerarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Septal branch of anterior interventricular artery (FMA3892)"
+          }
         },
         {
           "fma": "FMA3847",
@@ -1234,7 +1587,11 @@
           "color": "arterien",
           "files": [
             "isa-FJ2735.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Erster Scheidewandast der rechten hinteren Zwischenkammerarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens First septal branch of right posterior interventricular artery (FMA3847)"
+          }
         },
         {
           "fma": "FMA3848",
@@ -1245,7 +1602,11 @@
           "color": "arterien",
           "files": [
             "isa-FJ2736.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Zweiter Scheidewandast der rechten hinteren Zwischenkammerarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Second septal branch of right posterior interventricular artery (FMA3848)"
+          }
         },
         {
           "fma": "FMA3855",
@@ -1256,7 +1617,11 @@
           "color": "arterien",
           "files": [
             "isa-FJ2737.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Stamm der linken Herzkranzarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Trunk of left coronary artery (FMA3855)"
+          }
         },
         {
           "fma": "FMA50873",
@@ -1267,7 +1632,14 @@
           "color": "arterien",
           "files": [
             "isa-FJ2924.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Linke Lungenarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Left pulmonary artery (FMA50873)",
+            "ta2": "TA2:4091",
+            "la": "Arteria pulmonalis sinistra",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=11"
+          }
         },
         {
           "fma": "FMA49916",
@@ -1279,7 +1651,14 @@
           "files": [
             "isa-FJ2925.glb",
             "isa-FJ2933.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Obere linke Lungenvene",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Left superior pulmonary vein (FMA49916)",
+            "ta2": "TA2:4119",
+            "la": "Vena pulmonalis sinistra superior",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=12"
+          }
         },
         {
           "fma": "FMA49913",
@@ -1292,7 +1671,14 @@
             "isa-FJ2944.glb",
             "isa-FJ2950.glb",
             "isa-FJ2955.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Untere linke Lungenvene",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Left inferior pulmonary vein (FMA49913)",
+            "ta2": "TA2:4125",
+            "la": "Vena pulmonalis sinistra inferior",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=12"
+          }
         },
         {
           "fma": "FMA8612",
@@ -1303,7 +1689,14 @@
           "color": "arterien",
           "files": [
             "isa-FJ2966.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Lungenarterienstamm",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Pulmonary trunk (FMA8612)",
+            "ta2": "TA2:4075",
+            "la": "Truncus pulmonalis",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=10"
+          }
         },
         {
           "fma": "FMA50872",
@@ -1314,7 +1707,14 @@
           "color": "arterien",
           "files": [
             "isa-FJ3019.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Rechte Lungenarterie",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right pulmonary artery (FMA50872)",
+            "ta2": "TA2:4077",
+            "la": "Arteria pulmonalis dextra",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=10"
+          }
         },
         {
           "fma": "FMA49914",
@@ -1325,7 +1725,14 @@
           "color": "venen",
           "files": [
             "isa-FJ3020.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Obere rechte Lungenvene",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right superior pulmonary vein (FMA49914)",
+            "ta2": "TA2:4108",
+            "la": "Vena pulmonalis dextra superior",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=12"
+          }
         },
         {
           "fma": "FMA49911",
@@ -1336,7 +1743,14 @@
           "color": "venen",
           "files": [
             "isa-FJ3040.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Untere rechte Lungenvene",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right inferior pulmonary vein (FMA49911)",
+            "ta2": "TA2:4115",
+            "la": "Vena pulmonalis dextra inferior",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=12"
+          }
         },
         {
           "fma": "FMA3768",
@@ -1347,7 +1761,14 @@
           "color": "arterien",
           "files": [
             "isa-FJ3411.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Aortenbogen",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Arch of aorta (FMA3768)",
+            "ta2": "TA2:4177",
+            "la": "ARCUS AORTAE",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=14"
+          }
         },
         {
           "fma": "FMA3736",
@@ -1358,7 +1779,14 @@
           "color": "arterien",
           "files": [
             "isa-FJ3413.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Aufsteigende Aorta",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Ascending aorta (FMA3736)",
+            "ta2": "TA2:4176",
+            "la": "AORTA ASCENDENS",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=14"
+          }
         },
         {
           "fma": "FMA3784",
@@ -1369,7 +1797,14 @@
           "color": "arterien",
           "files": [
             "isa-FJ3427.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Absteigende Aorta",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Descending aorta (FMA3784)",
+            "ta2": "TA2:4185",
+            "la": "AORTA DESCENDENS",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=15"
+          }
         },
         {
           "fma": "FMA10951",
@@ -1381,7 +1816,14 @@
           "files": [
             "isa-FJ3441.glb",
             "isa-FJ3659.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Untere Hohlvene",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Inferior vena cava (FMA10951)",
+            "ta2": "TA2:4991",
+            "la": "Vena cava inferior",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=42"
+          }
         },
         {
           "fma": "FMA4720",
@@ -1392,7 +1834,14 @@
           "color": "venen",
           "files": [
             "isa-FJ3645.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Obere Hohlvene",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Superior vena cava (FMA4720)",
+            "ta2": "TA2:4745",
+            "la": "Vena cava superior",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=35"
+          }
         }
       ]
     },
@@ -1410,7 +1859,14 @@
           "color": "nerven",
           "files": [
             "isa-FJ1316.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Lichtempfindlicher Teil der linken Netzhaut",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Optic part of left retina (FMA58608)",
+            "ta2": "TA2:6781",
+            "la": "Pars optica retinae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=50"
+          }
         },
         {
           "fma": "FMA58607",
@@ -1421,7 +1877,14 @@
           "color": "nerven",
           "files": [
             "isa-FJ1367.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Lichtempfindlicher Teil der rechten Netzhaut",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Optic part of right retina (FMA58607)",
+            "ta2": "TA2:6781",
+            "la": "Pars optica retinae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=50"
+          }
         },
         {
           "fma": "FMA72833",
@@ -1432,7 +1895,14 @@
           "color": "nerven",
           "files": [
             "isa-FJ1753.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Mandelkern links",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Left amygdala (FMA72833)",
+            "ta2": "TA2:5549",
+            "la": "Corpus amygdaloideum",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=7"
+          }
         },
         {
           "fma": "FMA72714",
@@ -1443,7 +1913,14 @@
           "color": "nerven",
           "files": [
             "isa-FJ1759.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Hippocampus links",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Left hippocampus (FMA72714)",
+            "ta2": "TA2:5518",
+            "la": "Hippocampus",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=6"
+          }
         },
         {
           "fma": "FMA258716",
@@ -1454,7 +1931,14 @@
           "color": "nerven",
           "files": [
             "isa-FJ1782.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Thalamus links",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Left thalamus (FMA258716)",
+            "ta2": "TA2:5678",
+            "la": "Thalamus",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=10"
+          }
         },
         {
           "fma": "FMA72713",
@@ -1465,7 +1949,14 @@
           "color": "nerven",
           "files": [
             "isa-FJ1807.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Hippocampus rechts",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right hippocampus (FMA72713)",
+            "ta2": "TA2:5518",
+            "la": "Hippocampus",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=6"
+          }
         },
         {
           "fma": "FMA258714",
@@ -1476,7 +1967,14 @@
           "color": "nerven",
           "files": [
             "isa-FJ1827.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Thalamus rechts",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right thalamus (FMA258714)",
+            "ta2": "TA2:5678",
+            "la": "Thalamus",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=10"
+          }
         },
         {
           "fma": "FMA72832",
@@ -1487,7 +1985,430 @@
           "color": "nerven",
           "files": [
             "isa-FJ1829.glb"
-          ]
+          ],
+          "nomenclature": {
+            "de": "Mandelkern rechts",
+            "deSource": "Deutsche Übersetzung des BodyParts3D-Quellnamens Right amygdala (FMA72832)",
+            "ta2": "TA2:5549",
+            "la": "Corpus amygdaloideum",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf#page=7"
+          }
+        }
+      ]
+    },
+    "heart-section": {
+      "kind": "derived",
+      "modeledSurfaces": {
+        "implementation": "herz-schnitt.js",
+        "measurements": "herz-klappen.json#sectionLeaflets",
+        "bodyParts3DAnchors": {
+          "mitral": "isa-FJ2438.glb",
+          "tricuspid": "isa-FJ2439.glb"
+        },
+        "leaflets": [
+          "FMA7242",
+          "FMA7243",
+          "FMA7238",
+          "FMA7239",
+          "FMA7240"
+        ]
+      },
+      "parts": [
+        {
+          "fma": "FMA7247",
+          "en": "Left anterior cusp of pulmonary valve",
+          "de": "Pulmonalklappe · linke Tasche",
+          "la": "Valvula semilunaris sinistra valvae trunci pulmonalis",
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2417.glb",
+          "sourceSha256": "f35835ed68f830d99ea724bfa6a87d5f6cf396519fa010f85afb227113691264",
+          "triangles": 1272,
+          "nomenclature": {
+            "ta2": "TA2:4011",
+            "la": "Valvula semilunaris sinistra valvae trunci pulmonalis",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=8"
+          }
+        },
+        {
+          "fma": "FMA7265",
+          "en": "Anterolateral head of lateral papillary muscle of left ventricle",
+          "de": "Linker Papillarmuskel · anterolateraler Kopf",
+          "la": "Musculus papillaris ventriculi sinistri",
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2418.glb",
+          "sourceSha256": "27a949be534188f87692d9bbd0f70687631ba416b25434f91dadaba2e5ba7961",
+          "triangles": 816,
+          "nomenclature": {}
+        },
+        {
+          "fma": "FMA7260",
+          "en": "Anterior papillary muscle of right ventricle",
+          "de": "Rechter Papillarmuskel · vorn",
+          "la": "Musculus papillaris anterior ventriculi dextri",
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2419.glb",
+          "sourceSha256": "1227c0f3f2163f4f7045ca4b4f40e2ec3563e2c4806fe061b1d53a3417fd9a23",
+          "triangles": 882,
+          "nomenclature": {
+            "ta2": "TA2:4044",
+            "la": "Musculus papillaris anterior ventriculi dextri",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=9"
+          }
+        },
+        {
+          "fma": "FMA7242",
+          "en": "Anterior leaflet of mitral valve",
+          "de": "Mitralklappe · vorderes Segel",
+          "la": "Cuspis anterior valvae atrioventricularis sinistrae",
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2420.glb",
+          "sourceSha256": "8af95f196ce2ff28073794e2217e730a3d521f63bc0943b84388091c33c666b2",
+          "triangles": 7558,
+          "nomenclature": {
+            "ta2": "TA2:3989",
+            "la": "Cuspis anterior valvae atrioventricularis sinistrae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
+        },
+        {
+          "fma": "FMA7238",
+          "en": "Anterior leaflet of tricuspid valve",
+          "de": "Trikuspidalklappe · vorderes Segel",
+          "la": "Cuspis superior valvae atrioventricularis dextrae",
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2421.glb",
+          "sourceSha256": "51ff4e9d67a3b37db223b905c6d01e7341db6fd417213880f737fcf57c1dbb2b",
+          "triangles": 8160,
+          "nomenclature": {
+            "ta2": "TA2:3984",
+            "la": "Cuspis superior valvae atrioventricularis dextrae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=6"
+          }
+        },
+        {
+          "fma": "FMA9466",
+          "en": "Cavity of left ventricle",
+          "de": "Linke Kammer",
+          "la": "Ventriculus sinister",
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2422.glb",
+          "sourceSha256": "bb148363b8806ebd49a3bc8bdb7aa4bb181906c2c2af49198ca6b40e750c81ad",
+          "triangles": 1722,
+          "nomenclature": {}
+        },
+        {
+          "fma": "FMA9291",
+          "en": "Cavity of right ventricle",
+          "de": "Rechte Kammer",
+          "la": "Ventriculus dexter",
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2423.glb",
+          "sourceSha256": "13b62250dc9f765ec57c86e9da0cf4c9b0434a83fb0551c4cfd1831c6d8a6543",
+          "triangles": 1918,
+          "nomenclature": {}
+        },
+        {
+          "fma": "FMA11359",
+          "en": "Cavity of right atrium",
+          "de": "Rechter Vorhof",
+          "la": "Atrium dextrum",
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2424.glb",
+          "sourceSha256": "d2ca314e908995586a22abd5e54ef7b6e73f488f91eb15159d409f2236ceb123",
+          "triangles": 2244,
+          "nomenclature": {}
+        },
+        {
+          "fma": "FMA9465",
+          "en": "Cavity of left atrium",
+          "de": "Linker Vorhof",
+          "la": "Atrium sinistrum",
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2425.glb",
+          "sourceSha256": "23290148b632bdd406120a65fef0e4c85c66db9fdc3a85781a0bc38ca4730e6a",
+          "triangles": 1064,
+          "nomenclature": {}
+        },
+        {
+          "fma": "FMA7254",
+          "en": "Left posterior cusp of aortic valve",
+          "de": "Aortenklappe · linke hintere Tasche",
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2426.glb",
+          "sourceSha256": "a0b8c8ce041099f9c600793d8d2960fc46e0b8d58625b0b6e26a626f0bb1eeef",
+          "triangles": 914,
+          "nomenclature": {
+            "ta2": "TA2:3996",
+            "la": "Valvula coronaria sinistra",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
+        },
+        {
+          "fma": "FMA7250",
+          "en": "Posterior cusp of pulmonary valve",
+          "de": "Pulmonalklappe · hintere Tasche",
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2427.glb",
+          "sourceSha256": "d7143acb8e7680ab20d2a94a0a8dc12fd3af8aa792bcf49ec2a3cd5effa05a7e",
+          "triangles": 996,
+          "nomenclature": {}
+        },
+        {
+          "fma": "FMA13884",
+          "en": "Wall of ventricle",
+          "de": "Kammerwände",
+          "la": null,
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2428.glb",
+          "sourceSha256": "22fdd37864639fe9f7c34c68f98a2544e5c712a5db61373f203a6dab7fe45365",
+          "triangles": 37442,
+          "nomenclature": {}
+        },
+        {
+          "fma": "FMA7264",
+          "en": "Lateral papillary muscle of left ventricle",
+          "de": "Linker Papillarmuskel · lateral",
+          "la": "Musculus papillaris ventriculi sinistri",
+          "ta2": "TA2:4067",
+          "color": "kammern",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2429.glb",
+          "sourceSha256": "d96edf7f7bd53b4d28d7910e39601ffa5162f8f5722db221ea7b458046d252ef",
+          "triangles": 780
+        },
+        {
+          "fma": "FMA7261",
+          "en": "Posterior papillary muscle of right ventricle",
+          "de": "Rechter Papillarmuskel · hinten",
+          "la": "Musculus papillaris posterior ventriculi dextri",
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2430.glb",
+          "sourceSha256": "df2b8920299d28936375779a188407b2eb5fea45414dbda706a440f6cde1c7a5",
+          "triangles": 692,
+          "nomenclature": {
+            "ta2": "TA2:4045",
+            "la": "Musculus papillaris inferior ventriculi dextri",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=9"
+          }
+        },
+        {
+          "fma": "FMA7252",
+          "en": "Right posterior cusp of aortic valve",
+          "de": "Aortenklappe · rechte hintere Tasche",
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2431.glb",
+          "sourceSha256": "6c13e8d3eb2cc599880dbbe20fe9b7b6f1fdb53be8d7609890a0b34b993e5553",
+          "triangles": 316,
+          "nomenclature": {
+            "ta2": "TA2:3997",
+            "la": "Valvula noncoronaria",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
+        },
+        {
+          "fma": "FMA7243",
+          "en": "Posterior leaflet of mitral valve",
+          "de": "Mitralklappe · hinteres Segel",
+          "la": "Cuspis posterior valvae atrioventricularis sinistrae",
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2432.glb",
+          "sourceSha256": "a8df9ce03185fe8c0f12b1fb9eaff52933fe4d94b3f8981080e07992be632080",
+          "triangles": 3820,
+          "nomenclature": {
+            "ta2": "TA2:3990",
+            "la": "Cuspis posterior valvae atrioventricularis sinistrae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
+        },
+        {
+          "fma": "FMA7239",
+          "en": "Posterior leaflet of tricuspid valve",
+          "de": "Trikuspidalklappe · hinteres Segel",
+          "la": "Cuspis inferior valvae atrioventricularis dextrae",
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2433.glb",
+          "sourceSha256": "c11da7c60bb7860115ec60f6b54d0eb446c5585a831c4dd1f76272fccff7706f",
+          "triangles": 4926,
+          "nomenclature": {
+            "ta2": "TA2:3985",
+            "la": "Cuspis inferior valvae atrioventricularis dextrae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
+        },
+        {
+          "fma": "FMA7249",
+          "en": "Right anterior cusp of pulmonary valve",
+          "de": "Pulmonalklappe · rechte Tasche",
+          "la": "Valvula semilunaris dextra valvae trunci pulmonalis",
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2434.glb",
+          "sourceSha256": "d31473448c8b0a2341916a8c692687ee6ea044f8765f87bfc5cebb779f20e987",
+          "triangles": 1370,
+          "nomenclature": {
+            "ta2": "TA2:4010",
+            "la": "Valvula semilunaris dextra valvae trunci pulmonalis",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=8"
+          }
+        },
+        {
+          "fma": "FMA7253",
+          "en": "Anterior cusp of aortic valve",
+          "de": "Aortenklappe · vordere Tasche",
+          "la": null,
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2435.glb",
+          "sourceSha256": "fe7fd9c33948a318976c68842e1279b82653232de97730d43ba035e8c621b09b",
+          "triangles": 920,
+          "nomenclature": {
+            "ta2": "TA2:3995",
+            "la": "Valvula coronaria dextra",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
+        },
+        {
+          "fma": "FMA7240",
+          "en": "Septal leaflet of tricuspid valve",
+          "de": "Trikuspidalklappe · septales Segel",
+          "la": "Cuspis septalis valvae atrioventricularis dextrae",
+          "ta2": null,
+          "color": "klappen",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2436.glb",
+          "sourceSha256": "a7ea7b9c681b30c2f82f31757f22ca4b78f50548d558acd05050d0e026e400e6",
+          "triangles": 4526,
+          "nomenclature": {
+            "ta2": "TA2:3986",
+            "la": "Cuspis septalis valvae atrioventricularis dextrae",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=7"
+          }
+        },
+        {
+          "fma": "FMA7262",
+          "en": "Septal papillary muscle of right ventricle",
+          "de": "Rechter Papillarmuskel · septal",
+          "la": "Musculus papillaris septalis ventriculi dextri",
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2437.glb",
+          "sourceSha256": "5ddf3d5a203c457997432fc2ea301241e7d7a710a3a224b3f1a75523d064dddc",
+          "triangles": 844,
+          "nomenclature": {
+            "ta2": "TA2:4046",
+            "la": "Musculus papillaris septalis ventriculi dextri",
+            "ta2Source": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf#page=9"
+          }
+        },
+        {
+          "fma": "FMA9531",
+          "en": "Wall of left atrium",
+          "de": "Linke Vorhofwand",
+          "la": "Paries atrii sinistri",
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2438.glb",
+          "sourceSha256": "6f9eaa5ef72eae48422b467a8500ca80598726aa2f76956338653b6aff83b960",
+          "triangles": 7544,
+          "nomenclature": {}
+        },
+        {
+          "fma": "FMA9457",
+          "en": "Wall of right atrium",
+          "de": "Rechte Vorhofwand",
+          "la": "Paries atrii dextri",
+          "ta2": null,
+          "color": "kammern",
+          "files": [
+            "herz-innen.glb"
+          ],
+          "sourceFile": "isa-FJ2439.glb",
+          "sourceSha256": "22c6b3c75dc696c6c04e69adbc0ed3f230338572e5cb9102e1ceaa747f41727d",
+          "triangles": 17784,
+          "nomenclature": {}
         }
       ]
     }
@@ -3123,6 +4044,63 @@
       "sha256": "a4a0f1c6cd2584b759037de82b9e382cfb1af6fc52e796867c4ae4d97bfa0165",
       "bytes": 8696,
       "triangles": 384
+    },
+    "herz-innen.glb": {
+      "kind": "derived",
+      "sourceId": "isa_BP3D_4.0_obj_99.zip",
+      "sha256": "143eaf635decb9588849ca3bfeacd3d2c5e1dd73ec4631a28831fa362ce32e60",
+      "bytes": 2229008,
+      "triangles": 108510,
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "supplementalAssets": {
+    "../herz-papillarmuskel.gltf": {
+      "sourceId": "FMA7266",
+      "fma": "FMA7266",
+      "en": "Posterior papillary muscle of left ventricle",
+      "sourceVersion": "BodyParts3D 3.0",
+      "sourceUrl": "https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/blob/main/assets/BodyParts3D_data/stl/FMA7266.stl",
+      "sourceSha256": "def197ade00b5fca69d916f1329377e51cc589856f96fc6358ede93bbfbe60aa",
+      "sha256": "495c8183fa229048e6baebaa7eb9556d40c30e8b817252e7f2be02d263a6aeb1",
+      "license": "CC-BY-SA-2.1-JP",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+      "buffer": "../herz-papillarmuskel.bin",
+      "bufferSha256": "fd4c8efeb99d1c55ae6d3b295330bc58e36eccee15fb49e6a959d1f2d901a620",
+      "bytes": 1373,
+      "triangles": 3902,
+      "registration": {
+        "rotationRowMajor": [
+          [
+            0.999999655418067,
+            0.0003310656273810216,
+            0.0007612879209543901
+          ],
+          [
+            -0.0003306485711161647,
+            0.9999997952437468,
+            -0.0005478904898402269
+          ],
+          [
+            -0.0007614691527842965,
+            0.0005476385822839704,
+            0.9999995601282602
+          ]
+        ],
+        "translationMm": [
+          0.49827978084507407,
+          -10.25211320426979,
+          0.6679995047377645
+        ],
+        "surfaceRmsMm": {
+          "FMA7260": 1.08,
+          "FMA7261": 1.21,
+          "FMA7262": 0.85,
+          "FMA7235": 0.62,
+          "FMA7234": 0.39
+        }
+      }
     }
   },
   "missing": [
@@ -3156,5 +4134,3340 @@
       "label": "Äußere weibliche Genitalien",
       "reason": "Die lokale BodyParts3D-README beschreibt einen erwachsenen Mann. Im Quellregister fehlen weibliche Genitalstrukturen."
     }
-  ]
+  ],
+  "nodeProvenance": {
+    "weiblich-bodyparts3d-digestive.glb": {
+      "nodes": {
+        "0": {
+          "sourceFile": "bodyparts3d/isa-FJ2599.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2599",
+          "points": 156,
+          "topologySha256": "a968a100b2af4835f36ad272acbb4e8de0a43053fe83c25f4ddf5d8dc0c658ce",
+          "fma": "FMA11338",
+          "ta2": "",
+          "side": ""
+        },
+        "1": {
+          "sourceFile": "bodyparts3d/isa-FJ2574.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2574",
+          "points": 197,
+          "topologySha256": "93adf16fc81cbc0cce15daf17ec28a9d0eefc3fb3cac8108df3ad499f36df5bc",
+          "fma": "FMA14964",
+          "ta2": "",
+          "side": ""
+        },
+        "2": {
+          "sourceFile": "bodyparts3d/isa-FJ2575.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2575",
+          "points": 144,
+          "topologySha256": "f5344df94bf5d2c65bbefd9f2a776526909d107a84576636c5958722c7e0ff9f",
+          "fma": "FMA14964",
+          "ta2": "",
+          "side": ""
+        },
+        "3": {
+          "sourceFile": "bodyparts3d/isa-FJ2585.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2585",
+          "points": 158,
+          "topologySha256": "18578ae81f3d30924ea1386125fc8f33ada48b6db25a9b8021dd0e8a00dcd866",
+          "fma": "FMA14964",
+          "ta2": "",
+          "side": ""
+        },
+        "4": {
+          "sourceFile": "bodyparts3d/isa-FJ2596.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2596",
+          "points": 135,
+          "topologySha256": "b6cbd7ab2386a03e8556d23192b470029c1901001d9284673c69cdec3cae53f4",
+          "fma": "FMA14964",
+          "ta2": "",
+          "side": ""
+        },
+        "5": {
+          "sourceFile": "bodyparts3d/isa-FJ2600.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2600",
+          "points": 136,
+          "topologySha256": "a3e46381b45dd7a2d616ebaa47369d87ce39cfd6b8e41b7bc06a8b1402b43f00",
+          "fma": "FMA14964",
+          "ta2": "",
+          "side": ""
+        },
+        "6": {
+          "sourceFile": "bodyparts3d/isa-FJ2601.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2601",
+          "points": 125,
+          "topologySha256": "2112ca3307fe59a24102f832d01e1dcb13853d323f744522b5eb4f435b6eb208",
+          "fma": "FMA14964",
+          "ta2": "",
+          "side": ""
+        },
+        "7": {
+          "sourceFile": "bodyparts3d/isa-FJ2602.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2602",
+          "points": 139,
+          "topologySha256": "ffcebbef30457d12c449ef702c1f8a1ad14431d11ec1fa33aada7b5bad5d513f",
+          "fma": "FMA14964",
+          "ta2": "",
+          "side": ""
+        },
+        "8": {
+          "sourceFile": "bodyparts3d/isa-FJ2603.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2603",
+          "points": 154,
+          "topologySha256": "33ed9128fc9da45b7fd3932b50955e48ae95447fd2a1dbdafff0ea2dfb07d67a",
+          "fma": "FMA14964",
+          "ta2": "",
+          "side": ""
+        },
+        "9": {
+          "sourceFile": "bodyparts3d/isa-FJ2604.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2604",
+          "points": 114,
+          "topologySha256": "b066c4240f7b4902ce4b373ea15556d93c907dde98214dfed6be801279f5802a",
+          "fma": "FMA14964",
+          "ta2": "",
+          "side": ""
+        },
+        "10": {
+          "sourceFile": "bodyparts3d/isa-FJ2605.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2605",
+          "points": 177,
+          "topologySha256": "7b301461721ce3c7f6f7fd51164345b6c66f64ae22308303999d0f72e40487d7",
+          "fma": "FMA14964",
+          "ta2": "",
+          "side": ""
+        },
+        "11": {
+          "sourceFile": "bodyparts3d/isa-FJ2576.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2576",
+          "points": 94,
+          "topologySha256": "2a4f12f93855a16359837cc9b750163840dffdc82aadac168fd38029ca471283",
+          "fma": "FMA14965",
+          "ta2": "",
+          "side": ""
+        },
+        "12": {
+          "sourceFile": "bodyparts3d/isa-FJ2577.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2577",
+          "points": 174,
+          "topologySha256": "6945c066ed8bd83a19a646c3c4f26a71a8ca26196eaba93b2e38611c98a16f5a",
+          "fma": "FMA14965",
+          "ta2": "",
+          "side": ""
+        },
+        "13": {
+          "sourceFile": "bodyparts3d/isa-FJ2578.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2578",
+          "points": 161,
+          "topologySha256": "00f0631cf9150de56b22f75ed081d6dcc58876ee00beeb83ad69b3b8b45f08f2",
+          "fma": "FMA14965",
+          "ta2": "",
+          "side": ""
+        },
+        "14": {
+          "sourceFile": "bodyparts3d/isa-FJ2579.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2579",
+          "points": 150,
+          "topologySha256": "492cb0a7bb4fd575e9965c85192d914fe831c2c5fd8bd43ecfd7738886d876d1",
+          "fma": "FMA14965",
+          "ta2": "",
+          "side": ""
+        },
+        "15": {
+          "sourceFile": "bodyparts3d/isa-FJ2580.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2580",
+          "points": 176,
+          "topologySha256": "74054c8e1f10cd9cc12dd63c591d5c885fb00c1cddeaff5782aa3648d893731b",
+          "fma": "FMA14965",
+          "ta2": "",
+          "side": ""
+        },
+        "16": {
+          "sourceFile": "bodyparts3d/isa-FJ2581.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2581",
+          "points": 118,
+          "topologySha256": "f9ab5ff65e9ddf00d53e3533188520a0170b22c44554c98512a2997cda8849b7",
+          "fma": "FMA14965",
+          "ta2": "",
+          "side": ""
+        },
+        "17": {
+          "sourceFile": "bodyparts3d/isa-FJ2582.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2582",
+          "points": 114,
+          "topologySha256": "d555bdd82556c449d14205081ee6e85d629c512bdcdafe6d002cad164e04dc33",
+          "fma": "FMA14965",
+          "ta2": "",
+          "side": ""
+        },
+        "18": {
+          "sourceFile": "bodyparts3d/isa-FJ2583.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2583",
+          "points": 102,
+          "topologySha256": "b3646da89bbf706f134e8f016de8f63eb60b0d07d0093acba3904b88c431c3a1",
+          "fma": "FMA14965",
+          "ta2": "",
+          "side": ""
+        },
+        "19": {
+          "sourceFile": "bodyparts3d/isa-FJ2584.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2584",
+          "points": 116,
+          "topologySha256": "0efce96ae2e032a7253b3dc5eb75a925c91097d71d48888e7acaba2078c8bcad",
+          "fma": "FMA14965",
+          "ta2": "",
+          "side": ""
+        },
+        "20": {
+          "sourceFile": "bodyparts3d/isa-FJ2586.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2586",
+          "points": 143,
+          "topologySha256": "691930a8f14aac526b77d430be5dcee6ffa54c5076ea4bcb78b2586078803944",
+          "fma": "FMA14965",
+          "ta2": "",
+          "side": ""
+        },
+        "21": {
+          "sourceFile": "bodyparts3d/isa-FJ2587.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2587",
+          "points": 117,
+          "topologySha256": "6541fcd45bf76c5a5cf74697a6bad582c362b514597e067517c5852611cd01fa",
+          "fma": "FMA14966",
+          "ta2": "TA2:2961",
+          "side": ""
+        },
+        "22": {
+          "sourceFile": "bodyparts3d/isa-FJ2588.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2588",
+          "points": 142,
+          "topologySha256": "d98cce4b53b451a7ec42d80408df20657e9cb211ae4e34944e72a5a7d6ef9203",
+          "fma": "FMA14966",
+          "ta2": "TA2:2961",
+          "side": ""
+        },
+        "23": {
+          "sourceFile": "bodyparts3d/isa-FJ2589.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2589",
+          "points": 168,
+          "topologySha256": "b1fbbea7fcfccfba7aaf4e9f8d79034b28825abb300282c73e6976d1b3fc360a",
+          "fma": "FMA14966",
+          "ta2": "TA2:2961",
+          "side": ""
+        },
+        "24": {
+          "sourceFile": "bodyparts3d/isa-FJ2590.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2590",
+          "points": 97,
+          "topologySha256": "0d8be3a30f6101151b8cde2f4a084ebeb1f355c4ad6f4ffa222c853d702e7750",
+          "fma": "FMA14966",
+          "ta2": "TA2:2961",
+          "side": ""
+        },
+        "25": {
+          "sourceFile": "bodyparts3d/isa-FJ2591.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2591",
+          "points": 118,
+          "topologySha256": "34f6c33e33dea437718a7cf9be5eea15effa9a3a908d988cc6f6b798919bfb3d",
+          "fma": "FMA14966",
+          "ta2": "TA2:2961",
+          "side": ""
+        },
+        "26": {
+          "sourceFile": "bodyparts3d/isa-FJ2592.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2592",
+          "points": 129,
+          "topologySha256": "e8080511ebf94d5c5c25e1d6f722199ad6d5b04c534fd0f8978281108f0200c2",
+          "fma": "FMA14966",
+          "ta2": "TA2:2961",
+          "side": ""
+        },
+        "27": {
+          "sourceFile": "bodyparts3d/isa-FJ2593.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2593",
+          "points": 134,
+          "topologySha256": "8e3ed24d654dc941d169a845e5f181a1423ff598add1ffee5fc5bc99d08b85d1",
+          "fma": "FMA14966",
+          "ta2": "TA2:2961",
+          "side": ""
+        },
+        "28": {
+          "sourceFile": "bodyparts3d/isa-FJ2594.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2594",
+          "points": 113,
+          "topologySha256": "0c43b5b77aeeb6384a83e1588120e3baf583bcc645065823d7956aad36b5ed5b",
+          "fma": "FMA14966",
+          "ta2": "TA2:2961",
+          "side": ""
+        },
+        "29": {
+          "sourceFile": "bodyparts3d/isa-FJ2595.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2595",
+          "points": 139,
+          "topologySha256": "30edce965b1c9ffbdb8f50bc4225a05f2528a619224f6624ac865d77a390a202",
+          "fma": "FMA14966",
+          "ta2": "TA2:2961",
+          "side": ""
+        },
+        "30": {
+          "sourceFile": "bodyparts3d/isa-FJ2597.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2597",
+          "points": 106,
+          "topologySha256": "cc716233e75cb8ac02f93495b20608cc57d2adf7b27cee18c47f62ceb39e8000",
+          "fma": "FMA14966",
+          "ta2": "TA2:2961",
+          "side": ""
+        },
+        "31": {
+          "sourceFile": "bodyparts3d/isa-FJ2598.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2598",
+          "points": 129,
+          "topologySha256": "04f42cb62262756f54ae7aaf00d6a3f893e3480ac16563aff83a1f9bb83bce41",
+          "fma": "FMA14966",
+          "ta2": "TA2:2961",
+          "side": ""
+        }
+      },
+      "unassigned": {}
+    },
+    "weiblich-bodyparts3d-heart.glb": {
+      "nodes": {
+        "0": {
+          "sourceFile": "bodyparts3d/isa-FJ3441.glb",
+          "sourceNode": "bodyparts3d/isa/FJ3441",
+          "points": 793,
+          "topologySha256": "729d14d2c35fb0e4d5a3dffaa35cc8833270e104a7d6f5bd3aa39dcc3f5ff9b0",
+          "fma": "FMA10951",
+          "ta2": "",
+          "side": ""
+        },
+        "1": {
+          "sourceFile": "bodyparts3d/isa-FJ3659.glb",
+          "sourceNode": "bodyparts3d/isa/FJ3659",
+          "points": 968,
+          "topologySha256": "70a2a8762c798829b99fb9bd45bd1c7f4c63c62670350cac1a93950c1cd2d18c",
+          "fma": "FMA10951",
+          "ta2": "",
+          "side": ""
+        },
+        "2": {
+          "sourceFile": "bodyparts3d/isa-FJ2424.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2424",
+          "points": 1193,
+          "topologySha256": "19598458d12dd871a394410405f69131cbe81a3bd75fd2345094daf68e2fe99f",
+          "fma": "FMA11359",
+          "ta2": "",
+          "side": ""
+        },
+        "3": {
+          "sourceFile": "bodyparts3d/isa-FJ2428.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2428",
+          "points": 21053,
+          "topologySha256": "8c0117c2e0c781212a57fac079b22c43fea026665ffe5f2836fd0ba12f29509b",
+          "fma": "FMA13884",
+          "ta2": "",
+          "side": ""
+        },
+        "4": {
+          "sourceFile": "bodyparts3d/isa-FJ3413.glb",
+          "sourceNode": "bodyparts3d/isa/FJ3413",
+          "points": 229,
+          "topologySha256": "52d56d4f04d315c2ef5c0f2d86d5109dd024e39a7ffdc50cc9287414175c778a",
+          "fma": "FMA3736",
+          "ta2": "",
+          "side": ""
+        },
+        "5": {
+          "sourceFile": "bodyparts3d/isa-FJ3411.glb",
+          "sourceNode": "bodyparts3d/isa/FJ3411",
+          "points": 381,
+          "topologySha256": "6b57b715d5f97645a1935e77d1decddea7e06370e0805683382df07419dc6aad",
+          "fma": "FMA3768",
+          "ta2": "",
+          "side": ""
+        },
+        "6": {
+          "sourceFile": "bodyparts3d/isa-FJ3427.glb",
+          "sourceNode": "bodyparts3d/isa/FJ3427",
+          "points": 2351,
+          "topologySha256": "fab88aab491e11a87263e16098428d6ab0c9969e66cfd73aff1013694b7b575f",
+          "fma": "FMA3784",
+          "ta2": "",
+          "side": ""
+        },
+        "7": {
+          "sourceFile": "bodyparts3d/isa-FJ1932.glb",
+          "sourceNode": "bodyparts3d/isa/FJ1932",
+          "points": 1226,
+          "topologySha256": "68913185d5a6eef6725b785f00ffc4734ad148d815d09efbec57e89497f87a67",
+          "fma": "FMA3789",
+          "ta2": "",
+          "side": ""
+        },
+        "8": {
+          "sourceFile": "bodyparts3d/isa-FJ2723.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2723",
+          "points": 2255,
+          "topologySha256": "abb1afcef15148f7f51709b6e85407d6ffae6722fe6b58fd0b6a0cb70cf0d1c8",
+          "fma": "FMA3802",
+          "ta2": "",
+          "side": ""
+        },
+        "9": {
+          "sourceFile": "bodyparts3d/isa-FJ2670.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2670",
+          "points": 280,
+          "topologySha256": "4a4b30e336dc78c6d2d36f57436c7198c6f91656aa7b98f5fa3a9eddbdc2c0ac",
+          "fma": "FMA3807",
+          "ta2": "",
+          "side": ""
+        },
+        "10": {
+          "sourceFile": "bodyparts3d/isa-FJ2676.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2676",
+          "points": 233,
+          "topologySha256": "2fdc0257e2a9787c6061949d71c85f8e51ff1a14f0d615dc860f50bbb8136c37",
+          "fma": "FMA3807",
+          "ta2": "",
+          "side": ""
+        },
+        "11": {
+          "sourceFile": "bodyparts3d/isa-FJ2671.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2671",
+          "points": 313,
+          "topologySha256": "fa94fc77530a59656e74a4fe70a2ac5c8a54d2199c3b39884c9f1124135f85db",
+          "fma": "FMA3815",
+          "ta2": "",
+          "side": ""
+        },
+        "12": {
+          "sourceFile": "bodyparts3d/isa-FJ2673.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2673",
+          "points": 243,
+          "topologySha256": "c9756b4a0e0ebd050069e107c0c0a5e9ed2ecef1713a005babacec221751f881",
+          "fma": "FMA3815",
+          "ta2": "",
+          "side": ""
+        },
+        "13": {
+          "sourceFile": "bodyparts3d/isa-FJ2677.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2677",
+          "points": 198,
+          "topologySha256": "eac4a44a93fcc9acacf7f821be357092891e15c576dff3e9fed88ab0eb258eb4",
+          "fma": "FMA3815",
+          "ta2": "",
+          "side": ""
+        },
+        "14": {
+          "sourceFile": "bodyparts3d/isa-FJ2667.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2667",
+          "points": 267,
+          "topologySha256": "b5be508d5c2f99ab2230f9193150cd035e4287759f6d1ce0af1be13590389bd3",
+          "fma": "FMA3818",
+          "ta2": "",
+          "side": ""
+        },
+        "15": {
+          "sourceFile": "bodyparts3d/isa-FJ2668.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2668",
+          "points": 176,
+          "topologySha256": "e0a01746bd61374f6438b5c35f6ff63a6a6c3cbbcbd4457596a7a323954af47f",
+          "fma": "FMA3818",
+          "ta2": "",
+          "side": ""
+        },
+        "16": {
+          "sourceFile": "bodyparts3d/isa-FJ2672.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2672",
+          "points": 447,
+          "topologySha256": "5b9507aff7691be1050bffeea94759619b67041a2e6913ad9626bae7ff55d7d4",
+          "fma": "FMA3818",
+          "ta2": "",
+          "side": ""
+        },
+        "17": {
+          "sourceFile": "bodyparts3d/isa-FJ2674.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2674",
+          "points": 186,
+          "topologySha256": "3d3a1506c45d3776cff1162b9da6f3286e25b4fa47c072a3e875bf249ee9f02c",
+          "fma": "FMA3818",
+          "ta2": "",
+          "side": ""
+        },
+        "18": {
+          "sourceFile": "bodyparts3d/isa-FJ2675.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2675",
+          "points": 148,
+          "topologySha256": "45dd2b1baa5cb07444f7a079e77b5c409dca3049e8e4cd89523568ba8c6281b5",
+          "fma": "FMA3818",
+          "ta2": "",
+          "side": ""
+        },
+        "19": {
+          "sourceFile": "bodyparts3d/isa-FJ2714.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2714",
+          "points": 482,
+          "topologySha256": "b226a725230823c721445aad8141e5a3b538f206ae40cf0d0a6574c5d825ce90",
+          "fma": "FMA3837",
+          "ta2": "",
+          "side": ""
+        },
+        "20": {
+          "sourceFile": "bodyparts3d/isa-FJ2715.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2715",
+          "points": 185,
+          "topologySha256": "58acb4c7ff99de3cca6b6d74c170dea33c5dcf447d876c383e1034bc87115b0f",
+          "fma": "FMA3837",
+          "ta2": "",
+          "side": ""
+        },
+        "21": {
+          "sourceFile": "bodyparts3d/isa-FJ2716.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2716",
+          "points": 188,
+          "topologySha256": "5f4867e66ec66f32aa83ac0b1f51525e84b0ff37b728f76eeaf68af95e1eb74c",
+          "fma": "FMA3837",
+          "ta2": "",
+          "side": ""
+        },
+        "22": {
+          "sourceFile": "bodyparts3d/isa-FJ2717.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2717",
+          "points": 259,
+          "topologySha256": "10ba63d7639fcb06bd7f5d1b0cd954e23541e7ca41ca7be5c3bb46816fb2a20f",
+          "fma": "FMA3837",
+          "ta2": "",
+          "side": ""
+        },
+        "23": {
+          "sourceFile": "bodyparts3d/isa-FJ2718.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2718",
+          "points": 139,
+          "topologySha256": "2b1e6b98ba9ab446f07175c6044dc0667587826544ca7029a82a48f2c946cda8",
+          "fma": "FMA3837",
+          "ta2": "",
+          "side": ""
+        },
+        "24": {
+          "sourceFile": "bodyparts3d/isa-FJ2719.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2719",
+          "points": 299,
+          "topologySha256": "b2a188296425a67f07b0ebf88737cd80cee73d764d98d233cdc2d9f040b0c967",
+          "fma": "FMA3837",
+          "ta2": "",
+          "side": ""
+        },
+        "25": {
+          "sourceFile": "bodyparts3d/isa-FJ2720.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2720",
+          "points": 233,
+          "topologySha256": "46480a9f125d8cd08b6b6b06c1bc1f47dbde78b815377efe5eb538365f2dc037",
+          "fma": "FMA3837",
+          "ta2": "",
+          "side": ""
+        },
+        "26": {
+          "sourceFile": "bodyparts3d/isa-FJ2721.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2721",
+          "points": 198,
+          "topologySha256": "cfe1628661dc91c43f653fa76ad109af418940cef1d4bfef61a88a85070b132c",
+          "fma": "FMA3837",
+          "ta2": "",
+          "side": ""
+        },
+        "27": {
+          "sourceFile": "bodyparts3d/isa-FJ2722.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2722",
+          "points": 244,
+          "topologySha256": "abdd8131a5e5d81aa79ee7ba50f47f8d146a9985b770a417f25cb687a77b0dab",
+          "fma": "FMA3837",
+          "ta2": "",
+          "side": ""
+        },
+        "28": {
+          "sourceFile": "bodyparts3d/isa-FJ2692.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2692",
+          "points": 608,
+          "topologySha256": "acaa2ed55f824307f9336c6dd5505397a3aa138662129d13f450c55c27136125",
+          "fma": "FMA3840",
+          "ta2": "",
+          "side": ""
+        },
+        "29": {
+          "sourceFile": "bodyparts3d/isa-FJ2693.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2693",
+          "points": 480,
+          "topologySha256": "b21ff2359cf6a25df94b6ba27b81e6d6c03d23c99e6a9760f4f1484c83ed9f76",
+          "fma": "FMA3840",
+          "ta2": "",
+          "side": ""
+        },
+        "30": {
+          "sourceFile": "bodyparts3d/isa-FJ2694.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2694",
+          "points": 305,
+          "topologySha256": "2e9326505fa4a76b7fa4e4f98d96bb4402615be454dc28ed21af5f91d4997efa",
+          "fma": "FMA3840",
+          "ta2": "",
+          "side": ""
+        },
+        "31": {
+          "sourceFile": "bodyparts3d/isa-FJ2695.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2695",
+          "points": 163,
+          "topologySha256": "ed92888db24eb17a51dd726dd57e8494cb7069f6eff61eb22e75271bb4b470f7",
+          "fma": "FMA3840",
+          "ta2": "",
+          "side": ""
+        },
+        "32": {
+          "sourceFile": "bodyparts3d/isa-FJ2696.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2696",
+          "points": 286,
+          "topologySha256": "6fea417ede2ed1f8dc1e77b68553d143303fd3dd34a00fd0fa1f99eb0e1d5613",
+          "fma": "FMA3840",
+          "ta2": "",
+          "side": ""
+        },
+        "33": {
+          "sourceFile": "bodyparts3d/isa-FJ2697.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2697",
+          "points": 188,
+          "topologySha256": "ca5de05342d32d85c7544544c3ecb70a3dc2311509c40fa5ab566a9cf0fbe913",
+          "fma": "FMA3840",
+          "ta2": "",
+          "side": ""
+        },
+        "34": {
+          "sourceFile": "bodyparts3d/isa-FJ2698.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2698",
+          "points": 195,
+          "topologySha256": "ee0730d16076aab9b15b5038d14be6e77aea7cab0cef45fc3953823d833aa719",
+          "fma": "FMA3840",
+          "ta2": "",
+          "side": ""
+        },
+        "35": {
+          "sourceFile": "bodyparts3d/isa-FJ2699.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2699",
+          "points": 126,
+          "topologySha256": "f57de3db3a5d8d29e245af83fa8289557c74c6aae36b24242782ee17791ce164",
+          "fma": "FMA3840",
+          "ta2": "",
+          "side": ""
+        },
+        "36": {
+          "sourceFile": "bodyparts3d/isa-FJ2700.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2700",
+          "points": 197,
+          "topologySha256": "2cf7d58bca92d14426aa7fee70942cd560a42664b9b38647aceece268f50173a",
+          "fma": "FMA3840",
+          "ta2": "",
+          "side": ""
+        },
+        "37": {
+          "sourceFile": "bodyparts3d/isa-FJ2735.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2735",
+          "points": 285,
+          "topologySha256": "24abf6aa2f2bc11fe24188649d8e6d5754fa98eb4d2c760c5d1d68b94f2c0de4",
+          "fma": "FMA3847",
+          "ta2": "",
+          "side": ""
+        },
+        "38": {
+          "sourceFile": "bodyparts3d/isa-FJ2736.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2736",
+          "points": 286,
+          "topologySha256": "01cb9bfab25b048f27a6a4d7c0c4d711f1b4f304095e3c4676d2d1a9f3335c55",
+          "fma": "FMA3848",
+          "ta2": "",
+          "side": ""
+        },
+        "39": {
+          "sourceFile": "bodyparts3d/isa-FJ2737.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2737",
+          "points": 121,
+          "topologySha256": "ffba0788db07c7fe4f1f4a11c5bebc9c180c01bdf056876d797b3fe433500945",
+          "fma": "FMA3855",
+          "ta2": "",
+          "side": ""
+        },
+        "40": {
+          "sourceFile": "bodyparts3d/isa-FJ2633.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2633",
+          "points": 318,
+          "topologySha256": "7e412af3bc24483e6dd62878420bf35d4fdc8d40542e7e5b3fba23aa2e2413a0",
+          "fma": "FMA3860",
+          "ta2": "",
+          "side": ""
+        },
+        "41": {
+          "sourceFile": "bodyparts3d/isa-FJ2634.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2634",
+          "points": 158,
+          "topologySha256": "816b05f77ef59604cae11721646ec020902f9fe696a75df931c5d55ab48401ac",
+          "fma": "FMA3860",
+          "ta2": "",
+          "side": ""
+        },
+        "42": {
+          "sourceFile": "bodyparts3d/isa-FJ2635.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2635",
+          "points": 495,
+          "topologySha256": "362bb0f2593c10d31230cf315af277cdbfeadfc3f0b4a1887a93a8cb6827142b",
+          "fma": "FMA3860",
+          "ta2": "",
+          "side": ""
+        },
+        "43": {
+          "sourceFile": "bodyparts3d/isa-FJ2636.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2636",
+          "points": 282,
+          "topologySha256": "ec6f3ddf0a27dc66326b121fad56154b9c1adc066a8c3e3219a120479fea4dd0",
+          "fma": "FMA3860",
+          "ta2": "",
+          "side": ""
+        },
+        "44": {
+          "sourceFile": "bodyparts3d/isa-FJ2637.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2637",
+          "points": 144,
+          "topologySha256": "c0e8d5c2fdab17d45620bc2ac3e41abebe51721e9299b4a1c37f34b61d357abf",
+          "fma": "FMA3860",
+          "ta2": "",
+          "side": ""
+        },
+        "45": {
+          "sourceFile": "bodyparts3d/isa-FJ2638.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2638",
+          "points": 246,
+          "topologySha256": "bbba40fb8532e83c04b5afadc2a0786670881b9e8a3d26a74b3ba6fb8f8d57b6",
+          "fma": "FMA3860",
+          "ta2": "",
+          "side": ""
+        },
+        "46": {
+          "sourceFile": "bodyparts3d/isa-FJ2639.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2639",
+          "points": 122,
+          "topologySha256": "b4465a9e291d438f0361636a79cd64ffe9ee3dd89ebf5c38669dbaca4a4ab9d5",
+          "fma": "FMA3860",
+          "ta2": "",
+          "side": ""
+        },
+        "47": {
+          "sourceFile": "bodyparts3d/isa-FJ2640.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2640",
+          "points": 218,
+          "topologySha256": "bb2b4af5897bbf5200a3c47520369867d4af56a218ea63848eb6fc1b572d4465",
+          "fma": "FMA3860",
+          "ta2": "",
+          "side": ""
+        },
+        "48": {
+          "sourceFile": "bodyparts3d/isa-FJ2642.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2642",
+          "points": 525,
+          "topologySha256": "8794ff89b90541b26169ec23d46df73f29a31250024db2d3397f797276e85289",
+          "fma": "FMA3860",
+          "ta2": "",
+          "side": ""
+        },
+        "49": {
+          "sourceFile": "bodyparts3d/isa-FJ2648.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2648",
+          "points": 203,
+          "topologySha256": "5ecb23fdade726620eed6b1c793b7fab2bb4bc70570827bca6c400f7da89fbb1",
+          "fma": "FMA3860",
+          "ta2": "",
+          "side": ""
+        },
+        "50": {
+          "sourceFile": "bodyparts3d/isa-FJ2643.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2643",
+          "points": 269,
+          "topologySha256": "9351eace92eb483233c02a0eb62c801f5f43f292b6da217fd60d8e4d8c509381",
+          "fma": "FMA3868",
+          "ta2": "",
+          "side": ""
+        },
+        "51": {
+          "sourceFile": "bodyparts3d/isa-FJ2644.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2644",
+          "points": 193,
+          "topologySha256": "b65185e353792f450b5176d77c27526e9c69f0bd728de0bf8c2c5aa15d37903f",
+          "fma": "FMA3868",
+          "ta2": "",
+          "side": ""
+        },
+        "52": {
+          "sourceFile": "bodyparts3d/isa-FJ2632.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2632",
+          "points": 91,
+          "topologySha256": "41f7543d14358699b48c3e89654e171552657670afb5e429a143bfafb680a3a6",
+          "fma": "FMA3872",
+          "ta2": "",
+          "side": ""
+        },
+        "53": {
+          "sourceFile": "bodyparts3d/isa-FJ2645.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2645",
+          "points": 224,
+          "topologySha256": "7e9fa42936d76ca0a3069605dd74a80cd2d9b0a02a4a503f767f866b94bc77e5",
+          "fma": "FMA3872",
+          "ta2": "",
+          "side": ""
+        },
+        "54": {
+          "sourceFile": "bodyparts3d/isa-FJ2646.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2646",
+          "points": 287,
+          "topologySha256": "ffefc9cb71eedbcad2088020b157758ec5d79e1084dcd12a6c37f15ae7a1db56",
+          "fma": "FMA3874",
+          "ta2": "",
+          "side": ""
+        },
+        "55": {
+          "sourceFile": "bodyparts3d/isa-FJ2641.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2641",
+          "points": 322,
+          "topologySha256": "1d64e50750105831312aea5469b8baddd784d7b9cbfc511e48c8d77403be5504",
+          "fma": "FMA3876",
+          "ta2": "",
+          "side": ""
+        },
+        "56": {
+          "sourceFile": "bodyparts3d/isa-FJ2647.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2647",
+          "points": 216,
+          "topologySha256": "e1649b4b65eabba748f6a17e1f08baad845d4a248a28b3d1c179ccbf0ec4eaf3",
+          "fma": "FMA3876",
+          "ta2": "",
+          "side": ""
+        },
+        "57": {
+          "sourceFile": "bodyparts3d/isa-FJ2732.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2732",
+          "points": 425,
+          "topologySha256": "70e07f16e09126fbe4b7351d015980049c8b7e15f44bf9ffa06c599b39e769ba",
+          "fma": "FMA3892",
+          "ta2": "",
+          "side": ""
+        },
+        "58": {
+          "sourceFile": "bodyparts3d/isa-FJ2733.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2733",
+          "points": 286,
+          "topologySha256": "acf64e43206b0063372c7d088e55e61a57dba5852acdaab33ee537013888c642",
+          "fma": "FMA3892",
+          "ta2": "",
+          "side": ""
+        },
+        "59": {
+          "sourceFile": "bodyparts3d/isa-FJ2734.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2734",
+          "points": 254,
+          "topologySha256": "202c65e7132c95b00be8c6c8a562f28e361ad9b4b19329a819759fbd406329d0",
+          "fma": "FMA3892",
+          "ta2": "",
+          "side": ""
+        },
+        "60": {
+          "sourceFile": "bodyparts3d/isa-FJ2649.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2649",
+          "points": 692,
+          "topologySha256": "ba8ab86de02288a485031b322d30a792d3809060f399acb81056a7f62daac4f8",
+          "fma": "FMA3895",
+          "ta2": "",
+          "side": ""
+        },
+        "61": {
+          "sourceFile": "bodyparts3d/isa-FJ2650.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2650",
+          "points": 316,
+          "topologySha256": "c5131ad7ca9606e4ca912583d9abcf615a4e424674cca8c8bdf930e71d83fe0f",
+          "fma": "FMA3895",
+          "ta2": "",
+          "side": ""
+        },
+        "62": {
+          "sourceFile": "bodyparts3d/isa-FJ2651.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2651",
+          "points": 395,
+          "topologySha256": "7fa58ff5e81516938f94de61da2ace29e43a9c11fc956be29c0589847ea9f9fd",
+          "fma": "FMA3895",
+          "ta2": "",
+          "side": ""
+        },
+        "63": {
+          "sourceFile": "bodyparts3d/isa-FJ2652.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2652",
+          "points": 240,
+          "topologySha256": "bd9da46875f3b755685c4dd190dd817f460168d25115938d1fb43e38ffe7506b",
+          "fma": "FMA3895",
+          "ta2": "",
+          "side": ""
+        },
+        "64": {
+          "sourceFile": "bodyparts3d/isa-FJ2653.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2653",
+          "points": 232,
+          "topologySha256": "8df3f6318e562b2be63fde93e37c35a88dbe354e1d08f4a96beeff91ec963d3e",
+          "fma": "FMA3895",
+          "ta2": "",
+          "side": ""
+        },
+        "65": {
+          "sourceFile": "bodyparts3d/isa-FJ2654.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2654",
+          "points": 150,
+          "topologySha256": "6df0ffb359e14f46cabcc1a21885a3e2b752fd356dcde5f0de2d1fb0115bb71a",
+          "fma": "FMA3895",
+          "ta2": "",
+          "side": ""
+        },
+        "66": {
+          "sourceFile": "bodyparts3d/isa-FJ2655.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2655",
+          "points": 331,
+          "topologySha256": "3aa5e06a6d46f4483bafea4b784829af5afedfb8837d4205c96ef0642476076e",
+          "fma": "FMA4706",
+          "ta2": "",
+          "side": ""
+        },
+        "67": {
+          "sourceFile": "bodyparts3d/isa-FJ2656.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2656",
+          "points": 434,
+          "topologySha256": "fdef78ec6daba169115d74f8f7796586593667ffff24736f984dd0479fd429df",
+          "fma": "FMA4707",
+          "ta2": "",
+          "side": ""
+        },
+        "68": {
+          "sourceFile": "bodyparts3d/isa-FJ2703.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2703",
+          "points": 547,
+          "topologySha256": "ad48240102b47e41ef95678212288cf18b2c3ef852a5c53f1be40b51d85ad72a",
+          "fma": "FMA4708",
+          "ta2": "TA2:4161",
+          "side": ""
+        },
+        "69": {
+          "sourceFile": "bodyparts3d/isa-FJ2704.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2704",
+          "points": 195,
+          "topologySha256": "2c291849e18c3426746fcb0ad26a33f1d4ab85a833a3491541bec4a86a8bfc77",
+          "fma": "FMA4708",
+          "ta2": "TA2:4161",
+          "side": ""
+        },
+        "70": {
+          "sourceFile": "bodyparts3d/isa-FJ2705.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2705",
+          "points": 185,
+          "topologySha256": "cd435f7cb7d5e08b50b6f86e7d07415fa4f52999de3c00cefa9cb9db27b7b3e6",
+          "fma": "FMA4708",
+          "ta2": "TA2:4161",
+          "side": ""
+        },
+        "71": {
+          "sourceFile": "bodyparts3d/isa-FJ2701.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2701",
+          "points": 497,
+          "topologySha256": "137faa12e57dbdba9d8175737601b392061b0781a008793672ae319218308fd7",
+          "fma": "FMA4712",
+          "ta2": "TA2:4162",
+          "side": ""
+        },
+        "72": {
+          "sourceFile": "bodyparts3d/isa-FJ2702.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2702",
+          "points": 229,
+          "topologySha256": "64841f7fc63e60d8558ad6f99032030ad5dc88c2c0faccab04eaa8e6a17b4337",
+          "fma": "FMA4712",
+          "ta2": "TA2:4162",
+          "side": ""
+        },
+        "73": {
+          "sourceFile": "bodyparts3d/isa-FJ2706.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2706",
+          "points": 340,
+          "topologySha256": "eb7743f06dd878f0bcc29aa944586b083b5fa4bf63ed7987f16376995c7acca4",
+          "fma": "FMA4712",
+          "ta2": "TA2:4162",
+          "side": ""
+        },
+        "74": {
+          "sourceFile": "bodyparts3d/isa-FJ2707.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2707",
+          "points": 377,
+          "topologySha256": "7806eb357e5c197cc7c4bceb16653249e36cb04d961a47d1aef25ab2682f3c22",
+          "fma": "FMA4712",
+          "ta2": "TA2:4162",
+          "side": ""
+        },
+        "75": {
+          "sourceFile": "bodyparts3d/isa-FJ2708.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2708",
+          "points": 387,
+          "topologySha256": "35d62d4dba85ac2566b7039664774f8c0aefee2fdd331542142912b1a81d7bfd",
+          "fma": "FMA4712",
+          "ta2": "TA2:4162",
+          "side": ""
+        },
+        "76": {
+          "sourceFile": "bodyparts3d/isa-FJ2709.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2709",
+          "points": 352,
+          "topologySha256": "bb5927a019f487cbde748950866fad4a277c50d0fe9834b62e1ae75e9796dae4",
+          "fma": "FMA4712",
+          "ta2": "TA2:4162",
+          "side": ""
+        },
+        "77": {
+          "sourceFile": "bodyparts3d/isa-FJ2710.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2710",
+          "points": 175,
+          "topologySha256": "5d3e7b6f6a273257a749c9bb7014e733fd290be2f176421fdfab2aa11f070f6d",
+          "fma": "FMA4712",
+          "ta2": "TA2:4162",
+          "side": ""
+        },
+        "78": {
+          "sourceFile": "bodyparts3d/isa-FJ2711.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2711",
+          "points": 172,
+          "topologySha256": "bc893ea31f9187f76111209494926cdb4b8ef142cc04f2b6063f7fd6d5e4607d",
+          "fma": "FMA4712",
+          "ta2": "TA2:4162",
+          "side": ""
+        },
+        "79": {
+          "sourceFile": "bodyparts3d/isa-FJ2712.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2712",
+          "points": 119,
+          "topologySha256": "fb3965db1ae1867371792f20e07d124a1112f25a665c6a6a852735af9bd3e2ec",
+          "fma": "FMA4712",
+          "ta2": "TA2:4162",
+          "side": ""
+        },
+        "80": {
+          "sourceFile": "bodyparts3d/isa-FJ2713.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2713",
+          "points": 310,
+          "topologySha256": "5e153160b60951a82646500c4d3825503ac0e00700e2b3e4a3e6d57084ae14eb",
+          "fma": "FMA4712",
+          "ta2": "TA2:4162",
+          "side": ""
+        },
+        "81": {
+          "sourceFile": "bodyparts3d/isa-FJ2678.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2678",
+          "points": 450,
+          "topologySha256": "0c63b58d0651e8945f8543609ada3f84cb0276669105dec8bd8278231ae6d4c6",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "82": {
+          "sourceFile": "bodyparts3d/isa-FJ2679.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2679",
+          "points": 184,
+          "topologySha256": "db47721c7b941750ac4bc5e69c7231e07525c456e460122c2334e0acd992737a",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "83": {
+          "sourceFile": "bodyparts3d/isa-FJ2680.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2680",
+          "points": 331,
+          "topologySha256": "6458615a0938c866189168fa9d6f8fea488438260c5b4a5df468abd0c4ab0010",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "84": {
+          "sourceFile": "bodyparts3d/isa-FJ2681.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2681",
+          "points": 210,
+          "topologySha256": "1b06fae4031234501e0095b416bf4c52f933df1b9de33b93e7c93834ca2fce74",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "85": {
+          "sourceFile": "bodyparts3d/isa-FJ2682.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2682",
+          "points": 365,
+          "topologySha256": "c9c52cd8742312bdbefe0d4f9680c452b4dd5904c0775bc78530459ef46133f4",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "86": {
+          "sourceFile": "bodyparts3d/isa-FJ2683.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2683",
+          "points": 178,
+          "topologySha256": "a166d4d0f1fa9a70bdc1dd8959c608977c2a4f918fb042f10224947024e50f8b",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "87": {
+          "sourceFile": "bodyparts3d/isa-FJ2684.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2684",
+          "points": 192,
+          "topologySha256": "417fcf8268223c6cd9347ded24e80feafd44ff5e4f9b0e79c3325e9fa7e9f53c",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "88": {
+          "sourceFile": "bodyparts3d/isa-FJ2685.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2685",
+          "points": 171,
+          "topologySha256": "f98983fbc151e8230c9482acfb74e724edd7ed70060813da82502d903e84e6cb",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "89": {
+          "sourceFile": "bodyparts3d/isa-FJ2686.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2686",
+          "points": 220,
+          "topologySha256": "527551096edd69bc3168ee435963112b18c0bb229cc920e3aa9ae328fad45061",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "90": {
+          "sourceFile": "bodyparts3d/isa-FJ2687.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2687",
+          "points": 493,
+          "topologySha256": "a45c8ad813939d5fd63245f856f45e72445731aad59cf50d7b12cbe612036320",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "91": {
+          "sourceFile": "bodyparts3d/isa-FJ2688.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2688",
+          "points": 313,
+          "topologySha256": "6c4d3fb553ea3c5026cab7659fcde02cdc1c25f0a796417710edaa5b8f67af9d",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "92": {
+          "sourceFile": "bodyparts3d/isa-FJ2689.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2689",
+          "points": 172,
+          "topologySha256": "2fb51536eb1c0eb7bb5df01db8a476c0c8730704bdbf29758c40bcf9b5e9c5ca",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "93": {
+          "sourceFile": "bodyparts3d/isa-FJ2690.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2690",
+          "points": 232,
+          "topologySha256": "791e65e39d2d2353900aa236d11356a8e57e9fe692600516b391b2cf129c8ddd",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "94": {
+          "sourceFile": "bodyparts3d/isa-FJ2691.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2691",
+          "points": 125,
+          "topologySha256": "a99aa9a16f947bcc3548e452765d57d0f90f5c36812a010dd3f86e8b6bad8e66",
+          "fma": "FMA4713",
+          "ta2": "",
+          "side": ""
+        },
+        "95": {
+          "sourceFile": "bodyparts3d/isa-FJ2724.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2724",
+          "points": 294,
+          "topologySha256": "34fbe1cf8090d1bf657e6b3578ea769413b46ecffc1dd26de5c7150bec94afd6",
+          "fma": "FMA4714",
+          "ta2": "",
+          "side": ""
+        },
+        "96": {
+          "sourceFile": "bodyparts3d/isa-FJ2731.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2731",
+          "points": 454,
+          "topologySha256": "d8a3155311ac8bdba29dcf21db5fd3f42033c43a5762d702d89e385bdd20c141",
+          "fma": "FMA4714",
+          "ta2": "",
+          "side": ""
+        },
+        "97": {
+          "sourceFile": "bodyparts3d/isa-FJ2727.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2727",
+          "points": 627,
+          "topologySha256": "e785ff635f73265d9272c272e63f7642e9a9a831ce53552ac816a78967ae3d43",
+          "fma": "FMA4716",
+          "ta2": "",
+          "side": ""
+        },
+        "98": {
+          "sourceFile": "bodyparts3d/isa-FJ2728.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2728",
+          "points": 190,
+          "topologySha256": "3234ecbc3d656a4c19963da02f9383019d604f8c6d3231c557e2cf3d7c5194b6",
+          "fma": "FMA4716",
+          "ta2": "",
+          "side": ""
+        },
+        "99": {
+          "sourceFile": "bodyparts3d/isa-FJ2729.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2729",
+          "points": 156,
+          "topologySha256": "89d1317f0cb01e192e87574456c7b94a7bcb1be9333f7bd4278ee716e75867d4",
+          "fma": "FMA4716",
+          "ta2": "",
+          "side": ""
+        },
+        "100": {
+          "sourceFile": "bodyparts3d/isa-FJ3645.glb",
+          "sourceNode": "bodyparts3d/isa/FJ3645",
+          "points": 318,
+          "topologySha256": "be850f298335f98c71822f3e3f62fda0f9eea7b41e59f188d44cf8e783685d2b",
+          "fma": "FMA4720",
+          "ta2": "",
+          "side": ""
+        },
+        "101": {
+          "sourceFile": "bodyparts3d/isa-FJ3040.glb",
+          "sourceNode": "bodyparts3d/isa/FJ3040",
+          "points": 113,
+          "topologySha256": "38029b8d15b0244031baa13bbe6c1a5f42d8ca0f3b0e965228ba19193efce0c5",
+          "fma": "FMA49911",
+          "ta2": "",
+          "side": ""
+        },
+        "102": {
+          "sourceFile": "bodyparts3d/isa-FJ2944.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2944",
+          "points": 157,
+          "topologySha256": "71ba05fa1a7692ed6e608fcc4e693907294b97a9c0d3dd2aa92b4c9858d172e8",
+          "fma": "FMA49913",
+          "ta2": "",
+          "side": ""
+        },
+        "103": {
+          "sourceFile": "bodyparts3d/isa-FJ2950.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2950",
+          "points": 165,
+          "topologySha256": "816ec16d649ff02218572f6d8970c0a4205ca631463b7add69935d4aa5d4a8c8",
+          "fma": "FMA49913",
+          "ta2": "",
+          "side": ""
+        },
+        "104": {
+          "sourceFile": "bodyparts3d/isa-FJ2955.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2955",
+          "points": 280,
+          "topologySha256": "0d2e9292627d8023520676946a1c93fedf3ad1941dd3be53e113a4de034bf4d0",
+          "fma": "FMA49913",
+          "ta2": "",
+          "side": ""
+        },
+        "105": {
+          "sourceFile": "bodyparts3d/isa-FJ3020.glb",
+          "sourceNode": "bodyparts3d/isa/FJ3020",
+          "points": 171,
+          "topologySha256": "0b8abf55008d2af0ab13294d080c91a4c099c317d5caa6d358dccbe150546fee",
+          "fma": "FMA49914",
+          "ta2": "",
+          "side": ""
+        },
+        "106": {
+          "sourceFile": "bodyparts3d/isa-FJ2925.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2925",
+          "points": 209,
+          "topologySha256": "3f124814da9b993773429c632d62f79ea7fb601429edd14be96cb2f34aaa7513",
+          "fma": "FMA49916",
+          "ta2": "",
+          "side": ""
+        },
+        "107": {
+          "sourceFile": "bodyparts3d/isa-FJ2933.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2933",
+          "points": 239,
+          "topologySha256": "d215092395b04dd4825a996c18a1a489316c7bca8442c0369562e3ba7628e6b9",
+          "fma": "FMA49916",
+          "ta2": "",
+          "side": ""
+        },
+        "108": {
+          "sourceFile": "bodyparts3d/isa-FJ3019.glb",
+          "sourceNode": "bodyparts3d/isa/FJ3019",
+          "points": 341,
+          "topologySha256": "c5c6543a29ceffba2136b7a06b6c30e0c8aa0506e470a6c6faf03076ed8bb0da",
+          "fma": "FMA50872",
+          "ta2": "",
+          "side": ""
+        },
+        "109": {
+          "sourceFile": "bodyparts3d/isa-FJ2924.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2924",
+          "points": 2727,
+          "topologySha256": "ac94e2f863076e9128a4683f57c7a193ba555d6917e6a4436170c33231f53706",
+          "fma": "FMA50873",
+          "ta2": "",
+          "side": ""
+        },
+        "110": {
+          "sourceFile": "bodyparts3d/isa-FJ2657.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2657",
+          "points": 237,
+          "topologySha256": "b0389da848abb81271f5b50ac257cd686413c4f19afe6c446266b001b2f4fb36",
+          "fma": "FMA66403",
+          "ta2": "",
+          "side": ""
+        },
+        "111": {
+          "sourceFile": "bodyparts3d/isa-FJ2658.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2658",
+          "points": 268,
+          "topologySha256": "12c2efd597009e2b35fe7846d98e22646ffc7f2623885dc8c8cc65d759828b9f",
+          "fma": "FMA66403",
+          "ta2": "",
+          "side": ""
+        },
+        "112": {
+          "sourceFile": "bodyparts3d/isa-FJ2659.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2659",
+          "points": 399,
+          "topologySha256": "06da233d049cd69347c459986c424806e7b81f8918d96d4ea5b96d83e66e04c7",
+          "fma": "FMA66403",
+          "ta2": "",
+          "side": ""
+        },
+        "113": {
+          "sourceFile": "bodyparts3d/isa-FJ2660.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2660",
+          "points": 182,
+          "topologySha256": "cd785f94dc188878aad6c3625cda38e24f2b753346dfa41c4dddcb64f30f3a0b",
+          "fma": "FMA66403",
+          "ta2": "",
+          "side": ""
+        },
+        "114": {
+          "sourceFile": "bodyparts3d/isa-FJ2661.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2661",
+          "points": 266,
+          "topologySha256": "d05c56521eeec59e86d2fd6e43bce08a68ab35db0711239b18d348cd0dddcea3",
+          "fma": "FMA66403",
+          "ta2": "",
+          "side": ""
+        },
+        "115": {
+          "sourceFile": "bodyparts3d/isa-FJ2662.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2662",
+          "points": 126,
+          "topologySha256": "f3e19a30e0423849be299a8f93cf506b0d9abbeee1e8fb8a248b4498b1b28537",
+          "fma": "FMA66403",
+          "ta2": "",
+          "side": ""
+        },
+        "116": {
+          "sourceFile": "bodyparts3d/isa-FJ2663.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2663",
+          "points": 183,
+          "topologySha256": "4798cdb81cf48ce41c05fded0139605802f8e81c7004bf7a46a5a4114a266e67",
+          "fma": "FMA66403",
+          "ta2": "",
+          "side": ""
+        },
+        "117": {
+          "sourceFile": "bodyparts3d/isa-FJ2664.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2664",
+          "points": 137,
+          "topologySha256": "dc3866ebebbe57d7bcda2597328e73c2792b53524d64f554e4fc00326ce97aae",
+          "fma": "FMA66403",
+          "ta2": "",
+          "side": ""
+        },
+        "118": {
+          "sourceFile": "bodyparts3d/isa-FJ2665.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2665",
+          "points": 426,
+          "topologySha256": "1dc83163e5ae8da780b49e3425e726a79241b86e43cc7f897d380d521b2c4470",
+          "fma": "FMA66403",
+          "ta2": "",
+          "side": ""
+        },
+        "119": {
+          "sourceFile": "bodyparts3d/isa-FJ2421.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2421",
+          "points": 4282,
+          "topologySha256": "dff677db26e24d78afa46b72ceb581fd1c82cdd5ec5f30a0c198231a318e5bf2",
+          "fma": "FMA7238",
+          "ta2": "",
+          "side": ""
+        },
+        "120": {
+          "sourceFile": "bodyparts3d/isa-FJ2433.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2433",
+          "points": 2729,
+          "topologySha256": "8a1cf6fceccb32e9bf7982685dd61b8a9058e1a7ddba89d5eaac31dfd108fed1",
+          "fma": "FMA7239",
+          "ta2": "",
+          "side": ""
+        },
+        "121": {
+          "sourceFile": "bodyparts3d/isa-FJ2436.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2436",
+          "points": 2591,
+          "topologySha256": "e89ef3fba4ba9ed85e1926c1fd9b355aa3f4b60eafe26b7f392b99c8d2d29146",
+          "fma": "FMA7240",
+          "ta2": "",
+          "side": ""
+        },
+        "122": {
+          "sourceFile": "bodyparts3d/isa-FJ2420.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2420",
+          "points": 4052,
+          "topologySha256": "41a37f1ab701a470f853d9af2e86928f4a2c0d2914572f908d8347fe49bc64a2",
+          "fma": "FMA7242",
+          "ta2": "",
+          "side": ""
+        },
+        "123": {
+          "sourceFile": "bodyparts3d/isa-FJ2432.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2432",
+          "points": 2560,
+          "topologySha256": "6fdb61adc72ec05bfd923a602b91afd19292f6e3a81e0a3b071eb908503fa0ca",
+          "fma": "FMA7243",
+          "ta2": "",
+          "side": ""
+        },
+        "124": {
+          "sourceFile": "bodyparts3d/isa-FJ2417.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2417",
+          "points": 708,
+          "topologySha256": "e365a7f17255648e032b742282468c0d953d0872664a75c52494ddab9cab9adc",
+          "fma": "FMA7247",
+          "ta2": "",
+          "side": ""
+        },
+        "125": {
+          "sourceFile": "bodyparts3d/isa-FJ2434.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2434",
+          "points": 769,
+          "topologySha256": "3a4515d11e88be0999dca138acd34aa3a87244c868226888c68fc60dee79ff3f",
+          "fma": "FMA7249",
+          "ta2": "",
+          "side": ""
+        },
+        "126": {
+          "sourceFile": "bodyparts3d/isa-FJ2427.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2427",
+          "points": 573,
+          "topologySha256": "6dcf740b8b816e3f6a4d37a979e79a12ecf2a55fd24e6a9adf9b507f6635a36a",
+          "fma": "FMA7250",
+          "ta2": "",
+          "side": ""
+        },
+        "127": {
+          "sourceFile": "bodyparts3d/isa-FJ2431.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2431",
+          "points": 215,
+          "topologySha256": "1deca3ddaf097a6cdeac7a968142cc25b2da02f2dac1374066a67a11646d91a8",
+          "fma": "FMA7252",
+          "ta2": "",
+          "side": ""
+        },
+        "128": {
+          "sourceFile": "bodyparts3d/isa-FJ2435.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2435",
+          "points": 508,
+          "topologySha256": "a881c83b1b0513d3548a7077ed57f990f55c5b388d4b91436639a86be08f8b63",
+          "fma": "FMA7253",
+          "ta2": "",
+          "side": ""
+        },
+        "129": {
+          "sourceFile": "bodyparts3d/isa-FJ2426.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2426",
+          "points": 526,
+          "topologySha256": "7d80a10ddbb8fe330c334a31e2b3f9c6960877b548eb1e3e0d2c736927bb5ad3",
+          "fma": "FMA7254",
+          "ta2": "",
+          "side": ""
+        },
+        "130": {
+          "sourceFile": "bodyparts3d/isa-FJ2419.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2419",
+          "points": 580,
+          "topologySha256": "4d58fc56dca5596749bb879e7cafa155edcddfb02be14076e252fd3b5f141478",
+          "fma": "FMA7260",
+          "ta2": "",
+          "side": ""
+        },
+        "131": {
+          "sourceFile": "bodyparts3d/isa-FJ2430.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2430",
+          "points": 484,
+          "topologySha256": "3f2895a478517e5c5b19a6530f1b1c17619b49686ff450817da3ef13d2457cdc",
+          "fma": "FMA7261",
+          "ta2": "",
+          "side": ""
+        },
+        "132": {
+          "sourceFile": "bodyparts3d/isa-FJ2437.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2437",
+          "points": 539,
+          "topologySha256": "cefc78e8832050f06cbaef8822a0fda4157a5488e691c57d317fc3c54c5ebcc5",
+          "fma": "FMA7262",
+          "ta2": "",
+          "side": ""
+        },
+        "133": {
+          "sourceFile": "bodyparts3d/isa-FJ2429.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2429",
+          "points": 487,
+          "topologySha256": "86e0a275729bdf4a87467aaf4b16bfc3beab3b7d26213c63d201b62a14697397",
+          "fma": "FMA7264",
+          "ta2": "TA2:4067",
+          "side": ""
+        },
+        "134": {
+          "sourceFile": "bodyparts3d/isa-FJ2418.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2418",
+          "points": 532,
+          "topologySha256": "a4418ac6e9a0786d0b6106783bff604b2c5c9a49c94c0ce308b9b36b168669ad",
+          "fma": "FMA7265",
+          "ta2": "",
+          "side": ""
+        },
+        "135": {
+          "sourceFile": "bodyparts3d/isa-FJ2631.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2631",
+          "points": 1549,
+          "topologySha256": "c114d5132cbf0da5de0c4fca8c256ce0d9c1a97150aba7402d242bbbc194516d",
+          "fma": "FMA74912",
+          "ta2": "",
+          "side": ""
+        },
+        "136": {
+          "sourceFile": "bodyparts3d/isa-FJ2725.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2725",
+          "points": 288,
+          "topologySha256": "ba189ae60fda1586bb20838e08a9cbe279d11b5d4ad43942d28a0b0dbec4fee4",
+          "fma": "FMA76767",
+          "ta2": "TA2:4168",
+          "side": ""
+        },
+        "137": {
+          "sourceFile": "bodyparts3d/isa-FJ2730.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2730",
+          "points": 192,
+          "topologySha256": "b7a9f17b80abcd8b42330043c4938390caa25c23b0d5b87304fc33816fa616f3",
+          "fma": "FMA76767",
+          "ta2": "TA2:4168",
+          "side": ""
+        },
+        "138": {
+          "sourceFile": "bodyparts3d/isa-FJ2966.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2966",
+          "points": 871,
+          "topologySha256": "ec86c7dd642463ba41c262cf062be7c6a77fcfcc48ad50eadc3f9f71da2f86ec",
+          "fma": "FMA8612",
+          "ta2": "",
+          "side": ""
+        },
+        "139": {
+          "sourceFile": "bodyparts3d/isa-FJ1931.glb",
+          "sourceNode": "bodyparts3d/isa/FJ1931",
+          "points": 1229,
+          "topologySha256": "f4005a95e9193893681b2f4e955b86d36384b371ef9d80b1874241a2b51694f4",
+          "fma": "FMA87217",
+          "ta2": "",
+          "side": ""
+        },
+        "140": {
+          "sourceFile": "bodyparts3d/isa-FJ2423.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2423",
+          "points": 973,
+          "topologySha256": "0facc06af0e333f0f4bb63f70de6586ece49ed9e92dfdbd9ac6cc8d278246e05",
+          "fma": "FMA9291",
+          "ta2": "",
+          "side": ""
+        },
+        "141": {
+          "sourceFile": "bodyparts3d/isa-FJ2439.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2439",
+          "points": 9887,
+          "topologySha256": "2061ec3c111b7b518adcdfc52b9dbf51280f0ca7da7650a62077bedac0b5b672",
+          "fma": "FMA9457",
+          "ta2": "",
+          "side": ""
+        },
+        "142": {
+          "sourceFile": "bodyparts3d/isa-FJ2425.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2425",
+          "points": 587,
+          "topologySha256": "cf1ead4a7333ec7d9a156b23fdae215ffd67e6ece62bb01753fffc19a704ec3d",
+          "fma": "FMA9465",
+          "ta2": "",
+          "side": ""
+        },
+        "143": {
+          "sourceFile": "bodyparts3d/isa-FJ2422.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2422",
+          "points": 879,
+          "topologySha256": "6d395757c6eb45de8fdf6b5bd2842a3bf939103b12cabae82c51d4340387bf38",
+          "fma": "FMA9466",
+          "ta2": "",
+          "side": ""
+        },
+        "144": {
+          "sourceFile": "bodyparts3d/isa-FJ2438.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2438",
+          "points": 4284,
+          "topologySha256": "92a82e1f13abaaab438508be6bc0ab6509e39d0fd0f6f9434e73ac29886200aa",
+          "fma": "FMA9531",
+          "ta2": "",
+          "side": ""
+        }
+      },
+      "unassigned": {}
+    },
+    "weiblich-bodyparts3d-larynx.glb": {
+      "nodes": {
+        "0": {
+          "sourceFile": "bodyparts3d/isa-FJ2800.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2800",
+          "points": 2567,
+          "topologySha256": "fdc9ad35b8bd25eb01df372d7fbdcba6fad1a8308b90b1a4a5407abc96eaeafe",
+          "fma": "FMA46577",
+          "ta2": "TA2:2196",
+          "side": ""
+        },
+        "1": {
+          "sourceFile": "bodyparts3d/isa-FJ2782.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2782",
+          "points": 2611,
+          "topologySha256": "de69be579132152f039cc0eee34341e12ec98d00291e16c7a45b5161383c9ee1",
+          "fma": "FMA46578",
+          "ta2": "TA2:2196",
+          "side": ""
+        },
+        "2": {
+          "sourceFile": "bodyparts3d/isa-FJ2796.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2796",
+          "points": 3501,
+          "topologySha256": "fae40da6ea9d5d1f6ad9bf87a858ae15ae6a72b111806ff6c8ee2c3e8096f604",
+          "fma": "FMA46580",
+          "ta2": "TA2:2198",
+          "side": ""
+        },
+        "3": {
+          "sourceFile": "bodyparts3d/isa-FJ2778.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2778",
+          "points": 3559,
+          "topologySha256": "763018743c303f3b7b23bca8888d3c03e229451801f5de3d58c716b9d5a6eb31",
+          "fma": "FMA46581",
+          "ta2": "TA2:2198",
+          "side": ""
+        },
+        "4": {
+          "sourceFile": "bodyparts3d/isa-FJ2809.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2809",
+          "points": 4869,
+          "topologySha256": "9e2684434afe88ba7ceeb6b8434b08d7761871604d3fc5e32ad18bd23693b821",
+          "fma": "FMA46582",
+          "ta2": "TA2:2205",
+          "side": ""
+        },
+        "5": {
+          "sourceFile": "bodyparts3d/isa-FJ2798.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2798",
+          "points": 4117,
+          "topologySha256": "9adf49d43e2ab710a25fabb3bf259170214140e2f33358f4828d0e210706c45d",
+          "fma": "FMA46584",
+          "ta2": "TA2:2203",
+          "side": ""
+        },
+        "6": {
+          "sourceFile": "bodyparts3d/isa-FJ2780.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2780",
+          "points": 4267,
+          "topologySha256": "437e1a5c15000c268b9c7556f866c55f9d1b30af2b5e54fc853b39cc27d045ca",
+          "fma": "FMA46585",
+          "ta2": "TA2:2203",
+          "side": ""
+        },
+        "7": {
+          "sourceFile": "bodyparts3d/isa-FJ2802.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2802",
+          "points": 3594,
+          "topologySha256": "d894ceb631aea27b7e1bdc079c97a9aff81eee4640c1cb00f09019e687cdfcc9",
+          "fma": "FMA46589",
+          "ta2": "TA2:2199",
+          "side": ""
+        },
+        "8": {
+          "sourceFile": "bodyparts3d/isa-FJ2803.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2803",
+          "points": 6818,
+          "topologySha256": "07ace4a4fe188e7289a2558e102d8ce249bad0e820e62fd5b7a6872a47d1fc04",
+          "fma": "FMA46589",
+          "ta2": "TA2:2199",
+          "side": ""
+        },
+        "9": {
+          "sourceFile": "bodyparts3d/isa-FJ2784.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2784",
+          "points": 3588,
+          "topologySha256": "e71a3034f2ceff2576c071015d162e3fff6cadcf46f0d1b125ec194704234b76",
+          "fma": "FMA46590",
+          "ta2": "TA2:2199",
+          "side": ""
+        },
+        "10": {
+          "sourceFile": "bodyparts3d/isa-FJ2785.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2785",
+          "points": 5969,
+          "topologySha256": "63a739558ccf58409d543e946fe59ef629a3e6a2ceefc882a066bf3a2f9bdc5a",
+          "fma": "FMA46590",
+          "ta2": "TA2:2199",
+          "side": ""
+        },
+        "11": {
+          "sourceFile": "bodyparts3d/isa-FJ2806.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2806",
+          "points": 656,
+          "topologySha256": "6d7a5ae3351b1c3022cb037da0a85b4c6d29367c3978511a39d185fa14fb9875",
+          "fma": "FMA46592",
+          "ta2": "TA2:2202",
+          "side": ""
+        },
+        "12": {
+          "sourceFile": "bodyparts3d/isa-FJ2788.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2788",
+          "points": 679,
+          "topologySha256": "d0d6c3c230a03a7da88ad8e4b8baa4d818c8ba8ef9617cb0e0645251969411e2",
+          "fma": "FMA46593",
+          "ta2": "TA2:2202",
+          "side": ""
+        },
+        "13": {
+          "sourceFile": "bodyparts3d/isa-FJ2791.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2791",
+          "points": 4947,
+          "topologySha256": "28f072e1eef87847a8e17cf8a884767c920989d8a0efd240157fe6695012df4c",
+          "fma": "FMA46604",
+          "ta2": "TA2:2204",
+          "side": ""
+        },
+        "14": {
+          "sourceFile": "bodyparts3d/isa-FJ2774.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2774",
+          "points": 5804,
+          "topologySha256": "fa69b3b2c7fa179eddc5a6486b041cb22d50dc6f74a89e0ebd695363a4f1032a",
+          "fma": "FMA46605",
+          "ta2": "TA2:2204",
+          "side": ""
+        },
+        "15": {
+          "sourceFile": "bodyparts3d/isa-FJ2801.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2801",
+          "points": 2255,
+          "topologySha256": "28602848a12d8268d49a0219a898c0a174f9e5364ad2c5c387ceaa6121426c93",
+          "fma": "FMA46611",
+          "ta2": "TA2:2194",
+          "side": ""
+        },
+        "16": {
+          "sourceFile": "bodyparts3d/isa-FJ2783.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2783",
+          "points": 2393,
+          "topologySha256": "2b13b0c7a435d444195c8f357590be5247adad5fd296678fdedf49b4b075658a",
+          "fma": "FMA46612",
+          "ta2": "TA2:2194",
+          "side": ""
+        },
+        "17": {
+          "sourceFile": "bodyparts3d/isa-FJ2799.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2799",
+          "points": 3434,
+          "topologySha256": "8baa78212bfb22796d9eb55d58d3863bcdcee8420818a8856adc0a0876c72caa",
+          "fma": "FMA46613",
+          "ta2": "TA2:2195",
+          "side": ""
+        },
+        "18": {
+          "sourceFile": "bodyparts3d/isa-FJ2781.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2781",
+          "points": 3572,
+          "topologySha256": "edc82343db2197969b5ef780d3462d763d6b808b5808b14b7549e72c69bf5624",
+          "fma": "FMA46614",
+          "ta2": "TA2:2195",
+          "side": ""
+        },
+        "19": {
+          "sourceFile": "bodyparts3d/isa-FJ2808.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2808",
+          "points": 1360,
+          "topologySha256": "e94806b6108a50a3da58e4a51c54d396d272ac43ced84caf6cbbe112ea40dbf0",
+          "fma": "FMA55099",
+          "ta2": "TA2:967",
+          "side": ""
+        },
+        "20": {
+          "sourceFile": "bodyparts3d/isa-FJ2792.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2792",
+          "points": 282,
+          "topologySha256": "4286c5709672eb51606e5e4f6aeedd37cc870ef77bee84a03abd84c4549fdff1",
+          "fma": "FMA55113",
+          "ta2": "TA2:983",
+          "side": ""
+        },
+        "21": {
+          "sourceFile": "bodyparts3d/isa-FJ2775.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2775",
+          "points": 284,
+          "topologySha256": "ada2e8a9f95913b847e7b4e60f2602f7e1a7fe618596a13914d843b1ad33f675",
+          "fma": "FMA55114",
+          "ta2": "TA2:983",
+          "side": ""
+        },
+        "22": {
+          "sourceFile": "bodyparts3d/isa-FJ2793.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2793",
+          "points": 108,
+          "topologySha256": "b38e999090ad6e48d4ae60225bf05bcb8ae676202e92e6c5700357a67b63604d",
+          "fma": "FMA55115",
+          "ta2": "TA2:997",
+          "side": ""
+        },
+        "23": {
+          "sourceFile": "bodyparts3d/isa-FJ2776.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2776",
+          "points": 110,
+          "topologySha256": "0c52722dafad044c881304d24a3c1fcbf9f56d857dcc279dcffc64ed601d19ab",
+          "fma": "FMA55116",
+          "ta2": "TA2:997",
+          "side": ""
+        },
+        "24": {
+          "sourceFile": "bodyparts3d/isa-FJ2795.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2795",
+          "points": 88,
+          "topologySha256": "cf8dab719a87c7faa862dabb8c139c5a317ffbfa56366450bd9afa28da239843",
+          "fma": "FMA55117",
+          "ta2": "",
+          "side": ""
+        },
+        "25": {
+          "sourceFile": "bodyparts3d/isa-FJ2773.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2773",
+          "points": 91,
+          "topologySha256": "a216e2f0189079e9b19a1a7cc41116b7f0b792a7b33c28bcef1eec2ef572be71",
+          "fma": "FMA55118",
+          "ta2": "",
+          "side": ""
+        },
+        "26": {
+          "sourceFile": "bodyparts3d/isa-FJ2770.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2770",
+          "points": 2992,
+          "topologySha256": "0a06ed21ebb2b5f31e15134b6be89b7f2cca66ce3a3066585021e216cb6f993c",
+          "fma": "FMA55130",
+          "ta2": "TA2:3190",
+          "side": ""
+        },
+        "27": {
+          "sourceFile": "bodyparts3d/isa-FJ2804.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2804",
+          "points": 2832,
+          "topologySha256": "63e985db2fe8bd2ad510184db5df78ce26af6133ba5f4dbfe249b7c921a9e180",
+          "fma": "FMA55133",
+          "ta2": "",
+          "side": ""
+        },
+        "28": {
+          "sourceFile": "bodyparts3d/isa-FJ2786.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2786",
+          "points": 2853,
+          "topologySha256": "ece4dbcfad82f9d5e0cddd00b87985af78b1e46872eed0be872ba3986c3d8c7f",
+          "fma": "FMA55134",
+          "ta2": "",
+          "side": ""
+        },
+        "29": {
+          "sourceFile": "bodyparts3d/isa-FJ2790.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2790",
+          "points": 1842,
+          "topologySha256": "19f2207bb0c43868b5b2d74a3d9f3e2e613f15c1a7f3e7a35034936433813a0e",
+          "fma": "FMA55138",
+          "ta2": "",
+          "side": ""
+        },
+        "30": {
+          "sourceFile": "bodyparts3d/isa-FJ2797.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2797",
+          "points": 554,
+          "topologySha256": "1133ffd4373b2b7e152c10d5366a996ab4d1a098782e70874ba42acd9e3bb87a",
+          "fma": "FMA55140",
+          "ta2": "",
+          "side": ""
+        },
+        "31": {
+          "sourceFile": "bodyparts3d/isa-FJ2779.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2779",
+          "points": 561,
+          "topologySha256": "e41883882c91cbe2a827e1ad34b69d75b0d542a4fa64cc91838c6a1306581369",
+          "fma": "FMA55141",
+          "ta2": "",
+          "side": ""
+        },
+        "32": {
+          "sourceFile": "bodyparts3d/isa-FJ2771.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2771",
+          "points": 1686,
+          "topologySha256": "c0ceceff3da5675df1c4d78d6e3a80ad9332e32ba95726305bf587efb050240e",
+          "fma": "FMA55227",
+          "ta2": "",
+          "side": ""
+        },
+        "33": {
+          "sourceFile": "bodyparts3d/isa-FJ2807.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2807",
+          "points": 1081,
+          "topologySha256": "98394b90900e44d27752e6905e4037baee9c76d8eb84c1f7619a2179e6e571b9",
+          "fma": "FMA55230",
+          "ta2": "",
+          "side": ""
+        },
+        "34": {
+          "sourceFile": "bodyparts3d/isa-FJ2789.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2789",
+          "points": 1779,
+          "topologySha256": "f6953a7f4bdf4ade007c822cf46205873e83b5d23ff9503e4058f237be8be86d",
+          "fma": "FMA55237",
+          "ta2": "",
+          "side": ""
+        },
+        "35": {
+          "sourceFile": "bodyparts3d/isa-FJ2805.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2805",
+          "points": 1437,
+          "topologySha256": "d12c786aad0cc7431e3a6c706a390a971cfbe39c6a0499bca6a3214a52f1acad",
+          "fma": "FMA55245",
+          "ta2": "TA2:1661",
+          "side": ""
+        },
+        "36": {
+          "sourceFile": "bodyparts3d/isa-FJ2787.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2787",
+          "points": 2492,
+          "topologySha256": "02a31de9810817993ccdc8c359a922cb169303ada101f46e4f55904e1bb38acf",
+          "fma": "FMA55246",
+          "ta2": "TA2:1661",
+          "side": ""
+        },
+        "37": {
+          "sourceFile": "bodyparts3d/isa-FJ2794.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2794",
+          "points": 4274,
+          "topologySha256": "430e90424dacfea7bc91c7608988d369bbea2f52258142465c4caf62cbf6dd3d",
+          "fma": "FMA55251",
+          "ta2": "",
+          "side": ""
+        },
+        "38": {
+          "sourceFile": "bodyparts3d/isa-FJ2777.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2777",
+          "points": 2858,
+          "topologySha256": "5d59dc950564a2c8a07a10148e9f6af9a93c7ae3986f431a6574b7b1264bc82c",
+          "fma": "FMA55252",
+          "ta2": "",
+          "side": ""
+        },
+        "39": {
+          "sourceFile": "bodyparts3d/isa-FJ2769.glb",
+          "sourceNode": "bodyparts3d/isa/FJ2769",
+          "points": 937,
+          "topologySha256": "763cce3e302abd35c03ea428b6422a886bd00fd3752130dc9fb24c8b53d2de4b",
+          "fma": "FMA9615",
+          "ta2": "TA2:978",
+          "side": ""
+        }
+      },
+      "unassigned": {}
+    },
+    "weiblich-bodyparts3d-urinary.glb": {
+      "nodes": {
+        "0": {
+          "sourceFile": "bodyparts3d/isa-FJ3147.glb",
+          "sourceNode": "bodyparts3d/isa/FJ3147",
+          "points": 1163,
+          "topologySha256": "85044f362fbade0e598dc3ab7b7d47647ea05af83f84e5be80ca2403bb9777ff",
+          "fma": "FMA7204",
+          "ta2": "TA2:3358",
+          "side": ""
+        },
+        "1": {
+          "sourceFile": "bodyparts3d/isa-FJ3145.glb",
+          "sourceNode": "bodyparts3d/isa/FJ3145",
+          "points": 1497,
+          "topologySha256": "65f96a1276660f8793bb2ca972f44d6f320b1351367943d9735e6efca90243fc",
+          "fma": "FMA7205",
+          "ta2": "TA2:3358",
+          "side": ""
+        }
+      },
+      "unassigned": {}
+    },
+    "weiblich-faszien-ergaenzt.glb": {
+      "nodes": {
+        "0": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-988c712dde94b5e1",
+          "points": 2270,
+          "topologySha256": "89380a33913e348feb98206a38ce966af1dd139d817a96082707f166a4144257",
+          "fma": "FMA38853",
+          "ta2": "TA2:2544",
+          "side": "L"
+        },
+        "1": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-88abb64d46686d22",
+          "points": 2270,
+          "topologySha256": "09abc3e89164f551f5f5b310eaaace89badd6e1890e05b9cd110cb43e8a9ea00",
+          "fma": "FMA38852",
+          "ta2": "TA2:2544",
+          "side": "R"
+        },
+        "2": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-c6a3df341c3d54e8",
+          "points": 147,
+          "topologySha256": "e74fc680b03f898fd0004a10dac2dd8505a1ff9f40b13e8f23a28bb971d2504b",
+          "fma": "",
+          "ta2": "TA2:2709",
+          "side": "L"
+        },
+        "3": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-5d5aa5ef42c4bd55",
+          "points": 147,
+          "topologySha256": "698ad69d523f6933eb1d3ba9a6884fd75450a0123f46c92ad3b04604beeb41eb",
+          "fma": "",
+          "ta2": "TA2:2709",
+          "side": "R"
+        },
+        "4": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-7f995042bf836776",
+          "points": 115,
+          "topologySha256": "62225d7b26fa953680ae60abd477ffd38239e00f621b1b6890d7e700f6f2cd9e",
+          "fma": "",
+          "ta2": "TA2:2246",
+          "side": "L"
+        },
+        "5": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-653fd38bce5aa554",
+          "points": 115,
+          "topologySha256": "24089fe134f4035eda149c42de678a0b87cff7d061bd67f9ae3aa9aeb51ea18f",
+          "fma": "",
+          "ta2": "TA2:2246",
+          "side": "R"
+        },
+        "6": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-81e573ac5b01fb63",
+          "points": 1575,
+          "topologySha256": "2529e248d2fb75d1c845f73de81353817172ff9ddfba213337408b1407d17992",
+          "fma": "FMA37788",
+          "ta2": "TA2:2541",
+          "side": "L"
+        },
+        "7": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-bf74252c8688821d",
+          "points": 1575,
+          "topologySha256": "c045623d121be8c83b4ff6b50452e60182372411dd542670d1a6740459795d8b",
+          "fma": "FMA37787",
+          "ta2": "TA2:2541",
+          "side": "R"
+        },
+        "8": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-6900eece38b9a1f9",
+          "points": 677,
+          "topologySha256": "9ab4d1dbf613f8cb5547861c5dc88d4af78bf1e083f6bf2fe423208ce6de5e17",
+          "fma": "FMA37663",
+          "ta2": "TA2:2318",
+          "side": "L"
+        },
+        "9": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-99c5e4b75c1ed52d",
+          "points": 677,
+          "topologySha256": "0ff7863c072cacc45c643b511ef1bc4e5ca9244b6d15bd5170b1026139303645",
+          "fma": "FMA37662",
+          "ta2": "TA2:2318",
+          "side": "R"
+        },
+        "10": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-44fa1052d9e0d0df",
+          "points": 5607,
+          "topologySha256": "2e1d6c11fbbb7f3e4be6a553f62fc8e8495e036e16376462d12f2b8fecc8689b",
+          "fma": "FMA58792",
+          "ta2": "TA2:2708",
+          "side": "L"
+        },
+        "11": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-c35104b56b74e812",
+          "points": 5607,
+          "topologySha256": "1f6e66ef9c6141ff82d38843076d6db4223cc45d7bcd76ff2e53a796cb7d4c11",
+          "fma": "FMA58791",
+          "ta2": "TA2:2708",
+          "side": "R"
+        },
+        "12": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-efdb0afe712125f6",
+          "points": 1848,
+          "topologySha256": "13431dd20a3669e4610e102f5d725b33cb905146b912bb142bea65ac89a5b18a",
+          "fma": "FMA38432",
+          "ta2": "TA2:2540",
+          "side": "L"
+        },
+        "13": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-52e57ac59233c789",
+          "points": 1848,
+          "topologySha256": "da07f1b280d8c0ee5ea7bc4b4cf32875c7a66a45e8159d84de164b340d16729f",
+          "fma": "FMA38431",
+          "ta2": "TA2:2540",
+          "side": "R"
+        },
+        "14": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-3f66534648dcbf21",
+          "points": 2428,
+          "topologySha256": "c62c2e608e49d112a45889611d5c2d454b2e1eb685704603a10015cde8fd4fe6",
+          "fma": "FMA18093",
+          "ta2": "TA2:2394",
+          "side": ""
+        },
+        "15": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-71c3acd3b1b399b6",
+          "points": 819,
+          "topologySha256": "9a510d6a997d42b6d3a168a0a01a674664ec3f4343903f6766c3e033e59d94ed",
+          "fma": "",
+          "ta2": "TA2:2547",
+          "side": "L"
+        },
+        "16": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-902cd04905d3ed1b",
+          "points": 819,
+          "topologySha256": "9e78a46932c23cf35664af2ddc6f939e1dc84af4639fca3f9d065c0a89f396e1",
+          "fma": "",
+          "ta2": "TA2:2547",
+          "side": "R"
+        },
+        "17": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-e52cdaf27c06542d",
+          "points": 186,
+          "topologySha256": "34f63ab68b4041463472298d36a08bffd23a465c2e0527b466b2494f1e6cf57f",
+          "fma": "",
+          "ta2": "TA2:2546",
+          "side": "L"
+        },
+        "18": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-a777e1eb8ac244bd",
+          "points": 186,
+          "topologySha256": "6e4183916bd12cc7f02a3a8720c4fdf6e6ab878db558eedabd3c6d8061d3bf22",
+          "fma": "",
+          "ta2": "TA2:2546",
+          "side": "R"
+        },
+        "19": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-4ddf98f6babebab8",
+          "points": 6682,
+          "topologySha256": "590a585230218f38bae829064cdf4614365048554dce28c002171ea75cb1b374",
+          "fma": "FMA51045",
+          "ta2": "TA2:2689",
+          "side": "L"
+        },
+        "20": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-2f35cff7dd3c09dc",
+          "points": 6682,
+          "topologySha256": "89b61ae1cf97804d8cd33b515f464811cf128f0fb41fb6e72373c4143790f61b",
+          "fma": "FMA51044",
+          "ta2": "TA2:2689",
+          "side": "R"
+        },
+        "21": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-1021f91732ce4bfc",
+          "points": 350,
+          "topologySha256": "f04a9ee8b04a8b385efdf434462d4b2eac0c62a79b52a451843535605a18b7dc",
+          "fma": "",
+          "ta2": "TA2:2714",
+          "side": "L"
+        },
+        "22": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-34aa2f8dc60b6413",
+          "points": 350,
+          "topologySha256": "cc958cb553283837d97cee80ef5cd45a88ec78e8ffef1227ccaaccbd6f61c401",
+          "fma": "",
+          "ta2": "TA2:2714",
+          "side": "R"
+        },
+        "23": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-7c5e88a1ec9adffe",
+          "points": 264,
+          "topologySha256": "3f19d38883d30124cf4b09e3f1dbb04e4e0a9b489af52f73a1de6b7cc54becb4",
+          "fma": "",
+          "ta2": "TA2:2550",
+          "side": "L"
+        },
+        "24": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-b31c0ddb48b97f9b",
+          "points": 264,
+          "topologySha256": "b9875faa786ff40099e01db3d247faf7377a9e2d1ce7bc0ad5e3b097cea007c4",
+          "fma": "",
+          "ta2": "TA2:2550",
+          "side": "R"
+        },
+        "25": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-6c23e9a06cdf6ec6",
+          "points": 23,
+          "topologySha256": "71f9b9886eb0bd52f065b42d113c81c1eef84f2ba45959ec1d8cc2b7f7ebe3f2",
+          "fma": "",
+          "ta2": "TA2:2695",
+          "side": "L"
+        },
+        "26": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-e162c93777dfbbef",
+          "points": 142,
+          "topologySha256": "fcf23d1d65065fff3e0854efef24d93ba85df81d6c5f0b82df2de833d9decf3f",
+          "fma": "",
+          "ta2": "TA2:2695",
+          "side": "R"
+        },
+        "27": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-38c9ff2d7c11204d",
+          "points": 874,
+          "topologySha256": "5cb99499997271e5fc63a07871a5625983689077870e7937665a2441eecd52e2",
+          "fma": "FMA20644",
+          "ta2": "TA2:2386",
+          "side": "L"
+        },
+        "28": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-414b4649fc9b062c",
+          "points": 874,
+          "topologySha256": "c110e6cc4e8adb819768d618e651ee84aed74d95a70a59db834dcbde3cf51d35",
+          "fma": "FMA20643",
+          "ta2": "TA2:2386",
+          "side": "R"
+        },
+        "29": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-119decb9d97ffaf5",
+          "points": 24298,
+          "topologySha256": "6e29b5542b0a8344725f7ef8c06870cb84c15fc652d7d31fd250acbf489dfed9",
+          "fma": "FMA58777",
+          "ta2": "TA2:2690",
+          "side": "L"
+        },
+        "30": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-c50e8a3180cf5fbe",
+          "points": 24298,
+          "topologySha256": "fb242e54a622a39a6bee52661e32067d41036ac794023440f06234d7d6ea1928",
+          "fma": "FMA58776",
+          "ta2": "TA2:2690",
+          "side": "R"
+        },
+        "31": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-b30399e80ad15af2",
+          "points": 160,
+          "topologySha256": "8b13804a3f467842ed8b5937fae34c0a933a106cafde6e8066663a0cc762fc90",
+          "fma": "",
+          "ta2": "TA2:2713",
+          "side": "L"
+        },
+        "32": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-784ea5bbf056704b",
+          "points": 160,
+          "topologySha256": "ef46f4601ab3775e4953e6d6daf68b2f4cbe85f467e7905027b20fe53b564484",
+          "fma": "",
+          "ta2": "TA2:2713",
+          "side": "R"
+        },
+        "33": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-88bf34d9ac762ebc",
+          "points": 32,
+          "topologySha256": "8d72443cd4ce2ba9b057aa264e289ab197f3f7647ddcb21d1420a9dcf4cbac8e",
+          "fma": "FMA51120",
+          "ta2": "TA2:2716",
+          "side": "L"
+        },
+        "34": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-0ca4403455726e12",
+          "points": 32,
+          "topologySha256": "793d615f1f4be6bd139957becc3761c955c701536e0e357d435f78383c9e0931",
+          "fma": "FMA51119",
+          "ta2": "TA2:2716",
+          "side": "R"
+        },
+        "35": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-cc6677377d942e70",
+          "points": 5750,
+          "topologySha256": "5867b8a74e3c82cfd41f039b0de09936b84e1f6cfc5fd2de8ac112699f298338",
+          "fma": "",
+          "ta2": "TA2:2384",
+          "side": "L"
+        },
+        "36": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-28dd58098135a64c",
+          "points": 5750,
+          "topologySha256": "e4a64797e2090c09fa2e101d8bc59d78a27d2db228575a2b1eac1d2f78ec1362",
+          "fma": "",
+          "ta2": "TA2:2384",
+          "side": "R"
+        },
+        "37": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-42930766e55b1608",
+          "points": 350,
+          "topologySha256": "77bf308f2ad0ce026e73e2e028b8a88b0b1e5932b84a999d7e73def43bf45055",
+          "fma": "FMA58748",
+          "ta2": "TA2:2691",
+          "side": "L"
+        },
+        "38": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-457d3a4f097ce51e",
+          "points": 350,
+          "topologySha256": "f9cd2cd61f4fa5cdb38295528baabbd6e299eba7267b71d495a086698bfacc5f",
+          "fma": "FMA58747",
+          "ta2": "TA2:2691",
+          "side": "R"
+        },
+        "39": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-edae88ee9925c31e",
+          "points": 102,
+          "topologySha256": "88fdbe450a8a093508880545e8863e44085eaf6dc2f622b7adb8bab697fa231b",
+          "fma": "",
+          "ta2": "TA2:2543",
+          "side": "L"
+        },
+        "40": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-4b77e80f55de8aec",
+          "points": 102,
+          "topologySha256": "feea957ad750c21be5566917905eef22d0d3f7d3e72dd4fd0b1c600c18836b2a",
+          "fma": "",
+          "ta2": "TA2:2543",
+          "side": "R"
+        },
+        "41": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-380d7215225a5c05",
+          "points": 226,
+          "topologySha256": "20058963b63209925fef17b1eceb6cb7a3638a0ab143608f0337307a74dda6d3",
+          "fma": "",
+          "ta2": "TA2:2136",
+          "side": "L"
+        },
+        "42": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-b70520c47328daec",
+          "points": 226,
+          "topologySha256": "81ad4422906d45c20386f1d30c4addb53d4c7bb1a3b566e258d680d1d5472eca",
+          "fma": "",
+          "ta2": "TA2:2136",
+          "side": "R"
+        },
+        "43": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-076b192424edfc6d",
+          "points": 4038,
+          "topologySha256": "f654864bc4f5f44dd99a9a0d6920c0d2714e205e3bcb1a9e25512dedf4fd05ea",
+          "fma": "FMA58751",
+          "ta2": "TA2:2692",
+          "side": "L"
+        },
+        "44": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-1a274e63a4c5ac2a",
+          "points": 4038,
+          "topologySha256": "cb77fe33c5d0ae735361af2dfbb8da2833c73c79dd482c3ced1c02e3d46be2aa",
+          "fma": "FMA58750",
+          "ta2": "TA2:2692",
+          "side": "R"
+        },
+        "45": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-28f75bfdb8581e54",
+          "points": 190,
+          "topologySha256": "694eee323fdc1192a9966583810bab8b78ed48c9f35cdec73eff425d10fb0060",
+          "fma": "",
+          "ta2": "TA2:2542",
+          "side": "L"
+        },
+        "46": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-0bb646aa8e1115d3",
+          "points": 190,
+          "topologySha256": "742316f8e5397feb49cc9349119aecf99d66e11930d3083babe365de32284e7d",
+          "fma": "",
+          "ta2": "TA2:2542",
+          "side": "R"
+        },
+        "47": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-41dd74ef063641cb",
+          "points": 99,
+          "topologySha256": "fdea28199dc4e2f23fc853c0e2daf13735a855c76cf3add5355831627d062b33",
+          "fma": "",
+          "ta2": "TA2:2245",
+          "side": "L"
+        },
+        "48": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-e5f2046e2fc70252",
+          "points": 99,
+          "topologySha256": "c05496a8fb39cdf49a0c8c86430e6ae233d3222629904056ee21befa61045c72",
+          "fma": "",
+          "ta2": "TA2:2245",
+          "side": "R"
+        },
+        "49": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-58ede7f0af81b574",
+          "points": 749,
+          "topologySha256": "cdf0121a811eaba6b804a6fa0f9789634590b184c8e8ad3dd9b9d862fd675966",
+          "fma": "FMA42441",
+          "ta2": "TA2:2549",
+          "side": "L"
+        },
+        "50": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-aa3a7733c88a6c3b",
+          "points": 749,
+          "topologySha256": "918c3e3cbb0dc54e5788d8c5bb458c4b7dec79109717f0a1aba0a4ccbea48338",
+          "fma": "FMA42440",
+          "ta2": "TA2:2549",
+          "side": "R"
+        },
+        "51": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-4e96004f27d1820c",
+          "points": 1424,
+          "topologySha256": "0e7ea9777724b3ddca54e8caf12a42bf2bcdd1dfe2b24ef34552e36bee7178ca",
+          "fma": "FMA38174",
+          "ta2": "TA2:2317",
+          "side": "L"
+        },
+        "52": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-182443e0f28ff4b9",
+          "points": 1424,
+          "topologySha256": "57ca92a4d13e4cdf57dd3eb83610fa6721b00f6b2a7e2ad9ef24bb9ada9b3374",
+          "fma": "FMA38173",
+          "ta2": "TA2:2317",
+          "side": "R"
+        },
+        "53": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-6ee77d44563fa959",
+          "points": 240,
+          "topologySha256": "7cc2603259f3a455afb1364704fbfa71fb76b54837cc62716ba765aa4cd2cb4f",
+          "fma": "FMA45174",
+          "ta2": "TA2:2718",
+          "side": "L"
+        },
+        "54": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-7057856192119a2d",
+          "points": 240,
+          "topologySha256": "a44aa7164bfc3da88467f547950602e83792769765d370e9930e02cd653ee940",
+          "fma": "FMA45172",
+          "ta2": "TA2:2718",
+          "side": "R"
+        },
+        "55": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-8d92a4b0eafabd39",
+          "points": 278,
+          "topologySha256": "cb1bbb8e5e22843e7b1c9ed877207ca9184ed4ebbc0ff01758715ec4fddf574d",
+          "fma": "",
+          "ta2": "TA2:2707",
+          "side": "L"
+        },
+        "56": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-d0449cae16906b06",
+          "points": 278,
+          "topologySha256": "75ff444526f5227658825d37698dc2925469b47dbf19c14dfd35c80ab85554f4",
+          "fma": "",
+          "ta2": "TA2:2707",
+          "side": "R"
+        },
+        "57": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-8d3ddbab99ec64ff",
+          "points": 179,
+          "topologySha256": "756974943cf4449ff1eae3c9be71073414c2e25ebfcb58dadfb056f7a37005de",
+          "fma": "",
+          "ta2": "TA2:2710",
+          "side": "L"
+        },
+        "58": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-7082ed11be26a273",
+          "points": 179,
+          "topologySha256": "8d40a2ddbf1648eac502176c11c237db24df981c2ec7def9f8dea6bbce067e99",
+          "fma": "",
+          "ta2": "TA2:2710",
+          "side": "R"
+        },
+        "59": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-5f8bad9216abc53f",
+          "points": 184,
+          "topologySha256": "692dbbd10bc83f710519bff0f10865cf66e6c22c86c1d5ddcc92d68e329a67eb",
+          "fma": "",
+          "ta2": "TA2:2243",
+          "side": "L"
+        },
+        "60": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-e240c70c99866016",
+          "points": 184,
+          "topologySha256": "bca4bfe7745fb09061236af38ea51f4a30f160864b5795f1ca26ec2f6264097b",
+          "fma": "",
+          "ta2": "TA2:2243",
+          "side": "R"
+        },
+        "61": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-a977839783334c32",
+          "points": 1770,
+          "topologySha256": "3375641b833060a048bd1e6174c35383e2311df9bf59fd05db160687aa9c37c0",
+          "fma": "",
+          "ta2": "TA2:2207",
+          "side": "L"
+        },
+        "62": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-fdeec9923b8b4599",
+          "points": 1770,
+          "topologySha256": "54f46c8d929d0935863ce883d218495b7b42a842b19532bc80816980c4c0add7",
+          "fma": "",
+          "ta2": "TA2:2207",
+          "side": "R"
+        },
+        "63": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-60a91687f8a78e4f",
+          "points": 378,
+          "topologySha256": "b060af82670182a39ca7ad1784db19300626cadab092c28f284da01fb34c8a34",
+          "fma": "",
+          "ta2": "TA2:2139",
+          "side": "L"
+        },
+        "64": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-6a392e55504792a8",
+          "points": 378,
+          "topologySha256": "8afbc8ea20e7e1153b88dff7edf8a9a8c1ef41fc534b9f3e37be18efe3e79a25",
+          "fma": "",
+          "ta2": "TA2:2139",
+          "side": "R"
+        },
+        "65": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-70c3c44b17a6afa9",
+          "points": 132,
+          "topologySha256": "c4ee563248d43aff30aefb0127323cc65afb7e59419e51107dc28aa3b8422942",
+          "fma": "",
+          "ta2": "TA2:2712",
+          "side": "L"
+        },
+        "66": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-007976f72a5c4d1f",
+          "points": 132,
+          "topologySha256": "107277468502648622ed91a7b2e09203bfa0556c06f4abb90eeae91487d735df",
+          "fma": "",
+          "ta2": "TA2:2712",
+          "side": "R"
+        },
+        "67": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-2c0e5ad53857c6a0",
+          "points": 328,
+          "topologySha256": "b63b342a8fc5ce3e4d519bb3ca514e4600108970e8bcb4e772bdb165da58189c",
+          "fma": "FMA51122",
+          "ta2": "TA2:2715",
+          "side": "L"
+        },
+        "68": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-9b541b82627c976e",
+          "points": 328,
+          "topologySha256": "8947afcb0f4ab6cd9c7fbca6297b9585dac437fbafffb6eaa70313749b4a7afc",
+          "fma": "FMA51121",
+          "ta2": "TA2:2715",
+          "side": "R"
+        },
+        "69": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-3ba3b76e67cbc8a9",
+          "points": 2231,
+          "topologySha256": "a9e9c3703c7144c2d77385e05d0bd6594f2938c3ea7b01f5880db59f6495d794",
+          "fma": "FMA12265",
+          "ta2": "TA2:2389",
+          "side": ""
+        },
+        "70": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-6f5bcfb64b2da9de",
+          "points": 301,
+          "topologySha256": "de73cf18e0b9ce912053182e0593d31c82a6c2235220f04208be2f649d37ac36",
+          "fma": "",
+          "ta2": "TA2:2711",
+          "side": "L"
+        },
+        "71": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-a11b1442469abd0f",
+          "points": 301,
+          "topologySha256": "cc1cdd7976416c433fd3ddfa61dbfbaddf080f732486e6407266746dfca57d45",
+          "fma": "",
+          "ta2": "TA2:2711",
+          "side": "R"
+        },
+        "72": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-e5a670ee85afed3c",
+          "points": 465,
+          "topologySha256": "32e9e35ac425a8d29de7f2e72d296510a3e97bcb0fc941f2e54d72e4210ad7e5",
+          "fma": "",
+          "ta2": "TA2:2437",
+          "side": "L"
+        },
+        "73": {
+          "sourceFile": "faszien.glb",
+          "sourceNode": "za-82f46ad8e17e69bb",
+          "points": 465,
+          "topologySha256": "5e7fc9fdc1b6fee5f2e4f1f7c6b82d9e5b3a2e47ef8db4eb664f0502d682ced9",
+          "fma": "",
+          "ta2": "TA2:2437",
+          "side": "R"
+        },
+        "74": {
+          "sourceFile": "galea-aponeurotica.glb",
+          "sourceNode": "za-6758c46ff35da57d",
+          "points": 10055,
+          "topologySha256": "2985955d5314ad7c5f6d371e9396bcc4d64121227f1f0b85ef05198cf3205d54",
+          "fma": "",
+          "ta2": "TA2:2059",
+          "side": "L"
+        },
+        "75": {
+          "sourceFile": "galea-aponeurotica.glb",
+          "sourceNode": "za-1ef48e94649f870a",
+          "points": 10055,
+          "topologySha256": "759bffbd65a609835347648f04b3ffbac8e78d45c218a7c98a12661f941f12a0",
+          "fma": "",
+          "ta2": "TA2:2059",
+          "side": "R"
+        }
+      },
+      "unassigned": {}
+    },
+    "weiblich-haare-ergaenzt.glb": {
+      "nodes": {
+        "0": {
+          "sourceFile": "haut.glb",
+          "sourceNode": "geohaut:1c8d9ad40a2e3bc9",
+          "points": 8282,
+          "topologySha256": "142105793e250240b658db6ec26566957c36d4b7ff71ee85ca425862012bbeea",
+          "fma": "FMA70751",
+          "ta2": "TA2:7055",
+          "side": ""
+        }
+      },
+      "unassigned": {}
+    },
+    "crosswalkSha256": "e421c821a0f50564942d173327a5ae41e1f813d412988658851eaac5a605d208"
+  },
+  "archiveNodeProvenance": {
+    "augen.glb": {
+      "8": {
+        "id": "TA2:6798:L",
+        "label": "Augenlinse links",
+        "atlasLatin": "Lens",
+        "atlasFMA": "FMA58243",
+        "atlasTA2": "TA2:6798",
+        "anatomicalSide": "L",
+        "sourceNode": "Lens.l",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "fmaSourceRecord": [
+          "FMA58243",
+          "BP6529",
+          "left lens"
+        ],
+        "points": 801,
+        "topologySha256": "157dabb9b035b904b47fe0a9dffe3ba810f8528a3d055e96780a42c28cd62f5e"
+      },
+      "9": {
+        "id": "TA2:6798:R",
+        "label": "Augenlinse rechts",
+        "atlasLatin": "Lens",
+        "atlasFMA": "FMA58242",
+        "atlasTA2": "TA2:6798",
+        "anatomicalSide": "R",
+        "sourceNode": "Lens.r",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "fmaSourceRecord": [
+          "FMA58242",
+          "BP6530",
+          "right lens"
+        ],
+        "points": 801,
+        "topologySha256": "2d8ef1de4eb6c00b44436f0cc1063de2d1dec7d2ab77afee867737c920069215"
+      }
+    },
+    "organ.glb": {
+      "135": {
+        "id": "ohr:TA2:6870:L",
+        "label": "Trommelfell links",
+        "atlasLatin": "Membrana tympanica",
+        "atlasFMA": "FMA56428",
+        "atlasTA2": "TA2:6870",
+        "ontologyid": "TA2:6870",
+        "anatomicalSide": "L",
+        "sourceNode": "Tympanic membrane.l",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "geoorg-38a7e485a4567224",
+        "points": 788,
+        "topologySha256": "f5f3a9a1a266a722efbcb5c1e306f7664933a70012fee5ab2b2386388f8e8edf"
+      },
+      "136": {
+        "id": "ohr:TA2:6870:R",
+        "label": "Trommelfell rechts",
+        "atlasLatin": "Membrana tympanica",
+        "atlasFMA": "FMA56427",
+        "atlasTA2": "TA2:6870",
+        "ontologyid": "TA2:6870",
+        "anatomicalSide": "R",
+        "sourceNode": "Tympanic membrane.r",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "geoorg-8c74c1ef8e823495",
+        "points": 788,
+        "topologySha256": "0263626d22b1fdc6a0d8883fcee3619ae9cdbf78cbebf37c37dfe01cc675ed80"
+      },
+      "137": {
+        "id": "ohr:TA2:881:L",
+        "label": "Hammer links",
+        "atlasLatin": "Malleus",
+        "atlasFMA": "FMA74053",
+        "atlasTA2": "TA2:881",
+        "ontologyid": "TA2:881",
+        "anatomicalSide": "L",
+        "sourceNode": "Malleus.l",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "kms2:bone:malleus-l:L",
+        "points": 1993,
+        "topologySha256": "a353d97f4fd36b37c7fe477f4418844b3843b82aa0ed1e877ef8c31c73a1e15d"
+      },
+      "138": {
+        "id": "ohr:TA2:881:R",
+        "label": "Hammer rechts",
+        "atlasLatin": "Malleus",
+        "atlasFMA": "FMA74052",
+        "atlasTA2": "TA2:881",
+        "ontologyid": "TA2:881",
+        "anatomicalSide": "R",
+        "sourceNode": "Malleus.r",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "kms2:bone:malleus-r:R",
+        "points": 1993,
+        "topologySha256": "05cc98da97bffa0f2661f71f7632447b726d12a752075a14104e76f446a2304f"
+      },
+      "139": {
+        "id": "ohr:TA2:888:L",
+        "label": "Amboss links",
+        "atlasLatin": "Incus",
+        "atlasFMA": "FMA74051",
+        "atlasTA2": "TA2:888",
+        "ontologyid": "TA2:888",
+        "anatomicalSide": "L",
+        "sourceNode": "Incus.l",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "kms2:bone:incus-l:L",
+        "points": 1268,
+        "topologySha256": "83d243a58e651a1842fafd545f3f43bafcf496e0e9996219e0ccf139d6bdb059"
+      },
+      "140": {
+        "id": "ohr:TA2:888:R",
+        "label": "Amboss rechts",
+        "atlasLatin": "Incus",
+        "atlasFMA": "FMA74050",
+        "atlasTA2": "TA2:888",
+        "ontologyid": "TA2:888",
+        "anatomicalSide": "R",
+        "sourceNode": "Incus.r",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "kms2:bone:incus-r:R",
+        "points": 1268,
+        "topologySha256": "2788539bdaceb30d932f5f1e149df7d86b0c6033017169bfd59c15eed93b2e03"
+      },
+      "141": {
+        "id": "ohr:TA2:895:L",
+        "label": "Steigbügel links",
+        "atlasLatin": "Stapes",
+        "atlasFMA": "FMA74049",
+        "atlasTA2": "TA2:895",
+        "ontologyid": "TA2:895",
+        "anatomicalSide": "L",
+        "sourceNode": "Stapes.l",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "kms2:bone:stapes-l:L",
+        "points": 2171,
+        "topologySha256": "2a5219ef70b70ab68688da1b6b7a53401bc60501c834d31440d14b409fbdec70"
+      },
+      "142": {
+        "id": "ohr:TA2:895:R",
+        "label": "Steigbügel rechts",
+        "atlasLatin": "Stapes",
+        "atlasFMA": "FMA74048",
+        "atlasTA2": "TA2:895",
+        "ontologyid": "TA2:895",
+        "anatomicalSide": "R",
+        "sourceNode": "Stapes.r",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "kms2:bone:stapes-r:R",
+        "points": 2171,
+        "topologySha256": "49422bf81f86b308351babd11a82cd3bd93e0e01c8fbb008e02bf2a5a3959f61"
+      },
+      "143": {
+        "id": "ohr:TA2:6964:L",
+        "label": "Schnecke links",
+        "atlasLatin": "Cochlea",
+        "atlasFMA": "FMA60201",
+        "atlasTA2": "TA2:6964",
+        "ontologyid": "TA2:6964",
+        "anatomicalSide": "L",
+        "sourceNode": "Cochlea.l",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "TA2:6964:detail:male",
+        "points": 783,
+        "topologySha256": "6570605c3ac2af4b8e7152c5c220b4818ae5c2c65dace98a424b3f8cacce9253"
+      },
+      "144": {
+        "id": "ohr:TA2:6964:R",
+        "label": "Schnecke rechts",
+        "atlasLatin": "Cochlea",
+        "atlasFMA": "FMA60201",
+        "atlasTA2": "TA2:6964",
+        "ontologyid": "TA2:6964",
+        "anatomicalSide": "R",
+        "sourceNode": "Cochlea.r",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "TA2:6964:detail:male",
+        "points": 783,
+        "topologySha256": "2b930f488f3664cdf6a1392456b4d29e5872cf971836ebda08b27b328af8c5d4"
+      }
+    },
+    "weiblich-organ-ergaenzt.glb": {
+      "114": {
+        "id": "ohr:TA2:6870:L",
+        "label": "Trommelfell links",
+        "atlasLatin": "Membrana tympanica",
+        "atlasFMA": "FMA56428",
+        "atlasTA2": "TA2:6870",
+        "ontologyid": "FMA:56428",
+        "anatomicalSide": "L",
+        "sourceNode": "Tympanic membrane.l",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "geoorg-38a7e485a4567224",
+        "donorOrigin": "BodyParts3D (männlicher Spender), an die weibliche Körperform angepasst",
+        "anatomicalDonor": "Z-Anatomy (männlicher Spender), an das weibliche Schläfenbein angepasst",
+        "temporalFit": [
+          [
+            0.0009714922879338607,
+            7.299298330961727e-11,
+            2.839676505549636e-12
+          ],
+          [
+            2.9676783032774575e-14,
+            0.0009961455303901523,
+            9.586991433189424e-06
+          ],
+          [
+            -5.406675936385992e-13,
+            -8.887917266916116e-06,
+            0.0009235087530994336
+          ],
+          [
+            -1.2301712649768865e-11,
+            -0.005293744753061075,
+            0.04057526034330546
+          ]
+        ],
+        "temporalFitMaxErrorMm": 6.097143067747248e-05,
+        "points": 788,
+        "topologySha256": "f5f3a9a1a266a722efbcb5c1e306f7664933a70012fee5ab2b2386388f8e8edf"
+      },
+      "115": {
+        "id": "ohr:TA2:6870:R",
+        "label": "Trommelfell rechts",
+        "atlasLatin": "Membrana tympanica",
+        "atlasFMA": "FMA56427",
+        "atlasTA2": "TA2:6870",
+        "ontologyid": "FMA:56427",
+        "anatomicalSide": "R",
+        "sourceNode": "Tympanic membrane.r",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "geoorg-8c74c1ef8e823495",
+        "donorOrigin": "BodyParts3D (männlicher Spender), an die weibliche Körperform angepasst",
+        "anatomicalDonor": "Z-Anatomy (männlicher Spender), an das weibliche Schläfenbein angepasst",
+        "temporalFit": [
+          [
+            0.0009714922879338607,
+            -7.299298330961727e-11,
+            -2.839676505549636e-12
+          ],
+          [
+            -2.9676783032774575e-14,
+            0.0009961455303901523,
+            9.586991433189424e-06
+          ],
+          [
+            5.406675936385992e-13,
+            -8.887917266916116e-06,
+            0.0009235087530994336
+          ],
+          [
+            1.2301712649768865e-11,
+            -0.005293744753061075,
+            0.04057526034330546
+          ]
+        ],
+        "temporalFitMaxErrorMm": 6.097143067747248e-05,
+        "points": 788,
+        "topologySha256": "0263626d22b1fdc6a0d8883fcee3619ae9cdbf78cbebf37c37dfe01cc675ed80"
+      },
+      "116": {
+        "id": "ohr:TA2:881:L",
+        "label": "Hammer links",
+        "atlasLatin": "Malleus",
+        "atlasFMA": "FMA74053",
+        "atlasTA2": "TA2:881",
+        "ontologyid": "FMA:74053",
+        "anatomicalSide": "L",
+        "sourceNode": "Malleus.l",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "kms2:bone:malleus-l:L",
+        "donorOrigin": "BodyParts3D (männlicher Spender), an die weibliche Körperform angepasst",
+        "anatomicalDonor": "Z-Anatomy (männlicher Spender), an das weibliche Schläfenbein angepasst",
+        "temporalFit": [
+          [
+            0.0009714922879338607,
+            7.299298330961727e-11,
+            2.839676505549636e-12
+          ],
+          [
+            2.9676783032774575e-14,
+            0.0009961455303901523,
+            9.586991433189424e-06
+          ],
+          [
+            -5.406675936385992e-13,
+            -8.887917266916116e-06,
+            0.0009235087530994336
+          ],
+          [
+            -1.2301712649768865e-11,
+            -0.005293744753061075,
+            0.04057526034330546
+          ]
+        ],
+        "temporalFitMaxErrorMm": 6.097143067747248e-05,
+        "points": 1993,
+        "topologySha256": "a353d97f4fd36b37c7fe477f4418844b3843b82aa0ed1e877ef8c31c73a1e15d"
+      },
+      "117": {
+        "id": "ohr:TA2:881:R",
+        "label": "Hammer rechts",
+        "atlasLatin": "Malleus",
+        "atlasFMA": "FMA74052",
+        "atlasTA2": "TA2:881",
+        "ontologyid": "FMA:74052",
+        "anatomicalSide": "R",
+        "sourceNode": "Malleus.r",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "kms2:bone:malleus-r:R",
+        "donorOrigin": "BodyParts3D (männlicher Spender), an die weibliche Körperform angepasst",
+        "anatomicalDonor": "Z-Anatomy (männlicher Spender), an das weibliche Schläfenbein angepasst",
+        "temporalFit": [
+          [
+            0.0009714922879338607,
+            -7.299298330961727e-11,
+            -2.839676505549636e-12
+          ],
+          [
+            -2.9676783032774575e-14,
+            0.0009961455303901523,
+            9.586991433189424e-06
+          ],
+          [
+            5.406675936385992e-13,
+            -8.887917266916116e-06,
+            0.0009235087530994336
+          ],
+          [
+            1.2301712649768865e-11,
+            -0.005293744753061075,
+            0.04057526034330546
+          ]
+        ],
+        "temporalFitMaxErrorMm": 6.097143067747248e-05,
+        "points": 1993,
+        "topologySha256": "05cc98da97bffa0f2661f71f7632447b726d12a752075a14104e76f446a2304f"
+      },
+      "118": {
+        "id": "ohr:TA2:888:L",
+        "label": "Amboss links",
+        "atlasLatin": "Incus",
+        "atlasFMA": "FMA74051",
+        "atlasTA2": "TA2:888",
+        "ontologyid": "FMA:74051",
+        "anatomicalSide": "L",
+        "sourceNode": "Incus.l",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "kms2:bone:incus-l:L",
+        "donorOrigin": "BodyParts3D (männlicher Spender), an die weibliche Körperform angepasst",
+        "anatomicalDonor": "Z-Anatomy (männlicher Spender), an das weibliche Schläfenbein angepasst",
+        "temporalFit": [
+          [
+            0.0009714922879338607,
+            7.299298330961727e-11,
+            2.839676505549636e-12
+          ],
+          [
+            2.9676783032774575e-14,
+            0.0009961455303901523,
+            9.586991433189424e-06
+          ],
+          [
+            -5.406675936385992e-13,
+            -8.887917266916116e-06,
+            0.0009235087530994336
+          ],
+          [
+            -1.2301712649768865e-11,
+            -0.005293744753061075,
+            0.04057526034330546
+          ]
+        ],
+        "temporalFitMaxErrorMm": 6.097143067747248e-05,
+        "points": 1268,
+        "topologySha256": "83d243a58e651a1842fafd545f3f43bafcf496e0e9996219e0ccf139d6bdb059"
+      },
+      "119": {
+        "id": "ohr:TA2:888:R",
+        "label": "Amboss rechts",
+        "atlasLatin": "Incus",
+        "atlasFMA": "FMA74050",
+        "atlasTA2": "TA2:888",
+        "ontologyid": "FMA:74050",
+        "anatomicalSide": "R",
+        "sourceNode": "Incus.r",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "kms2:bone:incus-r:R",
+        "donorOrigin": "BodyParts3D (männlicher Spender), an die weibliche Körperform angepasst",
+        "anatomicalDonor": "Z-Anatomy (männlicher Spender), an das weibliche Schläfenbein angepasst",
+        "temporalFit": [
+          [
+            0.0009714922879338607,
+            -7.299298330961727e-11,
+            -2.839676505549636e-12
+          ],
+          [
+            -2.9676783032774575e-14,
+            0.0009961455303901523,
+            9.586991433189424e-06
+          ],
+          [
+            5.406675936385992e-13,
+            -8.887917266916116e-06,
+            0.0009235087530994336
+          ],
+          [
+            1.2301712649768865e-11,
+            -0.005293744753061075,
+            0.04057526034330546
+          ]
+        ],
+        "temporalFitMaxErrorMm": 6.097143067747248e-05,
+        "points": 1268,
+        "topologySha256": "2788539bdaceb30d932f5f1e149df7d86b0c6033017169bfd59c15eed93b2e03"
+      },
+      "120": {
+        "id": "ohr:TA2:895:L",
+        "label": "Steigbügel links",
+        "atlasLatin": "Stapes",
+        "atlasFMA": "FMA74049",
+        "atlasTA2": "TA2:895",
+        "ontologyid": "FMA:74049",
+        "anatomicalSide": "L",
+        "sourceNode": "Stapes.l",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "kms2:bone:stapes-l:L",
+        "donorOrigin": "BodyParts3D (männlicher Spender), an die weibliche Körperform angepasst",
+        "anatomicalDonor": "Z-Anatomy (männlicher Spender), an das weibliche Schläfenbein angepasst",
+        "temporalFit": [
+          [
+            0.0009714922879338607,
+            7.299298330961727e-11,
+            2.839676505549636e-12
+          ],
+          [
+            2.9676783032774575e-14,
+            0.0009961455303901523,
+            9.586991433189424e-06
+          ],
+          [
+            -5.406675936385992e-13,
+            -8.887917266916116e-06,
+            0.0009235087530994336
+          ],
+          [
+            -1.2301712649768865e-11,
+            -0.005293744753061075,
+            0.04057526034330546
+          ]
+        ],
+        "temporalFitMaxErrorMm": 6.097143067747248e-05,
+        "points": 2171,
+        "topologySha256": "2a5219ef70b70ab68688da1b6b7a53401bc60501c834d31440d14b409fbdec70"
+      },
+      "121": {
+        "id": "ohr:TA2:895:R",
+        "label": "Steigbügel rechts",
+        "atlasLatin": "Stapes",
+        "atlasFMA": "FMA74048",
+        "atlasTA2": "TA2:895",
+        "ontologyid": "FMA:74048",
+        "anatomicalSide": "R",
+        "sourceNode": "Stapes.r",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "kms2:bone:stapes-r:R",
+        "donorOrigin": "BodyParts3D (männlicher Spender), an die weibliche Körperform angepasst",
+        "anatomicalDonor": "Z-Anatomy (männlicher Spender), an das weibliche Schläfenbein angepasst",
+        "temporalFit": [
+          [
+            0.0009714922879338607,
+            -7.299298330961727e-11,
+            -2.839676505549636e-12
+          ],
+          [
+            -2.9676783032774575e-14,
+            0.0009961455303901523,
+            9.586991433189424e-06
+          ],
+          [
+            5.406675936385992e-13,
+            -8.887917266916116e-06,
+            0.0009235087530994336
+          ],
+          [
+            1.2301712649768865e-11,
+            -0.005293744753061075,
+            0.04057526034330546
+          ]
+        ],
+        "temporalFitMaxErrorMm": 6.097143067747248e-05,
+        "points": 2171,
+        "topologySha256": "49422bf81f86b308351babd11a82cd3bd93e0e01c8fbb008e02bf2a5a3959f61"
+      },
+      "122": {
+        "id": "ohr:TA2:6964:L",
+        "label": "Schnecke links",
+        "atlasLatin": "Cochlea",
+        "atlasFMA": "FMA60201",
+        "atlasTA2": "TA2:6964",
+        "ontologyid": "FMA:60201",
+        "anatomicalSide": "L",
+        "sourceNode": "Cochlea.l",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "TA2:6964:detail:male",
+        "donorOrigin": "BodyParts3D (männlicher Spender), an die weibliche Körperform angepasst",
+        "anatomicalDonor": "Z-Anatomy (männlicher Spender), an das weibliche Schläfenbein angepasst",
+        "temporalFit": [
+          [
+            0.0009714922879338607,
+            7.299298330961727e-11,
+            2.839676505549636e-12
+          ],
+          [
+            2.9676783032774575e-14,
+            0.0009961455303901523,
+            9.586991433189424e-06
+          ],
+          [
+            -5.406675936385992e-13,
+            -8.887917266916116e-06,
+            0.0009235087530994336
+          ],
+          [
+            -1.2301712649768865e-11,
+            -0.005293744753061075,
+            0.04057526034330546
+          ]
+        ],
+        "temporalFitMaxErrorMm": 6.097143067747248e-05,
+        "points": 783,
+        "topologySha256": "6570605c3ac2af4b8e7152c5c220b4818ae5c2c65dace98a424b3f8cacce9253"
+      },
+      "123": {
+        "id": "ohr:TA2:6964:R",
+        "label": "Schnecke rechts",
+        "atlasLatin": "Cochlea",
+        "atlasFMA": "FMA60201",
+        "atlasTA2": "TA2:6964",
+        "ontologyid": "FMA:60201",
+        "anatomicalSide": "R",
+        "sourceNode": "Cochlea.r",
+        "sourceFile": "Z-Anatomy/Startup.blend",
+        "sourceSha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+        "sourceLicense": "CC-BY-SA-4.0",
+        "sourceCredit": "Z-Anatomy · Kousaku Okubo und Gauthier Kervyn",
+        "catalogReference": "TA2:6964:detail:male",
+        "donorOrigin": "BodyParts3D (männlicher Spender), an die weibliche Körperform angepasst",
+        "anatomicalDonor": "Z-Anatomy (männlicher Spender), an das weibliche Schläfenbein angepasst",
+        "temporalFit": [
+          [
+            0.0009714922879338607,
+            -7.299298330961727e-11,
+            -2.839676505549636e-12
+          ],
+          [
+            -2.9676783032774575e-14,
+            0.0009961455303901523,
+            9.586991433189424e-06
+          ],
+          [
+            5.406675936385992e-13,
+            -8.887917266916116e-06,
+            0.0009235087530994336
+          ],
+          [
+            1.2301712649768865e-11,
+            -0.005293744753061075,
+            0.04057526034330546
+          ]
+        ],
+        "temporalFitMaxErrorMm": 6.097143067747248e-05,
+        "points": 783,
+        "topologySha256": "2b930f488f3664cdf6a1392456b4d29e5872cf971836ebda08b27b328af8c5d4"
+      }
+    }
+  }
 }

@@ -1,0 +1,38 @@
+{
+  "id": "samenleiterwand",
+  "titel": "Glatte Muskelwand des Samenleiters",
+  "grundgewebe": "muskel",
+  "bauplan": [
+    "Die kräftige Muskelwand umgibt ein enges, durch Schleimhautfalten sternförmiges Lumen. Im Schnitt erscheinen eine innere Längs-, eine mittlere Ring- und eine äußere Längsmuskelschicht."
+  ],
+  "organe": [
+    {
+      "id": "TA2:3621:L",
+      "name": "Samenleiter links"
+    },
+    {
+      "id": "TA2:3621:R",
+      "name": "Samenleiter rechts"
+    }
+  ],
+  "zellen": [],
+  "praeparate": [
+    {
+      "id": "ductus-deferens",
+      "sha256": "4953987306ef42c97426e097807914a5461a0a5bc233bad16ec058e00a6838a6"
+    }
+  ],
+  "kennzahlen": [],
+  "beziehung": {
+    "name": "Humanbefund",
+    "begruendung": "Der zugängliche PubMed-Eintrag nennt keine segmentbezogenen Messwerte der Muskelschichten. Eine quantitative Dickenangabe bleibt offen."
+  },
+  "quellen": [
+    {
+      "werk": "Baumgarten, Holstein und Rosengren (1971)",
+      "fundstelle": "Zeitschrifteneintrag, Humanmaterial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/5569060/",
+      "abruf": "2026-12-24"
+    }
+  ]
+}

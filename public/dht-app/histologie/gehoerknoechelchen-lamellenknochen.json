@@ -1,0 +1,92 @@
+{
+  "id": "gehoerknoechelchen-lamellenknochen",
+  "titel": "Lamellenknochen der Gehörknöchelchen",
+  "grundgewebe": "stuetzgewebe",
+  "bauplan": [
+    "Mineralisierte Lamellen umschließen Osteozytenlakunen. Gefäßkanäle durchziehen Hammer, Amboss und Steigbügel. Die Gelenkflächen sind gesonderte Gewebebereiche."
+  ],
+  "organe": [
+    {
+      "name": "Amboss · Incus links",
+      "id": "georest:19742863899ff4f5",
+      "katalogIds": [
+        "georest:19742863899ff4f5"
+      ]
+    },
+    {
+      "name": "Amboss · Incus rechts",
+      "id": "georest:e46b0a42e10f7723",
+      "katalogIds": [
+        "georest:e46b0a42e10f7723"
+      ]
+    },
+    {
+      "name": "Hammer · Malleus links",
+      "id": "georest:10f2c1a15abafeb5",
+      "katalogIds": [
+        "georest:10f2c1a15abafeb5"
+      ]
+    },
+    {
+      "name": "Hammer · Malleus rechts",
+      "id": "georest:50540cb01ab348ba",
+      "katalogIds": [
+        "georest:50540cb01ab348ba"
+      ]
+    },
+    {
+      "name": "Steigbügel · Stapes links",
+      "id": "georest:c229f1b12e464989",
+      "katalogIds": [
+        "georest:c229f1b12e464989"
+      ]
+    },
+    {
+      "name": "Steigbügel · Stapes rechts",
+      "id": "georest:37ff1b0324d2f084",
+      "katalogIds": [
+        "georest:37ff1b0324d2f084"
+      ]
+    }
+  ],
+  "zellen": [],
+  "praeparate": [],
+  "kennzahlen": [
+    {
+      "name": "Volumenanteil interner Kanäle und Hohlräume im Hammer",
+      "einheit": "%",
+      "wert": 3.97,
+      "quelle": {
+        "werk": "Manoharan et al. (2022)",
+        "fundstelle": "Volltext, Tabelle 1, Mikro-CT von 12 humanen Präparatesätzen",
+        "url": "https://doi.org/10.1111/joa.13661",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 1.13,
+        "max": 6.29,
+        "typ": "Mittelwert mit beobachteter Spannweite"
+      }
+    },
+    {
+      "name": "Volumenanteil interner Kanäle und Hohlräume im Amboss",
+      "einheit": "%",
+      "wert": 5.73,
+      "quelle": {
+        "werk": "Manoharan et al. (2022)",
+        "fundstelle": "Volltext, Tabelle 1, Mikro-CT von 12 humanen Präparatesätzen",
+        "url": "https://doi.org/10.1111/joa.13661",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 2.38,
+        "max": 9.74,
+        "typ": "Mittelwert mit beobachteter Spannweite"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Absolute Lakunenmaße und vergleichbare Kanalmaße für den Steigbügel fehlen."
+  }
+}

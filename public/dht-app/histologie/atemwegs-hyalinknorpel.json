@@ -1,0 +1,88 @@
+{
+  "id": "atemwegs-hyalinknorpel",
+  "titel": "Hyaliner Knorpel der Atemwege",
+  "grundgewebe": "stuetzgewebe",
+  "bauplan": [
+    "In der Trachea stützen dorsal offene Knorpelspangen das Lumen. Die Bronchialwand trägt distal zunehmend unregelmäßige Knorpelplatten. Das Tracheapräparat stammt von einem Säugetier unbekannter Art (Magscope). Die Ringmessung stammt ausschließlich aus menschlichen Tracheen."
+  ],
+  "organe": [
+    {
+      "name": "trachea cartilage",
+      "id": "female:node:898",
+      "katalogIds": [
+        "female:node:898"
+      ]
+    },
+    {
+      "name": "Cartilage of right main bronchus rechts",
+      "id": "female:node:903",
+      "katalogIds": [
+        "female:node:903"
+      ]
+    },
+    {
+      "name": "Cartilage of left main bronchus links",
+      "id": "female:node:905",
+      "katalogIds": [
+        "female:node:905"
+      ]
+    },
+    {
+      "name": "Cartilage of lobar bronchus links",
+      "id": "female:node:908",
+      "katalogIds": [
+        "female:node:908"
+      ]
+    },
+    {
+      "name": "Cartilage of segmental bronchus links",
+      "id": "female:node:909",
+      "katalogIds": [
+        "female:node:909"
+      ]
+    },
+    {
+      "name": "Cartilage of lobar bronchus rechts",
+      "id": "female:node:926",
+      "katalogIds": [
+        "female:node:926"
+      ]
+    },
+    {
+      "name": "Cartilage of segmental bronchus rechts",
+      "id": "female:node:927",
+      "katalogIds": [
+        "female:node:927"
+      ]
+    }
+  ],
+  "zellen": [],
+  "praeparate": [
+    {
+      "id": "trachea-flimmerepithel",
+      "sha256": "3af0d1287c9c317d0beddefc445a632047030c78b9a851c23f3c4229872e7d09"
+    }
+  ],
+  "kennzahlen": [
+    {
+      "name": "Transversale Weite des Tracheallumens auf Höhe der Knorpelringe",
+      "einheit": "mm",
+      "wert": 17.31,
+      "quelle": {
+        "werk": "Premakumar et al. (2018)",
+        "fundstelle": "Abstract und Volltext, ex vivo, Trachea",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5771073/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 14.74,
+        "max": 19.88,
+        "typ": "Mittelwert ± SD"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Abschnittsspezifische Maße der Bronchialplatten fehlen."
+  }
+}

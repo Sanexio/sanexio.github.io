@@ -1,0 +1,43 @@
+{
+  "id": "fettgewebe",
+  "titel": "Weißes Fettgewebe",
+  "grundgewebe": "stuetzgewebe",
+  "bauplan": [
+    "Weiße Adipozyten speichern Lipide vor allem in einem großen Tropfen, der den Zellkern an den Rand drängt. Bindegewebssepten gliedern das Gewebe in Läppchen. Die Messung bezieht sich auf den großen Zellanteil der Größenverteilung."
+  ],
+  "organe": [
+    {
+      "name": "Subkutanes Fettgewebe des menschlichen Abdomens"
+    }
+  ],
+  "zellen": [
+    {
+      "kandidat": "adipozyt-weiss.json",
+      "id": "adipozyt-weiss",
+      "name": "Weißer Adipozyt"
+    }
+  ],
+  "praeparate": [],
+  "kennzahlen": [
+    {
+      "name": "Durchmesser der großen Adipozyten",
+      "einheit": "µm",
+      "wert": 115.7,
+      "quelle": {
+        "werk": "The cell size and distribution of adipocytes from subcutaneous and visceral fat is associated with type 2 diabetes mellitus in humans (2015)",
+        "fundstelle": "Tabelle 2, subkutanes Fett, große Zellen, Gesamtstichprobe (30 Personen mit morbider Adipositas)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4573191/",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 113.6,
+        "max": 117.8,
+        "typ": "Publizierter Wert 115,7 ± 2,1 µm"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Die Studie liefert hier eine deskriptive Kennzahl für den angegebenen Messort."
+  }
+}

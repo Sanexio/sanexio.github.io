@@ -69,17 +69,24 @@ function visitClosest(node, query, best) {
   if (delta * delta < best.distance) visitClosest(delta < 0 ? node.upper : node.lower, query, best);
 }
 
+export function femaleDigestiveSequence(config) {
+  const small = new Set(config.femaleSmallNodes);
+  return [
+    {file: 'female-adapted:modelle/viszera/TA2-2887-M/lod0.glb', role: 'esophagus'},
+    {file: 'female-adapted:org1/stomach.glb', role: 'stomach'},
+    ...config.femaleOrder.map(node => {
+      const rate = node === 505 ? 'jejunumPerMinute' : node === 506 || node === 507 ? 'ileumPerMinute'
+        : small.has(node) ? 'duodenumPerMinute' : 'colonPerMinute';
+      return {file: 'female:node:' + node, role: small.has(node) ? 'small' : 'colon', cadence: config.rates[rate]};
+    }),
+  ];
+}
+
 export function femaleDigestiveRules(layer, config) {
   const byID = new Map();
   layer.traverse(mesh => { if (mesh.isMesh && mesh.userData.id) byID.set(mesh.userData.id, mesh); });
-  const small = new Set(config.femaleSmallNodes);
-  const rows = config.femaleOrder.map(node => {
-    const file = 'female:node:' + node, mesh = byID.get(file);
-    if (!mesh) return null;
-    const rate = node === 505 ? 'jejunumPerMinute' : node === 506 || node === 507 ? 'ileumPerMinute'
-      : small.has(node) ? 'duodenumPerMinute' : 'colonPerMinute';
-    return { file, anatomy: readGeometry(mesh), role: small.has(node) ? 'small' : 'colon', cadence: config.rates[rate] };
-  });
+  const rows = femaleDigestiveSequence(config).filter(row => byID.has(row.file))
+    .map(row => ({...row, anatomy: readGeometry(byID.get(row.file))}));
   for (let i = 1; i < rows.length; i++) {
     const a = rows[i - 1], b = rows[i];
     if (!a || !b) continue;
@@ -96,6 +103,17 @@ export function femaleDigestiveRules(layer, config) {
     row.start ??= points[nearest(points, row.end, true)];
     row.end ??= points[nearest(points, row.start, true)];
     result.set(row.file, row);
+  }
+  for (const role of ['esophagus', 'stomach', 'small', 'colon']) {
+    const segments = [...result.values()].filter(row => row.role === role);
+    const lengths = segments.map(row => Math.max(row.start.distanceTo(row.end), 1e-6));
+    const total = lengths.reduce((sum, length) => sum + length, 0);
+    let offset = 0;
+    segments.forEach((row, i) => {
+      row.passageStart = offset / total;
+      offset += lengths[i];
+      row.passageEnd = offset / total;
+    });
   }
   return result;
 }

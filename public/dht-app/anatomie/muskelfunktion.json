@@ -1,0 +1,5709 @@
+{
+  "title": "Ursprung, Ansatz, Funktion und Innervation der Skelettmuskeln",
+  "basis": "3cf5db4",
+  "nervenbahnen": "anatomie/nervenbahnen.json",
+  "sources": {
+    "upper-limb": {
+      "title": "University of Arkansas for Medical Sciences, Human Structure Module – Muscle Tables",
+      "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-upper-limb/"
+    },
+    "lower-limb": {
+      "title": "University of Arkansas for Medical Sciences, Human Structure Module – Muscle Tables",
+      "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/"
+    },
+    "thorax": {
+      "title": "University of Arkansas for Medical Sciences, Human Structure Module – Muscle Tables",
+      "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-thorax/"
+    },
+    "back-region": {
+      "title": "University of Arkansas for Medical Sciences, Human Structure Module – Muscle Tables",
+      "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-back-region/"
+    },
+    "abdominal-region": {
+      "title": "University of Arkansas for Medical Sciences, Human Structure Module – Muscle Tables",
+      "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-abdominal-region/"
+    },
+    "head-neck-muscles": {
+      "title": "UAMS, Human Structure Module – Muscles of the Head and Neck",
+      "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-head-and-neck/"
+    },
+    "head-neck-nerves": {
+      "title": "UAMS, Human Structure Module – Nerves of the Head and Neck",
+      "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/nerve-tables/nerves-of-the-head-and-neck/"
+    },
+    "brachialis-varianten": {
+      "title": "Intramuscular innervation patterns of the brachialis muscle · Humanpräparate",
+      "url": "https://doi.org/10.1002/ca.22387"
+    },
+    "daumenbeuger-varianten": {
+      "title": "Flexor Pollicis Brevis Muscle: Anatomical Study and Clinical Implications · Humanpräparate",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5721304/"
+    },
+    "daumenadduktor-variante": {
+      "title": "Riché-Cannieu Anastomosis: Structure, Function, and Clinical Significance · Humanpräparate",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6855928/"
+    },
+    "fluegelmuskel-human": {
+      "title": "Lateral pterygoid muscle: a three-dimensional analysis of neuromuscular partitioning · Humanpräparate",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22144260/"
+    },
+    "fluegelmuskel-variable-aeste": {
+      "title": "Are the two heads of the human lateral pterygoid separate muscles? · Humanpräparate",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9780944/"
+    },
+    "zwerchfell-sensibel": {
+      "title": "Anatomy, Thorax, Muscles · Diaphragm",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538321/"
+    }
+  },
+  "muskeln": [
+    {
+      "structureIds": [
+        "kms2:muscle:2452:L",
+        "kms2:muscle:2452:R"
+      ],
+      "title": "Deltamuskel",
+      "ursprung": "Laterales Drittel der Klavikula, Akromion und Unterkante der Schulterblattgräte",
+      "ansatz": "Tuberositas deltoidea des Humerus",
+      "funktion": [
+        {
+          "ort": "Schultergelenk",
+          "bewegung": "Abduktion, vordere Fasern Flexion und Innenrotation, hintere Fasern Extension und Außenrotation"
+        }
+      ],
+      "innervation": {
+        "name": "N. axillaris",
+        "nervenbahnId": "axillaris"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "upper-limb",
+          "row": "deltoid",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "upper-limb",
+          "row": "deltoid",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "upper-limb",
+          "row": "deltoid",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "deltoid",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "upper-limb",
+          "row": "deltoid",
+          "column": "Innervation"
+        }
+      },
+      "segment": "C5–C6",
+      "offeneInnervation": {
+        "quellenbefund": "N. axillaris",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2464:L",
+        "kms2:muscle:2464:R"
+      ],
+      "title": "Armbeuger",
+      "ursprung": "Kurzer Kopf: Spitze des Korakoids der Skapula; langer Kopf: Tuberculum supraglenoidale der Skapula",
+      "ansatz": "Tuberositas radii",
+      "funktion": [
+        {
+          "ort": "Ellenbogengelenk",
+          "bewegung": "Flexion"
+        },
+        {
+          "ort": "Radioulnargelenke",
+          "bewegung": "Supination"
+        },
+        {
+          "ort": "Schultergelenk",
+          "bewegung": "Flexion durch den langen Kopf"
+        }
+      ],
+      "innervation": {
+        "name": "N. musculocutaneus",
+        "nervenbahnId": "musculocutaneus"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "upper-limb",
+          "row": "biceps brachii",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "upper-limb",
+          "row": "biceps brachii",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "upper-limb",
+          "row": "biceps brachii",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "biceps brachii",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "upper-limb",
+          "row": "biceps brachii",
+          "column": "Innervation"
+        }
+      },
+      "segment": "C5–C6",
+      "offeneInnervation": {
+        "quellenbefund": "N. musculocutaneus",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2471:L",
+        "kms2:muscle:2471:R"
+      ],
+      "title": "dreiköpfiger Armmuskel",
+      "ursprung": "Langer Kopf: Tuberculum infraglenoidale der Skapula; lateraler Kopf: dorsaler Humerus oberhalb der Radialisrinne; medialer Kopf: dorsaler Humerus unterhalb der Radialisrinne",
+      "ansatz": "Olekranon der Ulna",
+      "funktion": [
+        {
+          "ort": "Ellenbogengelenk",
+          "bewegung": "Extension"
+        },
+        {
+          "ort": "Schultergelenk",
+          "bewegung": "Extension und Adduktion durch den langen Kopf"
+        }
+      ],
+      "innervation": {
+        "name": "N. radialis",
+        "nervenbahnId": "radialis"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "upper-limb",
+          "row": "triceps brachii",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "upper-limb",
+          "row": "triceps brachii",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "upper-limb",
+          "row": "triceps brachii",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "triceps brachii",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "N. radialis",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2614:L",
+        "kms2:muscle:2614:R",
+        "female:node:415",
+        "female:node:418"
+      ],
+      "title": "Gerader Oberschenkelmuskel",
+      "ursprung": "Gerader Kopf: Spina iliaca anterior inferior; umgeschlagener Kopf: Darmbein oberhalb des Pfannenrands",
+      "ansatz": "Patella über Quadrizepssehne und Tuberositas tibiae über das Patellaband",
+      "funktion": [
+        {
+          "ort": "Kniegelenk",
+          "bewegung": "Extension"
+        },
+        {
+          "ort": "Hüftgelenk",
+          "bewegung": "Flexion"
+        }
+      ],
+      "innervation": {
+        "name": "N. femoralis",
+        "nervenbahnId": "femoralis"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "lower-limb",
+          "row": "rectus femoris",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "lower-limb",
+          "row": "rectus femoris",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "lower-limb",
+          "row": "rectus femoris",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "rectus femoris",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "N. femoralis",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2618:L",
+        "kms2:muscle:2618:R"
+      ],
+      "title": "Äußerer Oberschenkelmuskel",
+      "ursprung": "Lateraler Anteil des proximalen Femurs, einschließlich Trochanter major und lateraler Lippe der Linea aspera",
+      "ansatz": "Patella über Quadrizepssehne und Tuberositas tibiae über das Patellaband",
+      "funktion": [
+        {
+          "ort": "Kniegelenk",
+          "bewegung": "Extension"
+        }
+      ],
+      "innervation": {
+        "name": "N. femoralis",
+        "nervenbahnId": "femoralis"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "lower-limb",
+          "row": "vastus lateralis",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "lower-limb",
+          "row": "vastus lateralis",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "lower-limb",
+          "row": "vastus lateralis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "vastus lateralis",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "N. femoralis",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2619:L",
+        "kms2:muscle:2619:R"
+      ],
+      "title": "Mittlerer Oberschenkelmuskel",
+      "ursprung": "Vorder- und Seitenfläche des Femurschafts",
+      "ansatz": "Patella über Quadrizepssehne und Tuberositas tibiae über das Patellaband",
+      "funktion": [
+        {
+          "ort": "Kniegelenk",
+          "bewegung": "Extension"
+        }
+      ],
+      "innervation": {
+        "name": "N. femoralis",
+        "nervenbahnId": "femoralis"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "lower-limb",
+          "row": "vastus intermedius",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "lower-limb",
+          "row": "vastus intermedius",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "lower-limb",
+          "row": "vastus intermedius",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "vastus intermedius",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "N. femoralis",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2620:L",
+        "kms2:muscle:2620:R"
+      ],
+      "title": "Innerer Oberschenkelmuskel",
+      "ursprung": "Mediale Lippe der Linea aspera und distaler Anteil der Linea intertrochanterica des Femurs",
+      "ansatz": "Patella über Quadrizepssehne und Tuberositas tibiae über das Patellaband",
+      "funktion": [
+        {
+          "ort": "Kniegelenk",
+          "bewegung": "Extension"
+        }
+      ],
+      "innervation": {
+        "name": "N. femoralis",
+        "nervenbahnId": "femoralis"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "lower-limb",
+          "row": "vastus medialis",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "lower-limb",
+          "row": "vastus medialis",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "lower-limb",
+          "row": "vastus medialis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "vastus medialis",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "N. femoralis",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2638:L",
+        "kms2:muscle:2638:R"
+      ],
+      "title": "Schenkelbeuger",
+      "ursprung": "Langer Kopf: Sitzbeinhöcker; kurzer Kopf: laterale Lippe der Linea aspera und laterale suprakondyläre Linie des Femurs",
+      "ansatz": "Kopf der Fibula",
+      "funktion": [
+        {
+          "ort": "Hüftgelenk",
+          "bewegung": "Extension durch den langen Kopf"
+        },
+        {
+          "ort": "Kniegelenk",
+          "bewegung": "Flexion und Außenrotation bei gebeugtem Knie"
+        }
+      ],
+      "innervation": {
+        "name": "Tibialer Anteil des N. ischiadicus (langer Kopf) und fibularer Anteil des N. ischiadicus (kurzer Kopf)",
+        "nervenbahnId": "ischiadicus"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "lower-limb",
+          "row": "biceps femoris",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "lower-limb",
+          "row": "biceps femoris",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "lower-limb",
+          "row": "biceps femoris",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "biceps femoris",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "Tibialer Anteil des N. ischiadicus (langer Kopf) und fibularer Anteil des N. ischiadicus (kurzer Kopf)",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2641:L",
+        "kms2:muscle:2641:R"
+      ],
+      "title": "Halbsehnenmuskel",
+      "ursprung": "Sitzbeinhöcker, inferomediale Fläche",
+      "ansatz": "Proximale mediale Tibia am Pes anserinus",
+      "funktion": [
+        {
+          "ort": "Hüftgelenk",
+          "bewegung": "Extension"
+        },
+        {
+          "ort": "Kniegelenk",
+          "bewegung": "Flexion"
+        }
+      ],
+      "innervation": {
+        "name": "Tibialer Anteil des N. ischiadicus",
+        "nervenbahnId": "ischiadicus"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "lower-limb",
+          "row": "semitendinosus",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "lower-limb",
+          "row": "semitendinosus",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "lower-limb",
+          "row": "semitendinosus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "semitendinosus",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "Tibialer Anteil des N. ischiadicus",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2642:L",
+        "kms2:muscle:2642:R"
+      ],
+      "title": "Halbmembranöser Muskel",
+      "ursprung": "Sitzbeinhöcker, superolaterale Fläche",
+      "ansatz": "Hinterfläche des medialen Tibiakondylus",
+      "funktion": [
+        {
+          "ort": "Hüftgelenk",
+          "bewegung": "Extension"
+        },
+        {
+          "ort": "Kniegelenk",
+          "bewegung": "Flexion"
+        }
+      ],
+      "innervation": {
+        "name": "Tibialer Anteil des N. ischiadicus",
+        "nervenbahnId": "ischiadicus"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "lower-limb",
+          "row": "semimembranosus",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "lower-limb",
+          "row": "semimembranosus",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "lower-limb",
+          "row": "semimembranosus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "semimembranosus",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "Tibialer Anteil des N. ischiadicus",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2657:L",
+        "kms2:muscle:2657:R"
+      ],
+      "title": "Zwillingswadenmuskel",
+      "ursprung": "Dorsaler distaler Femur oberhalb des medialen beziehungsweise lateralen Kondylus",
+      "ansatz": "Hinterfläche des Kalkaneus über die Achillessehne",
+      "funktion": [
+        {
+          "ort": "Kniegelenk",
+          "bewegung": "Flexion"
+        },
+        {
+          "ort": "oberes Sprunggelenk",
+          "bewegung": "Plantarflexion"
+        }
+      ],
+      "innervation": {
+        "name": "N. tibialis",
+        "nervenbahnId": "tibialis"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "lower-limb",
+          "row": "gastrocnemius",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "lower-limb",
+          "row": "gastrocnemius",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "lower-limb",
+          "row": "gastrocnemius",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "gastrocnemius",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "N. tibialis",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2598:L",
+        "kms2:muscle:2598:R"
+      ],
+      "title": "Großer Gesäßmuskel",
+      "ursprung": "Darmbein hinter der hinteren Gluteallinie, dorsales Sakrum und Steißbein sowie Lig. sacrotuberale",
+      "ansatz": "Tractus iliotibialis und Tuberositas glutea des Femurs",
+      "funktion": [
+        {
+          "ort": "Hüftgelenk",
+          "bewegung": "Extension und Außenrotation"
+        }
+      ],
+      "innervation": {
+        "name": "N. gluteus inferior",
+        "nervenbahnId": "gluteus-inferior"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "lower-limb",
+          "row": "gluteus maximus",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "lower-limb",
+          "row": "gluteus maximus",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "lower-limb",
+          "row": "gluteus maximus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "gluteus maximus",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "N. gluteus inferior",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2599:L",
+        "kms2:muscle:2599:R"
+      ],
+      "title": "Mittlerer Gesäßmuskel",
+      "ursprung": "Außenfläche des Darmbeins zwischen vorderer und hinterer Gluteallinie",
+      "ansatz": "Laterale Fläche des Trochanter major des Femurs",
+      "funktion": [
+        {
+          "ort": "Hüftgelenk",
+          "bewegung": "Abduktion und Innenrotation, Beckenstabilisierung im Einbeinstand"
+        }
+      ],
+      "innervation": {
+        "name": "N. gluteus superior",
+        "nervenbahnId": "gluteus-superior"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "lower-limb",
+          "row": "gluteus medius",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "lower-limb",
+          "row": "gluteus medius",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "lower-limb",
+          "row": "gluteus medius",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "gluteus medius",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "N. gluteus superior",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2600:L",
+        "kms2:muscle:2600:R"
+      ],
+      "title": "Kleiner Gesäßmuskel",
+      "ursprung": "Außenfläche des Darmbeins zwischen vorderer und unterer Gluteallinie",
+      "ansatz": "Vordere Fläche des Trochanter major des Femurs",
+      "funktion": [
+        {
+          "ort": "Hüftgelenk",
+          "bewegung": "Abduktion und Innenrotation"
+        }
+      ],
+      "innervation": {
+        "name": "N. gluteus superior",
+        "nervenbahnId": "gluteus-superior"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "lower-limb",
+          "row": "gluteus minimus",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "lower-limb",
+          "row": "gluteus minimus",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "lower-limb",
+          "row": "gluteus minimus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "gluteus minimus",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "N. gluteus superior",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2301:L",
+        "kms2:muscle:2301:R"
+      ],
+      "title": "großer Brustmuskel",
+      "ursprung": "Mediale Hälfte der Klavikula, Manubrium und Körper des Sternums sowie Knorpel der Rippen 2–6",
+      "ansatz": "Crista tuberculi majoris des Humerus",
+      "funktion": [
+        {
+          "ort": "Schultergelenk",
+          "bewegung": "Adduktion, Innenrotation und Flexion"
+        }
+      ],
+      "innervation": {
+        "name": "N. pectoralis medialis und N. pectoralis lateralis",
+        "nervenbahnIds": [
+          "pectoralis-medialis",
+          "pectoralis-lateralis"
+        ]
+      },
+      "belege": {
+        "ursprung": {
+          "source": "thorax",
+          "row": "pectoralis major",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "thorax",
+          "row": "pectoralis major",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "thorax",
+          "row": "pectoralis major",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "thorax",
+          "row": "pectoralis major",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "thorax",
+          "row": "pectoralis major",
+          "column": "Innervation"
+        }
+      },
+      "segment": "C5–T1",
+      "offeneInnervation": {
+        "quellenbefund": "Nn. pectorales medialis und lateralis",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2305:L",
+        "kms2:muscle:2305:R"
+      ],
+      "title": "Kleiner Brustmuskel",
+      "ursprung": "Rippen 3–5 nahe den Rippenknorpeln",
+      "ansatz": "Korakoid der Skapula",
+      "funktion": [
+        {
+          "ort": "Schultergürtel",
+          "bewegung": "Zug der Skapula nach vorne und unten"
+        }
+      ],
+      "innervation": {
+        "name": "N. pectoralis medialis",
+        "nervenbahnId": "pectoralis-medialis"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "thorax",
+          "row": "pectoralis minor",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "thorax",
+          "row": "pectoralis minor",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "thorax",
+          "row": "pectoralis minor",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "thorax",
+          "row": "pectoralis minor",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "N. pectoralis medialis",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2231:L",
+        "kms2:muscle:2231:R"
+      ],
+      "title": "Breiter Rückenmuskel",
+      "ursprung": "Dornfortsätze der unteren Brustwirbel, thorakolumbale Faszie, Beckenkamm und untere Rippen",
+      "ansatz": "Boden des Sulcus intertubercularis des Humerus",
+      "funktion": [
+        {
+          "ort": "Schultergelenk",
+          "bewegung": "Extension, Adduktion und Innenrotation"
+        }
+      ],
+      "innervation": {
+        "name": "N. thoracodorsalis",
+        "nervenbahnId": "thoracodorsalis"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "back-region",
+          "row": "latissimus dorsi",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "back-region",
+          "row": "latissimus dorsi",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "back-region",
+          "row": "latissimus dorsi",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "latissimus dorsi",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "N. thoracodorsalis",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2226:L",
+        "kms2:muscle:2226:R"
+      ],
+      "title": "Kapuzenmuskel",
+      "ursprung": "Mediales Drittel der oberen Nackenlinie, äußere Hinterhauptprotuberanz, Nackenband und Dornfortsätze C7–T12",
+      "ansatz": "Laterales Drittel der Klavikula, medialer Rand des Akromions und obere Lippe der Schulterblattgräte einschließlich ihres Tuberkels",
+      "funktion": [
+        {
+          "ort": "Schultergürtel",
+          "bewegung": "Hebung und Senkung der Skapula je nach Faseranteil, Retraktion und Aufwärtsrotation"
+        }
+      ],
+      "innervation": {
+        "name": "N. accessorius (XI), motorisch. Propriozeption: zervikale Zuflüsse C3–C4",
+        "nervenbahnId": "XI"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "back-region",
+          "row": "trapezius",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "back-region",
+          "row": "trapezius",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "back-region",
+          "row": "trapezius",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "trapezius",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2357:L",
+        "kms2:muscle:2357:R"
+      ],
+      "title": "Gerader Bauchmuskel",
+      "ursprung": "Schambeinkamm und Schambeinfuge",
+      "ansatz": "Schwertfortsatz des Sternums und Knorpel der Rippen 5–7",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule",
+          "bewegung": "Rumpfbeugung"
+        },
+        {
+          "ort": "Bauchwand",
+          "bewegung": "Kompression"
+        }
+      ],
+      "innervation": {
+        "name": "Interkostalnerven T7–T11 und N. subcostalis",
+        "nervenbahnIds": [
+          "intercostales-t7-t11",
+          "subcostalis"
+        ]
+      },
+      "belege": {
+        "ursprung": {
+          "source": "abdominal-region",
+          "row": "rectus abdominis",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "abdominal-region",
+          "row": "rectus abdominis",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "abdominal-region",
+          "row": "rectus abdominis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "abdominal-region",
+          "row": "rectus abdominis",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "Untere Interkostalnerven",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2364:L",
+        "kms2:muscle:2364:R"
+      ],
+      "title": "Äußerer schräger Bauchmuskel",
+      "ursprung": "Außenflächen der Rippen 5–12",
+      "ansatz": "Linea alba, Schambeinhöcker und vorderer Beckenkamm",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule",
+          "bewegung": "Rumpfbeugung, Seitneigung und Rotation zur Gegenseite"
+        },
+        {
+          "ort": "Bauchwand",
+          "bewegung": "Kompression"
+        }
+      ],
+      "innervation": {
+        "name": "Interkostalnerven T7–T11 und N. subcostalis",
+        "nervenbahnIds": [
+          "intercostales-t7-t11",
+          "subcostalis"
+        ]
+      },
+      "belege": {
+        "ursprung": {
+          "source": "abdominal-region",
+          "row": "external abdominal oblique",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "abdominal-region",
+          "row": "external abdominal oblique",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "abdominal-region",
+          "row": "external abdominal oblique",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "abdominal-region",
+          "row": "external abdominal oblique",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "Untere Interkostalnerven und N. subcostalis",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2373:L",
+        "kms2:muscle:2373:R"
+      ],
+      "title": "Innerer schräger Bauchmuskel",
+      "ursprung": "Thorakolumbale Faszie, vordere zwei Drittel des Beckenkamms und laterale zwei Drittel des Leistenbands",
+      "ansatz": "Unterste drei bis vier Rippen, Linea alba und Schambeinkamm",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule",
+          "bewegung": "Rumpfbeugung und Seitneigung"
+        }
+      ],
+      "innervation": {
+        "name": "Interkostalnerven T7–T11 und N. subcostalis und N. iliohypogastricus und N. ilioinguinalis",
+        "nervenbahnIds": [
+          "intercostales-t7-t11",
+          "subcostalis",
+          "iliohypogastricus",
+          "ilioinguinalis"
+        ]
+      },
+      "belege": {
+        "ursprung": {
+          "source": "abdominal-region",
+          "row": "internal abdominal oblique",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "abdominal-region",
+          "row": "internal abdominal oblique",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "abdominal-region",
+          "row": "internal abdominal oblique",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "abdominal-region",
+          "row": "internal abdominal oblique",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "Interkostalnerven 7–11, N. subcostalis, N. iliohypogastricus und N. ilioinguinalis",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2327:M"
+      ],
+      "title": "Zwerchfell",
+      "ursprung": "Schwertfortsatz, Rippenbogen, mediale und laterale Bogenbänder sowie Wirbelkörper L1–L3 rechts und L1–L2 links",
+      "ansatz": "Centrum tendineum",
+      "funktion": [
+        {
+          "ort": "Atmung",
+          "bewegung": "Senkung der Zwerchfellkuppel und Vergrößerung des Thoraxvolumens bei der Inspiration"
+        }
+      ],
+      "innervation": {
+        "name": "Motorisch: N. phrenicus (C3–C5). Sensibel am peripheren Zwerchfellüberzug: untere Interkostalnerven einschließlich N. subcostalis (T7–T12).",
+        "nervenbahnIds": [
+          "phrenicus",
+          "intercostales-t7-t11",
+          "subcostalis"
+        ]
+      },
+      "belege": {
+        "ursprung": {
+          "source": "thorax",
+          "row": "diaphragm",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "thorax",
+          "row": "diaphragm",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "thorax",
+          "row": "diaphragm",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "thorax",
+          "row": "diaphragm",
+          "column": "Innervation",
+          "additionalSources": [
+            "zwerchfell-sensibel"
+          ]
+        },
+        "segment": {
+          "source": "thorax",
+          "row": "diaphragm",
+          "column": "Innervation"
+        }
+      },
+      "segment": "C3–C5",
+      "offeneInnervation": {
+        "quellenbefund": "N. phrenicus",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2457:L",
+        "kms2:muscle:2457:R"
+      ],
+      "title": "Obergrätenmuskel",
+      "ursprung": "Fossa supraspinata der Skapula",
+      "ansatz": "Obere Facette des Tuberculum majus des Humerus",
+      "funktion": [
+        {
+          "ort": "Schultergelenk",
+          "bewegung": "leitet die Abduktion ein und stabilisiert den Humeruskopf"
+        }
+      ],
+      "innervation": {
+        "name": "N. suprascapularis",
+        "nervenbahnId": "suprascapularis"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "upper-limb",
+          "row": "supraspinatus",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "upper-limb",
+          "row": "supraspinatus",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "upper-limb",
+          "row": "supraspinatus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "supraspinatus",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "upper-limb",
+          "row": "supraspinatus",
+          "column": "Innervation"
+        }
+      },
+      "segment": "C5–C6",
+      "offeneInnervation": {
+        "quellenbefund": "N. suprascapularis",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2458:L",
+        "kms2:muscle:2458:R"
+      ],
+      "title": "Untergrätenmuskel",
+      "ursprung": "Fossa infraspinata der Skapula",
+      "ansatz": "Mittlere Facette des Tuberculum majus des Humerus",
+      "funktion": [
+        {
+          "ort": "Schultergelenk",
+          "bewegung": "Außenrotation und Stabilisierung des Humeruskopfs"
+        }
+      ],
+      "innervation": {
+        "name": "N. suprascapularis",
+        "nervenbahnId": "suprascapularis"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "upper-limb",
+          "row": "infraspinatus",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "upper-limb",
+          "row": "infraspinatus",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "upper-limb",
+          "row": "infraspinatus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "infraspinatus",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "upper-limb",
+          "row": "infraspinatus",
+          "column": "Innervation"
+        }
+      },
+      "segment": "C5–C6",
+      "offeneInnervation": {
+        "quellenbefund": "N. suprascapularis",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2459:L",
+        "kms2:muscle:2459:R"
+      ],
+      "title": "Kleiner Rundmuskel",
+      "ursprung": "Lateraler Rand der Skapula",
+      "ansatz": "Untere Facette des Tuberculum majus des Humerus",
+      "funktion": [
+        {
+          "ort": "Schultergelenk",
+          "bewegung": "Außenrotation und Stabilisierung des Humeruskopfs"
+        }
+      ],
+      "innervation": {
+        "name": "N. axillaris",
+        "nervenbahnId": "axillaris"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "upper-limb",
+          "row": "teres minor",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "upper-limb",
+          "row": "teres minor",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "upper-limb",
+          "row": "teres minor",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "teres minor",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "upper-limb",
+          "row": "teres minor",
+          "column": "Innervation"
+        }
+      },
+      "segment": "C5–C6",
+      "offeneInnervation": {
+        "quellenbefund": "N. axillaris",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2460:L",
+        "kms2:muscle:2460:R"
+      ],
+      "title": "Unterschulterblattmuskel",
+      "ursprung": "Fossa subscapularis an der Vorderseite der Skapula",
+      "ansatz": "Tuberculum minus des Humerus",
+      "funktion": [
+        {
+          "ort": "Schultergelenk",
+          "bewegung": "Innenrotation und Stabilisierung des Humeruskopfs"
+        }
+      ],
+      "innervation": {
+        "name": "Oberer Subskapularnerv und Unterer Subskapularnerv",
+        "nervenbahnIds": [
+          "subscapularis-superior",
+          "subscapularis-inferior"
+        ]
+      },
+      "belege": {
+        "ursprung": {
+          "source": "upper-limb",
+          "row": "subscapularis",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "upper-limb",
+          "row": "subscapularis",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "upper-limb",
+          "row": "subscapularis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "subscapularis",
+          "column": "Innervation"
+        }
+      },
+      "offeneInnervation": {
+        "quellenbefund": "Nn. subscapulares superior und inferior",
+        "grund": "Passende Kennung fehlt in anatomie/nervenbahnen.json auf 3cf5db4."
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2042:L",
+        "kms2:muscle:2042:R",
+        "female:node:402",
+        "female:node:409"
+      ],
+      "title": "Oberer gerader Augenmuskel",
+      "ursprung": "Gemeinsamer Sehnenring an der Orbitaspitze",
+      "ansatz": "Obere Sklera",
+      "funktion": [
+        {
+          "ort": "Augapfel",
+          "bewegung": "Hebt und adduziert den Bulbus, intortiert ihn."
+        }
+      ],
+      "innervation": {
+        "name": "N. oculomotorius (III) · Oberer Ast",
+        "nervenbahnId": "III"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "rectus, superior",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "rectus, superior",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "rectus, superior",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "rectus, superior",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "oculomotor n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Mesencephalon"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2043:L",
+        "kms2:muscle:2043:R",
+        "female:node:401",
+        "female:node:408"
+      ],
+      "title": "Unterer gerader Augenmuskel",
+      "ursprung": "Gemeinsamer Sehnenring an der Orbitaspitze",
+      "ansatz": "Untere Sklera",
+      "funktion": [
+        {
+          "ort": "Augapfel",
+          "bewegung": "Senkt und adduziert den Bulbus, extortiert ihn."
+        }
+      ],
+      "innervation": {
+        "name": "N. oculomotorius (III) · Unterer Ast",
+        "nervenbahnId": "III"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "rectus, inferior",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "rectus, inferior",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "rectus, inferior",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "rectus, inferior",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "oculomotor n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Mesencephalon"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2044:L",
+        "kms2:muscle:2044:R",
+        "female:node:400",
+        "female:node:407"
+      ],
+      "title": "Innerer gerader Augenmuskel",
+      "ursprung": "Gemeinsamer Sehnenring an der Orbitaspitze",
+      "ansatz": "Mediale Sklera",
+      "funktion": [
+        {
+          "ort": "Augapfel",
+          "bewegung": "Adduziert den Bulbus."
+        }
+      ],
+      "innervation": {
+        "name": "N. oculomotorius (III) · Unterer Ast",
+        "nervenbahnId": "III"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "rectus, medial",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "rectus, medial",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "rectus, medial",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "rectus, medial",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "oculomotor n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Mesencephalon"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2045:L",
+        "kms2:muscle:2045:R",
+        "female:node:404",
+        "female:node:411"
+      ],
+      "title": "Äußerer gerader Augenmuskel",
+      "ursprung": "Gemeinsamer Sehnenring an der Orbitaspitze",
+      "ansatz": "Laterale Sklera",
+      "funktion": [
+        {
+          "ort": "Augapfel",
+          "bewegung": "Abduziert den Bulbus."
+        }
+      ],
+      "innervation": {
+        "name": "N. abducens (VI)",
+        "nervenbahnId": "VI"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "rectus, lateral",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "rectus, lateral",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "rectus, lateral",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "rectus, lateral",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "abducens n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Kaudaler Pons"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2048:L",
+        "kms2:muscle:2048:R",
+        "female:node:405",
+        "female:node:412"
+      ],
+      "title": "Oberer schräger Augenmuskel",
+      "ursprung": "Orbitaspitze oberhalb des Sehnervenkanals",
+      "ansatz": "Obere hintere Sklera nach Umlenkung durch die Trochlea",
+      "funktion": [
+        {
+          "ort": "Augapfel",
+          "bewegung": "Intortiert, senkt und abduziert den Bulbus."
+        }
+      ],
+      "innervation": {
+        "name": "N. trochlearis (IV)",
+        "nervenbahnId": "IV"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "oblique, superior",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "oblique, superior",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "oblique, superior",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "oblique, superior",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "trochlear n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Mesencephalon"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2051:L",
+        "kms2:muscle:2051:R",
+        "female:node:403",
+        "female:node:410"
+      ],
+      "title": "Unterer schräger Augenmuskel",
+      "ursprung": "Vorderer medialer Orbitaboden an der Maxilla",
+      "ansatz": "Untere hintere Sklera",
+      "funktion": [
+        {
+          "ort": "Augapfel",
+          "bewegung": "Extortiert, hebt und abduziert den Bulbus."
+        }
+      ],
+      "innervation": {
+        "name": "N. oculomotorius (III) · Unterer Ast",
+        "nervenbahnId": "III"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "oblique, inferior",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "oblique, inferior",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "oblique, inferior",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "oblique, inferior",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "oculomotor n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Mesencephalon"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2052:L",
+        "kms2:muscle:2052:R"
+      ],
+      "title": "Lidheber",
+      "ursprung": "Orbitaspitze oberhalb des Sehnervenkanals",
+      "ansatz": "Haut und Faszie des Oberlids über die Levatoraponeurose",
+      "funktion": [
+        {
+          "ort": "Oberlid",
+          "bewegung": "Hebt das Oberlid."
+        }
+      ],
+      "innervation": {
+        "name": "N. oculomotorius (III) · Oberer Ast, quergestreifter Lidheber",
+        "nervenbahnId": "III"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "levator palpebrae superioris",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "levator palpebrae superioris",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "levator palpebrae superioris",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "levator palpebrae superioris",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "oculomotor n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Mesencephalon"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2066:L",
+        "kms2:muscle:2066:R"
+      ],
+      "title": "Augenringmuskel",
+      "ursprung": "Medialer Orbitarand und mediales Lidband",
+      "ansatz": "Orbitaler Anteil: Haut der lateralen Wange. Lidanteil: laterale Lidraphe.",
+      "funktion": [
+        {
+          "ort": "Augenlider",
+          "bewegung": "Schließt die Lider."
+        }
+      ],
+      "innervation": {
+        "name": "N. facialis (VII) · Temporale und zygomatische Äste",
+        "nervenbahnId": "VII"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "orbicularis oculi",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "orbicularis oculi",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "orbicularis oculi",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "orbicularis oculi",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "facial n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Pons"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2073:L",
+        "kms2:muscle:2073:R"
+      ],
+      "title": "Mundringmuskel",
+      "ursprung": "Haut und Faszie der Lippen und der unmittelbaren Mundumgebung",
+      "ansatz": "Haut und Faszie der Lippen",
+      "funktion": [
+        {
+          "ort": "Lippen",
+          "bewegung": "Spitzt die Lippen."
+        }
+      ],
+      "innervation": {
+        "name": "N. facialis (VII) · Bukkale und marginal-mandibuläre Äste",
+        "nervenbahnId": "VII"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "orbicularis oris",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "orbicularis oris",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "orbicularis oris",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "orbicularis oris",
+          "column": "Innervation",
+          "weitereFundstelle": {
+            "source": "head-neck-nerves",
+            "row": "mandibular, marginal",
+            "column": "Motor"
+          }
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "facial n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Pons"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2105:L",
+        "kms2:muscle:2105:R"
+      ],
+      "title": "Kaumuskel",
+      "ursprung": "Jochbogen und Jochbein",
+      "ansatz": "Außenfläche von Unterkieferast und Kieferwinkel",
+      "funktion": [
+        {
+          "ort": "Kiefergelenk",
+          "bewegung": "Hebt den Unterkiefer."
+        }
+      ],
+      "innervation": {
+        "name": "N. massetericus aus dem N. mandibularis (V3)",
+        "nervenbahnIds": [
+          "massetericus"
+        ]
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "masseter",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "masseter",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "masseter",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "masseter",
+          "column": "Innervation",
+          "additionalSources": [
+            "head-neck-muscles"
+          ]
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "trigeminal n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Pons, motorischer Trigeminuskern"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2108:L",
+        "kms2:muscle:2108:R"
+      ],
+      "title": "Schläfenmuskel",
+      "ursprung": "Schläfengrube und tiefe Fläche der Schläfenfaszie",
+      "ansatz": "Processus coronoideus und vorderer Rand des Unterkieferasts",
+      "funktion": [
+        {
+          "ort": "Kiefergelenk",
+          "bewegung": "Hebt den Unterkiefer. Hintere Fasern ziehen ihn zurück."
+        }
+      ],
+      "innervation": {
+        "name": "Tiefe Temporalnerven aus dem N. mandibularis (V3)",
+        "nervenbahnIds": [
+          "temporales-profundi"
+        ]
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "temporalis",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "temporalis",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "temporalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "temporalis",
+          "column": "Innervation",
+          "additionalSources": [
+            "head-neck-muscles"
+          ]
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "trigeminal n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Pons, motorischer Trigeminuskern"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2109:L",
+        "kms2:muscle:2109:R"
+      ],
+      "title": "äußerer Flügelmuskel",
+      "ursprung": "Oberer Kopf: großer Keilbeinflügel. Unterer Kopf: Außenseite der lateralen Flügelfortsatzplatte.",
+      "ansatz": "Oberer Kopf: Gelenkkapsel und Diskus. Unterer Kopf: Unterkieferhals.",
+      "funktion": [
+        {
+          "ort": "Kiefergelenk",
+          "bewegung": "Schiebt den Unterkiefer vor und unterstützt Mundöffnung und Mahlbewegungen."
+        }
+      ],
+      "innervation": {
+        "name": "Vordere V3-Muskeläste und variable Abgänge des N. buccalis. Am oberen Kopf sind zusätzlich Beiträge des N. massetericus und tiefer Temporalnerven belegt.",
+        "nervenbahnIds": [
+          "pterygoideus-lateralis-aeste",
+          "buccalis",
+          "massetericus",
+          "temporales-profundi"
+        ]
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "pterygoid, lateral",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "pterygoid, lateral",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "pterygoid, lateral",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "pterygoid, lateral",
+          "column": "Innervation",
+          "additionalSources": [
+            "fluegelmuskel-human",
+            "fluegelmuskel-variable-aeste"
+          ]
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "trigeminal n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Pons, motorischer Trigeminuskern"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2113:L",
+        "kms2:muscle:2113:R"
+      ],
+      "title": "innerer Flügelmuskel",
+      "ursprung": "Innenseite der lateralen Flügelfortsatzplatte, Processus pyramidalis des Gaumenbeins und Tuber maxillae",
+      "ansatz": "Innenseite von Unterkieferast und Kieferwinkel",
+      "funktion": [
+        {
+          "ort": "Kiefergelenk",
+          "bewegung": "Hebt den Unterkiefer und schiebt ihn vor."
+        }
+      ],
+      "innervation": {
+        "name": "N. mandibularis (V3) · Ast zum M. pterygoideus medialis",
+        "nervenbahnId": "V3"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "pterygoid, medial",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "pterygoid, medial",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "pterygoid, medial",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "pterygoid, medial",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "trigeminal n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Pons, motorischer Trigeminuskern"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2117:L",
+        "kms2:muscle:2117:R"
+      ],
+      "title": "Kinn-Zungen-Muskel",
+      "ursprung": "Obere Kinnstachel der Mandibula",
+      "ansatz": "Zunge von der Spitze bis zur Basis",
+      "funktion": [
+        {
+          "ort": "Zunge",
+          "bewegung": "Streckt die Zunge vor und senkt ihren mittleren Anteil."
+        }
+      ],
+      "innervation": {
+        "name": "N. hypoglossus (XII)",
+        "nervenbahnId": "XII"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "genioglossus",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "genioglossus",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "genioglossus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "genioglossus",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "hypoglossal n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Medulla oblongata"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2118:L",
+        "kms2:muscle:2118:R"
+      ],
+      "title": "Zungenbein-Zungen-Muskel",
+      "ursprung": "Oberrand des großen Zungenbeinhorns und Zungenbeinkörper",
+      "ansatz": "Seitliche Zunge und Binnenmuskulatur",
+      "funktion": [
+        {
+          "ort": "Zunge",
+          "bewegung": "Senkt die Zungenränder und zieht die Zunge zurück."
+        }
+      ],
+      "innervation": {
+        "name": "N. hypoglossus (XII)",
+        "nervenbahnId": "XII"
+      },
+      "belege": {
+        "ursprung": {
+          "source": "head-neck-muscles",
+          "row": "hyoglossus",
+          "column": "Origin"
+        },
+        "ansatz": {
+          "source": "head-neck-muscles",
+          "row": "hyoglossus",
+          "column": "Insertion"
+        },
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "hyoglossus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "hyoglossus",
+          "column": "Innervation"
+        },
+        "segment": {
+          "source": "head-neck-nerves",
+          "row": "hypoglossal n.",
+          "column": "Origin"
+        }
+      },
+      "segment": "Medulla oblongata"
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2462:L",
+        "kms2:muscle:2462:R"
+      ],
+      "title": "Großer Rundmuskel",
+      "funktion": [
+        {
+          "ort": "Schultergelenk",
+          "bewegung": "Adduziert, streckt und innenrotiert den Oberarm."
+        }
+      ],
+      "innervation": {
+        "name": "Unterer Subskapularnerv",
+        "nervenbahnIds": [
+          "subscapularis-inferior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "teres major",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "teres major",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2468:L",
+        "kms2:muscle:2468:R"
+      ],
+      "title": "Hakenarmmuskel",
+      "funktion": [
+        {
+          "ort": "Schultergelenk",
+          "bewegung": "Beugt und adduziert den Oberarm."
+        }
+      ],
+      "innervation": {
+        "name": "N. musculocutaneus (C5–C6 laut UAMS).",
+        "nervenbahnIds": [
+          "musculocutaneus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "coracobrachialis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "coracobrachialis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2469:L",
+        "kms2:muscle:2469:R"
+      ],
+      "title": "Oberarmmuskel",
+      "funktion": [
+        {
+          "ort": "Ellenbogen",
+          "bewegung": "Ellenbogenbeugung."
+        }
+      ],
+      "innervation": {
+        "name": "N. musculocutaneus (C5–C6), häufig zusätzlich N. radialis lateral. Ein zusätzlicher Beitrag des N. medianus ist als Variante an Humanpräparaten belegt.",
+        "nervenbahnIds": [
+          "musculocutaneus",
+          "radialis",
+          "medianus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "brachialis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "brachialis",
+          "column": "Innervation",
+          "additionalSources": [
+            "brachialis-varianten"
+          ]
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2478:L",
+        "kms2:muscle:2478:R"
+      ],
+      "title": "runder Einwärtsdreher",
+      "funktion": [
+        {
+          "ort": "Unterarm",
+          "bewegung": "Proniert den Unterarm und unterstützt die Ellenbogenbeugung."
+        }
+      ],
+      "innervation": {
+        "name": "N. medianus",
+        "nervenbahnIds": [
+          "medianus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "pronator teres",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "pronator teres",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2481:L",
+        "kms2:muscle:2481:R"
+      ],
+      "title": "radialer Handbeuger",
+      "funktion": [
+        {
+          "ort": "Handgelenk",
+          "bewegung": "Palmarflexion und Radialabduktion."
+        }
+      ],
+      "innervation": {
+        "name": "N. medianus",
+        "nervenbahnIds": [
+          "medianus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "flexor carpi radialis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "flexor carpi radialis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2482:L",
+        "kms2:muscle:2482:R"
+      ],
+      "title": "langer Hohlhandmuskel",
+      "funktion": [
+        {
+          "ort": "Handgelenk",
+          "bewegung": "Palmarflexion und Spannung der Palmaraponeurose."
+        }
+      ],
+      "innervation": {
+        "name": "N. medianus",
+        "nervenbahnIds": [
+          "medianus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "palmaris longus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "palmaris longus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2483:L",
+        "kms2:muscle:2483:R"
+      ],
+      "title": "ulnarer Handwurzelbeuger",
+      "funktion": [
+        {
+          "ort": "Handgelenk",
+          "bewegung": "Palmarflexion und Ulnarabduktion."
+        }
+      ],
+      "innervation": {
+        "name": "N. ulnaris",
+        "nervenbahnIds": [
+          "ulnaris"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "flexor carpi ulnaris",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "flexor carpi ulnaris",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2486:L",
+        "kms2:muscle:2486:R"
+      ],
+      "title": "oberflächlicher Fingerbeuger",
+      "funktion": [
+        {
+          "ort": "Finger II–V",
+          "bewegung": "Beugt vor allem die proximalen Interphalangealgelenke."
+        }
+      ],
+      "innervation": {
+        "name": "N. medianus",
+        "nervenbahnIds": [
+          "medianus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "flexor digitorum superficialis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "flexor digitorum superficialis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2491:L",
+        "kms2:muscle:2491:R"
+      ],
+      "title": "tiefer Fingerbeuger",
+      "funktion": [
+        {
+          "ort": "Finger II–V",
+          "bewegung": "Beugt vor allem die distalen Interphalangealgelenke."
+        }
+      ],
+      "innervation": {
+        "name": "N. interosseus anterior aus dem N. medianus für Finger II–III. N. ulnaris für Finger IV–V.",
+        "nervenbahnIds": [
+          "interosseus-anterior",
+          "ulnaris"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "flexor digitorum profundus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "flexor digitorum profundus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2492:L",
+        "kms2:muscle:2492:R"
+      ],
+      "title": "langer Daumenbeuger",
+      "funktion": [
+        {
+          "ort": "Daumen",
+          "bewegung": "Beugt das Endgelenk."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus interosseus anterior antebrachii",
+        "nervenbahnIds": [
+          "interosseus-anterior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "flexor pollicis longus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "flexor pollicis longus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2493:L",
+        "kms2:muscle:2493:R"
+      ],
+      "title": "Quadratischer Einwärtsdreher",
+      "funktion": [
+        {
+          "ort": "Unterarm",
+          "bewegung": "Proniert den Unterarm."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus interosseus anterior antebrachii",
+        "nervenbahnIds": [
+          "interosseus-anterior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "pronator quadratus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "pronator quadratus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2496:L",
+        "kms2:muscle:2496:R"
+      ],
+      "title": "Oberarmspeichenmuskel",
+      "funktion": [
+        {
+          "ort": "Ellenbogen",
+          "bewegung": "Beugt den Ellenbogen, besonders bei mittlerer Unterarmstellung."
+        }
+      ],
+      "innervation": {
+        "name": "N. radialis",
+        "nervenbahnIds": [
+          "radialis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "brachioradialis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "brachioradialis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2497:L",
+        "kms2:muscle:2497:R"
+      ],
+      "title": "langer radialer Handstrecker",
+      "funktion": [
+        {
+          "ort": "Handgelenk",
+          "bewegung": "Dorsalextension und Radialabduktion."
+        }
+      ],
+      "innervation": {
+        "name": "N. radialis",
+        "nervenbahnIds": [
+          "radialis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "extensor carpi radialis longus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "extensor carpi radialis longus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2499:L",
+        "kms2:muscle:2499:R"
+      ],
+      "title": "kurzer radialer Handstrecker",
+      "funktion": [
+        {
+          "ort": "Handgelenk",
+          "bewegung": "Dorsalextension und Radialabduktion."
+        }
+      ],
+      "innervation": {
+        "name": "N. radialis",
+        "nervenbahnIds": [
+          "radialis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "extensor carpi radialis brevis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "extensor carpi radialis brevis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2500:L",
+        "kms2:muscle:2500:R"
+      ],
+      "title": "Fingerstrecker",
+      "funktion": [
+        {
+          "ort": "Finger II–V",
+          "bewegung": "Streckt die Finger und unterstützt die Dorsalextension im Handgelenk."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus interosseus posterior antebrachii",
+        "nervenbahnIds": [
+          "interosseus-posterior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "extensor digitorum",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "extensor digitorum",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2506:L",
+        "kms2:muscle:2506:R"
+      ],
+      "title": "Kleinfingerstrecker",
+      "funktion": [
+        {
+          "ort": "Kleinfinger",
+          "bewegung": "Streckt den Kleinfinger."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus interosseus posterior antebrachii",
+        "nervenbahnIds": [
+          "interosseus-posterior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "extensor digiti minimi",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "extensor digiti minimi",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2507:L",
+        "kms2:muscle:2507:R"
+      ],
+      "title": "ulnarer Handstrecker",
+      "funktion": [
+        {
+          "ort": "Handgelenk",
+          "bewegung": "Dorsalextension und Ulnarabduktion."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus interosseus posterior antebrachii",
+        "nervenbahnIds": [
+          "interosseus-posterior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "extensor carpi ulnaris",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "extensor carpi ulnaris",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2510:L",
+        "kms2:muscle:2510:R"
+      ],
+      "title": "Ellenbogenmuskel",
+      "funktion": [
+        {
+          "ort": "Ellenbogen",
+          "bewegung": "Unterstützt die Streckung des Ellenbogens."
+        }
+      ],
+      "innervation": {
+        "name": "N. radialis",
+        "nervenbahnIds": [
+          "radialis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "anconeus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "anconeus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "org1:muscle:supinator:L",
+        "org1:muscle:supinator:R"
+      ],
+      "title": "Auswärtsdreher",
+      "funktion": [
+        {
+          "ort": "Unterarm",
+          "bewegung": "Supiniert den Unterarm."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus profundus nervi radialis",
+        "nervenbahnIds": [
+          "radialis-profundus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "supinator",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "supinator",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2515:L",
+        "kms2:muscle:2515:R"
+      ],
+      "title": "Zeigefingerstrecker",
+      "funktion": [
+        {
+          "ort": "Zeigefinger",
+          "bewegung": "Streckt den Zeigefinger unabhängig von den übrigen Fingern."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus interosseus posterior antebrachii",
+        "nervenbahnIds": [
+          "interosseus-posterior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "extensor indicis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "extensor indicis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2516:L",
+        "kms2:muscle:2516:R"
+      ],
+      "title": "langer Daumenstrecker",
+      "funktion": [
+        {
+          "ort": "Daumen",
+          "bewegung": "Streckt vor allem das Endgelenk."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus interosseus posterior antebrachii",
+        "nervenbahnIds": [
+          "interosseus-posterior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "extensor pollicis longus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "extensor pollicis longus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2517:L",
+        "kms2:muscle:2517:R"
+      ],
+      "title": "langer Daumenspreizer",
+      "funktion": [
+        {
+          "ort": "Daumen",
+          "bewegung": "Spreizt den Daumen im Sattelgelenk ab."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus interosseus posterior antebrachii",
+        "nervenbahnIds": [
+          "interosseus-posterior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "abductor pollicis longus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "abductor pollicis longus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2518:L",
+        "kms2:muscle:2518:R"
+      ],
+      "title": "kurzer Daumenstrecker",
+      "funktion": [
+        {
+          "ort": "Daumen",
+          "bewegung": "Streckt das Daumengrundgelenk."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus interosseus posterior antebrachii",
+        "nervenbahnIds": [
+          "interosseus-posterior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "extensor pollicis brevis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "extensor pollicis brevis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2520:L",
+        "kms2:muscle:2520:R"
+      ],
+      "title": "kurzer Hohlhandmuskel",
+      "funktion": [
+        {
+          "ort": "Hohlhand",
+          "bewegung": "Zieht die Haut am ulnaren Handrand zusammen."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus superficialis nervi ulnaris",
+        "nervenbahnIds": [
+          "ulnaris-superficialis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "palmaris brevis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "palmaris brevis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2521:L",
+        "kms2:muscle:2521:R"
+      ],
+      "title": "kurzer Daumenspreizer",
+      "funktion": [
+        {
+          "ort": "Daumen",
+          "bewegung": "Spreizt den Daumen ab."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus recurrens des N. medianus.",
+        "nervenbahnIds": [
+          "medianus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "abductor pollicis brevis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "abductor pollicis brevis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2522:L",
+        "kms2:muscle:2522:R"
+      ],
+      "title": "kurzer Daumenbeuger",
+      "funktion": [
+        {
+          "ort": "Daumen",
+          "bewegung": "Beugt den Daumen im Grund- und Sattelgelenk."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus recurrens des N. medianus, der tiefe Kopf variabel zusätzlich über den tiefen Ast des N. ulnaris.",
+        "nervenbahnIds": [
+          "medianus",
+          "ulnaris-profundus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "flexor pollicis brevis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "flexor pollicis brevis",
+          "column": "Innervation",
+          "additionalSources": [
+            "daumenbeuger-varianten"
+          ]
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2525:L",
+        "kms2:muscle:2525:R"
+      ],
+      "title": "Gegensteller des Daumens",
+      "funktion": [
+        {
+          "ort": "Daumen",
+          "bewegung": "Stellt den Daumen den übrigen Fingern gegenüber."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus recurrens des N. medianus.",
+        "nervenbahnIds": [
+          "medianus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "opponens pollicis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "opponens pollicis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2526:L",
+        "kms2:muscle:2526:R"
+      ],
+      "title": "Daumenheranzieher",
+      "funktion": [
+        {
+          "ort": "Daumen",
+          "bewegung": "Führt den Daumen zur Handfläche heran."
+        }
+      ],
+      "innervation": {
+        "name": "Tiefer Ast des N. ulnaris. Ein zusätzlicher medianer Beitrag zum Querhaupt über die Riché–Cannieu-Anastomose ist in der Humanpräparation belegt.",
+        "nervenbahnIds": [
+          "ulnaris-profundus",
+          "medianus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "adductor pollicis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "adductor pollicis",
+          "column": "Innervation",
+          "additionalSources": [
+            "daumenadduktor-variante"
+          ]
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2529:L",
+        "kms2:muscle:2529:R"
+      ],
+      "title": "Kleinfingerspreizer",
+      "funktion": [
+        {
+          "ort": "Kleinfinger",
+          "bewegung": "Spreizt den Kleinfinger ab."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus profundus nervi ulnaris",
+        "nervenbahnIds": [
+          "ulnaris-profundus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "abductor digiti minimi (hand)",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "abductor digiti minimi (hand)",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2530:L",
+        "kms2:muscle:2530:R"
+      ],
+      "title": "Kleinfingerbeuger",
+      "funktion": [
+        {
+          "ort": "Kleinfinger",
+          "bewegung": "Beugt den Kleinfinger im Grundgelenk."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus profundus nervi ulnaris",
+        "nervenbahnIds": [
+          "ulnaris-profundus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "flexor digiti minimi brevis (hand)",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "flexor digiti minimi brevis (hand)",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2531:L",
+        "kms2:muscle:2531:R"
+      ],
+      "title": "Kleinfingergegensteller",
+      "funktion": [
+        {
+          "ort": "Kleinfinger",
+          "bewegung": "Dreht den fünften Mittelhandknochen zur Opposition."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus profundus nervi ulnaris",
+        "nervenbahnIds": [
+          "ulnaris-profundus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "opponens digiti minimi",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "opponens digiti minimi",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:lumbrical-hand-1:L",
+        "kms2:muscle:lumbrical-hand-1:R",
+        "kms2:muscle:lumbrical-hand-2:L",
+        "kms2:muscle:lumbrical-hand-2:R"
+      ],
+      "title": "Wurmmuskel der Hand",
+      "funktion": [
+        {
+          "ort": "Finger II–III",
+          "bewegung": "Beugt die Grundgelenke und streckt die Interphalangealgelenke."
+        }
+      ],
+      "innervation": {
+        "name": "N. medianus über palmare Digitaläste für I–II (Zeige- und Mittelfinger).",
+        "nervenbahnIds": [
+          "medianus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "lumbrical (hand)",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "lumbrical (hand)",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:lumbrical-hand-3:L",
+        "kms2:muscle:lumbrical-hand-3:R",
+        "kms2:muscle:lumbrical-hand-4:L",
+        "kms2:muscle:lumbrical-hand-4:R"
+      ],
+      "title": "Wurmmuskel der Hand",
+      "funktion": [
+        {
+          "ort": "Finger IV–V",
+          "bewegung": "Beugt die Grundgelenke und streckt die Interphalangealgelenke."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus profundus nervi ulnaris",
+        "nervenbahnIds": [
+          "ulnaris-profundus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "lumbrical (hand)",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "lumbrical (hand)",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "org1:muscle:lumbricals:L",
+        "org1:muscle:lumbricals:R"
+      ],
+      "title": "Wurmförmige Handmuskeln",
+      "funktion": [
+        {
+          "ort": "Finger II–V",
+          "bewegung": "Beugt die Grundgelenke und streckt die Interphalangealgelenke."
+        }
+      ],
+      "innervation": {
+        "name": "N. medianus für Lumbricales I–II, tiefer Ast des N. ulnaris für III–IV.",
+        "nervenbahnIds": [
+          "medianus",
+          "ulnaris-profundus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "lumbrical (hand)",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "lumbrical (hand)",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:dorsal-interosseous-hand-1:L",
+        "kms2:muscle:dorsal-interosseous-hand-1:R",
+        "kms2:muscle:dorsal-interosseous-hand-2:L",
+        "kms2:muscle:dorsal-interosseous-hand-2:R",
+        "kms2:muscle:dorsal-interosseous-hand-3:L",
+        "kms2:muscle:dorsal-interosseous-hand-3:R",
+        "kms2:muscle:dorsal-interosseous-hand-4:L",
+        "kms2:muscle:dorsal-interosseous-hand-4:R",
+        "org1:muscle:dorsal-interossei:L",
+        "org1:muscle:dorsal-interossei:R"
+      ],
+      "title": "Rückseitiger Zwischenknochenmuskel der Hand",
+      "funktion": [
+        {
+          "ort": "Finger II–IV",
+          "bewegung": "Spreizt die Finger, beugt ihre Grundgelenke und streckt die Interphalangealgelenke."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus profundus nervi ulnaris",
+        "nervenbahnIds": [
+          "ulnaris-profundus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "interosseous, dorsal (hand)",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "interosseous, dorsal (hand)",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:palmar-interosseous-hand-1:L",
+        "kms2:muscle:palmar-interosseous-hand-1:R",
+        "kms2:muscle:palmar-interosseous-hand-2:L",
+        "kms2:muscle:palmar-interosseous-hand-2:R",
+        "kms2:muscle:palmar-interosseous-hand-3:L",
+        "kms2:muscle:palmar-interosseous-hand-3:R",
+        "org1:muscle:palmar-interossei:L",
+        "org1:muscle:palmar-interossei:R"
+      ],
+      "title": "Hohlhandseitiger Zwischenknochenmuskel",
+      "funktion": [
+        {
+          "ort": "Finger II, IV und V",
+          "bewegung": "Führt die Finger an den Mittelfinger heran, beugt ihre Grundgelenke und streckt die Interphalangealgelenke."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus profundus nervi ulnaris",
+        "nervenbahnIds": [
+          "ulnaris-profundus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "interosseous, palmar",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "interosseous, palmar",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2306:L",
+        "kms2:muscle:2306:R"
+      ],
+      "title": "Unterschlüsselbeinmuskel",
+      "funktion": [
+        {
+          "ort": "Schlüsselbein",
+          "bewegung": "Zieht die Klavikula nach unten und stabilisiert sie."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus subclavius",
+        "nervenbahnIds": [
+          "subclavius"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "subclavius",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "subclavius",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2307:L",
+        "kms2:muscle:2307:R"
+      ],
+      "title": "vorderer Sägezahnmuskel",
+      "funktion": [
+        {
+          "ort": "Schulterblatt",
+          "bewegung": "Zieht die Skapula nach vorn, hält sie am Thorax und dreht die Gelenkpfanne nach oben."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus thoracicus longus",
+        "nervenbahnIds": [
+          "thoracicus-longus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "serratus anterior",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "serratus anterior",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2232:L",
+        "kms2:muscle:2232:R"
+      ],
+      "title": "Großer Rautenmuskel",
+      "funktion": [
+        {
+          "ort": "Schulterblatt",
+          "bewegung": "Zieht die Skapula zur Wirbelsäule und dreht ihre Gelenkpfanne nach unten."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus dorsalis scapulae",
+        "nervenbahnIds": [
+          "dorsalis-scapulae"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "rhomboideus major",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "rhomboideus major",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2233:L",
+        "kms2:muscle:2233:R"
+      ],
+      "title": "Kleiner Rautenmuskel",
+      "funktion": [
+        {
+          "ort": "Schulterblatt",
+          "bewegung": "Zieht die Skapula zur Wirbelsäule und dreht ihre Gelenkpfanne nach unten."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus dorsalis scapulae",
+        "nervenbahnIds": [
+          "dorsalis-scapulae"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "rhomboideus minor",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "rhomboideus minor",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2234:L",
+        "kms2:muscle:2234:R"
+      ],
+      "title": "Schulterblattheber",
+      "funktion": [
+        {
+          "ort": "Schulterblatt",
+          "bewegung": "Hebt das Schulterblatt."
+        }
+      ],
+      "innervation": {
+        "name": "N. dorsalis scapulae (C5) und direkte zervikale Muskeläste (C3–C4).",
+        "nervenbahnIds": [
+          "dorsalis-scapulae",
+          "scapulae-c3-c4"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "upper-limb",
+          "row": "levator scapulae",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "upper-limb",
+          "row": "levator scapulae",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2602:L",
+        "kms2:muscle:2602:R"
+      ],
+      "title": "Oberschenkelbindenspanner",
+      "funktion": [
+        {
+          "ort": "Hüfte",
+          "bewegung": "Beugt, abduziert und innenrotiert das Bein in der Hüfte und spannt den Tractus iliotibialis."
+        }
+      ],
+      "innervation": {
+        "name": "N. gluteus superior",
+        "nervenbahnIds": [
+          "gluteus-superior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "tensor fasciae latae",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "tensor fasciae latae",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2604:L",
+        "kms2:muscle:2604:R"
+      ],
+      "title": "Birnenförmiger Muskel",
+      "funktion": [
+        {
+          "ort": "Hüfte",
+          "bewegung": "Außenrotation bei gestreckter Hüfte und Abduktion bei gebeugter Hüfte."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus musculi piriformis",
+        "nervenbahnIds": [
+          "piriformis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "piriformis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "piriformis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2607:L",
+        "kms2:muscle:2607:R"
+      ],
+      "title": "Unterer Zwillingsmuskel",
+      "funktion": [
+        {
+          "ort": "Hüfte",
+          "bewegung": "Außenrotation bei gestreckter Hüfte und Abduktion bei gebeugter Hüfte."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus musculi quadrati femoris",
+        "nervenbahnIds": [
+          "quadratus-femoris"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "gemellus inferior",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "gemellus inferior",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2608:L",
+        "kms2:muscle:2608:R"
+      ],
+      "title": "Viereckiger Oberschenkelmuskel",
+      "funktion": [
+        {
+          "ort": "Hüfte",
+          "bewegung": "Dreht den Oberschenkel nach außen."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus musculi quadrati femoris",
+        "nervenbahnIds": [
+          "quadratus-femoris"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "quadratus femoris",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "quadratus femoris",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2610:L",
+        "kms2:muscle:2610:R"
+      ],
+      "title": "Schneidermuskel",
+      "funktion": [
+        {
+          "ort": "Hüfte und Knie",
+          "bewegung": "Beugt, abduziert und außenrotiert die Hüfte und beugt das Knie."
+        }
+      ],
+      "innervation": {
+        "name": "N. femoralis",
+        "nervenbahnIds": [
+          "femoralis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "sartorius",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "sartorius",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2628:L",
+        "kms2:muscle:2628:R"
+      ],
+      "title": "langer Hinführer",
+      "funktion": [
+        {
+          "ort": "Hüfte",
+          "bewegung": "Adduziert den Oberschenkel."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus anterior nervi obturatorii",
+        "nervenbahnIds": [
+          "obturatorius-ramus-anterior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "adductor longus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "adductor longus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2629:L",
+        "kms2:muscle:2629:R"
+      ],
+      "title": "Kurzer Oberschenkelanzieher",
+      "funktion": [
+        {
+          "ort": "Hüfte",
+          "bewegung": "Adduziert und unterstützt die Beugung des Oberschenkels."
+        }
+      ],
+      "innervation": {
+        "name": "N. obturatorius",
+        "nervenbahnIds": [
+          "obturatorius"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "adductor brevis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "adductor brevis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2630:L",
+        "kms2:muscle:2630:R"
+      ],
+      "title": "großer Adduktor",
+      "funktion": [
+        {
+          "ort": "Hüfte",
+          "bewegung": "Adduziert den Oberschenkel. Der ischiokondyläre Anteil streckt die Hüfte."
+        }
+      ],
+      "innervation": {
+        "name": "Hinterer Ast des N. obturatorius zum Adduktorenteil, tibialer Anteil des N. ischiadicus zum ischiokondylären Teil.",
+        "nervenbahnIds": [
+          "obturatorius-ramus-posterior",
+          "ischiadicus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "adductor magnus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "adductor magnus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2635:L",
+        "kms2:muscle:2635:R"
+      ],
+      "title": "Schlanker Muskel",
+      "funktion": [
+        {
+          "ort": "Hüfte und Knie",
+          "bewegung": "Adduziert die Hüfte, beugt das Knie und dreht den gebeugten Unterschenkel einwärts."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus anterior nervi obturatorii",
+        "nervenbahnIds": [
+          "obturatorius-ramus-anterior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "gracilis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "gracilis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2660:L",
+        "kms2:muscle:2660:R"
+      ],
+      "title": "Schollenmuskel",
+      "funktion": [
+        {
+          "ort": "Sprunggelenk",
+          "bewegung": "Plantarflexion und Stabilisierung des Unterschenkels im Stand."
+        }
+      ],
+      "innervation": {
+        "name": "N. tibialis",
+        "nervenbahnIds": [
+          "tibialis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "soleus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "soleus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2663:L",
+        "kms2:muscle:2663:R"
+      ],
+      "title": "Fußsohlenmuskel",
+      "funktion": [
+        {
+          "ort": "Knie und Sprunggelenk",
+          "bewegung": "Unterstützt Kniebeugung und Plantarflexion."
+        }
+      ],
+      "innervation": {
+        "name": "N. tibialis",
+        "nervenbahnIds": [
+          "tibialis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "plantaris",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "plantaris",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2644:L",
+        "kms2:muscle:2644:R"
+      ],
+      "title": "Vorderer Schienbeinmuskel",
+      "funktion": [
+        {
+          "ort": "Sprunggelenk",
+          "bewegung": "Hebt den Fuß und invertiert ihn."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus fibularis profundus",
+        "nervenbahnIds": [
+          "fibularis-profundus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "tibialis anterior",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "tibialis anterior",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2645:L",
+        "kms2:muscle:2645:R"
+      ],
+      "title": "Langer Zehenstrecker",
+      "funktion": [
+        {
+          "ort": "Zehen II–V und Sprunggelenk",
+          "bewegung": "Streckt die Zehen und hebt den Fuß."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus fibularis profundus",
+        "nervenbahnIds": [
+          "fibularis-profundus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "extensor digitorum longus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "extensor digitorum longus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2649:L",
+        "kms2:muscle:2649:R"
+      ],
+      "title": "dritter Wadenbeinmuskel",
+      "funktion": [
+        {
+          "ort": "Sprunggelenk",
+          "bewegung": "Hebt und evertiert den Fuß."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus fibularis profundus",
+        "nervenbahnIds": [
+          "fibularis-profundus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "fibularis (peroneus) tertius",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "fibularis (peroneus) tertius",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2375:L",
+        "kms2:muscle:2375:R"
+      ],
+      "title": "Querer Bauchmuskel",
+      "funktion": [
+        {
+          "ort": "Bauchwand",
+          "bewegung": "Komprimiert den Bauchraum."
+        }
+      ],
+      "innervation": {
+        "name": "Interkostalnerven T7–T11 und N. subcostalis und N. iliohypogastricus und N. ilioinguinalis",
+        "nervenbahnIds": [
+          "intercostales-t7-t11",
+          "subcostalis",
+          "iliohypogastricus",
+          "ilioinguinalis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "abdominal-region",
+          "row": "transversus abdominis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "abdominal-region",
+          "row": "transversus abdominis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2363:L",
+        "kms2:muscle:2363:R"
+      ],
+      "title": "Pyramidenmuskel",
+      "funktion": [
+        {
+          "ort": "Bauchwand",
+          "bewegung": "Spannt die Linea alba."
+        }
+      ],
+      "innervation": {
+        "name": "N. subcostalis",
+        "nervenbahnIds": [
+          "subcostalis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "abdominal-region",
+          "row": "pyramidalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "abdominal-region",
+          "row": "pyramidalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2382:L",
+        "kms2:muscle:2382:R"
+      ],
+      "title": "Quadratischer Lendenmuskel",
+      "funktion": [
+        {
+          "ort": "Lendenwirbelsäule und zwölfte Rippe",
+          "bewegung": "Neigt den Rumpf seitwärts und fixiert die zwölfte Rippe."
+        }
+      ],
+      "innervation": {
+        "name": "N. subcostalis und Vorderäste der lumbalen Spinalnerven L1–L4",
+        "nervenbahnIds": [
+          "subcostalis",
+          "lumbale-vorderaeste-l1-l4"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "abdominal-region",
+          "row": "quadratus lumborum",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "abdominal-region",
+          "row": "quadratus lumborum",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2249:L",
+        "kms2:muscle:2249:R"
+      ],
+      "title": "größerer hinterer gerader Kopfmuskel",
+      "funktion": [
+        {
+          "ort": "Kopfgelenke",
+          "bewegung": "Streckt den Kopf und dreht ihn zur gleichen Seite."
+        }
+      ],
+      "innervation": {
+        "name": "N. suboccipitalis",
+        "nervenbahnIds": [
+          "suboccipitalis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "rectus capitis posterior major",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "rectus capitis posterior major",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2250:L",
+        "kms2:muscle:2250:R"
+      ],
+      "title": "kleinerer hinterer gerader Kopfmuskel",
+      "funktion": [
+        {
+          "ort": "Kopfgelenke",
+          "bewegung": "Streckt den Kopf."
+        }
+      ],
+      "innervation": {
+        "name": "N. suboccipitalis",
+        "nervenbahnIds": [
+          "suboccipitalis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "rectus capitis posterior minor",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "rectus capitis posterior minor",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2251:L",
+        "kms2:muscle:2251:R"
+      ],
+      "title": "oberer schräger Kopfmuskel",
+      "funktion": [
+        {
+          "ort": "Kopfgelenke",
+          "bewegung": "Streckt und neigt den Kopf zur gleichen Seite."
+        }
+      ],
+      "innervation": {
+        "name": "N. suboccipitalis",
+        "nervenbahnIds": [
+          "suboccipitalis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "obliquus capitis superior",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "obliquus capitis superior",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2252:L",
+        "kms2:muscle:2252:R"
+      ],
+      "title": "unterer schräger Kopfmuskel",
+      "funktion": [
+        {
+          "ort": "Kopfgelenke",
+          "bewegung": "Dreht den Atlas und den Kopf zur gleichen Seite."
+        }
+      ],
+      "innervation": {
+        "name": "N. suboccipitalis",
+        "nervenbahnIds": [
+          "suboccipitalis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "obliquus capitis inferior",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "obliquus capitis inferior",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2258:L",
+        "kms2:muscle:2258:R"
+      ],
+      "title": "Darmbein-Rippen-Muskel der Lende",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule",
+          "bewegung": "Streckt die Wirbelsäule und neigt sie einseitig zur gleichen Seite."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C4–S5 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "iliocostalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "iliocostalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2260:L",
+        "kms2:muscle:2260:R"
+      ],
+      "title": "Darmbein-Rippen-Muskel der Brust",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule",
+          "bewegung": "Streckt die Wirbelsäule und neigt sie einseitig zur gleichen Seite."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C4–S5 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "iliocostalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "iliocostalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2261:L",
+        "kms2:muscle:2261:R"
+      ],
+      "title": "Darmbein-Rippen-Muskel des Halses",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule",
+          "bewegung": "Streckt die Wirbelsäule und neigt sie einseitig zur gleichen Seite."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C4–S5 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "iliocostalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "iliocostalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2263:L",
+        "kms2:muscle:2263:R"
+      ],
+      "title": "Brustteil des langen Rückenmuskels",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule und Kopf",
+          "bewegung": "Streckt die Wirbelsäule beziehungsweise den Kopf und unterstützt die Seitneigung."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C1–S1 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "longissimus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "longissimus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2265:L",
+        "kms2:muscle:2265:R"
+      ],
+      "title": "Halsteil des langen Rückenmuskels",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule und Kopf",
+          "bewegung": "Streckt die Wirbelsäule beziehungsweise den Kopf und unterstützt die Seitneigung."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C1–S1 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "longissimus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "longissimus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2266:L",
+        "kms2:muscle:2266:R"
+      ],
+      "title": "Kopfteil des langen Rückenmuskels",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule und Kopf",
+          "bewegung": "Streckt die Wirbelsäule beziehungsweise den Kopf und unterstützt die Seitneigung."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C1–S1 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "longissimus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "longissimus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2268:L",
+        "kms2:muscle:2268:R"
+      ],
+      "title": "Dornmuskel der Brust",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule und Kopf",
+          "bewegung": "Unterstützt die Streckung im jeweiligen Abschnitt."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C2–L3 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "spinalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "spinalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2269:L",
+        "kms2:muscle:2269:R"
+      ],
+      "title": "Dornmuskel des Halses",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule und Kopf",
+          "bewegung": "Unterstützt die Streckung im jeweiligen Abschnitt."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C2–L3 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "spinalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "spinalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2270:L",
+        "kms2:muscle:2270:R"
+      ],
+      "title": "Musculus spinalis capitis",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule und Kopf",
+          "bewegung": "Unterstützt die Streckung im jeweiligen Abschnitt."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C2–L3 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "spinalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "spinalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2273:L",
+        "kms2:muscle:2273:R"
+      ],
+      "title": "Riemenmuskel des Kopfs",
+      "funktion": [
+        {
+          "ort": "Kopf und Hals",
+          "bewegung": "Streckt den Kopf beidseits, dreht und neigt ihn einseitig zur gleichen Seite."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C2–C6"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "splenius",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "splenius",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2274:L",
+        "kms2:muscle:2274:R"
+      ],
+      "title": "Riemenmuskel des Halses",
+      "funktion": [
+        {
+          "ort": "Halswirbelsäule",
+          "bewegung": "Streckt den Hals beidseits, dreht und neigt ihn einseitig zur gleichen Seite."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C2–C6"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "splenius",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "splenius",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2277:L",
+        "kms2:muscle:2277:R"
+      ],
+      "title": "Musculus multifidus lumborum",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule",
+          "bewegung": "Stabilisiert die Wirbelsegmente, unterstützt Streckung und kontralaterale Rotation."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C1–L5 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "multifidus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "multifidus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2278:L",
+        "kms2:muscle:2278:R"
+      ],
+      "title": "Musculus multifidus thoracis",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule",
+          "bewegung": "Stabilisiert die Wirbelsegmente, unterstützt Streckung und kontralaterale Rotation."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C1–L5 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "multifidus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "multifidus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2279:L",
+        "kms2:muscle:2279:R"
+      ],
+      "title": "Musculus multifidus colli",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule",
+          "bewegung": "Stabilisiert die Wirbelsegmente, unterstützt Streckung und kontralaterale Rotation."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C1–L5 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "multifidus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "multifidus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2281:L",
+        "kms2:muscle:2281:R"
+      ],
+      "title": "Halbdornmuskel der Brust",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule und Kopf",
+          "bewegung": "Streckt den jeweiligen Abschnitt und unterstützt kontralaterale Rotation."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C1–T12 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "semispinalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "semispinalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2282:L",
+        "kms2:muscle:2282:R"
+      ],
+      "title": "Halbdornmuskel des Halses",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule und Kopf",
+          "bewegung": "Streckt den jeweiligen Abschnitt und unterstützt kontralaterale Rotation."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C1–T12 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "semispinalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "semispinalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2283:L",
+        "kms2:muscle:2283:R"
+      ],
+      "title": "Halbdornmuskel des Kopfes",
+      "funktion": [
+        {
+          "ort": "Wirbelsäule und Kopf",
+          "bewegung": "Streckt den jeweiligen Abschnitt und unterstützt kontralaterale Rotation."
+        }
+      ],
+      "innervation": {
+        "name": "Hinteräste der Spinalnerven",
+        "nervenbahnIds": [
+          "spinale-hinteraeste"
+        ],
+        "segmente": "C1–T12 · segmental im jeweiligen Muskelabschnitt"
+      },
+      "belege": {
+        "funktion": {
+          "source": "back-region",
+          "row": "semispinalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "back-region",
+          "row": "semispinalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2160:L",
+        "kms2:muscle:2160:R"
+      ],
+      "title": "zweibäuchiger Muskel",
+      "funktion": [
+        {
+          "ort": "Zungenbein und Unterkiefer",
+          "bewegung": "Hebt das Zungenbein und senkt bei fixiertem Zungenbein den Unterkiefer."
+        }
+      ],
+      "innervation": {
+        "name": "Vorderer Bauch: N. mylohyoideus (V3). Hinterer Bauch: N. facialis (VII).",
+        "nervenbahnIds": [
+          "mylohyoideus",
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "digastric",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "digastric",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2164:L",
+        "kms2:muscle:2164:R"
+      ],
+      "title": "Griffelzungenbeinmuskel",
+      "funktion": [
+        {
+          "ort": "Zungenbein",
+          "bewegung": "Hebt das Zungenbein und zieht es nach hinten."
+        }
+      ],
+      "innervation": {
+        "name": "Gesichtsnerv",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "stylohyoid",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "stylohyoid",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2165:L",
+        "kms2:muscle:2165:R"
+      ],
+      "title": "Kieferzungenbeinmuskel",
+      "funktion": [
+        {
+          "ort": "Mundboden",
+          "bewegung": "Hebt den Mundboden und das Zungenbein, unterstützt das Senken des Unterkiefers."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus mylohyoideus",
+        "nervenbahnIds": [
+          "mylohyoideus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "mylohyoid",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "mylohyoid",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2166:L",
+        "kms2:muscle:2166:R"
+      ],
+      "title": "Kinnzungenbeinmuskel",
+      "funktion": [
+        {
+          "ort": "Zungenbein",
+          "bewegung": "Zieht das Zungenbein nach vorn und oben."
+        }
+      ],
+      "innervation": {
+        "name": "C1-Fasern laufen vorübergehend mit dem N. hypoglossus.",
+        "nervenbahnIds": [
+          "halsast-geniohyoideus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "geniohyoid",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "geniohyoid",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2168:L",
+        "kms2:muscle:2168:R"
+      ],
+      "title": "Brustbein-Zungenbein-Muskel",
+      "funktion": [
+        {
+          "ort": "Zungenbein",
+          "bewegung": "Senkt das Zungenbein."
+        }
+      ],
+      "innervation": {
+        "name": "Ansa cervicalis",
+        "nervenbahnIds": [
+          "ansa-cervicalis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "sternohyoid",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "sternohyoid",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2169:L",
+        "kms2:muscle:2169:R"
+      ],
+      "title": "Schulter-Zungenbein-Muskel",
+      "funktion": [
+        {
+          "ort": "Zungenbein",
+          "bewegung": "Senkt und stabilisiert das Zungenbein."
+        }
+      ],
+      "innervation": {
+        "name": "Ansa cervicalis",
+        "nervenbahnIds": [
+          "ansa-cervicalis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "omohyoid",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "omohyoid",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2173:L",
+        "kms2:muscle:2173:R"
+      ],
+      "title": "Brustbein-Schildknorpel-Muskel",
+      "funktion": [
+        {
+          "ort": "Kehlkopf",
+          "bewegung": "Senkt den Kehlkopf."
+        }
+      ],
+      "innervation": {
+        "name": "Ansa cervicalis",
+        "nervenbahnIds": [
+          "ansa-cervicalis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "sternothyroid",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "sternothyroid",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2174:L",
+        "kms2:muscle:2174:R"
+      ],
+      "title": "Schildknorpel-Zungenbein-Muskel",
+      "funktion": [
+        {
+          "ort": "Zungenbein und Kehlkopf",
+          "bewegung": "Senkt das Zungenbein oder hebt bei fixiertem Zungenbein den Kehlkopf."
+        }
+      ],
+      "innervation": {
+        "name": "C1-Fasern laufen vorübergehend mit dem N. hypoglossus.",
+        "nervenbahnIds": [
+          "halsast-thyrohyoideus"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "thyrohyoid",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "thyrohyoid",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2056:L",
+        "kms2:muscle:2056:R"
+      ],
+      "title": "Stirnmuskel",
+      "funktion": [
+        {
+          "ort": "Stirn",
+          "bewegung": "Hebt die Augenbrauen und legt die Stirn in Falten."
+        }
+      ],
+      "innervation": {
+        "name": "Temporale Äste des N. facialis (VII).",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "frontalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "frontalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2057:L",
+        "kms2:muscle:2057:R"
+      ],
+      "title": "Hinterhauptsmuskel",
+      "funktion": [
+        {
+          "ort": "Kopfhaut",
+          "bewegung": "Zieht die Kopfschwarte nach hinten."
+        }
+      ],
+      "innervation": {
+        "name": "Hinterer Ohrast des N. facialis (VII).",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "epicranius",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "epicranius",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2061:L",
+        "kms2:muscle:2061:R"
+      ],
+      "title": "Nasenwurzelrunzler",
+      "funktion": [
+        {
+          "ort": "Nasenwurzel",
+          "bewegung": "Zieht die medialen Brauenanteile abwärts und legt die Nasenwurzel in Falten."
+        }
+      ],
+      "innervation": {
+        "name": "Temporaler Ast des N. facialis (VII).",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "procerus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "procerus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2062:L",
+        "kms2:muscle:2062:R"
+      ],
+      "title": "Nasenmuskel",
+      "funktion": [
+        {
+          "ort": "Nase",
+          "bewegung": "Verengt den Naseneingang mit dem Querteil und erweitert ihn mit dem Flügelteil."
+        }
+      ],
+      "innervation": {
+        "name": "Bukkaler Ast des N. facialis (VII).",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "nasalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "nasalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2065:L",
+        "kms2:muscle:2065:R"
+      ],
+      "title": "Niederzieher der Nasenscheidewand",
+      "funktion": [
+        {
+          "ort": "Nase",
+          "bewegung": "Zieht das Nasenseptum nach unten und unterstützt die Nasenflügelbewegung."
+        }
+      ],
+      "innervation": {
+        "name": "Bukkaler Ast des N. facialis (VII).",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "depressor septi",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "depressor septi",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2071:L",
+        "kms2:muscle:2071:R"
+      ],
+      "title": "Augenbrauenrunzler",
+      "funktion": [
+        {
+          "ort": "Augenbraue",
+          "bewegung": "Zieht die Augenbraue nach medial und unten."
+        }
+      ],
+      "innervation": {
+        "name": "Temporaler Ast des N. facialis (VII).",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "corrugator supercilii",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "corrugator supercilii",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2076:L",
+        "kms2:muscle:2076:R"
+      ],
+      "title": "Mundwinkelsenker",
+      "funktion": [
+        {
+          "ort": "Mundwinkel",
+          "bewegung": "Senkt den Mundwinkel."
+        }
+      ],
+      "innervation": {
+        "name": "Marginal-mandibulärer und bukkaler Ast des N. facialis (VII).",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "depressor anguli oris",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "depressor anguli oris",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2078:L",
+        "kms2:muscle:2078:R"
+      ],
+      "title": "Lachmuskel",
+      "funktion": [
+        {
+          "ort": "Mundwinkel",
+          "bewegung": "Zieht den Mundwinkel seitwärts."
+        }
+      ],
+      "innervation": {
+        "name": "Gesichtsnerv",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "risorius",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "risorius",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2079:L",
+        "kms2:muscle:2079:R"
+      ],
+      "title": "Großer Jochbeinmuskel",
+      "funktion": [
+        {
+          "ort": "Mundwinkel",
+          "bewegung": "Hebt den Mundwinkel seitwärts."
+        }
+      ],
+      "innervation": {
+        "name": "Zygomatische und bukkale Äste des N. facialis (VII).",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "zygomaticus major",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "zygomaticus major",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2080:L",
+        "kms2:muscle:2080:R"
+      ],
+      "title": "Kleiner Jochbeinmuskel",
+      "funktion": [
+        {
+          "ort": "Oberlippe",
+          "bewegung": "Hebt die Oberlippe."
+        }
+      ],
+      "innervation": {
+        "name": "Bukkaler Ast des N. facialis (VII).",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "zygomaticus minor",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "zygomaticus minor",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2081:L",
+        "kms2:muscle:2081:R"
+      ],
+      "title": "Oberlippenheber",
+      "funktion": [
+        {
+          "ort": "Oberlippe",
+          "bewegung": "Hebt die Oberlippe."
+        }
+      ],
+      "innervation": {
+        "name": "Gesichtsnerv",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "levator labii superioris",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "levator labii superioris",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2083:L",
+        "kms2:muscle:2083:R"
+      ],
+      "title": "Unterlippensenker",
+      "funktion": [
+        {
+          "ort": "Unterlippe",
+          "bewegung": "Senkt die Unterlippe."
+        }
+      ],
+      "innervation": {
+        "name": "Marginal-mandibulärer Ast des N. facialis (VII).",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "depressor labii inferioris",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "depressor labii inferioris",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2084:L",
+        "kms2:muscle:2084:R"
+      ],
+      "title": "Mundwinkelheber",
+      "funktion": [
+        {
+          "ort": "Mundwinkel",
+          "bewegung": "Hebt den Mundwinkel."
+        }
+      ],
+      "innervation": {
+        "name": "Gesichtsnerv",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "levator anguli oris",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "levator anguli oris",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2087:L",
+        "kms2:muscle:2087:R"
+      ],
+      "title": "Kinnmuskel",
+      "funktion": [
+        {
+          "ort": "Kinn",
+          "bewegung": "Hebt und stülpt die Unterlippe vor, runzelt die Kinnhaut."
+        }
+      ],
+      "innervation": {
+        "name": "Gesichtsnerv",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "mentalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "mentalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2147:L",
+        "kms2:muscle:2147:R"
+      ],
+      "title": "Halshautmuskel",
+      "funktion": [
+        {
+          "ort": "Hals und Untergesicht",
+          "bewegung": "Spannt die Halshaut und zieht die Mundwinkel abwärts."
+        }
+      ],
+      "innervation": {
+        "name": "Zervikaler Ast des N. facialis (VII).",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "platysma",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "platysma",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2121:L",
+        "kms2:muscle:2121:R"
+      ],
+      "title": "Griffel-Zungen-Muskel",
+      "funktion": [
+        {
+          "ort": "Zunge",
+          "bewegung": "Zieht die Zunge zurück und hebt sie."
+        }
+      ],
+      "innervation": {
+        "name": "Unterzungennerv",
+        "nervenbahnIds": [
+          "XII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "styloglossus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "styloglossus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2122:L",
+        "kms2:muscle:2122:R"
+      ],
+      "title": "Oberer Längsmuskel der Zunge",
+      "funktion": [
+        {
+          "ort": "Zunge",
+          "bewegung": "Verkürzt die Zunge und hebt ihre Spitze an."
+        }
+      ],
+      "innervation": {
+        "name": "Unterzungennerv",
+        "nervenbahnIds": [
+          "XII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "linguae, longitudinalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "linguae, longitudinalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2123:L",
+        "kms2:muscle:2123:R"
+      ],
+      "title": "Unterer Längsmuskel der Zunge",
+      "funktion": [
+        {
+          "ort": "Zunge",
+          "bewegung": "Verkürzt die Zunge und senkt ihre Spitze."
+        }
+      ],
+      "innervation": {
+        "name": "Unterzungennerv",
+        "nervenbahnIds": [
+          "XII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "linguae, longitudinalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "linguae, longitudinalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2124:L",
+        "kms2:muscle:2124:R"
+      ],
+      "title": "Quermuskel der Zunge",
+      "funktion": [
+        {
+          "ort": "Zunge",
+          "bewegung": "Verschmälert und verlängert die Zunge."
+        }
+      ],
+      "innervation": {
+        "name": "Unterzungennerv",
+        "nervenbahnIds": [
+          "XII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "linguae, transversus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "linguae, transversus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2125:L",
+        "kms2:muscle:2125:R"
+      ],
+      "title": "Senkrechter Muskel der Zunge",
+      "funktion": [
+        {
+          "ort": "Zunge",
+          "bewegung": "Flacht die Zunge ab und verbreitert sie."
+        }
+      ],
+      "innervation": {
+        "name": "Unterzungennerv",
+        "nervenbahnIds": [
+          "XII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "linguae, verticalis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "linguae, verticalis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2131:L",
+        "kms2:muscle:2131:R"
+      ],
+      "title": "Gaumen-Zungen-Muskel",
+      "funktion": [
+        {
+          "ort": "Zunge und Gaumensegel",
+          "bewegung": "Hebt den hinteren Zungenanteil und verengt die Schlundenge."
+        }
+      ],
+      "innervation": {
+        "name": "N. vagus (X) über den Plexus pharyngeus.",
+        "nervenbahnIds": [
+          "X"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "palatoglossus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "palatoglossus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2636:L",
+        "kms2:muscle:2636:R"
+      ],
+      "title": "äußerer Hüftlochmuskel",
+      "funktion": [
+        {
+          "ort": "Hüfte",
+          "bewegung": "Außenrotation und Stabilisierung des Hüftgelenks."
+        }
+      ],
+      "innervation": {
+        "name": "Ramus posterior nervi obturatorii",
+        "nervenbahnIds": [
+          "obturatorius-ramus-posterior"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "obturator externus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "obturator externus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2652:L",
+        "kms2:muscle:2652:R"
+      ],
+      "title": "langer Wadenbeinmuskel",
+      "funktion": [
+        {
+          "ort": "Sprunggelenk",
+          "bewegung": "Evertiert und unterstützt die Plantarflexion des Fußes."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus fibularis superficialis",
+        "nervenbahnIds": [
+          "fibularis-superficialis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "fibularis (peroneus) longus",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "fibularis (peroneus) longus",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2653:L",
+        "kms2:muscle:2653:R"
+      ],
+      "title": "kurzer Wadenbeinmuskel",
+      "funktion": [
+        {
+          "ort": "Sprunggelenk",
+          "bewegung": "Evertiert und unterstützt die Plantarflexion des Fußes."
+        }
+      ],
+      "innervation": {
+        "name": "Nervus fibularis superficialis",
+        "nervenbahnIds": [
+          "fibularis-superficialis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "fibularis (peroneus) brevis",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "fibularis (peroneus) brevis",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "kms2:muscle:2666:L",
+        "kms2:muscle:2666:R"
+      ],
+      "title": "Hinterer Schienbeinmuskel",
+      "funktion": [
+        {
+          "ort": "Sprunggelenk",
+          "bewegung": "Invertiert den Fuß, unterstützt Plantarflexion und stützt das mediale Fußgewölbe."
+        }
+      ],
+      "innervation": {
+        "name": "N. tibialis",
+        "nervenbahnIds": [
+          "tibialis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "lower-limb",
+          "row": "tibialis posterior",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "lower-limb",
+          "row": "tibialis posterior",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "atlas:muskel:2086:L",
+        "atlas:muskel:2086:R"
+      ],
+      "title": "Wangenmuskel",
+      "funktion": [
+        {
+          "ort": "Wange",
+          "bewegung": "Presst die Wange an die Zahnreihe und hält Nahrung zwischen den Kauflächen."
+        }
+      ],
+      "innervation": {
+        "name": "Bukkale Äste des N. facialis (VII).",
+        "nervenbahnIds": [
+          "VII"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "buccinator",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "buccinator",
+          "column": "Innervation"
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "atlas:muskel:2110:L",
+        "atlas:muskel:2110:R"
+      ],
+      "title": "Oberer Kopf des äußeren Flügelmuskels",
+      "funktion": [
+        {
+          "ort": "Kiefergelenk",
+          "bewegung": "Unterstützt die Bewegung und Stabilisierung des Kiefergelenks über Kapsel und Diskus."
+        }
+      ],
+      "innervation": {
+        "name": "V3-Muskeläste und je nach Präparat Beiträge des N. buccalis, N. massetericus sowie mittlerer und hinterer tiefer Temporalnerven.",
+        "nervenbahnIds": [
+          "pterygoideus-lateralis-aeste",
+          "buccalis",
+          "massetericus",
+          "temporales-profundi"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "lateral pterygoid",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "lateral pterygoid",
+          "column": "Innervation",
+          "additionalSources": [
+            "fluegelmuskel-human",
+            "fluegelmuskel-variable-aeste"
+          ]
+        }
+      }
+    },
+    {
+      "structureIds": [
+        "atlas:muskel:2111:L",
+        "atlas:muskel:2111:R"
+      ],
+      "title": "Unterer Kopf des äußeren Flügelmuskels",
+      "funktion": [
+        {
+          "ort": "Kiefergelenk",
+          "bewegung": "Zieht den Unterkiefer vor und unterstützt die Mundöffnung."
+        }
+      ],
+      "innervation": {
+        "name": "Motorische Abgänge des N. buccalis und je nach Anteil direkte V3-Muskeläste.",
+        "nervenbahnIds": [
+          "pterygoideus-lateralis-aeste",
+          "buccalis"
+        ]
+      },
+      "belege": {
+        "funktion": {
+          "source": "head-neck-muscles",
+          "row": "lateral pterygoid",
+          "column": "Action"
+        },
+        "innervation": {
+          "source": "head-neck-muscles",
+          "row": "lateral pterygoid",
+          "column": "Innervation",
+          "additionalSources": [
+            "fluegelmuskel-human",
+            "fluegelmuskel-variable-aeste"
+          ]
+        }
+      }
+    }
+  ]
+}

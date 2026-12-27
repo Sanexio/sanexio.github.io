@@ -1,0 +1,87 @@
+{
+  "id": "cortisolachse",
+  "label": "Cortisolachse",
+  "form": "Regelkreis",
+  "beziehungsart": "Negative Rückkopplung",
+  "begruendung": "Die äußere Störung variiert die Endhormone. Die relativen Sekretionsindizes zeigen die Richtung der Gegenregulation.",
+  "einordnung": "Die inverse Skalierung ist eine Modellannahme. 1 bezeichnet den individuellen Arbeitspunkt.",
+  "formel": "Hypothalamusindex = 1 / Endhormonindex; Hypophysenindex = Hypothalamusindex",
+  "rueckwirkung": [
+    "Höhere Cortisolspiegel hemmen die CRH- und ACTH-Freisetzung."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+    "fundstelle": "§ 17.2, Regulation of Hormone Secretion",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "cortisolLevel",
+      "label": "Cortisol relativ zum Arbeitspunkt",
+      "einheit": "1",
+      "normalwert": 1,
+      "bereich": {
+        "min": 0.5,
+        "max": 1.5,
+        "bezug": "Dimensionsloser Störbereich des Lehrmodells"
+      },
+      "quelle": {
+        "werk": "OpenStax (2022), Anatomy and Physiology 2e",
+        "fundstelle": "§ 17.2, Regulation of Hormone Secretion",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "crh",
+      "label": "CRH-Sekretionsindex",
+      "einheit": "1"
+    },
+    {
+      "id": "acth",
+      "label": "ACTH-Sekretionsindex",
+      "einheit": "1"
+    }
+  ],
+  "chart": {
+    "min": 0.5,
+    "max": 2
+  },
+  "referenzwerte": [
+    {
+      "id": "cortisol",
+      "label": "Cortisol im Serum morgens",
+      "einheit": "µg/dL",
+      "bereich": {
+        "min": 7,
+        "max": 25,
+        "bezug": "CORT, Erwachsene morgens"
+      },
+      "quelle": {
+        "werk": "Mayo Clinic Laboratories",
+        "fundstelle": "CORT, Erwachsene morgens",
+        "url": "https://www.mayocliniclabs.com/test-catalog/overview/8545",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "acth",
+      "label": "ACTH im EDTA-Plasma morgens",
+      "einheit": "pg/mL",
+      "bereich": {
+        "min": 7.2,
+        "max": 63,
+        "bezug": "ACTH, Abnahme zwischen 7 und 10 Uhr"
+      },
+      "quelle": {
+        "werk": "Mayo Clinic Laboratories",
+        "fundstelle": "ACTH, Abnahme zwischen 7 und 10 Uhr",
+        "url": "https://www.mayocliniclabs.com/test-catalog/overview/8411",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ]
+}

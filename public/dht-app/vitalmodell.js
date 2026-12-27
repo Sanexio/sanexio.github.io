@@ -1,3 +1,9 @@
+import restingHeart from './physiologie-herzzeitvolumen.json' with { type: 'json' };
+
+const resting = Object.fromEntries(restingHeart.messwerte.map(row => [row.id, row.normalwert]));
+export const restMap = resting.map;
+export const restingCardiacOutput = resting.hr * (resting.edv - resting.esv) / 1000;
+
 const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
 const valid = (value, range, fallback) => Number.isFinite(value) ? clamp(value, ...range) : fallback;
 const blend = (x) => {
@@ -81,7 +87,7 @@ export function vitalClock(settings) {
       heartPhase: phase(0, 60, heartCycles),
       breathPhase: phase(0, 60, breaths),
       flowTime: heartCycles * 60 / cardiac.referenceHeartRate,
-      output: heartRate * cardiac.strokeVolumeMl / 1000,
+      output: Math.min(heartRate, cardiac.fillingLimitHeartRate) * restingCardiacOutput / resting.hr,
     };
   }
   return { advance, reset };

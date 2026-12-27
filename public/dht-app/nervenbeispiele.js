@@ -22,6 +22,7 @@ export function nerveExamples(panel, data) {
     data.selectStructure?.(active.structure);
     const source = data.sources[active.source];
     const link = document.createElement('a');
+    link.dataset.hilfe = 'quelle';
     link.href = source.url;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';

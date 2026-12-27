@@ -9,6 +9,7 @@ async function readFile(file) {
 
 function sourceLink(element, label, url) {
   const link = element('a', label);
+  link.dataset.hilfe = 'quelle';
   link.href = url;
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
@@ -28,6 +29,7 @@ export function renderPharmacology(element) {
     .then(([pairs, { fragen }]) => {
       const label = element('label', 'Wirkstoff-Ziel-Paar ');
       const select = element('select');
+      select.dataset.hilfe = 'pharmakologie-wahl';
       for (const [index, pair] of pairs.entries()) {
         const option = element('option', pair.wirkstoff.name + ' · ' + pair.ziel.gen);
         option.value = entries[index][0];
@@ -60,7 +62,9 @@ export function renderPharmacology(element) {
         }
         const questions = fragen.filter(question => question.paar_ref === file).map(question => {
           const item = element('details');
-          item.append(element('summary', question.frage), element('p', question.antwort));
+          const summary = element('summary', question.frage);
+          summary.dataset.hilfe = 'aufklappen';
+          item.append(summary, element('p', question.antwort));
           return item;
         });
         detail.replaceChildren(

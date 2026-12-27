@@ -19,7 +19,8 @@
         "ELN",
         "COL2A1",
         "SLC2A1"
-      ]
+      ],
+      "praeparat_id": "kehlkopf-epiglottis-sagittal"
     }
   ],
   "organellen": [
@@ -45,6 +46,17 @@
       "molekuel_ids": [
         "COL2A1",
         "ELN"
+      ]
+    },
+    {
+      "id": "kompartiment",
+      "typ": "Perizelluläre Knorpelmatrix (extrazellulär)",
+      "funktion": "Elastische Fasern bilden ein Netz um Chondrozytenlakunen.",
+      "zelltyp_ids": [
+        "elastischer-knorpel-chondrozyt"
+      ],
+      "molekuel_ids": [
+        "eln"
       ]
     }
   ],
@@ -163,6 +175,16 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/11991658/"
         }
       ]
+    },
+    {
+      "id": "eln",
+      "name": "Elastin",
+      "klasse": "Strukturprotein",
+      "entitaet": "protein",
+      "funktion": "Strukturprotein der elastischen Fasern.",
+      "hgnc_symbol": "ELN",
+      "hgnc_id": "HGNC:3327",
+      "uniprot_id": "P15502"
     }
   ],
   "signalpartner": [
@@ -175,6 +197,11 @@
       "id": "adhesion",
       "name": "Zell-Matrix-Kontakt",
       "rolle": "Verbindet Knorpelzelle und Matrix."
+    },
+    {
+      "id": "befund",
+      "name": "Elastisches Fasernetz",
+      "rolle": "Elastische Fasern in der Matrix tragen zur Biegsamkeit des Gewebes bei."
     }
   ],
   "signalwege": [
@@ -230,6 +257,35 @@
           "nach": "adhesion",
           "wirkung": "Koppelt den heterodimeren Rezeptor an intrazelluläre Adhäsionskomplexe.",
           "zellkontext": "Chondrozyt des elastischen Knorpels"
+        }
+      ]
+    },
+    {
+      "id": "elastischer-knorpel-chondrozyt-zusammenhang",
+      "name": "Elastisches Fasernetz",
+      "schritte": [
+        {
+          "von": "eln",
+          "nach": "befund",
+          "wirkung": "Elastische Fasern in der Matrix tragen zur Biegsamkeit des Gewebes bei.",
+          "zellkontext": "elastischer-knorpel-chondrozyt"
+        }
+      ],
+      "quellen": [
+        {
+          "werk": "Universität Basel, Histologie: Elastic cartilage (ear)",
+          "fundstelle": "Humanpräparat Ohrmuschel, Description und Observations · Abruf 2026-12-24",
+          "url": "https://tales.nmc.unibas.ch/en/histologie-12/knorpel-allgemeine-histologie-41/elastic-cartilage-ear-239"
+        },
+        {
+          "werk": "Università di Genova, Atlas of Histology: Specialized connective tissues",
+          "fundstelle": "Elastic cartilage: Human epiglottis · Abruf 2026-12-24",
+          "url": "https://istologia.unige.it/en/connective_specialized"
+        },
+        {
+          "werk": "HGNC, gene symbol report",
+          "fundstelle": "Approved symbol, HGNC ID und UniProt ID des menschlichen Eintrags · Abruf 2026-12-24",
+          "url": "https://rest.genenames.org/fetch/symbol/ELN"
         }
       ]
     }

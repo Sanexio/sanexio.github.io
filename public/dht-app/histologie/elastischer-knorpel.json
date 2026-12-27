@@ -9,15 +9,27 @@
   "organe": [
     {
       "id": "FMA55130",
-      "name": "Kehldeckel"
+      "name": "Kehldeckel",
+      "katalogIds": [
+        "TA2:3190:M",
+        "female:node:889"
+      ]
     },
     {
       "id": "FMA55115",
-      "name": "Hörnchenknorpel rechts"
+      "name": "Hörnchenknorpel rechts",
+      "katalogIds": [
+        "georest:d7db441ab3828ebb",
+        "female:node:894"
+      ]
     },
     {
       "id": "FMA55116",
-      "name": "Hörnchenknorpel links"
+      "name": "Hörnchenknorpel links",
+      "katalogIds": [
+        "georest:c6d76b5a1f26b150",
+        "female:node:893"
+      ]
     }
   ],
   "zellen": [

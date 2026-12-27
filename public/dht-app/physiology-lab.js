@@ -243,6 +243,7 @@ export function populateLabDirectory(directory, getFigure, openLab) {
   const available = lab => labAvailableFor(lab, getFigure());
   const button = (label, id, pathID) => {
     const node = element('button', label);
+    node.dataset.hilfe = 'labor-oeffnen';
     node.type = 'button';
     node.addEventListener('click', () => openLab(id, pathID, node));
     return node;
@@ -536,9 +537,11 @@ function chartCanvas(lab, canvas, metricIndex, evaluate, inputs) {
 function histologyDisclosure(id, signal) {
   const disclosure = element('details');
   const summary = element('summary', 'Gewebeschnitt');
+  summary.dataset.hilfe = 'aufklappen';
   const status = element('span');
   status.setAttribute('role', 'status');
   const retry = element('button', 'Gewebebild erneut laden');
+  retry.dataset.hilfe = 'labor-bild';
   retry.type = 'button';
   retry.hidden = true;
   disclosure.append(summary, status, retry);
@@ -562,8 +565,10 @@ function histologyDisclosure(id, signal) {
       image.src = url;
       image.alt = slide.title;
       const source = element('a', 'Originalquelle');
+      source.dataset.hilfe = 'quelle';
       source.href = slide.sourceURL;
       const license = element('a', slide.license);
+      license.dataset.hilfe = 'quelle';
       license.href = slide.licenseURL;
       const credit = element('p', slide.credit + ' · ');
       credit.append(license, ' · ', source);
@@ -666,6 +671,7 @@ export function mountLab({ lab, panel, figure, targets, context, openLab, closeV
     const metricIndices = lab.chartMetrics ?? lab.metrics.map((_, index) => index);
     if (metricIndices.length > 1) {
       chartChoice = element('select');
+      chartChoice.dataset.hilfe = 'labor-kurve';
       for (const index of metricIndices) {
         const option = element('option', lab.metrics[index].label);
         option.value = index;
@@ -688,7 +694,9 @@ export function mountLab({ lab, panel, figure, targets, context, openLab, closeV
     curveValues = element('details');
     curveValues.className = 'lab-curve-values';
     curveTables = element('div');
-    curveValues.append(element('summary', 'Werte der Kurve'), curveTables);
+    const summary = element('summary', 'Werte der Kurve');
+    summary.dataset.hilfe = 'aufklappen';
+    curveValues.append(summary, curveTables);
     curveValues.addEventListener('toggle', showCurveTables);
     chart.append(curveValues);
   }
@@ -757,6 +765,7 @@ export function mountLab({ lab, panel, figure, targets, context, openLab, closeV
     const digits = field.digits ?? (String(field.step).split('.')[1]?.length ?? 0);
     const label = element('label', field.label + ' ');
     const control = element(field.choices ? 'select' : 'input');
+    control.dataset.hilfe = 'labor-wert';
     control.id = 'physio-lab-control-' + index;
     label.htmlFor = control.id;
     const number = element('span');
@@ -799,17 +808,21 @@ export function mountLab({ lab, panel, figure, targets, context, openLab, closeV
     controls.append(label);
   });
   const literature = element('details');
-  literature.append(element('summary', 'Erklärung und Fachliteratur'), element('p', lab.note));
+  const summary = element('summary', 'Erklärung und Fachliteratur');
+  summary.dataset.hilfe = 'aufklappen';
+  literature.append(summary, element('p', lab.note));
   const references = element('ul');
   lab.sources.forEach((source, index) => {
     const reference = element('li');
     const link = element('a', 'Fachquelle ' + (index + 1));
+    link.dataset.hilfe = 'quelle';
     link.href = source;
     reference.append(link);
     references.append(reference);
   });
   literature.append(references);
   const back = element('button', 'Zur Körperansicht');
+  back.dataset.hilfe = 'karte-zu';
   back.type = 'button';
   back.addEventListener('click', closeView);
   const metricGroup = element('div');
@@ -831,6 +844,7 @@ export function mountLab({ lab, panel, figure, targets, context, openLab, closeV
   }
   if (lab.notice) panel.append(element('strong', lab.notice));
   const reset = element('button', 'Eingaben zurücksetzen');
+  reset.dataset.hilfe = 'labor-reset';
   reset.type = 'button';
   reset.setAttribute('aria-controls', liveReading.id);
   reset.addEventListener('click', () => {
@@ -841,6 +855,7 @@ export function mountLab({ lab, panel, figure, targets, context, openLab, closeV
   panel.append(controls, metricGroup, reset);
   if (lab.molecularView) {
     const molecular = element('button', lab.molecularView.label);
+    molecular.dataset.hilfe = 'molekular-start';
     molecular.type = 'button';
     molecular.setAttribute('aria-haspopup', 'dialog');
     molecular.addEventListener('click', () => lab.molecularView.open(molecular));
@@ -850,6 +865,7 @@ export function mountLab({ lab, panel, figure, targets, context, openLab, closeV
   let firstRelated;
   for (const candidate of related) {
     const link = element('button', candidate.title);
+    link.dataset.hilfe = 'labor-oeffnen';
     link.type = 'button';
     link.dataset.labRelated = candidate.id;
     link.addEventListener('click', () => openLab(candidate.id));
@@ -869,6 +885,7 @@ export function mountLab({ lab, panel, figure, targets, context, openLab, closeV
     const next = steps[index + 1];
     if (next) {
       const link = element('button', 'Weiter im Lernpfad · ' + next.title);
+      link.dataset.hilfe = 'labor-naechster';
       link.type = 'button';
       link.dataset.labPathNext = next.id;
       link.addEventListener('click', () => openLab(next.id, path.id));
@@ -876,6 +893,7 @@ export function mountLab({ lab, panel, figure, targets, context, openLab, closeV
     }
     if (previous) {
       const link = element('button', 'Vorheriger Versuch');
+      link.dataset.hilfe = 'labor-voriger';
       link.type = 'button';
       link.dataset.labPathPrevious = previous.id;
       link.addEventListener('click', () => openLab(previous.id, path.id));
@@ -890,7 +908,9 @@ export function mountLab({ lab, panel, figure, targets, context, openLab, closeV
   if (questions.length) {
     const selfTest = element('details');
     selfTest.dataset.labSelfTest = '';
-    selfTest.append(element('summary', 'Selbsttest'));
+    const summary = element('summary', 'Selbsttest');
+    summary.dataset.hilfe = 'aufklappen';
+    selfTest.append(summary);
     for (const [index, { prompt, answer, level, source, options }] of questions.entries()) {
       const questionText = level ? level + ' · ' + prompt : prompt;
       const question = element('p', questionText);
@@ -898,6 +918,7 @@ export function mountLab({ lab, panel, figure, targets, context, openLab, closeV
       const item = element('details');
       item.setAttribute('aria-labelledby', question.id);
       const reveal = element('summary', 'Auflösung');
+      reveal.dataset.hilfe = 'aufklappen';
       reveal.setAttribute('aria-label', 'Auflösung: ' + questionText);
       item.append(reveal, element('p', answer));
       if (source) item.append(element('p', 'Beleg · ' + source));

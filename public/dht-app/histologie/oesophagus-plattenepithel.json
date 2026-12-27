@@ -1,0 +1,40 @@
+{
+  "id": "oesophagus-plattenepithel",
+  "titel": "Plattenepithel der Speiseröhre",
+  "grundgewebe": "epithel",
+  "bauplan": [
+    "Das Lumen wird von mehrschichtigem unverhorntem Plattenepithel begrenzt. Die Basalzellen liegen zur Lamina propria hin."
+  ],
+  "organe": [
+    {
+      "id": "TA2:2887:M",
+      "name": "Speiseröhre"
+    }
+  ],
+  "zellen": [
+    {
+      "kandidat": "oesophagus-basalzelle.json",
+      "id": "oesophagus-basalzelle",
+      "name": "Basaler Keratinozyt des Ösophagus"
+    }
+  ],
+  "praeparate": [
+    {
+      "id": "oesophagus-wand",
+      "sha256": "d27954879086079cf6f46e07de3c37c2ab98abee4de6bfba3137ce6f4224be88"
+    }
+  ],
+  "kennzahlen": [],
+  "beziehung": {
+    "name": "Humanbeleg",
+    "begruendung": "Bove et al. untersuchten unter anderem Basalzellschicht und Papillen. Das Abstract liefert hier keinen Normalwert."
+  },
+  "quellen": [
+    {
+      "werk": "Bove et al. (2005)",
+      "fundstelle": "Abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16110841/",
+      "abruf": "2026-12-24"
+    }
+  ]
+}

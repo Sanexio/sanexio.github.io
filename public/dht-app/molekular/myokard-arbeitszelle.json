@@ -255,6 +255,16 @@
       "id": "tropomyosin",
       "name": "Tropomyosin",
       "rolle": "Reguliert die Zugänglichkeit von Myosinbindestellen am Aktin"
+    },
+    {
+      "id": "ik1",
+      "name": "I_K1 · Kir2.1",
+      "rolle": "Regulärer Strom des Arbeitsmyokards."
+    },
+    {
+      "id": "ruhemembran",
+      "name": "Ruhemembranpotential",
+      "rolle": "Elektrische Ruhephase der Arbeitszelle."
     }
   ],
   "signalwege": [
@@ -320,6 +330,25 @@
           "von": "ATP2A2",
           "nach": "ca",
           "wirkung": "Rücktransport in das SR senkt cytosolisches Calcium.",
+          "zellkontext": "ventrikulaere-arbeitszelle"
+        }
+      ]
+    },
+    {
+      "id": "ik1-arbeitsmyokard",
+      "name": "I_K1 im Arbeitsmyokard",
+      "quellen": [
+        {
+          "werk": "Koumi, Backer und Arentzen 1995",
+          "fundstelle": "Abstract, Patch-Clamp an menschlichen ventrikulären und atrialen Myozyten · Abruf 2026-12-24",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7600647/"
+        }
+      ],
+      "schritte": [
+        {
+          "von": "ik1",
+          "nach": "ruhemembran",
+          "wirkung": "I_K1 stabilisiert das Ruhemembranpotential im Arbeitsmyokard.",
           "zellkontext": "ventrikulaere-arbeitszelle"
         }
       ]

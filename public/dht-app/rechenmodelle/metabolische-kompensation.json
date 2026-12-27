@@ -1,0 +1,160 @@
+{
+  "id": "metabolische-kompensation",
+  "label": "Metabolische Azidose und Alkalose",
+  "form": "Regelkreis",
+  "beziehungsart": "Negative Rückkopplung",
+  "begruendung": "Empirische Kompensation für einfache Störungen. Die Werte innerhalb der publizierten Spannen dienen als Rechenanker.",
+  "einordnung": "Lehrmodell für die dargestellten Bedingungen.",
+  "formel": "Azidose: PaCO₂ = min(40, 1,5 × HCO₃⁻ + 8) (Winter-Mittelwert; der Referenzdruck begrenzt das Modell nahe dem Arbeitspunkt). Alkalose: +0,6 mmHg pro mmol/L HCO₃⁻ über 24, bis 55 mmHg.",
+  "rueckwirkung": [
+    "Die sekundäre Reaktion verschiebt den pH in Richtung des Ruhewerts."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "Merck Manual Professional Edition",
+    "fundstelle": "Primary Changes and Compensations in Simple Acid-Base Disorders",
+    "url": "https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders",
+    "abrufdatum": "2026-12-25"
+  },
+  "messwerte": [
+    {
+      "id": "bicarbonate",
+      "label": "Bikarbonat",
+      "einheit": "mmol/L",
+      "normalwert": 24,
+      "bereich": {
+        "min": 10,
+        "max": 40,
+        "bezug": "Lehrbereich für metabolische Änderungen und Kompensation"
+      },
+      "quelle": {
+        "werk": "Occhipinti und Boron (2015), Mathematical modeling of acid-base physiology",
+        "fundstelle": "Gl. 4 und arterielles Referenzbeispiel, Abschnitt zur Regulation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666298/",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "reference",
+      "label": "Referenz der primären Größe",
+      "einheit": "mmol/L",
+      "normalwert": 24,
+      "bereich": {
+        "min": 24,
+        "max": 24,
+        "bezug": "Lehrbereich für metabolische Änderungen und Kompensation"
+      },
+      "quelle": {
+        "werk": "Occhipinti und Boron (2015), Mathematical modeling of acid-base physiology",
+        "fundstelle": "Gl. 4 und arterielles Referenzbeispiel, Abschnitt zur Regulation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666298/",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "co2",
+      "label": "Arterieller CO₂-Partialdruck",
+      "einheit": "mmHg",
+      "normalwert": 40,
+      "bereich": {
+        "min": 40,
+        "max": 40,
+        "bezug": "Lehrintervall der isobikarbonatischen Kurve"
+      },
+      "quelle": {
+        "werk": "Manual of Clinical Problems in Pulmonary Medicine, 7. Auflage",
+        "fundstelle": "S. 46, Abb. 1a, CO₂-Intervall bei konstantem Bikarbonat",
+        "url": "https://ndl.ethernet.edu.et/bitstream/123456789/21724/1/1900.pdf#page=46",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "alpha",
+      "label": "Löslichkeit von CO₂",
+      "einheit": "mmol/(L·mmHg)",
+      "normalwert": 0.03,
+      "bereich": {
+        "min": 0.03,
+        "max": 0.03,
+        "bezug": "Fixierter Modellbezug"
+      },
+      "quelle": {
+        "werk": "Occhipinti und Boron (2015), Mathematical modeling of acid-base physiology",
+        "fundstelle": "Gl. 4 und arterielles Referenzbeispiel, Abschnitt zur Regulation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666298/",
+        "abrufdatum": "2026-12-24"
+      }
+    },
+    {
+      "id": "pk",
+      "label": "Scheinbarer pK′",
+      "einheit": "1",
+      "normalwert": 6.1,
+      "bereich": {
+        "min": 6.1,
+        "max": 6.1,
+        "bezug": "Fixierter Modellbezug"
+      },
+      "quelle": {
+        "werk": "Occhipinti und Boron (2015), Mathematical modeling of acid-base physiology",
+        "fundstelle": "Gl. 4 und arterielles Referenzbeispiel, Abschnitt zur Regulation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666298/",
+        "abrufdatum": "2026-12-24"
+      }
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "uncompensatedPH",
+      "label": "pH ohne Kompensation",
+      "einheit": "1"
+    },
+    {
+      "id": "compensatedCO2",
+      "label": "Kompensierter PaCO₂",
+      "einheit": "mmHg"
+    },
+    {
+      "id": "compensatedPH",
+      "label": "Kompensierter pH",
+      "einheit": "1"
+    }
+  ],
+  "chart": {
+    "min": 7.0,
+    "max": 7.8
+  },
+  "referenzwerte": [
+    {
+      "id": "ph",
+      "label": "Arterieller pH",
+      "einheit": "1",
+      "bereich": {
+        "min": 7.35,
+        "max": 7.45,
+        "bezug": "Arterial Blood Gases, Normal Values"
+      },
+      "quelle": {
+        "werk": "University of Cincinnati College of Medicine",
+        "fundstelle": "Arterial Blood Gases, Normal Values",
+        "url": "https://med.uc.edu/docs/default-source/surgery-documents/education/arterial-blood-gases.pdf#page=9",
+        "abrufdatum": "2026-12-25"
+      }
+    },
+    {
+      "id": "be",
+      "label": "Basenüberschuss",
+      "einheit": "mmol/L",
+      "bereich": {
+        "min": -2,
+        "max": 2,
+        "bezug": "Arterial Blood Gases, Normal Values"
+      },
+      "quelle": {
+        "werk": "University of Cincinnati College of Medicine",
+        "fundstelle": "Arterial Blood Gases, Normal Values",
+        "url": "https://med.uc.edu/docs/default-source/surgery-documents/education/arterial-blood-gases.pdf#page=9",
+        "abrufdatum": "2026-12-25"
+      }
+    }
+  ]
+}

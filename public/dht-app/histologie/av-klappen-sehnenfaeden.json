@@ -1,0 +1,85 @@
+{
+  "id": "av-klappen-sehnenfaeden",
+  "titel": "Kollagene Sehnenfäden der AV-Klappen",
+  "grundgewebe": "stuetzgewebe",
+  "bauplan": [
+    "Dicht gepackte Kollagenbündel verlaufen vorwiegend entlang der Sehnenfäden. Die Fäden verbinden Papillarmuskeln mit den Segeln. Ansatzregion und Fadentyp beeinflussen den Aufbau."
+  ],
+  "organe": [
+    {
+      "name": "Sehnenfäden des vorderen linken Papillarmuskels",
+      "id": "anat9:chordae-left-anterior",
+      "katalogIds": [
+        "anat9:chordae-left-anterior"
+      ]
+    },
+    {
+      "name": "Sehnenfäden des hinteren linken Papillarmuskels",
+      "id": "anat9:chordae-left-posterior",
+      "katalogIds": [
+        "anat9:chordae-left-posterior"
+      ]
+    },
+    {
+      "name": "Sehnenfäden des vorderen rechten Papillarmuskels",
+      "id": "anat9:chordae-right-anterior",
+      "katalogIds": [
+        "anat9:chordae-right-anterior"
+      ]
+    },
+    {
+      "name": "Sehnenfäden des hinteren rechten Papillarmuskels",
+      "id": "anat9:chordae-right-posterior",
+      "katalogIds": [
+        "anat9:chordae-right-posterior"
+      ]
+    },
+    {
+      "name": "Sehnenfäden des septalen rechten Papillarmuskels",
+      "id": "anat9:chordae-right-septal",
+      "katalogIds": [
+        "anat9:chordae-right-septal"
+      ]
+    }
+  ],
+  "zellen": [],
+  "praeparate": [],
+  "kennzahlen": [
+    {
+      "name": "Dicke der Rough-zone-Chordae am anterioren Trikuspidalsegel",
+      "einheit": "mm",
+      "wert": 1.1,
+      "quelle": {
+        "werk": "Silver et al. (1971)",
+        "fundstelle": "Volltext, Tabelle 1 zur Länge und Dicke der Chordae",
+        "url": "https://doi.org/10.1161/01.CIR.43.3.333",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 0.7,
+        "max": 1.5,
+        "typ": "Mittelwert ± SD"
+      }
+    },
+    {
+      "name": "Dicke der Rough-zone-Chordae am septalen Trikuspidalsegel",
+      "einheit": "mm",
+      "wert": 0.9,
+      "quelle": {
+        "werk": "Silver et al. (1971)",
+        "fundstelle": "Volltext, Tabelle 1 zur Länge und Dicke der Chordae",
+        "url": "https://doi.org/10.1161/01.CIR.43.3.333",
+        "abruf": "2026-12-24"
+      },
+      "bereich": {
+        "min": 0.7,
+        "max": 1.1,
+        "typ": "Mittelwert ± SD"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Ansatzbezogene Maße der fünf Katalogziele fehlen."
+  }
+}

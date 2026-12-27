@@ -1,0 +1,433 @@
+{
+  "organsysteme": [
+    "nerven",
+    "herz_kreislauf",
+    "endokrin"
+  ],
+  "id": "vegetatives-nervensystem",
+  "label": "Vegetatives Nervensystem",
+  "gewebe": "nerven",
+  "form": "Regelkreis",
+  "beziehungsart": "Rückkopplung",
+  "begruendung": "Sympathikus und Parasympathikus verbinden Hirnstamm und Rückenmark mit inneren Organen. Ein präganglionäres Neuron schaltet meist auf ein postganglionäres Neuron um.",
+  "formel": "Organreiz → vegetative Verschaltung → Ganglion → Zielorgan → veränderter Organreiz. Arbeitspunkt des Modells. Abnahme des Plasma-Noradrenalins = Plasma-Noradrenalin vor Blockade (± 0,12) - Plasma-Noradrenalin unter Blockade (± 0,05) · Relative Abnahme des Plasma-Noradrenalins = 100 × (Plasma-Noradrenalin vor Blockade (± 0,12) - Plasma-Noradrenalin unter Blockade (± 0,05)) ÷ Plasma-Noradrenalin vor Blockade (± 0,12)",
+  "rueckwirkung": [
+    "Über die Barorezeptoren ändern Kreislaufreaktionen den afferenten Eingang erneut. Nach akuter Ganglienblockade unterblieb in einem Humanversuch die Herzfrequenzkompensation auf lageabhängige Blutdruckänderungen."
+  ],
+  "rueckwirkung_quelle": {
+    "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure",
+    "fundstelle": "Abstract, autonome Tests nach ganglionärer Blockade",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+    "abrufdatum": "2026-12-27"
+  },
+  "messwerte": [
+    {
+      "id": "noradrenalin-basis",
+      "label": "Plasma-Noradrenalin vor Ganglienblockade",
+      "einheit": "nmol/L",
+      "bereich": {
+        "min": 1.1,
+        "max": 1.1,
+        "bezug": "Mittelwert ± 0,12 nmol/L bei sieben gesunden Erwachsenen, vier Männern und drei Frauen, zu Versuchsbeginn."
+      },
+      "quelle": {
+        "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure",
+        "fundstelle": "Abstract, autonome Tests nach ganglionärer Blockade",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "basis",
+      "label": "Plasma-Noradrenalin vor Blockade (± 0,12)",
+      "einheit": "nmol/L",
+      "bereich": {
+        "min": 1.1,
+        "max": 1.1,
+        "art": "studie",
+        "bezug": "Sieben gesunde Erwachsene, vier Männer und drei Frauen. Untersucht wurde eine akute Ganglienblockade. Getrennte Gruppenmittel nach Geschlecht fehlen im Abstract."
+      },
+      "quelle": {
+        "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "blockade",
+      "label": "Plasma-Noradrenalin unter Blockade (± 0,05)",
+      "einheit": "nmol/L",
+      "bereich": {
+        "min": 0.23,
+        "max": 0.23,
+        "art": "studie",
+        "bezug": "Sieben gesunde Erwachsene, vier Männer und drei Frauen. Untersucht wurde eine akute Ganglienblockade. Getrennte Gruppenmittel nach Geschlecht fehlen im Abstract."
+      },
+      "quelle": {
+        "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+        "abrufdatum": "2026-12-27"
+      }
+    }
+  ],
+  "strukturverweise": {
+    "Gehirn": [
+      "org1:organ:brain",
+      "nerven:gehirn"
+    ],
+    "Herz": [
+      "org1:organ:heart"
+    ],
+    "Nebennieren": [
+      "TA2:3874:L",
+      "TA2:3874:R"
+    ]
+  },
+  "katalogluecken": [],
+  "einordnung": "Sieben gesunde Erwachsene, vier Männer und drei Frauen. Untersucht wurde eine akute Ganglienblockade. Getrennte Gruppenmittel nach Geschlecht fehlen im Abstract. Plasma-Noradrenalin vor und während der Blockade. Die Rechenwerte repräsentieren eine akute pharmakologische Intervention und weder chronische autonome Insuffizienz noch die Wirkung einer einzelnen Rezeptoruntereinheit.",
+  "einordnung_quellen": [
+    {
+      "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+      "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+      "abrufdatum": "2026-12-27",
+      "spezies": "Mensch"
+    }
+  ],
+  "ergebnisse": [
+    {
+      "id": "abfall",
+      "label": "Abnahme des Plasma-Noradrenalins",
+      "einheit": "nmol/L",
+      "bereich": {
+        "min": 0.8700000000000001,
+        "max": 0.8700000000000001,
+        "art": "abgeleitet",
+        "bezug": "Arbeitspunkt des Modells. Abnahme des Plasma-Noradrenalins = basis - blockade."
+      },
+      "quelle": {
+        "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "id": "relabfall",
+      "label": "Relative Abnahme des Plasma-Noradrenalins",
+      "einheit": "%",
+      "bereich": {
+        "min": 79.0909090909091,
+        "max": 79.0909090909091,
+        "art": "abgeleitet",
+        "bezug": "Arbeitspunkt des Modells. Relative Abnahme des Plasma-Noradrenalins = 100 * (basis - blockade) / basis."
+      },
+      "quelle": {
+        "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+        "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+        "abrufdatum": "2026-12-27"
+      }
+    }
+  ],
+  "molekularkette": {
+    "label": "Vegetatives Nervensystem auf Molekülebene",
+    "einordnung": "Sieben gesunde Erwachsene, vier Männer und drei Frauen. Untersucht wurde eine akute Ganglienblockade. Getrennte Gruppenmittel nach Geschlecht fehlen im Abstract. Plasma-Noradrenalin vor und während der Blockade. Die Rechenwerte repräsentieren eine akute pharmakologische Intervention und weder chronische autonome Insuffizienz noch die Wirkung einer einzelnen Rezeptoruntereinheit. Die Arbeitspunkte beschreiben die gemessene Gesamtantwort. Für die einzelnen Molekülglieder gelten die jeweils genannten Versuchsbedingungen.",
+    "einordnung_quellen": [
+      {
+        "werk": "PIEZOs mediate neuronal sensing of blood pressure and the baroreceptor reflex.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Vegetativen Reiz erfassen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30361375/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Preservation of α-3 neuronal nicotinic acetylcholine receptor expression in sympathetic ganglia after brain death.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Präganglionär auf postganglionär umschalten“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22274960/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Kreislaufantwort rückmelden“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Contribution of beta 1- and beta 2-adrenoceptors of human atrium and ventricle to the effects of noradrenaline and adrenaline as assessed with (-)-atenolol.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Sympathische Zielorgane aktivieren“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2851354/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Neurally evoked responses of human isolated resistance arteries are mediated by both alpha 1- and alpha 2-adrenoceptors.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Sympathische Zielorgane aktivieren“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1324074/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Loss of vagally mediated bradycardia and bronchoconstriction in mice lacking M2 or M3 muscarinic acetylcholine receptors.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Parasympathisch das Herz bremsen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14977875/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Nonlinearities of the human carotid baroreceptor-cardiac reflex.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Parasympathisch das Herz bremsen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7397953/",
+        "abrufdatum": "2026-12-27"
+      },
+      {
+        "werk": "Native α6β4* nicotinic receptors control exocytosis in human chromaffin cells of the adrenal gland.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Sympathisches Signal ins Blut abgeben“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21917987/",
+        "abrufdatum": "2026-12-27"
+      }
+    ],
+    "messwerte": [
+      {
+        "id": "basis",
+        "label": "Plasma-Noradrenalin vor Blockade (± 0,12)",
+        "einheit": "nmol/L",
+        "beispiel": 1.1,
+        "bereich": {
+          "min": 1.1,
+          "max": 1.1,
+          "art": "studie",
+          "bezug": "Sieben gesunde Erwachsene, vier Männer und drei Frauen. Untersucht wurde eine akute Ganglienblockade. Getrennte Gruppenmittel nach Geschlecht fehlen im Abstract."
+        },
+        "quelle": {
+          "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "id": "blockade",
+        "label": "Plasma-Noradrenalin unter Blockade (± 0,05)",
+        "einheit": "nmol/L",
+        "beispiel": 0.23,
+        "bereich": {
+          "min": 0.23,
+          "max": 0.23,
+          "art": "studie",
+          "bezug": "Sieben gesunde Erwachsene, vier Männer und drei Frauen. Untersucht wurde eine akute Ganglienblockade. Getrennte Gruppenmittel nach Geschlecht fehlen im Abstract."
+        },
+        "quelle": {
+          "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+          "abrufdatum": "2026-12-27"
+        }
+      }
+    ],
+    "ergebnisse": [
+      {
+        "id": "abfall",
+        "label": "Abnahme des Plasma-Noradrenalins",
+        "einheit": "nmol/L",
+        "beispiel": 0.8700000000000001,
+        "bereich": {
+          "min": 0.8700000000000001,
+          "max": 0.8700000000000001,
+          "art": "abgeleitet",
+          "bezug": "Arbeitspunkt des Modells. Abnahme des Plasma-Noradrenalins = basis - blockade."
+        },
+        "quelle": {
+          "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "id": "relabfall",
+        "label": "Relative Abnahme des Plasma-Noradrenalins",
+        "einheit": "%",
+        "beispiel": 79.0909090909091,
+        "bereich": {
+          "min": 79.0909090909091,
+          "max": 79.0909090909091,
+          "art": "abgeleitet",
+          "bezug": "Arbeitspunkt des Modells. Relative Abnahme des Plasma-Noradrenalins = 100 * (basis - blockade) / basis."
+        },
+        "quelle": {
+          "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+          "abrufdatum": "2026-12-27"
+        }
+      }
+    ],
+    "rechenweg": [
+      {
+        "formel": "abfall = basis - blockade",
+        "quelle": {
+          "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+          "abrufdatum": "2026-12-27"
+        }
+      },
+      {
+        "formel": "relabfall = 100 * (basis - blockade) / basis",
+        "quelle": {
+          "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+          "fundstelle": "Abstract, Methoden und Ergebnisse des bezeichneten Messversuchs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+          "abrufdatum": "2026-12-27"
+        }
+      }
+    ],
+    "zellbezug": [],
+    "zellbezug_ohne_paket": [
+      {
+        "label": "Vegetativen Reiz erfassen · Sensorisches Neuron",
+        "rolle": "PIEZO1 (Q92508), PIEZO2 (Q9H5I5). Barosensorische Afferenzen verändern ihre Erregung mit dem Dehnungsreiz. PIEZO1 und PIEZO2 tragen zur Mechanosensorik bei. Der kombinierte genetische Verlust unterbrach die Reflexantwort im Mausmodell.",
+        "quelle": {
+          "werk": "PIEZOs mediate neuronal sensing of blood pressure and the baroreceptor reflex.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Vegetativen Reiz erfassen“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30361375/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000101"
+      },
+      {
+        "label": "Präganglionär auf postganglionär umschalten · Autonomes Ganglienneuron",
+        "rolle": "CHRNA3 (P32297). Präganglionäre Axone geben Acetylcholin ab. Postganglionäre Neurone werden über nikotinische Rezeptoren erregt. Der neuronale nikotinische Acetylcholinrezeptor kann die α3-Untereinheit (CHRNA3) enthalten. Die humane Blockadestudie untersuchte die Rezeptorklasse auf Systemebene.",
+        "quelle": {
+          "werk": "Preservation of α-3 neuronal nicotinic acetylcholine receptor expression in sympathetic ganglia after brain death.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Präganglionär auf postganglionär umschalten“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22274960/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000107"
+      },
+      {
+        "label": "Sympathische Zielorgane aktivieren · Autonomes Ganglienneuron",
+        "rolle": "ADRB1 (P08588), ADRA1A (P35348). Postganglionäre sympathische Neurone setzen an diesen Zielorganen Noradrenalin frei. Am Herzmuskel vermittelt β₁ (ADRB1) einen großen Teil der Wirkung. In isolierten menschlichen Widerstandsarterien wirkten α₁- und α₂-Rezeptoren. ADRA1A repräsentiert die α₁-Klasse, deren Untertypen dort nicht getrennt wurden. Die Primärstudien untersuchten isolierte menschliche Herz- und Gefäßpräparate.",
+        "quelle": {
+          "werk": "Contribution of beta 1- and beta 2-adrenoceptors of human atrium and ventricle to the effects of noradrenaline and adrenaline as assessed with (-)-atenolol.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Sympathische Zielorgane aktivieren“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2851354/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000107"
+      },
+      {
+        "label": "Parasympathisch das Herz bremsen · Sinusknoten-Schrittmacherzelle",
+        "rolle": "CHRM2 (P08172). Acetylcholin aus kardialen parasympathischen Neuronen bremst die Schrittmacherzellen. Der muskarinische M₂-Rezeptor (CHRM2) trägt zur Frequenzbremse bei. Die cholinerge Antwort wurde an Menschen untersucht, die Zuordnung zum M₂-Subtyp durch Funktionsverlust bei Mäusen.",
+        "quelle": {
+          "werk": "Loss of vagally mediated bradycardia and bronchoconstriction in mice lacking M2 or M3 muscarinic acetylcholine receptors.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Parasympathisch das Herz bremsen“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14977875/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:1000477"
+      },
+      {
+        "label": "Sympathisches Signal ins Blut abgeben · Chromaffine Zelle",
+        "rolle": "CHRNA6 (Q15825), CHRNB4 (P30926). Chromaffine Zellen reagieren auf Acetylcholin mit Depolarisation und Exozytose. Nikotinische Rezeptoren mit α6- und β4-Untereinheiten (CHRNA6, CHRNB4) waren in isolierten menschlichen chromaffinen Zellen an der Exozytose beteiligt.",
+        "quelle": {
+          "werk": "Native α6β4* nicotinic receptors control exocytosis in human chromaffin cells of the adrenal gland.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Sympathisches Signal ins Blut abgeben“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21917987/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000166"
+      },
+      {
+        "label": "Kreislaufantwort rückmelden · Autonomes Ganglienneuron",
+        "rolle": "CHRNA3 (P32297). Nach ganglionärer Blockade blieb beim Lagewechsel die übliche kompensatorische Frequenzänderung aus. Die Blockade neuronaler nikotinischer Acetylcholinrezeptoren entkoppelte im Humanversuch die autonome Antwort. Der Versuch bestimmte keine einzelne Untereinheit wie CHRNA3.",
+        "quelle": {
+          "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+          "fundstelle": "Abstract, experimenteller Befund zum Schritt „Kreislaufantwort rückmelden“",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+          "abrufdatum": "2026-12-27"
+        },
+        "cl": "CL:0000107"
+      }
+    ],
+    "strukturverweise": [
+      {
+        "label": "Nebennieren",
+        "ta2": "TA2:3874",
+        "ziel": "TA2:3874:L"
+      },
+      {
+        "label": "Nebennieren",
+        "ta2": "TA2:3874",
+        "ziel": "TA2:3874:R"
+      }
+    ],
+    "materialbindung": {
+      "eingang": [
+        "alphafold-q9h5i5-physio"
+      ]
+    }
+  },
+  "regelkreise": [
+    {
+      "label": "Molekülkette · Vegetativen Reiz erfassen · Sensorisches Neuron",
+      "signalweg": "PIEZO1 (Q92508), PIEZO2 (Q9H5I5). Barosensorische Afferenzen verändern ihre Erregung mit dem Dehnungsreiz. PIEZO1 und PIEZO2 tragen zur Mechanosensorik bei. Der kombinierte genetische Verlust unterbrach die Reflexantwort im Mausmodell.",
+      "quelle": {
+        "werk": "PIEZOs mediate neuronal sensing of blood pressure and the baroreceptor reflex.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Vegetativen Reiz erfassen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30361375/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Präganglionär auf postganglionär umschalten · Autonomes Ganglienneuron",
+      "signalweg": "CHRNA3 (P32297). Präganglionäre Axone geben Acetylcholin ab. Postganglionäre Neurone werden über nikotinische Rezeptoren erregt. Der neuronale nikotinische Acetylcholinrezeptor kann die α3-Untereinheit (CHRNA3) enthalten. Die humane Blockadestudie untersuchte die Rezeptorklasse auf Systemebene.",
+      "quelle": {
+        "werk": "Preservation of α-3 neuronal nicotinic acetylcholine receptor expression in sympathetic ganglia after brain death.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Präganglionär auf postganglionär umschalten“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22274960/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Sympathische Zielorgane aktivieren · Autonomes Ganglienneuron",
+      "signalweg": "ADRB1 (P08588), ADRA1A (P35348). Postganglionäre sympathische Neurone setzen an diesen Zielorganen Noradrenalin frei. Am Herzmuskel vermittelt β₁ (ADRB1) einen großen Teil der Wirkung. In isolierten menschlichen Widerstandsarterien wirkten α₁- und α₂-Rezeptoren. ADRA1A repräsentiert die α₁-Klasse, deren Untertypen dort nicht getrennt wurden. Die Primärstudien untersuchten isolierte menschliche Herz- und Gefäßpräparate.",
+      "quelle": {
+        "werk": "Contribution of beta 1- and beta 2-adrenoceptors of human atrium and ventricle to the effects of noradrenaline and adrenaline as assessed with (-)-atenolol.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Sympathische Zielorgane aktivieren“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2851354/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Parasympathisch das Herz bremsen · Sinusknoten-Schrittmacherzelle",
+      "signalweg": "CHRM2 (P08172). Acetylcholin aus kardialen parasympathischen Neuronen bremst die Schrittmacherzellen. Der muskarinische M₂-Rezeptor (CHRM2) trägt zur Frequenzbremse bei. Die cholinerge Antwort wurde an Menschen untersucht, die Zuordnung zum M₂-Subtyp durch Funktionsverlust bei Mäusen.",
+      "quelle": {
+        "werk": "Loss of vagally mediated bradycardia and bronchoconstriction in mice lacking M2 or M3 muscarinic acetylcholine receptors.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Parasympathisch das Herz bremsen“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14977875/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Sympathisches Signal ins Blut abgeben · Chromaffine Zelle",
+      "signalweg": "CHRNA6 (Q15825), CHRNB4 (P30926). Chromaffine Zellen reagieren auf Acetylcholin mit Depolarisation und Exozytose. Nikotinische Rezeptoren mit α6- und β4-Untereinheiten (CHRNA6, CHRNB4) waren in isolierten menschlichen chromaffinen Zellen an der Exozytose beteiligt.",
+      "quelle": {
+        "werk": "Native α6β4* nicotinic receptors control exocytosis in human chromaffin cells of the adrenal gland.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Sympathisches Signal ins Blut abgeben“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21917987/",
+        "abrufdatum": "2026-12-27"
+      }
+    },
+    {
+      "label": "Molekülkette · Kreislaufantwort rückmelden · Autonomes Ganglienneuron",
+      "signalweg": "CHRNA3 (P32297). Nach ganglionärer Blockade blieb beim Lagewechsel die übliche kompensatorische Frequenzänderung aus. Die Blockade neuronaler nikotinischer Acetylcholinrezeptoren entkoppelte im Humanversuch die autonome Antwort. Der Versuch bestimmte keine einzelne Untereinheit wie CHRNA3.",
+      "quelle": {
+        "werk": "N(N)-nicotinic blockade as an acute human model of autonomic failure.",
+        "fundstelle": "Abstract, experimenteller Befund zum Schritt „Kreislaufantwort rückmelden“",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9576132/",
+        "abrufdatum": "2026-12-27"
+      }
+    }
+  ]
+}

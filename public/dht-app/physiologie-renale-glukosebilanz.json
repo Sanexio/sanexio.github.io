@@ -71,7 +71,7 @@
   "messwerte": [
     {
       "id": "glucose",
-      "label": "Plasmaglukose",
+      "label": "Plasmaglukose (Arbeitspunkt des Modells)",
       "einheit": "mg/dL",
       "normalwert": 550,
       "bereich": {
@@ -477,6 +477,12 @@
         "label": "Niere – Organkontext des proximalen Tubulus"
       }
     ],
-    "regler": "glucose"
+    "regler": "glucose",
+    "materialbindung": {
+      "rueckresorption": [
+        "physiomol2-p05023",
+        "alphafold-p29972"
+      ]
+    }
   }
 }

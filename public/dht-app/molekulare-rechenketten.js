@@ -1,3 +1,4 @@
+import { formatCalculated } from './physiologie-zahlen.js';
 import { appendEinordnungQuellen } from './physiologie-einordnung-quellen.js';
 import { calculate } from './native-rechenketten.js';
 import { openMolecular } from './molekular/ansicht.js';
@@ -57,6 +58,7 @@ function element(tag, value) {
 
 function sourceLink(source) {
   const link = element('a', source.werk + ' · ' + source.fundstelle);
+  link.dataset.hilfe = 'quelle';
   link.href = source.url;
   link.target = '_blank';
   link.rel = 'noopener';
@@ -70,7 +72,9 @@ export function mountMolekulareRechenkette(panel, model, openStructure) {
   const values = Object.fromEntries(chain.messwerte.map(row => [row.id, row.beispiel]));
   const details = element('details');
   details.open = true;
-  details.append(element('summary', chain.label), element('p', chain.einordnung));
+  const summary = element('summary', chain.label);
+  summary.dataset.hilfe = 'aufklappen';
+  details.append(summary, element('p', chain.einordnung));
   appendEinordnungQuellen(details, chain.einordnung_quellen);
 
   const steps = element('ol');
@@ -90,8 +94,10 @@ export function mountMolekulareRechenkette(panel, model, openStructure) {
       const { id, einheit, bereich } = row;
       const value = element(label === 'Ergebnisse' ? 'output' : 'span');
       readings.set(id, value);
-      const min = number.format(bereich.min);
-      const span = (bereich.max === bereich.min ? min : min + '–' + number.format(bereich.max))
+      const format = label === 'Ergebnisse'
+        ? point => formatCalculated(point, chain, id) : point => number.format(point);
+      const min = format(bereich.min);
+      const span = (bereich.max === bereich.min ? min : min + '–' + format(bereich.max))
         + (einheit === '1' ? '' : ' ' + einheit);
       const term = element('dt', row.label);
       const description = element('dd');
@@ -99,6 +105,7 @@ export function mountMolekulareRechenkette(panel, model, openStructure) {
         + ' · ' + bereich.bezug + ' · ', sourceLink(row.quelle));
       if (chain.regler === id) {
         const input = element('input');
+        input.dataset.hilfe = 'rechnung-wert';
         input.type = 'range';
         input.setAttribute('aria-label', row.label);
         Object.assign(input, { min: bereich.min, max: bereich.max, value: values[id], step: 'any' });
@@ -118,6 +125,7 @@ export function mountMolekulareRechenkette(panel, model, openStructure) {
   for (const cell of chain.zellbezug) {
     const item = element('li');
     const button = element('button', cell.label + ' · ' + cell.molekuele.join(', '));
+    button.dataset.hilfe = 'molekular-zelle';
     button.type = 'button';
     button.addEventListener('click', () => openMolecular(button, cell.paket, cell.zelltyp, 'Moleküle'));
     item.append(button, ' · ' + cell.rolle);
@@ -126,6 +134,7 @@ export function mountMolekulareRechenkette(panel, model, openStructure) {
   for (const structure of chain.strukturverweise) {
     const item = element('li');
     const button = element('button', structure.label + ' · ' + structure.ta2);
+    button.dataset.hilfe = 'struktur-3d';
     button.type = 'button';
     button.addEventListener('click', () => openStructure([structure.ziel]));
     item.append(button);
@@ -139,7 +148,9 @@ export function mountMolekulareRechenkette(panel, model, openStructure) {
     for (const row of chain.ergebnisse) {
       const value = computed[row.id];
       const outside = row.bereich.art === 'norm' && (value < row.bereich.min || value > row.bereich.max);
-      readings.get(row.id).textContent = reading(value, row.einheit)
+      const output = readings.get(row.id);
+      output.dataset.physioCalculated = '';
+      output.textContent = formatCalculated(value, chain, row.id) + (row.einheit === '1' ? '' : ' ' + row.einheit)
         + (outside ? ' · außerhalb des Referenzintervalls' : '');
     }
     if (chain.zeitkurve) {

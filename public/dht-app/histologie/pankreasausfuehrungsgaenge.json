@@ -1,0 +1,83 @@
+{
+  "id": "pankreasausfuehrungsgaenge",
+  "titel": "Pankreasausführungsgänge",
+  "grundgewebe": "epithel",
+  "bauplan": [
+    "Kleine intralobuläre Gänge sind niedrig kubisch ausgekleidet. Größere Gänge haben höheres Epithel und eine bindegewebige Wand. Der Schnitt zeigt kleine Gänge im exokrinen Pankreas. Der MRCP-Messwert gehört zum Hauptgang."
+  ],
+  "organe": [
+    {
+      "name": "Bauchspeicheldrüsengang",
+      "id": "TA2:3129:M",
+      "katalogIds": [
+        "TA2:3129:M"
+      ]
+    },
+    {
+      "name": "Pankreasnebengang",
+      "id": "TA2:3131:M",
+      "katalogIds": [
+        "TA2:3131:M"
+      ]
+    },
+    {
+      "name": "Ductus pancreaticus accessorius",
+      "id": "female:node:515",
+      "katalogIds": [
+        "female:node:515"
+      ]
+    },
+    {
+      "name": "Ventral pancreatic duct",
+      "id": "female:node:517",
+      "katalogIds": [
+        "female:node:517"
+      ]
+    }
+  ],
+  "zellen": [],
+  "praeparate": [
+    {
+      "id": "pankreas-exokrin-he",
+      "sha256": "535b6075d3aa04987743932d03a6e60d1ddcbfe6c8a6597f3700e19ed254ba3f"
+    }
+  ],
+  "kennzahlen": [
+    {
+      "name": "Obere Referenzgrenze des Hauptgangdurchmessers in der MRCP (unter 65 Jahre)",
+      "einheit": "mm",
+      "wert": 3,
+      "bereich": {
+        "min": 3,
+        "max": 3,
+        "typ": "Gerundetes 95. Perzentil der jeweiligen Altersgruppe"
+      },
+      "quelle": {
+        "werk": "Beyer et al. (2023), Age-dependent reference values for the diameter of the common bile duct and pancreatic duct on MRCP",
+        "fundstelle": "Abstract, Ergebnisse der Quantilregression, 774 gesunde Personen mit Messung des Pankreasgangs insgesamt",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36828626/",
+        "abruf": "2026-12-24"
+      }
+    },
+    {
+      "name": "Obere Referenzgrenze des Hauptgangdurchmessers in der MRCP (ab 65 Jahren)",
+      "einheit": "mm",
+      "wert": 4,
+      "bereich": {
+        "min": 4,
+        "max": 4,
+        "typ": "Gerundetes 95. Perzentil der jeweiligen Altersgruppe"
+      },
+      "quelle": {
+        "werk": "Beyer et al. (2023), Age-dependent reference values for the diameter of the common bile duct and pancreatic duct on MRCP",
+        "fundstelle": "Abstract, Ergebnisse der Quantilregression, 774 gesunde Personen mit Messung des Pankreasgangs insgesamt",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36828626/",
+        "abruf": "2026-12-24"
+      }
+    }
+  ],
+  "beziehung": {
+    "art": null,
+    "begruendung": "Messwerte für Neben- und ventralen Gang sowie Epithelhöhen fehlen."
+  }
+}
