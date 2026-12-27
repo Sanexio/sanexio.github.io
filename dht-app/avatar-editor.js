@@ -1,16 +1,33 @@
-import {avatarAge, avatarPresets, hairNames, profileFrom, sliderValue, sliders} from './avatar-profile.js';
+import {avatarAge, avatarPresets, hairNames, profileFrom, setReferenceImage, sliderValue, sliders} from './avatar-profile.js';
 import {avatarCards} from './avatar-gallery.js';
 
-export function mountAvatarEditor({variants, current, canvas, preview, begin, finish}) {
+export function mountAvatarEditor({variants, current, preview, begin, finish}) {
   const dialog = document.querySelector('#avatar-editor');
   const form = dialog.querySelector('form');
   const gallery = dialog.querySelector('#avatar-gallery');
   const settings = dialog.querySelector('#avatar-controls');
   const image = dialog.querySelector('canvas');
   const detail = dialog.querySelector('#avatar-head-preview');
+  const comparison = document.createElement('div');
+  comparison.className = 'avatar-comparison';
+  const reference = document.createElement('img');
+  reference.className = 'avatar-reference';
+  reference.hidden = true;
+  image.before(comparison);
+  const referenceFrame = document.createElement('figure');
+  const caption = document.createElement('figcaption');
+  caption.textContent = 'Vorlage';
+  referenceFrame.append(reference, caption);
+  comparison.append(referenceFrame, image);
+  detail.height = detail.width * .75;
   const headFrame = detail.getContext('2d');
   const progress = dialog.querySelector('[role=status]');
   const frame = image.getContext('2d');
+  const limits = document.createElement('p');
+  limits.id = 'avatar-portrait-limits';
+  limits.setAttribute('aria-live', 'polite');
+  limits.hidden = true;
+  detail.after(limits);
   const filters = dialog.querySelector('#avatar-filters');
   const count = dialog.querySelector('#avatar-results');
   const descriptions = {
@@ -19,7 +36,7 @@ export function mountAvatarEditor({variants, current, canvas, preview, begin, fi
     fat: 'Wenig bis mehr sichtbares Unterhautfett',
     fatDistribution: 'Hüfte und Oberschenkel bis Bauch',
     muscle: 'Weniger bis stärker ausgeprägte Konturen',
-    age: 'Kopfanteil, Beinlänge und Hautmerkmale',
+    age: 'Beinlänge und Körperkontur',
     expression: 'Feminin bis maskulin',
     skin: 'Helle bis dunkle Pigmentierung',
     hairColor: 'Dunkel bis hell',
@@ -31,6 +48,8 @@ export function mountAvatarEditor({variants, current, canvas, preview, begin, fi
   let baseline, galleryMessage = '';
   let rendering = false;
   const tiles = new Map();
+  const portraitLimits = new Map();
+  const references = new Map();
   const presets = avatarPresets(variants);
   const templates = document.createElement('fieldset');
   const templateLegend = document.createElement('legend');
@@ -57,6 +76,7 @@ export function mountAvatarEditor({variants, current, canvas, preview, begin, fi
     const profile = profileFrom(preset);
     const row = document.createElement('label');
     const choice = document.createElement('input');
+    choice.dataset.hilfe = 'avatar-vorlage';
     choice.type = 'radio';
     choice.name = 'avatarTemplate';
     choice.value = preset.id;
@@ -79,12 +99,15 @@ export function mountAvatarEditor({variants, current, canvas, preview, begin, fi
   }
 
   const select = document.createElement('select');
+  select.dataset.hilfe = 'avatar-frisur';
   select.name = 'hair';
   for (const [id, name] of Object.entries(hairNames)) select.add(new Option(name, id));
 
-  for (const [key,label] of sliders) {
+  const visibleSliders = sliders.filter(([key]) => !['face', 'expression'].includes(key));
+  for (const [key,label] of visibleSliders) {
     const row = document.createElement('label');
     const input = document.createElement('input');
+    input.dataset.hilfe = 'avatar-regler';
     const value = document.createElement('output');
     input.type = 'range'; input.name = key; input.min = 0; input.max = 1; input.step = .01;
     row.append(label, value, input);
@@ -122,7 +145,7 @@ export function mountAvatarEditor({variants, current, canvas, preview, begin, fi
     schedule();
   }
   function updateValues() {
-    for (const [key] of sliders) {
+    for (const [key] of visibleSliders) {
       const input = form.elements[key];
       input.value = draft[key];
       input.disabled = draft.density === 0 && ['hairColor', 'curl', 'gray'].includes(key);
@@ -134,6 +157,14 @@ export function mountAvatarEditor({variants, current, canvas, preview, begin, fi
   }
   function update() {
     updateValues();
+    const card = references.get(draft.artworkID);
+    reference.hidden = referenceFrame.hidden = !card;
+    if (card) {
+      setReferenceImage(reference, draft, card.source);
+      reference.alt = `Gewählte Karte – ${card.title}`;
+    } else reference.removeAttribute('src');
+    limits.textContent = portraitLimits.get(draft.artworkID) ?? '';
+    limits.hidden = !limits.textContent;
     for (const choice of templateList.querySelectorAll('input')) {
       choice.checked = !draft.artworkID && choice.value === draft.presetID;
     }
@@ -143,15 +174,17 @@ export function mountAvatarEditor({variants, current, canvas, preview, begin, fi
   }
   function tile({baseline: profile, file, title, source, description, filters}) {
     const button = document.createElement('button');
+    button.dataset.hilfe = 'avatar-karte';
     button.type = 'button';
     Object.assign(button.dataset, filters, {
       avatar: profile.artworkID, avatarFile: file,
       search: [title, description].join(' ').toLocaleLowerCase('de'),
     });
     const picture = document.createElement('img');
-    picture.loading = 'lazy';
     picture.decoding = 'async';
     picture.alt = '';
+    picture.width = 200;
+    picture.height = 300;
     picture.src = source;
     const label = document.createElement('strong');
     label.textContent = title;
@@ -185,18 +218,36 @@ export function mountAvatarEditor({variants, current, canvas, preview, begin, fi
     filterGallery();
     try {
       const cards = await avatarCards(presets, preset);
+      const prepared = await Promise.all(cards.map(async card => {
+        const button = tile(card);
+        const picture = button.querySelector('img');
+        try {
+          await picture.decode();
+          return {card, button, picture};
+        } catch {
+          return null;
+        }
+      }));
       if (request !== galleryRequest || !dialog.open) return;
       const focusedFile = document.activeElement?.dataset.avatarFile;
       tiles.clear();
-      gallery.replaceChildren(gallery.querySelector('legend'));
-      for (const card of cards) {
-        const button = tile(card);
+      portraitLimits.clear();
+      references.clear();
+      const portraits = document.createDocumentFragment();
+      for (const ready of prepared) {
+        if (!ready) continue;
+        const {card, button, picture} = ready;
+        picture.classList.add('loaded');
         tiles.set(card.file, button);
-        gallery.append(button);
+        references.set(card.baseline.artworkID, card);
+        portraitLimits.set(card.baseline.artworkID, card.nichtDargestellt);
+        portraits.append(button);
       }
+      gallery.replaceChildren(gallery.querySelector('legend'), portraits);
       const selected = cards.find(card => card.baseline.artworkID === draft.artworkID);
       if (selected) baseline = selected.baseline;
-      galleryMessage = cards.length ? '' : 'Im Figurenordner wurden keine Porträts gefunden.';
+      galleryMessage = !cards.length ? 'Im Figurenordner wurden keine Porträts gefunden.'
+        : tiles.size < cards.length ? `${cards.length - tiles.size} Porträts konnten nicht geladen werden.` : '';
       filterGallery();
       update();
       if (focusedFile) tiles.get(focusedFile)?.focus();
@@ -233,14 +284,28 @@ export function mountAvatarEditor({variants, current, canvas, preview, begin, fi
     }
   }
   function mirror(head) {
+    const canvas = head.source;
     const sourceWidth = Math.min(canvas.width, canvas.height * image.width / image.height);
     const sourceHeight = Math.min(canvas.height, canvas.width * image.height / image.width);
+    image.dataset.pixelsPerMetre = head.pixelsPerMetre * image.height / sourceHeight;
+    image.dataset.chinY = (head.chinY - (canvas.height - sourceHeight) / 2) / sourceHeight;
+    image.dataset.bodyGuides = JSON.stringify(head.guides.map(([x, y]) => [
+      (x - (canvas.width - sourceWidth) / 2) / sourceWidth,
+      (y - (canvas.height - sourceHeight) / 2) / sourceHeight,
+    ]));
     frame.clearRect(0, 0, image.width, image.height);
+    frame.imageSmoothingQuality = 'high';
     frame.drawImage(canvas, (canvas.width - sourceWidth) / 2, (canvas.height - sourceHeight) / 2,
       sourceWidth, sourceHeight, 0, 0, image.width, image.height);
     const width = Math.max(head.width, head.height * detail.width / detail.height);
     const height = width * detail.height / detail.width;
+    detail.dataset.bodyProjection = JSON.stringify([
+      (head.x - width / 2 - (canvas.width - sourceWidth) / 2) * image.width / sourceWidth,
+      (head.y - height / 2 - (canvas.height - sourceHeight) / 2) * image.height / sourceHeight,
+      width * image.width / sourceWidth, height * image.height / sourceHeight,
+    ]);
     headFrame.clearRect(0, 0, detail.width, detail.height);
+    headFrame.imageSmoothingQuality = 'high';
     headFrame.drawImage(canvas, head.x - width / 2, head.y - height / 2, width, height,
       0, 0, detail.width, detail.height);
   }

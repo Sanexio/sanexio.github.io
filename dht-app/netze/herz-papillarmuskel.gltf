@@ -1,0 +1,80 @@
+{
+  "asset": {
+    "version": "2.0",
+    "copyright": "BodyParts3D, DBCLS, CC BY-SA 2.1 JP (release 3.0 mirror)"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "Posterior papillary muscle of left ventricle",
+      "extras": {
+        "fma_id": "FMA7266",
+        "kind": "papillary",
+        "label": "Posteromedialer Papillarmuskel"
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1
+        }
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 46848,
+      "uri": "herz-papillarmuskel.bin"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 23436,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23436,
+      "byteLength": 23412,
+      "target": 34963
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "count": 1953,
+      "componentType": 5126,
+      "type": "VEC3",
+      "min": [
+        0.0464387945830822,
+        1.1882739067077637,
+        0.10468790680170059
+      ],
+      "max": [
+        0.07494799792766571,
+        1.21833336353302,
+        0.1470644325017929
+      ]
+    },
+    {
+      "bufferView": 1,
+      "count": 11706,
+      "componentType": 5123,
+      "type": "SCALAR"
+    }
+  ]
+}

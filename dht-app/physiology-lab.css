@@ -168,3 +168,95 @@
 .physio-animation-bilder figcaption { font-size: .85rem; }
 .physio-animation-bilder canvas { display: block; border-radius: .35rem; }
 .physio-animation details { margin-top: .65rem; }
+
+.physio-mechanismus {
+  box-sizing: border-box;
+  width: 100%;
+  margin-block: .85rem;
+  padding: .8rem;
+  border: 1px solid #9bb9c3;
+  border-radius: .75rem;
+  background: #f3f9fa;
+  color: #16394c;
+}
+.physio-mechanismus h4 { margin: 0 0 .45rem; }
+.physio-mechanismus select { max-width: 100%; }
+.physio-mechanismus dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .5rem;
+  margin-block: .55rem;
+}
+@media (max-width: 600px) {
+  .physio-mechanismus dl { grid-template-columns: minmax(0, 1fr); }
+}
+.physio-mechanismus dl > div {
+  padding: .5rem;
+  background: white;
+  border-radius: .45rem;
+  min-width: 0;
+}
+.physio-mechanismus dt { font-weight: bold; }
+.physio-mechanismus dd { margin: .2rem 0 0; }
+.physio-mechanismus small { display: block; overflow-wrap: anywhere; }
+.physio-mechanismus button, .physio-zoom-dialog > button { min-height: 44px; }
+.physio-zoom-dialog {
+  box-sizing: border-box;
+  width: min(94vw, 820px);
+  max-width: none;
+  padding: .6rem;
+  border: 1px solid #9bb9c3;
+  border-radius: .75rem;
+  color: #16394c;
+  background: #f3f9fa;
+}
+.physio-zoom-dialog::backdrop { background: #102b40a0; }
+.physio-zoom-dialog > button { margin-bottom: .4rem; }
+
+.physio-medien {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  display: grid;
+  gap: .75rem;
+}
+.physio-medien figure {
+  min-width: 0;
+  margin: 0;
+}
+.physio-medien video,
+.physio-medien img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.physio-medien video {
+  width: min(100%, 28rem);
+}
+.physio-medien figcaption {
+  margin-block-start: .35rem;
+  overflow-wrap: anywhere;
+}
+.physio-schnittbild {
+  display: grid;
+  justify-items: start;
+  gap: .3rem;
+  max-width: 100%;
+  white-space: normal;
+}
+.physio-schnittbild img {
+  width: min(100%, 13rem);
+}
+.physio-schnittdialog {
+  box-sizing: border-box;
+  max-width: min(95vw, 65rem);
+  max-height: 95dvh;
+}
+.physio-schnittdialog::backdrop {
+  background: #0a1626aa;
+}
+.physio-schnittdialog img {
+  max-height: 73dvh;
+  object-fit: contain;
+  margin-block-start: .5rem;
+}

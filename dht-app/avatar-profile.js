@@ -1,3 +1,7 @@
+import {avatarHeadField} from './appearance/avatar-head.js';
+import {radialBodyField} from './appearance/avatar-body.js';
+
+// The saved format retains the legacy face value.
 export const sliders = [
   ['height', 'Körperhöhe'], ['build', 'Körperbau'], ['shoulders', 'Schulterbreite'],
   ['hips', 'Hüftbreite'], ['face', 'Gesichtsform'], ['skin', 'Hautton'],
@@ -13,6 +17,8 @@ const childhood = profile => unit((18 - avatarAge(profile)) / 13);
 export function avatarHeight(profile) {
   const child = childhood(profile);
   const low = 145 - 45 * child, high = 205 - 75 * child;
+  if (profile.bodyShape === 'shortLimbs') return 97 + 16 * profile.height;
+  if (profile.bodyShape === 'tall') return 185 + 30 * profile.height;
   return low + (high - low) * profile.height;
 }
 
@@ -23,6 +29,8 @@ export function sliderValue(key, profile) {
 }
 
 export const hairNames = {
+  curls: 'Offene Locken', ponytail: 'Pferdeschwanz', medium: 'Mittellang', long: 'Lang und offen', bun: 'Dutt', afro: 'Afro / voluminös',
+  braids: 'Lange Zöpfe / Rasta', hijab: 'Hijab', turban: 'Turban',
   short: 'Kurz', side: 'Seitenscheitel', crop: 'Sehr kurz', receding: 'Hoher Haaransatz', bald: 'Glatze',
 };
 
@@ -99,9 +107,12 @@ const morphPresets = [
 const femalePresetIDs = new Set([...femalePresets, ...morphPresets]
   .filter(preset => preset.female).map(preset => preset.id));
 
+// Startwerte aus der kalibrierten Farbpalette in AvatarKit/bildmerkmale.json.
+const portraitSkin = {atlas: 0.03, milan: 0.02, noah: 0.67, leon: 0.5, viktor: 0.35, oskar: 0.01};
+
 export function avatarPresets(variants) {
   return variants.map((figure, i) => ({...figure, defaults: [
-    [.40,.69,.27,.57,.48,.74][i], (figure.ageStyle - 18) / 57, [.44,.67,.22,.39,.52,.75][i],
+    portraitSkin[figure.id] ?? .5, (figure.ageStyle - 18) / 57, [.44,.67,.22,.39,.52,.75][i],
     [.32,.73,.13,.42,.51,.63][i],
   ]})).concat(femalePresets, morphPresets);
 }
@@ -122,7 +133,7 @@ export function profileFrom(preset, artworkID) {
   const {skin, age, build, face, ...morph} = Array.isArray(preset.defaults)
     ? legacyDefaults(preset.defaults, artworkID) : preset.defaults;
   const profile = {presetID: preset.id, height: .5, build, shoulders: .5, hips: .5,
-    face, skin, hair: preset.hair, hairColor: .4, eyes: .48, beard: 0, age};
+    face, skin, skinPalette: 2, hair: preset.hair, hairColor: .4, eyes: .48, beard: 0, age};
   if (artworkID) profile.artworkID = artworkID;
   return {...profile, ...addedDefaults(profile, preset), ...morph};
 }
@@ -147,6 +158,9 @@ export function parseProfile(saved, presets) {
       !sliders.slice(0, 10).every(([key]) => valid(key)) ||
       (value.artworkID !== undefined && (typeof value.artworkID !== 'string' ||
         !/^[^/\\\u0000-\u001f]{1,255}$/u.test(value.artworkID)))) return undefined;
+    const projection = value.portraitProjection;
+    if (projection && (typeof projection.file !== 'string' || !Array.isArray(projection.uv)
+      || projection.uv.length !== 4 || !projection.uv.every(Number.isFinite))) delete value.portraitProjection;
     if (legacy) {
       value.age = (13 + value.age * 57) / 80;
       value.height = (12.5 + 35 * value.height) / 60;
@@ -159,71 +173,25 @@ export function parseProfile(saved, presets) {
 export const profileIsFemale = profile => femalePresetIDs.has(profile?.presetID);
 export const avatarScale = profile => profile ? avatarHeight(profile) / 175 : 1;
 
-// A shared, bounded field in atlas coordinates keeps adjacent surfaces aligned.
-export function avatarBodyField(profile) {
-  const child = childhood(profile);
-  const adult = 1 - child;
-  const older = unit((avatarAge(profile) - 45) / 40);
+export function avatarBodyField(profile, crown) {
   const female = profileIsFemale(profile);
-  const expression = profile.expression - (female ? .25 : .75);
-  const fat = (.10 + .62 * profile.fat) * (1 - .25 * child);
-  const sexBias = female ? .06 : .20;
-  const central = unit(.17 + .53 * profile.fatDistribution + sexBias * adult + .14 * older);
-  const contourWeight = .25 + .75 * adult;
-  const muscle = (profile.muscle - .5) * contourWeight;
-  const stature = profile.height - .5;
-  const band = (center, width, value) => {
-    const t = unit(1 - Math.abs(value - center) / width);
-    return t * t * (3 - 2 * t);
-  };
-  return (x, y, z) => {
-    const trunk = band(1.05, .28, y) * band(0, .28, x);
-    const pelvis = band(.87, .22, y) * band(0, .32, x);
-    const shoulder = band(1.34, .18, y) * band(.17, .18, Math.abs(x));
-    const limb = band(.62, .32, y) * band(.11, .13, Math.abs(x));
-    const upperArm = band(1.15, .20, y) * band(.22, .10, Math.abs(x));
-    const jaw = band(1.54, .06, y) * band(.044, .044, Math.abs(x));
-    const breadth = fat * (.32 * central * trunk + .28 * (1 - central) * (pelvis + limb))
-      + muscle * (.28 * shoulder + .32 * limb + .30 * upperArm)
-      + contourWeight * expression * (.21 * shoulder - .16 * pelvis + .10 * jaw);
-    const depth = fat * (.65 * central * trunk + .44 * (1 - central) * pelvis)
-      + muscle * (.30 * shoulder + .24 * limb + .30 * upperArm);
-    const head = unit((y - 1.43) / .16);
-    const leg = unit(y / .88), trunkLength = unit((y - .88) / .58);
-    const distalArm = band(.87, .31, y) * band(.26, .10, Math.abs(x));
-    const proportions = (leg - trunkLength) * (.028 * stature - .13 * child)
-      + child * (Math.max(0, y - 1.46) * .14 + .058 * distalArm);
-    const chest = female
-      ? child * .65 * band(1.23, .17, y) * band(0, .23, x) * Math.max(0, z - .05)
-      : 0;
-    return [
-      x * (1 + breadth + child * (.14 * head - .12 * shoulder)),
-      y + proportions,
-      z * (1 + depth + child * .11 * head) - chest,
-    ];
-  };
+  const child = childhood(profile);
+  return avatarHeadField(profile, female, child, radialBodyField(profile, female, child), crown);
 }
-export function shellPoint(x, y, z, profile, female = false) {
-  const band = (center, radius, value) => {
-    const t = Math.max(0, 1 - Math.abs((value - center) / radius));
-    return t * t * (3 - 2 * t);
-  };
-  const smooth = (low, high, value) => {
-    const t = Math.min(1, Math.max(0, (value - low) / (high - low)));
-    return t * t * (3 - 2 * t);
-  };
-  const ax = Math.abs(x);
-  const torso = band(1.105, .17, y) * (1 - smooth(.153,.174,ax));
-  const shoulder = band(1.335, .105, y) * band(.155, .20, ax);
-  const hip = Math.max(band(.95, .035, y), band(.64, .10, y)) * band(.115, .12, ax);
-  const jawMask = female ? smooth(.023,.037,ax)*smooth(.062,.084,z) : 1;
-  const jaw = band(1.522, .045, y)*band(.046, .05, ax)*jawMask;
-  const chest = smooth(1.12,1.16,y) * (1-smooth(1.41,1.45,y)) * (1-smooth(.17,.22,ax));
-  const waist = smooth(.75,.78,y) * (1-smooth(.955,.982,y)) * (1-smooth(.215,.25,ax));
-  const guard = female ? (1-Math.max(chest,waist))*smooth(.013,.05,z) : 1;
-  const width = guard * (profile.build * torso * .045 + profile.shoulders * shoulder * .075 + profile.hips * hip * .07)
-    + profile.face * jaw * .07;
-  return [x * (1 + width), y, z * (1 + guard * profile.build * torso * .06)];
+
+export function referenceURL(profile) {
+  const file = profile?.referenceFile ?? profile?.portraitFace ?? profile?.artworkID;
+  return typeof file === 'string' && /^[a-z0-9-]+\.(png|webp)$/i.test(file)
+    ? new URL(encodeURIComponent(file), packURL) : null;
+}
+
+export function setReferenceImage(image, profile, source = referenceURL(profile)) {
+  if (source) image.src = source;
+  else image.removeAttribute('src');
+  const crop = profile?.referenceCrop;
+  image.style.objectViewBox = Array.isArray(crop) && crop.length === 4 &&
+    crop.every(value => Number.isFinite(value) && value >= 0 && value <= 1)
+    ? `inset(${crop.map(value => value * 100 + '%').join(' ')})` : '';
 }
 
 export const packURL = new URL('./appearance/AvatarKit/', import.meta.url);

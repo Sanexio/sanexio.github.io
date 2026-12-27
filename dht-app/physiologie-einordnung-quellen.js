@@ -20,6 +20,7 @@ export function appendEinordnungQuellen(parent, sources) {
       const parsed = URL.canParse(address) ? new URL(address) : null;
       if (parsed?.protocol === 'https:' || parsed?.protocol === 'http:') {
         const link = document.createElement('a');
+        link.dataset.hilfe = 'quelle';
         link.textContent = address;
         link.href = parsed.href;
         link.target = '_blank';

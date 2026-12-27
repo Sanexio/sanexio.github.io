@@ -31,3 +31,15 @@ mit dem Abrufmanifest geprüften ISA-Konvertierung vom 24.12.2026.
 Sie übernehmen die GLB-Dateien unverändert aus diesem Lauf. Die App
 färbt die Herzteilnetze nach Strukturtyp. Die ältere Archivkopie wurde
 für den Vergleich von Quellköpfen und Geometrie gelesen.
+
+### Weibliche Ebenenergänzung (DHT247FRAUVOLL1)
+
+Die Dateien `netze/weiblich-*-ergaenzt.glb` enthalten Ausschnitte der
+gleichnamigen DHT-Spendernetze. Die Änderung umfasst eine gemeinsame
+räumliche Registrierung an VH_F- und Hüllenpasspunkten, neu berechnete
+Normalen und eine Auswahl der ergänzenden Teile. Die originale
+Namensnennung und Lizenz der jeweiligen Spenderstruktur gelten auch für
+die Ableitung. Die Strukturzuordnung im DHT-Katalog nennt zusätzlich zu
+BodyParts3D gegebenenfalls Z-Anatomy und dessen Beitragsquellen.
+Siehe [Attribution der Atlasnetze](atlas-attribution.txt),
+[Strukturkatalog](strukturkatalog.txt) und [BodyParts3D](bodyparts3d.html).

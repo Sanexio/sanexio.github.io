@@ -1,5 +1,5 @@
 import { cardiacFrame } from './vitalmodell.js';
-import { arterialPulseSpeed, restingCardiacOutput, restMap } from './physiologie-ruhewerte.js';
+import { restingCardiacOutput, restMap } from './physiologie-ruhewerte.js';
 import { physiologyChart } from './physiologie-diagramm.js';
 import { appendEinordnungQuellen } from './physiologie-einordnung-quellen.js';
 import {
@@ -47,6 +47,7 @@ function mountFlow(panel, model) {
     + 'Die Kennlinie kombiniert die Druckdifferenz mit der Leitfähigkeit eines starren Rohrs bei stationärer laminarer Strömung. ');
   law.append(physiologySource(model.quelle, 'Formel und Radiusbeispiel'));
   const radius = el('input');
+  radius.dataset.hilfe = 'fluss-radius';
   radius.type = 'range';
   radius.min = model.radius.bereich.min;
   radius.max = model.radius.bereich.max;
@@ -76,6 +77,7 @@ function mountFlow(panel, model) {
   radius.addEventListener('input', update);
   update();
   const close = el('button', 'Ansicht schließen');
+  close.dataset.hilfe = 'karte-zu';
   close.type = 'button';
   close.dataset.physioClose = '';
   panel.replaceChildren(title, source);
@@ -101,7 +103,7 @@ export function loadNativeFlow(layer, pulmonary) {
 function arterialMaterial(mesh, data, uniforms, shaderCode, extrema) {
   const material = mesh.material.clone();
   const display = data.vital.flowDisplay.pulseWave;
-  const speed = arterialPulseSpeed;
+  const speed = display.arterialMetresPerSecond;
   const direction = mesh.userData.direction;
   material.emissive.copy(material.color);
   material.emissiveIntensity = display.arterialHighlight;
@@ -139,7 +141,7 @@ export function makeNativeFlow({ binding, data, mode, panel }) {
   const pulse = mode === 'pulswelle' ? mountPulse(panel, model) : null;
   if (pulse && spatialTargets) {
     panel.append(physiologyElement('p', 'Arterielle Druckwelle im Atlas · Lehrwert ' +
-      arterialPulseSpeed + ' m/s'));
+      data.vital.flowDisplay.pulseWave.arterialMetresPerSecond + ' m/s'));
   }
   if (mode === 'gefaessfluss') mountFlow(panel, data.phys1.flow);
 

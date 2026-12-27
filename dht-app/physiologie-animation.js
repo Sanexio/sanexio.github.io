@@ -11,7 +11,7 @@ function element(tag, text = '') {
   return node;
 }
 
-export function mountPhysiologyAnimation(panel, clip) {
+export function mountPhysiologyAnimation(panel, clip, onPhase) {
   const { phasen, zeit } = clip;
   const start = zeit?.von ?? 0;
   const end = zeit?.bis ?? phasen.length;
@@ -22,13 +22,16 @@ export function mountPhysiologyAnimation(panel, clip) {
   const controls = element('div');
   controls.className = 'gruppe';
   const play = element('button', 'Abspielen');
+  play.dataset.hilfe = 'physio-pause';
   play.type = 'button';
   const select = element('select');
+  select.dataset.hilfe = 'animation-schritt';
   for (const [index, phase] of phasen.entries()) select.append(new Option(phase.name, index));
   const phaseSelector = element('label', 'Phase ');
   phaseSelector.append(select);
   controls.append(play, phaseSelector);
   const seek = element('input');
+  seek.dataset.hilfe = 'animation-zeit';
   seek.type = 'range';
   seek.min = start;
   seek.max = end;
@@ -60,6 +63,7 @@ export function mountPhysiologyAnimation(panel, clip) {
   for (const source of clip.quellen) {
     const item = element('li');
     const link = element('a', source.werk + ' · ' + source.fundstelle);
+    link.dataset.hilfe = 'quelle';
     link.href = source.url;
     link.target = '_blank';
     link.rel = 'noopener';
@@ -67,7 +71,9 @@ export function mountPhysiologyAnimation(panel, clip) {
     sources.append(item);
   }
   const notes = element('details');
-  notes.append(element('summary', 'Quellen zum Ablauf'), sources);
+  const summary = element('summary', 'Quellen zum Ablauf');
+  summary.dataset.hilfe = 'aufklappen';
+  notes.append(summary, sources);
   section.append(notes);
   const heading = panel.querySelector('h3');
   if (heading) heading.after(section);
@@ -81,6 +87,7 @@ export function mountPhysiologyAnimation(panel, clip) {
     if (activePhase !== index) {
       activePhase = index;
       select.selectedIndex = index;
+      onPhase?.(phase.name);
       description.textContent = [phase.zeitfenster, phase.text].filter(Boolean).join(' · ');
     }
     seek.value = time;
@@ -107,12 +114,12 @@ export function mountPhysiologyAnimation(panel, clip) {
     if (time < end) request = requestAnimationFrame(tick);
     else pause();
   }
-  play.addEventListener('click', () => {
-    if (request !== null) return pause();
+  function playFromCurrent() {
     if (time === end) time = start;
     play.textContent = 'Pausieren';
     request = requestAnimationFrame(tick);
-  });
+  }
+  play.addEventListener('click', () => request !== null ? pause() : playFromCurrent());
   select.addEventListener('change', () => {
     time = phaseStart(select.selectedIndex);
     pause();
@@ -124,8 +131,19 @@ export function mountPhysiologyAnimation(panel, clip) {
     render();
   });
   render();
-  return () => {
+  const close = () => {
     pause();
     section.remove();
   };
+  close.suspend = () => {
+    if (request === null) return undefined;
+    pause();
+    return playFromCurrent;
+  };
+  close.selectPhase = index => {
+    if (index < 0 || index >= phasen.length) return;
+    select.selectedIndex = index;
+    select.dispatchEvent(new Event('change'));
+  };
+  return close;
 }

@@ -1,5 +1,7 @@
 import * as THREE from 'three';
 import { createCavityScene } from './cardiac-cavity-scene.js';
+import { createHeartSection, loadHeartInterior, heartSectionRegistration } from './herz-schnitt.js';
+import { heartMotion } from './herz-schlag.js';
 import { cardiacFrame } from './vitalmodell.js';
 
 const valveLabels = {
@@ -38,8 +40,18 @@ function loadSource() {
 }
 
 export async function nativeHeartDisplay(layer, rates, selection, panel) {
+  if (!selection.querySelector('[value="outer"]')) selection.prepend(new Option('Schlagendes Herz', 'outer'));
+  selection.value = 'outer';
   const [config, buffer, json] = await loadSource();
-  const cavity = await createCavityScene(json, layer);
+  const cavityLayer = new THREE.Group();
+  layer.add(cavityLayer);
+  let cavity;
+  try {
+    cavity = await createCavityScene(json, cavityLayer);
+  } catch (error) {
+    cavityLayer.removeFromParent();
+    throw error;
+  }
   const leaflets = config.valves.map(row => {
     const index = new Uint32Array(buffer, row.indices[0], row.indices[1]);
     const rest = new Float32Array(buffer, row.positions[0], 3 * row.positions[1]);
@@ -56,41 +68,54 @@ export async function nativeHeartDisplay(layer, rates, selection, panel) {
     mesh.userData.label = labelFor(row.name);
     layer.add(mesh);
     return {
-      row, mesh, rest, normals, position, normal,
+      row, mesh, rest, position,
       pivot: new THREE.Vector3().fromArray(row.hinge),
       axis: new THREE.Vector3().fromArray(row.axis).normalize(),
     };
   });
 
-  const bounds = new THREE.Box3().setFromObject(layer).union(cavity.bounds);
+  const bounds = cavity.bounds.clone().union(new THREE.Box3().setFromObject(layer));
+  const { beat, sectionPanel, body, femaleBounds } = await panel.mountHeart(layer, config);
+  const registration = femaleBounds && heartSectionRegistration(beat.bounds, femaleBounds);
+  bounds.union(beat.bounds);
+  if (registration) {
+    for (const object of [cavityLayer, beat.group, ...leaflets.map(({ mesh }) => mesh)]) {
+      object.scale.setScalar(registration.scale);
+      object.position.copy(registration.shift);
+    }
+    bounds.min.multiplyScalar(registration.scale).add(registration.shift);
+    bounds.max.multiplyScalar(registration.scale).add(registration.shift);
+  }
+  let section;
+  let closed = false;
+  loadHeartInterior(config).then(interior => {
+    if (!closed) section = createHeartSection(sectionPanel, beat, interior, body, layer, registration);
+  }).catch(error => console.error(error));
   const p = new THREE.Vector3();
-  const n = new THREE.Vector3();
-  const plane = new THREE.Vector4();
+  const q = new THREE.Vector3();
   const rotation = new THREE.Quaternion();
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  for (const leaflet of leaflets) {
+    const { row, pivot, axis, rest, position } = leaflet;
+    leaflet.poses = [0, 1].map(open => {
+      rotation.setFromAxisAngle(axis, (open - row.referenceOpen) * row.angleRadians);
+      return Array.from({ length: position.count }, (_, i) => {
+        p.fromArray(rest, 3 * i).sub(pivot).applyQuaternion(rotation).add(pivot);
+        return beat.field.prepare(p);
+      });
+    });
+  }
   let lastCycle;
 
-  function moveLeaflets(cycle) {
-    const { origin, matrix, normal: normalMatrix } = cavity.projective;
-    for (const { row, mesh, rest, normals, position, normal, pivot, axis } of leaflets) {
-      const semilunar = row.class_ === 'SL';
-      const open = semilunar ? cycle.sl : cycle.av;
-      const left = row.name.toLowerCase().includes('left');
-      const maximum = left ? 120 : 130;
-      const volume = cycle.volumes[left ? 'LV' : 'RV'];
-      const depletion = Math.max(0, (maximum - volume) / maximum);
-      const descent = semilunar ? 0 : (config.apexY - row.center[1]) * .28 * depletion;
-      rotation.setFromAxisAngle(axis, (open - row.referenceOpen) * row.angleRadians);
+  function moveLeaflets(cycle, motion) {
+    for (const { row, mesh, position, poses } of leaflets) {
+      const open = row.class_ === 'SL' ? cycle.sl : cycle.av;
       for (let i = 0; i < position.count; i++) {
-        p.fromArray(rest, 3 * i).sub(pivot).applyQuaternion(rotation).add(pivot).sub(origin.value);
-        p.y += descent;
-        n.fromArray(normals, 3 * i).applyQuaternion(rotation);
-        plane.set(n.x, n.y, n.z, -n.dot(p)).applyMatrix4(normalMatrix.value);
-        n.set(plane.x, plane.y, plane.z).normalize();
-        p.applyMatrix4(matrix.value).add(origin.value);
-        position.setXYZ(i, p.x, p.y, p.z);
-        normal.setXYZ(i, n.x, n.y, n.z);
+        beat.field.deform(poses[Number(open)][i], motion, q);
+        position.setXYZ(i, q.x, q.y, q.z);
       }
-      position.needsUpdate = normal.needsUpdate = true;
+      position.needsUpdate = true;
+      mesh.geometry.computeVertexNormals();
       mesh.material.color.set(open ? 0xe9a64a : 0xece1cb);
     }
   }
@@ -98,22 +123,34 @@ export async function nativeHeartDisplay(layer, rates, selection, panel) {
   return {
     targets: 4 + leaflets.length,
     bounds,
+    renderSection: renderer => section?.render(renderer),
     update(frame) {
-      const sample = cardiacFrame(rates, frame.heartRate, frame.heartPhase);
-      const cycle = { ...sample, volumes: sample.teachingVolumes };
+      const sample = cardiacFrame(rates, frame.heartRate, reduced.matches ? 0 : frame.heartPhase);
+      const cut = section?.update(sample.bpm);
+      const synchronized = cut
+        ? cardiacFrame(rates, sample.bpm, cut.phase)
+        : sample;
+      const cycle = { ...synchronized, ...cut, volumes: synchronized.teachingVolumes };
       const changed = !lastCycle || cycle.bpm !== lastCycle.bpm || cycle.phase !== lastCycle.phase;
       if (changed) {
         const volumes = cavity.update(cycle, true);
-        moveLeaflets(cycle);
+        const motion = heartMotion(cycle);
+        beat.update(motion);
+        moveLeaflets(cycle, motion);
         panel.update(cycle, volumes);
         lastCycle = cycle;
       }
-      cavity.showSurfaces(selection.value !== 'valves');
-      for (const { mesh } of leaflets) mesh.visible = selection.value !== 'chambers';
+      beat.group.visible = selection.value === 'outer';
+      cavity.showSurfaces(['all', 'chambers'].includes(selection.value));
+      for (const { mesh } of leaflets) mesh.visible = ['all', 'valves'].includes(selection.value);
       return heartCaption(cycle);
     },
     close() {
+      closed = true;
+      section?.close();
+      beat.close();
       cavity.dispose();
+      cavityLayer.removeFromParent();
       for (const { mesh } of leaflets) {
         mesh.removeFromParent();
         mesh.geometry.dispose();
@@ -198,7 +235,7 @@ export function heartPanel(panel) {
       }
       source.hidden = !measured;
       const text = measured
-        ? 'Modellvolumina der Bluträume · AV-Messebene in Gelb. EF LV 60 %, RV 55 %. RV auf gleiches Schlagvolumen kalibriert. Originalphase unbekannt.'
+        ? 'Modellvolumina der Bluträume · AV-Messebene in Gelb. EF LV 60 %, RV 55 %. RV auf gleiches Schlagvolumen kalibriert. Originalphase unbekannt. Wandbewegung als Lehrmodell. Vorhofbewegung schematisch.'
         : 'Schematischer Blutweg und Lehrvolumina.';
       if (description.textContent !== text) description.textContent = text;
     },

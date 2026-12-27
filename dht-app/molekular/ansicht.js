@@ -1,10 +1,9 @@
+import { lexiconParagraph, readLexicon } from '../lexikon-ansicht.js';
 import { renderKinetics, renderCurveComparison, renderCurveConnections } from './kinetik.js';
 import { renderPharmacology } from './pharmakologie.js';
 import { loadCandidate, loadMol9Registry, loadVorarbeitQuestions, questionsFor } from './katalog.js';
 import { sammelbestand } from './sammelbestand.js';
 
-const mol6 = new Set(['thyreozyt', 'prostata-druesenepithelzelle',
-  'ekkrine-schweissdruesen-gangzelle', 'wachstumsfugen-chondrozyt']);
 const curveComparisonEntries = new Set(['leber-hepatozyt', 'ovarialfollikel', 'duenndarm-enterozyt',
   'nebenschilddruese-hauptzelle', 'sinusknoten', 'erythrozyt', 'knochen-umbau', 'pankreas-betazelle']);
 const specimenContexts = {
@@ -35,12 +34,13 @@ function panel(opener) {
   const dialog = element('dialog');
   dialog.className = 'mol-panel';
   dialog.setAttribute('aria-labelledby', 'mol-title');
-  dialog.style.cssText = 'width:min(780px,88vw);max-height:calc(100dvh - 24px);padding:20px;border:1px solid #7998a4;border-radius:12px;background:#f6fbfc;color:#15333f';
+  dialog.style.cssText = 'box-sizing:border-box;width:min(780px,88vw);max-height:calc(100dvh - 24px);overflow:auto;padding:20px;border:1px solid #7998a4;border-radius:12px;background:#f6fbfc;color:#15333f';
   const header = element('header');
   const title = element('h2');
   title.id = 'mol-title';
   title.style.marginBlock = '8px 12px';
   const close = button('Zurück zum Einstieg', () => dialog.close());
+  close.dataset.hilfe = 'karte-zu';
   header.append(close, title);
   const content = element('section');
   dialog.append(header, content);
@@ -55,6 +55,7 @@ function panel(opener) {
 
 function link(text, href) {
   const node = element('a', text);
+  node.dataset.hilfe = 'quelle';
   node.href = href;
   return node;
 }
@@ -133,6 +134,7 @@ export async function openMolecular(opener, candidateID, cellID, initialTab = 'Z
     if (candidate.zelltypen.length > 1) {
       const label = element('label', 'Zelltyp ');
       const select = element('select');
+      select.dataset.hilfe = 'molekular-wahl';
       for (const type of candidate.zelltypen) {
         const option = element('option', type.name);
         option.value = type.id;
@@ -147,6 +149,7 @@ export async function openMolecular(opener, candidateID, cellID, initialTab = 'Z
       actions.append(label);
     }
     function show(tab) {
+      const currentCell = cell;
       title.textContent = tab + ' · ' + cell.name;
       dialog.style.width = tab === 'Kurvenvergleich' ? 'min(1130px,91vw)' : 'min(780px,88vw)';
       content.replaceChildren();
@@ -171,6 +174,11 @@ export async function openMolecular(opener, candidateID, cellID, initialTab = 'Z
           content.append(element('h3', 'Organellen'), organelles);
         }
         if (collected) content.append(renderCollectedSpecimen(collected, cell.name));
+        void readLexicon().then(lexicon => {
+          if (!dialog.open || cell !== currentCell || title.textContent !== 'Zelle · ' + cell.name) return;
+          const article = lexiconParagraph(lexicon.get(`zelle:${cell.id}`));
+          if (article && !content.querySelector('.lexikontext')) content.prepend(article);
+        });
       }
       if (tab === 'Moleküle') {
         const list = element('ul');
@@ -182,7 +190,7 @@ export async function openMolecular(opener, candidateID, cellID, initialTab = 'Z
           const species = date ? `Taxon 9606 · Abruf ${date}` : '';
           const details = [molecule.klasse, molecule.lokalisation, ids, species, molecule.id_hinweis].filter(Boolean).join(' · ');
           item.append(element('strong', molecule.name), document.createTextNode(` · ${details}`));
-          if (molecule.quellen || profile || vorarbeit || gewebepaket || mol6.has(candidateID)) {
+          if (molecule.funktion) {
             item.append(element('div', molecule.funktion));
           }
           if (molecule.quellen || molecule.struktur_url) {
@@ -236,7 +244,9 @@ export async function openMolecular(opener, candidateID, cellID, initialTab = 'Z
       if (tab === 'Lernfragen') {
         for (const { stufe, frage, antwort, beleg } of questions) {
           const question = element('details');
-          question.append(element('summary', `${stufe} · ${frage}`), element('p', antwort), link('Beleg', beleg));
+          const summary = element('summary', `${stufe} · ${frage}`);
+          summary.dataset.hilfe = 'aufklappen';
+          question.append(summary, element('p', antwort), link('Beleg', beleg));
           content.append(question);
         }
       }
@@ -247,6 +257,7 @@ export async function openMolecular(opener, candidateID, cellID, initialTab = 'Z
             ['thyreozyt', 'lunge-typ-ii-pneumozyt', 'erythrozyt', 'mol9/harnblase', 'niere', 'myokard-arbeitszelle', 'pankreas-betazelle'].includes(candidateID)) {
           const label = element('label', 'Modell ');
           const select = element('select');
+          select.dataset.hilfe = 'molekular-wahl';
           select.dataset.molKineticModel = '';
           const labels = { 'w92-chlorid': 'Chlorid · Einzeldrüse', 'w87-natrium': 'Natrium · Hautfläche',
             'uroplakin-pf': 'Uroplakine · Wasserpermeabilität', 'dehnungs-atp': 'ATP · Füllung',
@@ -290,6 +301,7 @@ export async function openMolecular(opener, candidateID, cellID, initialTab = 'Z
       if (tab === 'Kurvenvergleich') {
         const pharmacology = renderPharmacology(element);
         const jump = button('Wirkstoff und Ziel', () => pharmacology.scrollIntoView());
+        jump.dataset.hilfe = 'molekular-wirkstoff';
         content.append(jump, renderCurveComparison(element), renderCurveConnections(element), pharmacology);
       }
       dialog.scrollTop = 0;
@@ -299,7 +311,11 @@ export async function openMolecular(opener, candidateID, cellID, initialTab = 'Z
     if (candidate.kinetik.length) tabs.push('Kinetik');
     if (questions) tabs.push('Lernfragen');
     if (curveComparisonEntries.has(candidateID)) tabs.push('Kurvenvergleich');
-    for (const tab of tabs) actions.append(button(tab, () => show(tab)));
+    for (const tab of tabs) {
+      const tabButton = button(tab, () => show(tab));
+      tabButton.dataset.hilfe = 'molekular-reiter';
+      actions.append(tabButton);
+    }
     show(tabs.includes(initialTab) ? initialTab : 'Zelle');
   } catch (error) {
     content.setAttribute('role', 'alert');

@@ -56,6 +56,7 @@ export function mountComplaints({ stage, figures, selectedFigure, showBody, onCh
       row.dataset.punkt = point.id;
       const label = pointName(point);
       const show = button(label + ' zeigen', () => showBody(point.figure, point));
+      show.dataset.hilfe = 'beschwerde-zeigen';
       const remove = button('Entfernen', () => {
         point.mesh.removeFromParent();
         points.splice(points.indexOf(point), 1);
@@ -63,23 +64,28 @@ export function mountComplaints({ stage, figures, selectedFigure, showBody, onCh
         onChange();
         (list.querySelector('button') || toggle).focus();
       });
+      remove.dataset.hilfe = 'beschwerde-entfernen';
       remove.setAttribute('aria-label', label + ' entfernen');
       row.append(show, remove);
       const fields = document.createElement('details');
       const heading = document.createElement('summary');
+      heading.dataset.hilfe = 'aufklappen';
       heading.textContent = 'Beschwerdeangaben';
       fields.append(heading);
       const inputs = document.createElement('div');
       inputs.className = 'beschwerde-angaben';
       fields.append(inputs);
       const side = document.createElement('select');
+      side.dataset.hilfe = 'beschwerde-seite';
       for (const value of ['', 'Links', 'Rechts', 'Beidseits', 'Mittig']) side.append(new Option(value || 'Nicht angegeben', value));
       field(inputs, 'Seite', side, point, 'side');
       const intensity = document.createElement('select');
+      intensity.dataset.hilfe = 'beschwerde-staerke';
       intensity.append(new Option('Nicht angegeben', ''));
       for (let n = 0; n <= 10; n++) intensity.append(new Option(String(n), String(n)));
       field(inputs, 'Stärke (0–10)', intensity, point, 'intensity');
       const onset = document.createElement('input');
+      onset.dataset.hilfe = 'beschwerde-beginn';
       onset.type = 'text';
       onset.maxLength = 2000;
       onset.spellcheck = false;

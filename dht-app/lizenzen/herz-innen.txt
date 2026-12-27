@@ -1,0 +1,26 @@
+BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution 4.0 International.
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+https://creativecommons.org/licenses/by/4.0/
+
+BodyParts3D 4.0, ISA 99 %. Archiv und Prüfsumme siehe LIZENZ_UND_ATTRIBUTION.md.
+23 Originalnetze aus der Gruppe bodyparts3d-heart vereinigt. Quelldatei,
+Prüfsumme, FMA und Dreieckszahl je Teil stehen in netze/bodyparts3d/register.json
+unter heart-section. Die Positions- und Indexdaten wurden unverändert übernommen.
+Je Klappenvertex ist zusätzlich der Abstand zum Stütznetz gespeichert. Kontaktpunkte bis 1,5 mm folgen ausschließlich dem gemeinsamen Ortsfeld.
+
+Das GLB behält die Körperachsen X links, Y kranial, Z ventral und Meter als Einheit.
+
+Die Ringfits verwenden je Segel oder Tasche alle eindeutigen Quellpunkte mit
+höchstens 1,5 mm Abstand zum nächsten Stütznetz-Knoten. Stütznetze sind die
+jeweilige Vorhofwand für AV-Klappen sowie Aorta ascendens und
+Truncus pulmonalis für Taschenklappen. Orthogonale Ebenenanpassung und
+algebraischer Kreisausgleich in der Ebene. Dies misst eine geometrische
+Kontaktzone. Ein separat annotierter histologischer Ansatzrand liegt nicht vor.
+Die Residuen und Stützdateien stehen in den GLB-Szenenmetadaten.
+Die Animation der Segel und Taschen ist eine Annäherung an die Phasenbewegung.
+
+Echo-Orientierung: Mitchell et al., JASE 2019, Tabelle 2.2 (parasternal short-axis,
+apical window), https://doi.org/10.1016/j.echo.2018.06.004.
+Lateinische Terminologie: FIPAT, Terminologia Anatomica, 2. Auflage, Teil 4.
+Die BP3D-Namen der Aortentaschen und der hinteren Pulmonaltasche werden ohne
+unbelegte Gleichsetzung mit den koronar benannten TA2-Taschen geführt.

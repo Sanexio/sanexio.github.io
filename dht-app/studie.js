@@ -88,6 +88,7 @@ export function mountStudy(onOrgan) {
     const row = study.locations.find(item => item.id === locations.value);
     const list = find('studien-beschwerde');
     list.replaceChildren();
+    if (!row) return;
     for (const [key, value] of [
       ['Ort', row.bezeichnung],
       ['Dokumentiert', 'Vor ' + row.zeit.tageVorHeute + ' Tagen'],
@@ -106,7 +107,7 @@ export function mountStudy(onOrgan) {
     chart(find('studien-verlauf'), study.series.find(rows => rows[0].loinc.code === series.value) || []);
   });
   locations.addEventListener('change', renderLocation);
-  load.addEventListener('click', async () => {
+  async function loadStudy() {
     load.disabled = true;
     try {
       const [fixture, names] = await Promise.all([read('messreihen.json'), read('organ-bezeichnungen.json')]);
@@ -137,11 +138,12 @@ export function mountStudy(onOrgan) {
       load.hidden = true;
       status.textContent = fixture.datensaetze.length + ' synthetische Datensätze geladen';
     } catch (error) {
-      console.error(error);
-      status.textContent = 'Demodaten konnten nicht geladen werden.';
+      status.textContent = 'Demodaten konnten nicht geladen werden. ' + error.message;
       load.disabled = false;
     }
-  });
+  }
+  load.addEventListener('click', loadStudy);
+  void loadStudy();
 
   return {
     selectOrgan(label) {

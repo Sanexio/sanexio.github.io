@@ -1,3 +1,8 @@
+import { mountStoffHerkunft } from './stoffmodell/stoff-herkunft.js';
+
+const stoffForm = globalThis.document?.getElementById('stoff-versuch-form');
+if (stoffForm) mountStoffHerkunft(stoffForm);
+
 const number = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 2 });
 const colors = ['#11586b', '#a04d25', '#563c94', '#397338', '#942f62', '#263846'];
 

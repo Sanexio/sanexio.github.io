@@ -1,3 +1,4 @@
+import { molecularAtlas, molecularAtlasForLab } from './mol50/ansicht.js';
 import { openMolecular } from './ansicht.js';
 import { zellwahl } from '../zellwahl.js';
 import { sammelbestand } from './sammelbestand.js';
@@ -12,6 +13,9 @@ for (const [id, { menue, berechnen }] of Object.entries(molekulareFachmodelle)) 
   molekulareRechnungen[id] = berechnen;
   if (menue) fachthemen[id] = menue;
 }
+
+const atlas = globalThis.document?.querySelector('#molecular-function-atlas');
+if (atlas) molecularAtlas(atlas);
 
 const cellChoice = globalThis.document?.querySelector('#molecular-cell-choice');
 const openCell = globalThis.document?.querySelector('#molecular-cell-open');
@@ -79,8 +83,10 @@ const additionalLabEntries = {
 export function molecularLabButton(id) {
   const entry = labEntries[id];
   const collected = collectedLabEntries.get(id) ?? [];
-  if (!entry && !collected.length) return null;
+  const functionAtlas = molecularAtlasForLab(id);
+  if (!entry && !collected.length && !functionAtlas) return null;
   const buttons = document.createDocumentFragment();
+  if (functionAtlas) buttons.append(functionAtlas);
   if (entry) buttons.append(cellButton(entry));
   for (const cell of collected) buttons.append(cellButton(cell));
   const additional = additionalLabEntries[id];
@@ -96,6 +102,7 @@ export function molecularLabButton(id) {
 
 function cellButton([candidate, cell, label]) {
   const button = document.createElement('button');
+  button.dataset.hilfe = 'molekular-start';
   button.type = 'button';
   button.textContent = 'Zelle · ' + label;
   button.dataset.labMolecular = candidate;

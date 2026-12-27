@@ -1,3 +1,5 @@
+import { physiologyResponses } from './physiologie-regelkreise.js';
+import { formatCalculated } from './physiologie-zahlen.js';
 import { appendEinordnungQuellen } from './physiologie-einordnung-quellen.js';
 import { homoeostaseBerechnen } from './native-homoeostase.js';
 import { physiologyChart } from './physiologie-diagramm.js';
@@ -13,6 +15,7 @@ export const rechenketten = [
   'haut-uv-vitamin-d',
   'darmmikrobiom-fettsaeuren',
   ...Object.keys(homoeostaseBerechnen),
+  ...Object.keys(physiologyResponses),
 ];
 
 const threshold = (glucose, limit) =>
@@ -20,6 +23,7 @@ const threshold = (glucose, limit) =>
 
 export const calculate = {
   ...homoeostaseBerechnen,
+  ...physiologyResponses,
   'darmmikrobiom-fettsaeuren': ({ propionate, ec50, background, plateau }) => ({
     gtpBinding: background + (plateau - background) * propionate / (ec50 + propionate),
   }),
@@ -104,9 +108,13 @@ export function mountRechenkette(panel, model) {
     return node;
   }
   const close = element('button', 'Schließen');
+  close.dataset.hilfe = 'karte-zu';
   close.type = 'button';
   close.dataset.physioClose = '';
   const result = element('output', '');
+  const formatResult = Object.hasOwn(physiologyResponses, model.id)
+    ? value => format.format(value)
+    : (value, id) => formatCalculated(value, model, id);
   const list = element('div', '');
   const values = Object.fromEntries(model.messwerte.map(row => [row.id, row.normalwert]));
   const axis = model.messwerte.find(row => row.bereich.min < row.bereich.max &&
@@ -136,8 +144,9 @@ export function mountRechenkette(panel, model) {
   result.setAttribute('aria-live', 'polite');
   function update() {
     const computed = calculate[model.id](values);
+    result.dataset.physioCalculated = '';
     result.textContent = model.ergebnisse.map(row =>
-      row.label + ' = ' + format.format(computed[row.id]) + (row.einheit === '1' ? '' : ' ' + row.einheit)).join(' · ');
+      row.label + ' = ' + formatResult(computed[row.id], row.id) + (row.einheit === '1' ? '' : ' ' + row.einheit)).join(' · ');
     if (chart) {
       chart.draw(values[axis.id]);
       chartNote.textContent = computed[output.id] < range.min || computed[output.id] > range.max
@@ -146,6 +155,7 @@ export function mountRechenkette(panel, model) {
   }
   function citation(quote) {
     const link = element('a', quote.werk + ', ' + quote.fundstelle + ' · Abruf ' + quote.abrufdatum);
+    link.dataset.hilfe = 'quelle';
     link.href = quote.url;
     link.target = '_blank';
     link.rel = 'noopener';
@@ -158,6 +168,7 @@ export function mountRechenkette(panel, model) {
     const label = element('label', row.label + ' · ' + formatReading(row.normalwert, row.einheit));
     if (min < max) {
       const slider = element('input', '');
+      slider.dataset.hilfe = 'rechnung-wert';
       slider.type = 'range';
       Object.assign(slider, { min, max, step: 'any', value: row.normalwert });
       slider.dataset.measure = row.id;
@@ -196,13 +207,31 @@ export function mountRechenkette(panel, model) {
       sources.append(item);
     }
     const details = element('details', '');
-    details.append(element('summary', 'Bezugsbereiche und Quellen der Ergebnisse'), sources);
+    const summary = element('summary', 'Bezugsbereiche und Quellen der Ergebnisse');
+    summary.dataset.hilfe = 'aufklappen';
+    details.append(summary, sources);
+    panel.append(details);
+  }
+  if (model.referenzwerte?.length) {
+    const references = element('ul', '');
+    for (const row of model.referenzwerte) {
+      const { min, max, bezug } = row.bereich;
+      const bounds = formatReading(min, row.einheit) + '–' + formatReading(max, row.einheit);
+      const reading = row.normalwert === undefined ? bounds : formatReading(row.normalwert, row.einheit) +
+        (min === max ? '' : ' (' + bounds + ')');
+      const item = element('li', row.label + ' · ' + reading + ' · ' + bezug + ' · ');
+      item.append(citation(row.quelle));
+      references.append(item);
+    }
+    const details = element('details', '');
+    details.append(element('summary', 'Weitere Referenzwerte'), references);
     panel.append(details);
   }
   if (model.gewebe) {
     const profile = document.querySelector(`#histologie button[data-gewebe="${CSS.escape(model.gewebe)}"]`);
     if (profile) {
       const tissue = element('button', 'Gewebeprofil öffnen · ' + profile.textContent);
+      tissue.dataset.hilfe = 'gewebeprofil';
       tissue.type = 'button';
       tissue.dataset.openTissue = model.gewebe;
       tissue.addEventListener('click', () => profile.click());
