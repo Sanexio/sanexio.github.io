@@ -69,6 +69,17 @@ const exchange = step('gasaustausch', 'Gasaustausch', 'Alveole und Lungenkapilla
   'Typ-I-Pneumozyten bilden die flache Diffusionsfläche. Erythrozyten nehmen Sauerstoff auf und setzen aus Bicarbonat gebildetes CO₂ frei.',
   'CL:0002062', 'Hämoglobin bindet O₂ reversibel über seine Hämgruppen. Carboanhydrase II beschleunigt im Erythrozyten die Umwandlung von Bicarbonat und CO₂.',
   ['P69905', 'P68871', 'P00918'], ['lung-ftu', 'red-cell', 'haemoglobin'], 'https://www.rcsb.org/structure/1A3N');
+const pulmonaryExchange = {
+  ...exchange,
+  sources: [
+    ...exchange.sources,
+    pubmed(14189911), // Elektronenmikroskopische Morphometrie der Blut-Luft-Schranke
+    pubmed(19238447), // Typ-I-artiges Epithel und Endothel in humaner Kokultur
+    pubmed(6690986),  // Struktureller Nachweis der O₂-Bindung an Hämoglobin
+    pubmed(6814190),  // Kinetik beider Carboanhydrasen menschlicher Erythrozyten
+    pubmed(6782059),  // Primärmodell des pulmonalen O₂- und CO₂-Austauschs
+  ],
+};
 
 const glomerulus = step('filtration', 'Filtration', 'Nierenkörperchen',
   'Kapillardruck treibt Wasser und kleine gelöste Stoffe aus dem Glomerulus in den Bowman-Raum.',
@@ -1454,7 +1465,7 @@ export const mechanisms = {
   'heart-detail': [filling, atrium, tension, ejection, relaxation],
   breathing: [inspiration, expiration],
   atemmechanik: [inspiration, expiration, exchange],
-  pulmonary: [exchange],
+  pulmonary: [pulmonaryExchange],
   circulation: [artery, hemoglobin],
   pulswelle: [pulse],
   gefaessfluss: [artery],
@@ -1933,4 +1944,39 @@ export const physiologyMedia = {
     title: 'Atemmechanik',
     note: 'Hub überzeichnet, Herz ausgeblendet',
   },
+};
+
+export const physiologyMediaViews = {
+  'heart-detail': [
+    {
+      image: 'herz-vierkammerblick',
+      title: 'Schnitt: apikaler Vierkammerblick',
+      caption: 'Mit der Herzspitze oben liegen die rechte Kammer links und die dickwandige linke Kammer rechts im Bild, jeweils über ihrem Vorhof und in der Systole durch die geschlossene Trikuspidal- beziehungsweise Mitralklappe davon getrennt.',
+    },
+    {
+      image: 'herz-klappenebene',
+      title: 'Aufsicht: Klappenebene',
+      caption: 'In der Diastole sind die Pulmonalklappe oben und die Aortenklappe in der Mitte geschlossen, während die Mitralklappe links und die Trikuspidalklappe rechts einen Spalt offen stehen.',
+    },
+    {
+      clip: 'herz-kurze-achse-klappenspiel',
+      title: 'Klappenspiel in der kurzen Achse',
+      caption: 'In der Systole öffnen die mittige Aortenklappe und die Pulmonalklappe rechts oben, während die Trikuspidalklappe links schließt, und in der Diastole kehren sich diese Klappenstellungen um.',
+      note: 'Die kurzen Phasen mit vier geschlossenen Klappen fehlen (isovolumetrische Anspannung und Entspannung).',
+    },
+  ],
+  pulmonary: [
+    {
+      image: 'gasaustausch-lungenblaeschen',
+      title: 'Schnitt: Blut-Luft-Schranke',
+      caption: 'Unter dem Luftraum liegen Surfactantfilm, flache Typ-I-Pneumozyten und Kapillarendothel, links sitzt ein Typ-II-Pneumozyt und in der Kapillare wechseln die Erythrozyten von dunkel nach hellrot.',
+      note: 'Die Blut-Luft-Schranke ist überzeichnet, die Anzahl der Punkte ist sinnbildlich (hellblau: Sauerstoff, bernsteinfarben: Kohlendioxid).',
+    },
+    {
+      clip: 'gasaustausch-ablauf',
+      title: 'Gasaustausch am Lungenbläschen',
+      caption: 'Die Erythrozyten strömen von links nach rechts und werden heller, während Sauerstoff (hellblau) aus dem Luftraum ins Blut und Kohlendioxid (bernsteinfarben) in Gegenrichtung wandert.',
+      note: 'Die Blut-Luft-Schranke ist überzeichnet, Anzahl und Tempo der Punkte sind sinnbildlich.',
+    },
+  ],
 };

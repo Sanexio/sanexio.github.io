@@ -1,5 +1,26 @@
 import * as THREE from 'three';
 
+const rings = 44, sides = 128;
+
+export function smoothHairHem(mesh) {
+  const {shapedHair} = mesh.userData;
+  if (!shapedHair || ['hijab', 'turban', 'long', 'medium', 'curls'].includes(shapedHair)) return;
+  const {normal} = mesh.geometry.attributes;
+  const direction = new THREE.Vector3();
+  const surface = new THREE.Vector3();
+  for (let row = 33; row <= rings; row++) {
+    const blend = .72 * THREE.MathUtils.smoothstep(row, 32, rings);
+    for (let column = 0; column < sides; column++) {
+      const i = 1 + (row - 1) * sides + column;
+      const angle = column * 2 * Math.PI / sides;
+      direction.set(-Math.sin(angle), -.14, -Math.cos(angle)).normalize();
+      surface.fromBufferAttribute(normal, i).lerp(direction, blend).normalize();
+      normal.setXYZ(i, surface.x, surface.y, surface.z);
+    }
+  }
+  normal.needsUpdate = true;
+}
+
 export function shapeHair(group, style, female) {
   const scalp = group.children[0];
   const old = scalp.geometry;
@@ -16,7 +37,6 @@ export function shapeHair(group, style, female) {
   const open = ['medium', 'long', 'curls', 'hijab'].includes(style);
   const loft = afro ? .022 : curls ? .016 : cover ? .012 : .006;
   const closeSides = close;
-  const rings = 44, sides = 128;
   const fitted = closeSides && female;
   const vertices = [center.x, crown + loft, fitted ? .049 : center.z];
   const indices = [];
@@ -37,8 +57,7 @@ export function shapeHair(group, style, female) {
         ? .016 * Math.sin(u + .4) * front
         : style === 'braids' ? .012 * Math.cos(3 * u) * front : 0;
       const hairline = -.009 * Math.exp(-((side / .24) ** 2))
-        + .011 * Math.exp(-(((side - .58) / .16) ** 2))
-        + .0005 * Math.sin(15 * u + .5);
+        + .011 * Math.exp(-(((side - .58) / .16) ** 2));
       const rim = (frontEdge + (cover ? 0 : hairline)) * front ** 1.2
         + (1 - front ** 1.2) * temple + part;
       const partOpening = cover ? THREE.MathUtils.smoothstep(front, .67, .95) : front ** 1.7;
@@ -54,7 +73,7 @@ export function shapeHair(group, style, female) {
       const clumps = Math.sin(11 * u + 20 * fraction) * Math.sin(13 * fraction - 5 * u);
       const curlRelief = (.64 * coils + .36 * clumps) * fraction * (1 - .22 * front * fraction);
       const ripple = (afro ? .016 : curls ? .015 : 0) * curlRelief
-        + (cover ? (style === 'turban' ? .008 : .005) * folds : .0011 * strand) * Math.sin(Math.PI * fraction / 2);
+        + (cover ? (style === 'turban' ? .008 : .005) * folds : .0011 * strand) * THREE.MathUtils.smoothstep(fraction, .05, .28) * Math.sin(Math.PI * fraction / 2);
       const taper = closeSides ? 1 - .065 * side * fraction ** 2 : 1;
       const sideWidth = baseWidth * taper + (afro ? 1.1 * loft : open ? .72 * loft : .32 * loft)
         + ripple - (open && !cover ? .011 * fraction ** 4 : 0);
@@ -68,15 +87,19 @@ export function shapeHair(group, style, female) {
       const skullRadius = (1 - .021 * rimTaper)
         * Math.sqrt(Math.max(0, 1 - ((y - 1.620) / verticalRadius) ** 2));
       const nape = !cover && !open
-        ? (.045 * rear ** .76 + .008 * rear * Math.cos(5 * u)) * fraction ** 4 : 0;
+        ? (.045 * rear ** .76 + .0018 * rear * Math.cos(5 * u)) * fraction ** 4 : 0;
       const rearShield = !cover && !open
         ? .014 * rear * fraction ** 2 - .042 * rear ** .76 * fraction ** 6 : 0;
-      const frontFit = fitted ? .021 * front ** 1.55 * rimTaper : 0;
-      vertices.push(center.x + Math.sin(u) * (fitted ? (.087 + ripple) * skullRadius
-        : sideWidth * radial + .36 * drop),
+      const frontFit = fitted ? .026 * front ** 1.55 * rimTaper : 0;
+      // Close cuts tuck their hem into the scalp. Loose ends retain their
+      // silhouette, and fabric keeps its own folded edge.
+      const inset = !cover && !open
+        ? (.008 * front ** 1.5 + .010 * rear + .004 * side) * rimTaper : 0;
+      vertices.push(center.x + Math.sin(u) * (fitted ? ((.087 + ripple) * skullRadius - inset)
+        : sideWidth * radial + .36 * drop - inset),
       y - nape + (afro || curls ? .005 * curlRelief : .003 * side * Math.sin(2 * u) * fraction),
-      fitted ? .049 + Math.cos(u) * (.116 + ripple) * skullRadius - rearShield - frontFit
-        : center.z + Math.cos(u) * (depth + frontAllowance) * radial + (cover ? .49 : -.11) * drop - rearShield);
+      fitted ? .049 + Math.cos(u) * ((.116 + ripple) * skullRadius - inset) - rearShield - frontFit
+        : center.z + Math.cos(u) * ((depth + frontAllowance) * radial - inset) + (cover ? .49 : -.11) * drop - rearShield);
       const current = 1 + (row - 1) * sides + i;
       const next = 1 + (row - 1) * sides + (i + 1) % sides;
       if (row === 1) indices.push(0, next, current);
@@ -87,7 +110,11 @@ export function shapeHair(group, style, female) {
   const inside = vertices.length / 3;
   vertices.push(center.x, 1.607, .041);
   const hem = inside - sides;
-  for (let i = 0; i < sides; i++) indices.push(inside, hem + i, hem + (i + 1) % sides);
+  for (let i = 0; i < sides; i++) {
+    // Separate normals keep the inward closure from shading the exposed hair.
+    vertices.push(...vertices.slice(3 * (hem + i), 3 * (hem + i + 1)));
+    indices.push(inside, inside + 1 + i, inside + 1 + (i + 1) % sides);
+  }
   const cap = new THREE.BufferGeometry();
   cap.setAttribute('position', new THREE.Float32BufferAttribute(vertices, 3));
   cap.setIndex(indices);

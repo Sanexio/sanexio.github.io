@@ -286,40 +286,57 @@ const eyeBindings = new WeakMap();
 
 // The neutral eyes are single meshes without material groups. Use their
 // existing surface coordinates to isolate the iris and pupil in the material.
-export function applyIris(mesh, color) {
+export function applyIris(mesh, color, separateDisc = false) {
   let binding = eyeBindings.get(mesh);
   if (!binding) {
     const {geometry, material} = mesh;
     geometry.computeBoundingBox();
     geometry.setAttribute('avatarEyeBase', geometry.attributes.position.clone());
     const center = geometry.boundingBox.getCenter(new THREE.Vector3());
+    const size = geometry.boundingBox.getSize(new THREE.Vector3());
+    const axes = separateDisc
+      ? new THREE.Vector2(Math.max(size.x/2, .0001), Math.max(size.y/2, .0001))
+      : new THREE.Vector2(.0056, .0056);
     const iris = {value: new THREE.Color()};
     const active = {value: false};
     const cacheKey = material.customProgramCacheKey();
     material.onBeforeCompile = shader => {
-      Object.assign(shader.uniforms, {irisColor: iris, irisActive: active, irisCenter: {value: center}});
+      Object.assign(shader.uniforms, {irisColor: iris, irisActive: active, irisCenter: {value: center}, irisAxes: {value: axes}});
       shader.vertexShader = 'attribute vec3 avatarEyeBase; varying vec3 eyePoint;\n' + shader.vertexShader
         .replace('#include <begin_vertex>', '#include <begin_vertex>\neyePoint = avatarEyeBase;');
-      shader.fragmentShader = 'varying vec3 eyePoint; uniform vec3 irisCenter, irisColor; uniform bool irisActive;\n'
+      shader.fragmentShader = 'varying vec3 eyePoint; uniform vec3 irisCenter, irisColor; uniform vec2 irisAxes; uniform bool irisActive;\n'
         + shader.fragmentShader.replace('#include <color_fragment>', `
           #include <color_fragment>
+          vec3 eyeEmission = vec3(0.);
           if (irisActive) {
             vec3 q = eyePoint - irisCenter;
-            float radius = length(q.xy);
-            float front = step(0.,q.z);
-            float irisMask = front * (1.-smoothstep(.0054,.0064,radius));
-            float limbus = smoothstep(.0053,.0064,radius);
-            float streak = .90 + .10*sin(22.*atan(q.y,q.x) + 600.*radius);
-            float pupilMask = front * (1.-smoothstep(.00165,.0021,radius));
-            diffuseColor.rgb = mix(vec3(.78,.74,.68), max(irisColor * 1.28, vec3(.022,.012,.007)) * streak * (1.-.52*limbus), irisMask);
-            diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.005), pupilMask);
+            vec2 uv = q.xy / irisAxes;
+            float radius = length(uv);
+            float front = ${separateDisc ? '1.' : 'step(0.,q.z)'};
+            float irisMask = front * (1.-smoothstep(.94,1.08,radius));
+            float limbus = smoothstep(.83,1.08,radius);
+            float streak = .94 + .06*sin(22.*atan(uv.y,uv.x) + 3.4*radius);
+            float pupilMask = front * (1.-smoothstep(.32,.43,radius));
+            float glint = front * (1.-smoothstep(.115,.19,length(uv-vec2(-.16,.22))));
+            vec3 ring = irisColor * 1.62 + vec3(.059,.046,.039);
+            vec3 base = ${separateDisc ? 'ring * .48' : 'vec3(.78,.74,.68)'};
+            diffuseColor.rgb = mix(base, ring * streak * (1.-.34*limbus), irisMask);
+            diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.006,.005,.004), pupilMask);
+            diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.95,.94,.92), glint);
+            eyeEmission = ring * .15 * irisMask * (1.-pupilMask) + vec3(.52 * glint);
           }
+        `).replace('#include <emissivemap_fragment>', `
+          #include <emissivemap_fragment>
+          totalEmissiveRadiance += eyeEmission;
         `);
     };
-    material.customProgramCacheKey = () => cacheKey + ':avatar-eye-pigment';
+    material.customProgramCacheKey = () => cacheKey + ':avatar-eye-pigment/3:' + separateDisc;
     material.needsUpdate = true;
     binding = {iris, active};
     eyeBindings.set(mesh, binding);
+  }
+  if (!mesh.geometry.hasAttribute('avatarEyeBase')) {
+    mesh.geometry.setAttribute('avatarEyeBase', mesh.geometry.attributes.position.clone());
   }
   binding.active.value = Boolean(color);
   if (color) binding.iris.value.copy(color);

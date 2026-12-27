@@ -4,17 +4,26 @@ import {pigment} from '../avatar-surface.js';
 const shells = new WeakMap();
 
 // Signed height relative to the hairline, in undeformed atlas coordinates.
-function scalpHeight(x, y, z, style) {
+function scalpHeight(x, y, z, style, fit) {
   const angle = Math.atan2(x, z - .026);
   const front = Math.max(0, Math.cos(angle));
   const rear = Math.max(0, -Math.cos(angle));
   const ear = THREE.MathUtils.smoothstep(Math.abs(x), .072, .086)
     * (1 - THREE.MathUtils.smoothstep(Math.abs(z - .039), .030, .055));
   const nape = 1.626 - .110 * rear - .031 * Math.sin(Math.PI * rear);
+  const temple = Math.exp(-(((Math.abs(angle) - 1.02) / .24) ** 2));
+  const belowTemple = fit?.sideHair === 'strands' ? .054 : fit?.sideHair === 'sideburns' ? .032 : 0;
+  const contour = {
+    side: .011 * Math.sin(2 * angle + .45) * front,
+    center: .008 * Math.exp(-((angle / .21) ** 2)),
+    receding: .016 * temple,
+    fringe: -.022 * front ** 4,
+  }[fit?.hairline] ?? 0;
   const line = style === 'receding' ? THREE.MathUtils.lerp(1.59, 1.76, front)
     : THREE.MathUtils.lerp(nape, 1.653, front ** 2);
   const auricle = Math.max(.075 - Math.abs(x), 1.526 - y, y - 1.622, Math.abs(z + .007) - .055);
-  const edge = y - line - .025 * ear;
+  const established = y - line - .025 * ear;
+  const edge = Math.max(established, established - contour + belowTemple * temple);
   // A small overlap bridges the two clipped band edges in the coarse atlas
   // triangles. The auricle cut remains independent of that overlap.
   return style === 'receding' ? Math.min(edge + .006, 1.661 - y, auricle)
@@ -42,35 +51,35 @@ export function addAvatarScalp(mesh, profile) {
   const index = geometry.getIndex();
   const sampled = new Map();
   const faces = [], normals = [];
-  const normal = new THREE.Vector3();
   const offset = profile.hair === 'crop' || profile.hair === 'receding' ? .0025 : .002;
   function sample(i) {
     if (sampled.has(i)) return sampled.get(i);
     const y = base.getY(i);
     if (y < 1.48) return {distance: y - 1.56, i};
-    const vertex = {distance: scalpHeight(base.getX(i), y, base.getZ(i), profile.hair), i};
+    const vertex = {distance: scalpHeight(base.getX(i), y, base.getZ(i), profile.hair, profile.hairFit?.style === profile.hair ? profile.hairFit : undefined), i};
     sampled.set(i, vertex);
     return vertex;
   }
-  function point(i, side) {
-    normal.fromBufferAttribute(geometry.attributes.normal, i).normalize();
-    return new THREE.Vector3().fromBufferAttribute(positions, i).addScaledVector(normal, side);
+  function point(i) {
+    return new THREE.Vector3().fromBufferAttribute(positions, i);
   }
-  function emit(vertex) {
-    faces.push(...vertex.position);
-    normals.push(...vertex.normal);
+  function emit(position, direction, distance) {
+    const thickness = THREE.MathUtils.lerp(.00028, offset,
+      THREE.MathUtils.smoothstep(distance, 0, .011));
+    faces.push(...position.addScaledVector(direction, thickness));
+    normals.push(...direction);
   }
-  function poly(triangle, side) {
+  function poly(triangle) {
     const vertices = [];
     for (let i = 0; i < 3; i++) {
       const a = triangle[i], b = triangle[(i + 1) % 3];
-      const aNormal = new THREE.Vector3().fromBufferAttribute(geometry.attributes.normal, a.i);
-      if (a.distance >= 0) vertices.push({position: point(a.i, side), normal: aNormal});
+      const aNormal = new THREE.Vector3().fromBufferAttribute(geometry.attributes.normal, a.i).normalize();
+      if (a.distance >= 0) vertices.push([point(a.i), aNormal.clone(), a.distance]);
       if ((a.distance >= 0) !== (b.distance >= 0)) {
         const fraction = a.distance / (a.distance - b.distance);
-        const bNormal = new THREE.Vector3().fromBufferAttribute(geometry.attributes.normal, b.i);
-        vertices.push({position: point(a.i, side).lerp(point(b.i, side), fraction),
-          normal: aNormal.lerp(bNormal, fraction).normalize()});
+        const bNormal = new THREE.Vector3().fromBufferAttribute(geometry.attributes.normal, b.i).normalize();
+        vertices.push([point(a.i).lerp(point(b.i), fraction),
+          aNormal.lerp(bNormal, fraction).normalize(), 0]);
       }
     }
     return vertices;
@@ -83,16 +92,11 @@ export function addAvatarScalp(mesh, profile) {
     if (Math.max(base.getY(a), base.getY(b), base.getY(c)) < 1.48) continue;
     const triangle = [sample(a), sample(b), sample(c)];
     if (triangle.every(vertex => vertex.distance < 0)) continue;
-    const outer = poly(triangle, offset);
+    const outer = poly(triangle);
     for (let j = 1; j + 1 < outer.length; j++) {
-      [outer[0], outer[j], outer[j + 1]].forEach(emit);
-    }
-    if (triangle.every(vertex => vertex.distance >= 0)) continue;
-    const inner = poly(triangle, -.0015);
-    // Seal the clipped line with a narrow return into the underlying skin.
-    for (let j = 0; j < outer.length; j++) {
-      const k = (j + 1) % outer.length;
-      [outer[j], inner[j], outer[k], inner[j], inner[k], outer[k]].forEach(emit);
+      for (const [position, direction, distance] of [outer[0], outer[j], outer[j + 1]]) {
+        emit(position.clone(), direction, distance);
+      }
     }
   }
   if (!faces.length) return;
@@ -102,7 +106,7 @@ export function addAvatarScalp(mesh, profile) {
   const color = profile.hair === 'turban'
     ? new THREE.Color(profile.headwear ?? '#686a6b')
     : pigment(profile, 'hair', new THREE.Color('#493729'));
-  const material = new THREE.MeshStandardMaterial({color, roughness: .88, side: THREE.DoubleSide});
+  const material = new THREE.MeshStandardMaterial({color, roughness: .88, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1});
   if (['crop', 'receding'].includes(profile.hair)) {
     material.onBeforeCompile = shader => {
       shader.vertexShader = 'varying vec3 scalpPoint;\n' + shader.vertexShader.replace(

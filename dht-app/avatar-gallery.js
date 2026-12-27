@@ -78,7 +78,7 @@ export async function avatarCards(presets, fallback) {
       if (faceFits[file] || info.gesichtsregler) {
         baseline.faceFit = {...faceFits[file], ...info.gesichtsregler};
       }
-      baseline.hairFit = info.haarform;
+      baseline.hairFit = {...info.haarlinie, ...info.haarform};
       const head = info.kopfmorph;
       if (Number.isFinite(chin) || head) baseline.headFit = {
         ratio: Number.isFinite(chin) ? chin : undefined,
