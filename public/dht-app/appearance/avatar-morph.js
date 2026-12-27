@@ -1,13 +1,43 @@
 import * as THREE from 'three';
 import {avatarBodyField} from '../avatar-profile.js';
+import {applyIris} from '../avatar-surface.js';
+import {smoothHairHem} from './avatar-hair.js';
 import {addAvatarScalp, removeAvatarScalp} from './avatar-scalp.js';
 
 // Keep the source geometry for the stock views and for skin/head updates.
 const sources = new WeakMap();
 const hairVisibility = new WeakMap();
+const pupils = new WeakMap();
+
+function addPupil(mesh, source, toAtlas, toMesh, field) {
+  const box = source.boundingBox;
+  const center = box.getCenter(new THREE.Vector3());
+  const size = box.getSize(new THREE.Vector3());
+  const geometry = new THREE.CircleGeometry(1, 24);
+  geometry.scale(.21 * size.x, .21 * size.y, 1);
+  geometry.translate(center.x, center.y, box.max.z + .00008);
+  const position = geometry.attributes.position;
+  geometry.setAttribute('avatarEyeBase', position.clone());
+  const point = new THREE.Vector3();
+  for (let i = 0; i < position.count; i++) {
+    point.fromBufferAttribute(position, i).applyMatrix4(toAtlas);
+    point.fromArray(field(point.x, point.y, point.z)).applyMatrix4(toMesh);
+    position.setXYZ(i, point.x, point.y, point.z);
+  }
+  geometry.computeVertexNormals();
+  const pupil = new THREE.Mesh(geometry, mesh.material);
+  mesh.add(pupil);
+  pupils.set(mesh, pupil);
+}
 
 export function restoreAvatarGeometry(mesh) {
   removeAvatarScalp(mesh);
+  const pupil = pupils.get(mesh);
+  if (pupil) {
+    pupil.removeFromParent();
+    pupil.geometry.dispose();
+    pupils.delete(mesh);
+  }
   if (hairVisibility.has(mesh)) {
     mesh.visible = hairVisibility.get(mesh);
     hairVisibility.delete(mesh);
@@ -30,6 +60,7 @@ export function morphAvatarGeometry(groups, root, profile) {
   const sweep = Number.isFinite(fit?.sweep) ? THREE.MathUtils.clamp(fit.sweep, -.02, .02) : 0;
   const loft = Number.isFinite(fit?.loft) ? THREE.MathUtils.clamp(fit.loft, -.035, .02) : 0;
   const line = Number.isFinite(fit?.line) ? THREE.MathUtils.clamp(fit.line, -.025, .025) : 0;
+  const compact = Number.isFinite(fit?.compact) ? THREE.MathUtils.clamp(fit.compact, 0, 1) : 0;
   const arctic = profile.referenceFile === 'erwachsen-arktis-w.webp' && profile.hair === 'short';
   const caribbean = profile.referenceFile === 'erwachsen-karibik-m.webp' && profile.hair === 'braids';
   let crown = 1.66;
@@ -45,6 +76,7 @@ export function morphAvatarGeometry(groups, root, profile) {
       .applyMatrix4(inverseRoot.clone().multiply(mesh.matrixWorld));
     let top = bounds.max.y;
     if (loft && (mesh.userData.stockShort || mesh.userData.shapedHair)) top += loft;
+    if (compact && (mesh.userData.stockShort || mesh.userData.shapedHair)) top -= .018 * compact;
     if (mesh.userData.hairKnot && fit?.lowKnot) top -= .159;
     if (mesh.userData.shapedHair && fit?.shortBraids) {
       top -= .030 * THREE.MathUtils.smoothstep(top, 1.634, 1.718);
@@ -57,6 +89,13 @@ export function morphAvatarGeometry(groups, root, profile) {
     if (!mesh.isMesh || (mesh.userData.sideBraid && !mesh.visible) || visited.has(mesh)) return;
     visited.add(mesh);
     const source = mesh.geometry;
+    const iris = mesh.userData.avatarIris && mesh.material === mesh.userData.avatarIris;
+    if (iris) {
+      // The anatomical iris has its own mesh. Give it the same pupil and
+      // catchlight as the atlas eyes whose sclera and iris share one mesh.
+      applyIris(mesh, mesh.material.color, true);
+      mesh.material.metalness = 0;
+    }
     const geometry = source.clone();
     const toAtlas = inverseRoot.clone().multiply(mesh.matrixWorld);
     const toMesh = toAtlas.clone().invert();
@@ -79,6 +118,12 @@ export function morphAvatarGeometry(groups, root, profile) {
       if (loft && (mesh.userData.stockShort || mesh.userData.shapedHair)) {
         const roof = THREE.MathUtils.smoothstep(point.y, 1.59, 1.72);
         point.y += roof * loft;
+      }
+      if (compact && (mesh.userData.stockShort || mesh.userData.shapedHair)) {
+        const roof = THREE.MathUtils.smoothstep(point.y, 1.615, 1.725);
+        point.y -= .018 * compact * roof;
+        point.x *= 1 - .18 * compact * roof;
+        point.z += (.029 - point.z) * .11 * compact * roof;
       }
       if (fit && (mesh.userData.shapedHair || mesh.userData.hairKnot || mesh.userData.freeBraid)) {
         const cap = mesh.userData.shapedHair;
@@ -145,13 +190,15 @@ export function morphAvatarGeometry(groups, root, profile) {
       point.applyMatrix4(toMesh);
       positions.setXYZ(i, point.x, point.y, point.z);
     }
-    if (mesh.userData.garment || !source.attributes.normal || (mesh.userData.stockShort && loft) || (mesh.userData.shapedHair && (loft || volume || sweep || fit?.boundCurls || fit?.shortBraids || arctic)) || (caribbean && mesh.userData.freeBraid)) {
+    if (mesh.userData.garment || !source.attributes.normal || (mesh.userData.stockShort && (loft || compact)) || (mesh.userData.shapedHair && (loft || compact || volume || sweep || fit?.boundCurls || fit?.shortBraids || arctic)) || (caribbean && mesh.userData.freeBraid)) {
       geometry.computeVertexNormals();
     }
     geometry.computeBoundingBox();
     geometry.computeBoundingSphere();
     sources.set(mesh, source);
     mesh.geometry = geometry;
+    smoothHairHem(mesh);
+    if (iris) addPupil(mesh, source, toAtlas, toMesh, field);
     addAvatarScalp(mesh, profile);
   });
 }

@@ -1,4 +1,4 @@
-import { additionalTopics, mechanisms, physiologyMedia } from './physiologie-mechanismen.js';
+import { additionalTopics, mechanisms, physiologyMedia, physiologyMediaViews } from './physiologie-mechanismen.js';
 import { fachthemen, loadPhysiologyBase, loadPhysiologyModels } from './physiologie-datensaetze.js';
 import { appendStructureLinks, appendModelResults, mountTopicPlayback } from './physiologie-fachansicht.js';
 import { physiologyChart } from './physiologie-diagramm.js';
@@ -922,12 +922,13 @@ export function mountPhysiology({scene, open, restore, openStructure, selectTarg
         });
       }
       const media = physiologyMedia[mode];
-      if (media) {
+      const mediaViews = physiologyMediaViews[mode];
+      if (media || mediaViews) {
         const { mountPhysiologyMedia } = await import('./physiologie-medien.js');
         if (mine !== generation) return;
         const anchor = (activePanel ?? phaseText.parentElement)
           .querySelector('.physio-mechanismus[data-mode="' + mode + '"]') ?? phaseText;
-        closeMedia = mountPhysiologyMedia(activePanel, anchor, media);
+        closeMedia = mountPhysiologyMedia(activePanel, anchor, media, mode, mediaViews);
       }
       if (activePanel) {
         const model = modelle.find(entry => entry.id === mode);

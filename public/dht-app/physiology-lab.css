@@ -260,3 +260,21 @@
   object-fit: contain;
   margin-block-start: .5rem;
 }
+
+.physio-medien details {
+  min-width: 0;
+  scroll-margin-block-start: .5rem;
+}
+.physio-medien summary {
+  cursor: pointer;
+  padding-block: .25rem;
+}
+.physio-medien details figure {
+  margin-block-start: .4rem;
+}
+.physio-medien details .physio-schnittbild img {
+  width: min(100%, 22rem);
+}
+.physio-medien details video {
+  width: min(100%, 22rem);
+}
